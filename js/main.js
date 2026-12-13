@@ -1,6 +1,8 @@
 import { loadAll } from './core/load.js';
-import { buildIndex, placeCollection } from './core/query.js';
+import { buildIndex, placeCollection, visiblePlaces } from './core/query.js';
 import { createMap, setPlaces } from './map/map.js';
+import { createStore, initialState } from './ui/state.js';
+import { renderSidebar } from './ui/sidebar.js';
 
 const ds = await loadAll(async p => {
   const r = await fetch(p);
@@ -13,13 +15,24 @@ console.log(
 );
 
 const index = buildIndex(ds);
-const allActive = {
-  collections: new Set(ds.collections.map(c => c.id)),
-  yearRange: null,
-  query: '',
-};
+const store = createStore(initialState(ds));
 const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
-const colorFor = (placeId) => colorById.get(placeCollection(index, ds, placeId, allActive)) || '#111111';
+const colorFor = (placeId, state) =>
+  colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
 
 const map = createMap('map');
-setPlaces(map, ds.places, colorFor, (id) => console.log('place clicked', id));
+const { mapToggle } = renderSidebar(document.getElementById('sidebar'), ds, index, store, { map, colorFor });
+document.getElementById('map-overlay').append(mapToggle);
+
+// Redraw the map only when filter state changes (not on selection/step changes).
+const FILTER_KEYS = ['collections', 'yearRange', 'query'];
+let lastFilters = null;
+function renderMap(state) {
+  const filters = FILTER_KEYS.map(k => state[k]);
+  if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
+  lastFilters = filters;
+  setPlaces(map, visiblePlaces(index, ds, state).mapped, (id) => colorFor(id, state),
+    (id) => store.set({ selectedPlaceId: id }));
+}
+store.subscribe(renderMap);
+renderMap(store.get());
