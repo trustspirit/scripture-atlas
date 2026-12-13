@@ -109,3 +109,14 @@ export function groupByCollection(items, order, collectionOf) {
   if (rest.length) groups.push({ id: null, items: rest });
   return groups;
 }
+
+/**
+ * The dataset with only collections that have something to show (events or journeys; for 「성도들」 and
+ * 찬송가 their own lists). Empty collections get no chip, list group or ruler row until data arrives.
+ */
+export function withContent(ds) {
+  const used = new Set([...(ds.events || []), ...(ds.journeys || [])].map(x => x.collection));
+  if ((ds.saints || []).length) used.add('saints');
+  if ((ds.hymns || []).length) used.add('hymns');
+  return { ...ds, collections: ds.collections.filter(c => used.has(c.id)) };
+}

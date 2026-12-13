@@ -179,3 +179,44 @@ test('journey view and schematic leg fields are checked', () => {
   }
   assert.ok(!errs.includes('invalid legRef: j#0'));
 });
+
+test('videos on places, events and journeys are checked', () => {
+  const ok = { youtubeId: 'YijgnaGk2Us', title: 'Luke 2 | The Nativity | The Bible', channel: 'The Church of Jesus Christ of Latter-day Saints', start: 30 };
+  assert.deepEqual(validate(ds({ places: [place({ videos: [ok] })], events: [event({ videos: [{ ...ok, start: undefined }] })] })), []);
+  const bad = [
+    { ...ok, youtubeId: 'short' }, { ...ok, youtubeId: 'YijgnaGk2Us&x' }, { ...ok, title: '' }, { ...ok, channel: ' ' },
+    { ...ok, start: -1 }, { ...ok, start: 1.5 }, { ...ok, start: '30' }, null,
+    { ...ok, channel: 'Some Re-uploader' },
+  ];
+  for (const v of bad) {
+    assert.ok(has(validate(ds({ places: [place({ videos: [ok, v] })] })), 'invalid video: p1#1'), JSON.stringify(v));
+  }
+  assert.ok(has(validate(ds({ events: [event({ videos: [bad[0]] })] })), 'invalid video: e1#0'));
+  assert.ok(has(validate(ds({ places: [place({ videos: 'x' })] })), 'invalid videos: p1'));
+  const j = { id: 'j1', collection: 'nt', title: 't', year: [30, 31], summary: '', certainty: 'known', stops: [{ placeId: 'p1', note: '' }], sources: src };
+  assert.deepEqual(validate(ds({ journeys: [{ ...j, videos: [ok] }] })), []);
+  assert.ok(has(validate(ds({ journeys: [{ ...j, videos: [bad[2]] }] })), 'invalid video: j1#0'));
+});
+
+test('related links need "<publisher> · <title>" labels matching their host', () => {
+  const okLinks = [
+    { label: '교회 · 와서 나를 따르라: 누가복음 1~2장', url: 'https://www.churchofjesuschrist.org/study/manual/x?lang=kor' },
+    { label: 'BYU · RSC: Bethlehem', url: 'https://rsc.byu.edu/x' },
+    { label: 'Scripture Central · KnoWhy #1', url: 'https://scripturecentral.org/knowhy/x' },
+  ];
+  assert.deepEqual(validate(ds({ places: [place({ links: okLinks })] })), []);
+  const bad = [
+    { label: '와서 나를 따르라', url: 'https://www.churchofjesuschrist.org/x' },  // no prefix
+    { label: 'BYU · x', url: 'https://www.churchofjesuschrist.org/x' },          // church host, wrong publisher
+    { label: '교회 · x', url: 'https://rsc.byu.edu/x' },                          // byu host, wrong publisher
+    { label: '교회 · x', url: 'https://scripturecentral.org/x' },                 // not the Church
+    { label: '교회 · x', url: 'ftp://x' },
+    { label: '교회 · x' },
+  ];
+  for (const l of bad) {
+    assert.ok(has(validate(ds({ places: [place({ links: [l] })] })), 'invalid link: p1#0'), JSON.stringify(l));
+  }
+  const j = { id: 'j1', collection: 'nt', title: 't', year: [30, 31], summary: '', certainty: 'known', stops: [{ placeId: 'p1', note: '' }], sources: src };
+  assert.deepEqual(validate(ds({ journeys: [{ ...j, links: okLinks }] })), []);
+  assert.ok(has(validate(ds({ journeys: [{ ...j, links: [bad[0]] }] })), 'invalid link: j1#0'));
+});

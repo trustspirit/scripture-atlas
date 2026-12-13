@@ -1,3 +1,5 @@
+import { videoKind, relatedGroup } from './related.js';
+
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 const HYMN_KINDS = ['written', 'setting'];
 const MODES = ['land', 'sea', 'river'];
@@ -8,6 +10,35 @@ const arr = v => (Array.isArray(v) ? v : []);
 const isStr = v => typeof v === 'string' && v.trim() !== '';
 const isCoord = c => Array.isArray(c) && c.length === 2 && c.every(Number.isFinite)
   && Math.abs(c[0]) <= 180 && Math.abs(c[1]) <= 90;
+const YOUTUBE_ID = /^[A-Za-z0-9_-]{11}$/;
+// "<publisher> · <title>"; Church and BYU hosts must say so, other hosts must not claim to be either.
+const LINK_LABEL = /^\S[^·]*? · \S/;
+const PUBLISHER_OF = { church: '교회', byu: 'BYU' };
+
+function checkMedia(errs, owner) {
+  if (owner.videos !== undefined) {
+    if (!Array.isArray(owner.videos)) errs.push(`invalid videos: ${owner.id}`);
+    else owner.videos.forEach((v, i) => {
+      const ok = isObj(v) && typeof v.youtubeId === 'string' && YOUTUBE_ID.test(v.youtubeId)
+        && isStr(v.title) && isStr(v.channel) && videoKind(v.channel) !== null
+        && (v.start === undefined || (Number.isInteger(v.start) && v.start >= 0));
+      if (!ok) errs.push(`invalid video: ${owner.id}#${i}`);
+    });
+  }
+  if (owner.links !== undefined) {
+    if (!Array.isArray(owner.links)) errs.push(`invalid links: ${owner.id}`);
+    else owner.links.forEach((l, i) => {
+      let ok = isObj(l) && isStr(l.label) && LINK_LABEL.test(l.label) && typeof l.url === 'string' && /^https:\/\//.test(l.url);
+      if (ok) {
+        const publisher = l.label.split(' · ')[0];
+        const want = PUBLISHER_OF[relatedGroup(l.url)];
+        ok = want ? publisher === want : !Object.values(PUBLISHER_OF).includes(publisher);
+      }
+      if (!ok) errs.push(`invalid link: ${owner.id}#${i}`);
+    });
+  }
+}
+
 const isYear = y => Number.isInteger(y) && y !== 0;
 
 function checkYears(errs, label, year) {
@@ -60,6 +91,7 @@ export function validate(ds) {
 
   for (const p of places) {
     checkId(p.id);
+    checkMedia(errs, p);
     checkSources(p.id, p.sources);
     checkEnum(p.certainty, CERTAINTIES, 'certainty', `place ${p.id}`);
     if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
@@ -77,6 +109,7 @@ export function validate(ds) {
 
   for (const e of events) {
     checkId(e.id);
+    checkMedia(errs, e);
     checkSources(e.id, e.sources);
     checkPlace(e.placeId, 'event', e.id);
     checkCollection(e.collection, 'event', e.id);
@@ -85,6 +118,7 @@ export function validate(ds) {
 
   for (const j of journeys) {
     checkId(j.id);
+    checkMedia(errs, j);
     checkSources(j.id, j.sources);
     checkCollection(j.collection, 'journey', j.id);
     checkYears(errs, `journey ${j.id}`, j.year);
