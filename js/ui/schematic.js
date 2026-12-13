@@ -68,6 +68,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const inset = el('div', { class: 'sch-inset' });
   const banners = el('div', { class: 'sch-banners' });
   root.replaceChildren(svg, heading, banners, caption, legend, inset);
+  // the plate is fitted below the banners: refit when one appears or is dismissed
+  { let seenH = -1; new ResizeObserver(() => { const h = banners.offsetHeight; if (h !== seenH) { seenH = h; requestAnimationFrame(render); } }).observe(banners); }
   buildLegend();
 
   let area = null;
@@ -106,13 +108,15 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const cardOpen = document.documentElement.dataset.place === 'true';
     // free box the plate may use (panels, player, sheet and overlays excluded)
     let FL, FR, FT, FB;
+    // Banners (one-time explainer, Lehi landfall) stack under the heading: keep the plate below them.
+    const bannerH = banners.childElementCount ? banners.offsetHeight + 10 : 0;
     if (m) {
-      FL = 24; FR = W - 24; FT = pad.top + 58; FB = H - pad.bottom - 64;
+      FL = 24; FR = W - 24; FT = Math.max(pad.top + 58, bannerH ? pad.top + 40 + bannerH : 0); FB = H - pad.bottom - 64;
     } else {
       const quietRight = cardOpen || !!s0.selectedJourneyId;
       FL = pad.left + Math.min(110, Math.max(70, (W - pad.left) * 0.09));
       FR = W - pad.right - (quietRight ? 70 : Math.min(290, (W - pad.left - pad.right) * 0.28));
-      FT = pad.top + 60; FB = H - pad.bottom - 64;
+      FT = pad.top + 60 + bannerH; FB = H - pad.bottom - 64;
     }
     if (FB - FT < 120) FB = FT + 120;
     if (FR - FL < 120) FR = FL + 120;
@@ -687,7 +691,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
 
   function placeOverlays(ctx) {
     const A = area;
-    const showSide = !A.m && !ctx.journeyShown && !ctx.focus;
+    // With the card open the free area is too narrow for the side panels: they would cover the plate.
+    const showSide = !A.m && !ctx.journeyShown && !ctx.focus && document.documentElement.dataset.place !== 'true';
     legend.hidden = !showSide;
     inset.hidden = !(showSide && store.get().view !== 'journeys');
     Object.assign(legend.style, { right: `${A.pad.right + 16}px`, bottom: `${A.pad.bottom + 16}px` });
@@ -700,6 +705,14 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       Object.assign(caption.style, { left: `${A.pad.left + 16}px`, right: 'auto', bottom: `${A.pad.bottom + 16}px`, top: 'auto' });
       Object.assign(heading.style, { left: `${A.pad.left + 16}px`, top: `${A.pad.top + 16}px` });
       Object.assign(banners.style, { left: `${A.pad.left + 16}px`, right: 'auto', top: `${A.pad.top + 60}px` });
+    }
+    // In narrow free areas (card open) the legend would cover the caption: lift it above.
+    if (!legend.hidden) {
+      const c = caption.getBoundingClientRect();
+      const l = legend.getBoundingClientRect();
+      if (c.width && l.width && l.left < c.right + 8 && l.bottom > c.top - 8) {
+        legend.style.bottom = `${A.pad.bottom + 16 + c.height + 10}px`;
+      }
     }
   }
 
