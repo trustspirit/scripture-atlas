@@ -10,6 +10,10 @@ import { renderPlayer } from './ui/player.js';
 import { applyLayout, mountResponsive, mapPadding } from './ui/layout.js';
 import { SHEET_LEVELS, getSheet, setSheet, isMobile } from './ui/sheet.js';
 import { el } from './ui/dom.js';
+import { surfacePatch } from './core/surface.js';
+import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
+import { createSchematicView } from './ui/schematic.js';
+import { mountSurface, stateFromHash } from './ui/surface.js';
 
 const ds = await loadAll(async p => {
   const r = await fetch(p);
@@ -22,7 +26,23 @@ console.log(
 );
 
 const index = buildIndex(ds);
-const store = createStore(initialState(ds));
+const sch = (ds.schematics || [])[0] || null;
+// Selection and view change together: a schematic journey/place opens the schematic, a mapped one the map.
+const surfaceCtx = {
+  journeyView: (id) => { const j = index.journeyById.get(id); return j ? (isSchematicJourney(j) ? 'schematic' : 'map') : null; },
+  placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
+};
+const fromHash = stateFromHash(location.hash, index);
+const store = createStore(
+  { ...initialState(ds), ...fromHash, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
+  { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
+);
+{
+  // the hash may name a journey drawn in the other view: let the rules settle it once
+  const s = store.get();
+  const fix = surfacePatch(s, { selectedJourneyId: s.selectedJourneyId, selectedPlaceId: s.selectedPlaceId, surface: s.surface }, s, surfaceCtx);
+  if (fix) store.set(fix);
+}
 const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
 const colorFor = (placeId, state) =>
   colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
@@ -35,7 +55,7 @@ applyLayout(store.get());
 const map = createMap('map');
 
 const { basemap } = renderTopbar($('topbar'), ds, index, store, map);
-renderBrowse($('index'), ds, index, store, { map });
+renderBrowse($('index'), ds, index, store, { map, sch });
 renderRuler($('ruler'), ds, index, store);
 
 // ---------- mobile sheet: grab handle + view switch, then the same panels as desktop ----------
@@ -82,7 +102,7 @@ setSelectedPlace(map, store.get().selectedPlaceId);
 
 // ---------- place drawer ----------
 const drawer = $('drawer');
-const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS];
+const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface'];
 let lastDetail = null;
 function renderDrawer(state) {
   const keys = DETAIL_KEYS.map(k => state[k]);
@@ -90,7 +110,7 @@ function renderDrawer(state) {
   const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
   lastDetail = keys;
   if (state.selectedPlaceId) {
-    renderDetail(drawer, state.selectedPlaceId, ds, index, store);
+    renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch });
     if (placeChanged) {
       const card = drawer.querySelector('.drawer__card');
       if (card) card.scrollTop = 0;
@@ -101,7 +121,26 @@ function renderDrawer(state) {
 store.subscribe(renderDrawer);
 renderDrawer(store.get());
 
-renderPlayer($('player'), ds, index, store, map);
+// ---------- Book of Mormon schematic (SVG, not a map) ----------
+const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store }) : null;
+renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch });
+if (schematicView) {
+  const SCH_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'view', 'collections', 'yearRange', 'query', 'bridge'];
+  let lastSch = null;
+  let pending = 0;
+  // Panels move with the layout attributes first; measure the free area on the next frame.
+  const schedule = () => { if (!pending) pending = requestAnimationFrame(() => { pending = 0; schematicView.render(); }); };
+  store.subscribe((s) => {
+    const keys = SCH_KEYS.map(k => s[k]);
+    if (lastSch && keys.every((v, i) => v === lastSch[i])) return;
+    lastSch = keys;
+    schedule();
+  });
+  new ResizeObserver(schedule).observe($('stage'));
+  new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-sheet', 'data-place', 'data-player', 'data-journey'] });
+  if (document.fonts) document.fonts.ready.then(schedule);
+  mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage') });
+}
 
 // Esc closes the innermost layer: place card, then player, then journey.
 document.addEventListener('keydown', (e) => {

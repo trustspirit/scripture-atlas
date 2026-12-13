@@ -1,12 +1,19 @@
 // Minimal observable store. set() shallow-merges a patch and notifies subscribers.
-export function createStore(initial) {
+// `normalize(next, patch, prev)` may return an extra patch that is merged before anyone is notified
+// (used for rules such as "a schematic journey shows the schematic view").
+export function createStore(initial, { normalize } = {}) {
   let state = { ...initial };
   const subs = new Set();
   return {
     get: () => state,
     set(patch) {
-      state = { ...state, ...patch };
-      for (const fn of [...subs]) fn(state, patch);
+      const prev = state;
+      let next = { ...state, ...patch };
+      let full = patch;
+      const extra = normalize ? normalize(next, patch, prev) : null;
+      if (extra) { next = { ...next, ...extra }; full = { ...patch, ...extra }; }
+      state = next;
+      for (const fn of [...subs]) fn(state, full);
     },
     subscribe(fn) {
       subs.add(fn);
@@ -26,5 +33,8 @@ export function initialState(ds) {
     view: 'journeys', // index panel tab: 'journeys' | 'places'
     player: false, // journey player open (index collapses to a rail, ruler becomes the player)
     satellite: false,
+    surface: 'map', // 'map' | 'schematic' (Book of Mormon text-derived schematic)
+    bridge: null, // journey id while the Lehi sea crossing continues on the schematic
+    playerHold: false, // open the player paused (returning over the bridge)
   };
 }

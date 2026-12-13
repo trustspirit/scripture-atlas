@@ -59,6 +59,18 @@ export function renderTopbar(root, ds, index, store, map) {
   for (const ev of ['click', 'focus', 'pointerenter']) googleBtn.addEventListener(ev, refreshGoogleHref);
   const basemap = el('div', { class: 'basemap', role: 'group', 'aria-label': '지도 종류' }, [terrainBtn, satBtn, googleBtn]);
 
+  // 지도 | 몰몬경 개략도 — always available; the selection rules close what the other view cannot show.
+  const surfBtn = (surface, label, short) => {
+    const b = el('button', { class: 'surface__btn', type: 'button', 'data-surface': surface }, [
+      el('span', { class: 'surface__long', text: label }), el('span', { class: 'surface__short', text: short }),
+    ]);
+    b.addEventListener('click', () => { if (store.get().surface !== surface) store.set({ surface }); });
+    return b;
+  };
+  const mapBtn = surfBtn('map', '지도', '지도');
+  const schBtn = surfBtn('schematic', '몰몬경 개략도', '개략도');
+  const surfaceEl = el('div', { class: 'surface', role: 'group', 'aria-label': '보기 전환' }, [mapBtn, schBtn]);
+
   root.append(
     el('div', { class: 'brand' }, [
       el('h1', { class: 'brand__title', text: '경전 지도' }),
@@ -67,12 +79,15 @@ export function renderTopbar(root, ds, index, store, map) {
     modesEl(ds, index, store, 'modes--top'),
     el('label', { class: 'search' }, [SEARCH_ICON(), search]),
     basemap,
+    surfaceEl,
   );
 
   const render = (s) => {
     terrainBtn.setAttribute('aria-pressed', String(!s.satellite));
     satBtn.setAttribute('aria-pressed', String(s.satellite));
     googleBtn.hidden = !s.satellite;
+    basemap.hidden = s.surface === 'schematic';
+    for (const x of [mapBtn, schBtn]) x.setAttribute('aria-pressed', String(s.surface === x.dataset.surface));
     if (search.value !== s.query) search.value = s.query;
   };
   store.subscribe(render);
