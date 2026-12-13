@@ -1,6 +1,7 @@
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 const HYMN_KINDS = ['written', 'setting'];
 const MODES = ['land', 'sea', 'river'];
+const VIEWS = ['map', 'schematic'];
 
 const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const arr = v => (Array.isArray(v) ? v : []);
@@ -88,6 +89,7 @@ export function validate(ds) {
     checkCollection(j.collection, 'journey', j.id);
     checkYears(errs, `journey ${j.id}`, j.year);
     checkEnum(j.certainty, CERTAINTIES, 'certainty', `journey ${j.id}`);
+    if (j.view !== undefined) checkEnum(j.view, VIEWS, 'view', `journey ${j.id}`);
     if (!Array.isArray(j.stops)) errs.push(`invalid stops in journey ${j.id}`);
     arr(j.stops).forEach((s, i) => {
       if (!isObj(s)) { errs.push(`invalid stop ${i} in journey ${j.id}`); return; }
@@ -97,6 +99,12 @@ export function validate(ds) {
       if (s.via !== undefined && !(Array.isArray(s.via) && s.via.every(isCoord))) errs.push(`invalid via: ${j.id}#${i}`);
       if (s.mode !== undefined && !MODES.includes(s.mode)) errs.push(`invalid mode: ${j.id}#${i}`);
       if (s.legNote !== undefined && typeof s.legNote !== 'string') errs.push(`invalid legNote: ${j.id}#${i}`);
+      // Schematic legs: text-given duration ("8일"), a short verbatim quote and its reference.
+      for (const k of ['duration', 'legQuote', 'legRef']) {
+        if (s[k] !== undefined && !isStr(s[k])) errs.push(`invalid ${k}: ${j.id}#${i}`);
+      }
+      if (s.legDisputed !== undefined && typeof s.legDisputed !== 'boolean') errs.push(`invalid legDisputed: ${j.id}#${i}`);
+      if (s.refs !== undefined && !(Array.isArray(s.refs) && s.refs.every(isStr))) errs.push(`invalid refs: ${j.id}#${i}`);
       if (s.modes !== undefined) {
         // One mode per span: [stop, ...via, next stop], or [stop, ...via] for the last stop's open leg.
         const spans = (Array.isArray(s.via) ? s.via.length : 0) + (i === j.stops.length - 1 ? 0 : 1);

@@ -162,3 +162,20 @@ test('journey stop modes per span', () => {
   assert.deepEqual(validate(ds({ journeys: [j({ legNote: '네압볼리에 상륙 (행 16:11)' })] })), []);
   assert.ok(has(validate(ds({ journeys: [j({ legNote: 3 })] })), 'invalid legNote: j1#0'));
 });
+
+test('journey view and schematic leg fields are checked', () => {
+  const ds = {
+    collections: [{ id: 'bom' }],
+    places: [{ id: 'a', coord: null, certainty: 'unknown', sources: [{}] }],
+    events: [], hymns: [], saints: [],
+    journeys: [{
+      id: 'j', collection: 'bom', year: [-100, -90], certainty: 'unknown', view: 'globe', sources: [{}],
+      stops: [{ placeId: 'a', duration: 8, legQuote: '', legRef: 'x', legDisputed: 'yes', refs: 'x' }, { placeId: 'a' }],
+    }],
+  };
+  const errs = validate(ds);
+  for (const e of ['invalid view: globe in journey j', 'invalid duration: j#0', 'invalid legQuote: j#0', 'invalid legDisputed: j#0', 'invalid refs: j#0']) {
+    assert.ok(errs.includes(e), `missing ${e}: ${JSON.stringify(errs)}`);
+  }
+  assert.ok(!errs.includes('invalid legRef: j#0'));
+});

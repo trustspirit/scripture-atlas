@@ -9,6 +9,8 @@ export const DATA_FILES = {
   journeys: SCRIPTURES.map(c => `data/journeys/${c}.json`),
   hymns: ['data/hymns.json'],
   saints: ['data/saints.json'],
+  // Text-derived schematics for places with no map position (one object per file).
+  schematics: ['data/schematic/bom.json'],
 };
 
 export async function loadAll(fetchJson) {

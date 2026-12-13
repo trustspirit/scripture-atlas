@@ -634,5 +634,321 @@
         "url": "https://beitlehi.org/"
       }
     ]
+  },
+  {
+    "id": "bom-hill-amnihu",
+    "placeId": "hill-amnihu",
+    "collection": "bom",
+    "year": [
+      -87,
+      -87
+    ],
+    "circa": true,
+    "title": "앰나이후 언덕의 싸움",
+    "text": "애믈리싸이인들이 시돈 강 동편 앰나이후 언덕에 올라와 싸우기 시작했고, 앨마가 이끈 니파이인들이 종일 그들을 추격했다.",
+    "refs": [
+      "앨 2:15–19"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-hill-riplah",
+    "placeId": "hill-riplah",
+    "collection": "bom",
+    "year": [
+      -74,
+      -74
+    ],
+    "circa": true,
+    "title": "리플라 언덕의 매복",
+    "text": "모로나이가 군대 일부를 리플라 언덕 동편과 남편에 매복시켰고, 레이맨인들이 언덕을 지나 시돈 강을 건너기 시작하자 리하이의 군대가 뒤에서 에워쌌다.",
+    "refs": [
+      "앨 43:31–35"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/43?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-hill-shim-ammaron",
+    "placeId": "hill-shim",
+    "collection": "bom",
+    "year": [
+      320,
+      320
+    ],
+    "circa": true,
+    "title": "앰마론이 거룩한 기록을 감춤",
+    "text": "앰마론이 성신의 강권하심을 받아 거룩한 기록을 감추고, 어린 몰몬에게 때가 되면 앤툼 땅의 시므 산으로 가라고 일렀다.",
+    "refs": [
+      "4니 1:48",
+      "몰 1:2–3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제4니파이 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-hill-shim-mormon",
+    "placeId": "hill-shim",
+    "collection": "bom",
+    "year": [
+      375,
+      375
+    ],
+    "circa": true,
+    "title": "몰몬이 시므 산에서 기록을 취함",
+    "text": "레이맨인들이 그 땅을 전복하려 하자 몰몬이 시므 산으로 가서 앰마론이 감추어 둔 기록을 모두 취했다.",
+    "refs": [
+      "몰 4:23"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-waters-of-ripliancum",
+    "placeId": "waters-of-ripliancum",
+    "collection": "bom",
+    "year": null,
+    "title": "리플리앤쿰 물가의 싸움",
+    "text": "코리앤투머의 군대와 시즈의 군대가 리플리앤쿰 물가에 장막을 치고 싸웠고, 시즈의 군대가 남쪽으로 도망했다.",
+    "refs": [
+      "이더 15:8–10"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-onidah",
+    "placeId": "onidah",
+    "collection": "bom",
+    "year": [
+      -72,
+      -72
+    ],
+    "circa": true,
+    "title": "레이맨인들이 오나이다로 도망함",
+    "text": "니파이인들을 치러 가라는 왕의 명을 따르지 않으려는 레이맨인들이 무기가 있는 곳인 오나이다로 도망했다.",
+    "refs": [
+      "앨 47:5–6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 47장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/47?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-mount-antipas",
+    "placeId": "mount-antipas",
+    "collection": "bom",
+    "year": [
+      -72,
+      -72
+    ],
+    "circa": true,
+    "title": "앤티파스 산에 모인 레이맨인들",
+    "text": "레이맨인들이 앤티파스 산꼭대기에 모였고, 아맬리카이아는 산 가까운 골짜기에 장막을 친 뒤 밤에 밀사를 보내 산 위의 지도자 리혼타이에게 산기슭으로 내려오기를 거듭 청했다.",
+    "refs": [
+      "앨 47:7–10"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 47장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/47?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-desolation",
+    "placeId": "city-of-desolation",
+    "collection": "bom",
+    "year": [
+      360,
+      362
+    ],
+    "circa": true,
+    "title": "몰몬이 백성을 황무 성에 모음",
+    "text": "몰몬이 남방 땅으로 통하는 협로 가까이에 있는 황무 땅 변경의 성으로 백성을 모아 방비했고, 레이맨인들의 공격을 두 해 동안 막아 냈다.",
+    "refs": [
+      "몰 3:5–8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-valley-of-alma",
+    "placeId": "valley-of-alma",
+    "collection": "bom",
+    "year": [
+      -120,
+      -120
+    ],
+    "circa": true,
+    "title": "앨마의 골짜기에서 드린 감사",
+    "text": "앨마의 백성이 하루를 여행해 한 골짜기에 장막을 치고 그곳을 앨마라 불렀으며, 속박에서 건져 주신 하나님께 감사를 드렸다.",
+    "refs": [
+      "모사 24:20–22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/24?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-angola",
+    "placeId": "city-of-angola",
+    "collection": "bom",
+    "year": [
+      327,
+      327
+    ],
+    "circa": true,
+    "title": "니파이인들이 앤골라 성으로 퇴각함",
+    "text": "레이맨인들의 큰 기세에 니파이인들이 북쪽으로 퇴각하다 앤골라 성의 방비를 강화했으나 그 성에서 쫓겨났다.",
+    "refs": [
+      "몰 2:3–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-joshua",
+    "placeId": "land-of-joshua",
+    "collection": "bom",
+    "year": [
+      327,
+      330
+    ],
+    "circa": true,
+    "title": "여호수아 땅에서 아론의 군대를 물리침",
+    "text": "니파이인들이 바닷가에 가까운 서편 경계의 여호수아 땅에 백성을 모았고, 몰몬이 레이맨인의 왕 아론의 군대를 물리쳤다.",
+    "refs": [
+      "몰 2:6–9"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-jashon",
+    "placeId": "land-of-jashon",
+    "collection": "bom",
+    "year": [
+      345,
+      345
+    ],
+    "circa": true,
+    "title": "몰몬이 예이숀 땅에서 니파이의 판을 취함",
+    "text": "쫓기던 니파이인들이 예이숀 땅에서 후퇴를 멈추었고, 몰몬은 가까운 곳에 감추어진 니파이의 판을 취해 기록을 만들었다.",
+    "refs": [
+      "몰 2:16–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-shem",
+    "placeId": "land-of-shem",
+    "collection": "bom",
+    "year": [
+      345,
+      346
+    ],
+    "circa": true,
+    "title": "셈 성의 방비",
+    "text": "니파이인들이 북방 땅의 셈 땅에 이르러 셈 성의 방비를 강화하고 백성을 모았으며, 몰몬의 군대가 레이맨인들을 물리쳤다.",
+    "refs": [
+      "몰 2:20–25"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-boaz",
+    "placeId": "city-of-boaz",
+    "collection": "bom",
+    "year": [
+      375,
+      375
+    ],
+    "circa": true,
+    "title": "보아스 성의 싸움",
+    "text": "황무 땅에서 패한 니파이인들이 보아스 성으로 도망해 맞섰으나, 레이맨인들이 두 번째로 왔을 때 큰 살육을 당했다.",
+    "refs": [
+      "몰 4:19–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-jordan",
+    "placeId": "city-of-jordan",
+    "collection": "bom",
+    "year": [
+      375,
+      379
+    ],
+    "circa": true,
+    "title": "니파이인들이 요단 성을 지킴",
+    "text": "니파이인들이 요단 성으로 피한 뒤 레이맨인들의 공격을 막아 냈고, 다른 요새들과 함께 한동안 그들을 막았다.",
+    "refs": [
+      "몰 5:3–5"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/5?lang=kor"
+      }
+    ]
   }
 ]

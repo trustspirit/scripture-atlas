@@ -490,5 +490,453 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cumorah-hill?lang=kor"
       }
     ]
+  },
+  {
+    "id": "hill-amnihu",
+    "nameKo": "앰나이후 언덕",
+    "nameEn": "Hill Amnihu",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "시돈 강 동편에 있던 언덕. 애믈리싸이인들과 니파이인들이 이곳에서 싸웠다.",
+    "background": "앨마서는 애믈리싸이인들이 제이라헤믈라 땅 곁으로 흐르는 시돈 강 동편 앰나이후 언덕에 올라와 니파이인들과 싸우기 시작했다고 기록한다(앨 2:15). 대판사 앨마가 군대를 이끌고 올라가 싸웠고, 니파이인들은 그날 종일 애믈리싸이인들을 추격한 뒤 기드온 골짜기에 장막을 쳤다(앨 2:16–20).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "hill-riplah",
+    "nameKo": "리플라 언덕",
+    "nameEn": "Hill Riplah",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "모로나이 대장이 군대 일부를 매복시킨 언덕. 시돈 강 가까이에 있었다.",
+    "background": "앨마서는 모로나이가 군대를 나누어 한 편을 리플라 언덕 동편과 남편에 매복시켰다고 기록한다(앨 43:31). 레이맨인들이 언덕을 지나 골짜기로 들어가 시돈 강을 건너기 시작했을 때, 언덕 남편에 숨어 있던 리하이의 군대가 그들을 뒤에서 에워쌌다(앨 43:34–35).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/43?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모로나이, 대장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-captain?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "hill-shim",
+    "nameKo": "시므 산",
+    "nameEn": "Hill Shim",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앤툼 땅에 있는 산. 앰마론이 거룩한 기록을 이곳에 감추었다.",
+    "background": "제4니파이는 앰마론이 성신의 강권하심을 받아 제320년에 거룩한 기록을 감추었다고 기록한다(4니 1:48). 앰마론은 어린 몰몬에게 스물네 살쯤 되면 앤툼 땅의 시므 산으로 가라고 일렀고(몰 1:3), 몰몬은 뒤에 이 산에서 기록을 모두 취했다(몰 4:23). 이더서에는 오머가 시므 산 곁을 지나 니파이인들이 멸망당한 곳 근처로 갔다는 기록이 있다(이더 9:3).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제4니파이 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "waters-of-ripliancum",
+    "nameKo": "리플리앤쿰 물",
+    "nameEn": "Waters of Ripliancum",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "야렛인 코리앤투머와 시즈의 군대가 싸운 큰 물.",
+    "background": "이더서는 코리앤투머가 리플리앤쿰 물에 이르렀다고 기록하고, 그 이름을 \"크다, 즉 모든 것보다 뛰어나다\"는 뜻으로 해석한다(이더 15:8). 두 군대는 그 물가에 장막을 치고 다음 날 싸웠으며, 시즈의 군대는 남쪽으로 도망했다(이더 15:9–10).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "mount-antipas",
+    "nameKo": "앤티파스 산",
+    "nameEn": "Mount Antipas",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "레이맨인들이 싸울 준비를 하며 모였던 산.",
+    "background": "앨마서는 왕의 명에 복종하지 않으려는 레이맨인들이 앤티파스라 하는 산꼭대기에 모였다고 기록한다(앨 47:7). 아맬리카이아는 군대를 앤티파스 산 가까운 골짜기에 장막 치게 하고, 밤에 밀사를 보내 산 위의 지도자 리혼타이에게 내려오기를 청했다(앨 47:9–12).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 47장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/47?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "onidah",
+    "nameKo": "오나이다",
+    "nameEn": "Onidah",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "레이맨인들이 무기가 있는 곳으로 도망해 모인 곳.",
+    "background": "앨마서는 니파이인들을 치러 가라는 왕의 명을 두려워한 레이맨인들이 오나이다라 하는 곳, 곧 무기가 있는 곳으로 도망했다고 기록한다(앨 47:5). 아맬리카이아는 왕을 지지하는 무리의 지휘권을 얻어 그곳으로 갔다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 47장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/47?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-alma",
+    "nameKo": "앨마의 골짜기",
+    "nameEn": "Valley of Alma",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앨마의 백성이 속박에서 벗어나 하루를 여행한 뒤 장막을 친 골짜기.",
+    "background": "모사이야서는 앨마와 그의 백성이 레이맨인들이 잠든 사이 떠나 온종일 여행한 뒤 한 골짜기에 장막을 치고 그곳을 앨마라 불렀다고 기록한다(모사 24:20). 그들은 그 골짜기에서 하나님께 감사를 드렸고, 다시 광야로 떠나 십이 일 뒤 제이라헤믈라 땅에 이르렀다(모사 24:21–25).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/24?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앨마 일세",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/alma-the-elder?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-desolation",
+    "nameKo": "황무 성",
+    "nameEn": "City of Desolation",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "황무 땅 변경, 남방 땅으로 통하는 협로 가까이에 있던 성.",
+    "background": "몰몬서는 몰몬이 백성을 황무 땅에서 남방 땅으로 통하는 협로 가까이에 있는 변경의 한 성으로 모았다고 기록한다(몰 3:5). 레이맨인들은 제361년과 362년에 이 성을 치러 내려왔으나 물러갔고(몰 3:7–8), 제363년 이후 이 성을 점령했다(몰 4:2).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/4?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "hill-north-of-shilom",
+    "nameKo": "샤일롬 땅 북방의 작은 산",
+    "nameEn": "Hill north of Shilom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "암몬 일행이 사십 일을 방황한 뒤 장막을 친 작은 산.",
+    "background": "모사이야서는 암몬과 열다섯 사람이 사십 일을 방황한 뒤 샤일롬 땅의 북방에 있는 한 작은 산에 이르러 장막을 쳤고, 그곳에서 암몬과 세 사람이 니파이 땅으로 내려갔다고 기록한다(모사 7:4–6). 노아 왕이 샤일롬 땅 북쪽 언덕에 세운 큰 망대(모사 11:13)와 같은 곳인지는 본문에 나오지 않는다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/11?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "lamanite-borders",
+    "nameKo": "레이맨인들의 땅 경계",
+    "nameEn": "Borders of the land of the Lamanites",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "모사이야의 아들들이 선교를 위해 서로 헤어진 곳.",
+    "background": "앨마서는 모사이야의 아들들과 그 일행이 여러 날 광야를 여행한 뒤 레이맨인들의 땅 경계에 도착해, 추수 때에 다시 만나기를 주 안에서 바라며 각기 헤어졌다고 기록한다(앨 17:9–13). 암몬은 이곳에서 이스마엘 땅으로 갔다(앨 17:19).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모사이야의 아들들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mosiah-sons-of?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-angola",
+    "nameKo": "앤골라 성",
+    "nameEn": "City of Angola",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이인들이 북쪽으로 퇴각하며 점령해 방비한 성.",
+    "background": "몰몬서는 제327년 레이맨인들의 큰 기세에 니파이인들이 북쪽 지방을 향해 퇴각하다 앤골라 성에 이르러 성의 방비를 강화했으나, 결국 그 성에서 쫓겨났다고 기록한다(몰 2:3–4). 그 뒤 다윗 땅에서도 쫓겨났다(몰 2:5).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "land-of-joshua",
+    "nameKo": "여호수아 땅",
+    "nameEn": "Land of Joshua",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "바닷가에 가까운 서편 경계에 있던 땅.",
+    "background": "몰몬서는 니파이인들이 앤골라 성과 다윗 땅에서 쫓겨난 뒤 바닷가에 가까운 서편 경계에 있는 여호수아 땅에 이르러 백성을 한 무리로 모았다고 기록한다(몰 2:5–7). 몰몬은 이곳에서 레이맨인의 왕 아론의 군대를 물리쳤다(몰 2:9).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "land-of-jashon",
+    "nameKo": "예이숀 땅",
+    "nameEn": "Land of Jashon",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이인들이 쫓겨 와 후퇴를 멈춘 땅. 앰마론이 기록을 감춘 땅에서 가까웠다.",
+    "background": "몰몬서는 제345년 니파이인들이 레이맨인들 앞에서 도망하여 예이숀 땅에 이르러서야 후퇴를 멈추었다고 기록한다(몰 2:16). 예이숀 성은 앰마론이 기록을 감춘 땅에서 가까웠고, 몰몬은 이때 니파이의 판을 취해 기록을 만들었다(몰 2:17–18).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "land-of-shem",
+    "nameKo": "셈 땅",
+    "nameEn": "Land of Shem",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이인들이 쫓겨 북방 땅에서 이른 땅. 셈 성의 방비를 강화했다.",
+    "background": "몰몬서는 니파이인들이 다시 쫓겨 북방 땅으로 와서 셈이라 하는 땅에 이르렀고, 셈 성의 방비를 강화하고 백성을 모았다고 기록한다(몰 2:20–21). 제346년 레이맨인들이 다시 공격했으나 몰몬의 군대가 그들을 물리쳤다(몰 2:22–25).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-boaz",
+    "nameKo": "보아스 성",
+    "nameEn": "City of Boaz",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "황무 땅 싸움에서 진 니파이인들이 도망해 간 성.",
+    "background": "몰몬서는 레이맨인들이 황무 성을 치러 내려와 니파이인들을 격파하자 니파이인들이 보아스 성으로 도망했고, 그곳에서 담대히 맞섰으나 레이맨인들이 두 번째로 왔을 때 큰 살육을 당했다고 기록한다(몰 4:19–21).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/4?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-jordan",
+    "nameKo": "요단 성",
+    "nameEn": "City of Jordan",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이인들이 피해 들어가 지킨 성.",
+    "background": "몰몬서는 니파이인들이 요단 성으로 피한 뒤 레이맨인들의 공격을 막아 냈고, 니파이인들이 지킨 다른 성읍들과 함께 이 요새들이 레이맨인들을 한동안 막았다고 기록한다(몰 5:3–4).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/5?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
   }
 ]

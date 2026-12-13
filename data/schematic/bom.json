@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "bom",
+    "title": "몰몬경 개략도",
+    "caption": "본문의 방향·거리 묘사를 바탕으로 한 개략도이며, 실제 지형이나 위치를 나타내지 않습니다.",
+    "grid": "0–100, x 서→동, y 북→남 (본문 기준 북)",
+    "regions": [
+      {
+        "id": "north",
+        "nameKo": "북방 땅"
+      },
+      {
+        "id": "bountiful",
+        "nameKo": "풍요 땅"
+      },
+      {
+        "id": "zarahemla",
+        "nameKo": "제이라헤믈라 땅"
+      },
+      {
+        "id": "wilderness",
+        "nameKo": "광야 · 위치 추정"
+      },
+      {
+        "id": "nephi",
+        "nameKo": "니파이 땅"
+      }
+    ],
+    "shapes": {
+      "land": [
+        [45, 31],
+        [36, 30.5],
+        [26, 32.5],
+        [15, 30],
+        [7, 34],
+        [4, 42],
+        [6.5, 50],
+        [3, 58],
+        [5.5, 66],
+        [8, 73],
+        [4.5, 80],
+        [7, 90],
+        [3.5, 100],
+        [10, 108],
+        [90, 108],
+        [95.5, 99],
+        [93, 89],
+        [96.5, 80],
+        [94, 72],
+        [97, 64],
+        [94.5, 55],
+        [97, 46],
+        [93, 38],
+        [86, 32.5],
+        [74, 31.5],
+        [64, 29.5],
+        [55, 31],
+        [54.3, 27.8],
+        [57, 24.5],
+        [66, 24.2],
+        [76, 21.5],
+        [84, 23.5],
+        [88.5, 17],
+        [85.5, 10],
+        [89, 2],
+        [87, -10],
+        [13, -10],
+        [10.5, 0],
+        [14, 8],
+        [11.5, 16],
+        [17, 22],
+        [27, 23.8],
+        [36, 21.8],
+        [43.5, 24.5],
+        [45.7, 27.8]
+      ],
+      "strip": {
+        "top": [
+          [-6, 72.2],
+          [15, 71.4],
+          [35, 72.6],
+          [55, 71.6],
+          [75, 72.5],
+          [106, 71.8]
+        ],
+        "bottom": [
+          [106, 77.8],
+          [80, 77],
+          [60, 78],
+          [40, 77.2],
+          [20, 78.1],
+          [-6, 77.4]
+        ]
+      },
+      "river": {
+        "placeId": "river-sidon",
+        "upper": [
+          [53, 71.5],
+          [50.5, 67.5],
+          [52.3, 63],
+          [50, 58.5],
+          [51.8, 54.5],
+          [49.6, 50],
+          [51, 45.5]
+        ],
+        "lower": [
+          [51, 45.5],
+          [52.6, 41],
+          [50.4, 37],
+          [53.5, 33.5],
+          [55.2, 31.2]
+        ],
+        "label": [52.6, 57],
+        "source": {
+          "x": 53,
+          "y": 71.5,
+          "text": "발원지",
+          "refs": [
+            "앨 22:27",
+            "앨 43:22"
+          ]
+        },
+        "lowerNote": {
+          "x": 49.5,
+          "y": 41,
+          "text": "하류 방향 · 해석에 따라 다름"
+        }
+      },
+      "highlands": [
+        [7, 84, 1],
+        [27, 92, 0.9],
+        [42, 87.5, 0.9],
+        [63, 97, 1],
+        [84, 96, 1.2],
+        [90, 84.5, 1],
+        [94, 79.5, 0.7],
+        [24, 98, 0.8]
+      ],
+      "trees": [
+        [67.5, 91.5],
+        [69.8, 93],
+        [66, 93.8],
+        [76, 38.5],
+        [78.5, 39.8]
+      ]
+    },
+    "labels": [
+      {
+        "kind": "region",
+        "text": "북방 땅",
+        "x": 16,
+        "y": 1.5,
+        "refs": [
+          "앨 22:31"
+        ]
+      },
+      {
+        "kind": "region",
+        "text": "제이라헤믈라 땅",
+        "x": 8,
+        "y": 70.3
+      },
+      {
+        "kind": "region",
+        "text": "니파이 땅",
+        "x": 8,
+        "y": 99.5,
+        "sub": "“올라가는” 땅",
+        "refs": [
+          "옴 1:27",
+          "모사 7:1–4"
+        ],
+        "mx": 62,
+        "my": 99.8
+      },
+      {
+        "kind": "strip",
+        "text": "좁고 긴 광야 지대",
+        "x": 8,
+        "y": 75,
+        "sub": "동편 바다에서 서편 바다까지",
+        "refs": [
+          "앨 22:27"
+        ]
+      },
+      {
+        "kind": "sea",
+        "text": "서편 바다",
+        "x": -2.5,
+        "y": 62,
+        "refs": [
+          "앨 22:27"
+        ]
+      },
+      {
+        "kind": "sea",
+        "text": "동편 바다",
+        "x": 101.5,
+        "y": 62,
+        "refs": [
+          "앨 22:27"
+        ]
+      },
+      {
+        "kind": "neck",
+        "text": "작은 지협",
+        "x": 61,
+        "y": 28,
+        "from": [55.5, 28],
+        "sub": "동에서 서해까지 하루 반",
+        "refs": [
+          "앨 22:32"
+        ]
+      }
+    ],
+    "features": [
+      {
+        "id": "wilderness-strip",
+        "nameKo": "좁고 긴 광야 지대",
+        "x": 5,
+        "y": 74.75,
+        "refs": [
+          "앨 22:27"
+        ]
+      },
+      {
+        "id": "narrow-neck",
+        "nameKo": "작은 지협",
+        "x": 50,
+        "y": 28,
+        "refs": [
+          "앨 22:32"
+        ]
+      },
+      {
+        "id": "sea-east",
+        "nameKo": "동편 바다",
+        "x": 99,
+        "y": 62,
+        "refs": [
+          "앨 22:27"
+        ]
+      },
+      {
+        "id": "sea-west",
+        "nameKo": "서편 바다",
+        "x": 1,
+        "y": 62,
+        "refs": [
+          "앨 22:27"
+        ]
+      }
+    ],
+    "arrival": {
+      "journeyId": "bom-lehi-arabia",
+      "x": 9,
+      "y": 91.5,
+      "from": [-16, 101],
+      "label": "약속의 땅 도착",
+      "note": "위치 미상",
+      "refs": [
+        "니전 18:23"
+      ],
+      "hint": "조상들의 첫 번 기업의 땅은 서편 바닷가로 기록됨 (앨 22:28) · 해석에 따라 다름"
+    },
+    "nodes": [
+      {
+        "placeId": "cumorah-bom",
+        "x": 56,
+        "y": 5,
+        "kind": "hill",
+        "region": "north",
+        "label": "쿠모라 산",
+        "alt": "레이마 산",
+        "disputed": true,
+        "note": "쿠모라 땅의 산 = 레이마 산 · 북방 땅으로 보는 것은 해석",
+        "refs": [
+          "몰 6:2–6",
+          "이더 15:11"
+        ]
+      },
+      {
+        "placeId": "hill-shim",
+        "x": 24,
+        "y": 9.5,
+        "kind": "hill",
+        "region": "north",
+        "disputed": true,
+        "note": "앤툼 땅의 산 · 위치는 해석에 따라 다름",
+        "refs": [
+          "몰 1:3",
+          "이더 9:3"
+        ]
+      },
+      {
+        "placeId": "waters-of-ripliancum",
+        "x": 74,
+        "y": 12.5,
+        "kind": "water",
+        "region": "north",
+        "disputed": true,
+        "note": "“크다, 모든 것보다 뛰어나다” · 위치는 해석에 따라 다름",
+        "refs": [
+          "이더 15:8"
+        ]
+      },
+      {
+        "placeId": "land-of-desolation",
+        "x": 15,
+        "y": 19,
+        "kind": "land",
+        "region": "north",
+        "note": "풍요 땅 북쪽, 경계를 접함",
+        "refs": [
+          "앨 22:30–32"
+        ]
+      },
+      {
+        "placeId": "city-of-desolation",
+        "x": 48,
+        "y": 21.3,
+        "kind": "city",
+        "region": "north",
+        "note": "황무 땅 변경, 남방 땅으로 통하는 협로 가까이",
+        "refs": [
+          "몰 3:5, 7"
+        ]
+      },
+      {
+        "placeId": "land-of-jashon",
+        "x": 33,
+        "y": 14.5,
+        "kind": "land",
+        "region": "north",
+        "disputed": true,
+        "note": "앰마론이 기록을 감춘 땅(시므 산) 가까이 · 위치 추정",
+        "refs": [
+          "몰 2:16–17"
+        ]
+      },
+      {
+        "placeId": "land-of-shem",
+        "x": 38,
+        "y": 4,
+        "kind": "land",
+        "region": "north",
+        "disputed": true,
+        "note": "쫓겨서 북방 땅으로 와서 이른 땅 · 위치 추정",
+        "refs": [
+          "몰 2:20–21"
+        ]
+      },
+      {
+        "placeId": "city-of-boaz",
+        "x": 66,
+        "y": 23,
+        "kind": "city",
+        "region": "north",
+        "disputed": true,
+        "note": "황무 땅 싸움 뒤 도망해 간 성 · 위치 추정",
+        "refs": [
+          "몰 4:19–20"
+        ]
+      },
+      {
+        "placeId": "city-of-jordan",
+        "x": 82,
+        "y": 16,
+        "kind": "city",
+        "region": "north",
+        "disputed": true,
+        "side": "l",
+        "note": "니파이인들이 피해 들어가 지킨 성 · 위치 추정",
+        "refs": [
+          "몰 5:3–4"
+        ]
+      },
+      {
+        "placeId": "land-of-bountiful",
+        "x": 8,
+        "y": 34.5,
+        "kind": "land",
+        "region": "bountiful",
+        "note": "니파이인의 땅 북쪽 끝, 동에서 서해까지",
+        "refs": [
+          "앨 22:29, 33"
+        ]
+      },
+      {
+        "placeId": "temple-bountiful",
+        "x": 60,
+        "y": 35.5,
+        "kind": "temple",
+        "region": "bountiful",
+        "mlabel": "성전",
+        "note": "풍요 땅 안",
+        "refs": [
+          "3니 11:1"
+        ]
+      },
+      {
+        "placeId": "land-of-jershon",
+        "x": 89,
+        "y": 43.5,
+        "kind": "land",
+        "region": "bountiful",
+        "side": "l",
+        "my": 46,
+        "note": "동편 바닷가, 풍요 땅 남쪽",
+        "refs": [
+          "앨 27:22"
+        ]
+      },
+      {
+        "placeId": "city-of-angola",
+        "x": 30,
+        "y": 36.5,
+        "kind": "city",
+        "region": "bountiful",
+        "disputed": true,
+        "note": "북쪽으로 퇴각하다 이른 성 · 위치 추정",
+        "refs": [
+          "몰 2:3–4"
+        ]
+      },
+      {
+        "placeId": "land-of-joshua",
+        "x": 5,
+        "y": 45,
+        "kind": "land",
+        "region": "bountiful",
+        "disputed": true,
+        "note": "바닷가에 가까운 서편 경계",
+        "refs": [
+          "몰 2:6"
+        ]
+      },
+      {
+        "placeId": "zarahemla",
+        "x": 44,
+        "y": 52,
+        "kind": "city",
+        "region": "zarahemla",
+        "side": "l",
+        "note": "제이라헤믈라 성 · 시돈 강 곁 · 니파이 땅보다 낮음",
+        "refs": [
+          "앨 2:15",
+          "앨 6:7",
+          "옴 1:13"
+        ]
+      },
+      {
+        "placeId": "river-sidon",
+        "x": 52.3,
+        "y": 63,
+        "kind": "river",
+        "region": "zarahemla",
+        "note": "발원지는 남쪽 맨타이 근처",
+        "refs": [
+          "앨 22:27",
+          "앨 16:6–7"
+        ]
+      },
+      {
+        "placeId": "hill-amnihu",
+        "x": 55.5,
+        "y": 41,
+        "kind": "hill",
+        "region": "zarahemla",
+        "note": "시돈 강 동편",
+        "refs": [
+          "앨 2:15"
+        ]
+      },
+      {
+        "placeId": "valley-of-gideon",
+        "x": 64,
+        "y": 47.5,
+        "kind": "city",
+        "region": "zarahemla",
+        "label": "기드온 성",
+        "sub": "기드온 골짜기",
+        "side": "b",
+        "note": "기드온 골짜기의 기드온 성 · 시돈 강 동편",
+        "refs": [
+          "앨 6:7"
+        ]
+      },
+      {
+        "placeId": "land-of-melek",
+        "x": 21,
+        "y": 60,
+        "kind": "land",
+        "region": "zarahemla",
+        "note": "시돈 강 서편",
+        "refs": [
+          "앨 8:3"
+        ]
+      },
+      {
+        "placeId": "ammonihah",
+        "x": 21,
+        "y": 48,
+        "kind": "city",
+        "region": "zarahemla",
+        "note": "밀렉 땅 북편으로 사흘 길의 성",
+        "refs": [
+          "앨 8:6"
+        ]
+      },
+      {
+        "placeId": "antionum",
+        "x": 87,
+        "y": 57,
+        "kind": "land",
+        "region": "zarahemla",
+        "side": "l",
+        "note": "제이라헤믈라 동편, 여어숀 남쪽",
+        "refs": [
+          "앨 31:3"
+        ]
+      },
+      {
+        "placeId": "land-of-mulek",
+        "x": 90,
+        "y": 51,
+        "kind": "city",
+        "region": "zarahemla",
+        "label": "뮬레크 성",
+        "side": "l",
+        "note": "뮬레크 성 · 바닷가에 가까운 동쪽 변방",
+        "refs": [
+          "앨 51:26"
+        ]
+      },
+      {
+        "placeId": "city-of-moroni",
+        "x": 90,
+        "y": 65,
+        "kind": "city",
+        "region": "zarahemla",
+        "side": "l",
+        "note": "동해 가까이, 남쪽 경계선 가까이",
+        "refs": [
+          "앨 50:13"
+        ]
+      },
+      {
+        "placeId": "land-of-manti",
+        "x": 40,
+        "y": 66,
+        "kind": "land",
+        "region": "zarahemla",
+        "side": "l",
+        "note": "시돈 강 발원지 가까이",
+        "refs": [
+          "앨 22:27",
+          "앨 43:22"
+        ]
+      },
+      {
+        "placeId": "hill-riplah",
+        "x": 58.5,
+        "y": 61.5,
+        "kind": "hill",
+        "region": "zarahemla",
+        "note": "시돈 강을 건너기 전 지나는 언덕 (맨타이 방면)",
+        "refs": [
+          "앨 43:31, 35"
+        ]
+      },
+      {
+        "placeId": "land-of-helam",
+        "x": 84,
+        "y": 74.75,
+        "kind": "city",
+        "region": "wilderness",
+        "label": "힐램 성",
+        "side": "l",
+        "disputed": true,
+        "note": "힐램 땅·힐램 성 · 몰몬의 물에서 8일 · 방향 미상",
+        "refs": [
+          "모사 23:3, 19–20"
+        ]
+      },
+      {
+        "placeId": "valley-of-alma",
+        "x": 70,
+        "y": 68,
+        "kind": "valley",
+        "region": "wilderness",
+        "side": "l",
+        "disputed": true,
+        "note": "힐램에서 하루, 제이라헤믈라까지 12일 · 방향 미상",
+        "refs": [
+          "모사 24:20, 25"
+        ]
+      },
+      {
+        "placeId": "lamanite-borders",
+        "x": 32,
+        "y": 79.3,
+        "kind": "way",
+        "region": "wilderness",
+        "label": "레이맨인들의 땅 경계",
+        "side": "l",
+        "disputed": true,
+        "note": "모사이야의 아들들이 헤어진 곳 · 위치 추정",
+        "refs": [
+          "앨 17:13"
+        ]
+      },
+      {
+        "placeId": "land-of-nephi",
+        "x": 52,
+        "y": 93,
+        "kind": "city",
+        "region": "nephi",
+        "label": "리하이-니파이 성",
+        "mlabel": "리하이-니파이",
+        "note": "리하이-니파이 성 · 제이라헤믈라에서 올라가는 땅",
+        "refs": [
+          "모사 7:1–4",
+          "모사 9:8"
+        ]
+      },
+      {
+        "placeId": "land-of-shilom",
+        "x": 54,
+        "y": 86,
+        "kind": "city",
+        "region": "nephi",
+        "label": "샤일롬 성",
+        "note": "샤일롬 땅·성 · 리하이-니파이 땅과 함께 주어짐",
+        "refs": [
+          "모사 9:6–8"
+        ]
+      },
+      {
+        "placeId": "hill-north-of-shilom",
+        "x": 48,
+        "y": 80.5,
+        "kind": "hill",
+        "region": "nephi",
+        "label": "샤일롬 북방 작은 산",
+        "mlabel": "작은 산",
+        "note": "샤일롬 땅 북방의 작은 산",
+        "refs": [
+          "모사 7:5"
+        ]
+      },
+      {
+        "placeId": "waters-of-mormon",
+        "x": 72,
+        "y": 88,
+        "kind": "water",
+        "region": "nephi",
+        "note": "맑은 물의 수원과 숲 · 그 땅의 변경",
+        "refs": [
+          "모사 18:4–5, 30–31"
+        ]
+      },
+      {
+        "placeId": "land-of-ishmael",
+        "x": 18,
+        "y": 88,
+        "kind": "land",
+        "region": "nephi",
+        "disputed": true,
+        "note": "레이맨인의 땅 · 방향 미상",
+        "refs": [
+          "앨 17:19"
+        ]
+      },
+      {
+        "placeId": "mount-antipas",
+        "x": 12,
+        "y": 95.5,
+        "kind": "hill",
+        "region": "nephi",
+        "disputed": true,
+        "note": "레이맨인들이 모인 산꼭대기 · 방향 미상",
+        "refs": [
+          "앨 47:7, 10"
+        ]
+      },
+      {
+        "placeId": "onidah",
+        "x": 43,
+        "y": 95.5,
+        "kind": "spot",
+        "region": "nephi",
+        "disputed": true,
+        "mx": 38,
+        "my": 99,
+        "note": "레이맨인들이 도망한 곳 · 방향 미상",
+        "refs": [
+          "앨 47:5"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "from": "zarahemla",
+        "to": "land-of-nephi",
+        "kind": "elevation",
+        "text": "니파이 땅은 제이라헤믈라 땅보다 높은 곳이다. 제이라헤믈라에서 니파이 땅으로는 올라가고, 니파이 땅에서 제이라헤믈라로는 내려온다. 레이맨인들은 니파이인들의 남쪽에 있었다.",
+        "refs": [
+          "옴 1:27–28",
+          "옴 1:13",
+          "모사 7:1–4",
+          "앨 17:8",
+          "앨 22:33"
+        ],
+        "quote": "“니파이 땅으로 돌아가려고 광야로 올라간 몇몇” · “제이라헤믈라 땅이라 하는 땅으로 내려왔느니라”"
+      },
+      {
+        "from": "zarahemla",
+        "to": "wilderness-strip",
+        "kind": "boundary",
+        "text": "제이라헤믈라 땅과 니파이 땅 사이를 좁고 긴 광야 지대가 동편 바다에서 서편 바다까지 가른다.",
+        "refs": [
+          "앨 22:27",
+          "앨 50:11"
+        ]
+      },
+      {
+        "from": "zarahemla",
+        "to": "river-sidon",
+        "kind": "adjacent",
+        "text": "시돈 강이 제이라헤믈라 땅 곁으로 흐른다.",
+        "refs": [
+          "앨 2:15"
+        ]
+      },
+      {
+        "from": "zarahemla",
+        "to": "valley-of-gideon",
+        "kind": "direction",
+        "text": "기드온 골짜기(기드온 성)는 시돈 강 동편이다. 앨마가 제이라헤믈라 성에서 강 동편으로 넘어갔다.",
+        "refs": [
+          "앨 6:7"
+        ]
+      },
+      {
+        "from": "zarahemla",
+        "to": "land-of-melek",
+        "kind": "direction",
+        "text": "밀렉 땅은 시돈 강 서편, 광야의 변경 서편에 있다.",
+        "refs": [
+          "앨 8:3"
+        ]
+      },
+      {
+        "from": "zarahemla",
+        "to": "antionum",
+        "kind": "direction",
+        "text": "앤티오눔은 제이라헤믈라 땅의 동편, 바닷가 가까이에 있다.",
+        "refs": [
+          "앨 31:3"
+        ]
+      },
+      {
+        "from": "zarahemla",
+        "to": "land-of-bountiful",
+        "kind": "direction",
+        "text": "니파이인들은 시돈 강의 발원지에서 북으로 풍요 땅까지 차지했다.",
+        "refs": [
+          "앨 22:29"
+        ]
+      },
+      {
+        "from": "zarahemla",
+        "to": "valley-of-alma",
+        "kind": "distance",
+        "text": "앨마의 골짜기에서 광야로 12일을 가서 제이라헤믈라 땅에 이르렀다. 방향은 본문에 없다.",
+        "refs": [
+          "모사 24:24–25"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "land-of-melek",
+        "to": "ammonihah",
+        "kind": "distance",
+        "text": "앰몬아이하 성은 밀렉 땅 북편으로 사흘 길이다.",
+        "refs": [
+          "앨 8:6"
+        ]
+      },
+      {
+        "from": "land-of-bountiful",
+        "to": "land-of-desolation",
+        "kind": "direction",
+        "text": "풍요 땅 북쪽에 황무 땅이 경계를 접한다. 북방 땅은 황무, 남방 땅은 풍요라 했다.",
+        "refs": [
+          "앨 22:30–31"
+        ]
+      },
+      {
+        "from": "land-of-bountiful",
+        "to": "narrow-neck",
+        "kind": "distance",
+        "text": "풍요와 황무 땅 경계선 위에서 동에서 서해까지는 하루 반 여행할 거리이고, 북방 땅과 남방 땅 사이에는 작은 지협이 있다.",
+        "refs": [
+          "앨 22:32"
+        ]
+      },
+      {
+        "from": "land-of-desolation",
+        "to": "narrow-neck",
+        "kind": "boundary",
+        "text": "북방 땅으로 통하는 좁은 지협이 황무 땅에 인접한 풍요 땅의 변방, 서쪽 바다 가까이에 있다.",
+        "refs": [
+          "앨 63:5"
+        ]
+      },
+      {
+        "from": "land-of-jershon",
+        "to": "land-of-bountiful",
+        "kind": "direction",
+        "text": "여어숀 땅은 동편 바닷가에 있고, 풍요 땅과 접하며 풍요 땅 남쪽이다.",
+        "refs": [
+          "앨 27:22"
+        ]
+      },
+      {
+        "from": "antionum",
+        "to": "land-of-jershon",
+        "kind": "direction",
+        "text": "앤티오눔은 여어숀 땅의 남쪽이며, 남방 광야에 경계가 닿았다.",
+        "refs": [
+          "앨 31:3"
+        ]
+      },
+      {
+        "from": "land-of-manti",
+        "to": "river-sidon",
+        "kind": "adjacent",
+        "text": "맨타이 땅은 시돈 강의 발원지 가까이에 있다. 광야 지대가 맨타이의 경계를 지나 발원지 가까이로 뻗는다.",
+        "refs": [
+          "앨 22:27",
+          "앨 43:22",
+          "앨 16:6–7"
+        ]
+      },
+      {
+        "from": "land-of-manti",
+        "to": "wilderness-strip",
+        "kind": "boundary",
+        "text": "좁고 긴 광야 지대가 맨타이의 경계를 지난다.",
+        "refs": [
+          "앨 22:27"
+        ]
+      },
+      {
+        "from": "hill-amnihu",
+        "to": "river-sidon",
+        "kind": "direction",
+        "text": "앰나이후 언덕은 제이라헤믈라 땅 곁으로 흐르는 시돈 강 동편에 있다.",
+        "refs": [
+          "앨 2:15"
+        ]
+      },
+      {
+        "from": "hill-riplah",
+        "to": "river-sidon",
+        "kind": "adjacent",
+        "text": "레이맨인들이 리플라 언덕을 지나 계곡으로 들어와 시돈 강을 건너기 시작했다.",
+        "refs": [
+          "앨 43:35"
+        ]
+      },
+      {
+        "from": "hill-riplah",
+        "to": "land-of-manti",
+        "kind": "adjacent",
+        "text": "모로나이가 맨타이 땅으로 행군한 뒤 군대 일부를 리플라 언덕 동편과 남편에 매복시켰다. 언덕과 맨타이의 거리는 본문에 없다.",
+        "refs": [
+          "앨 43:25–31"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "city-of-moroni",
+        "to": "sea-east",
+        "kind": "adjacent",
+        "text": "모로나이 성은 동해 가까이에 있고, 남쪽으로 레이맨인의 땅 경계선 가까이에 있다.",
+        "refs": [
+          "앨 50:13"
+        ]
+      },
+      {
+        "from": "land-of-mulek",
+        "to": "sea-east",
+        "kind": "adjacent",
+        "text": "뮬레크 성은 바닷가에 가까운 동쪽 변방에 있다.",
+        "refs": [
+          "앨 51:26"
+        ]
+      },
+      {
+        "from": "land-of-jershon",
+        "to": "sea-east",
+        "kind": "adjacent",
+        "text": "여어숀 땅은 동편 바닷가에 있다.",
+        "refs": [
+          "앨 27:22"
+        ]
+      },
+      {
+        "from": "temple-bountiful",
+        "to": "land-of-bountiful",
+        "kind": "within",
+        "text": "성전은 풍요 땅에 있다.",
+        "refs": [
+          "3니 11:1"
+        ]
+      },
+      {
+        "from": "city-of-desolation",
+        "to": "narrow-neck",
+        "kind": "adjacent",
+        "text": "황무 성은 황무 땅 변경에, 남방 땅으로 통하는 협로 가까이에 있다. 이 협로를 작은 지협과 같은 곳으로 보는 것은 해석이다.",
+        "refs": [
+          "몰 3:5",
+          "몰 3:7"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "cumorah-bom",
+        "to": "waters-of-ripliancum",
+        "kind": "direction",
+        "text": "리플리앤쿰 물가의 싸움 뒤 시즈는 남쪽으로 도망했고, 코리앤투머의 군대는 레이마 산(쿠모라 산) 곁에 장막을 쳤다. 두 곳의 방향은 본문에서 분명하지 않다.",
+        "refs": [
+          "이더 15:8–11"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "hill-shim",
+        "to": "cumorah-bom",
+        "kind": "direction",
+        "text": "오머가 시므 산 곁을 지나 니파이인들이 멸망당한 곳 근처로 왔다. 그 뒤 동쪽으로 바닷가까지 갔다.",
+        "refs": [
+          "이더 9:3"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "land-of-jashon",
+        "to": "hill-shim",
+        "kind": "adjacent",
+        "text": "예이숀 성은 앰마론이 기록을 감춘 땅에서 가까웠다.",
+        "refs": [
+          "몰 2:17",
+          "몰 1:3"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "land-of-shem",
+        "to": "land-of-desolation",
+        "kind": "direction",
+        "text": "니파이인들은 쫓겨서 북방 땅으로 와 셈 땅에 이르렀다. 셈 땅의 정확한 위치는 본문에 없다.",
+        "refs": [
+          "몰 2:20"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "city-of-boaz",
+        "to": "city-of-desolation",
+        "kind": "direction",
+        "text": "황무 땅에서 패한 니파이인들이 보아스 성으로 도망했다. 방향은 본문에 없다.",
+        "refs": [
+          "몰 4:19–20"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "city-of-jordan",
+        "to": "cumorah-bom",
+        "kind": "direction",
+        "text": "니파이인들은 요단 성을 지킨 뒤 쿠모라 땅으로 모였다. 두 곳의 방향은 본문에 없다.",
+        "refs": [
+          "몰 5:3",
+          "몰 6:2–5"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "land-of-joshua",
+        "to": "sea-west",
+        "kind": "adjacent",
+        "text": "여호수아 땅은 바닷가에 가까운 서편 경계에 있다.",
+        "refs": [
+          "몰 2:6"
+        ]
+      },
+      {
+        "from": "city-of-angola",
+        "to": "zarahemla",
+        "kind": "direction",
+        "text": "니파이인들은 제327년 북쪽 지방을 향해 퇴각하다 앤골라 성에 이르렀다. 출발한 곳은 본문에 없다.",
+        "refs": [
+          "몰 2:3–4"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "waters-of-mormon",
+        "to": "land-of-nephi",
+        "kind": "boundary",
+        "text": "몰몬은 그 땅(노아 왕의 땅)의 경계에 있었다.",
+        "refs": [
+          "모사 18:4",
+          "모사 18:31"
+        ]
+      },
+      {
+        "from": "land-of-helam",
+        "to": "waters-of-mormon",
+        "kind": "distance",
+        "text": "몰몬의 물에서 광야로 8일을 도망해 힐램 땅에 이르렀다. 방향은 본문에 없다.",
+        "refs": [
+          "모사 23:3–4"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "valley-of-alma",
+        "to": "land-of-helam",
+        "kind": "distance",
+        "text": "힐램 땅에서 온종일 여행해 앨마의 골짜기에 이르렀다. 방향은 본문에 없다.",
+        "refs": [
+          "모사 24:20"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "land-of-shilom",
+        "to": "land-of-nephi",
+        "kind": "adjacent",
+        "text": "샤일롬 땅은 리하이-니파이 땅과 함께 지니프에게 주어졌다. 림하이의 백성은 니파이 땅을 떠나 광야에서 샤일롬 땅을 돌아갔다.",
+        "refs": [
+          "모사 9:6–8",
+          "모사 22:11"
+        ]
+      },
+      {
+        "from": "hill-north-of-shilom",
+        "to": "land-of-shilom",
+        "kind": "direction",
+        "text": "작은 산은 샤일롬 땅의 북방에 있다. 그곳에서 니파이 땅으로 내려갔다.",
+        "refs": [
+          "모사 7:5–6"
+        ]
+      },
+      {
+        "from": "land-of-ishmael",
+        "to": "land-of-nephi",
+        "kind": "within",
+        "text": "이스마엘 땅은 레이맨인들의 땅이다. 니파이 땅과의 방향은 본문에 없다.",
+        "refs": [
+          "앨 17:19"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "lamanite-borders",
+        "to": "wilderness-strip",
+        "kind": "boundary",
+        "text": "모사이야의 아들들은 여러 날 광야를 여행한 뒤 레이맨인들의 땅 경계에 이르러 헤어졌다. 그 자리는 본문에 없다.",
+        "refs": [
+          "앨 17:9",
+          "앨 17:13"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "onidah",
+        "to": "land-of-nephi",
+        "kind": "within",
+        "text": "아맬리카이아가 니파이 땅의 레이맨인들 가운데로 올라간 뒤, 레이맨인들이 무기가 있는 오나이다로 도망했다. 방향은 본문에 없다.",
+        "refs": [
+          "앨 47:1",
+          "앨 47:5"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "mount-antipas",
+        "to": "onidah",
+        "kind": "adjacent",
+        "text": "레이맨인들이 앤티파스 산꼭대기에 모였다. 오나이다와의 거리는 본문에 없다.",
+        "refs": [
+          "앨 47:5–7"
+        ],
+        "disputed": true
+      },
+      {
+        "from": "river-sidon",
+        "to": "wilderness-strip",
+        "kind": "boundary",
+        "text": "좁고 긴 광야 지대가 시돈 강의 발원지 가까이로 뻗는다.",
+        "refs": [
+          "앨 22:27",
+          "앨 50:11"
+        ]
+      }
+    ],
+    "trails": {
+      "bom-zeniff-return": [
+        [
+          [41, 57],
+          [37.5, 63],
+          [38.5, 70],
+          [41, 76],
+          [44.5, 82],
+          [48, 88.5]
+        ]
+      ],
+      "bom-alma-flight": [
+        [
+          [76.5, 86.5],
+          [80.5, 83.5],
+          [82.5, 79.5]
+        ],
+        [
+          [80.5, 74.2],
+          [77, 72.8],
+          [73, 70.6]
+        ],
+        [
+          [65.5, 65.6],
+          [61, 64.6],
+          [55.4, 61.5],
+          [53.6, 57.5],
+          [51, 54.6],
+          [47.5, 53.4]
+        ]
+      ],
+      "bom-ammon-search": [
+        [
+          [40, 56.5],
+          [43, 61],
+          [39.5, 65.5],
+          [42.5, 70.5],
+          [45.5, 75.5]
+        ],
+        [
+          [47.3, 85],
+          [49.5, 89.5]
+        ]
+      ],
+      "bom-limhi-escape": [
+        [
+          [57.5, 92],
+          [60.5, 88.5],
+          [58.5, 84]
+        ],
+        [
+          [52.5, 81.5],
+          [50, 77],
+          [46, 72.5],
+          [45, 66.5],
+          [41.5, 61],
+          [41.5, 56]
+        ]
+      ],
+      "bom-sons-mission": [
+        [
+          [39, 55.5],
+          [34.5, 61.5],
+          [32.5, 67.5],
+          [30.5, 73.5]
+        ],
+        [
+          [28.5, 81.5],
+          [22.5, 84]
+        ]
+      ],
+      "bom-moroni-campaign": [
+        [
+          [84, 49],
+          [77, 56],
+          [68, 63.5],
+          [58, 68.5],
+          [47, 68.5]
+        ],
+        [
+          [47, 64],
+          [54.5, 61.8]
+        ],
+        [
+          [55.5, 63.4]
+        ]
+      ],
+      "bom-nephite-retreat": [
+        [
+          [18, 39.5],
+          [10, 42]
+        ],
+        [
+          [10, 38],
+          [20, 33],
+          [34, 31],
+          [45, 30],
+          [50, 26.5],
+          [45, 22],
+          [38, 18.5]
+        ],
+        [
+          [35, 10],
+          [36, 6]
+        ],
+        [
+          [42, 10],
+          [46, 16]
+        ],
+        [
+          [57, 23.5]
+        ],
+        [
+          [73, 21],
+          [78, 18.5]
+        ],
+        [
+          [74, 10],
+          [64, 6]
+        ]
+      ]
+    },
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 63장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/63?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      },
+      {
+        "label": "BYU · John E. Clark, \"Revisiting 'A Key for Evaluating Book of Mormon Geographies'\", Mormon Studies Review 23 (2011) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol23/iss1/4"
+      }
+    ]
+  }
+]

@@ -1,0 +1,151 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  parseRef, refUrl, validateSchematic, relationsOf, schematicLegs, isSchematicPlace,
+  planarLength, planarPointAt, planarUpTo, planarFootprints,
+} from '../js/core/schematic.js';
+
+test('parseRef reads Korean Book of Mormon references', () => {
+  assert.deepEqual(parseRef('앨 22:27'), { book: '앨', slug: 'alma', chapter: 22, verse: 27 });
+  assert.deepEqual(parseRef('모사 9:6–8'), { book: '모사', slug: 'mosiah', chapter: 9, verse: 6 });
+  assert.deepEqual(parseRef('3니 11:1'), { book: '3니', slug: '3-ne', chapter: 11, verse: 1 });
+  assert.deepEqual(parseRef('니전 18:23'), { book: '니전', slug: '1-ne', chapter: 18, verse: 23 });
+  assert.equal(parseRef('옴 1:13').slug, 'omni');
+  assert.equal(parseRef('4니 1:48').slug, '4-ne');
+  assert.equal(parseRef('행 17:1'), null);
+  assert.equal(parseRef('앨 22'), null);
+  assert.equal(parseRef(''), null);
+});
+
+test('refUrl links the Korean Gospel Library verse', () => {
+  assert.equal(refUrl('앨 22:27'), 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor&id=p27#p27');
+  assert.equal(refUrl('xx 1:1'), null);
+});
+
+const ds = {
+  places: [
+    { id: 'a', coord: null, certainty: 'unknown' },
+    { id: 'b', coord: null, certainty: 'unknown' },
+    { id: 'c', coord: null, certainty: 'unknown' },
+    { id: 'k', coord: [35, 31], certainty: 'known' },
+  ],
+  journeys: [
+    { id: 'j1', view: 'schematic', stops: [{ placeId: 'a' }, { placeId: 'b' }, { placeId: 'c' }] },
+    { id: 'j2', stops: [{ placeId: 'k' }, { placeId: 'k' }] },
+  ],
+};
+const sch = () => ({
+  id: 'bom',
+  features: [{ id: 'strip', nameKo: '광야 지대', x: 50, y: 75 }],
+  nodes: [
+    { placeId: 'a', x: 10, y: 10, kind: 'city', note: 'n', refs: ['앨 2:15'] },
+    { placeId: 'b', x: 50, y: 50, kind: 'hill', note: 'n', refs: ['앨 2:15'] },
+    { placeId: 'c', x: 90, y: 90, kind: 'water', note: 'n', refs: ['앨 2:15'] },
+  ],
+  relations: [
+    { from: 'a', to: 'b', kind: 'direction', text: 't', refs: ['앨 6:7'] },
+    { from: 'c', to: 'strip', kind: 'boundary', text: 't', refs: ['앨 22:27'], disputed: true },
+  ],
+  trails: { j1: [[[20, 30]], []] },
+});
+
+test('valid schematic has no errors', () => {
+  assert.deepEqual(validateSchematic(sch(), ds), []);
+});
+
+test('validateSchematic reports bad nodes, relations and trails', () => {
+  const s = sch();
+  s.nodes.push({ placeId: 'zz', x: 120, y: 5, kind: 'castle', note: '', refs: [] });
+  s.nodes.push({ placeId: 'a', x: 1, y: 1, kind: 'city', note: 'n', refs: ['앨 1:1'] });
+  s.nodes.push({ placeId: 'k', x: 1, y: 1, kind: 'city', note: 'n', refs: ['앨 1:1'] });
+  s.relations.push({ from: 'a', to: 'nowhere', kind: 'direction', text: 't', refs: ['앨 6:7'] });
+  s.relations.push({ from: 'a', to: 'b', kind: 'vibes', text: '', refs: ['행 1:1'] });
+  s.relations.push({ from: 'a', to: 'b', kind: 'direction', text: 't', refs: [] });
+  s.trails.j1 = [[[20, 30]]];
+  s.trails.j2 = [[]];
+  s.trails.jx = [[]];
+  const errs = validateSchematic(s, ds);
+  for (const e of [
+    'unknown place: zz in schematic node',
+    'invalid position: zz',
+    'invalid kind: castle in schematic node zz',
+    'no refs: schematic node zz',
+    'duplicate schematic node: a',
+    'schematic node on a mapped place: k',
+    'unknown relation end: nowhere',
+    'invalid relation kind: vibes',
+    'invalid ref: 행 1:1',
+    'no text: relation a→b',
+    'no refs: relation a→b',
+    'trail legs != stops - 1: j1',
+    'trail for a map journey: j2',
+    'unknown journey in trails: jx',
+  ]) assert.ok(errs.includes(e), `missing "${e}" in ${JSON.stringify(errs)}`);
+});
+
+test('schematic journey stops must be schematic nodes', () => {
+  const d = { ...ds, journeys: [...ds.journeys, { id: 'j3', view: 'schematic', stops: [{ placeId: 'a' }, { placeId: 'k' }] }] };
+  const s = sch();
+  s.trails.j3 = [[]];
+  assert.ok(validateSchematic(s, d).includes('schematic journey stop not on the schematic: j3#1'));
+  const d2 = { ...ds, journeys: [...ds.journeys, { id: 'j4', view: 'schematic', stops: [{ placeId: 'a' }, { placeId: 'b' }] }] };
+  assert.ok(validateSchematic(sch(), d2).includes('no trail for schematic journey: j4'));
+});
+
+test('relationsOf lists relations at either end with the other end', () => {
+  const r = relationsOf(sch(), 'b');
+  assert.equal(r.length, 1);
+  assert.equal(r[0].other, 'a');
+  assert.equal(relationsOf(sch(), 'c')[0].other, 'strip');
+  assert.deepEqual(relationsOf(sch(), 'zz'), []);
+});
+
+test('isSchematicPlace only for nodes', () => {
+  assert.equal(isSchematicPlace(sch(), 'a'), true);
+  assert.equal(isSchematicPlace(sch(), 'k'), false);
+  assert.equal(isSchematicPlace(null, 'a'), false);
+});
+
+test('schematicLegs smooth each leg through its waypoints and keep the ends', () => {
+  const legs = schematicLegs(ds.journeys[0], sch());
+  assert.equal(legs.length, 2);
+  assert.deepEqual(legs[0].coords[0], [10, 10]);
+  assert.deepEqual(legs[0].coords[legs[0].coords.length - 1], [50, 50]);
+  assert.ok(legs[0].coords.some(p => p[0] === 20 && p[1] === 30), 'waypoint kept');
+  assert.ok(legs[0].coords.length > 3);
+  assert.equal(legs[1].index, 1);
+  assert.equal(legs[1].toIndex, 2);
+  // a two-point leg is a straight, evenly sampled line
+  const mid = legs[1].coords[Math.floor(legs[1].coords.length / 2)];
+  assert.ok(Math.abs(mid[0] - mid[1]) < 1e-9);
+});
+
+test('schematicLegs is empty for a journey without a trail or schematic', () => {
+  assert.deepEqual(schematicLegs(ds.journeys[1], sch()), []);
+  assert.deepEqual(schematicLegs(ds.journeys[0], null), []);
+});
+
+test('planar helpers measure, interpolate and cut', () => {
+  const line = [[0, 0], [3, 4], [3, 10]];
+  assert.equal(planarLength(line), 11);
+  assert.deepEqual(planarPointAt(line, 0), { x: 0, y: 0, angle: Math.atan2(4, 3) * 180 / Math.PI });
+  const p = planarPointAt(line, 8 / 11);
+  assert.ok(Math.abs(p.x - 3) < 1e-9 && Math.abs(p.y - 7) < 1e-9);
+  assert.equal(p.angle, 90);
+  assert.deepEqual(planarPointAt(line, 2).x, 3);
+  const cut = planarUpTo(line, 5 / 11);
+  assert.deepEqual(cut, [[0, 0], [3, 4]]);
+  const cut2 = planarUpTo(line, 8 / 11);
+  assert.equal(cut2.length, 3);
+  assert.ok(Math.abs(cut2[2][1] - 7) < 1e-9);
+  assert.deepEqual(planarUpTo(line, 1), line);
+});
+
+test('planarFootprints alternate sides along the path', () => {
+  const f = planarFootprints([[0, 0], [10, 0]], 2);
+  assert.equal(f.length, 5);
+  assert.deepEqual(f.map(p => p.x), [1, 3, 5, 7, 9]);
+  assert.deepEqual(f.map(p => p.side), ['L', 'R', 'L', 'R', 'L']);
+  assert.equal(f[0].angle, 0);
+  assert.deepEqual(planarFootprints([[0, 0]], 2), []);
+});
