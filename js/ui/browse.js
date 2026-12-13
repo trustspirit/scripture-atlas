@@ -7,14 +7,20 @@ import { el } from './dom.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
+import { isSchematicJourney, nodeOf } from '../core/schematic.js';
+
+const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
 /** "배로·걸어서 · 네압볼리에 상륙 (행 16:11)": how the leg from this stop went, and its note. */
 function legText(stop, isLast) {
   if (isLast && !(stop.via && stop.via.length)) return '';
-  return [legHowKo(stop, { open: isLast }), stop.legNote].filter(Boolean).join(' · ');
+  const quote = stop.legQuote ? `“${stop.legQuote}” ${stop.legRef || ''}`.trim() : '';
+  return [legHowKo(stop, { open: isLast }), stop.duration, quote, stop.legNote].filter(Boolean).join(' · ');
 }
 
-export function renderBrowse(root, ds, index, store, { map }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null }) {
+  const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
+  const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
   const order = ds.collections.map(c => c.id);
 
@@ -70,7 +76,7 @@ export function renderBrowse(root, ds, index, store, { map }) {
       class: 'item', type: 'button', 'data-journey': j.id,
       'aria-current': state.selectedJourneyId === j.id ? 'true' : 'false',
     }, [
-      el('span', { class: 'item__t', text: j.title }),
+      el('span', { class: 'item__t' }, [el('span', { text: j.title }), isSchematicJourney(j) ? schTag() : null]),
       el('span', { class: 'item__m num', text: formatYear(j.year, j.circa) }),
       el('span', { class: 'item__c num', text: `${j.stops.length}곳` }),
     ]);
@@ -79,12 +85,13 @@ export function renderBrowse(root, ds, index, store, { map }) {
   }
 
   function placeItem(p, state) {
-    const meta = p.modern ? `${p.nameEn} · 오늘날 ${p.modern.nameKo}` : p.nameEn;
+    const node = nodeOf(sch, p.id);
+    const meta = node ? `${node.note} · ${node.refs.join('; ')}` : p.modern ? `${p.nameEn} · 오늘날 ${p.modern.nameKo}` : p.nameEn;
     const b = el('button', {
       class: 'item', type: 'button', 'data-place': p.id,
       'aria-current': state.selectedPlaceId === p.id ? 'true' : 'false',
     }, [
-      el('span', { class: 'item__t', text: p.nameKo }),
+      el('span', { class: 'item__t' }, [el('span', { text: p.nameKo }), node && state.surface !== 'schematic' ? schTag() : null]),
       el('span', { class: 'item__m', text: meta }),
     ]);
     b.addEventListener('click', () => {
@@ -112,17 +119,52 @@ export function renderBrowse(root, ds, index, store, { map }) {
       groupHead(g.id, g.id ? colById.get(g.id).nameKo : '기타', g.items.length),
       ...g.items.map(p => placeItem(p, state)),
     ]));
-    if (unmapped.length) {
+    // Book of Mormon New-World places live on the schematic: their own group, first on the schematic.
+    const onSch = unmapped.filter(p => nodeOf(sch, p.id));
+    const rest = unmapped.filter(p => !nodeOf(sch, p.id));
+    if (onSch.length) {
+      const showBtn = state.surface === 'schematic' ? null : el('button', { class: 'grp__link', type: 'button', text: '개략도에서 보기' });
+      if (showBtn) showBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        store.set({ surface: 'schematic' });
+      });
+      const items = [];
+      if (state.surface === 'schematic') {
+        // grouped by region, in the schematic's north→south order
+        const byRegion = (a, b) => regionOrder.indexOf(nodeOf(sch, a.id).region) - regionOrder.indexOf(nodeOf(sch, b.id).region) || byName(a, b);
+        let lastRegion = null;
+        for (const p of onSch.slice().sort(byRegion)) {
+          const r = nodeOf(sch, p.id).region;
+          if (r !== lastRegion) { items.push(el('h3', { class: 'subgrp', text: regionName.get(r) || r })); lastRegion = r; }
+          items.push(placeItem(p, state));
+        }
+      } else items.push(...onSch.slice().sort(byName).map(p => placeItem(p, state)));
+      const box = el('details', { class: 'grp-sec unmapped schematic-grp' }, [
+        el('summary', { class: 'grp grp--toggle' }, [
+          el('span', { class: 'grp__bar', style: `--c:${colById.has('bom') ? colById.get('bom').color : '#111'}`, 'aria-hidden': 'true' }),
+          el('span', { text: '몰몬경 신대륙 (개략도)' }),
+          showBtn,
+          el('span', { class: 'grp__num num', text: String(onSch.length) }),
+        ]),
+        el('p', { class: 'unmapped__note', text: '본문의 방향·거리 묘사로 그린 개략도에 있는 곳입니다. 실제 위치는 알려져 있지 않습니다.' }),
+        ...items,
+      ]);
+      if (state.surface === 'schematic' || onSch.some(p => p.id === state.selectedPlaceId) || lastSchOpen || (state.query || '').trim()) box.open = true;
+      box.addEventListener('toggle', () => { lastSchOpen = box.open; });
+      if (state.surface === 'schematic') out.unshift(box); else out.push(box);
+    }
+    if (rest.length) {
       const box = el('details', { class: 'grp-sec unmapped' }, [
         el('summary', { class: 'grp grp--toggle' }, [
           el('span', { class: 'grp__bar grp__bar--hollow', 'aria-hidden': 'true' }),
           el('span', { text: '위치 미상' }),
-          el('span', { class: 'grp__num num', text: String(unmapped.length) }),
+          el('span', { class: 'grp__num num', text: String(rest.length) }),
         ]),
         el('p', { class: 'unmapped__note', text: '지도에 점을 찍지 않은 곳입니다.' }),
-        ...unmapped.slice().sort(byName).map(p => placeItem(p, state)),
+        ...rest.slice().sort(byName).map(p => placeItem(p, state)),
       ]);
-      if (unmapped.some(p => p.id === state.selectedPlaceId) || lastUnmappedOpen) box.open = true;
+      if (rest.some(p => p.id === state.selectedPlaceId) || lastUnmappedOpen) box.open = true;
       box.addEventListener('toggle', () => { lastUnmappedOpen = box.open; });
       out.push(box);
     }
@@ -130,6 +172,7 @@ export function renderBrowse(root, ds, index, store, { map }) {
     return out;
   }
   let lastUnmappedOpen = false;
+  let lastSchOpen = false;
 
   // ---------- journey detail ----------
   function stopRow(j, i, state, color) {
@@ -148,7 +191,8 @@ export function renderBrowse(root, ds, index, store, { map }) {
         el('span', { class: 'stop__nm' }, [
           el('span', { text: place ? place.nameKo : stop.placeId }),
           tag ? el('small', { class: 'stop__tag', text: tag }) : null,
-          !place || !place.coord ? el('small', { class: 'stop__flag', text: '위치 미상' }) : unsure ? el('small', { class: 'stop__flag', text: '추정' }) : null,
+          isSchematicJourney(j) ? (nodeOf(sch, stop.placeId) && nodeOf(sch, stop.placeId).disputed ? el('small', { class: 'stop__flag', text: '위치 추정' }) : null)
+            : !place || !place.coord ? el('small', { class: 'stop__flag', text: '위치 미상' }) : unsure ? el('small', { class: 'stop__flag', text: '추정' }) : null,
         ]),
         stop.note ? el('span', { class: 'stop__nt', text: stop.note }) : null,
         legText(stop, i === last) ? el('span', { class: 'stop__leg', text: legText(stop, i === last) }) : null,
@@ -172,7 +216,10 @@ export function renderBrowse(root, ds, index, store, { map }) {
     const play = el('button', { class: 'jd__play', type: 'button' }, [icon('play'), el('span', { text: '여정 재생' })]);
     play.addEventListener('click', () => store.set({ player: true }));
     const segs = journeySegments(j, index.placeById);
-    const kinds = [
+    const kinds = isSchematicJourney(j) ? [
+      [true, 'trail', '여정 경로 (개략도)'],
+      [j.stops.some(x => x.legDisputed), 'dashed', '방향은 해석에 따라 다름'],
+    ].filter(k => k[0]) : [
       [segs.some(s => s.mode === 'land' && !s.dashed), 'land', '육로'],
       [segs.some(s => s.mode !== 'land'), 'sea', '뱃길'],
       [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실'],
@@ -185,6 +232,7 @@ export function renderBrowse(root, ds, index, store, { map }) {
           el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
           el('span', { text: col ? col.nameKo : j.collection }),
           el('span', { class: 'kicker__m num', text: formatYear(j.year, j.circa) }),
+          isSchematicJourney(j) ? schTag() : null,
         ]),
         el('h2', { class: 'jd__title', text: j.title }),
         j.summary ? el('p', { class: 'jd__sum', text: j.summary }) : null,
@@ -202,7 +250,7 @@ export function renderBrowse(root, ds, index, store, { map }) {
   }
 
   // ---------- render ----------
-  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'step', 'player'];
+  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player'];
   let last = null;
   function render(state) {
     const keys = KEYS.map(k => state[k]);
@@ -214,7 +262,7 @@ export function renderBrowse(root, ds, index, store, { map }) {
       b.setAttribute('aria-pressed', String(on));
     }
     allBtn.textContent = state.collections.size === order.length ? '전체 해제' : '전체 선택';
-    const listChanged = !prev || [0, 1, 2, 3, 4, 5].some(i => prev[i] !== keys[i]);
+    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6].some(i => prev[i] !== keys[i]);
     if (state.selectedJourneyId) {
       renderJourneyDetail(state);
     } else {

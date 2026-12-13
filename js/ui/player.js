@@ -4,6 +4,7 @@ import {
   setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, setRouteLegend, onJourneyStopClick, fitTo, relativePadding,
 } from '../map/map.js';
 import { createTravel } from './travel.js';
+import { isSchematicJourney } from '../core/schematic.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
 import { photoFigure } from './photo.js';
@@ -27,7 +28,7 @@ const isActivatable = (t) => !!t && (['BUTTON', 'A', 'SUMMARY'].includes(t.tagNa
  * route turns grey and the part reached so far is drawn in colour, the current stop ringed.
  * Driven by store.selectedJourneyId / step / player.
  */
-export function renderPlayer(root, ds, index, store, map) {
+export function renderPlayer(root, ds, index, store, map, { schematic = null, sch = null } = {}) {
   const eventById = new Map(ds.events.map(e => [e.id, e]));
   const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
 
@@ -41,9 +42,12 @@ export function renderPlayer(root, ds, index, store, map) {
   const refsEl = el('div', { class: 'now__refs' });
   const certEl = el('p', { class: 'now__cert' });
   const cardBtn = el('button', { class: 'now__card', type: 'button', text: '장소 카드 보기' });
+  const quoteEl = el('p', { class: 'now__quote' });
+  // Lehi's last stop: the sea crossing continues on the Book of Mormon schematic.
+  const bridgeBtn = el('button', { class: 'now__bridge', type: 'button' }, [el('span', { text: '바다를 건너 약속의 땅으로 — 개략도에서 이어 보기 →' })]);
   const photoSlot = el('div', { class: 'now__photo' });
   const text = el('div', { class: 'now__text' }, [
-    warn, el('h2', { class: 'now__h' }, [count, stopName]), evTitle, noteEl, refsEl, certEl, cardBtn,
+    warn, el('h2', { class: 'now__h' }, [count, stopName]), evTitle, noteEl, quoteEl, refsEl, certEl, bridgeBtn, cardBtn,
   ]);
   const now = el('div', { class: 'now', 'aria-live': 'polite' }, [kicker, el('div', { class: 'now__body' }, [text, photoSlot])]);
 
@@ -71,6 +75,7 @@ export function renderPlayer(root, ds, index, store, map) {
   let appliedStep = -1;
   let appliedPlayer = false;
   let lastTravelMs = 0;
+  let onSchematic = false; // the open journey is drawn on the schematic, not the map
   const travel = createTravel(map, { reducedMotion });
 
   const lastStep = () => (journey ? journey.stops.length - 1 : 0);
@@ -124,6 +129,21 @@ export function renderPlayer(root, ds, index, store, map) {
   nextBtn.addEventListener('click', () => { pause(); goto(store.get().step + 1); });
   playBtn.addEventListener('click', togglePlay);
   closeBtn.addEventListener('click', () => store.set({ player: false }));
+  bridgeBtn.addEventListener('click', () => {
+    if (!journey) return;
+    pause();
+    const last = lastStep();
+    let ms = 0;
+    const openLegs = segs.filter(x => x.open);
+    if (openLegs.length && !reducedMotion()) {
+      // Sail the open sea leg once more (the arriving leg stays drawn), with the camera following.
+      const shown = segs.map(x => (x.toIndex === last && !x.open ? { ...x, toIndex: last - 0.5 } : x));
+      const end = openLegs[openLegs.length - 1].coords.slice(-1)[0];
+      map.easeTo({ center: end, duration: 1200, essential: true });
+      ms = Math.min(1400, travel.animate(shown, last));
+    }
+    setTimeout(() => store.set({ surface: 'schematic', bridge: journey ? journey.id : null, selectedJourneyId: null, player: false, step: 0 }), ms);
+  });
   cardBtn.addEventListener('click', () => {
     const stop = journey && journey.stops[store.get().step];
     if (stop) store.set({ player: false, selectedPlaceId: stop.placeId });
@@ -158,7 +178,9 @@ export function renderPlayer(root, ds, index, store, map) {
         el('span', { class: 'st__nm', text: p ? p.nameKo : s.placeId }),
       ]);
       b.addEventListener('click', () => { pause(); goto(i); });
-      return el('li', { class: `st-li st-li--${i < step ? 'done' : 'todo'}`, style: `--c:${color};--i:${i}` }, [b]);
+      // Schematic journeys: the text-given duration of the leg to the next stop ("8일").
+      const dur = i < last && s.duration ? el('span', { class: `st-dur${i < step ? ' st-dur--done' : ''}`, text: s.duration }) : null;
+      return el('li', { class: `st-li st-li--${i < step ? 'done' : 'todo'}`, style: `--c:${color};--i:${i}` }, [b, dur]);
     }));
     const cur = strip.children[step];
     if (cur) {
@@ -177,9 +199,13 @@ export function renderPlayer(root, ds, index, store, map) {
     const last = lastStep();
     const word = step > 0 ? legHowKo(journey.stops[step - 1]) : '';
     const how = word ? ` ${word}` : '';
-    const legNote = step > 0 ? journey.stops[step - 1].legNote : '';
+    const from = step > 0 ? journey.stops[step - 1] : null;
+    const legNote = from ? [from.duration, from.legNote].filter(Boolean).join(' · ') : '';
     kicker.textContent = step === 0 ? '출발' : `${prev ? prev.nameKo : ''}에서${how} 이동${legNote ? ` · ${legNote}` : ''}${step === last ? ' · 도착' : ''}`;
     warn.textContent = journey.certainty === 'probable' && journey.collection === 'bom' ? PROBABLE_JOURNEY_NOTE : '';
+    quoteEl.replaceChildren(...(from && from.legQuote ? [el('span', { text: `“${from.legQuote}” ` }), el('span', { class: 'pc-ref', text: from.legRef || '' })] : []));
+    quoteEl.hidden = !quoteEl.children.length;
+    bridgeBtn.hidden = !(sch && sch.arrival && sch.arrival.journeyId === journey.id && step === last && store.get().surface === 'map');
     warn.hidden = !warn.textContent;
     count.textContent = `${step + 1}/${journey.stops.length}`;
     stopName.textContent = place ? place.nameKo : stop.placeId;
@@ -187,10 +213,13 @@ export function renderPlayer(root, ds, index, store, map) {
     evTitle.hidden = !ev;
     noteEl.textContent = stop.note || (ev && ev.text) || '';
     noteEl.hidden = !noteEl.textContent;
-    refsEl.replaceChildren(...((ev && ev.refs) || []).map(r => el('span', { class: 'pc-ref', text: r })));
+    refsEl.replaceChildren(...((ev && ev.refs) || stop.refs || []).map(r => el('span', { class: 'pc-ref', text: r })));
     refsEl.hidden = !refsEl.children.length;
     let cert = '';
-    if (place && (place.certainty === 'probable' || place.certainty === 'unknown')) {
+    if (onSchematic) {
+      const node = sch && sch.nodes.find(n => n.placeId === stop.placeId);
+      cert = node && node.disputed ? '위치 추정 — 개략도의 자리는 본문 해석입니다.' : '';
+    } else if (place && (place.certainty === 'probable' || place.certainty === 'unknown')) {
       cert = place.certaintyNote || (place.certainty === 'unknown' ? NO_COORD_NOTE : '');
     } else if (place && !place.coord) {
       cert = NO_COORD_NOTE;
@@ -299,6 +328,11 @@ export function renderPlayer(root, ds, index, store, map) {
     appliedStep = step;
     const { player } = store.get();
     lastTravelMs = 0;
+    if (onSchematic) {
+      if (player) { renderNow(step); renderStrip(step); }
+      lastTravelMs = schematic.setStep(step, { player, animate: animate && step === prev + 1 });
+      return;
+    }
     if (player) {
       renderNow(step);
       renderStrip(step);
@@ -324,9 +358,20 @@ export function renderPlayer(root, ds, index, store, map) {
 
   function open(j) {
     journey = j;
-    segs = journeySegments(j, index.placeById);
+    onSchematic = !!schematic && isSchematicJourney(j);
+    segs = onSchematic ? [] : journeySegments(j, index.placeById);
     const color = colorOf();
     titleEl.textContent = j.title;
+    if (onSchematic) {
+      legend.replaceChildren(el('span', { class: 'dash', style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: '해석에 따라 다름' }));
+      approxEl.textContent = '개략도 · 본문 해석';
+      approxEl.hidden = false;
+      appliedPlayer = !!store.get().player;
+      schematic.showJourney(j);
+      applyStep(Math.min(store.get().step, lastStep()), { fly: false });
+      return;
+    }
+    approxEl.textContent = APPROX_NOTE;
     const dashed = segs.some(s => s.dashed && s.mode === 'land');
     const sea = segs.some(s => s.mode !== 'land');
     const land = segs.some(s => s.mode === 'land' && !s.dashed);
@@ -342,6 +387,13 @@ export function renderPlayer(root, ds, index, store, map) {
 
   function close() {
     pause();
+    if (onSchematic) {
+      onSchematic = false;
+      journey = null;
+      appliedStep = -1;
+      schematic.clearJourney();
+      return;
+    }
     travel.clear();
     journey = null;
     segs = [];
@@ -353,15 +405,18 @@ export function renderPlayer(root, ds, index, store, map) {
     setRouteLegend(map, null);
   }
 
-  // Numbered stop on the map: jump to that step (the next visit after the current one, if repeated).
-  onJourneyStopClick(map, (steps) => {
+  // Numbered stop on the map (or the schematic): jump to that step (the next visit after the
+  // current one, if repeated).
+  const onStop = (steps) => {
     if (!journey) return;
     const cur = store.get().step;
     const step = steps.find(i => i > cur) ?? steps[0];
     pause();
     if (store.get().player) store.set({ step });
     else store.set({ step, selectedPlaceId: journey.stops[step].placeId });
-  });
+  };
+  onJourneyStopClick(map, onStop);
+  if (schematic) schematic.onStopClick(onStop);
 
   let lastId = null;
   function onState(state) {
@@ -370,16 +425,17 @@ export function renderPlayer(root, ds, index, store, map) {
       if (journey) close();
       const j = lastId && index.journeyById.get(lastId);
       if (j) open(j);
-      if (j && state.player) play();
+      if (j && state.player && !state.playerHold) play();
+      if (state.playerHold) store.set({ playerHold: false });
       return;
     }
     if (!journey) return;
     if (!!state.player !== appliedPlayer) {
       appliedPlayer = !!state.player;
-      drawRoute(appliedPlayer);
       appliedStep = -1;
+      if (!onSchematic) drawRoute(appliedPlayer);
       applyStep(Math.min(state.step, lastStep()), { fly: false });
-      fitJourney();
+      if (!onSchematic) fitJourney();
       if (appliedPlayer) play(); else pause();
       return;
     }

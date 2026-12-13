@@ -6,6 +6,42 @@ import { sourceGroupsEl } from './sources.js';
 import { photoFigure } from './photo.js';
 import { icon } from './icons.js';
 import { isMobile } from './sheet.js';
+import { relationsOf, nodeOf, refUrl } from '../core/schematic.js';
+
+const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
+
+/** "개략도에서의 위치 근거": the text relations that place this node on the schematic, numbered as drawn. */
+function schematicSection(sch, place, store) {
+  const node = nodeOf(sch, place.id);
+  if (!node) return null;
+  const rels = relationsOf(sch, place.id);
+  const refLink = (r) => {
+    const url = refUrl(r);
+    return url ? el('a', { class: 'pc-ref pc-ref--link', href: url, target: '_blank', rel: 'noopener', text: r }) : el('span', { class: 'pc-ref', text: r });
+  };
+  const kids = [];
+  if (store.get().surface !== 'schematic') {
+    const btn = el('button', { class: 'pc-schbtn', type: 'button', text: '개략도에서 보기 →' });
+    btn.addEventListener('click', () => store.set({ surface: 'schematic' }));
+    kids.push(btn);
+  }
+  kids.push(el('p', { class: 'pc-schnote' }, [
+    el('span', { text: `개략도 자리: ${node.note} · ` }),
+    ...node.refs.flatMap((r, i) => [i ? el('span', { text: ' ' }) : null, refLink(r)]),
+    node.disputed ? el('span', { class: 'disp', text: '위치 추정' }) : null,
+  ]));
+  if (rels.length) {
+    kids.push(el('ol', { class: 'rels' }, rels.map((r, i) => el('li', { class: 'rel' }, [
+      el('span', { class: `rel__n${r.disputed ? ' rel__n--d' : ''}`, text: String(i + 1), 'aria-hidden': 'true' }),
+      el('div', { class: 'rel__b' }, [
+        el('p', { class: 'rel__t' }, [el('span', { class: 'rel__k', text: RELATION_KIND_KO[r.kind] || '' }), el('span', { text: r.text })]),
+        r.quote ? el('p', { class: 'rel__q', text: r.quote }) : null,
+        el('div', { class: 'rel__r' }, [...r.refs.map(refLink), r.disputed ? el('span', { class: 'disp', text: '해석에 따라 다름' }) : null]),
+      ]),
+    ]))));
+  }
+  return section('개략도에서의 위치 근거', kids, rels.length);
+}
 
 const CERTAINTY_BADGE = { probable: '추정 위치', unknown: '위치 미상' };
 
@@ -23,7 +59,7 @@ function section(title, children, count) {
  * Renders the place drawer for `placeId` into `root` (a bar with the close button + a scrolling card).
  * Event/journey/hymn/saints lists respect the active filters in `store`.
  */
-export function renderDetail(root, placeId, ds, index, store) {
+export function renderDetail(root, placeId, ds, index, store, { sch = null } = {}) {
   const place = index.placeById.get(placeId);
   root.textContent = '';
   if (!place) return;
@@ -69,6 +105,7 @@ export function renderDetail(root, placeId, ds, index, store) {
 
   if (place.summary) parts.push(el('p', { class: 'pc-summary', text: place.summary }));
   if (place.background) parts.push(section('역사적 배경', el('p', { class: 'pc-text', text: place.background })));
+  parts.push(schematicSection(sch, place, store));
 
   if (items.events.length) {
     parts.push(section('경전 사건', items.events.map(e => {
