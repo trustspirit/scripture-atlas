@@ -11,28 +11,35 @@ const LOCAL_FONT = "'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-seri
 const INK = '#111111';
 const TODO_GREY = '#6E6E6E';
 
+// Esri credit lines, shortened from each MapServer's "Copyright Text" (World_Hillshade: "Sources: Esri, Vantor,
+// Airbus DS, USGS, NGA, NASA, CGIAR, ..."; World_Imagery: the string below, verbatim). Checked 2026-12.
+const ESRI_HILLSHADE = 'Esri, USGS';
+const ESRI_IMAGERY = 'Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community';
+const MOBILE_MQ = '(max-width: 899px)'; // same breakpoint as ui/sheet.js
+
 const CREDITS = [
   ['© OpenFreeMap', 'https://openfreemap.org'],
   ['© OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'],
-  ['Relief & imagery © Esri', 'https://www.esri.com'],
   ['Coordinates: OpenBible.info (CC BY 4.0)', 'https://www.openbible.info/geo/'],
 ];
 
-/** Collapsed credits: an "i" button that expands to the full attribution on click. */
+const attribs = new WeakMap();
+
+/** Credits start open (the licences require them to be visible). On narrow screens they fold away once the
+ *  user first moves the map; the "i" button re-opens them. */
 class AttributionToggle {
-  onAdd() {
+  onAdd(map) {
     const box = document.createElement('div');
-    box.className = 'maplibregl-ctrl atl-attrib';
+    box.className = 'maplibregl-ctrl atl-attrib is-open';
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'atl-attrib__btn';
-    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-expanded', 'true');
     btn.setAttribute('aria-label', '지도 출처 보기');
     btn.textContent = 'i';
     const panel = document.createElement('p');
     panel.className = 'atl-attrib__text';
     panel.id = 'map-credits';
-    panel.hidden = true;
     btn.setAttribute('aria-controls', panel.id);
     CREDITS.forEach(([label, url], i) => {
       if (i) panel.append(' · ');
@@ -40,11 +47,25 @@ class AttributionToggle {
       a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = label;
       panel.append(a);
     });
-    btn.addEventListener('click', () => {
-      panel.hidden = !panel.hidden;
-      btn.setAttribute('aria-expanded', String(!panel.hidden));
-      box.classList.toggle('is-open', !panel.hidden);
-    });
+    const esri = document.createElement('a');
+    esri.href = 'https://www.esri.com'; esri.target = '_blank'; esri.rel = 'noopener';
+    esri.textContent = ESRI_HILLSHADE;
+    panel.append(' · ', esri);
+    const show = (open) => {
+      panel.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      box.classList.toggle('is-open', open);
+    };
+    btn.addEventListener('click', () => show(panel.hidden));
+    let folded = false;
+    const fold = () => {
+      if (folded) return;
+      folded = true;
+      if (window.matchMedia(MOBILE_MQ).matches) show(false);
+    };
+    map.on('movestart', (e) => { if (e.originalEvent) fold(); });
+    map.on('click', fold);
+    attribs.set(map, { setSatellite: (on) => { esri.textContent = on ? ESRI_IMAGERY : ESRI_HILLSHADE; } });
     box.append(panel, btn);
     this.box = box;
     return box;
@@ -770,6 +791,8 @@ export function fitTo(map, coords, options = {}) {
 }
 
 export function setSatellite(map, on) {
+  const at = attribs.get(map);
+  if (at) at.setSatellite(on);
   whenReady(map, () => {
     const set = (id, show) => { if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', show ? 'visible' : 'none'); };
     set('imagery', on);

@@ -472,7 +472,8 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   #map .maplibregl-ctrl-top-right { top: 120px; right: 10px; }
   #map .maplibregl-ctrl-top-right .maplibregl-ctrl-group { display: none; }
   #map .maplibregl-ctrl-bottom-right { top: 66px; bottom: auto !important; right: 0 !important; }
-  #map .maplibregl-ctrl-bottom-right .atl-attrib { margin: 0 10px 0 0 !important; flex-direction: row-reverse; align-items: flex-start; }
+  #map .maplibregl-ctrl-bottom-right .atl-attrib { margin: 0 10px 0 0 !important; align-items: flex-start; max-width: calc(100vw - 170px); }
+  .atl-attrib__text { font-size: 11px; line-height: 1.45; }
   .atl-attrib__btn { width: 44px; height: 44px; font-size: 17px; }
   /* one compact line: samples, then the note */
   #map .atl-legend { margin: 0 !important; padding: 3px 7px; font-size: 11.5px; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
@@ -571,3 +572,10 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .pl-info { display: none; }
   .pl-close .ic { display: block; }
 }
+/* ================= boot failure ================= */
+.boot-fail { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 14px;
+  max-width: 520px; margin: 0 auto; padding: 24px; }
+.boot-fail__title { margin: 0; font-size: 13px; font-weight: 800; letter-spacing: .04em; border-bottom: 3px solid var(--ink); padding-bottom: 4px; }
+.boot-fail__msg { margin: 0; font-size: 20px; line-height: 1.5; font-weight: 700; word-break: keep-all; }
+.boot-fail__retry { min-height: 44px; padding: 0 20px; border: 1px solid var(--rule); background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 700; cursor: pointer; }
+.boot-fail__retry:hover { background: var(--paper); color: var(--ink); }
