@@ -61,7 +61,6 @@ export function renderRuler(root, ds, index, store) {
       'aria-label': `${j.title} ${formatYear(j.year, j.circa)}`, 'data-id': j.id, 'data-col': j.collection,
       style: `left:${pct(a)};width:${pct(b - a)};top:${lane * LANE_H}px;--c:${col ? col.color : '#111'}`,
     });
-    bar.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false, view: 'journeys' }));
     return bar;
   });
   const laneCount = lanes.reduce((m, l) => Math.max(m, l.lane + 1), 0);
@@ -75,6 +74,28 @@ export function renderRuler(root, ds, index, store) {
     });
   });
   bars.append(...covEls, ...barEls);
+
+  // Bars are drawn 7–9px tall; a tap near one picks the bar nearest to the pointer (within a
+  // 44px-tall reach), so a tap on a bar's own centre always selects that bar, never a neighbour.
+  const REACH_X = 8;
+  const REACH_Y = 19;
+  const selectBar = (bar) => store.set({ selectedJourneyId: bar.dataset.id, step: 0, player: false, view: 'journeys' });
+  track.addEventListener('click', (e) => {
+    if (e.target.closest('.r-handle')) return;
+    const direct = e.target.closest('.r-bar');
+    if (direct) { selectBar(direct); return; }
+    let best = null;
+    let bestD = Infinity;
+    for (const bar of barEls) {
+      const r = bar.getBoundingClientRect();
+      const dx = Math.max(r.left - e.clientX, 0, e.clientX - r.right);
+      const dy = Math.max(r.top - e.clientY, 0, e.clientY - r.bottom);
+      if (dx > REACH_X || dy > REACH_Y) continue;
+      const d = Math.hypot(dx, dy);
+      if (d < bestD) { best = bar; bestD = d; }
+    }
+    if (best) selectBar(best);
+  });
 
   function layoutEras() {
     const w = track.clientWidth || 1000;
