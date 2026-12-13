@@ -1,24 +1,9 @@
 import { visiblePlaces } from '../core/query.js';
 import { setSatellite } from '../map/map.js';
+import { formatSingleYear } from '../core/commons.js';
+import { el } from './dom.js';
 
 const SHEET_LEVELS = ['peek', 'half', 'full'];
-
-function el(tag, attrs = {}, children = []) {
-  const node = document.createElement(tag);
-  for (const [k, v] of Object.entries(attrs)) {
-    if (k === 'class') node.className = v;
-    else if (k === 'text') node.textContent = v;
-    else if (k.startsWith('on')) node.addEventListener(k.slice(2), v);
-    else node.setAttribute(k, v);
-  }
-  for (const c of [].concat(children)) if (c) node.append(c);
-  return node;
-}
-
-export function formatYear(y) {
-  if (y == null || !Number.isFinite(y)) return '';
-  return y < 0 ? `BC ${-y}` : `AD ${y}`;
-}
 
 function parseYear(text) {
   const t = text.trim();
@@ -33,7 +18,7 @@ function journeyVisible(j, state) {
   return !r || (j.year[0] <= r[1] && j.year[1] >= r[0]);
 }
 
-const yearSpan = (j) => `${formatYear(j.year[0])} – ${formatYear(j.year[1])}`;
+const yearSpan = (j) => `${formatSingleYear(j.year[0])} – ${formatSingleYear(j.year[1])}`;
 
 /**
  * Renders filters and lists into `root`. `colorFor(placeId, state)` gives a place's chip color;
@@ -88,8 +73,8 @@ export function renderSidebar(root, ds, index, store, { map, colorFor }) {
     const b = parseYear(to.value);
     const lo = Number.isNaN(a) ? null : a;
     const hi = Number.isNaN(b) ? null : b;
-    fromLabel.textContent = formatYear(lo);
-    toLabel.textContent = formatYear(hi);
+    fromLabel.textContent = formatSingleYear(lo);
+    toLabel.textContent = formatSingleYear(hi);
     const yearRange = lo == null && hi == null ? null : [lo ?? -Infinity, hi ?? Infinity];
     store.set({ yearRange });
   };
@@ -178,7 +163,10 @@ export function renderSidebar(root, ds, index, store, { map, colorFor }) {
       return listItem({
         id: p.id, title: p.nameKo, meta: p.nameEn, color: colorFor(p.id, state),
         selected: state.selectedPlaceId === p.id,
-        onClick: () => store.set({ selectedPlaceId: p.id }),
+        onClick: () => {
+          store.set({ selectedPlaceId: p.id });
+          if (p.coord) map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600 });
+        },
       });
     };
     placeCount.textContent = mapped.length;

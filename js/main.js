@@ -3,6 +3,7 @@ import { buildIndex, placeCollection, visiblePlaces } from './core/query.js';
 import { createMap, setPlaces } from './map/map.js';
 import { createStore, initialState } from './ui/state.js';
 import { renderSidebar } from './ui/sidebar.js';
+import { renderDetail, renderDetailEmpty } from './ui/detail.js';
 
 const ds = await loadAll(async p => {
   const r = await fetch(p);
@@ -36,3 +37,20 @@ function renderMap(state) {
 }
 store.subscribe(renderMap);
 renderMap(store.get());
+
+// Detail panel: re-render when the selection or any filter that affects its lists changes.
+const detailRoot = document.getElementById('detail');
+const DETAIL_KEYS = ['selectedPlaceId', ...FILTER_KEYS];
+let lastDetail = null;
+function renderDetailPanel(state) {
+  const keys = DETAIL_KEYS.map(k => state[k]);
+  if (lastDetail && keys.every((v, i) => v === lastDetail[i])) return;
+  const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
+  lastDetail = keys;
+  detailRoot.dataset.open = String(!!state.selectedPlaceId);
+  if (state.selectedPlaceId) renderDetail(detailRoot, state.selectedPlaceId, ds, index, store);
+  else renderDetailEmpty(detailRoot);
+  if (placeChanged) detailRoot.scrollTop = 0;
+}
+store.subscribe(renderDetailPanel);
+renderDetailPanel(store.get());
