@@ -8,7 +8,7 @@
       1817
     ],
     "circa": true,
-    "summary": "흉작을 겪은 스미스 가족이 더 좋은 땅을 찾아 버몬트를 떠나 뉴욕주 팔마이라로 간 길. 이주 사실은 기록에 근거하나 선은 대략적인 도식이며 기록된 경로가 아니다.",
+    "summary": "흉작을 겪은 스미스 가족이 더 좋은 땅을 찾아 버몬트를 떠나 뉴욕주 팔마이라로 간 길. BYU의 Holzapfel은 부친이 1816년 여름에 먼저 떠나고 가족이 같은 해 뒤따랐다고 정리한다. 이주 사실은 기록에 근거하나 선은 대략적인 도식이며 기록된 경로가 아니다.",
     "certainty": "probable",
     "stops": [
       {
@@ -69,6 +69,10 @@
       {
         "label": "교회 · 교회 장소 안내: 조셉 스미스 생가",
         "url": "https://www.churchofjesuschrist.org/learn/locations/joseph-smith-birthplace?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
       }
     ]
   }

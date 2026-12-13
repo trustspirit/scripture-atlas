@@ -111,7 +111,7 @@
       1805
     ],
     "title": "조셉 스미스의 출생",
-    "text": "조셉 스미스가 1805년 12월 23일 버몬트주 샤론에서 태어났다.",
+    "text": "조셉 스미스가 1805년 12월 23일 버몬트주 샤론에서 태어났다. BYU의 Holzapfel은 생가가 로열턴과 샤론의 경계에 걸쳐 있었다고 설명한다.",
     "refs": [
       "조역 1:3"
     ],
@@ -119,6 +119,10 @@
       {
         "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
       }
     ]
   },
@@ -132,7 +136,7 @@
     ],
     "circa": true,
     "title": "팔마이라로 이주",
-    "text": "조셉이 아홉 살 무렵 그의 부친이 가족과 함께 버몬트를 떠나 뉴욕주 팔마이라로 이사했다. 약 사 년 뒤 가족은 팔마이라 남쪽 맨체스터로 옮겼다.",
+    "text": "조셉이 아홉 살 무렵 그의 부친이 가족과 함께 버몬트를 떠나 뉴욕주 팔마이라로 이사했다. 약 사 년 뒤 가족은 팔마이라 남쪽 맨체스터로 옮겼다. BYU의 Holzapfel은 부친이 1816년 여름에 먼저 떠나고 가족이 같은 해 뒤따랐다고 정리한다.",
     "refs": [
       "조역 1:3"
     ],
@@ -144,6 +148,10 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 1권 1장 “믿음으로 구하고”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
       }
     ]
   },
@@ -180,7 +188,7 @@
       1827
     ],
     "title": "쿠모라 산의 금판",
-    "text": "모로나이는 맨체스터 인근의 산에 판이 있다고 알렸고, 조셉은 해마다 그곳에서 모로나이를 만났다. 1827년 9월 22일 조셉이 판을 받았다.",
+    "text": "모로나이는 맨체스터 인근의 산에 판이 있다고 알렸고, 조셉은 해마다 그곳에서 모로나이를 만났다. 1827년 9월 22일 조셉이 판을 받았다. 경전 안내서는 이 산을 뉴욕 주 서부의 낮은 산으로 설명한다.",
     "refs": [
       "조역 1:51–54",
       "조역 1:59"
@@ -197,6 +205,10 @@
       {
         "label": "교회 · 교회 장소 안내: 쿠모라 산",
         "url": "https://www.churchofjesuschrist.org/learn/locations/hill-cumorah?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 쿠모라 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cumorah-hill?lang=kor"
       }
     ]
   },
@@ -230,7 +242,7 @@
       1829
     ],
     "title": "아론 신권의 회복",
-    "text": "1829년 5월 15일 조셉과 올리버 카우드리가 침례에 관해 기도할 때 침례 요한이 와서 두 사람에게 아론 신권을 부여했다. 두 사람은 서로에게 침례를 주었다.",
+    "text": "1829년 5월 15일 조셉과 올리버 카우드리가 침례에 관해 기도할 때 침례 요한이 와서 두 사람에게 아론 신권을 부여했다. 두 사람은 서로에게 침례를 주었다. BYU의 Barney는 이 일이 하모니에서 있었고 조셉이 천사를 침례 요한으로 밝혔다고 정리한다.",
     "refs": [
       "조역 1:68–72"
     ],
@@ -250,6 +262,10 @@
       {
         "label": "교회 · 교회 장소 안내: 신권 회복 유적지",
         "url": "https://www.churchofjesuschrist.org/learn/locations/priesthood-restoration-site?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Barney, \"The Restoration of the Priesthoods\" (영문)",
+        "url": "https://rsc.byu.edu/raising-standard-truth/restoration-priesthoods"
       }
     ]
   }
