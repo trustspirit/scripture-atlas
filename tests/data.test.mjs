@@ -28,3 +28,10 @@ test('every Book of Mormon place without coordinates is on the schematic or list
   const missing = bomUnknown.filter(p => !nodes.has(p.id)).map(p => p.id);
   assert.deepEqual(missing, []);
 });
+
+test('related links never repeat a source of the same entry', () => {
+  const ds = loadAllFromDisk('.');
+  const dup = [...ds.places, ...ds.journeys].flatMap(x => (x.links || [])
+    .filter(l => (x.sources || []).some(s => s.url === l.url)).map(l => `${x.id}: ${l.url}`));
+  assert.deepEqual(dup, []);
+});

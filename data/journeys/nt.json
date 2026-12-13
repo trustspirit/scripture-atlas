@@ -1,6 +1,9 @@
 [
   {
     "id": "jesus-childhood",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 2장; 누가복음 2장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/02?lang=kor"}
+    ],
     "collection": "nt",
     "title": "예수님의 탄생과 애굽 피신",
     "year": [
@@ -98,6 +101,11 @@
   },
   {
     "id": "jesus-galilee-ministry",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 4장; 누가복음 4~5장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/05?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 8장; 마가복음 2~4장; 누가복음 7장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/09?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 14장; 마가복음 6장; 요한복음 5~6장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/13?lang=kor"}
+    ],
     "collection": "nt",
     "title": "예수님의 갈릴리 사역",
     "year": [
@@ -322,6 +330,12 @@
   },
   {
     "id": "jesus-last-week",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 21~23장; 마가복음 11장; 누가복음 19~20장; 요한복음 12장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/20?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 26장; 마가복음 14장; 요한복음 13장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/22?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 누가복음 22장; 요한복음 18장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/24?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 27장; 마가복음 15장; 누가복음 23장; 요한복음 19장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/25?lang=kor"}
+    ],
     "collection": "nt",
     "title": "예루살렘으로의 마지막 여정과 마지막 주",
     "year": [
@@ -480,6 +494,9 @@
   },
   {
     "id": "philip-samaria-gaza",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=kor"}
+    ],
     "collection": "nt",
     "title": "빌립의 전도: 사마리아에서 가이사랴까지",
     "year": [
@@ -558,6 +575,10 @@
   },
   {
     "id": "peter-lydda-joppa-caesarea",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 10~15장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/29?lang=kor"}
+    ],
     "collection": "nt",
     "title": "베드로: 룻다, 욥바, 가이사랴",
     "year": [
@@ -621,6 +642,12 @@
   },
   {
     "id": "paul-conversion-journey",
+    "videos": [
+      {"youtubeId": "HbUpdWeUIEI", "title": "[성경 이야기 비디오] 다메섹으로 가는 길 | 신약전서", "channel": "예수 그리스도 교회"}
+    ],
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=kor"}
+    ],
     "collection": "nt",
     "title": "사울의 회심",
     "year": [
@@ -763,6 +790,9 @@
   },
   {
     "id": "paul-journey-1",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 10~15장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/29?lang=kor"}
+    ],
     "collection": "nt",
     "title": "바울의 1차 선교 여행",
     "year": [
@@ -1005,6 +1035,9 @@
   },
   {
     "id": "paul-journey-2",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 16~21장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/30?lang=kor"}
+    ],
     "collection": "nt",
     "title": "바울의 2차 선교 여행",
     "year": [
@@ -1352,6 +1385,9 @@
   },
   {
     "id": "paul-journey-3",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 16~21장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/30?lang=kor"}
+    ],
     "collection": "nt",
     "title": "바울의 3차 선교 여행",
     "year": [
@@ -1677,6 +1713,9 @@
   },
   {
     "id": "paul-to-rome",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 22~28장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/31?lang=kor"}
+    ],
     "collection": "nt",
     "title": "바울의 로마 압송",
     "year": [

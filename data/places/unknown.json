@@ -31,7 +31,12 @@
     "summary": "니파이를 따르는 사람들이 레이맨과 레뮤엘에게서 떨어져 나와 터를 잡은 곳.",
     "background": "경전 안내서는 니파이를 리하이와 새라이아의 의로운 아들로 설명한다. 니파이후서는 니파이의 백성이 형들에게서 떨어져 나와 새 땅에 정착하고 그곳을 니파이라 불렀다고 기록한다. 이곳에 성전이 지어졌다. 후대의 모사이야서에도 같은 이름의 땅이 나온다.",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이후서 3~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/07?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 니파이후서 5장",
@@ -61,7 +66,16 @@
     "summary": "모사이야가 이끈 사람들이 제이라헤믈라 백성을 만난 땅이자 성.",
     "background": "경전 안내서는 제이라헤믈라가 뮬레크의 이주단을 인도한 사람이자 그의 이름을 딴 도시, 땅, 백성을 가리킨다고 설명한다. 옴나이서는 모사이야와 그를 따르는 사람들이 광야를 지나 제이라헤믈라 땅으로 내려와 제이라헤믈라 백성을 발견했다고 기록한다. 이 백성은 시드기야 때 예루살렘에서 나온 사람들이었다. 이후 제이라헤믈라는 니파이인의 중심 성이 되었다. 경전 안내서는 이곳에 교회가 세워졌고(앨 5:2) 그리스도의 죽음 때 성이 불에 탔다고 한다(3니 8:8, 24).",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 1~3장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/17?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/24?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 옴나이서 1장",
@@ -79,6 +93,18 @@
         "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
         "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
       }
+    ],
+    "videos": [
+      {
+        "youtubeId": "jZ-12D0txzY",
+        "title": "[시즌3, 1편] 베냐민 왕이 백성들에게 말하다 | 모사이야서 1~5장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "pezQ82XAzko",
+        "title": "앨마가 제이라헤믈라의 교회에 질서를 세우다 | 앨마서 5장",
+        "channel": "예수 그리스도 교회"
+      }
     ]
   },
   {
@@ -91,7 +117,12 @@
     "summary": "앨마가 노아 왕을 피해 가르침을 베풀고 침례를 준 맑은 물가의 숲.",
     "background": "모사이야서는 앨마가 왕의 수색을 피해 몰몬이라 하는 곳의 맑은 물 가까운 숲에 숨어 가르쳤고, 믿는 사람들이 그곳에서 침례를 받고 교회가 조직되었다고 기록한다.",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 18~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/21?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 모사이야서 18장",
@@ -113,7 +144,12 @@
     "summary": "앨마와 그의 백성이 정착해 힐램 성을 세운 땅.",
     "background": "모사이야서는 앨마의 백성이 노아 왕에게서 도망해 번영하기 시작한 땅을 힐램이라 불렀고, 성을 세워 힐램 성이라 했다고 기록한다. 이후 레이맨인들이 이 땅을 정복했다.",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 18~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/21?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 모사이야서 23장",
@@ -223,7 +259,12 @@
     "summary": "앨마와 앰율레크가 회개를 외친 성.",
     "background": "앨마서는 앨마가 밀렉 땅 북편으로 사흘 길을 가 앰몬아이하라는 성에 이르렀고, 앰율레크의 영접을 받아 함께 가르쳤다고 기록한다.",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 8~12장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/25?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 앨마서 8장",
@@ -249,7 +290,12 @@
     "summary": "레이맨인이 된 이스마엘의 아들들의 이름을 딴 땅. 암몬이 선교를 시작한 곳.",
     "background": "앨마서는 암몬이 이스마엘 땅에 들어가 레이맨인들에게 잡혀 왕 앞으로 끌려갔다고 기록한다.",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 앨마서 17장",
@@ -275,7 +321,12 @@
     "summary": "앤타이-니파이-리하이 백성(암몬 백성)이 기업으로 받은 땅.",
     "background": "앨마서는 니파이인들이 동편 바닷가의 여어숀 땅을 앤타이-니파이-리하이 백성에게 주기로 했고, 그들이 암몬 백성이라 일컬어졌다고 기록한다.",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 23~29장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/28?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 앨마서 27장",
@@ -297,7 +348,12 @@
     "summary": "조램인들이 모여 있던 땅.",
     "background": "앨마서는 조램인들이 앤티오눔이라 일컫는 땅에 모였고, 그곳이 제이라헤믈라 땅 동편, 여어숀 땅 남쪽, 바닷가 가까이에 있었다고 기록한다.",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 30~31장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/29?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 앨마서 31장",
@@ -441,7 +497,12 @@
     "summary": "부활하신 예수 그리스도께서 니파이 백성에게 나타나신 곳의 성전.",
     "background": "성경 사전은 성전을 주의 집, 곧 거룩한 의식이 행해지는 성소로 설명한다. 제3니파이는 큰 무리가 풍요 땅에 있는 성전 주위에 모여 일어난 변화를 이야기하고 있을 때 하늘에서 음성이 들렸다고 기록한다. 이곳은 니파이인의 땅의 풍요 땅이며, 유타주의 바운티풀 성전과 관계가 없다.",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제3니파이 8~11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/39?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 제3니파이 11장",
@@ -467,7 +528,12 @@
     "summary": "니파이인의 마지막 싸움이 있던 쿠모라 땅과 몰몬이 기록을 감춘 쿠모라 산.",
     "background": "몰몬서는 몰몬이 레이맨인의 왕에게 청하여 쿠모라라 칭하는 산 옆 쿠모라 땅에 백성을 모았고, 이곳에서 마지막 싸움이 벌어졌으며 몰몬이 거룩한 기록을 쿠모라 산에 감추었다고 기록한다. 이더서는 같은 산을 레이마 산이라 부른다. 뉴욕의 쿠모라 산은 별도 항목이다. 경전 안내서는 쿠모라가 많은 물이 있는 땅에 있었고(몰 6:4) 스물네 명을 제외한 모든 니파이인이 이곳에서 죽임을 당했다고 정리한다(몰 6:11).",
     "photos": [],
-    "links": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 몰몬서 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/44?lang=kor"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 몰몬서 6장",

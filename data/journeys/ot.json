@@ -1,6 +1,10 @@
 [
   {
     "id": "ot-abraham",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 12~17장; 아브라함서 1~2장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/08?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 18~23장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/09?lang=kor"}
+    ],
     "collection": "ot",
     "title": "아브라함의 여정",
     "year": [
@@ -207,6 +211,9 @@
   },
   {
     "id": "ot-jacob",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 24~33장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/10?lang=kor"}
+    ],
     "collection": "ot",
     "title": "야곱의 여정",
     "year": [
@@ -358,6 +365,9 @@
   },
   {
     "id": "ot-joseph",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 37~41장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/11?lang=kor"}
+    ],
     "collection": "ot",
     "title": "요셉이 애굽으로 가다",
     "year": [
@@ -458,6 +468,11 @@
   },
   {
     "id": "ot-exodus",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 출애굽기 14~18장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/16?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 출애굽기 19~20장; 24장; 31~34장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/17?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 민수기 11~14장; 20~24장; 27장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/19?lang=kor"}
+    ],
     "collection": "ot",
     "title": "출애굽과 광야 40년",
     "year": [
@@ -679,6 +694,9 @@
   },
   {
     "id": "ot-conquest",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 여호수아 1~8장; 23~24장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/21?lang=kor"}
+    ],
     "collection": "ot",
     "title": "여호수아의 가나안 정복",
     "year": [
@@ -849,6 +867,9 @@
   },
   {
     "id": "ot-elijah",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기상 12~13장; 17~22장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/27?lang=kor"}
+    ],
     "collection": "ot",
     "title": "엘리야의 여정",
     "year": [
@@ -972,6 +993,10 @@
   },
   {
     "id": "ot-exile-return",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 16~25장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/29?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/31?lang=kor"}
+    ],
     "collection": "ot",
     "title": "바벨론 포로와 귀환",
     "year": [
@@ -1166,6 +1191,9 @@
   },
   {
     "id": "ot-ezra-return",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/31?lang=kor"}
+    ],
     "collection": "ot",
     "title": "에스라의 귀환",
     "year": [
@@ -1239,6 +1267,9 @@
   },
   {
     "id": "ot-nehemiah-return",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/31?lang=kor"}
+    ],
     "collection": "ot",
     "title": "느헤미야의 예루살렘 귀환",
     "year": [
@@ -1316,6 +1347,9 @@
   },
   {
     "id": "ot-jonah",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 아모스; 오바댜; 요나", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/48?lang=kor"}
+    ],
     "collection": "ot",
     "title": "요나의 여정",
     "year": [

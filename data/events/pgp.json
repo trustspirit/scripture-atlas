@@ -36,6 +36,13 @@
         "label": "교회 · 경전 안내서: 아브라함",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
       }
+    ],
+    "videos": [
+      {
+        "youtubeId": "y1b00E9fwSw",
+        "title": "아브라함의 구출",
+        "channel": "예수 그리스도 교회"
+      }
     ]
   },
   {
@@ -177,6 +184,13 @@
         "label": "교회 · 경전 안내서: 첫번째 시현",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/first-vision?lang=kor"
       }
+    ],
+    "videos": [
+      {
+        "youtubeId": "-ylHvNW0cQ8",
+        "title": "하나님께 구하라",
+        "channel": "예수 그리스도 후기 성도 교회"
+      }
     ]
   },
   {
@@ -209,6 +223,13 @@
       {
         "label": "교회 · 경전 안내서: 쿠모라 산",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cumorah-hill?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "uvR4QIquSr0",
+        "title": "제 1 장: 몰몬경이 나온 과정",
+        "channel": "예수 그리스도 교회"
       }
     ]
   },

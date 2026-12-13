@@ -1,6 +1,13 @@
 [
   {
     "id": "bom-lehi-arabia",
+    "videos": [
+      {"youtubeId": "x-4gutKVNtw", "title": "[시즌1, 5편] 주께서 리하이의 여행을 인도하시다 | 니파이전서 16장", "channel": "예수 그리스도 교회"}
+    ],
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이전서 1~5장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/02?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이전서 16~22장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/05?lang=kor"}
+    ],
     "collection": "bom",
     "title": "리하이의 아라비아 여정",
     "year": [
@@ -229,6 +236,9 @@
   },
   {
     "id": "bom-zeniff-return",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 7~10장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/19?lang=kor"}
+    ],
     "collection": "bom",
     "view": "schematic",
     "title": "지니프의 니파이 땅 귀환",
@@ -288,6 +298,12 @@
   },
   {
     "id": "bom-alma-flight",
+    "videos": [
+      {"youtubeId": "GucByHMeRn0", "title": "주께서 림하이의 백성과 앨마의 백성을 구원하시다 | 모사이야서 21~24장", "channel": "예수 그리스도 교회"}
+    ],
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 18~24장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/21?lang=kor"}
+    ],
     "collection": "bom",
     "view": "schematic",
     "title": "앨마 백성의 도피",
@@ -378,6 +394,9 @@
   },
   {
     "id": "bom-ammon-search",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 7~10장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/19?lang=kor"}
+    ],
     "collection": "bom",
     "view": "schematic",
     "title": "암몬의 지니프 백성 찾기",
@@ -442,6 +461,12 @@
   },
   {
     "id": "bom-limhi-escape",
+    "videos": [
+      {"youtubeId": "GucByHMeRn0", "title": "주께서 림하이의 백성과 앨마의 백성을 구원하시다 | 모사이야서 21~24장", "channel": "예수 그리스도 교회"}
+    ],
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 18~24장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/21?lang=kor"}
+    ],
     "collection": "bom",
     "view": "schematic",
     "title": "림하이 백성의 탈출",
@@ -506,6 +531,12 @@
   },
   {
     "id": "bom-sons-mission",
+    "videos": [
+      {"youtubeId": "OBcpSLBHcAY", "title": "모사이야의 아들들이 기도하고 선교 사업을 위해 떠나다 | 앨마서 17장", "channel": "예수 그리스도 교회"}
+    ],
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"}
+    ],
     "collection": "bom",
     "view": "schematic",
     "title": "모사이야의 아들들의 선교",
@@ -577,6 +608,9 @@
   },
   {
     "id": "bom-moroni-campaign",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 43~52장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/33?lang=kor"}
+    ],
     "collection": "bom",
     "view": "schematic",
     "title": "모로나이 대장의 원정",
@@ -652,6 +686,9 @@
   },
   {
     "id": "bom-nephite-retreat",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 몰몬서 1~6장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/44?lang=kor"}
+    ],
     "collection": "bom",
     "view": "schematic",
     "title": "니파이인의 쿠모라 퇴각",
