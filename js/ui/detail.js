@@ -174,7 +174,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   if (items.saints.length) {
     parts.push(section('「성도들」', el('ul', { class: 'pc-list' }, items.saints.map(s => el('li', {}, [
       link(`${s.volume}권 ${s.chapter}장 ${s.titleKo}`, s.url),
-    ])))));
+      s.summary ? el('span', { class: 'pc-list__m', text: s.summary }) : null,
+    ]))), items.saints.length));
   }
 
   if (items.hymns.length) {
