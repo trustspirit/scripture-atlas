@@ -15,169 +15,193 @@ import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
 
-const ds = withContent(await loadAll(async p => {
-  const r = await fetch(p);
-  if (!r.ok) throw new Error(`failed to load ${p}: HTTP ${r.status}`);
-  return r.json();
-}));
-console.log(
-  `loaded: ${ds.places.length} places, ${ds.events.length} events, ${ds.journeys.length} journeys, ` +
-  `${ds.hymns.length} hymns, ${ds.saints.length} saints`,
-);
+async function boot() {
+  const ds = withContent(await loadAll(async p => {
+    const r = await fetch(p);
+    if (!r.ok) throw new Error(`failed to load ${p}: HTTP ${r.status}`);
+    return r.json();
+  }));
+  console.log(
+    `loaded: ${ds.places.length} places, ${ds.events.length} events, ${ds.journeys.length} journeys, ` +
+    `${ds.hymns.length} hymns, ${ds.saints.length} saints`,
+  );
 
-const index = buildIndex(ds);
-const sch = (ds.schematics || [])[0] || null;
-// Selection and view change together: a schematic journey/place opens the schematic, a mapped one the map.
-const surfaceCtx = {
-  journeyView: (id) => { const j = index.journeyById.get(id); return j ? (isSchematicJourney(j) ? 'schematic' : 'map') : null; },
-  placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
-};
-const fromHash = stateFromHash(location.hash, index);
-const store = createStore(
-  { ...initialState(ds), ...fromHash, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
-  { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
-);
-{
-  // the hash may name a journey drawn in the other view: let the rules settle it once
-  const fix = settleInitial(store.get(), surfaceCtx);
-  if (fix) store.set(fix);
-}
-const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
-const colorFor = (placeId, state) =>
-  colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
-const $ = (id) => document.getElementById(id);
-
-// Layout attributes first, so every later subscriber sees the panels already in place.
-store.subscribe(applyLayout);
-applyLayout(store.get());
-
-const map = createMap('map');
-
-const { basemap } = renderTopbar($('topbar'), ds, index, store, map);
-renderBrowse($('index'), ds, index, store, { map, sch });
-renderRuler($('ruler'), ds, index, store);
-
-// ---------- mobile sheet: grab handle + view switch, then the same panels as desktop ----------
-const sheet = $('sheet');
-const grab = el('button', { class: 'sheet__grab', type: 'button', 'aria-label': '패널 높이 바꾸기' });
-grab.addEventListener('click', () => {
-  setSheet(SHEET_LEVELS[(SHEET_LEVELS.indexOf(getSheet()) + 1) % SHEET_LEVELS.length]);
-  fitCut();
-});
-const sheetBody = el('div', { class: 'sheet__body' });
-sheet.append(grab, modesEl(ds, index, store, 'modes--sheet'), sheetBody);
-setSheet('half');
-mountResponsive($('stage'), [
-  [$('ruler'), sheetBody], [$('index'), sheetBody], [$('drawer'), sheetBody], [$('player'), sheetBody],
-]);
-// On phones the terrain/satellite switch floats over the map under the search bar.
-const toolsHome = $('topbar');
-mountResponsive(toolsHome, [[basemap, $('map-tools')]]);
-
-// ---------- map ----------
-const FILTER_KEYS = ['collections', 'yearRange', 'query'];
-let lastFilters = null;
-function onPlaceClick(id) {
-  const s = store.get();
-  store.set({ selectedPlaceId: id, player: false, ...(s.selectedJourneyId ? {} : { view: 'places' }) });
-}
-function renderMap(state) {
-  const filters = FILTER_KEYS.map(k => state[k]);
-  if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
-  lastFilters = filters;
-  setPlaces(map, visiblePlaces(index, ds, state).mapped, (id) => colorFor(id, state), onPlaceClick);
-}
-store.subscribe(renderMap);
-renderMap(store.get());
-let lastSelected;
-let lastSat = false;
-store.subscribe((state) => {
-  if (state.selectedPlaceId !== lastSelected) {
-    lastSelected = state.selectedPlaceId;
-    setSelectedPlace(map, lastSelected);
+  const index = buildIndex(ds);
+  const sch = (ds.schematics || [])[0] || null;
+  // Selection and view change together: a schematic journey/place opens the schematic, a mapped one the map.
+  const surfaceCtx = {
+    journeyView: (id) => { const j = index.journeyById.get(id); return j ? (isSchematicJourney(j) ? 'schematic' : 'map') : null; },
+    placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
+  };
+  const fromHash = stateFromHash(location.hash, index);
+  const store = createStore(
+    { ...initialState(ds), ...fromHash, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
+    { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
+  );
+  {
+    // the hash may name a journey drawn in the other view: let the rules settle it once
+    const fix = settleInitial(store.get(), surfaceCtx);
+    if (fix) store.set(fix);
   }
-  if (state.satellite !== lastSat) { lastSat = state.satellite; setSatellite(map, state.satellite); }
-});
-setSelectedPlace(map, store.get().selectedPlaceId);
+  const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
+  const colorFor = (placeId, state) =>
+    colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
+  const $ = (id) => document.getElementById(id);
 
-// ---------- place drawer ----------
-const drawer = $('drawer');
-const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface'];
-let lastDetail = null;
-function renderDrawer(state) {
-  const keys = DETAIL_KEYS.map(k => state[k]);
-  if (lastDetail && keys.every((v, i) => v === lastDetail[i])) return;
-  const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
-  lastDetail = keys;
-  if (state.selectedPlaceId) {
-    renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch });
-    if (placeChanged) {
-      const card = drawer.querySelector('.drawer__card');
-      if (card) card.scrollTop = 0;
-      if (isMobile() && getSheet() === 'peek') setSheet('half');
+  // Layout attributes first, so every later subscriber sees the panels already in place.
+  store.subscribe(applyLayout);
+  applyLayout(store.get());
+
+  const map = createMap('map');
+
+  const { basemap } = renderTopbar($('topbar'), ds, index, store, map);
+  renderBrowse($('index'), ds, index, store, { map, sch });
+  renderRuler($('ruler'), ds, index, store);
+
+  // ---------- mobile sheet: grab handle + view switch, then the same panels as desktop ----------
+  const sheet = $('sheet');
+  const grab = el('button', { class: 'sheet__grab', type: 'button', 'aria-label': '패널 높이 바꾸기' });
+  grab.addEventListener('click', () => {
+    setSheet(SHEET_LEVELS[(SHEET_LEVELS.indexOf(getSheet()) + 1) % SHEET_LEVELS.length]);
+    fitCut();
+  });
+  const sheetBody = el('div', { class: 'sheet__body' });
+  sheet.append(grab, modesEl(ds, index, store, 'modes--sheet'), sheetBody);
+  setSheet('half');
+  mountResponsive($('stage'), [
+    [$('ruler'), sheetBody], [$('index'), sheetBody], [$('drawer'), sheetBody], [$('player'), sheetBody],
+  ]);
+  // On phones the terrain/satellite switch floats over the map under the search bar.
+  const toolsHome = $('topbar');
+  mountResponsive(toolsHome, [[basemap, $('map-tools')]]);
+
+  // ---------- map ----------
+  const FILTER_KEYS = ['collections', 'yearRange', 'query'];
+  let lastFilters = null;
+  function onPlaceClick(id) {
+    const s = store.get();
+    store.set({ selectedPlaceId: id, player: false, ...(s.selectedJourneyId ? {} : { view: 'places' }) });
+  }
+  function renderMap(state) {
+    const filters = FILTER_KEYS.map(k => state[k]);
+    if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
+    lastFilters = filters;
+    setPlaces(map, visiblePlaces(index, ds, state).mapped, (id) => colorFor(id, state), onPlaceClick);
+  }
+  store.subscribe(renderMap);
+  renderMap(store.get());
+  let lastSelected;
+  let lastSat = false;
+  store.subscribe((state) => {
+    if (state.selectedPlaceId !== lastSelected) {
+      lastSelected = state.selectedPlaceId;
+      setSelectedPlace(map, lastSelected);
     }
-  } else drawer.replaceChildren();
-}
-store.subscribe(renderDrawer);
-renderDrawer(store.get());
-
-// Phones: the half-height sheet cuts through a block of the open card (never on a section boundary),
-// so it is plain that the card goes on below.
-let lastCutFor = null;
-function fitCut() {
-  requestAnimationFrame(() => {
-    const d = document.documentElement.dataset;
-    const scroller = d.place ? drawer.querySelector('.drawer__card') : d.journey && !d.player ? $('index').querySelector('.jd') : null;
-    fitSheetCut($('sheet'), scroller);
+    if (state.satellite !== lastSat) { lastSat = state.satellite; setSatellite(map, state.satellite); }
   });
-}
-store.subscribe((s) => {
-  const key = `${s.selectedPlaceId}|${s.selectedJourneyId}|${s.player}`;
-  if (key === lastCutFor) return;
-  lastCutFor = key;
-  fitCut();
-});
-fitCut();
+  setSelectedPlace(map, store.get().selectedPlaceId);
 
-// ---------- Book of Mormon schematic (SVG, not a map) ----------
-const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store }) : null;
-renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch });
-if (schematicView) {
-  const SCH_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'view', 'collections', 'yearRange', 'query', 'bridge'];
-  let lastSch = null;
-  let pending = 0;
-  // Panels move with the layout attributes first; measure the free area on the next frame.
-  const schedule = () => { if (!pending) pending = requestAnimationFrame(() => { pending = 0; schematicView.render(); }); };
+  // ---------- place drawer ----------
+  const drawer = $('drawer');
+  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface'];
+  let lastDetail = null;
+  function renderDrawer(state) {
+    const keys = DETAIL_KEYS.map(k => state[k]);
+    if (lastDetail && keys.every((v, i) => v === lastDetail[i])) return;
+    const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
+    lastDetail = keys;
+    if (state.selectedPlaceId) {
+      renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch });
+      if (placeChanged) {
+        const card = drawer.querySelector('.drawer__card');
+        if (card) card.scrollTop = 0;
+        if (isMobile() && getSheet() === 'peek') setSheet('half');
+      }
+    } else drawer.replaceChildren();
+  }
+  store.subscribe(renderDrawer);
+  renderDrawer(store.get());
+
+  // Phones: the half-height sheet cuts through a block of the open card (never on a section boundary),
+  // so it is plain that the card goes on below.
+  let lastCutFor = null;
+  function fitCut() {
+    requestAnimationFrame(() => {
+      const d = document.documentElement.dataset;
+      const scroller = d.place ? drawer.querySelector('.drawer__card') : d.journey && !d.player ? $('index').querySelector('.jd') : null;
+      fitSheetCut($('sheet'), scroller);
+    });
+  }
   store.subscribe((s) => {
-    const keys = SCH_KEYS.map(k => s[k]);
-    if (lastSch && keys.every((v, i) => v === lastSch[i])) return;
-    lastSch = keys;
-    schedule();
+    const key = `${s.selectedPlaceId}|${s.selectedJourneyId}|${s.player}`;
+    if (key === lastCutFor) return;
+    lastCutFor = key;
+    fitCut();
   });
-  new ResizeObserver(schedule).observe($('stage'));
-  new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-sheet', 'data-place', 'data-player', 'data-journey'] });
-  if (document.fonts) document.fonts.ready.then(schedule);
-  mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
+  fitCut();
+
+  // ---------- Book of Mormon schematic (SVG, not a map) ----------
+  const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store }) : null;
+  renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch });
+  if (schematicView) {
+    const SCH_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'view', 'collections', 'yearRange', 'query', 'bridge'];
+    let lastSch = null;
+    let pending = 0;
+    // Panels move with the layout attributes first; measure the free area on the next frame.
+    const schedule = () => { if (!pending) pending = requestAnimationFrame(() => { pending = 0; schematicView.render(); }); };
+    store.subscribe((s) => {
+      const keys = SCH_KEYS.map(k => s[k]);
+      if (lastSch && keys.every((v, i) => v === lastSch[i])) return;
+      lastSch = keys;
+      schedule();
+    });
+    new ResizeObserver(schedule).observe($('stage'));
+    new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-sheet', 'data-place', 'data-player', 'data-journey'] });
+    if (document.fonts) document.fonts.ready.then(schedule);
+    mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
+  }
+
+  // Esc closes the innermost layer: place card, then player, then journey.
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || e.defaultPrevented) return;
+    const t = e.target;
+    if (t && ['INPUT', 'TEXTAREA'].includes(t.tagName) && t.value) return;
+    const s = store.get();
+    if (s.selectedPlaceId && !(s.selectedJourneyId && s.player)) store.set({ selectedPlaceId: null });
+    else if (s.player) store.set({ player: false });
+    else if (s.selectedJourneyId) store.set({ selectedJourneyId: null, step: 0 });
+  });
+
+  // First view: the Bible lands, framed inside the area the panels leave free.
+  map.once('load', () => {
+    // A journey or place picked before the style finished loading has already framed the map.
+    const s = store.get();
+    if (s.selectedJourneyId || s.selectedPlaceId) return;
+    map.fitBounds([[20, 27.5], [48.5, 41.5]], { padding: mapPadding(16), duration: 0 });
+  });
+
+  // Map container size changes with the layout only through CSS on the overlays; keep the canvas in sync.
+  new ResizeObserver(() => map.resize()).observe($('map'));
 }
 
-// Esc closes the innermost layer: place card, then player, then journey.
-document.addEventListener('keydown', (e) => {
-  if (e.key !== 'Escape' || e.defaultPrevented) return;
-  const t = e.target;
-  if (t && ['INPUT', 'TEXTAREA'].includes(t.tagName) && t.value) return;
-  const s = store.get();
-  if (s.selectedPlaceId && !(s.selectedJourneyId && s.player)) store.set({ selectedPlaceId: null });
-  else if (s.player) store.set({ player: false });
-  else if (s.selectedJourneyId) store.set({ selectedJourneyId: null, step: 0 });
-});
+function showFailure(message) {
+  const stage = document.getElementById('stage') || document.body;
+  const retry = el('button', { class: 'boot-fail__retry', type: 'button', text: '다시 시도' });
+  retry.addEventListener('click', () => location.reload());
+  stage.replaceChildren(el('div', { class: 'boot-fail', role: 'alert' }, [
+    el('h1', { class: 'boot-fail__title', text: '경전 지도' }),
+    el('p', { class: 'boot-fail__msg', text: message }),
+    retry,
+  ]));
+}
 
-// First view: the Bible lands, framed inside the area the panels leave free.
-map.once('load', () => {
-  // A journey or place picked before the style finished loading has already framed the map.
-  const s = store.get();
-  if (s.selectedJourneyId || s.selectedPlaceId) return;
-  map.fitBounds([[20, 27.5], [48.5, 41.5]], { padding: mapPadding(16), duration: 0 });
-});
-
-// Map container size changes with the layout only through CSS on the overlays; keep the canvas in sync.
-new ResizeObserver(() => map.resize()).observe($('map'));
+try {
+  if (typeof maplibregl === 'undefined') {
+    showFailure('지도 라이브러리를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.');
+  } else {
+    await boot();
+  }
+} catch (err) {
+  console.error(err);
+  showFailure('데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.');
+}
