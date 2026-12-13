@@ -101,41 +101,66 @@ export function setPlaces(map, places, colorFor, onClick) {
   });
 }
 
-const JOURNEY_LAYERS = ['journey-line-dashed', 'journey-line', 'journey-stops'];
+const JOURNEY_SOURCES = ['journey', 'journey-progress'];
+const JOURNEY_LAYERS = [
+  'journey-line-dashed', 'journey-line', 'journey-stops',
+  'journey-progress-line-dashed', 'journey-progress-line', 'journey-progress-stops',
+];
 
 function clearJourney(map) {
   for (const id of JOURNEY_LAYERS) if (map.getLayer(id)) map.removeLayer(id);
-  if (map.getSource('journey')) map.removeSource('journey');
+  for (const id of JOURNEY_SOURCES) if (map.getSource(id)) map.removeSource(id);
 }
 
-export function setJourney(map, fc, color = '#111111') {
+function addJourneyLayers(map, source, prefix, color, opacity) {
+  const before = map.getLayer('places-circle') ? 'places-circle' : undefined;
+  const line = { 'line-color': color, 'line-width': 3, 'line-opacity': opacity };
+  const isLine = ['==', ['geometry-type'], 'LineString'];
+  // line-dasharray cannot be data-driven, so dashed segments get their own layer.
+  map.addLayer({
+    id: `${prefix}-line`, type: 'line', source,
+    filter: ['all', isLine, ['!=', ['get', 'dashed'], true]],
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: line,
+  }, before);
+  map.addLayer({
+    id: `${prefix}-line-dashed`, type: 'line', source,
+    filter: ['all', isLine, ['==', ['get', 'dashed'], true]],
+    layout: { 'line-join': 'round' },
+    paint: { ...line, 'line-dasharray': [2, 2] },
+  }, before);
+  map.addLayer({
+    id: `${prefix}-stops`, type: 'circle', source,
+    filter: ['==', ['geometry-type'], 'Point'],
+    paint: {
+      'circle-radius': 4, 'circle-color': '#fff', 'circle-opacity': opacity,
+      'circle-stroke-color': color, 'circle-stroke-width': 2, 'circle-stroke-opacity': opacity,
+    },
+  }, before);
+}
+
+/**
+ * Draws `fc` (the whole route) faintly; with `progressFc` the part reached so far is drawn solid
+ * on top. Idempotent: replaces any previous journey. Pass null to clear.
+ */
+export function setJourney(map, fc, color = '#111111', { progressFc = null } = {}) {
   whenReady(map, () => {
     clearJourney(map);
     if (!fc) return;
     map.addSource('journey', { type: 'geojson', data: fc });
-    const line = { 'line-color': color, 'line-width': 3 };
-    const isLine = ['==', ['geometry-type'], 'LineString'];
-    // line-dasharray cannot be data-driven, so dashed segments get their own layer.
-    map.addLayer({
-      id: 'journey-line', type: 'line', source: 'journey',
-      filter: ['all', isLine, ['!=', ['get', 'dashed'], true]],
-      layout: { 'line-cap': 'round', 'line-join': 'round' },
-      paint: line,
-    }, map.getLayer('places-circle') ? 'places-circle' : undefined);
-    map.addLayer({
-      id: 'journey-line-dashed', type: 'line', source: 'journey',
-      filter: ['all', isLine, ['==', ['get', 'dashed'], true]],
-      layout: { 'line-join': 'round' },
-      paint: { ...line, 'line-dasharray': [2, 2] },
-    }, map.getLayer('places-circle') ? 'places-circle' : undefined);
-    map.addLayer({
-      id: 'journey-stops', type: 'circle', source: 'journey',
-      filter: ['==', ['geometry-type'], 'Point'],
-      paint: {
-        'circle-radius': 4, 'circle-color': '#fff',
-        'circle-stroke-color': color, 'circle-stroke-width': 2,
-      },
-    }, map.getLayer('places-circle') ? 'places-circle' : undefined);
+    addJourneyLayers(map, 'journey', 'journey', color, progressFc ? 0.25 : 1);
+    if (progressFc) {
+      map.addSource('journey-progress', { type: 'geojson', data: progressFc });
+      addJourneyLayers(map, 'journey-progress', 'journey-progress', color, 1);
+    }
+  });
+}
+
+/** Updates only the solid (progress) part of the journey drawn by setJourney. */
+export function setJourneyProgress(map, progressFc) {
+  whenReady(map, () => {
+    const src = map.getSource('journey-progress');
+    if (src) src.setData(progressFc);
   });
 }
 

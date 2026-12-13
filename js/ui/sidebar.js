@@ -2,8 +2,7 @@ import { visiblePlaces } from '../core/query.js';
 import { setSatellite } from '../map/map.js';
 import { formatSingleYear } from '../core/commons.js';
 import { el } from './dom.js';
-
-const SHEET_LEVELS = ['peek', 'half', 'full'];
+import { SHEET_LEVELS, getSheet, setSheet } from './sheet.js';
 
 function parseYear(text) {
   const t = text.trim();
@@ -33,10 +32,9 @@ export function renderSidebar(root, ds, index, store, { map, colorFor }) {
     el('span', { class: 'sheet-toggle__label', text: '목록' }),
   ]);
   sheetBtn.addEventListener('click', () => {
-    const i = SHEET_LEVELS.indexOf(root.dataset.sheet);
-    root.dataset.sheet = SHEET_LEVELS[(i + 1) % SHEET_LEVELS.length];
+    setSheet(SHEET_LEVELS[(SHEET_LEVELS.indexOf(getSheet()) + 1) % SHEET_LEVELS.length]);
   });
-  root.dataset.sheet = 'peek';
+  setSheet('peek');
 
   // --- collection tabs
   const tabs = el('div', { class: 'tabs', role: 'group', 'aria-label': '경전 선택' });

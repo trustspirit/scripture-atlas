@@ -33,7 +33,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 #stage { position: relative; min-width: 0; }
 #map { position: absolute; inset: 0; }
 #map-overlay { position: absolute; top: 10px; right: 10px; z-index: 2; }
-#player { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; pointer-events: none; }
+/* fixed (not inside #stage) so on mobile it can stack above the bottom sheet */
+#player { position: fixed; left: calc(var(--sidebar-w) + 10px); right: calc(var(--detail-w) + 52px); bottom: 56px; z-index: 2; pointer-events: none; }
 #player > * { pointer-events: auto; }
 
 /* ---------- brand ---------- */
@@ -144,10 +145,9 @@ ul { list-style: none; margin: 0; padding: 0; }
   #app { display: block; }
   #stage { position: fixed; inset: 0; }
   #detail[data-open="false"] { display: none; }
-  #detail {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 6; height: 50dvh;
-    border-left: 0; border-top: 1px solid var(--rule);
-  }
+  /* detail lives inside the sheet, replacing the list */
+  #sidebar > #detail { flex: 1; min-height: 0; border: 0; padding-bottom: 24px; }
+  #sidebar[data-detail="true"] > :not(.sheet-toggle):not(#detail) { display: none; }
   .d-photo__img { max-height: 140px; }
   .d-close__desk { display: none; }
   .d-close__mob { display: inline; }
@@ -167,8 +167,37 @@ ul { list-style: none; margin: 0; padding: 0; }
   #sidebar[data-sheet="peek"] > :not(.sheet-toggle) { display: none; }
   #sidebar:not([data-sheet="peek"]) .sheet-toggle { height: 36px; border-bottom: 1px solid var(--rule); }
   .brand { display: none; }
-  /* player sits above the collapsed sheet and rides above the open sheet */
-  #player { bottom: 64px; }
+  /* player rides directly above the sheet's current top; at full height it overlays the sheet's lower edge */
+  :root { --sheet-h: 64px; }
+  html[data-sheet="half"] { --sheet-h: 50dvh; }
+  html[data-sheet="full"] { --sheet-h: 0px; }
+  #player { left: 8px; right: 8px; bottom: calc(var(--sheet-h) + 8px); z-index: 7; }
+  html[data-sheet="full"] #player { bottom: 8px; }
+  html[data-sheet="full"][data-journey] #sidebar > .scroll,
+  html[data-sheet="full"][data-journey] #sidebar > #detail { padding-bottom: 190px; }
+  html[data-journey] #map .maplibregl-ctrl-bottom-right .maplibregl-ctrl-group { display: none; }
   #map-overlay { top: 8px; right: 8px; }
   #map .maplibregl-ctrl-bottom-right, #map .maplibregl-ctrl-bottom-left { margin-bottom: 64px; }
 }
+
+/* ---------- journey player ---------- */
+.pl-card { background: var(--paper); border: 1px solid var(--rule); max-width: 560px; }
+.pl-card[hidden] { display: none; }
+.pl-title { padding: 6px 10px; border-bottom: 1px solid var(--rule); font-size: 10px; font-weight: 700; letter-spacing: 0.12em; }
+.pl-caption { padding: 8px 10px 6px; max-height: 26dvh; overflow-y: auto; }
+.pl-caption p { margin: 0; }
+.pl-warn { margin-bottom: 4px; padding: 2px 6px; border: 1px solid var(--ink); font-size: 11px; font-weight: 700; display: inline-block; }
+.pl-stop { font-size: 16px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.25; }
+.pl-meta { margin-top: 1px; font-size: 11px; color: var(--grey); }
+.pl-note { margin-top: 3px; font-size: 13px; line-height: 1.5; }
+.pl-cert { margin-top: 4px; font-size: 11px; color: #444; line-height: 1.45; }
+.pl-caption [hidden] { display: none; }
+.pl-controls { display: flex; align-items: stretch; border-top: 1px solid var(--rule); }
+.pl-btn { padding: 8px 10px; border: 0; border-radius: 0; background: var(--paper); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.pl-btn + .pl-btn { border-left: 1px solid var(--rule); }
+.pl-btn:hover:not(:disabled) { background: var(--wash); }
+.pl-btn:disabled { color: #b5b5b5; cursor: default; }
+.pl-play { background: var(--ink); color: var(--paper); min-width: 96px; }
+.pl-play:hover:not(:disabled) { background: #333; }
+.pl-count { flex: 1; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; border-left: 1px solid var(--rule); }
+.pl-close { border-left: 1px solid var(--rule); }
