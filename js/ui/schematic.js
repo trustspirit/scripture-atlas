@@ -1,0 +1,761 @@
+// Book of Mormon schematic ("몰몬경 개략도"): an illustrated, text-derived diagram drawn in SVG (not a
+// geographic map — no MapLibre). Grid 0–100 from data/schematic/bom.json is fitted into the area the
+// panels leave free. Places open the normal place card; journeys are drawn and animated here when
+// the player drives a `view: "schematic"` journey.
+import { visiblePlaces } from '../core/query.js';
+import {
+  schematicLegs, relationsOf, refUrl, planarPointAt, planarUpTo, planarFootprints, planarLength,
+} from '../core/schematic.js';
+import { smoothPath } from '../core/path.js';
+import { el } from './dom.js';
+import { mapPadding, isMobile } from './layout.js';
+
+const NS = 'http://www.w3.org/2000/svg';
+const BOM = '#23803A';
+const TODO = '#9A9A9A';
+const SEA = '#4F6B7C';
+const LAND_FILL = '#EEEDEA';
+const PRINT_PX = 13; // footprint spacing on screen
+const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/** SVG element builder (attributes only, text via textContent — never innerHTML). */
+function s(tag, attrs = {}, children = []) {
+  const n = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) if (v !== undefined && v !== null && v !== false) n.setAttribute(k, String(v));
+  for (const c of [].concat(children)) if (c !== null && c !== undefined && c !== false) n.append(c);
+  return n;
+}
+const t = (str) => document.createTextNode(String(str));
+const tspan = (str, attrs = {}) => s('tspan', attrs, [t(str)]);
+const fmt = (v) => (Math.round(v * 10) / 10).toString();
+const dOf = (ps, close = false) => (ps.length ? `M${ps.map(p => `${fmt(p[0])} ${fmt(p[1])}`).join('L')}${close ? 'Z' : ''}` : '');
+
+/** Closed Catmull–Rom outline (uniform) through the points, for the invented landmass. */
+function closedCurve(pts, n = 8) {
+  const out = [];
+  const P = [pts[pts.length - 1], ...pts, pts[0], pts[1]];
+  for (let i = 1; i < P.length - 2; i++) {
+    for (let k = 0; k < n; k++) {
+      const u = k / n, u2 = u * u, u3 = u2 * u;
+      const [p0, p1, p2, p3] = [P[i - 1], P[i], P[i + 1], P[i + 2]];
+      const f = j => 0.5 * ((2 * p1[j]) + (-p0[j] + p2[j]) * u + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * u2 + (-p0[j] + 3 * p1[j] - 3 * p2[j] + p3[j]) * u3);
+      out.push([f(0), f(1)]);
+    }
+  }
+  return out;
+}
+
+let measureCtx = null;
+function textWidth(str, size, weight = 700) {
+  if (!measureCtx) measureCtx = document.createElement('canvas').getContext('2d');
+  measureCtx.font = `${weight} ${size}px Pretendard, sans-serif`;
+  return measureCtx.measureText(str).width;
+}
+
+export function createSchematicView(root, { ds, index, sch, store }) {
+  const nodeById = new Map(sch.nodes.map(n => [n.placeId, n]));
+  const featureById = new Map((sch.features || []).map(f => [f.id, f]));
+  const isSchematicId = (id) => nodeById.has(id);
+
+  // ---------- DOM ----------
+  const svg = s('svg', { class: 'sch-svg', role: 'group', 'aria-label': '몰몬경 개략도 — 본문 해석으로 그린 그림 지도' });
+  const heading = el('h2', { class: 'sch-title', tabindex: '-1' }, [
+    el('span', { text: '몰몬경 개략도' }), el('small', { text: '그림 지도 · 본문 해석' }),
+  ]);
+  const caption = el('p', { class: 'sch-caption', text: sch.caption });
+  const legend = el('div', { class: 'sch-legend', 'aria-label': '범례' });
+  const inset = el('div', { class: 'sch-inset' });
+  const banners = el('div', { class: 'sch-banners' });
+  root.replaceChildren(svg, heading, banners, caption, legend, inset);
+  buildLegend();
+
+  let area = null;
+  let journey = null; // schematic journey being shown
+  let legs = []; // grid legs from core
+  let step = 0;
+  let playerOpen = false;
+  let raf = 0;
+  let stopClick = () => {};
+  let arrival = null; // {t} while the Lehi bridge ship sails in; {t: 1} after
+  const layers = {};
+
+  // ---------- layout ----------
+  function computeArea() {
+    const r = root.getBoundingClientRect();
+    const W = r.width, H = r.height;
+    const m = isMobile();
+    const pad = mapPadding(0);
+    const s0 = store.get();
+    const cardOpen = document.documentElement.dataset.place === 'true';
+    let L, R, T, B;
+    if (m) {
+      L = 24; R = W - 24; T = pad.top + 58; B = H - pad.bottom - 64;
+    } else {
+      const quietRight = cardOpen || !!s0.selectedJourneyId;
+      L = pad.left + Math.min(110, Math.max(70, (W - pad.left) * 0.09));
+      R = W - pad.right - (quietRight ? 70 : Math.min(290, (W - pad.left - pad.right) * 0.28));
+      T = pad.top + 60; B = H - pad.bottom - 64;
+      // Keep the plate from getting much wider than tall (it is a diagram, not a projection).
+      const maxW = (B - T) * (s0.selectedJourneyId ? 1.9 : 1.3);
+      if (R - L > maxW) { const c = (L + R) / 2; L = c - maxW / 2; R = c + maxW / 2; }
+    }
+    if (B - T < 160) B = T + 160;
+    return { L, R, T, B, W, H, m, pad };
+  }
+  const X = (x) => area.L + (x / 100) * (area.R - area.L);
+  const Y = (y) => area.T + (y / 100) * (area.B - area.T);
+  const P = ([x, y]) => [X(x), Y(y)];
+  const nodeXY = (n) => [X(area.m && n.mx != null ? n.mx : n.x), Y(area.m && n.my != null ? n.my : n.y)];
+
+  // ---------- static plate ----------
+  function drawBase() {
+    const A = area;
+    const g = s('g', { class: 'sch-base', 'aria-hidden': 'true' });
+    const sc = A.m ? 0.8 : 1;
+    const rfs = A.m ? 11 : 13;
+    const landPts = closedCurve(sch.shapes.land).map(P);
+    const landD = dOf(landPts, true);
+    const defs = s('defs', {}, [
+      s('pattern', { id: 'sch-wv', width: 34, height: 18, patternUnits: 'userSpaceOnUse' }, [
+        s('path', { d: 'M2 6 q4 -3 8 0 t8 0', stroke: '#B9CAD4', fill: 'none', 'stroke-width': 1 }),
+        s('path', { d: 'M19 15 q4 -3 8 0', stroke: '#B9CAD4', fill: 'none', 'stroke-width': 1 }),
+      ]),
+      s('pattern', { id: 'sch-stp', width: 7, height: 7, patternUnits: 'userSpaceOnUse' }, [
+        s('circle', { cx: 1.5, cy: 1.5, r: 0.9, fill: '#86867E' }), s('circle', { cx: 5, cy: 4.8, r: 0.7, fill: '#86867E' }),
+      ]),
+      s('clipPath', { id: 'sch-landclip' }, [s('path', { d: landD })]),
+    ]);
+    g.append(defs,
+      s('rect', { x: 0, y: 0, width: A.W, height: A.H, fill: '#DCE6EC' }),
+      s('rect', { x: 0, y: 0, width: A.W, height: A.H, fill: 'url(#sch-wv)' }),
+      s('path', { d: landD, fill: 'none', stroke: '#C6D4DC', 'stroke-width': 9, 'stroke-linejoin': 'round' }),
+      s('path', { d: landD, fill: LAND_FILL, stroke: '#555', 'stroke-width': 1.3, 'stroke-linejoin': 'round' }));
+    // wilderness strip (앨 22:27)
+    const st = sch.shapes.strip;
+    const tp = smoothPath(st.top, 10).map(P);
+    const bp = smoothPath(st.bottom, 10).map(P);
+    g.append(s('g', { 'clip-path': 'url(#sch-landclip)' }, [
+      s('path', { d: dOf([...tp, ...bp], true), fill: 'url(#sch-stp)' }),
+      s('path', { d: dOf(tp), fill: 'none', stroke: '#777', 'stroke-dasharray': '1 3' }),
+      s('path', { d: dOf(bp), fill: 'none', stroke: '#777', 'stroke-dasharray': '1 3' }),
+    ]));
+    // highland glyphs (‘올라가다’) and a few trees — decoration only
+    for (const [x, y, k = 1] of sch.shapes.highlands || []) {
+      const cx = X(x), cy = Y(y), w = 9 * k * sc, h = 8 * k * sc;
+      g.append(s('path', { d: `M${cx - w} ${cy + h * 0.5} L${cx} ${cy - h} L${cx + w} ${cy + h * 0.5}`, fill: LAND_FILL, stroke: '#555', 'stroke-width': 1.2, 'stroke-linejoin': 'round' }),
+        s('path', { d: `M${cx + w * 0.25} ${cy - h * 0.45} l${w * 0.3} ${h * 0.55} M${cx + w * 0.5} ${cy - h * 0.1} l${w * 0.3} ${h * 0.45}`, stroke: '#555', 'stroke-width': 0.9 }));
+    }
+    for (const [x, y] of sch.shapes.trees || []) {
+      g.append(s('path', { d: `M${X(x)} ${Y(y) + 5 * sc} v-4`, stroke: '#555' }), s('circle', { cx: X(x), cy: Y(y) - 2 * sc, r: 3.6 * sc, fill: LAND_FILL, stroke: '#555' }));
+    }
+    // lettering: regions, strip, seas, neck
+    for (const lb of sch.labels || []) {
+      const refs = (lb.refs || []).join('; ');
+      if (lb.kind === 'region') {
+        const x = X(A.m && lb.mx != null ? lb.mx : lb.x), y = Y(A.m && lb.my != null ? lb.my : lb.y);
+        const extra = A.m ? '' : [lb.sub, refs].filter(Boolean).join(' · ');
+        g.append(s('text', { x, y, class: 'sch-reg sch-lbl', 'font-size': rfs + 1, fill: '#555', 'letter-spacing': '.38em' }, [
+          t(lb.text), extra ? tspan(extra, { 'font-weight': 500, fill: '#666', 'font-size': rfs - 2, 'letter-spacing': 0, dx: 8 }) : null,
+        ]));
+      } else if (lb.kind === 'strip') {
+        const sub = A.m ? refs : [lb.sub, refs].filter(Boolean).join(' · ');
+        g.append(s('text', { x: X(lb.x), y: Y(lb.y) + 4.5, class: 'sch-reg sch-lbl', 'font-size': rfs, fill: '#444', 'letter-spacing': '.12em' }, [
+          t(lb.text), tspan(sub, { 'font-weight': 500, fill: '#666', 'letter-spacing': 0, dx: 6 }),
+        ]));
+      } else if (lb.kind === 'sea') {
+        g.append(s('text', { transform: `translate(${X(lb.x)} ${Y(lb.y)}) rotate(-90)`, 'text-anchor': 'middle', 'font-size': rfs + 1, fill: SEA, 'font-weight': 700, 'letter-spacing': '.45em' }, [
+          t(lb.text), A.m ? null : tspan(refs, { 'font-weight': 500, 'letter-spacing': 0, 'font-size': rfs - 1, dx: 10 }),
+        ]));
+      } else if (lb.kind === 'neck') {
+        const [fx, fy] = P(lb.from);
+        const tx = X(lb.x) - (A.m ? X(lb.x) - X(lb.from[0] + 4.5) : 0);
+        g.append(s('path', { d: `M${fx} ${fy} H${tx}`, stroke: '#555' }));
+        if (A.m) {
+          g.append(s('text', { x: tx + 4, y: fy + 4, class: 'sch-reg sch-lbl', 'font-size': rfs, fill: '#333' }, [t(`${lb.text} · ${refs}`)]));
+        } else {
+          g.append(s('text', { x: tx + 6, y: fy - 3, class: 'sch-reg sch-lbl', 'font-size': rfs, 'letter-spacing': '.2em', fill: '#333' }, [t(lb.text)]),
+            s('text', { x: tx + 6, y: fy + 13, class: 'sch-lbl', 'font-size': rfs - 1, fill: '#444' }, [t(`${lb.sub} · ${refs}`)]));
+        }
+      }
+    }
+    // north arrow
+    const nx = A.m ? A.W - 34 : X(96), ny = A.m ? A.pad.top + 30 : A.T - 30;
+    g.append(s('g', { transform: `translate(${nx} ${ny})` }, [
+      s('path', { d: 'M0 18 V-6 M-5 1 L0 -7 L5 1', fill: 'none', stroke: '#111', 'stroke-width': 1.5 }),
+      s('text', { y: 32, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, class: 'sch-lbl' }, [t('본문 기준 북')]),
+    ]));
+    return g;
+  }
+
+  function drawRiver(quiet, dimmed, focus) {
+    const A = area;
+    const rv = sch.shapes.river;
+    const op = dimmed ? 0.4 : 1;
+    const g = s('g', { class: 'sch-river', opacity: op });
+    g.append(
+      s('path', { d: dOf(smoothPath(rv.upper, 10).map(P)), stroke: SEA, 'stroke-width': 2.6, fill: 'none', 'stroke-linecap': 'round' }),
+      s('path', { d: dOf(smoothPath(rv.lower, 10).map(P)), stroke: SEA, 'stroke-width': 2, 'stroke-dasharray': '5 4', fill: 'none' }),
+      s('circle', { cx: X(rv.source.x), cy: Y(rv.source.y), r: 3.2, fill: SEA }),
+    );
+    if (!A.m && !quiet) {
+      g.append(s('text', { x: X(rv.source.x) + 8, y: Y(rv.source.y) + 4, 'font-size': 12, fill: SEA, class: 'sch-lbl' }, [t(`${rv.source.text} · ${rv.source.refs.join('; ')}`)]));
+      if (!focus) g.append(s('text', { x: X(rv.lowerNote.x) - 8, y: Y(rv.lowerNote.y), 'font-size': 12, fill: SEA, class: 'sch-lbl', 'text-anchor': 'end' }, [t(rv.lowerNote.text)]));
+    }
+    return g;
+  }
+
+  // ---------- glyphs ----------
+  function glyph(n, cx, cy, op) {
+    const dash = n.disputed ? '3 2' : null;
+    const k = area.m ? 0.8 : 1;
+    switch (n.kind) {
+      case 'city': return s('g', { transform: `translate(${cx} ${cy}) scale(${k})`, opacity: op }, [
+        s('path', { d: 'M-8 6 V-2 h2.5 v-2 h2 v2 h2 v-6 h3 v6 h2 v-2 h2 v2 h2.5 V6 Z', fill: n.disputed ? '#fff' : BOM, stroke: '#111', 'stroke-width': 1.3, 'stroke-dasharray': dash }),
+        s('rect', { x: -1.5, y: 1.5, width: 3, height: 4.5, fill: '#fff' }),
+      ]);
+      case 'hill': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-11 5 Q-4 -9 0 -8 Q5 -8 11 5 Z', fill: '#E1DFD8', stroke: '#555', 'stroke-width': 1.2, 'stroke-dasharray': dash, opacity: op });
+      case 'water': return s('ellipse', { cx, cy, rx: 10 * k, ry: 4.8 * k, fill: '#DCE6EC', stroke: SEA, 'stroke-width': 1.3, 'stroke-dasharray': dash, opacity: op });
+      case 'valley': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-10 -4 Q-4 -3 0 4 Q4 -3 10 -4', fill: 'none', stroke: '#555', 'stroke-width': 1.4, 'stroke-dasharray': dash, opacity: op });
+      case 'temple': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-7 5 h14 v-3 h-2 v-3 h-2 v-4 h-6 v4 h-2 v3 h-2 Z', fill: BOM, stroke: '#111', 'stroke-width': 1.1, opacity: op });
+      case 'spot': return s('circle', { cx, cy, r: 5, fill: '#fff', stroke: BOM, 'stroke-width': 1.8, 'stroke-dasharray': '3 2.4', opacity: op });
+      case 'way': return s('path', { transform: `translate(${cx} ${cy})`, d: 'M-7 0 H7 M-7 -4 V4 M7 -4 V4', stroke: '#555', 'stroke-width': 1.4, 'stroke-dasharray': '2 1.5', opacity: op });
+      default: return null;
+    }
+  }
+
+  // ---------- place nodes ----------
+  function drawNodes(ctx) {
+    const A = area;
+    const fs = A.m ? 12 : 14;
+    const g = s('g', { class: 'sch-nodes' });
+    for (const n of sch.nodes) {
+      const id = n.placeId;
+      const place = index.placeById.get(id);
+      const name = (A.m && n.mlabel) || n.label || (place ? place.nameKo : id);
+      const stopSteps = ctx.stopSteps.get(id);
+      const isStop = !!stopSteps;
+      if (n.kind === 'way' && !isStop && !ctx.focusRel.has(id) && ctx.focus !== id) continue;
+      const [cx, cy] = nodeXY(n);
+      const isFocus = id === ctx.focus;
+      const dim = ctx.dim(id);
+      const grp = s('g', {
+        class: `sch-node${isFocus ? ' is-focus' : ''}`, 'data-place': id, role: 'button', tabindex: isStop ? -1 : 0,
+        'aria-label': `${place ? place.nameKo : name} — 장소 카드 열기`,
+      });
+      const hitR = A.m ? 22 : 16;
+      grp.append(s('circle', { cx, cy, r: hitR, fill: 'transparent', class: 'sch-hit' }));
+      if (n.kind === 'river') {
+        // the river itself is drawn by drawRiver; its node is the rotated label
+        if (!ctx.quiet && !(A.m && ctx.focus) && !isStop) {
+          grp.append(s('text', { transform: `translate(${X(sch.shapes.river.label[0]) + 4} ${Y(sch.shapes.river.label[1])}) rotate(-80)`, 'text-anchor': 'middle', 'font-size': fs, 'font-weight': 700, fill: SEA, 'letter-spacing': '.25em', class: 'sch-lbl', opacity: dim ? 0.4 : 1 }, [t(name)]));
+          grp.querySelector('.sch-hit').setAttribute('cx', X(sch.shapes.river.label[0]) + 4);
+          grp.querySelector('.sch-hit').setAttribute('cy', Y(sch.shapes.river.label[1]));
+        }
+        if (isFocus) grp.append(s('circle', { cx: X(sch.shapes.river.label[0]) + 4, cy: Y(sch.shapes.river.label[1]), r: 17, fill: 'none', stroke: '#111', 'stroke-width': 2 }));
+        if (!isStop) { g.append(grp); continue; }
+      }
+      if (!isStop) {
+        if (isFocus) grp.append(s('circle', { cx, cy, r: 17, fill: 'none', stroke: '#111', 'stroke-width': 2 }));
+        const gl = glyph(n, cx, cy, dim ? 0.35 : 1);
+        if (gl) grp.append(gl);
+      }
+      // label
+      const showLabel = !(A.m && ctx.focus && !isFocus) && !(dim && (A.m || ctx.quiet) && !isStop);
+      if (showLabel) {
+        const land = n.kind === 'land' && !isStop;
+        const off = isStop ? 18 : isFocus ? 22 : land ? 0 : 13;
+        const side = (A.m && n.mside) || n.side || 'r';
+        let anchor = side === 'l' ? 'end' : side === 'b' ? 'middle' : 'start';
+        let lx = side === 'l' ? cx - off : side === 'b' ? cx : cx + off;
+        let ly = side === 'b' ? cy + off + 8 : cy;
+        if (land && side === 'l') lx = cx; // land names are lettered at the point
+        if (A.m && isFocus) { anchor = 'end'; lx = cx - 14; ly = cy + 24; }
+        const size = isFocus ? fs + 4 : isStop ? fs + 1 : land ? fs - 0.5 : fs;
+        const weight = isFocus || isStop ? 800 : land ? 700 : n.kind === 'city' ? 700 : 600;
+        const todo = isStop && ctx.playerOpen && Math.min(...stopSteps) > ctx.step;
+        const colr = todo ? '#6A6A6A' : land ? '#444' : n.kind === 'water' ? '#3E5A6B' : (n.kind === 'hill' || n.kind === 'valley') ? '#333' : '#111';
+        const showRef = !A.m && !ctx.quiet && !ctx.focus && ['hill', 'water', 'temple'].includes(n.kind);
+        const kids = [t(name)];
+        if (n.alt && !A.m) kids.push(tspan(`(${n.alt})`, { 'font-weight': 600, fill: '#555', dx: 4 }));
+        if (n.disputed && !A.m && !ctx.journeyShown) kids.push(tspan('위치 추정', { 'font-size': fs - 3, 'font-weight': 600, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
+        if (showRef) kids.push(tspan(n.refs.join('; '), { 'font-size': fs - 3, 'font-weight': 500, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
+        grp.append(s('text', {
+          x: lx, y: ly + size * 0.36, class: 'sch-lbl', 'text-anchor': anchor, 'font-size': size, 'font-weight': weight, fill: colr,
+          'letter-spacing': land ? '.22em' : null, opacity: dim ? 0.45 : 1,
+        }, kids));
+        if (n.sub && !A.m && !isStop) {
+          grp.append(s('text', { x: lx, y: ly + size * 0.36 + 15, class: 'sch-lbl', 'text-anchor': anchor, 'font-size': fs - 2, 'font-weight': 600, fill: '#555', 'letter-spacing': '.15em', opacity: dim ? 0.45 : 1 }, [t(n.sub)]));
+        }
+      }
+      g.append(grp);
+    }
+    return g;
+  }
+
+  // Lehi's landfall: a dashed coast marker, always shown in the overview.
+  function drawArrival(ctx) {
+    const a = sch.arrival;
+    if (!a || ctx.journeyShown) return null;
+    const A = area;
+    const [cx, cy] = P([a.x, a.y]);
+    const g = s('g', { class: 'sch-arrival' });
+    g.append(s('circle', { cx, cy, r: 7, fill: '#fff', stroke: '#111', 'stroke-width': 1.5, 'stroke-dasharray': '3 2.5' }));
+    const big = !!arrival;
+    if (!A.m || big) {
+      g.append(s('text', { x: cx + 12, y: cy + (big ? -8 : 4), class: 'sch-lbl', 'font-size': big ? 14 : 12, 'font-weight': 700 }, [
+        t(a.label), tspan(` (${a.note}, ${a.refs.join('; ')})`, { 'font-weight': 600, fill: '#555' }),
+      ]));
+      if (big && !A.m) g.append(s('text', { x: cx + 12, y: cy + 10, class: 'sch-lbl', 'font-size': 12, fill: '#555' }, [t(a.hint)]));
+    }
+    return g;
+  }
+
+  // ---------- relations of a focused place (numbered like the card section) ----------
+  function drawRelations(focus) {
+    const n = nodeById.get(focus);
+    if (!n) return null;
+    const g = s('g', { class: 'sch-rel', 'aria-hidden': 'true' });
+    const [fx, fy] = nodeXY(n);
+    const rels = relationsOf(sch, focus);
+    const markers = [];
+    rels.forEach((r, i) => {
+      const other = nodeById.get(r.other) || featureById.get(r.other);
+      if (!other) return;
+      let ox, oy;
+      if (nodeById.has(r.other)) [ox, oy] = r.other === 'river-sidon' ? [X(sch.shapes.river.label[0]), Y(sch.shapes.river.label[1])] : nodeXY(other);
+      else [ox, oy] = [X(other.x), Y(other.y)];
+      const isFeature = !nodeById.has(r.other);
+      if (!isFeature) {
+        g.append(s('path', { d: `M${fx} ${fy} L${ox} ${oy}`, stroke: BOM, 'stroke-width': 2, 'stroke-dasharray': r.disputed ? '6 5' : null, fill: 'none' }));
+      }
+      let mx = isFeature ? ox : fx + (ox - fx) * 0.6;
+      let my = isFeature ? oy : fy + (oy - fy) * 0.6;
+      for (let k = 0; k < 6 && markers.some(m => Math.hypot(m[0] - mx, m[1] - my) < 24); k++) {
+        if (isFeature) { mx += 24; } else { const f = 0.6 - 0.1 * (k + 1); mx = fx + (ox - fx) * Math.max(0.25, f); my = fy + (oy - fy) * Math.max(0.25, f); }
+      }
+      markers.push([mx, my]);
+      g.append(s('g', { transform: `translate(${mx} ${my})` }, [
+        s('rect', { x: -10, y: -10, width: 20, height: 20, fill: r.disputed ? '#fff' : '#111', stroke: '#111', 'stroke-dasharray': r.disputed ? '3 2' : null }),
+        s('text', { y: 4.5, 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 700, fill: r.disputed ? '#111' : '#fff' }, [t(i + 1)]),
+      ]));
+    });
+    return g;
+  }
+
+  // ---------- journeys ----------
+  const legScreen = () => legs.map(l => ({ ...l, ps: l.coords.map(P) }));
+
+  function trail(ps, col, op, width = 3.4) {
+    return [
+      s('path', { d: dOf(ps), fill: 'none', stroke: '#fff', 'stroke-width': 6, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', opacity: 0.75 }),
+      s('path', { d: dOf(ps), fill: 'none', stroke: col, 'stroke-width': 1.2, opacity: op * 0.55 }),
+      s('path', { d: dOf(ps), fill: 'none', stroke: col, 'stroke-width': width, 'stroke-linecap': 'round', 'stroke-dasharray': '0.1 7', opacity: op }),
+    ];
+  }
+
+  function arrow(ps, f, col) {
+    const p = planarPointAt(ps, f);
+    return s('path', { transform: `translate(${fmt(p.x)} ${fmt(p.y)}) rotate(${fmt(p.angle)})`, d: 'M-4 -4.5 L3 0 L-4 4.5', fill: 'none', stroke: col, 'stroke-width': 2 });
+  }
+
+  function footprint(p, op) {
+    const off = p.side === 'L' ? -3.2 : 3.2;
+    return s('g', { transform: `translate(${fmt(p.x)} ${fmt(p.y)}) rotate(${fmt(p.angle + 90)}) translate(${off} 0)`, opacity: op }, [
+      s('ellipse', { cx: 0, cy: -1, rx: 1.7, ry: 2.6, fill: '#3B3B36' }),
+      s('ellipse', { cx: 0, cy: 2.6, rx: 1.2, ry: 1.2, fill: '#3B3B36' }),
+    ]);
+  }
+
+  /** Duration tag on a leg ("8일 · 모사 23:3"), black once the leg is walked. */
+  /** Box (left, top-centre) beside the leg at fraction f, on side ±1, `gap` px from the line. */
+  function besideLeg(ps, f, side, gap, w, h) {
+    const p = planarPointAt(ps, f);
+    const a = (p.angle * Math.PI) / 180;
+    const nx = -Math.sin(a) * side, ny = Math.cos(a) * side;
+    const reach = Math.abs(nx) * w / 2 + Math.abs(ny) * h / 2;
+    const cx = p.x + nx * (gap + reach), cy = p.y + ny * (gap + reach);
+    return { x: cx - w / 2, y: cy };
+  }
+
+  // Tag positions chosen once per layout (see placeTags) and reused by every animation frame.
+  let tagPos = new Map();
+  const TAG_TRIES = [];
+  for (const f of [0.5, 0.36, 0.64, 0.24, 0.76]) for (const gap of [8, 20]) for (const side of [1, -1]) TAG_TRIES.push({ f, side, gap });
+
+  function durationTag(leg, stop, done) {
+    if (!stop.duration) return null;
+    const label = area.m ? stop.duration : `${stop.duration} · ${stop.legRef}`;
+    const w = textWidth(label, 12.5) + 12;
+    const pos = tagPos.get(leg.index) || besideLeg(leg.ps, 0.5, 1, 8, w, 20);
+    const dx = pos.x, dy = pos.y;
+    return s('g', { class: 'sch-dur', 'data-leg': leg.index, 'data-w': fmt(w), transform: `translate(${fmt(dx)} ${fmt(dy)})` }, [
+      s('rect', { x: 0, y: -10, width: w, height: 20, fill: done ? '#111' : '#fff', stroke: '#111' }),
+      s('text', { x: 6, y: 4.5, 'font-size': 12.5, 'font-weight': 700, fill: done ? '#fff' : '#111' }, [t(label)]),
+    ]);
+  }
+
+  function badge(i, last, state, cx, cy, disputed) {
+    const end = i === 0 || i === last;
+    const col = state === 'cur' ? '#111' : state === 'todo' ? TODO : BOM;
+    const fill = state === 'cur' ? '#111' : (end && state !== 'todo') ? BOM : '#fff';
+    const tcol = state === 'cur' || (end && state !== 'todo') ? '#fff' : state === 'todo' ? '#666' : BOM;
+    const r = state === 'cur' ? 14 : 12;
+    return s('g', {
+      class: 'sch-badge', 'data-step': i, role: 'button', tabindex: 0, 'aria-label': `${i + 1}번 정거장`,
+    }, [
+      s('circle', { cx, cy, r: area.m ? 22 : 18, fill: 'transparent' }),
+      end ? s('rect', { x: cx - r, y: cy - r, width: r * 2, height: r * 2, fill, stroke: col, 'stroke-width': 2 })
+        : s('circle', { cx, cy, r, fill, stroke: col, 'stroke-width': 2, 'stroke-dasharray': disputed ? '4 3' : null }),
+      s('text', { x: cx, y: cy + 4.5, 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 700, fill: tcol }, [t(i + 1)]),
+    ]);
+  }
+
+  /** Journey layer at `step`; `tArr` = how far along the leg arriving at `step` (1 = arrived). */
+  function drawJourney(tArr = 1) {
+    const g = s('g', { class: 'sch-journey' });
+    if (!journey) return g;
+    const L = legScreen();
+    const last = journey.stops.length - 1;
+    const fgPrints = [];
+    L.forEach((leg) => {
+      const stop = journey.stops[leg.index];
+      const op = leg.disputed ? 0.6 : 0.95;
+      if (!playerOpen) {
+        g.append(...trail(leg.ps, BOM, leg.disputed ? 0.6 : 0.9), arrow(leg.ps, 0.5, BOM));
+        g.append(durationTag(leg, stop, false) || '');
+        return;
+      }
+      g.append(...trail(leg.ps, TODO, leg.disputed ? 0.6 : 0.9, 3));
+      if (leg.toIndex < step) g.append(...trail(leg.ps, BOM, op));
+      else if (leg.toIndex === step && tArr > 0) g.append(...trail(planarUpTo(leg.ps, tArr), BOM, op));
+      for (const f of [0.3, 0.72]) {
+        if (leg.toIndex === step && f < tArr + 0.05) continue;
+        g.append(arrow(leg.ps, f, leg.toIndex < step ? BOM : '#8A8A8A'));
+      }
+      if (leg.toIndex <= step) {
+        const prints = planarFootprints(leg.ps, PRINT_PX);
+        const upto = leg.toIndex === step ? tArr * planarLength(leg.ps) : Infinity;
+        for (const p of prints) if (p.d <= upto) fgPrints.push(footprint(p, leg.toIndex === step ? 0.95 : 0.45));
+      }
+      g.append(durationTag(leg, stop, leg.toIndex <= step && (leg.toIndex < step || tArr >= 1)) || '');
+    });
+    g.append(...fgPrints);
+    // "경로 방향: 해석에 따라 다름" next to the first disputed leg (desktop)
+    const di = L.find(l => l.disputed);
+    if (di && !area.m) {
+      const NOTE = '경로 방향: 해석에 따라 다름';
+      const pos = tagPos.get('note') || besideLeg(di.ps, 0.5, -1, 8, textWidth(NOTE, 12) + 4, 16);
+      g.append(s('text', { x: fmt(pos.x + 2), y: fmt(pos.y + 4), class: 'sch-lbl sch-dnote', 'data-leg': di.index, 'data-w': fmt(textWidth(NOTE, 12) + 4), 'font-size': 12, 'font-weight': 700, fill: '#444' }, [t(NOTE)]));
+    }
+    // walker while a leg is being walked
+    if (playerOpen && tArr < 1) {
+      const leg = L.find(l => l.toIndex === step);
+      if (leg) {
+        const p = planarPointAt(leg.ps, tArr);
+        g.append(s('g', { class: 'sch-walker', transform: `translate(${fmt(p.x)} ${fmt(p.y)})` }, [
+          s('rect', { x: -12, y: -12, width: 24, height: 24, fill: '#fff', stroke: '#111' }),
+          s('path', { d: 'M-5 -6 h3 v6 h-3z M2 0 h3 v6 h-3z', fill: BOM }),
+        ]));
+      }
+    }
+    // numbered stops (a place visited twice keeps its first badge position; numbers per stop)
+    const seen = new Map();
+    journey.stops.forEach((st, i) => {
+      const n = nodeById.get(st.placeId);
+      if (!n) return;
+      let [cx, cy] = n.placeId === 'river-sidon' ? [X(n.x), Y(n.y)] : nodeXY(n);
+      const k = seen.get(st.placeId) || 0;
+      seen.set(st.placeId, k + 1);
+      cx += k * 28;
+      const arrived = i < step || (i === step && tArr >= 1);
+      const state = !playerOpen ? 'all' : i === step ? 'cur' : arrived ? 'done' : 'todo';
+      g.append(badge(i, last, state, cx, cy, n.disputed));
+    });
+    return g;
+  }
+
+  function drawAllJourneys() {
+    const g = s('g', { class: 'sch-alltrails' });
+    const tags = sch.tags || {};
+    for (const j of ds.journeys) {
+      if (j.view !== 'schematic') continue;
+      const ls = schematicLegs(j, sch).map(l => ({ ...l, ps: l.coords.map(P) }));
+      if (!ls.length) continue;
+      ls.forEach(l => g.append(...trail(l.ps, BOM, l.disputed ? 0.5 : 0.85)));
+      const sp = ls[0].ps[0], ep = ls[ls.length - 1].ps.slice(-1)[0];
+      g.append(s('rect', { x: sp[0] - 5, y: sp[1] - 5, width: 10, height: 10, fill: BOM, stroke: '#fff' }),
+        s('rect', { x: ep[0] - 5, y: ep[1] - 5, width: 10, height: 10, fill: '#fff', stroke: BOM, 'stroke-width': 2 }));
+      if (!area.m) {
+        const tg = tags[j.id] || { leg: 0, f: 0.5, dx: 14, dy: 0 };
+        const leg = ls[Math.min(tg.leg || 0, ls.length - 1)];
+        const p = planarPointAt(leg.ps, tg.f ?? 0.5);
+        const w = textWidth(j.title, 12.5) + 12;
+        const dx = tg.dx === 'left' ? -w - 14 : (tg.dx ?? 14);
+        const b = s('g', { class: 'sch-jtag', 'data-journey': j.id, role: 'button', tabindex: 0, 'aria-label': `${j.title} 여정 열기`, transform: `translate(${fmt(p.x + dx)} ${fmt(p.y + (tg.dy || 0))})` }, [
+          s('rect', { x: 0, y: -10, width: w, height: 20, fill: '#fff', stroke: BOM }),
+          s('text', { x: 6, y: 4.5, 'font-size': 12.5, 'font-weight': 700, fill: '#111' }, [t(j.title)]),
+        ]);
+        g.append(b);
+      }
+    }
+    return g;
+  }
+
+  // ---------- full render ----------
+  function context() {
+    const st = store.get();
+    const focus = st.selectedPlaceId && nodeById.has(st.selectedPlaceId) && !(journey && playerOpen) ? st.selectedPlaceId : null;
+    const journeyShown = !!journey;
+    const stopSteps = new Map();
+    if (journey) journey.stops.forEach((x, i) => { if (!stopSteps.has(x.placeId)) stopSteps.set(x.placeId, []); stopSteps.get(x.placeId).push(i); });
+    const focusRel = new Set(focus && !journeyShown ? relationsOf(sch, focus).map(r => r.other) : []);
+    const quiet = journeyShown || (st.view === 'journeys' && !focus);
+    const { unmapped } = visiblePlaces(index, ds, st);
+    const visible = new Set(unmapped.map(p => p.id));
+    const dim = (id) => {
+      if (journeyShown) return !stopSteps.has(id);
+      if (focus) return id !== focus && !focusRel.has(id);
+      if (st.view === 'journeys') return true;
+      return !visible.has(id);
+    };
+    return { focus: journeyShown ? null : focus, focusRel, journeyShown, stopSteps, quiet, dim, playerOpen, step };
+  }
+
+  function render() {
+    if (!root.isConnected || document.documentElement.dataset.surface !== 'schematic') return;
+    area = computeArea();
+    const A = area;
+    if (A.W < 10 || A.H < 10) return;
+    svg.setAttribute('width', A.W);
+    svg.setAttribute('height', A.H);
+    svg.setAttribute('viewBox', `0 0 ${A.W} ${A.H}`);
+    const ctx = context();
+    const st = store.get();
+    layers.base = drawBase();
+    layers.river = drawRiver(ctx.quiet, ctx.dim('river-sidon') && !ctx.focus, ctx.focus);
+    layers.rel = ctx.focus ? drawRelations(ctx.focus) : null;
+    layers.all = !journey && !arrival && !st.bridge && st.view === 'journeys' && !ctx.focus ? drawAllJourneys() : null;
+    layers.journey = journey ? drawJourney(1) : null;
+    layers.arrival = drawArrival(ctx);
+    layers.nodes = drawNodes(ctx);
+    layers.ship = s('g', { class: 'sch-ship' });
+    svg.replaceChildren(...[layers.base, layers.river, layers.rel, layers.all, layers.journey, layers.arrival, layers.nodes, layers.ship].filter(Boolean));
+    // nodes above the journey trail, but journey badges above nodes' labels
+    if (layers.journey) {
+      const badges = [...layers.journey.querySelectorAll('.sch-badge')];
+      for (const b of badges) svg.append(b);
+    }
+    if (layers.journey) placeTags();
+    placeOverlays(ctx);
+    // A running leg animation keeps going: its next frame redraws the (new) journey layer.
+    if (arrival) drawShip(arrival.t >= 1 ? 1 : 0.5 - Math.cos(Math.PI * arrival.t) / 2);
+  }
+
+  /**
+   * Move each duration tag (and the "해석에 따라 다름" note) to the first spot beside its leg that
+   * overlaps no place label, stop badge or earlier tag; remembered for the animation frames.
+   */
+  function placeTags() {
+    const L = legScreen();
+    const box = (r, pad = 2) => ({ l: r.x - pad, t: r.y - pad, r: r.x + r.width + pad, b: r.y + r.height + pad });
+    const svgBox = svg.getBoundingClientRect();
+    const rel = (r) => ({ x: r.left - svgBox.left, y: r.top - svgBox.top, width: r.width, height: r.height });
+    const obstacles = [];
+    for (const n of svg.querySelectorAll('.sch-nodes text, .sch-badge, .sch-reg')) {
+      const r = n.getBoundingClientRect();
+      if (r.width && r.height) obstacles.push(box(rel(r)));
+    }
+    const hits = (b) => obstacles.reduce((sum, o) => sum + Math.max(0, Math.min(b.r, o.r) - Math.max(b.l, o.l)) * Math.max(0, Math.min(b.b, o.b) - Math.max(b.t, o.t)), 0);
+    const items = [...svg.querySelectorAll('.sch-dur'), ...svg.querySelectorAll('.sch-dnote')];
+    tagPos = new Map();
+    for (const it of items) {
+      const leg = L.find(l => l.index === Number(it.dataset.leg));
+      if (!leg) continue;
+      const isNote = it.classList.contains('sch-dnote');
+      const w = Number(it.dataset.w), h = isNote ? 16 : 20;
+      let best = null;
+      for (const tr of TAG_TRIES) {
+        const p = besideLeg(leg.ps, tr.f, tr.side, tr.gap, w, h);
+        const b = { l: p.x, t: p.y - h / 2, r: p.x + w, b: p.y + h / 2 };
+        const inside = b.l >= 4 && b.r <= area.W - 4 && b.t >= 4 && b.b <= area.H - 4;
+        const cost = hits(b) + (inside ? 0 : 1e6);
+        if (!best || cost < best.cost) best = { cost, p, b };
+        if (cost === 0) break;
+      }
+      tagPos.set(isNote ? 'note' : leg.index, best.p);
+      obstacles.push(best.b);
+      if (isNote) { it.setAttribute('x', fmt(best.p.x + 2)); it.setAttribute('y', fmt(best.p.y + 4)); }
+      else it.setAttribute('transform', `translate(${fmt(best.p.x)} ${fmt(best.p.y)})`);
+    }
+  }
+
+  function placeOverlays(ctx) {
+    const A = area;
+    const showSide = !A.m && !ctx.journeyShown && !ctx.focus;
+    legend.hidden = !showSide;
+    inset.hidden = !(showSide && store.get().view !== 'journeys');
+    Object.assign(legend.style, { right: `${A.pad.right + 16}px`, bottom: `${A.pad.bottom + 16}px` });
+    Object.assign(inset.style, { right: `${A.pad.right + 16}px`, top: `${A.pad.top + 16}px` });
+    if (A.m) {
+      Object.assign(caption.style, { left: '10px', right: '10px', bottom: `${A.pad.bottom + 8}px`, top: 'auto' });
+      Object.assign(heading.style, { left: '10px', top: `${A.pad.top + 8}px` });
+      Object.assign(banners.style, { left: '10px', right: '10px', top: `${A.pad.top + 40}px` });
+    } else {
+      Object.assign(caption.style, { left: `${A.pad.left + 16}px`, right: 'auto', bottom: `${A.pad.bottom + 16}px`, top: 'auto' });
+      Object.assign(heading.style, { left: `${A.pad.left + 16}px`, top: `${A.pad.top + 16}px` });
+      Object.assign(banners.style, { left: `${A.pad.left + 16}px`, right: 'auto', top: `${A.pad.top + 60}px` });
+    }
+  }
+
+  function buildLegend() {
+    const sv = (w, h, kids, vb) => s('svg', { width: w, height: h, viewBox: vb || `0 0 ${w} ${h}`, 'aria-hidden': 'true' }, kids);
+    const row = (icon, label) => [icon, el('span', { text: label })];
+    legend.replaceChildren(
+      el('b', { text: '범례' }),
+      ...row(sv(26, 16, [s('path', { d: 'M-8 6 V-2 h2.5 v-2 h2 v2 h2 v-6 h3 v6 h2 v-2 h2 v2 h2.5 V6 Z', fill: BOM, stroke: '#111', 'stroke-width': 1.3 }), s('rect', { x: -1.5, y: 1.5, width: 3, height: 4.5, fill: '#fff' })], '-13 -8 26 16'), '성 (본문이 ‘성’이라 부르는 곳)'),
+      ...row(sv(26, 14, [s('text', { x: 0, y: 11, 'font-size': 11, 'font-weight': 700, 'letter-spacing': 2, fill: '#444' }, [t('땅')])]), '땅 (자간을 벌린 이름)'),
+      ...row(sv(26, 16, [s('path', { d: 'M-11 5 Q-4 -9 0 -8 Q5 -8 11 5 Z', fill: '#E1DFD8', stroke: '#555', 'stroke-width': 1.2 })], '-13 -9 26 16'), '언덕·산'),
+      ...row(sv(26, 14, [s('ellipse', { cx: 13, cy: 7, rx: 10, ry: 4.8, fill: '#DCE6EC', stroke: SEA, 'stroke-width': 1.3 })]), '물'),
+      ...row(sv(26, 10, [s('path', { d: 'M1 5h24', stroke: BOM, 'stroke-width': 3.4, 'stroke-linecap': 'round', 'stroke-dasharray': '0.1 7' })]), '여정 경로 (걸어서)'),
+      ...row(sv(26, 8, [s('path', { d: 'M0 4h26', stroke: BOM, 'stroke-width': 2, 'stroke-dasharray': '5 4' })]), '해석에 따라 다름 · 위치 추정'),
+      ...row(sv(26, 14, [s('rect', { x: 1, y: 2, width: 24, height: 10, fill: 'url(#sch-stp)', stroke: '#777', 'stroke-dasharray': '1 2' })]), '광야'),
+      ...row(sv(26, 14, [s('path', { d: 'M4 12 L13 3 L22 12', fill: 'none', stroke: '#555', 'stroke-width': 1.2 })]), '높은 땅 (‘올라가다’)'),
+    );
+    const ref = (r) => el('a', { class: 'sch-ref', href: refUrl(r), target: '_blank', rel: 'noopener', text: r });
+    inset.replaceChildren(
+      el('div', { class: 'sch-inset__h' }, [el('b', { text: '높낮이' }), el('span', { text: '본문의 ‘올라가다·내려가다’' })]),
+      sv(246, 104, [
+        s('path', { d: 'M10 84 H96 L150 34 H236', fill: 'none', stroke: '#111', 'stroke-width': 1.5 }),
+        s('path', { d: 'M150 34 V96 M96 84 V96', stroke: '#DADAD6' }),
+        s('text', { x: 12, y: 76, 'font-size': 13, 'font-weight': 800 }, [t('제이라헤믈라')]),
+        s('text', { x: 236, y: 26, 'font-size': 13, 'font-weight': 800, 'text-anchor': 'end' }, [t('니파이 땅')]),
+        s('path', { d: 'M108 68 L138 40', stroke: BOM, 'stroke-width': 2 }), s('path', { d: 'M130 40 L138 40 L138 48', fill: 'none', stroke: BOM, 'stroke-width': 2 }),
+        s('text', { x: 112, y: 50, 'font-size': 12, 'font-weight': 700, fill: BOM, 'text-anchor': 'end' }, [t('올라감')]),
+        s('text', { x: 158, y: 62, 'font-size': 12, 'font-weight': 700, fill: '#5E5E5E' }, [t('내려옴')]),
+        s('path', { d: 'M152 52 L128 76', stroke: '#5E5E5E', 'stroke-width': 1.5 }), s('path', { d: 'M128 68 L128 76 L136 76', fill: 'none', stroke: '#5E5E5E', 'stroke-width': 1.5 }),
+      ]),
+      el('div', { class: 'sch-inset__src' }, [
+        el('span', { text: '올라감 ' }), ref('옴 1:27–28'), t(' '), ref('모사 7:1–4'), t(' '), ref('앨 17:8'), el('br'),
+        el('span', { text: '내려옴 ' }), ref('옴 1:13'), t(' '), ref('모사 7:6'), el('span', { text: ' · 높이 차는 상대적' }),
+      ]),
+    );
+  }
+
+  // ---------- interaction ----------
+  function activate(target) {
+    const b = target.closest('.sch-badge');
+    if (b && journey) {
+      const i = Number(b.dataset.step);
+      const steps = journey.stops.map((x, k) => (x.placeId === journey.stops[i].placeId ? k : -1)).filter(k => k >= 0);
+      stopClick(steps.includes(i) ? [i] : steps);
+      return true;
+    }
+    const jt = target.closest('.sch-jtag');
+    if (jt) { store.set({ selectedJourneyId: jt.dataset.journey, step: 0, player: false }); return true; }
+    const nd = target.closest('.sch-node');
+    if (nd) {
+      const id = nd.dataset.place;
+      const st = store.get();
+      store.set({ selectedPlaceId: id, player: false, ...(st.selectedJourneyId ? {} : { view: 'places' }) });
+      return true;
+    }
+    return false;
+  }
+  svg.addEventListener('click', (e) => { activate(e.target); });
+  svg.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    if (activate(e.target)) { e.preventDefault(); e.stopPropagation(); }
+  });
+
+  // ---------- journey API (driven by the player) ----------
+  function cancelAnim() { if (raf) cancelAnimationFrame(raf); raf = 0; }
+
+  function swapJourneyLayer(tArr) {
+    if (!area || !layers.journey) return;
+    const fresh = drawJourney(tArr);
+    // badges were lifted above the nodes; rebuild both parts in place
+    for (const b of svg.querySelectorAll(':scope > .sch-badge')) b.remove();
+    layers.journey.replaceWith(fresh);
+    layers.journey = fresh;
+    for (const b of [...fresh.querySelectorAll('.sch-badge')]) svg.append(b);
+  }
+
+  /** Duration of a leg animation: a little longer for long trails, never above 3.2 s. */
+  const legMs = (px) => Math.min(3200, Math.round(1500 + 6 * Math.sqrt(px) * 10));
+
+  const api = {
+    root, heading,
+    render,
+    isSchematicId,
+    showJourney(j) {
+      cancelAnim();
+      journey = j;
+      legs = schematicLegs(j, sch);
+      arrival = null;
+      render();
+    },
+    clearJourney() {
+      cancelAnim();
+      journey = null;
+      legs = [];
+      render();
+    },
+    /** Shows `stepN`; animates the arriving leg when asked. Returns the animation length in ms. */
+    setStep(stepN, { player, animate }) {
+      cancelAnim();
+      step = stepN;
+      playerOpen = !!player;
+      if (document.documentElement.dataset.surface !== 'schematic' || !area) { render(); return 0; }
+      render();
+      const leg = legs.find(l => l.toIndex === stepN);
+      if (!animate || !leg || !playerOpen || reducedMotion()) return 0;
+      const ms = legMs(planarLength(leg.coords.map(P)));
+      const t0 = performance.now();
+      const tick = (now) => {
+        const u = Math.min(1, (now - t0) / ms);
+        swapJourneyLayer(0.5 - Math.cos(Math.PI * u) / 2);
+        if (u < 1) raf = requestAnimationFrame(tick); else raf = 0;
+      };
+      swapJourneyLayer(0);
+      raf = requestAnimationFrame(tick);
+      return ms;
+    },
+    onStopClick(fn) { stopClick = fn; },
+    /** Lehi bridge: a ship sails in from the open sea to the dashed landfall marker. */
+    playArrival() {
+      arrival = { t: reducedMotion() ? 1 : 0 };
+      render();
+      if (arrival.t >= 1) return 0;
+      const ms = 1800;
+      const t0 = performance.now();
+      const tick = (now) => {
+        if (!arrival) return;
+        arrival.t = Math.min(1, (now - t0) / ms);
+        drawShip(0.5 - Math.cos(Math.PI * arrival.t) / 2);
+        if (arrival.t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+      return ms;
+    },
+    endArrival() { arrival = null; render(); },
+    banners,
+  };
+
+  function drawShip(u) {
+    const a = sch.arrival;
+    if (!a || !layers.ship || !area) return;
+    const from = P(a.from), to = P([a.x, a.y]);
+    const path = smoothPath([from, [from[0] + (to[0] - from[0]) * 0.55, from[1] + (to[1] - from[1]) * 0.35], to], 12);
+    const ps = planarUpTo(path, Math.max(0.001, u));
+    const end = planarPointAt(path, Math.min(u, 0.93));
+    layers.ship.replaceChildren(
+      s('path', { d: dOf(ps), fill: 'none', stroke: '#111', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-dasharray': '0.1 6' }),
+      s('g', { transform: `translate(${fmt(end.x)} ${fmt(end.y)}) rotate(${fmt(end.angle)})` }, [
+        s('path', { d: 'M-11 -1 H9 L5 5 H-8 Z', fill: '#fff', stroke: '#111', 'stroke-width': 1.5 }),
+        s('path', { d: 'M-1 -1 V-13 L7 -3 Z', fill: '#111' }),
+      ]),
+    );
+  }
+
+  return api;
+}
