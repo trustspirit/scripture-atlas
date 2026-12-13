@@ -14,15 +14,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "경전 안내서: 예루살렘",
+        "label": "교회 · 경전 안내서: 예루살렘",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jerusalem?lang=kor"
       },
       {
-        "label": "Wikipedia: East Jerusalem (영문)",
+        "label": "기타 · Wikipedia: East Jerusalem (영문)",
         "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
       }
     ],
@@ -55,23 +55,23 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 누가복음 2장 (다윗의 성읍, 눅 2:4)",
+        "label": "교회 · 복음 자료실: 누가복음 2장 (다윗의 성읍, 눅 2:4)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
       },
       {
-        "label": "BYU Studies: Dating the Birth of Christ (영문)",
+        "label": "BYU · BYU Studies: Dating the Birth of Christ (영문)",
         "url": "https://byustudies.byu.edu/article/dating-the-birth-of-christ"
       },
       {
-        "label": "BYU Studies: When Was Jesus Born? (영문)",
+        "label": "BYU · BYU Studies: When Was Jesus Born? (영문)",
         "url": "https://byustudies.byu.edu/article/when-was-jesus-born-a-response-to-a-recent-proposal"
       },
       {
-        "label": "Wikipedia: Bethlehem (영문)",
+        "label": "기타 · Wikipedia: Bethlehem (영문)",
         "url": "https://en.wikipedia.org/wiki/Bethlehem"
       }
     ],
@@ -96,11 +96,11 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 누가복음 2장",
+        "label": "교회 · 복음 자료실: 누가복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
       }
     ],
@@ -126,23 +126,23 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 요한복음 2장",
+        "label": "교회 · 복음 자료실: 요한복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=kor"
       },
       {
-        "label": "Biblical Archaeology Society: Where Did Jesus Turn Water into Wine? (영문)",
+        "label": "기타 · Biblical Archaeology Society: Where Did Jesus Turn Water into Wine? (영문)",
         "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-places/where-did-jesus-turn-water-into-wine/"
       },
       {
-        "label": "Biblical Archaeology Society: A Wedding at Cana—Whose and Where? (영문)",
+        "label": "기타 · Biblical Archaeology Society: A Wedding at Cana—Whose and Where? (영문)",
         "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/mark-and-john-a-wedding-at-cana-whose-and-where/"
       },
       {
-        "label": "BYU RSC: Understanding the Physical and Metaphysical Geography of the New Testament (영문)",
+        "label": "BYU · RSC: Understanding the Physical and Metaphysical Geography of the New Testament (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ],
@@ -175,15 +175,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 가버나움",
+        "label": "교회 · 성경 사전(영문): Capernaum",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/capernaum?lang=eng"
       },
       {
-        "label": "복음 자료실: 누가복음 4장",
+        "label": "교회 · 복음 자료실: 누가복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=kor"
       }
     ],
@@ -209,19 +209,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 벳새다",
+        "label": "교회 · 성경 사전(영문): Bethsaida",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethsaida?lang=eng"
       },
       {
-        "label": "복음 자료실: 요한복음 1장",
+        "label": "교회 · 복음 자료실: 요한복음 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
       },
       {
-        "label": "복음 자료실: 누가복음 9장",
+        "label": "교회 · 복음 자료실: 누가복음 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/9?lang=kor"
       }
     ],
@@ -254,19 +254,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 갈릴리 바다",
+        "label": "교회 · 성경 사전(영문): Galilee, Sea of",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/galilee-sea-of?lang=eng"
       },
       {
-        "label": "복음 자료실: 요한복음 6장",
+        "label": "교회 · 복음 자료실: 요한복음 6장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/6?lang=kor"
       },
       {
-        "label": "복음 자료실: 마태복음 4장",
+        "label": "교회 · 복음 자료실: 마태복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
       }
     ],
@@ -291,15 +291,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 나인",
+        "label": "교회 · 성경 사전(영문): Nain",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nain?lang=eng"
       },
       {
-        "label": "복음 자료실: 누가복음 7장",
+        "label": "교회 · 복음 자료실: 누가복음 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=kor"
       }
     ],
@@ -331,19 +331,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 가이사랴 빌립보",
+        "label": "교회 · 성경 사전(영문): Caesarea Philippi",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caesarea-philippi?lang=eng"
       },
       {
-        "label": "복음 자료실: 마태복음 16장",
+        "label": "교회 · 복음 자료실: 마태복음 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=kor"
       },
       {
-        "label": "Wikipedia: Banias (영문)",
+        "label": "기타 · Wikipedia: Banias (영문)",
         "url": "https://en.wikipedia.org/wiki/Banias"
       }
     ],
@@ -370,27 +370,27 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0) — 헤르몬 산 좌표만 사용",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0) — 헤르몬 산 좌표만 사용",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 변형의 산",
+        "label": "교회 · 성경 사전(영문): Transfiguration, Mount of",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/transfiguration-mount-of?lang=eng"
       },
       {
-        "label": "복음 자료실: 마태복음 17장",
+        "label": "교회 · 복음 자료실: 마태복음 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/17?lang=kor"
       },
       {
-        "label": "복음 자료실: 성경 지도 11. 신약 시대의 성지 (영문)",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=eng"
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       },
       {
-        "label": "교회 교재 Jesus the Christ 23장: 변형 (영문)",
+        "label": "교회 · 교회 교재 Jesus the Christ 23장: 변형 (영문)",
         "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-23?lang=eng"
       },
       {
-        "label": "Wikipedia: Mount Hermon (영문)",
+        "label": "기타 · Wikipedia: Mount Hermon (영문)",
         "url": "https://en.wikipedia.org/wiki/Mount_Hermon"
       }
     ],
@@ -417,15 +417,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 수가",
+        "label": "교회 · 성경 사전(영문): Sychar",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sychar?lang=eng"
       },
       {
-        "label": "복음 자료실: 요한복음 4장",
+        "label": "교회 · 복음 자료실: 요한복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
       }
     ],
@@ -452,15 +452,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 베다바라",
+        "label": "교회 · 성경 사전(영문): Bethabara",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethabara?lang=eng"
       },
       {
-        "label": "복음 자료실: 요한복음 1장",
+        "label": "교회 · 복음 자료실: 요한복음 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
       }
     ],
@@ -486,19 +486,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 두로",
+        "label": "교회 · 성경 사전(영문): Tyre",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/tyre?lang=eng"
       },
       {
-        "label": "복음 자료실: 마태복음 15장",
+        "label": "교회 · 복음 자료실: 마태복음 15장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=kor"
       },
       {
-        "label": "복음 자료실: 사도행전 21장",
+        "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
       }
     ],
@@ -523,15 +523,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 시돈",
+        "label": "교회 · 성경 사전(영문): Sidon",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sidon?lang=eng"
       },
       {
-        "label": "복음 자료실: 사도행전 27장",
+        "label": "교회 · 복음 자료실: 사도행전 27장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
       }
     ],
@@ -569,19 +569,19 @@
     ],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 여리고",
+        "label": "교회 · 성경 사전(영문): Jericho",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jericho?lang=eng"
       },
       {
-        "label": "복음 자료실: 누가복음 19장",
+        "label": "교회 · 복음 자료실: 누가복음 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/19?lang=kor"
       },
       {
-        "label": "Wikipedia: Tulul Abu el-Alayiq (영문)",
+        "label": "기타 · Wikipedia: Tulul Abu el-Alayiq (영문)",
         "url": "https://en.wikipedia.org/wiki/Tulul_Abu_el-Alayiq"
       }
     ],
@@ -612,19 +612,19 @@
     ],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 베다니",
+        "label": "교회 · 성경 사전(영문): Bethany",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethany?lang=eng"
       },
       {
-        "label": "복음 자료실: 요한복음 11장",
+        "label": "교회 · 복음 자료실: 요한복음 11장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=kor"
       },
       {
-        "label": "복음 자료실: 요한복음 12장",
+        "label": "교회 · 복음 자료실: 요한복음 12장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
       }
     ],
@@ -661,19 +661,19 @@
     ],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 감람 산",
+        "label": "교회 · 성경 사전(영문): Olives, Mount of, or Olivet",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/olives-mount-of?lang=eng"
       },
       {
-        "label": "복음 자료실: 마태복음 24장",
+        "label": "교회 · 복음 자료실: 마태복음 24장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=kor"
       },
       {
-        "label": "Wikipedia: East Jerusalem (영문)",
+        "label": "기타 · Wikipedia: East Jerusalem (영문)",
         "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
       }
     ],
@@ -712,19 +712,19 @@
     ],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 겟세마네",
+        "label": "교회 · 성경 사전(영문): Gethsemane",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gethsemane?lang=eng"
       },
       {
-        "label": "복음 자료실: 마태복음 26장",
+        "label": "교회 · 복음 자료실: 마태복음 26장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
       },
       {
-        "label": "Wikipedia: East Jerusalem (영문)",
+        "label": "기타 · Wikipedia: East Jerusalem (영문)",
         "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
       }
     ],
@@ -763,31 +763,31 @@
     ],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 골고다",
+        "label": "교회 · 성경 사전(영문): Golgotha",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/golgotha?lang=eng"
       },
       {
-        "label": "복음 자료실: 마태복음 27장",
+        "label": "교회 · 복음 자료실: 마태복음 27장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
       },
       {
-        "label": "BYU RSC: Revisiting Golgotha and the Garden Tomb (영문)",
+        "label": "BYU · RSC: Revisiting Golgotha and the Garden Tomb (영문)",
         "url": "https://rsc.byu.edu/vol-4-no-1-2003/revisiting-golgotha-garden-tomb"
       },
       {
-        "label": "BYU Studies: Dating the Death of Jesus Christ (영문)",
+        "label": "BYU · BYU Studies: Dating the Death of Jesus Christ (영문)",
         "url": "https://byustudies.byu.edu/article/dating-the-death-of-jesus-christ"
       },
       {
-        "label": "Ensign 2020년 1월: Seeing the Lord's Hand (영문)",
+        "label": "교회 · Ensign 2020년 1월: Seeing the Lord's Hand (영문)",
         "url": "https://www.churchofjesuschrist.org/study/ensign/2020/01/seeing-the-lords-hand?lang=eng"
       },
       {
-        "label": "Wikipedia: East Jerusalem (영문)",
+        "label": "기타 · Wikipedia: East Jerusalem (영문)",
         "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
       }
     ],
@@ -825,15 +825,15 @@
     ],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 다메섹",
+        "label": "교회 · 성경 사전(영문): Damascus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/damascus?lang=eng"
       },
       {
-        "label": "복음 자료실: 사도행전 9장",
+        "label": "교회 · 복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
       }
     ],
@@ -858,15 +858,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 사도행전 9장",
+        "label": "교회 · 복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
       },
       {
-        "label": "Wikipedia: Lod (영문)",
+        "label": "기타 · Wikipedia: Lod (영문)",
         "url": "https://en.wikipedia.org/wiki/Lod"
       }
     ],
@@ -898,19 +898,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 욥바",
+        "label": "교회 · 성경 사전(영문): Joppa",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/joppa?lang=eng"
       },
       {
-        "label": "복음 자료실: 사도행전 9장",
+        "label": "교회 · 복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
       },
       {
-        "label": "복음 자료실: 사도행전 10장",
+        "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
       }
     ],
@@ -935,15 +935,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 가이사랴",
+        "label": "교회 · 성경 사전(영문): Caesarea",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caesarea?lang=eng"
       },
       {
-        "label": "복음 자료실: 사도행전 10장",
+        "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
       }
     ],
@@ -973,19 +973,19 @@
     ],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 사마리아",
+        "label": "교회 · 성경 사전(영문): Samaria",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/samaria?lang=eng"
       },
       {
-        "label": "복음 자료실: 사도행전 8장",
+        "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
       },
       {
-        "label": "Wikipedia: Sebastia (영문)",
+        "label": "기타 · Wikipedia: Sebastia (영문)",
         "url": "https://en.wikipedia.org/wiki/Sebastia,_Nablus"
       }
     ],
@@ -1011,19 +1011,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 가사",
+        "label": "교회 · 성경 사전(영문): Gaza",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gaza?lang=eng"
       },
       {
-        "label": "복음 자료실: 사도행전 8장",
+        "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
       },
       {
-        "label": "Wikipedia: Gaza City (영문)",
+        "label": "기타 · Wikipedia: Gaza City (영문)",
         "url": "https://en.wikipedia.org/wiki/Gaza_City"
       }
     ],
@@ -1049,15 +1049,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 아소도",
+        "label": "교회 · 성경 사전(영문): Azotus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/azotus?lang=eng"
       },
       {
-        "label": "복음 자료실: 사도행전 8장",
+        "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
       }
     ],
@@ -1082,15 +1082,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 안디옥",
+        "label": "교회 · 성경 사전(영문): Antioch",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/antioch?lang=eng"
       },
       {
-        "label": "복음 자료실: 사도행전 13장",
+        "label": "교회 · 복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
       }
     ],
@@ -1115,15 +1115,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 사도행전 13장",
+        "label": "교회 · 복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
       },
       {
-        "label": "Wikipedia: Seleucia Pieria (영문)",
+        "label": "기타 · Wikipedia: Seleucia Pieria (영문)",
         "url": "https://en.wikipedia.org/wiki/Seleucia_Pieria"
       }
     ],
@@ -1149,23 +1149,23 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 세겜",
+        "label": "교회 · 성경 사전(영문): Shechem",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shechem?lang=eng"
       },
       {
-        "label": "복음 자료실: 창세기 12장",
+        "label": "교회 · 복음 자료실: 창세기 12장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
       },
       {
-        "label": "복음 자료실: 창세기 33장",
+        "label": "교회 · 복음 자료실: 창세기 33장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
       },
       {
-        "label": "복음 자료실: 여호수아 24장",
+        "label": "교회 · 복음 자료실: 여호수아 24장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=kor"
       }
     ],
@@ -1191,19 +1191,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 벧엘",
+        "label": "교회 · 성경 사전(영문): Bethel",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethel?lang=eng"
       },
       {
-        "label": "복음 자료실: 창세기 28장",
+        "label": "교회 · 복음 자료실: 창세기 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
       },
       {
-        "label": "복음 자료실: 창세기 35장",
+        "label": "교회 · 복음 자료실: 창세기 35장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
       }
     ],
@@ -1230,23 +1230,23 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 아이와 하이",
+        "label": "교회 · 성경 사전(영문): Ai and Hai",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ai-and-hai?lang=eng"
       },
       {
-        "label": "복음 자료실: 창세기 13장",
+        "label": "교회 · 복음 자료실: 창세기 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
       },
       {
-        "label": "복음 자료실: 여호수아 7장",
+        "label": "교회 · 복음 자료실: 여호수아 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/7?lang=kor"
       },
       {
-        "label": "복음 자료실: 여호수아 8장",
+        "label": "교회 · 복음 자료실: 여호수아 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
       }
     ],
@@ -1279,31 +1279,31 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 헤브론",
+        "label": "교회 · 성경 사전(영문): Hebron",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hebron?lang=eng"
       },
       {
-        "label": "성경 사전(영문): 막벨라",
+        "label": "교회 · 성경 사전(영문): Machpelah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/machpelah?lang=eng"
       },
       {
-        "label": "성경 사전(영문): 마므레",
+        "label": "교회 · 성경 사전(영문): Mamre",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mamre?lang=eng"
       },
       {
-        "label": "복음 자료실: 창세기 13장",
+        "label": "교회 · 복음 자료실: 창세기 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
       },
       {
-        "label": "복음 자료실: 창세기 23장",
+        "label": "교회 · 복음 자료실: 창세기 23장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/23?lang=kor"
       },
       {
-        "label": "복음 자료실: 사무엘하 5장",
+        "label": "교회 · 복음 자료실: 사무엘하 5장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/5?lang=kor"
       }
     ],
@@ -1336,23 +1336,23 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 브엘세바",
+        "label": "교회 · 성경 사전(영문): Beersheba",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng"
       },
       {
-        "label": "복음 자료실: 창세기 21장",
+        "label": "교회 · 복음 자료실: 창세기 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
       },
       {
-        "label": "복음 자료실: 창세기 28장",
+        "label": "교회 · 복음 자료실: 창세기 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
       },
       {
-        "label": "복음 자료실: 열왕기상 19장",
+        "label": "교회 · 복음 자료실: 열왕기상 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
       }
     ],
@@ -1386,19 +1386,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 모리아",
+        "label": "교회 · 성경 사전(영문): Moriah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/moriah?lang=eng"
       },
       {
-        "label": "복음 자료실: 창세기 22장",
+        "label": "교회 · 복음 자료실: 창세기 22장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=kor"
       },
       {
-        "label": "복음 자료실: 역대하 3장",
+        "label": "교회 · 복음 자료실: 역대하 3장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/3?lang=kor"
       }
     ],
@@ -1431,15 +1431,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 도단",
+        "label": "교회 · 성경 사전(영문): Dothan",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dothan?lang=eng"
       },
       {
-        "label": "복음 자료실: 창세기 37장",
+        "label": "교회 · 복음 자료실: 창세기 37장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
       }
     ],
@@ -1466,19 +1466,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 야곱",
+        "label": "교회 · 성경 사전(영문): Jacob",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jacob?lang=eng"
       },
       {
-        "label": "복음 자료실: 창세기 32장",
+        "label": "교회 · 복음 자료실: 창세기 32장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=kor"
       },
       {
-        "label": "복음 자료실: 창세기 33장",
+        "label": "교회 · 복음 자료실: 창세기 33장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
       }
     ],
@@ -1505,19 +1505,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 에돔",
+        "label": "교회 · 성경 사전(영문): Edom",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng"
       },
       {
-        "label": "복음 자료실: 민수기 20장",
+        "label": "교회 · 복음 자료실: 민수기 20장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=kor"
       },
       {
-        "label": "복음 자료실: 민수기 21장",
+        "label": "교회 · 복음 자료실: 민수기 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
       }
     ],
@@ -1544,15 +1544,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 느보",
+        "label": "교회 · 성경 사전(영문): Nebo",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nebo?lang=eng"
       },
       {
-        "label": "복음 자료실: 민수기 21장",
+        "label": "교회 · 복음 자료실: 민수기 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
       }
     ],
@@ -1586,15 +1586,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 느보",
+        "label": "교회 · 성경 사전(영문): Nebo",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nebo?lang=eng"
       },
       {
-        "label": "복음 자료실: 신명기 34장",
+        "label": "교회 · 복음 자료실: 신명기 34장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=kor"
       }
     ],
@@ -1621,23 +1621,23 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 싯딤",
+        "label": "교회 · 성경 사전(영문): Shittim",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shittim?lang=eng"
       },
       {
-        "label": "복음 자료실: 민수기 22장",
+        "label": "교회 · 복음 자료실: 민수기 22장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/22?lang=kor"
       },
       {
-        "label": "복음 자료실: 민수기 25장",
+        "label": "교회 · 복음 자료실: 민수기 25장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/25?lang=kor"
       },
       {
-        "label": "복음 자료실: 여호수아 3장",
+        "label": "교회 · 복음 자료실: 여호수아 3장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/3?lang=kor"
       }
     ],
@@ -1664,19 +1664,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 길갈",
+        "label": "교회 · 성경 사전(영문): Gilgal",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilgal?lang=eng"
       },
       {
-        "label": "복음 자료실: 여호수아 4장",
+        "label": "교회 · 복음 자료실: 여호수아 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/4?lang=kor"
       },
       {
-        "label": "복음 자료실: 여호수아 5장",
+        "label": "교회 · 복음 자료실: 여호수아 5장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/5?lang=kor"
       }
     ],
@@ -1709,15 +1709,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 여리고",
+        "label": "교회 · 성경 사전(영문): Jericho",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jericho?lang=eng"
       },
       {
-        "label": "복음 자료실: 여호수아 6장",
+        "label": "교회 · 복음 자료실: 여호수아 6장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/6?lang=kor"
       }
     ],
@@ -1743,19 +1743,19 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 기브온",
+        "label": "교회 · 성경 사전(영문): Gibeon, Gibeonites",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gibeon?lang=eng"
       },
       {
-        "label": "복음 자료실: 여호수아 9장",
+        "label": "교회 · 복음 자료실: 여호수아 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/9?lang=kor"
       },
       {
-        "label": "복음 자료실: 여호수아 10장",
+        "label": "교회 · 복음 자료실: 여호수아 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
       }
     ],
@@ -1788,11 +1788,11 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 여호수아 11장",
+        "label": "교회 · 복음 자료실: 여호수아 11장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/11?lang=kor"
       }
     ],
@@ -1825,15 +1825,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 실로",
+        "label": "교회 · 성경 사전(영문): Shiloh",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shiloh?lang=eng"
       },
       {
-        "label": "복음 자료실: 여호수아 18장",
+        "label": "교회 · 복음 자료실: 여호수아 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/18?lang=kor"
       }
     ],
@@ -1859,15 +1859,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 에발 산",
+        "label": "교회 · 성경 사전(영문): Ebal, Mount",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ebal-mount?lang=eng"
       },
       {
-        "label": "복음 자료실: 여호수아 8장",
+        "label": "교회 · 복음 자료실: 여호수아 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
       }
     ],
@@ -1894,15 +1894,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 열왕기상 17장",
+        "label": "교회 · 복음 자료실: 열왕기상 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
       },
       {
-        "label": "성경 사전(영문): 엘리야",
+        "label": "교회 · 성경 사전(영문): Elijah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elijah?lang=eng"
       }
     ],
@@ -1928,15 +1928,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 사르밧",
+        "label": "교회 · 성경 사전(영문): Zarephath",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/zarephath?lang=eng"
       },
       {
-        "label": "복음 자료실: 열왕기상 17장",
+        "label": "교회 · 복음 자료실: 열왕기상 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
       }
     ],
@@ -1962,15 +1962,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 갈멜",
+        "label": "교회 · 성경 사전(영문): Carmel",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/carmel?lang=eng"
       },
       {
-        "label": "복음 자료실: 열왕기상 18장",
+        "label": "교회 · 복음 자료실: 열왕기상 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
       }
     ],
@@ -2003,15 +2003,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 이스르엘",
+        "label": "교회 · 성경 사전(영문): Jezreel",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jezreel?lang=eng"
       },
       {
-        "label": "복음 자료실: 열왕기상 18장",
+        "label": "교회 · 복음 자료실: 열왕기상 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
       }
     ],
@@ -2038,15 +2038,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 열왕기하 14장",
+        "label": "교회 · 복음 자료실: 열왕기하 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/14?lang=kor"
       },
       {
-        "label": "성경 연대표 — 구약(영문)",
+        "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
       }
     ],
@@ -2072,15 +2072,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 자료실: 사무엘상 17장",
+        "label": "교회 · 복음 자료실: 사무엘상 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=kor"
       },
       {
-        "label": "복음 자료실: 여호수아 10장",
+        "label": "교회 · 복음 자료실: 여호수아 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
       }
     ],
@@ -2106,15 +2106,15 @@
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "성경 사전(영문): 길보아",
+        "label": "교회 · 성경 사전(영문): Gilboa",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilboa?lang=eng"
       },
       {
-        "label": "복음 자료실: 사무엘상 31장",
+        "label": "교회 · 복음 자료실: 사무엘상 31장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
       }
     ],
