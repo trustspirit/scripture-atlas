@@ -1,1 +1,136 @@
-[]
+[
+  {
+    "id": "liverpool",
+    "nameKo": "리버풀",
+    "nameEn": "Liverpool",
+    "coord": [
+      -2.9917,
+      53.4072
+    ],
+    "certainty": "known",
+    "summary": "1837년 첫 후기 성도 선교사들이 영국에 처음 내린 항구.",
+    "background": "교회의 영국 연대기는 히버 시 킴볼과 올슨 하이드가 이끈 첫 선교사 일행이 1837년 7월 20일 리버풀에 도착했다고 기록한다. BYU 자료는 리버풀이 영국의 주요 항구이자 많은 이민자가 떠나는 항구였고, 선교사들이 사흘 뒤 역마차로 프레스턴에 갔다고 설명한다. 1840년 1월 11일에는 윌포드 우드럽과 존 테일러가 십이사도 가운데 처음으로 리버풀에 도착했으며, 같은 해 6월 6일 첫 개종자 일행이 이곳에서 미국으로 떠났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · Global Histories: England Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
+      },
+      {
+        "label": "교회 · 「엔사인」 1987년 7월: “A Great Work Done in That Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1987/07/a-great-work-done-in-that-land?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “The Church in Britain before 1840” (영문)",
+        "url": "https://rsc.byu.edu/field-white/church-britain-before-1840"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “Wilford Woodruff’s Mission to the Three Counties” (영문)",
+        "url": "https://rsc.byu.edu/field-white/wilford-woodruffs-mission-three-counties"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Liverpool (영문)",
+        "url": "https://en.wikipedia.org/wiki/Liverpool"
+      }
+    ],
+    "modern": {
+      "nameKo": "리버풀",
+      "nameEn": "Liverpool",
+      "country": "영국",
+      "note": "잉글랜드 머지사이드."
+    }
+  },
+  {
+    "id": "preston",
+    "nameKo": "프레스턴",
+    "nameEn": "Preston, Lancashire",
+    "coord": [
+      -2.699,
+      53.759
+    ],
+    "certainty": "known",
+    "summary": "1837년 영국에서 첫 침례와 첫 지부가 이루어진 랭커셔의 공업 도시.",
+    "background": "「성도들」은 프레스턴을 리블강이 가로지르는 영국 서부의 산업 중심지로 묘사하며, 선교사들이 도착한 날 선거 현수막에 적힌 “진리는 이기리”라는 문구를 보았다고 전한다. 교회의 영국 연대기에 따르면 히버 시 킴볼은 1837년 7월 23일 조셉 필딩의 형 제임스 필딩의 복스홀 예배당에서 설교했고, 7월 30일 아홉 사람이 리블강에서 침례를 받았으며, 8월 6일 영국 첫 지부가 조직되었다. 「Global Histories」는 결국 프레스턴에서 1,500명이 넘는 사람이 교회에 들어왔다고 설명한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 24장 “진리는 이기리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      },
+      {
+        "label": "교회 · Global Histories: England Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
+      },
+      {
+        "label": "교회 · Global Histories: “Opening the British Isles” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-01-opening-the-british-isles?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “The Church in Britain before 1840” (영문)",
+        "url": "https://rsc.byu.edu/field-white/church-britain-before-1840"
+      },
+      {
+        "label": "좌표 · Wikipedia: Preston (영문)",
+        "url": "https://en.wikipedia.org/wiki/Preston,_Lancashire"
+      }
+    ],
+    "modern": {
+      "nameKo": "프레스턴",
+      "nameEn": "Preston",
+      "country": "영국",
+      "note": "잉글랜드 랭커셔."
+    }
+  },
+  {
+    "id": "benbow-farm",
+    "nameKo": "벤보우 농장 (힐 팜)",
+    "nameEn": "Benbow Farm (Hill Farm), Castle Frome",
+    "coord": [
+      -2.47792,
+      52.10584
+    ],
+    "certainty": "known",
+    "certaintyNote": "지도의 점은 오픈스트리트맵의 캐슬 프롬 힐 팜 위치이다.",
+    "summary": "1840년 윌포드 우드럽이 형제 연합회 사람들에게 복음을 전하고 침례를 준 헤리퍼드셔의 농장.",
+    "background": "「성도들」은 윌포드 우드럽이 스태퍼드셔에서 더 남쪽으로 가라는 영의 인도를 받고 윌리엄 벤보우와 함께 존과 제인 벤보우의 농장에 갔다고 전한다. BYU 자료에 따르면 그는 1840년 3월 3일 울버햄프턴과 우스터를 거쳐 캐슬 프롬의 벤보우 농장에 이르렀고, 농장 연못에서 많은 침례를 베풀었다. 벤보우 부부는 형제 연합회에 속해 있었고, 우드럽은 3월 17일 갯필드 엘름 예배당에서 설교했으며 몇 달 만에 헤리퍼드셔에서 천 명 넘게 침례를 주었다. 형제 연합회는 갯필드 엘름 예배당을 교회에 넘겨주었고, 이는 유럽에서 교회가 소유한 첫 집회소가 되었다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "교회 · 경전 안내서: 우드럽, 윌포드",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/woodruff-wilford?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “Wilford Woodruff’s Mission to the Three Counties” (영문)",
+        "url": "https://rsc.byu.edu/field-white/wilford-woodruffs-mission-three-counties"
+      },
+      {
+        "label": "교회 · Global Histories: “The United Brethren” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-02-the-united-brethren?lang=eng"
+      },
+      {
+        "label": "교회 · Global Histories: England Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
+      },
+      {
+        "label": "좌표 · OpenStreetMap: Hill Farm, Castle Frome",
+        "url": "https://www.openstreetmap.org/way/225499069"
+      }
+    ],
+    "modern": {
+      "nameKo": "힐 팜 (캐슬 프롬)",
+      "nameEn": "Hill Farm, Castle Frome",
+      "country": "영국",
+      "note": "잉글랜드 헤리퍼드셔, 레드버리 북쪽."
+    }
+  }
+]

@@ -260,5 +260,826 @@
       "country": "미국",
       "note": "펜실베이니아주 사스케하나 군. 옛 하모니."
     }
+  },
+  {
+    "id": "fayette-ny",
+    "nameKo": "페이에트 (피터 휘트머 일세 농장)",
+    "nameEn": "Fayette, New York",
+    "coord": [
+      -76.86978,
+      42.86597
+    ],
+    "certainty": "known",
+    "summary": "몰몬경 번역이 끝나고 1830년 4월 6일 교회가 조직된 피터 휘트머 일세의 농장.",
+    "background": "교리와 성약 14편 머리말은 선지자가 뉴욕 주 페이에트에 있는 피터 휘트머 일세의 집에 머물며 번역을 마쳤다고 기록한다. 교회 역사 지도는 이곳에서 세 증인이 금판과 천사 모로나이를 보았고, 1829년 6월 번역이 끝났으며, 1830년 4월 6일 교회가 조직되었다고 설명한다. 교리와 성약 37·38편도 이 무렵 페이에트에서 받은 계시로, 성도들에게 오하이오로 모이라고 명한다. 교회는 1926년 이 농장을 사들였고, 지금은 원래 자리에 통나무집을 다시 지어 공개하고 있다(위키백과).",
+    "photos": [
+      {
+        "file": "Peter whitmer log home.JPG",
+        "author": "Jake from Utah, United States",
+        "license": "CC BY-SA 2.0",
+        "caption": "원래 자리에 다시 지은 피터 휘트머 일세의 통나무집"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 20~22편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/11-doctrine-and-covenants-20-22?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 37~40편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/17-doctrine-and-covenants-37-40?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/08a-voices-of-the-restoration-witnesses?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 14편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 21편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/21?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 6. 피터 휘트머 일세의 통나무집",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 그리스도 교회의 창립 모임",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/founding-meeting-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Peter Whitmer log home (영문)",
+        "url": "https://en.wikipedia.org/wiki/Peter_Whitmer_log_home"
+      }
+    ],
+    "modern": {
+      "nameKo": "피터 휘트머 통나무집 (페이에트)",
+      "nameEn": "Peter Whitmer Log Home, Fayette",
+      "country": "미국",
+      "note": "뉴욕주 세니카 군, 워털루 남쪽."
+    }
+  },
+  {
+    "id": "kirtland-oh",
+    "nameKo": "커틀랜드",
+    "nameEn": "Kirtland, Ohio",
+    "coord": [
+      -81.36222,
+      41.62528
+    ],
+    "certainty": "known",
+    "certaintyNote": "지도의 점은 커틀랜드 성전 위치이다.",
+    "summary": "1831년부터 1838년까지 교회 본부가 있었고 이 경륜의 시대의 첫 성전이 세워진 오하이오주의 마을.",
+    "background": "1830년 12월 계시는 성도들에게 오하이오로 모이라고 명했다(교성 37:3). 교회 역사 지도는 커틀랜드가 1831년 2월 1일부터 선지자가 파웨스트로 떠난 1838년 1월 12일까지 교회 본부였다고 설명한다. 성도들은 1833년부터 성전을 짓기 시작해 1836년 3월 27일에 헌납했다(교성 109편). 커뮤니티 오브 크라이스트가 오랫동안 관리해 온 커틀랜드 성전은 2024년 3월 5일 예수 그리스도 후기 성도 교회로 소유권과 관리권이 넘어왔다.",
+    "photos": [
+      {
+        "file": "Kirtland Temple ext (7-25-18).jpg",
+        "author": "JonRidinger",
+        "license": "CC BY-SA 4.0",
+        "caption": "커틀랜드 성전 남쪽과 동쪽 모습"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 109~110편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/40-doctrine-and-covenants-109-110?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 오하이오로 집합하다",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/17a-voices-of-the-restoration-gathering-to-ohio?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 영적인 나타내심과 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/40a-voices-of-the-restoration-spiritual-manifestations?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 커틀랜드 역사 지구",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/historic-kirtland?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "iBMl4Qgj4YQ",
+        "title": "The Kirtland Temple and Endowment of Power",
+        "channel": "BYU Religious Education"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 오하이오주 커틀랜드",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-ohio?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/kirtland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 9. 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 109편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/109?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: “Faith and Devotion in Building the Kirtland Temple” (영문)",
+        "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-ohio-upper-canada/faith-devotion-building-kirtland-temple"
+      },
+      {
+        "label": "좌표 · Wikipedia: Kirtland Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/Kirtland_Temple"
+      }
+    ],
+    "modern": {
+      "nameKo": "커틀랜드 (커틀랜드 성전)",
+      "nameEn": "Kirtland, Ohio",
+      "country": "미국",
+      "note": "오하이오주 레이크 군. 좌표는 커틀랜드 성전."
+    }
+  },
+  {
+    "id": "independence-mo",
+    "nameKo": "인디펜던스 (잭슨 군)",
+    "nameEn": "Independence, Missouri",
+    "coord": [
+      -94.42797,
+      39.09068
+    ],
+    "certainty": "known",
+    "certaintyNote": "지도의 점은 1831년 성전 부지로 헌납된 템플 로트이다.",
+    "summary": "1831년 계시에서 시온 성의 중심지로 밝혀진 미주리주 잭슨 군의 도시.",
+    "background": "교리와 성약 57편은 1831년 7월 20일 잭슨 군 시온에서 받은 계시로, 인디펜던스가 시온 성과 성전을 위한 장소라고 밝힌다. 교회 역사 주제는 1831년 8월 3일 시드니 리그돈이 도심 서쪽 약 1킬로미터 지점의 성전 부지를 헌납했고 1833년 여름까지 약 1,200명의 성도가 잭슨 군에 모였다고 설명한다. 그러나 이웃 주민과의 갈등이 커져 성도들은 1833년 잭슨 군에서 쫓겨났다. 인디펜던스는 샌타페이 도로의 동쪽 끝에 있던 국경 지대의 요지였다.",
+    "photos": [
+      {
+        "file": "HedrickiteTempleLotWithCofChristBuildingsNearby.jpg",
+        "author": "EGDJ",
+        "license": "CC BY 3.0",
+        "caption": "인디펜던스의 템플 로트 일대"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 51~57편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/22-doctrine-and-covenants-51-57?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 94~97편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/36-doctrine-and-covenants-94-97?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 새 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/new-jerusalem?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 57편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/57?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 미주리주 인디펜던스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/independence-missouri?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 잭슨군 폭력 사건",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jackson-county-violence?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시온",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zion?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Temple Lot (영문)",
+        "url": "https://en.wikipedia.org/wiki/Temple_Lot"
+      }
+    ],
+    "modern": {
+      "nameKo": "인디펜던스 (템플 로트)",
+      "nameEn": "Independence, Missouri",
+      "country": "미국",
+      "note": "미주리주 잭슨 군."
+    }
+  },
+  {
+    "id": "fishing-river-mo",
+    "nameKo": "피싱 강",
+    "nameEn": "Fishing River, Missouri",
+    "coord": [
+      -94.14078,
+      39.17528
+    ],
+    "certainty": "probable",
+    "certaintyNote": "지도의 점은 위키백과의 피싱 강 좌표이며 1834년 시온 진영 야영지의 정확한 위치가 아니다.",
+    "summary": "1834년 시온 진영이 야영하던 중 교리와 성약 105편을 받은 미주리주의 강.",
+    "background": "교리와 성약 105편 머리말은 조셉 스미스가 시온 진영을 이끌고 커틀랜드에서 와 피싱 강에 야영하던 1834년 6월 22일에 이 계시를 받았다고 기록한다. 교회 역사 주제는 6월 19일 무장한 남자들이 진영을 위협했으나 그날 밤 폭우와 우박으로 강물이 크게 불어 공격이 이루어지지 못했다고 설명한다. 「성도들」은 진영이 피싱강 분기점이 내려다보이는 언덕에 머물렀고, 추방된 성도들이 있는 곳까지 16킬로미터쯤 남아 있었다고 전한다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 102~105편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/38-doctrine-and-covenants-102-105?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 시온 진영",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/38a-voices-of-the-restoration-zions-camp?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 105편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/105?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 시온 진영(이스라엘 진영)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zions-camp-camp-of-israel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 18장 “이스라엘 진영”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/18-the-camp-of-israel?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 2005년 6월: Baugh, “Joseph Smith and Zion’s Camp” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2005/06/joseph-smith-and-zions-camp?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: Fishing River (영문)",
+        "url": "https://en.wikipedia.org/wiki/Fishing_River"
+      }
+    ],
+    "modern": {
+      "nameKo": "피싱 강",
+      "nameEn": "Fishing River",
+      "country": "미국",
+      "note": "미주리주 클레이 군·레이 군. 좌표는 강 일대."
+    }
+  },
+  {
+    "id": "liberty-mo",
+    "nameKo": "리버티 (리버티 감옥)",
+    "nameEn": "Liberty, Missouri",
+    "coord": [
+      -94.42075,
+      39.24852
+    ],
+    "certainty": "known",
+    "summary": "잭슨 군에서 쫓겨난 성도들이 모인 클레이 군의 중심지이자, 조셉 스미스가 수감되어 교리와 성약 121~123편을 기록한 감옥이 있던 곳.",
+    "background": "교회 역사 지도는 1833년부터 1836년까지 잭슨 군의 성도들이 클레이 군으로 모였다고 설명한다. 1838년 12월 1일부터 1839년 4월 6일까지 조셉 스미스와 동료들은 리버티에 있는 클레이 군 감옥에 갇혀 있었고, 시드니 리그돈은 1839년 2월 초에 먼저 풀려났다. 이 감옥은 1830~1833년에 지은 위아래 두 칸짜리 건물이었다. 교리와 성약 121~123편은 이곳에서 1839년 3월에 쓴 기도와 예언, 가르침이다.",
+    "photos": [
+      {
+        "file": "Liberty-jail1.png",
+        "author": "Americasroof (English Wikipedia)",
+        "license": "CC BY-SA 2.5",
+        "caption": "리버티 감옥을 부분 복원한 모습"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 121~123편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/43-doctrine-and-covenants-121-123?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/43a-voices-of-the-restoration-liberty-jail?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 근절령",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/extermination-order?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "RpOylYSEaqA",
+        "title": "Elder Jeffrey R. Holland - Lessons from Liberty Jail",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 121편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/121?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/liberty-jail?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/liberty-jail?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 12. 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Baugh, “Reflections on the Mormon Experience in Clay County, Missouri, and the Liberty Jail” (영문)",
+        "url": "https://rsc.byu.edu/winter-2014/reflections-mormon-experience-clay-county-missouri-liberty-jail"
+      },
+      {
+        "label": "좌표 · Wikipedia: Liberty Jail (영문)",
+        "url": "https://en.wikipedia.org/wiki/Liberty_Jail"
+      }
+    ],
+    "modern": {
+      "nameKo": "리버티 감옥 유적지",
+      "nameEn": "Historic Liberty Jail, Liberty",
+      "country": "미국",
+      "note": "미주리주 클레이 군."
+    }
+  },
+  {
+    "id": "far-west-mo",
+    "nameKo": "파웨스트",
+    "nameEn": "Far West, Missouri",
+    "coord": [
+      -94.1317,
+      39.6711
+    ],
+    "certainty": "known",
+    "summary": "1836~1838년 미주리에서 가장 큰 성도들의 정착지로, 1838년 교회 본부가 있던 곳.",
+    "background": "교회 역사 주제는 1836년 미주리주 입법부가 콜드웰군을 만들어 성도들이 정착하게 했고, 1836년부터 1839년까지 5천 명의 성도가 파웨스트와 그 주변에 집을 지었다고 설명한다. 조셉 스미스는 1838년 3월에 이곳에 도착했고, 선지자는 파웨스트에서 일곱 편의 계시를 받았다(교성 115, 117~120편 등). 1838년 7월 4일 성전 모퉁잇돌이 놓였으나, 그해 가을 근절령이 내려지고 10월 31일 교회 지도자들이 체포되었으며 다음 날 도시는 항복했다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 115~120편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/42-doctrine-and-covenants-115-120?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 11. 파웨스트 성전 부지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-11?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 115편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/115?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 118편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/118?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 파웨스트",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/far-west?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 파웨스트",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/far-west?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Baugh, “Joseph Smith in Northern Missouri, 1838” (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/joseph-smith-northern-missouri-1838"
+      },
+      {
+        "label": "좌표 · Wikipedia: Far West, Missouri (영문)",
+        "url": "https://en.wikipedia.org/wiki/Far_West,_Missouri"
+      }
+    ],
+    "modern": {
+      "nameKo": "파웨스트 성전 부지",
+      "nameEn": "Far West, Missouri",
+      "country": "미국",
+      "note": "미주리주 콜드웰 군. 옛 도시는 남아 있지 않다."
+    }
+  },
+  {
+    "id": "adam-ondi-ahman",
+    "nameKo": "아담-온다이-아만",
+    "nameEn": "Adam-ondi-Ahman",
+    "coord": [
+      -93.97672,
+      39.9839
+    ],
+    "certainty": "known",
+    "summary": "1838년 계시에서 아담-온다이-아만으로 밝혀진 미주리주 데이비스 군 그랜드 강 근처의 스프링힐.",
+    "background": "교리와 성약 116편은 1838년 5월 19일 데이비스 군 와이츠페리 근처 스프링힐에서 받은 계시이다. 경전 안내서는 이곳을 아담이 죽기 3년 전에 그의 의로운 자손을 축복한 장소이며 재림에 앞서 그가 올 장소라고 설명한다(교성 107:53~56; 116). 교회 장소 안내에 따르면 1838년 6월 28일 이곳에 세 번째 시온의 스테이크가 조직되었고 그해 200여 채의 집이 지어졌으나, 11월 초 근절령에 따라 성도들은 군을 떠나야 했다.",
+    "photos": [
+      {
+        "file": "Adam-ondi-Ahman-Tower.jpg",
+        "author": "Americasroof (transferred by Jeneme)",
+        "license": "CC BY-SA 3.0",
+        "caption": "아담-온다이-아만의 타워힐"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 115~120편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/42-doctrine-and-covenants-115-120?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 아담-온다이-아만",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/adam-ondi-ahman?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 10. 아담-온다이-아만 골짜기",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-10?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 116편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/116?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아담-온다이-아만",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/adam-ondi-ahman?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 아담-온다이-아만",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/adam-ondi-ahman?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: “The History and Doctrine of the Adam-ondi-Ahman Revelation (D&C 116)” (영문)",
+        "url": "https://rsc.byu.edu/foundations-restoration/history-doctrine-adam-ondi-ahman-revelation-dc-116"
+      },
+      {
+        "label": "좌표 · Wikipedia: Adam-ondi-Ahman (영문)",
+        "url": "https://en.wikipedia.org/wiki/Adam-ondi-Ahman"
+      }
+    ],
+    "modern": {
+      "nameKo": "아담-온다이-아만",
+      "nameEn": "Adam-ondi-Ahman",
+      "country": "미국",
+      "note": "미주리주 데이비스 군, 갤러틴 북쪽."
+    }
+  },
+  {
+    "id": "nauvoo-il",
+    "nameKo": "나부",
+    "nameEn": "Nauvoo, Illinois",
+    "coord": [
+      -91.375,
+      40.54444
+    ],
+    "certainty": "known",
+    "summary": "1839년부터 1846년까지 성도들이 모여 성전을 지은 미시시피 강가의 도시, 옛 이름은 커머스.",
+    "background": "미주리에서 쫓겨난 성도들은 퀸시 일대에 피난처를 마련한 뒤 미시시피 강가의 커머스와 주변 땅을 사들였고, 조셉 스미스는 이곳을 나부로 개칭했다. 교리와 성약 124편은 1841년 1월 19일 나부에서 받은 계시로, 성전을 다시 지으라는 명령을 담고 있다. 교회 역사 주제에 따르면 전성기의 인구는 1만 명에 가까웠고, 1842년 3월 17일 상호부조회가 조직되었으며 죽은 자를 위한 침례가 처음 집행되었다. 1846년 2월부터 성도들은 집과 성전을 뒤로하고 서쪽으로 떠났다.",
+    "photos": [
+      {
+        "file": "Nauvoo Temple01.jpg",
+        "author": "Connelly Brown",
+        "license": "CC BY-SA 4.0",
+        "caption": "옛 성전 터에 2002년 다시 지은 일리노이 나부 성전"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 124편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/44-doctrine-and-covenants-124?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 125~128편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/45-doctrine-and-covenants-125-128?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 15. 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-15?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 13. 나부 맨션 하우스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-13?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 124편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/124?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 일리노이주 나부(커머스)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-commerce-illinois?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: “Quincy, Illinois: A Temporary Refuge” (영문)",
+        "url": "https://rsc.byu.edu/mormon-thoroughfare/quincy-illinois-temporary-refuge"
+      },
+      {
+        "label": "좌표 · Wikipedia: Nauvoo, Illinois (영문)",
+        "url": "https://en.wikipedia.org/wiki/Nauvoo,_Illinois"
+      }
+    ],
+    "modern": {
+      "nameKo": "나부",
+      "nameEn": "Nauvoo, Illinois",
+      "country": "미국",
+      "note": "일리노이주 핸콕 군."
+    }
+  },
+  {
+    "id": "carthage-il",
+    "nameKo": "카테지 (카테지 감옥)",
+    "nameEn": "Carthage Jail, Illinois",
+    "coord": [
+      -91.13884,
+      40.41572
+    ],
+    "certainty": "known",
+    "summary": "1844년 6월 27일 선지자 조셉 스미스와 그의 형 하이럼 스미스가 순교한 일리노이주의 감옥.",
+    "background": "나부에서 동쪽으로 약 32킬로미터 떨어진 카테지에서 조셉과 하이럼 스미스는 재판을 기다리며 감옥 위층에 갇혀 있었다. 교리와 성약 135편은 목격자였던 존 테일러 장로가 이 순교를 기술한 기록이다. 교회 역사 주제에 따르면 6월 27일 오후 무장한 폭도가 감옥을 습격해 하이럼과 조셉이 목숨을 잃었고, 존 테일러는 네 발의 총상을 입고도 살아남았으며 윌라드 리차즈는 다치지 않았다.",
+    "photos": [
+      {
+        "file": "Carthage Jail from southwest.jpg",
+        "author": "Nyttend",
+        "license": "Public domain",
+        "caption": "남서쪽에서 본 카테지 감옥"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 135~136편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/48-doctrine-and-covenants-135-136?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 스미스, 하이럼",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-hyrum?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 16. 카테지 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-16?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 135편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/135?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉과 하이럼 스미스의 죽음",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/deaths-of-joseph-and-hyrum-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 일리노이주 나부(커머스)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-commerce-illinois?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Taylor, “John Taylor: Witness to the Martyrdom of the Prophet Joseph Smith” (영문)",
+        "url": "https://rsc.byu.edu/champion-liberty-john-taylor/john-taylor-witness-martyrdom-prophet-joseph-smith"
+      },
+      {
+        "label": "좌표 · Wikipedia: Carthage Jail (영문)",
+        "url": "https://en.wikipedia.org/wiki/Carthage_Jail"
+      }
+    ],
+    "modern": {
+      "nameKo": "카테지 감옥 유적지",
+      "nameEn": "Carthage Jail",
+      "country": "미국",
+      "note": "일리노이주 핸콕 군 카테지."
+    }
+  },
+  {
+    "id": "winter-quarters-ne",
+    "nameKo": "윈터쿼터스",
+    "nameEn": "Winter Quarters",
+    "coord": [
+      -95.96103,
+      41.33808
+    ],
+    "certainty": "known",
+    "summary": "1846~1848년 서부로 가던 성도들의 본부가 있던 미주리 강 서쪽 기슭의 임시 정착지.",
+    "background": "교회 역사 주제는 나부를 떠난 성도들이 아이오와를 가로지르는 480여 km의 느린 여정 끝에 미주리강 옆 카운실블러프스 지역에 임시 정착지를 세웠다고 설명한다. 강 서편의 이 땅은 오마하족 영토였고, 교회 지도자들은 오마하족·포타와토미족 및 미국 인디언 보호관들과 협정을 맺었다. 1846년에 7,000여 명이 도착했고 굶주림과 질병으로 많은 사람이 고통받았다. 교리와 성약 136편은 1847년 1월 14일 이곳에서 브리검 영 회장을 통해 주신 말씀으로 이주 부대의 편성을 다룬다. 이곳은 훗날 네브래스카주 플로렌스가 되었다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 135~136편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/48-doctrine-and-covenants-135-136?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 영, 브리검",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/young-brigham?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 136편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/136?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 윈터쿼터스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/winter-quarters?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Orton, “‘This Shall Be Our Covenant’: Brigham Young and D&C 136” (영문)",
+        "url": "https://rsc.byu.edu/raising-standard-truth/shall-be-our-covenant-brigham-young-dc-136"
+      },
+      {
+        "label": "좌표 · Wikipedia: Winter Quarters (North Omaha, Nebraska) (영문)",
+        "url": "https://en.wikipedia.org/wiki/Winter_Quarters_(North_Omaha,_Nebraska)"
+      }
+    ],
+    "modern": {
+      "nameKo": "노스 오마하 (옛 플로렌스)",
+      "nameEn": "Florence, North Omaha, Nebraska",
+      "country": "미국",
+      "note": "네브래스카주 오마하 북부."
+    }
+  },
+  {
+    "id": "salt-lake-valley",
+    "nameKo": "솔트레이크 계곡",
+    "nameEn": "Salt Lake Valley",
+    "coord": [
+      -111.8925,
+      40.77056
+    ],
+    "certainty": "known",
+    "certaintyNote": "지도의 점은 성전 부지(템플 스퀘어)이다.",
+    "summary": "1847년 7월 24일 브리검 영이 이끈 선발 부대가 도착해 성도들의 새 집합지가 된 계곡.",
+    "background": "교회 역사 주제는 1845년 가을 교회 지도자들이 그레이트솔트레이크 지역에 관심을 두었고, 브리검 영이 인솔한 선발 부대가 1847년 7월 24일 솔트레이크밸리에 도착했다고 설명한다. 브리검 영은 조셉 스미스의 시온의 도시 도면에서 영감을 받아 바둑판 모양의 도시를 계획하고 중앙에 성전 부지를 남겨 두게 했다. 교회 사적지 사진 설명은 첫 개척 부대가 들어오고 며칠 뒤 브리검 영이 성전 부지를 정했다고 전한다. 이후 솔트레이크시티는 전 세계 교회 본부의 본거지가 되었다.",
+    "photos": [
+      {
+        "file": "Temple Square, Salt Lake City, 1899 retouched.jpg",
+        "author": "William Henry Jackson",
+        "license": "Public domain",
+        "caption": "1899년의 템플 스퀘어"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 개척자의 집단 이주",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/pioneer-trek?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 솔트레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 영, 브리검",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/young-brigham?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 솔트레이크밸리",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-valley?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 18. 솔트레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-18?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Temple Square (영문)",
+        "url": "https://en.wikipedia.org/wiki/Temple_Square"
+      }
+    ],
+    "modern": {
+      "nameKo": "솔트레이크시티 (템플 스퀘어)",
+      "nameEn": "Temple Square, Salt Lake City",
+      "country": "미국",
+      "note": "유타주."
+    }
+  },
+  {
+    "id": "new-york-city",
+    "nameKo": "뉴욕시",
+    "nameEn": "New York City",
+    "coord": [
+      -74.0061,
+      40.7128
+    ],
+    "certainty": "known",
+    "summary": "1837년과 1839~1840년 영국으로 가는 선교사들이 배에 오른 항구 도시.",
+    "background": "「엔사인」 기사에 따르면 히버 시 킴볼, 올슨 하이드, 조셉 필딩, 윌라드 리차즈는 1837년 6월 13일 커틀랜드를 떠났고, 6월 22일 뉴욕에서 캐나다 개종자 세 사람과 합류해 개릭호에 올랐다. BYU 자료는 일곱 선교사가 7월 1일 출항해 18일 만에 리버풀에 닿았다고 정리한다. 1840년에는 히버 시 킴볼이 뉴욕에 오래 머문 뒤 배를 타고 4월 6일 리버풀에 도착했다(위키백과).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1987년 7월: “A Great Work Done in That Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1987/07/a-great-work-done-in-that-land?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “The Church in Britain before 1840” (영문)",
+        "url": "https://rsc.byu.edu/field-white/church-britain-before-1840"
+      },
+      {
+        "label": "기타 · Wikipedia: Heber C. Kimball (영문)",
+        "url": "https://en.wikipedia.org/wiki/Heber_C._Kimball"
+      },
+      {
+        "label": "좌표 · Wikipedia: New York City (영문)",
+        "url": "https://en.wikipedia.org/wiki/New_York_City"
+      }
+    ],
+    "modern": {
+      "nameKo": "뉴욕시",
+      "nameEn": "New York City",
+      "country": "미국",
+      "note": "뉴욕주. 좌표는 맨해튼."
+    }
+  },
+  {
+    "id": "ithaca-ny",
+    "nameKo": "이타카 (코넬 대학교)",
+    "nameEn": "Ithaca, New York",
+    "coord": [
+      -76.4839,
+      42.4492
+    ],
+    "certainty": "known",
+    "summary": "한국 최초의 후기 성도 지도자 김호직이 유학하며 복음을 받아들인 코넬 대학교가 있는 곳.",
+    "background": "교회의 『세계사: 대한민국』은 1949년 한국 정부가 김호직을 코넬 대학교로 파견했고, 연구실 동료였던 후기 성도 올리버 웨이맨이 그에게 몰몬경을 전했다고 기록한다. 김호직은 1951년 7월 29일 침례를 받았고 그해 가을 한국으로 돌아왔다. BYU의 『Encyclopedia of Mormonism』은 그가 1951년 뉴욕에서 교회에 들어왔다고 정리한다. 침례를 받은 정확한 장소는 이 자료들에 나오지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 개요",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-overview?lang=kor"
+      },
+      {
+        "label": "BYU · Encyclopedia of Mormonism: “Asia, the Church in” (영문)",
+        "url": "https://eom.byu.edu/index.php/Asia,_the_Church_in"
+      },
+      {
+        "label": "좌표 · Wikipedia: Cornell University (영문)",
+        "url": "https://en.wikipedia.org/wiki/Cornell_University"
+      }
+    ],
+    "modern": {
+      "nameKo": "이타카 (코넬 대학교)",
+      "nameEn": "Cornell University, Ithaca",
+      "country": "미국",
+      "note": "뉴욕주. 좌표는 코넬 대학교."
+    }
   }
 ]

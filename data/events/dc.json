@@ -1,1 +1,818 @@
-[]
+[
+  {
+    "id": "dc-harmony-revelations",
+    "placeId": "harmony-pa",
+    "collection": "dc",
+    "year": [
+      1828,
+      1829
+    ],
+    "title": "하모니에서 받은 계시들",
+    "text": "교리와 성약 3편은 1828년 7월 펜실베이니아 주 하모니에서 몰몬경 원고 116장 분실에 관해 받은 계시이다. 이어 하모니에서 번역이 계속되는 동안 여러 계시가 주어졌고, 13편 머리말은 1829년 5월 15일 하모니 근처 사스케하나 강둑에서 조셉 스미스와 올리버 카우드리가 아론 신권에 성임되었다고 기록한다.",
+    "refs": [
+      "교성 3",
+      "교성 13"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 3편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 13편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/13?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-fayette-translation",
+    "placeId": "fayette-ny",
+    "collection": "dc",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "페이에트에서 번역을 마침",
+    "text": "교리와 성약 14편 머리말은 선지자가 1829년 6월 피터 휘트머 일세의 집으로 거처를 옮겨 그곳에서 번역을 마쳤다고 기록한다. 교회 역사 지도는 이곳에서 세 증인이 금판과 천사 모로나이를 보았다고 설명한다.",
+    "refs": [
+      "교성 14",
+      "교성 17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 14편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/14?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-church-organized",
+    "placeId": "fayette-ny",
+    "collection": "dc",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교회의 조직",
+    "text": "1830년 4월 6일 조셉 스미스와 올리버 카우드리는 교회를 조직하기 위해 모였다. 교리와 성약 21편 머리말은 피터 휘트머 일세의 집에서 이미 침례받은 여섯 사람이 참여했고, 두 사람이 서로를 장로로 성임한 뒤 성찬을 베풀고 참여자들을 교회 회원으로 확인했다고 기록한다. 교회 역사 주제는 참석자들의 기록이 장소를 페이에트 또는 맨체스터로 서로 다르게 전한다고 밝힌다.",
+    "refs": [
+      "교성 20:1",
+      "교성 21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 20편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 21편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/21?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 그리스도 교회의 창립 모임",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/founding-meeting-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-gather-to-ohio",
+    "placeId": "fayette-ny",
+    "collection": "dc",
+    "year": [
+      1830,
+      1831
+    ],
+    "title": "오하이오로 모이라는 계시",
+    "text": "교리와 성약 37편은 1830년 12월 페이에트 근처에서 받은 계시로, 이 경륜의 시대의 집합에 관한 첫 계명을 담고 있다. 1831년 1월 2일 대회 중에 받은 38편도 성도들이 오하이오로 가야 한다고 가르친다. 교회 역사 지도에 따르면 선지자는 1831년 1월 페이에트를 떠났고, 뉴욕의 세 지부가 4~5월에 이리 운하와 이리 호를 거쳐 뒤따랐다.",
+    "refs": [
+      "교성 37:3",
+      "교성 38:32"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 37편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/37?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 38편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/38?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-headquarters",
+    "placeId": "kirtland-oh",
+    "collection": "dc",
+    "year": [
+      1831,
+      1838
+    ],
+    "title": "커틀랜드의 교회 본부",
+    "text": "교회 역사 지도는 커틀랜드가 1831년 2월 1일부터 1838년 1월 12일까지 교회 본부였다고 설명한다. 교회 역사 주제에 따르면 조셉 스미스는 이곳에서 여러 계시를 받고 신권의 직분과 정원회를 조직했다.",
+    "refs": [
+      "교성 38:32",
+      "교성 88:119"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 오하이오주 커틀랜드",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-ohio?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 88편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-temple-dedication",
+    "placeId": "kirtland-oh",
+    "collection": "dc",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "커틀랜드 성전 헌납",
+    "text": "커틀랜드 성전은 1835년 말에 완공되어 1836년 3월 27일 헌납되었다. 교리와 성약 109편은 이 헌납식에서 드린 기도이며, 머리말은 이 기도가 계시로 선지자에게 주어졌다고 기록한다. 교회 장소 안내는 헌납식 참석자들이 영적 현시를 경험했다고 전한다.",
+    "refs": [
+      "교성 109"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 109편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/109?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/kirtland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-temple-keys",
+    "placeId": "kirtland-oh",
+    "collection": "dc",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "커틀랜드 성전에서 열린 시현",
+    "text": "교리와 성약 110편은 1836년 4월 3일 안식일 모임 중 커틀랜드 성전에서 조셉 스미스와 올리버 카우드리에게 열린 시현이다. 교회 장소 안내는 구주께서 나타나 이 집을 받아들이셨고, 이어 모세, 일라이어스, 엘리야가 나타나 신권 열쇠를 주었다고 설명한다.",
+    "refs": [
+      "교성 110"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 110편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/110?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/kirtland-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-zion-independence",
+    "placeId": "independence-mo",
+    "collection": "dc",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "시온의 중심지",
+    "text": "교리와 성약 57편은 1831년 7월 20일 미주리 주 잭슨 군 시온에서 받은 계시로, 인디펜던스가 시온 성과 성전을 위한 장소라고 밝힌다. 교회 역사 주제에 따르면 8월 2일 이 땅이 헌납되었고, 8월 3일 성전 부지가 헌납되어 조셉 스미스가 첫 모퉁잇돌을 놓았다.",
+    "refs": [
+      "교성 57:1–3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 57편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/57?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 미주리주 인디펜던스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/independence-missouri?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-jackson-county-expulsion",
+    "placeId": "independence-mo",
+    "collection": "dc",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "잭슨 군에서 쫓겨남",
+    "text": "1833년 여름까지 잭슨 군에 모인 성도는 약 1,200명이었으나 이웃 주민들과의 긴장이 커졌다. 교리와 성약 97편 머리말은 성도들이 1833년 7월 23일 잭슨 군을 떠나기로 하는 합의서에 강제로 서명했다고 기록하고, 교회 역사 지도는 1833년 11월 폭도들이 성도들을 잭슨 군에서 쫓아냈다고 설명한다. 101편 머리말은 그 무렵 대부분의 성도가 클레이 군에 있었다고 전한다.",
+    "refs": [
+      "교성 97",
+      "교성 101"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 97편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/97?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 101편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/101?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 잭슨군 폭력 사건",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jackson-county-violence?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-fishing-river",
+    "placeId": "fishing-river-mo",
+    "collection": "dc",
+    "year": [
+      1834,
+      1834
+    ],
+    "title": "시온 진영과 교리와 성약 105편",
+    "text": "1834년 5월부터 6월까지 약 230명이 잭슨 군에서 쫓겨난 성도들을 돕기 위해 커틀랜드에서 미주리로 행군했다. 6월 19일 무장한 남자들이 피싱 강의 진영을 위협했으나 그날 밤 폭우로 강물이 불어 공격이 이루어지지 않았다. 교리와 성약 105편은 6월 22일 이곳에서 받은 계시로, 진영이 이제 시온을 구속할 필요가 없다는 내용을 담고 있다. 진영은 6월 말 해산하기 시작했다.",
+    "refs": [
+      "교성 105"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 105편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/105?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 시온 진영(이스라엘 진영)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zions-camp-camp-of-israel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 18장 “이스라엘 진영”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/18-the-camp-of-israel?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-clay-county",
+    "placeId": "liberty-mo",
+    "collection": "dc",
+    "year": [
+      1833,
+      1836
+    ],
+    "title": "클레이 군의 피난처",
+    "text": "교회 역사 지도는 1833년부터 1836년까지 잭슨 군의 성도들이 클레이 군으로 모였다가 다시 떠나라는 요구를 받았다고 설명한다. 1834년 시온 진영은 리버티 동쪽 약 3킬로미터의 시드니 길버트의 집에 이르렀고, 콜레라로 후기 성도 열다섯 명이 숨진 뒤 7월 3일 그곳에서 열린 모임에서 공식 해산했다.",
+    "refs": [
+      "교성 101",
+      "교성 105:25"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 2005년 6월: Baugh, “Joseph Smith and Zion’s Camp” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2005/06/joseph-smith-and-zions-camp?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 시온 진영(이스라엘 진영)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zions-camp-camp-of-israel?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Baugh, “Reflections on the Mormon Experience in Clay County, Missouri, and the Liberty Jail” (영문)",
+        "url": "https://rsc.byu.edu/winter-2014/reflections-mormon-experience-clay-county-missouri-liberty-jail"
+      }
+    ]
+  },
+  {
+    "id": "dc-liberty-jail",
+    "placeId": "liberty-mo",
+    "collection": "dc",
+    "year": [
+      1838,
+      1839
+    ],
+    "title": "리버티 감옥",
+    "text": "1838년 가을 파웨스트에서 체포된 조셉 스미스와 동료들은 리치몬드에서 심리를 받은 뒤 12월 1일부터 1839년 4월 6일까지 리버티 감옥에 갇혔다. 교리와 성약 121편은 1839년 3월 20일자로 기록한 기도와 예언이며, 122·123편도 같은 달 감옥에서 나온 것이다.",
+    "refs": [
+      "교성 121",
+      "교성 122",
+      "교성 123"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 121편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/121?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 122편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/122?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 123편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/123?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/liberty-jail?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/liberty-jail?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-far-west",
+    "placeId": "far-west-mo",
+    "collection": "dc",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "파웨스트의 교회 본부",
+    "text": "조셉 스미스는 1838년 3월 파웨스트에 도착했고, 이곳은 교회 본부가 되었다. 교리와 성약 115편은 1838년 4월 26일 파웨스트에서 받은 계시로 그곳을 개발하고 주의 집을 짓는 일에 관한 것이다. 성도들은 7월 4일 성전 모퉁잇돌을 놓았으나, 근절령 뒤 10월 31일 교회 지도자들이 체포되었다.",
+    "refs": [
+      "교성 115"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 115편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/115?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 파웨스트",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/far-west?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 파웨스트",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/far-west?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-twelve-called",
+    "placeId": "far-west-mo",
+    "collection": "dc",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "십이사도를 영국으로 부르는 계시",
+    "text": "교리와 성약 118편은 1838년 7월 8일 파웨스트에서 십이사도에 관한 간구에 응답하여 받은 계시이다. 교회 역사 지도는 이 계시로 십이사도 정원회가 영국 제도에서 선교사로 봉사하라는 부름을 받았다고 설명한다.",
+    "refs": [
+      "교성 118"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 118편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/118?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · Global Histories: “Opening the British Isles” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-01-opening-the-british-isles?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-adam-ondi-ahman",
+    "placeId": "adam-ondi-ahman",
+    "collection": "dc",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "아담-온다이-아만",
+    "text": "교리와 성약 116편은 1838년 5월 19일 미주리 주 데이비스 군 와이츠페리 근처 스프링힐에서 받은 계시이다. 경전 안내서는 이곳을 아담이 자손을 축복한 장소이자 재림 전에 그가 올 장소로 설명한다. 같은 해 6월 28일 이곳에 시온의 스테이크가 조직되었다.",
+    "refs": [
+      "교성 116",
+      "교성 107:53–56"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 116편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/116?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아담-온다이-아만",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/adam-ondi-ahman?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 아담-온다이-아만",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/adam-ondi-ahman?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-nauvoo",
+    "placeId": "nauvoo-il",
+    "collection": "dc",
+    "year": [
+      1839,
+      1846
+    ],
+    "title": "나부의 건설과 교리와 성약 124편",
+    "text": "미주리에서 쫓겨난 성도들은 1839년 퀸시 일대에 머문 뒤 커머스와 주변 땅을 사들여 나부를 세웠다. 교리와 성약 124편은 1841년 1월 19일 나부에서 받은 계시로, 그 무렵 나부에 교회 본부가 있었다고 머리말은 기록한다. 교회 역사 지도는 이곳에서 죽은 자를 위한 침례, 엔다우먼트, 가족 인봉 같은 의식이 시작되었다고 설명한다.",
+    "refs": [
+      "교성 124",
+      "교성 127",
+      "교성 128"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 124편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/124?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 일리노이주 나부(커머스)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-commerce-illinois?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-carthage-martyrdom",
+    "placeId": "carthage-il",
+    "collection": "dc",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "조셉과 하이럼 스미스의 순교",
+    "text": "교리와 성약 135편은 1844년 6월 27일 일리노이 주 카테지에서 선지자 조셉 스미스와 그의 형 하이럼 스미스가 순교한 일을 목격자 존 테일러 장로가 기술한 것이다. 교회 역사 주제는 두 사람이 재판을 기다리며 감옥 위층에 있다가 무장 폭도의 습격으로 목숨을 잃었다고 설명한다.",
+    "refs": [
+      "교성 135"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 135편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/135?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉과 하이럼 스미스의 죽음",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/deaths-of-joseph-and-hyrum-smith?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Taylor, “John Taylor: Witness to the Martyrdom of the Prophet Joseph Smith” (영문)",
+        "url": "https://rsc.byu.edu/champion-liberty-john-taylor/john-taylor-witness-martyrdom-prophet-joseph-smith"
+      }
+    ]
+  },
+  {
+    "id": "dc-nauvoo-exodus",
+    "placeId": "nauvoo-il",
+    "collection": "dc",
+    "year": [
+      1846,
+      1846
+    ],
+    "title": "나부를 떠나다",
+    "text": "1846년 2월 4일부터 3월 1일 사이에 약 400대의 마차에 탄 2,000명가량의 성도가 미시시피강을 건너 아이오와 슈거크리크의 야영지로 갔다. 교회 역사 주제는 일부가 2월 말 얼어붙은 강을 건넜을 수 있지만 대부분은 배를 타고 건넜다고 설명한다. 그해 봄과 여름에 12,000명이 더 아이오와로 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부를 떠나다",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/departure-from-nauvoo?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1997년 6월: Hartley, “The Pioneer Trek: Nauvoo to Winter Quarters” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1997/06/the-pioneer-trek-nauvoo-to-winter-quarters?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 17. 서부로의 대탈출",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-winter-quarters",
+    "placeId": "winter-quarters-ne",
+    "collection": "dc",
+    "year": [
+      1846,
+      1848
+    ],
+    "title": "윈터쿼터스와 교리와 성약 136편",
+    "text": "교리와 성약 136편은 1847년 1월 14일 윈터쿼터스에서 브리검 영 회장을 통해 주신 말씀으로, 이스라엘 진영을 서부 여행을 위해 부대로 편성하는 일을 다룬다. 교회 역사 주제에 따르면 1846년 7,000여 명이 이곳에 도착했고, 브리검 영은 1847년 4월 7일 선발 부대에 합류하기 위해 떠났다.",
+    "refs": [
+      "교성 136"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 136편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/136?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 윈터쿼터스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/winter-quarters?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Orton, “‘This Shall Be Our Covenant’: Brigham Young and D&C 136” (영문)",
+        "url": "https://rsc.byu.edu/raising-standard-truth/shall-be-our-covenant-brigham-young-dc-136"
+      }
+    ]
+  },
+  {
+    "id": "dc-salt-lake-arrival",
+    "placeId": "salt-lake-valley",
+    "collection": "dc",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "솔트레이크 계곡 도착",
+    "text": "브리검 영이 인솔한 선발 부대가 1847년 7월 24일 솔트레이크 계곡에 도착했다. 교회 역사 주제는 부대가 요새에서 야영하며 도시를 계획했고, 시온의 도시 도면을 본떠 중앙에 성전 부지를 남겼다고 설명한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 솔트레이크밸리",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-valley?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지 사진 18. 솔트레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-british-mission-new-york",
+    "placeId": "new-york-city",
+    "collection": "dc",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "영국으로 가는 첫 선교사들",
+    "text": "1837년 6월 13일 커틀랜드를 떠난 히버 시 킴볼, 올슨 하이드, 조셉 필딩, 윌라드 리차즈는 6월 22일 뉴욕에서 캐나다 개종자 세 사람과 합류했다. 일곱 선교사는 7월 1일 개릭호를 타고 출항해 18일 만에 리버풀에 닿았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1987년 7월: “A Great Work Done in That Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1987/07/a-great-work-done-in-that-land?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “The Church in Britain before 1840” (영문)",
+        "url": "https://rsc.byu.edu/field-white/church-britain-before-1840"
+      },
+      {
+        "label": "교회 · Global Histories: “Opening the British Isles” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-01-opening-the-british-isles?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-liverpool-arrivals",
+    "placeId": "liverpool",
+    "collection": "dc",
+    "year": [
+      1837,
+      1840
+    ],
+    "title": "리버풀 도착",
+    "text": "첫 선교사 일행은 1837년 7월 20일 리버풀에 도착했다. 1840년 1월 11일에는 윌포드 우드럽과 존 테일러가 23일간의 항해 끝에 리버풀에 내렸고, 같은 해 6월 6일 첫 개종자 일행이 리버풀에서 미국으로 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Global Histories: England Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “Wilford Woodruff’s Mission to the Three Counties” (영문)",
+        "url": "https://rsc.byu.edu/field-white/wilford-woodruffs-mission-three-counties"
+      },
+      {
+        "label": "교회 · 「엔사인」 1987년 3월: “Among Family and Friends: John Taylor’s Mission to the British Isles” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1987/03/among-family-and-friends-john-taylor-mission-to-the-british-isles?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-preston-first-converts",
+    "placeId": "preston",
+    "collection": "dc",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "프레스턴의 첫 개종자들",
+    "text": "선교사들은 1837년 7월 22일 프레스턴에 도착했다. 히버 시 킴볼은 7월 23일 제임스 필딩의 복스홀 예배당에서 설교했고, 7월 30일 조지 와트를 비롯한 아홉 사람이 리블강에서 영국 첫 침례를 받았으며, 8월 6일 첫 지부가 조직되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Global Histories: England Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “The Church in Britain before 1840” (영문)",
+        "url": "https://rsc.byu.edu/field-white/church-britain-before-1840"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 24장 “진리는 이기리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-united-brethren",
+    "placeId": "benbow-farm",
+    "collection": "dc",
+    "year": [
+      1840,
+      1840
+    ],
+    "title": "형제 연합회의 개종",
+    "text": "윌포드 우드럽은 1840년 3월 존과 제인 벤보우의 농장에 와서 회복에 대해 가르쳤고, 근처 연못에서 두 사람에게 침례를 주었다. 그는 3월 17일 갯필드 엘름에서 형제 연합회에 설교했고, 몇 주 사이에 150명 이상의 형제 연합회 회원에게 침례를 주었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
+      {
+        "label": "교회 · Global Histories: “The United Brethren” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-02-the-united-brethren?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “Wilford Woodruff’s Mission to the Three Counties” (영문)",
+        "url": "https://rsc.byu.edu/field-white/wilford-woodruffs-mission-three-counties"
+      }
+    ]
+  },
+  {
+    "id": "dc-kim-ho-jik",
+    "placeId": "ithaca-ny",
+    "collection": "dc",
+    "year": [
+      1949,
+      1951
+    ],
+    "title": "김호직이 복음을 받아들임",
+    "text": "1949년 한국 정부는 농업 기술을 연구하도록 김호직을 코넬 대학교로 파견했다. 연구실 동료였던 후기 성도 올리버 웨이맨이 그에게 몰몬경을 전했고, 김호직은 선교사들을 만난 뒤 1951년 7월 29일 침례를 받았다. 그해 가을 그는 전쟁 중인 고국으로 돌아왔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      },
+      {
+        "label": "BYU · Encyclopedia of Mormonism: “Asia, the Church in” (영문)",
+        "url": "https://eom.byu.edu/index.php/Asia,_the_Church_in"
+      }
+    ]
+  },
+  {
+    "id": "dc-korea-first-baptisms",
+    "placeId": "busan-songdo",
+    "collection": "dc",
+    "year": [
+      1952,
+      1952
+    ],
+    "title": "한국에서 이루어진 첫 침례",
+    "text": "1952년 8월 3일 한영희, 이성자, 김태환, 김영숙이 부산 송도 앞바다에서 침례를 받았다. 교회의 『세계사: 대한민국』은 김호직의 몇몇 가족이 처음으로 침례를 받은 한국인에 속했다고 전한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-korea-dedication",
+    "placeId": "seoul",
+    "collection": "dc",
+    "year": [
+      1955,
+      1955
+    ],
+    "title": "한국의 헌납과 첫 지방부",
+    "text": "1955년 8월 2일 십이사도 정원회의 조셉 필딩 스미스 장로가 서울에서 복음 전파를 위해 대한민국을 헌납하고, 서울과 부산의 한국어 지부가 속한 한국 첫 지방부를 조직했다. 지방부 초대 회장은 김호직이었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-korean-mission",
+    "placeId": "seoul",
+    "collection": "dc",
+    "year": [
+      1962,
+      1962
+    ],
+    "title": "한국 선교부 조직",
+    "text": "1962년 7월 한국 선교부가 조직되었다. 같은 해 몰몬경 제3니파이 번역본이 한국어로 출간되었고, 몰몬경 한국어 완역본은 1967년에 나왔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-seoul-stake",
+    "placeId": "seoul",
+    "collection": "dc",
+    "year": [
+      1973,
+      1973
+    ],
+    "title": "아시아 본토의 첫 스테이크",
+    "text": "1973년 3월 8일 아시아 본토의 첫 번째 스테이크인 한국 서울 스테이크가 조직되었다. 초대 회장은 이호남, 스테이크 축복사는 김종균이었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 개요",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-overview?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-seoul-temple",
+    "placeId": "seoul",
+    "collection": "dc",
+    "year": [
+      1985,
+      1985
+    ],
+    "title": "한국 서울 성전 헌납",
+    "text": "1980년 일본 도쿄 성전 헌납식에서 초기 개종자 한인상은 한국에 성전이 세워지기를 기도했고, 이듬해 서울 성전 건축 계획이 발표되었다. 1985년 12월 14~15일 제일회장단의 고든 비 힝클리 회장이 한국 서울 성전을 헌납했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 개요",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-overview?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      }
+    ]
+  }
+]
