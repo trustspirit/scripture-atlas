@@ -111,6 +111,9 @@ function upsertSource(map, id, data) {
 }
 
 const selectedFilter = (id) => ['==', ['get', 'id'], id || ''];
+// A stop name beside a journey badge is dropped while that place is selected: the selected-label box
+// already names it, and the two would overlap.
+const badgeLabelFilter = (id) => (id ? ['!', ['in', `|${id}|`, ['get', 'members']]] : ['all']);
 
 export function setPlaces(map, places, colorFor, onClick) {
   const data = {
@@ -279,6 +282,7 @@ export function setSelectedPlace(map, id) {
     map.setFilter('places-selected', selectedFilter(st.selectedId));
     map.setFilter('places-selected-label', selectedFilter(st.selectedId));
     map.setFilter('places-label', ['!', selectedFilter(st.selectedId)]);
+    if (map.getLayer('journey-badge-label')) map.setFilter('journey-badge-label', badgeLabelFilter(st.selectedId));
     if (st.focus) applyFocus(map);
   });
 }
@@ -538,6 +542,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
     // Stop names beside the badges; they avoid the badges and each other (collision on).
     map.addLayer({
       id: 'journey-badge-label', type: 'symbol', source: 'journey-badges',
+      filter: badgeLabelFilter(stateOf(map).selectedId),
       layout: {
         'symbol-sort-key': ['get', 'rank'],
         'text-field': ['case', ['!=', ['get', 'tag'], ''],
@@ -577,7 +582,7 @@ export function setJourneyBadges(map, badges) {
         type: 'Feature',
         geometry: { type: 'Point', coordinates: b.coord },
         properties: {
-          placeId: b.placeId, name: b.name, label: b.label, steps: JSON.stringify(b.steps), state: b.state, tag, w,
+          placeId: b.placeId, members: `|${(b.members || [b.placeId]).join('|')}|`, name: b.name, label: b.label, steps: JSON.stringify(b.steps), state: b.state, tag, w,
           icon: `atl:${square ? 'badge-sq' : 'badge'}:${fill}:${w}`,
           // Lower rank = placed first: current, then start/end, then the rest in order.
           rank: b.state === 'cur' ? -2 : square ? -1 : i,
