@@ -84,5 +84,38 @@
       "country": "대한민국",
       "note": "좌표는 도심."
     }
+  },
+  {
+    "id": "laie-hi",
+    "nameKo": "라이에 (하와이 오아후섬)",
+    "nameEn": "Laie, Hawaii",
+    "coord": [
+      -157.93058,
+      21.64711
+    ],
+    "certainty": "known",
+    "summary": "하와이 오아후섬 북동쪽 기슭의 마을. 1860년대 하와이 성도들의 집합지 후보로 물색되었고, 1919년 성전이 헌납되었다.",
+    "background": "「성도들」 2권 22장에 따르면 1864년 월터 깁슨이 라나이의 교회 정착지와 토지를 가로채자 사도들과 선교사들이 하와이로 파견되었고, 이들은 새 집합 장소를 물색하다 오아후섬 라이에의 농장을 찾았다. 라나이와 달리 라이에는 물을 구하기 쉬운 곳이었다. 교회 성전 안내에 따르면 하와이 라이에 성전은 1916년 2월 8일 기공식을 하고 1919년 11월 27일 헌납되었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/22-like-coals-of-living-fire?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 하와이 라이에 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/laie-hawaii-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Laie Hawaii Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/Laie_Hawaii_Temple"
+      }
+    ],
+    "modern": {
+      "nameKo": "하와이 라이에 성전",
+      "nameEn": "Laie Hawaii Temple",
+      "country": "미국",
+      "note": "하와이주 오아후섬"
+    }
   }
 ]

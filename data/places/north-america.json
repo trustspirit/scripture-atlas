@@ -1151,5 +1151,42 @@
       "country": "미국",
       "note": "미주리주 콜드웰군 숄크리크 강변"
     }
+  },
+  {
+    "id": "st-george-ut",
+    "nameKo": "세인트조지 (유타 세인트조지 성전)",
+    "nameEn": "St. George, Utah",
+    "coord": [
+      -113.57806,
+      37.10056
+    ],
+    "certainty": "known",
+    "summary": "유타 남부의 성도 정착지. 1877년 이곳 성전에서 처음으로 죽은 자를 위한 엔다우먼트가 행해졌다.",
+    "background": "「성도들」 2권 26장은 1870년 말 관절염을 앓던 브리검 영이 기후가 온화한 세인트조지에서 겨울을 보내려 했다고 전한다. 교회 성전 안내에 따르면 유타 세인트조지 성전은 1871년 11월 9일 기공식을 하고 1877년 4월 6일 헌납되었다. 「성도들」 2권 28장에 따르면 완공 전인 1877년 1월 1일 일부가 먼저 헌납되었고, 이 성전에서 성도들은 처음으로 죽은 자를 위한 엔다우먼트를 행할 수 있게 되었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 유타 세인트조지 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/st.-george-utah-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 28장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/28-until-the-coming-of-the-son-of-man?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/26-for-the-best-good-of-zion?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: St. George Utah Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/St._George_Utah_Temple"
+      }
+    ],
+    "modern": {
+      "nameKo": "유타 세인트조지 성전",
+      "nameEn": "St. George Utah Temple",
+      "country": "미국",
+      "note": "유타주 세인트조지"
+    }
   }
 ]

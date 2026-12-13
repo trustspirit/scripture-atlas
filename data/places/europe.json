@@ -132,5 +132,38 @@
       "country": "영국",
       "note": "잉글랜드 헤리퍼드셔, 레드버리 북쪽."
     }
+  },
+  {
+    "id": "bern-ch",
+    "nameKo": "스위스 베른 성전",
+    "nameEn": "Bern Switzerland Temple",
+    "coord": [
+      7.458244,
+      47.002192
+    ],
+    "certainty": "known",
+    "summary": "스위스 베른 외곽의 성전. 1955년 교회가 유럽에 세운 첫 성전으로 헌납되었다.",
+    "background": "교회 성전 안내에 따르면 스위스 베른 성전은 베른 근교 Zollikofen에 있으며, 1953년 8월 5일 기공식을 하고 1955년 9월 11일 헌납되었다. 「성도들」 3권 39장은 데이비드 오 맥케이 회장이 베른 외곽에 새로 완공된 이 성전을 교회가 유럽에서 건립한 첫 성전으로 헌납했고, 헌납을 앞두고 태버내클 합창단이 유럽 여러 도시를 순회했다고 전한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 스위스 베른 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/bern-switzerland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/39-a-new-era?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Bern Switzerland Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/Bern_Switzerland_Temple"
+      }
+    ],
+    "modern": {
+      "nameKo": "스위스 베른 성전",
+      "nameEn": "Bern Switzerland Temple",
+      "country": "스위스",
+      "note": "베른 근교 Zollikofen"
+    }
   }
 ]
