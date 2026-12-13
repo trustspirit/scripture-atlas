@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   parseRef, refUrl, validateSchematic, relationsOf, schematicLegs, isSchematicPlace,
-  planarLength, planarPointAt, planarUpTo, planarFootprints,
+  planarLength, planarPointAt, planarUpTo, planarFootprints, unplacedOf,
 } from '../js/core/schematic.js';
 
 test('parseRef reads Korean Book of Mormon references', () => {
@@ -28,6 +28,7 @@ const ds = {
     { id: 'b', coord: null, certainty: 'unknown' },
     { id: 'c', coord: null, certainty: 'unknown' },
     { id: 'k', coord: [35, 31], certainty: 'known' },
+    { id: 'u', coord: null, certainty: 'unknown' },
   ],
   journeys: [
     { id: 'j1', view: 'schematic', stops: [{ placeId: 'a' }, { placeId: 'b' }, { placeId: 'c' }] },
@@ -148,4 +149,18 @@ test('planarFootprints alternate sides along the path', () => {
   assert.deepEqual(f.map(p => p.side), ['L', 'R', 'L', 'R', 'L']);
   assert.equal(f[0].angle, 0);
   assert.deepEqual(planarFootprints([[0, 0]], 2), []);
+});
+
+test('unplaced places are listed with the text reason, never also drawn', () => {
+  const s = sch();
+  s.unplaced = [{ placeId: 'u', note: '북쪽 땅 전체의 이름', refs: ['힐 6:10'] }];
+  assert.deepEqual(validateSchematic(s, ds), []);
+  assert.equal(unplacedOf(s, 'u').note, '북쪽 땅 전체의 이름');
+  assert.equal(unplacedOf(s, 'a'), null);
+  assert.equal(isSchematicPlace(s, 'u'), false);
+  s.unplaced.push({ placeId: 'a', note: 'x', refs: ['힐 6:10'] }, { placeId: 'nope', note: '', refs: [] }, { placeId: 'k', note: 'x', refs: ['힐 6:10'] });
+  const errs = validateSchematic(s, ds);
+  for (const e of ['unplaced place is also a node: a', 'unknown place: nope in unplaced', 'no text: unplaced nope', 'no refs: unplaced nope', 'unplaced place has coordinates: k']) {
+    assert.ok(errs.includes(e), `${e} in ${errs.join(' | ')}`);
+  }
 });

@@ -57,6 +57,60 @@
     ]
   },
   {
+    "id": "lehi-sons-brass-plates",
+    "placeId": "jerusalem",
+    "collection": "bom",
+    "year": [
+      -600,
+      -600
+    ],
+    "circa": true,
+    "title": "아들들이 예루살렘에서 놋쇠판을 얻음",
+    "text": "리하이의 꿈에 따라 니파이와 형들이 레뮤엘의 골짜기에서 예루살렘으로 돌아가 라반에게서 유대인의 기록과 조상의 족보가 새겨진 놋쇠판을 얻었고, 라반의 종과 함께 광야의 아버지 장막으로 돌아왔다.",
+    "refs": [
+      "니전 3:2–4",
+      "니전 3:9",
+      "니전 4:38",
+      "니전 5:1"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi-sons-ishmael",
+    "placeId": "jerusalem",
+    "collection": "bom",
+    "year": [
+      -600,
+      -600
+    ],
+    "circa": true,
+    "title": "아들들이 이스마엘의 가족을 데려옴",
+    "text": "주의 명에 따라 니파이와 형들이 다시 예루살렘으로 올라가 이스마엘의 집에 주의 말씀을 전했고, 이스마엘과 그의 가족이 그들과 함께 광야로 내려와 리하이의 장막에 이르렀다.",
+    "refs": [
+      "니전 7:2–5",
+      "니전 7:22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/7?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "lehi-shazer",
     "placeId": "shazer",
     "collection": "bom",
@@ -948,6 +1002,37 @@
       {
         "label": "교회 · 복음 자료실: 몰몬서 5장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-mulek",
+    "placeId": "city-of-mulek",
+    "collection": "bom",
+    "year": [
+      -67,
+      -64
+    ],
+    "circa": true,
+    "title": "뮬레크 성을 잃고 되찾음",
+    "text": "아맬리카이아가 동쪽 바닷가 변방의 뮬레크 성을 점령했고, 뒤에 모로나이와 티앤쿰이 계략으로 성을 되찾았다.",
+    "refs": [
+      "앨 51:26",
+      "앨 52:22–26",
+      "앨 53:6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 52장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/52?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 53장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
       }
     ]
   }

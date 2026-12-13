@@ -21,9 +21,9 @@ test('on-disk schematic passes validation', async () => {
   for (const s of ds.schematics) assert.deepEqual(validateSchematic(s, ds), []);
 });
 
-test('every Book of Mormon place without coordinates is on the schematic', () => {
+test('every Book of Mormon place without coordinates is on the schematic or listed as unplaced', () => {
   const ds = loadAllFromDisk('.');
-  const nodes = new Set(ds.schematics[0].nodes.map(n => n.placeId));
+  const nodes = new Set([...ds.schematics[0].nodes, ...(ds.schematics[0].unplaced || [])].map(n => n.placeId));
   const bomUnknown = ds.places.filter(p => !p.coord && ds.events.some(e => e.placeId === p.id && e.collection === 'bom'));
   const missing = bomUnknown.filter(p => !nodes.has(p.id)).map(p => p.id);
   assert.deepEqual(missing, []);

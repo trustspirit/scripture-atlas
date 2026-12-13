@@ -408,7 +408,7 @@
     "coord": null,
     "certainty": "unknown",
     "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
-    "summary": "시드기야의 아들 뮬레크의 이름을 딴 북쪽 땅.",
+    "summary": "시드기야의 아들 뮬레크의 이름을 따라 부른 북쪽 땅. 개략도에는 그리지 않는다.",
     "background": "경전 안내서는 뮬레크를 시드기야 왕의 아들(주전 589년경)로 설명하며, 성경은 시드기야의 모든 아들이 죽임당했다고 하나 몰몬경은 뮬레크가 살아남았다고 밝힌다. 힐라맨서는 남쪽 땅을 리하이, 북쪽 땅을 시드기야의 아들의 이름을 따라 뮬레크라 했다고 기록한다. 옴나이서는 제이라헤믈라 백성이 시드기야 때 예루살렘에서 나온 사람들이라고 전한다.",
     "photos": [],
     "links": [],
@@ -731,7 +731,7 @@
     "certainty": "unknown",
     "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
     "summary": "암몬 일행이 사십 일을 방황한 뒤 장막을 친 작은 산.",
-    "background": "모사이야서는 암몬과 열다섯 사람이 사십 일을 방황한 뒤 샤일롬 땅의 북방에 있는 한 작은 산에 이르러 장막을 쳤고, 그곳에서 암몬과 세 사람이 니파이 땅으로 내려갔다고 기록한다(모사 7:4–6). 노아 왕이 샤일롬 땅 북쪽 언덕에 세운 큰 망대(모사 11:13)와 같은 곳인지는 본문에 나오지 않는다.",
+    "background": "모사이야서는 암몬 일행이 사십 일을 방황한 뒤 샤일롬 땅의 북방에 있는 한 작은 산에 이르러 장막을 쳤고, 그곳에서 암몬과 세 사람이 니파이 땅으로 내려갔다고 기록한다(모사 7:4–6). 노아 왕이 샤일롬 땅 북쪽 언덕에 세운 큰 망대(모사 11:13)와 같은 곳인지는 본문에 나오지 않는다.",
     "photos": [],
     "links": [],
     "sources": [
@@ -928,6 +928,40 @@
       {
         "label": "교회 · 복음 자료실: 몰몬서 5장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/5?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-mulek",
+    "nameKo": "뮬레크 성",
+    "nameEn": "City of Mulek",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "바닷가에 가까운 동쪽 변방의 성. 아맬리카이아가 점령했다가 모로나이가 되찾았다.",
+    "background": "앨마서는 아맬리카이아가 니파이하 성, 리하이 성, 모리앤톤 성, 옴너 성, 기드 성과 함께 뮬레크 성을 점령했으며 이 성들이 모두 바닷가에 가까운 동쪽 변방에 있었다고 기록한다(앨 51:26). 레이맨인들은 뮬레크 성의 방어 시설 안으로 퇴각했고(앨 52:2), 모로나이는 티앤쿰을 바닷가 쪽으로 내려보내 적을 끌어낸 사이 성 서편 광야를 행군해 성을 되찾았다(앨 52:22–26). 앨마서는 이 성을 레이맨인들의 가장 견고한 요새 중 하나라고 부른다(앨 53:6). 북쪽 땅 전체를 부른 이름인 뮬레크 땅(힐 6:10)과는 다른 곳이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 52장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/52?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 53장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
       },
       {
         "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",

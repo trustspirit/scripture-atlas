@@ -6,13 +6,24 @@ import { sourceGroupsEl } from './sources.js';
 import { photoFigure } from './photo.js';
 import { icon } from './icons.js';
 import { isMobile } from './sheet.js';
-import { relationsOf, nodeOf, refUrl } from '../core/schematic.js';
+import { relationsOf, nodeOf, unplacedOf, refUrl } from '../core/schematic.js';
 
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
 
 /** "개략도에서의 위치 근거": the text relations that place this node on the schematic, numbered as drawn. */
 function schematicSection(sch, place, store) {
   const node = nodeOf(sch, place.id);
+  const refLink0 = (r) => {
+    const url = refUrl(r);
+    return url ? el('a', { class: 'pc-ref pc-ref--link', href: url, target: '_blank', rel: 'noopener', text: r }) : el('span', { class: 'pc-ref', text: r });
+  };
+  const left = !node && unplacedOf(sch, place.id);
+  if (left) {
+    return section('개략도에서의 위치 근거', [el('p', { class: 'pc-schnote' }, [
+      el('span', { text: `개략도에 그리지 않음 · ${left.note} ` }),
+      ...left.refs.flatMap((r, i) => [i ? el('span', { text: ' ' }) : null, refLink0(r)]),
+    ])]);
+  }
   if (!node) return null;
   const rels = relationsOf(sch, place.id);
   const refLink = (r) => {

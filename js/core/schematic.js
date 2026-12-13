@@ -56,6 +56,16 @@ export function validateSchematic(sch, ds) {
     if (!NODE_KINDS.includes(n.kind)) errs.push(`invalid kind: ${n.kind} in schematic node ${id}`);
     checkRefs(n.refs, `schematic node ${id}`);
   }
+  // Places the text names but does not locate well enough to draw (listed with the reason).
+  for (const u of arr(sch.unplaced)) {
+    const id = u.placeId;
+    const place = placeById.get(id);
+    if (!place) errs.push(`unknown place: ${id} in unplaced`);
+    else if (place.coord) errs.push(`unplaced place has coordinates: ${id}`);
+    if (nodeIds.has(id)) errs.push(`unplaced place is also a node: ${id}`);
+    if (typeof u.note !== 'string' || !u.note.trim()) errs.push(`no text: unplaced ${id}`);
+    checkRefs(u.refs, `unplaced ${id}`);
+  }
   const featureIds = new Set();
   for (const f of arr(sch.features)) {
     if (!f.id || nodeIds.has(f.id) || featureIds.has(f.id)) errs.push(`invalid feature id: ${f.id}`);
@@ -91,6 +101,11 @@ export function validateSchematic(sch, ds) {
 
 export function isSchematicPlace(sch, placeId) {
   return !!sch && arr(sch.nodes).some(n => n.placeId === placeId);
+}
+
+/** {placeId, note, refs} for a place the schematic deliberately leaves out, else null. */
+export function unplacedOf(sch, placeId) {
+  return (sch && arr(sch.unplaced).find(u => u.placeId === placeId)) || null;
 }
 
 export function nodeOf(sch, placeId) {

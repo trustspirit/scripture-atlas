@@ -521,14 +521,13 @@
         ]
       },
       {
-        "placeId": "land-of-mulek",
+        "placeId": "city-of-mulek",
         "x": 90,
         "y": 51,
         "kind": "city",
         "region": "zarahemla",
-        "label": "뮬레크 성",
         "side": "l",
-        "note": "뮬레크 성 · 바닷가에 가까운 동쪽 변방",
+        "note": "바닷가에 가까운 동쪽 변방",
         "refs": [
           "앨 51:26"
         ]
@@ -891,7 +890,7 @@
         ]
       },
       {
-        "from": "land-of-mulek",
+        "from": "city-of-mulek",
         "to": "sea-east",
         "kind": "adjacent",
         "text": "뮬레크 성은 바닷가에 가까운 동쪽 변방에 있다.",
@@ -1233,6 +1232,15 @@
         ]
       ]
     },
+    "unplaced": [
+      {
+        "placeId": "land-of-mulek",
+        "note": "힐라맨서는 북쪽 땅 전체를 뮬레크라 불렀다고만 기록한다. 개략도의 한 점으로 나타낼 수 없어 그리지 않는다.",
+        "refs": [
+          "힐 6:10"
+        ]
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 앨마서 22장",
