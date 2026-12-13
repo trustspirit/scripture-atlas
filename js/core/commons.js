@@ -28,7 +28,9 @@ export function formatSingleYear(y) {
 }
 
 /** Year range as "BC 1446년경", "30–33년", "BC 4–AD 30년". Years are integers, BC negative. */
-export function formatYear([a, b], circa = false) {
+export function formatYear(year, circa = false) {
+  if (!year) return '연대 미상';
+  const [a, b] = year;
   let text;
   if (a === b) text = formatSingleYear(a);
   else if (a < 0 && b < 0) text = `BC ${-a}–${-b}`;

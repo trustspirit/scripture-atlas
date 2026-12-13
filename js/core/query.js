@@ -21,7 +21,7 @@ export function buildIndex(ds) {
   for (const s of ds.saints) {
     for (const id of new Set(s.placeIds)) push(saintsByPlace, id, s);
   }
-  for (const list of eventsByPlace.values()) list.sort((a, b) => a.year[0] - b.year[0]);
+  for (const list of eventsByPlace.values()) list.sort((a, b) => (a.year ? a.year[0] : Infinity) - (b.year ? b.year[0] : Infinity) || 0);
   return {
     placeById,
     eventsByPlace,

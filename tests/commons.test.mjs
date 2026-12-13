@@ -28,6 +28,10 @@ test('formatYear', () => {
   assert.equal(formatYear([46, 46]), 'AD 46년');
 });
 
+test('formatYear for undated events', () => {
+  assert.equal(formatYear(null), '연대 미상');
+});
+
 test('formatSingleYear', () => {
   assert.equal(formatSingleYear(-2000), 'BC 2000');
   assert.equal(formatSingleYear(46), 'AD 46');

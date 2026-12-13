@@ -102,7 +102,7 @@ export function renderPlayer(root, ds, index, store, map) {
     if (ev) {
       bits.push(ev.title);
       if (ev.refs && ev.refs.length) bits.push(ev.refs.join(' · '));
-      if (ev.year) bits.push(formatYear(ev.year, ev.circa));
+      bits.push(formatYear(ev.year, ev.circa));
     }
     meta.textContent = bits.join(' · ');
     meta.hidden = !bits.length;

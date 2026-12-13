@@ -71,6 +71,12 @@ test('null coord requires unknown certainty', () => {
   assert.ok(has(errs, 'null coord requires unknown certainty: p1'));
 });
 
+test('undated events (year null) are valid; journeys still need years', () => {
+  assert.deepEqual(validate(ds({ events: [event({ year: null })] })), []);
+  const j = { id: 'j1', collection: 'nt', title: 't', year: null, summary: '', certainty: 'known', stops: [{ placeId: 'p1', note: '' }], sources: src };
+  assert.ok(has(validate(ds({ journeys: [j] })), 'invalid year in journey j1'));
+});
+
 test('year start after end', () => {
   assert.ok(has(validate(ds({ events: [event({ year: [30, 10] })] })), 'year start after end in event e1'));
 });

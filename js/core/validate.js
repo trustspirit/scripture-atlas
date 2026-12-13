@@ -80,7 +80,7 @@ export function validate(ds) {
     checkSources(e.id, e.sources);
     checkPlace(e.placeId, 'event', e.id);
     checkCollection(e.collection, 'event', e.id);
-    checkYears(errs, `event ${e.id}`, e.year);
+    if (e.year !== null) checkYears(errs, `event ${e.id}`, e.year); // null = undated event
   }
 
   for (const j of journeys) {

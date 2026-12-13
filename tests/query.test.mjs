@@ -100,3 +100,18 @@ test('search matches modern note', () => {
   const idx = buildIndex(d);
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: 'kafr' })).mapped), ['jerusalem']);
 });
+
+test('undated events pass any yearRange and sort after dated ones', () => {
+  const d = {
+    ...ds,
+    events: [
+      { id: 'e-undated', placeId: 'jerusalem', collection: 'ot', year: null, title: '연대 미상' },
+      ...ds.events,
+    ],
+  };
+  const idx = buildIndex(d);
+  const ordered = placeItems(idx, 'jerusalem', st()).events.map(e => e.id);
+  assert.deepEqual(ordered, ['e-ot', 'e-nt', 'e-undated']);
+  const ranged = placeItems(idx, 'jerusalem', st({ yearRange: [-1500, -1200] })).events.map(e => e.id);
+  assert.deepEqual(ranged, ['e-undated']);
+});
