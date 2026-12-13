@@ -160,8 +160,9 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   });
 
   document.addEventListener('keydown', (e) => {
-    if (!journey || e.defaultPrevented || e.target.closest?.('canvas') || e.altKey || e.ctrlKey || e.metaKey || isTyping(e.target)) return;
+    if (!journey || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || isTyping(e.target)) return;
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      if (e.target.closest?.('canvas')) return; // the focused map pans with the arrows
       e.preventDefault();
       pause();
       goto(store.get().step + (e.key === 'ArrowRight' ? 1 : -1));
