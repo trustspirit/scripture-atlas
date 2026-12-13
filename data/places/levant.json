@@ -1133,5 +1133,996 @@
       "country": "튀르키예",
       "note": "체블리크 인근."
     }
+  },
+  {
+    "id": "shechem",
+    "nameKo": "세겜",
+    "nameEn": "Shechem",
+    "coord": [
+      35.281944,
+      32.213611
+    ],
+    "certainty": "known",
+    "summary": "에발 산과 그리심 산 사이의 오래된 성읍. 아브람과 야곱이 머물고 요셉이 묻힌 곳.",
+    "background": "성경 사전은 세겜을 이스라엘의 가장 오래된 거룩한 성읍 가운데 하나로 설명한다. 아브람이 가나안에 처음 들어와 들렀고, 야곱이 땅을 샀으며, 요셉의 뼈가 이곳에 묻혔다. 신약의 수가 인근이기도 하다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 세겜",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shechem?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 발라타 (유적)",
+      "nameEn": "Tell Balata",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "오늘날 나블루스 동쪽 가장자리."
+    }
+  },
+  {
+    "id": "bethel",
+    "nameKo": "벧엘",
+    "nameEn": "Bethel",
+    "coord": [
+      35.241389,
+      31.922778
+    ],
+    "certainty": "known",
+    "summary": "'하나님의 집'이라는 뜻의 성소. 아브람이 제단을 쌓고 야곱이 꿈을 꾼 곳.",
+    "background": "성경 사전은 벧엘이 원래 루스로 불렸고 베냐민과 에브라임 경계에 있었다고 설명한다. 아브라함이 가나안에 처음 들어와 제단을 쌓았고, 야곱이 하늘에 닿은 사닥다리 꿈을 꾸고 이곳을 벧엘이라 불렀다. 훗날 여로보암이 이곳에 금송아지를 세웠다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 벧엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethel?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "베이틴 (유적)",
+      "nameEn": "Beitin",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "라말라 북쪽 마을."
+    }
+  },
+  {
+    "id": "ai",
+    "nameKo": "아이",
+    "nameEn": "Ai",
+    "coord": [
+      35.261111,
+      31.916944
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 엣-텔(et-Tell)을 최선 후보로 보지만, 가까운 키르벳 엘-마카티르(Khirbet el-Maqatir) 등 다른 후보를 지지하는 학자도 있다.",
+    "summary": "벧엘 가까이의 성읍. 아브람의 장막 터 곁에 있었고, 여호수아 때 두 번 공격받은 곳.",
+    "background": "창세기는 아브람이 벧엘과 아이 사이에 장막을 쳤다고 기록한다. 성경 사전은 아이를 벧엘 남동쪽 약 2마일 지점으로 설명한다. 여호수아서는 이스라엘이 첫 공격에서 패했다가 두 번째에 성을 점령했다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 아이와 하이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ai-and-hai?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/7?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "엣-텔 (유적)",
+      "nameEn": "et-Tell",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치. 베이틴 남동쪽."
+    }
+  },
+  {
+    "id": "hebron",
+    "nameKo": "헤브론",
+    "nameEn": "Hebron",
+    "coord": [
+      35.10222,
+      31.525087
+    ],
+    "certainty": "known",
+    "summary": "유다 산지의 오래된 성읍. 마므레 곁에서 아브라함이 살았고 족장들이 묻힌 곳. 다윗이 처음 왕이 된 곳.",
+    "background": "성경 사전은 헤브론이 예루살렘 남쪽 약 20마일에 있고 마므레, 기럇아르바로도 불렸다고 설명한다. 아브라함이 막벨라 굴을 사서 사라를 장사했고 이후 족장 가족의 묘지가 되었다. 다윗은 초기에 이곳을 수도로 삼았다.",
+    "photos": [
+      {
+        "file": "Hebron Cave of the Patriarchs.jpg",
+        "author": "Djampa",
+        "license": "CC BY-SA 4.0",
+        "caption": "헤브론의 족장 묘(막벨라 굴 전통 위치)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 헤브론",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hebron?lang=eng"
+      },
+      {
+        "label": "성경 사전(영문): 막벨라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/machpelah?lang=eng"
+      },
+      {
+        "label": "성경 사전(영문): 마므레",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mamre?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/23?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사무엘하 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 루메이다 (유적)",
+      "nameEn": "Tel Rumeida",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "오늘날 헤브론 시 안. 조상들의 묘(막벨라 굴 전통 위치)는 가까이 있다."
+    }
+  },
+  {
+    "id": "beersheba",
+    "nameKo": "브엘세바",
+    "nameEn": "Beersheba",
+    "coord": [
+      34.840833,
+      31.244722
+    ],
+    "certainty": "known",
+    "summary": "네게브 북쪽의 우물 성읍. 아브라함, 이삭, 야곱이 머물던 곳.",
+    "background": "성경 사전은 브엘세바를 '맹세의 우물'이라는 뜻으로 설명하며, 아브라함이 그랄 왕 아비멜렉과 언약을 맺은 데서 이름이 붙었다고 한다. 훗날 이스라엘의 남쪽 끝을 가리킬 때 쓰였다. 엘리야도 이세벨을 피해 이곳에 이르렀다.",
+    "photos": [
+      {
+        "file": "Tel-beer-sheva-uebersicht.JPG",
+        "author": "Mboesch",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 브엘세바 유적 전경"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 브엘세바",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 브엘세바 (유적)",
+      "nameEn": "Tel Be'er Sheva",
+      "country": "이스라엘",
+      "note": "오늘날 베르셰바 인근 국립공원."
+    }
+  },
+  {
+    "id": "mount-moriah",
+    "nameKo": "모리아 산",
+    "nameEn": "Mount Moriah",
+    "coord": [
+      35.235556,
+      31.777778
+    ],
+    "certainty": "probable",
+    "certaintyNote": "솔로몬 성전이 모리아 산에 있었다는 점은 역대하 3:1에 기록되어 있다. 그러나 아브라함이 이삭을 바친 산이 같은 곳이라는 것은 후대 유대 전승이며 성경은 장소를 이름으로만 밝힌다.",
+    "summary": "아브라함이 이삭을 바치려 한 모리아 땅의 산으로 전해지고, 솔로몬이 성전을 지은 산.",
+    "background": "창세기는 아브라함이 모리아 땅의 한 산에서 이삭을 바치려 했다고 기록한다. 역대하는 솔로몬이 예루살렘 모리아 산에 성전을 짓기 시작했다고 기록한다. 성경 사전은 두 곳을 같은 곳으로 보는 것이 요세푸스가 처음 남긴 전승이라고 설명한다.",
+    "photos": [
+      {
+        "file": "Jerusalem-2013(2)-Aerial-Temple Mount-(south exposure).jpg",
+        "author": "Godot13",
+        "license": "CC BY-SA 4.0",
+        "caption": "성전산 항공 사진"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 모리아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/moriah?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 역대하 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "성전산 (하람 에쉬-샤리프)",
+      "nameEn": "Temple Mount (Haram esh-Sharif)",
+      "country": "이스라엘",
+      "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
+  },
+  {
+    "id": "dothan",
+    "nameKo": "도단",
+    "nameEn": "Dothan",
+    "coord": [
+      35.239861,
+      32.413528
+    ],
+    "certainty": "known",
+    "summary": "목초지로 알려진 성읍. 요셉이 형들에게 팔린 곳.",
+    "background": "성경 사전은 도단을 사마리아 북쪽 약 10마일의 좋은 목초지로 소개한다. 요셉은 세겜에 있던 형들을 찾아 도단까지 갔고, 그곳에서 상인들에게 팔려 애굽으로 가게 되었다.",
+    "photos": [
+      {
+        "file": "Tel Dothan 20.JPG",
+        "author": "Daniel Ventura",
+        "license": "CC BY-SA 3.0",
+        "caption": "텔 도탄 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 도단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dothan?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 도탄 (유적)",
+      "nameEn": "Tel Dotan",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "제닌 남쪽."
+    }
+  },
+  {
+    "id": "penuel",
+    "nameKo": "브니엘",
+    "nameEn": "Penuel",
+    "coord": [
+      35.69211,
+      32.187016
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 얍복 강변의 텔 에드-다하브 에슈-셰르키예(동쪽 언덕)를 최선 후보로 제시하며, 인접한 텔 에드-다하브 엘-가르비(서쪽 언덕)를 지지하는 견해도 있다.",
+    "summary": "얍복 강 가의 나루. 야곱이 이스라엘이라는 이름을 받은 곳.",
+    "background": "창세기는 야곱이 얍복 나루에서 밤새 한 사람과 씨름했고 그곳을 브니엘이라 불렀다고 기록한다. 성경 사전은 야곱이 브니엘에서 새 이름 이스라엘을 받고 에서와 화해했다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 야곱",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jacob?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 에드-다하브 에슈-셰르키예 (유적)",
+      "nameEn": "Tell edh-Dhahab esh-Sherqiyeh",
+      "country": "요르단",
+      "note": "추정 위치. 얍복 강(자르카 강) 가."
+    }
+  },
+  {
+    "id": "edom",
+    "nameKo": "에돔",
+    "nameEn": "Edom",
+    "coord": [
+      35.603919,
+      30.745843
+    ],
+    "certainty": "probable",
+    "certaintyNote": "에돔은 지역이다. 지도의 점은 OpenBible이 지역의 대표점으로 둔 좌표(오늘날 부세이라 일대)이며, 이스라엘이 우회한 정확한 길은 알려져 있지 않다.",
+    "summary": "사해 남쪽의 산지. 에서의 자손이 살던 나라.",
+    "background": "성경 사전은 에돔이 사해 남쪽에 있었고 북쪽은 모압과 접해 있었다고 설명한다. 이스라엘이 가데스에서 지나가기를 청했으나 에돔 왕이 허락하지 않아, 백성은 에돔 땅을 돌아서 갔다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 에돔",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 민수기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "에돔 지역 (요르단 남서부 고원)",
+      "nameEn": "Edom region",
+      "country": "요르단",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "heshbon",
+    "nameKo": "헤스본",
+    "nameEn": "Heshbon",
+    "coord": [
+      35.809062,
+      31.800811
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 텔 헤스반을 최선 후보로 보지만, 텔 잘룰 등 다른 후보를 지지하는 학자도 있다.",
+    "summary": "아모리 왕 시혼의 도성. 이스라엘이 통과를 청했다가 싸워 이긴 곳.",
+    "background": "민수기는 이스라엘이 아모리 왕 시혼에게 통과를 청했으나 거절당했고, 싸움에서 이기고 헤스본을 포함한 아모리 성읍들을 차지했다고 기록한다. 성경 사전은 느보가 헤스본 서쪽에 있었다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 느보",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nebo?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 헤스반 (유적)",
+      "nameEn": "Tell Hesban",
+      "country": "요르단",
+      "note": "암만 남서쪽."
+    }
+  },
+  {
+    "id": "mount-nebo",
+    "nameKo": "느보 산",
+    "nameEn": "Mount Nebo",
+    "coord": [
+      35.725556,
+      31.767778
+    ],
+    "certainty": "probable",
+    "certaintyNote": "느보 산은 여러 봉우리로 이루어진 산지이며, 전통적으로 라스 시야가를 모세가 바라본 곳으로 본다. OpenBible은 자발 안-나바(Jabal an-Naba)를 최선 후보로, 시야가를 차선 후보로 제시한다.",
+    "summary": "모세가 약속의 땅을 바라본 모압 땅의 산.",
+    "background": "성경 사전은 느보를 헤스본 서쪽의 모압 땅 산지로 설명하며, 모세가 번역(translation)되기 전 이곳에서 약속의 땅을 바라보았다고 한다. 신명기는 모세가 모압 평지에서 느보 산 비스가 꼭대기에 올랐다고 기록한다.",
+    "photos": [
+      {
+        "file": "Memorial of Moses in Mount Nebo (Long shot).jpg",
+        "author": "Mohammad hajeer",
+        "license": "CC BY 4.0",
+        "caption": "느보 산의 모세 기념 교회"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 느보",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nebo?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 신명기 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "라스 시야가 (모세 기념 교회)",
+      "nameEn": "Ras Siyagha (Memorial of Moses)",
+      "country": "요르단",
+      "note": "전통적으로 모세가 바라본 곳으로 여겨지는 지점."
+    }
+  },
+  {
+    "id": "shittim",
+    "nameKo": "싯딤",
+    "nameEn": "Shittim",
+    "coord": [
+      35.67368,
+      31.84018
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 텔 엘-함맘을 최선 후보로 제시하나, 인근 텔 카프라인 등 다른 후보도 있어 정확한 위치는 확정되지 않았다.",
+    "summary": "요단 강 동쪽, 여리고 맞은편의 모압 평지. 이스라엘이 요단을 건너기 전에 진 친 곳.",
+    "background": "성경 사전은 싯딤을 여리고 맞은편 요단 강 동쪽 지역으로 설명하며, 백성이 요단을 건너기 전에 이곳에 진 쳤다고 한다. 민수기는 이스라엘이 모압 평지 싯딤에 머물 때 일어난 일들을 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 싯딤",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shittim?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 민수기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/25?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 엘-함맘 (유적)",
+      "nameEn": "Tall el-Hammam",
+      "country": "요르단",
+      "note": "추정 위치. 사해 북동쪽 요단 골짜기."
+    }
+  },
+  {
+    "id": "gilgal",
+    "nameKo": "길갈",
+    "nameEn": "Gilgal",
+    "coord": [
+      35.459969,
+      31.881883
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 키르벳 엘-메프지르를 최선 후보로 제시하지만 정확한 위치는 확정되지 않았다. 같은 이름의 장소가 여러 곳 있다.",
+    "summary": "요단 강을 건넌 이스라엘이 처음 진 친 곳. 열두 돌을 세운 곳.",
+    "background": "성경 사전은 길갈을 이스라엘이 요단을 건넌 첫날 밤 진을 친 여리고 가까운 곳으로 설명하며, 요단에서 가져온 열두 돌이 기념비로 세워졌다고 한다. 훗날 사울 시대에도 중요한 거룩한 장소였다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 길갈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilgal?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 여호수아 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/4?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키르벳 엘-메프지르 (유적)",
+      "nameEn": "Khirbet el-Mefjir",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치. 여리고 북동쪽."
+    }
+  },
+  {
+    "id": "jericho-ot",
+    "nameKo": "여리고 (구약)",
+    "nameEn": "Jericho (Tell es-Sultan)",
+    "coord": [
+      35.444564,
+      31.871719
+    ],
+    "certainty": "known",
+    "summary": "요단 골짜기의 성읍. 여호수아가 가나안 땅에서 처음 점령한 성.",
+    "background": "성경 사전은 여리고를 해수면보다 약 800피트 낮은 요단 골짜기의 성벽 도시로 설명한다. 여호수아가 점령하며 저주를 선포했다. 이 항목은 구약 시대 여리고인 텔 에스-술탄이며, 신약의 여리고(툴룰 아부 엘-알라이크)는 별도 장소로 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Tell es-Sultan, Jericho, Palestine2.jpg",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "caption": "텔 에스-술탄 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 여리고",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jericho?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 여호수아 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 에스-술탄 (유적)",
+      "nameEn": "Tell es-Sultan",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "오늘날 예리코 시 북쪽 가장자리."
+    }
+  },
+  {
+    "id": "gibeon",
+    "nameKo": "기브온",
+    "nameEn": "Gibeon",
+    "coord": [
+      35.183351,
+      31.847451
+    ],
+    "certainty": "known",
+    "summary": "예루살렘 북쪽의 히위 사람 성읍. 여호수아와 화친한 곳.",
+    "background": "성경 사전은 기브온을 예루살렘 북쪽 약 5마일의 베냐민 산지에 있던 히위 사람의 성읍으로 설명한다. 기브온 사람들이 여호수아와 화친을 맺었고, 이스라엘은 그들을 치러 온 아모리 왕들과 싸웠다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 기브온",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gibeon?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 여호수아 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "엘-집 (유적)",
+      "nameEn": "el-Jib",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "라말라 북서쪽."
+    }
+  },
+  {
+    "id": "hazor",
+    "nameKo": "하솔",
+    "nameEn": "Hazor",
+    "coord": [
+      35.569167,
+      33.018333
+    ],
+    "certainty": "known",
+    "summary": "갈릴리 북쪽의 가나안 성읍. 여호수아가 북쪽 연합군을 물리친 뒤 불사른 곳.",
+    "background": "여호수아서는 하솔 왕 야빈이 북쪽 왕들을 모아 이스라엘에 맞섰으나 여호수아가 메롬 물가에서 이기고, 이후 하솔을 불살랐다고 기록한다. 하솔은 본래 그 일대 모든 나라의 머리였다.",
+    "photos": [
+      {
+        "file": "Tel-Hazor-1812.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 4.0",
+        "caption": "텔 하졸 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 여호수아 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/11?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 하졸 (유적)",
+      "nameEn": "Tel Hazor",
+      "country": "이스라엘",
+      "note": "갈릴리 북부, 로쉬 피나 인근. 유네스코 세계유산."
+    }
+  },
+  {
+    "id": "shiloh",
+    "nameKo": "실로",
+    "nameEn": "Shiloh",
+    "coord": [
+      35.289536,
+      32.055703
+    ],
+    "certainty": "known",
+    "summary": "에브라임 산지의 성소. 여호수아 때 회막이 세워진 곳.",
+    "background": "성경 사전은 실로를 벧엘 북쪽, 세겜 남쪽의 에브라임 땅에 있던 거룩한 성으로 설명한다. 회막이 사사 시대 대부분 이곳에 있었고, 법궤를 잃은 에벤에셀 전투 이후까지 이스라엘의 종교 중심지였다.",
+    "photos": [
+      {
+        "file": "Tel Shiloh (biblical site) 2017.jpg",
+        "author": "Deg777",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 실로 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 실로",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shiloh?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 여호수아 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/18?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키르벳 세일룬 (텔 실로, 유적)",
+      "nameEn": "Khirbet Seilun (Tel Shiloh)",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "나블루스 남쪽."
+    }
+  },
+  {
+    "id": "mount-ebal",
+    "nameKo": "에발 산",
+    "nameEn": "Mount Ebal",
+    "coord": [
+      35.2733,
+      32.234
+    ],
+    "certainty": "known",
+    "summary": "세겜 북쪽의 산. 여호수아가 제단을 쌓고 율법을 읽은 곳.",
+    "background": "성경 사전은 에발 산을 세겜 북쪽의 높이 약 3000피트 산으로 설명한다. 여호수아가 아이를 점령한 뒤 이 산에 제단을 쌓고 율법을 돌에 기록했으며, 백성이 에발 산과 그리심 산 앞에 섰다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 에발 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ebal-mount?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 여호수아 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "자발 에발 (에발 산)",
+      "nameEn": "Mount Ebal",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "나블루스 북쪽."
+    }
+  },
+  {
+    "id": "cherith",
+    "nameKo": "그릿 시내",
+    "nameEn": "Cherith",
+    "coord": [
+      35.591389,
+      32.394722
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 요단 동쪽의 와디 엘-야비스를 최선 후보로 제시하며, 예리고 가까운 와디 켈트(Wadi Qelt) 등 다른 후보도 있다.",
+    "summary": "요단 앞의 시냇가. 엘리야가 가뭄 때 숨어 지낸 곳.",
+    "background": "열왕기상은 엘리야가 아합에게 가뭄을 전한 뒤 요단 앞 그릿 시냇가에 숨어 지냈다고 기록한다. 이곳에서 시냇물을 마셨고 까마귀가 날라다 주는 먹을 것으로 지냈다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 엘리야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elijah?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "와디 엘-야비스",
+      "nameEn": "Wadi al-Yabis",
+      "country": "요르단",
+      "note": "추정 위치. 요르단 강 동쪽 길르앗 지역의 골짜기."
+    }
+  },
+  {
+    "id": "zarephath",
+    "nameKo": "사르밧",
+    "nameEn": "Zarephath",
+    "coord": [
+      35.295136,
+      33.464227
+    ],
+    "certainty": "known",
+    "summary": "두로와 시돈 사이의 성읍. 엘리야가 과부의 집에 머문 곳.",
+    "background": "성경 사전은 사르밧을 두로와 시돈 사이의 성읍으로 설명한다. 열왕기상은 엘리야가 이곳의 과부 집에 머물 때 과부의 아들이 죽었다가 엘리야의 기도로 살아났다고 기록한다. 누가복음도 이 일을 언급한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 사르밧",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/zarephath?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "사라판드 (사르판드)",
+      "nameEn": "Sarafand (Sarepta)",
+      "country": "레바논",
+      "note": "시돈 남쪽 해안 마을."
+    }
+  },
+  {
+    "id": "mount-carmel",
+    "nameKo": "갈멜 산",
+    "nameEn": "Mount Carmel",
+    "coord": [
+      35.023333,
+      32.6725
+    ],
+    "certainty": "known",
+    "summary": "지중해 해안에 솟은 산지. 엘리야가 바알 선지자들과 맞선 곳.",
+    "background": "성경 사전은 갈멜 산을 높이 약 1742피트의 산으로 팔레스타인 해안의 유일한 곶이라고 설명하며, 엘리야와 엘리사의 역사와 깊이 연결된다고 한다. 엘리야는 아합 왕 앞에서 이곳에 바알 선지자들을 모이게 했다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 갈멜",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/carmel?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "갈멜 산 (하이파)",
+      "nameEn": "Mount Carmel (Haifa)",
+      "country": "이스라엘",
+      "note": "산지의 대표점이며, 대결 장소의 정확한 지점은 성경에 밝혀져 있지 않다."
+    }
+  },
+  {
+    "id": "jezreel",
+    "nameKo": "이스르엘",
+    "nameEn": "Jezreel",
+    "coord": [
+      35.327953,
+      32.557853
+    ],
+    "certainty": "known",
+    "summary": "이스르엘 평야 위의 성읍. 아합 왕이 궁을 둔 곳.",
+    "background": "성경 사전은 이스르엘을 평야 위 언덕에 있던 잇사갈 지파의 성읍으로, 아합이 수도로 삼았다고 설명한다. 열왕기상은 갈멜 산 사건 뒤 비가 내리자 엘리야가 아합의 마차보다 앞서 이스르엘로 달려갔다고 기록한다.",
+    "photos": [
+      {
+        "file": "Tel-Yizrael-535.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 4.0",
+        "caption": "텔 이즈르엘 일대"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 이스르엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jezreel?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 이즈르엘 (유적)",
+      "nameEn": "Tel Yizre'el",
+      "country": "이스라엘",
+      "note": "이스르엘 골짜기 남동쪽 끝."
+    }
+  },
+  {
+    "id": "gath-hepher",
+    "nameKo": "가드헤벨",
+    "nameEn": "Gath-hepher",
+    "coord": [
+      35.319722,
+      32.738056
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 텔 가트 헤페르를 최선 후보로 제시하며, 인접한 메슈하드 마을 일대로 보는 전승도 있다.",
+    "summary": "선지자 요나의 고향으로 기록된 성읍.",
+    "background": "열왕기하는 여로보암 2세 때 가드헤벨 사람 아밋대의 아들 선지자 요나를 언급한다. 성경 연대표는 요나를 이스라엘 왕 여로보암 2세 시대의 선지자로 배치한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 열왕기하 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/14?lang=kor"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 가트 헤페르 (유적)",
+      "nameEn": "Tel Gat Hefer",
+      "country": "이스라엘",
+      "note": "추정 위치. 나사렛 북동쪽, 오늘날 메슈하드 인근."
+    }
+  },
+  {
+    "id": "azekah",
+    "nameKo": "아세가",
+    "nameEn": "Azekah",
+    "coord": [
+      34.935696,
+      31.700226
+    ],
+    "certainty": "known",
+    "summary": "엘라 골짜기 부근의 성읍. 다윗과 골리앗의 싸움이 있던 곳 가까이.",
+    "background": "사무엘상은 블레셋이 유다의 소고에 모여 소고와 아세가 사이에 진을 쳤다고 기록한다. 이곳 엘라 골짜기 가까이에서 다윗이 블레셋의 골리앗과 싸웠다. 아세가는 여호수아가 기브온에서 이긴 뒤 아모리 왕들을 쫓은 길에도 나온다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사무엘상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 아제카 (유적)",
+      "nameEn": "Tel Azekah",
+      "country": "이스라엘",
+      "note": "베이트 셰메시 동쪽."
+    }
+  },
+  {
+    "id": "mount-gilboa",
+    "nameKo": "길보아 산",
+    "nameEn": "Mount Gilboa",
+    "coord": [
+      35.414444,
+      32.433889
+    ],
+    "certainty": "known",
+    "summary": "이스르엘 평야 남동쪽의 산지. 사울과 그의 아들들이 전사한 곳.",
+    "background": "성경 사전은 길보아를 에스드렐론 평야 남동쪽 경계를 이루는 산등성이로, 많은 샘에서 이름이 유래했다고 설명한다. 사무엘상은 블레셋과의 전투에서 사울과 그의 아들들이 이곳에서 죽었다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 길보아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilboa?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사무엘상 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "길보아 산지",
+      "nameEn": "Gilboa Ridge (Mount Gilboa)",
+      "country": "이스라엘",
+      "note": "산지의 대표점."
+    }
   }
 ]

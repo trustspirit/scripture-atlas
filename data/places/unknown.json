@@ -1,1 +1,24 @@
-[]
+[
+  {
+    "id": "tishbe",
+    "nameKo": "디셉",
+    "nameEn": "Tishbe",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "성경 사전은 디셉이라는 장소를 알 수 없다고 설명한다. 길르앗 지방과 관련된 곳으로만 알려져 지도에 표시하지 않는다.",
+    "summary": "선지자 엘리야의 고향으로 기록된 곳.",
+    "background": "열왕기상은 길르앗에 사는 사람 가운데 디셉 사람 엘리야가 아합에게 말했다고 기록한다. 성경 사전은 엘리야가 '디셉 사람'이라 불리나 그 이름이 어디서 왔는지는 매우 불확실하며, 알려진 장소가 없다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "성경 사전(영문): 엘리야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elijah?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      }
+    ]
+  }
+]

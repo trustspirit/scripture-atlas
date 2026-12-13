@@ -28,5 +28,301 @@
       "nameEn": "Egypt",
       "country": "이집트"
     }
+  },
+  {
+    "id": "rameses",
+    "nameKo": "라암셋",
+    "nameEn": "Rameses",
+    "coord": [
+      31.834217,
+      30.79937
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 칸티르(Qantir)를 최선 후보로 제시하며, 인근 텔 엘-다바(아바리스)나 타니스 등 다른 후보를 지지하는 학자도 있다.",
+    "summary": "애굽 동쪽 삼각주의 국고성과 그 일대. 이스라엘 자손이 출애굽을 시작한 곳.",
+    "background": "성경 사전은 라암셋을 애굽의 국고성이자 그 둘러싼 지역의 이름으로 설명한다. 출애굽기는 이스라엘 자손이 라암셋을 떠나 숙곳으로 갔다고 기록한다. 이 도시의 위치는 학자마다 의견이 갈린다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 라암셋",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rameses?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 출애굽 광야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "칸티르 (유적)",
+      "nameEn": "Qantir",
+      "country": "이집트",
+      "note": "추정 위치. 나일 삼각주 동부."
+    }
+  },
+  {
+    "id": "succoth",
+    "nameKo": "숙곳",
+    "nameEn": "Succoth",
+    "coord": [
+      32.099,
+      30.5527
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 텔 엘-마스쿠타를 최선 후보로 제시하나 텔 에르-레타바(비돔 후보) 등 다른 후보도 있다. 이 항목은 요단 건너편의 숙곳(창 33:17)과 다른 곳이다.",
+    "summary": "출애굽 행렬의 첫 번째 진 친 곳.",
+    "background": "성경 사전은 숙곳을 이스라엘이 처음 진 친 곳으로 설명한다. 출애굽기는 이스라엘 자손이 라암셋을 떠나 숙곳에 이르렀고, 거기서 에담에 진 쳤다고 기록한다. 성경 사전은 출애굽 때 이스라엘이 두 국고성 라암셋과 비돔(또는 숙곳)에서 출발했다고 본다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 숙곳",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/succoth?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/13?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 출애굽 광야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 엘-마스쿠타 (유적)",
+      "nameEn": "Tell el-Maskhuta",
+      "country": "이집트",
+      "note": "추정 위치. 와디 투밀라트 동쪽 끝."
+    }
+  },
+  {
+    "id": "red-sea-crossing",
+    "nameKo": "홍해를 건넌 곳",
+    "nameEn": "Red Sea crossing",
+    "coord": [
+      32.377778,
+      30.338333
+    ],
+    "certainty": "probable",
+    "certaintyNote": "건넌 정확한 지점은 알려져 있지 않다. OpenBible이 최선 후보로 본 비터 호수 일대 외에 수에즈 만 북단, 팀사 호수 등이 제안되며, 아카바 만 부근을 주장하는 견해도 있다.",
+    "summary": "이스라엘 자손이 바다를 마른 땅으로 건너고 애굽 군대가 물에 빠진 곳.",
+    "background": "성경 사전은 홍해를 애굽과 아라비아 사이의 바다로 설명하며, 이스라엘이 모세의 지도 아래 마른 땅으로 건넌 곳으로 가장 잘 알려져 있다고 한다. 건넌 지점은 성경이 정확히 밝히지 않아 지도의 점은 대략적인 후보지다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 홍해",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/red-sea?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/14?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 출애굽 광야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "비터 호수 일대",
+      "nameEn": "Great Bitter Lake area",
+      "country": "이집트",
+      "note": "추정 위치. 수에즈 운하 중간 지점."
+    }
+  },
+  {
+    "id": "marah",
+    "nameKo": "마라",
+    "nameEn": "Marah",
+    "coord": [
+      32.94284,
+      29.34604
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 아인 하와라를 최선 후보로 보지만 성경 사전은 아윤 무사(Ayun Musa, 수에즈 동쪽의 샘들)를 마라로 본다. 두 곳이 다르며 위치는 확정되지 않았다.",
+    "summary": "쓴 물이 단 물로 변한 곳.",
+    "background": "출애굽기는 이스라엘이 홍해에서 수르 광야로 들어가 사흘 동안 물을 찾지 못하다가 마라에 이르렀고, 쓴 물이 단 물로 변했다고 기록한다. 성경 사전은 마라를 '아윤 무사'(Ayun Musa)로 본다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 출애굽 광야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "아인 하와라 (샘)",
+      "nameEn": "Ain Hawarah",
+      "country": "이집트",
+      "note": "추정 위치. 시나이 반도 서쪽 해안 와디 하와라."
+    }
+  },
+  {
+    "id": "elim",
+    "nameKo": "엘림",
+    "nameEn": "Elim",
+    "coord": [
+      32.915833,
+      29.254722
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 와디 가란달을 최선 후보로 제시하며, 아윤 무사 등 다른 후보도 있다. 행렬의 정확한 길은 알려져 있지 않다.",
+    "summary": "물 샘 열둘과 종려나무 칠십 그루가 있던 오아시스.",
+    "background": "출애굽기는 이스라엘이 마라를 떠나 엘림에 이르렀고, 거기에 물 샘이 열둘, 종려나무가 칠십 그루 있어 진을 쳤다고 기록한다. 성경 사전은 마라 다음에 엘림을 지나 신 광야에 이르렀다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 출애굽 광야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "와디 가란달 일대",
+      "nameEn": "Wadi Gharandal",
+      "country": "이집트",
+      "note": "추정 위치. 시나이 반도 서쪽 해안 와디."
+    }
+  },
+  {
+    "id": "mount-sinai",
+    "nameKo": "시내 산 (호렙)",
+    "nameEn": "Mount Sinai (Horeb)",
+    "coord": [
+      33.973333,
+      28.539722
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 시내 산의 위치가 논쟁 중이며 제벨 무사의 한 봉우리일 것으로 본다. 일부 학자는 에돔 땅을 주장한다. 그 밖에 제벨 세르발, 하르 카르콤, 사우디아라비아 북서부의 자발 알-라우즈 등이 제안된다.",
+    "summary": "하나님이 이스라엘에게 열 계명을 주신 산. 엘리야가 이른 호렙 산과 같은 산으로 본다.",
+    "background": "성경 사전은 이스라엘이 출애굽 석 달 만에 시내 산 앞에 진을 쳤고 약 일 년 남짓 머물렀다고 설명한다. 호렙은 시내의 다른 이름이다. 전통적인 위치는 시나이 반도 남부의 제벨 무사다.",
+    "photos": [
+      {
+        "file": "Mount Sinai BW 4.jpg",
+        "author": "Berthold Werner",
+        "license": "CC BY-SA 3.0",
+        "caption": "시내 산(제벨 무사)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 시내 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sinai?lang=eng"
+      },
+      {
+        "label": "성경 사전(영문): 호렙",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/horeb?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "제벨 무사",
+      "nameEn": "Jebel Musa",
+      "country": "이집트",
+      "note": "전통적 위치. 시나이 반도 남부, 성 카타리나 수도원 인근."
+    }
+  },
+  {
+    "id": "kadesh-barnea",
+    "nameKo": "가데스 바네아",
+    "nameEn": "Kadesh-barnea",
+    "coord": [
+      34.422222,
+      30.648333
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 아인 엘-쿠데이라트를 최선 후보로 제시하며, 근처의 아인 쿠데이스(Ein Qedeis)를 지지하는 견해도 있다.",
+    "summary": "신 광야의 샘이 있는 곳. 정탐꾼이 돌아와 보고한 곳이자 광야 생활의 거점.",
+    "background": "성경 사전은 가데스(가데스 바네아)를 신 광야의 물이 풍부한 곳으로 설명한다. 출애굽 둘째 해에 이곳에서 열두 정탐꾼을 가나안에 보냈고, 돌아온 뒤 백성이 순종하지 않아 사십 년을 광야에서 지내게 되었다. 미리암도 이곳에서 죽었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 가데스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/kadesh?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 민수기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/14?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아인 엘-쿠데이라트 (샘)",
+      "nameEn": "Ain el-Qudeirat",
+      "country": "이집트",
+      "note": "시나이 반도 북동부, 이스라엘 국경 가까이."
+    }
   }
 ]

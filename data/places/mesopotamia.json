@@ -1,1 +1,246 @@
-[]
+[
+  {
+    "id": "ur",
+    "nameKo": "우르",
+    "nameEn": "Ur",
+    "coord": [
+      46.104444,
+      30.962222
+    ],
+    "certainty": "probable",
+    "certaintyNote": "전통적으로 이라크 남부 텔 엘-무카이야르로 보며 성경 사전도 이를 따른다. 일부 학자는 '갈대아인의 우르'를 북쪽 메소포타미아(예: 우르파 일대)에서 찾는 견해를 내놓기도 하여 위치에 이견이 있다.",
+    "summary": "갈대아인의 도시. 아브라함이 태어난 곳으로 기록된 곳.",
+    "background": "창세기는 데라의 가족이 갈대아인의 우르를 떠나 가나안으로 가려 했다고 기록한다. 성경 사전은 우르를 오늘날의 무게이르(Mugheir)와 같은 곳으로 보며, 당시에는 번성한 항구 도시였다고 설명한다. 이 지도는 전통적 위치인 텔 엘-무카이야르에 점을 찍었다.",
+    "photos": [
+      {
+        "file": "Ziggurat of Ur Site in Nasiriyah 13.jpg",
+        "author": "Alli Khalil",
+        "license": "CC BY-SA 4.0",
+        "caption": "우르 유적의 지구라트"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 우르",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ur?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/15?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 엘-무카이야르 (유적)",
+      "nameEn": "Tell el-Muqayyar",
+      "country": "이라크",
+      "note": "오늘날 나시리야 인근의 우르 유적."
+    }
+  },
+  {
+    "id": "haran",
+    "nameKo": "하란",
+    "nameEn": "Haran",
+    "coord": [
+      39.032778,
+      36.864444
+    ],
+    "certainty": "known",
+    "summary": "데라와 아브람의 가족이 우르를 떠나 머문 도시. 아브람이 가나안으로 떠난 곳.",
+    "background": "성경 사전은 하란을 유프라테스 강 상류 가까이 있던 중요한 무역 중심지로 설명하며, 아시리아 비문에도 자주 나온다고 한다. 데라가 이곳에서 죽었고, 이후 야곱도 이곳의 라반에게로 갔다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 하란",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/haran?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 창세기 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 29장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "하란 (하르란)",
+      "nameEn": "Harran",
+      "country": "튀르키예",
+      "note": "시리아 국경 가까운 샨르우르파 주."
+    }
+  },
+  {
+    "id": "babylon",
+    "nameKo": "바벨론",
+    "nameEn": "Babylon",
+    "coord": [
+      44.422222,
+      32.543333
+    ],
+    "certainty": "known",
+    "summary": "바벨론 제국의 수도. 유다 사람들이 포로로 끌려가 살던 곳.",
+    "background": "성경 사전은 바벨론이 아시리아가 쇠퇴한 뒤 느부갓네살의 수도가 되었고, 유프라테스 강이 도시 가운데로 흘렀다고 설명한다. 유다 사람들은 이곳으로 끌려갔다가, 고레스의 칙령 이후 돌아갔다. 에스라도 이곳에서 예루살렘으로 올라갔다.",
+    "photos": [
+      {
+        "file": "Iraq. Babylon 'the great.' Various views of the crumbling ruins. The Ishtar gate showing animals embossed on brick walls LOC matpc.16080.jpg",
+        "author": "Matson Collection (Library of Congress)",
+        "license": "Public domain",
+        "caption": "바벨론 유적의 이스타르 문 (옛 사진)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 바벨론",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/babylon?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 열왕기하 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 에스라 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/7?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "바벨론 유적",
+      "nameEn": "Babylon (ruins)",
+      "country": "이라크",
+      "note": "오늘날 힐라 인근."
+    }
+  },
+  {
+    "id": "nineveh",
+    "nameKo": "니느웨",
+    "nameEn": "Nineveh",
+    "coord": [
+      43.1528,
+      36.3594
+    ],
+    "certainty": "known",
+    "summary": "아시리아의 수도. 요나가 가서 외친 큰 성.",
+    "background": "성경 사전은 니느웨가 티그리스 강 동쪽 기슭의 아시리아 수도였고 산헤립 때 다시 수도가 되었으며, 기원전 606년 아시리아의 몰락과 함께 무너졌다고 설명한다. 요나서는 이곳 사람들이 요나의 외침을 듣고 회개했다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 니느웨",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nineveh?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 요나 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/3?lang=kor"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "니느웨 유적 (쿠윤지크)",
+      "nameEn": "Nineveh (Tell Kuyunjik)",
+      "country": "이라크",
+      "note": "티그리스 강 건너 모술 맞은편."
+    }
+  },
+  {
+    "id": "chebar",
+    "nameKo": "그발 강",
+    "nameEn": "Chebar",
+    "coord": [
+      45.230833,
+      32.126944
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible이 니푸르 부근을 흐르던 옛 운하 샤트 엔-닐의 대표점을 최선 후보로 제시한 것이며, 포로 마을(델아빕)의 정확한 위치는 알려져 있지 않다.",
+    "summary": "바벨론 포로들이 살던 강가. 에스겔이 환상을 본 곳.",
+    "background": "성경 사전은 그발을 유프라테스 강에서 갈라져 바벨론 북쪽에서 남동쪽으로 흐르던 운하로 설명한다. 느부갓네살이 끌고 온 유다 사람들이 이 강가에 살았다. 에스겔서는 에스겔이 그발 강가에서 하나님의 환상을 보았다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 그발 강",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/chebar?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 에스겔 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 에스겔 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "샤트 엔-닐 (옛 운하 유로)",
+      "nameEn": "Shatt en-Nil",
+      "country": "이라크",
+      "note": "추정 위치. 옛 운하의 대표점."
+    }
+  },
+  {
+    "id": "susa",
+    "nameKo": "수산",
+    "nameEn": "Susa",
+    "coord": [
+      48.25778,
+      32.18922
+    ],
+    "certainty": "known",
+    "summary": "페르시아 제국의 수도 가운데 하나. 느헤미야가 왕의 궁에서 일하던 곳.",
+    "background": "성경 사전은 수산(수산 궁)을 옛 엘람의 수도이자 고레스 때 페르시아 제국의 수도로 설명한다. 느헤미야는 아닥사스다 왕 제이십년에 수산 궁에서 예루살렘의 소식을 들었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 수산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shushan?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 느헤미야 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "슈시 (수사 유적)",
+      "nameEn": "Shush (Susa)",
+      "country": "이란",
+      "note": "이란 남서부 쿠제스탄 주."
+    }
+  }
+]

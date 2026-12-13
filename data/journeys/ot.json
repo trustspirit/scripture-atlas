@@ -1,1 +1,794 @@
-[]
+[
+  {
+    "id": "ot-abraham",
+    "collection": "ot",
+    "title": "아브라함의 여정",
+    "year": [
+      -1992,
+      -1855
+    ],
+    "circa": true,
+    "summary": "갈대아인의 우르에서 하란, 가나안, 애굽을 거쳐 헤브론과 모리아 땅에 이르기까지 아브라함이 걸은 길. 연대는 대략값이다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "ur",
+        "eventId": "abraham-ur",
+        "note": "갈대아인의 우르 (창 11:28–31). 위치에는 이견이 있다.",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "haran",
+        "eventId": "abraham-haran",
+        "note": "하란에 머묾 (창 11:31–32)"
+      },
+      {
+        "placeId": "shechem",
+        "eventId": "abraham-shechem",
+        "note": "세겜 땅 모레 상수리나무 (창 12:6–7)"
+      },
+      {
+        "placeId": "bethel",
+        "eventId": "abraham-bethel",
+        "note": "벧엘 동쪽에 장막 (창 12:8)"
+      },
+      {
+        "placeId": "egypt",
+        "eventId": "abraham-egypt",
+        "note": "기근을 피해 애굽으로 (창 12:10–20)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "ai",
+        "eventId": "abraham-bethel-ai",
+        "note": "벧엘과 아이 사이로 돌아옴 (창 13:1–4)"
+      },
+      {
+        "placeId": "hebron",
+        "eventId": "abraham-hebron",
+        "note": "헤브론 마므레 (창 13:18)"
+      },
+      {
+        "placeId": "beersheba",
+        "eventId": "abraham-beersheba",
+        "note": "브엘세바의 언약 (창 21:22–34)"
+      },
+      {
+        "placeId": "mount-moriah",
+        "eventId": "abraham-moriah",
+        "note": "모리아 땅의 산 (창 22:1–14)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "hebron",
+        "eventId": "sarah-machpelah",
+        "note": "사라를 막벨라 굴에 장사 (창 23:1–20)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/18?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/23?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 아브라함",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/abraham?lang=eng"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-jacob",
+    "collection": "ot",
+    "title": "야곱의 여정",
+    "year": [
+      -1755,
+      -1712
+    ],
+    "circa": true,
+    "summary": "브엘세바에서 하란으로 갔다가 브니엘, 세겜, 벧엘을 거쳐 헤브론으로 돌아온 야곱의 길.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "beersheba",
+        "eventId": "jacob-leaves-beersheba",
+        "note": "브엘세바를 떠남 (창 28:10)"
+      },
+      {
+        "placeId": "bethel",
+        "eventId": "jacob-bethel-dream",
+        "note": "벧엘의 사닥다리 꿈 (창 28:10–22)"
+      },
+      {
+        "placeId": "haran",
+        "eventId": "jacob-haran",
+        "note": "하란에서 라반을 섬김 (창 29–31장)"
+      },
+      {
+        "placeId": "penuel",
+        "eventId": "jacob-penuel",
+        "note": "얍복 나루 브니엘 (창 32:22–32)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "shechem",
+        "eventId": "jacob-shechem",
+        "note": "세겜 땅을 삼 (창 33:18–20)"
+      },
+      {
+        "placeId": "bethel",
+        "eventId": "jacob-bethel-return",
+        "note": "벧엘로 다시 올라감 (창 35:1–15)"
+      },
+      {
+        "placeId": "hebron",
+        "eventId": "jacob-hebron",
+        "note": "헤브론 마므레 (창 35:27–29)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 29장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 야곱",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jacob?lang=eng"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-joseph",
+    "collection": "ot",
+    "title": "요셉이 애굽으로 가다",
+    "year": [
+      -1724,
+      -1702
+    ],
+    "circa": true,
+    "summary": "야곱이 헤브론에서 보낸 요셉이 세겜과 도단을 거쳐 팔려 애굽으로 가고, 그곳에서 총리가 되기까지의 길.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "hebron",
+        "eventId": "joseph-sent",
+        "note": "헤브론 골짜기에서 보내짐 (창 37:12–14)"
+      },
+      {
+        "placeId": "shechem",
+        "eventId": "joseph-shechem",
+        "note": "세겜에서 형들을 찾음 (창 37:14–17)"
+      },
+      {
+        "placeId": "dothan",
+        "eventId": "joseph-dothan",
+        "note": "도단에서 팔림 (창 37:17–28)"
+      },
+      {
+        "placeId": "egypt",
+        "eventId": "joseph-egypt",
+        "note": "애굽의 총리가 됨 (창 41장, 45장)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 41장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 45장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=kor"
+      },
+      {
+        "label": "성구 안내서: 요셉(야곱의 아들)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joseph-son-of-jacob?lang=kor"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-exodus",
+    "collection": "ot",
+    "title": "출애굽과 광야 40년",
+    "year": [
+      -1487,
+      -1447
+    ],
+    "circa": true,
+    "summary": "라암셋에서 시내 산, 가데스, 에돔 우회로를 거쳐 모압 평지와 느보 산에 이르기까지의 광야 길. 경로는 학자마다 이견이 있어 점선으로 표시했다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "rameses",
+        "eventId": "exodus-rameses",
+        "note": "라암셋을 떠남 (출 12:37)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "succoth",
+        "eventId": "exodus-succoth",
+        "note": "숙곳에서 에담으로 (출 13:20)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "red-sea-crossing",
+        "eventId": "exodus-red-sea",
+        "note": "바다를 건넘 (출 14:21–31). 지점은 불확실하다.",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "marah",
+        "eventId": "exodus-marah",
+        "note": "마라의 쓴 물 (출 15:22–25)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "elim",
+        "eventId": "exodus-elim",
+        "note": "엘림의 샘 (출 15:27)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "mount-sinai",
+        "eventId": "exodus-sinai",
+        "note": "시내 산 (전통적 위치 제벨 무사)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "kadesh-barnea",
+        "eventId": "exodus-kadesh",
+        "note": "가데스의 정탐꾼 보고 (민 13–14장)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "edom",
+        "eventId": "exodus-edom",
+        "note": "에돔을 돌아감 (민 20:14–21)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "heshbon",
+        "eventId": "exodus-heshbon",
+        "note": "아모리 왕 시혼 (민 21:21–26)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "shittim",
+        "eventId": "exodus-moab",
+        "note": "모압 평지의 싯딤 (민 22:1; 25:1)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "mount-nebo",
+        "eventId": "exodus-nebo",
+        "note": "느보 산에서 약속의 땅을 바라봄 (신 34:1–5)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 출애굽기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/14?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/14?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/25?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 신명기 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 출애굽 광야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      },
+      {
+        "label": "성경 사전(영문): 시내 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sinai?lang=eng"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-conquest",
+    "collection": "ot",
+    "title": "여호수아의 가나안 정복",
+    "year": [
+      -1447,
+      -1440
+    ],
+    "circa": true,
+    "summary": "싯딤에서 요단을 건너 길갈에 이르고, 여리고, 아이, 기브온, 하솔을 거쳐 실로에 회막을 세우기까지.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "shittim",
+        "eventId": "exodus-moab",
+        "note": "요단 건너기 전의 진 (수 3:1)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "gilgal",
+        "eventId": "joshua-jordan",
+        "note": "요단을 건너 길갈에 진침 (수 4:19)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "jericho-ot",
+        "eventId": "joshua-jericho",
+        "note": "여리고 성 (수 6장)"
+      },
+      {
+        "placeId": "ai",
+        "eventId": "joshua-ai",
+        "note": "아이 성 (수 7–8장)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "mount-ebal",
+        "eventId": "joshua-ebal",
+        "note": "에발 산의 제단 (수 8:30–35)"
+      },
+      {
+        "placeId": "gibeon",
+        "eventId": "joshua-gibeon",
+        "note": "기브온 (수 9–10장)"
+      },
+      {
+        "placeId": "hazor",
+        "eventId": "joshua-hazor",
+        "note": "하솔 (수 11장)"
+      },
+      {
+        "placeId": "shiloh",
+        "eventId": "joshua-shiloh",
+        "note": "실로의 회막 (수 18:1)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 민수기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/25?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/3?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/4?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/6?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/7?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/11?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/18?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 여호수아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/joshua?lang=eng"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-elijah",
+    "collection": "ot",
+    "title": "엘리야의 여정",
+    "year": [
+      -914,
+      -898
+    ],
+    "circa": true,
+    "summary": "디셉 사람 엘리야가 그릿 시내와 사르밧, 갈멜 산, 이스르엘을 거쳐 브엘세바에서 호렙 산으로 간 길.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "tishbe",
+        "eventId": "elijah-tishbe",
+        "note": "디셉 사람 엘리야 (왕상 17:1). 위치를 알 수 없다."
+      },
+      {
+        "placeId": "cherith",
+        "eventId": "elijah-cherith",
+        "note": "그릿 시냇가 (왕상 17:2–7)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "zarephath",
+        "eventId": "elijah-zarephath",
+        "note": "사르밧의 과부 (왕상 17:8–24)"
+      },
+      {
+        "placeId": "mount-carmel",
+        "eventId": "elijah-carmel",
+        "note": "갈멜 산의 대결 (왕상 18:17–40)"
+      },
+      {
+        "placeId": "jezreel",
+        "eventId": "elijah-jezreel",
+        "note": "이스르엘로 달려감 (왕상 18:41–46)"
+      },
+      {
+        "placeId": "beersheba",
+        "eventId": "elijah-beersheba",
+        "note": "브엘세바 (왕상 19:1–4)"
+      },
+      {
+        "placeId": "mount-sinai",
+        "eventId": "elijah-horeb",
+        "note": "호렙 산 (왕상 19:8–13)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 엘리야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elijah?lang=eng"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-exile-return",
+    "collection": "ot",
+    "title": "바벨론 포로와 귀환",
+    "year": [
+      -587,
+      -536
+    ],
+    "circa": true,
+    "summary": "예루살렘이 함락되어 유다 사람들이 바벨론으로 끌려가고, 고레스의 칙령 뒤 예루살렘으로 돌아와 성전 기초를 놓기까지.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "eventId": "jerusalem-fall",
+        "note": "예루살렘의 함락 (왕하 25:1–12)"
+      },
+      {
+        "placeId": "babylon",
+        "eventId": "exile-babylon",
+        "note": "바벨론의 포로 생활 (대하 36:17–21)"
+      },
+      {
+        "placeId": "chebar",
+        "eventId": "exile-chebar",
+        "note": "그발 강가의 포로들 (겔 1:1–3)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "babylon",
+        "eventId": "return-decree",
+        "note": "고레스의 귀환 허락 칙령 (스 1:1–4)"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "return-temple-foundation",
+        "note": "성전 기초를 놓음 (스 3:1–13)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기하 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 역대하 36장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/36?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 에스겔 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 에스라 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 에스라 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=kor"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-ezra-return",
+    "collection": "ot",
+    "title": "에스라의 귀환",
+    "year": [
+      -458,
+      -458
+    ],
+    "summary": "에스라가 아닥사스다 왕의 허락을 받아 바벨론에서 예루살렘으로 올라간 길.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "babylon",
+        "eventId": "ezra-departure",
+        "note": "바벨론을 떠남 (스 7:1–9)"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "ezra-arrival",
+        "note": "예루살렘에 이름 (스 8:31–32)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 에스라 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/7?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 에스라 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/8?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 에스라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ezra?lang=eng"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-nehemiah-return",
+    "collection": "ot",
+    "title": "느헤미야의 예루살렘 귀환",
+    "year": [
+      -445,
+      -444
+    ],
+    "circa": true,
+    "summary": "수산 궁의 느헤미야가 왕의 허락을 받아 예루살렘으로 가 성벽 재건을 시작한 길.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "susa",
+        "eventId": "nehemiah-susa",
+        "note": "수산 궁 (느 1:1–4; 2:1–8)"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "nehemiah-jerusalem",
+        "note": "예루살렘의 성벽 (느 2:11–18)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 느헤미야 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/1?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 느헤미야 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/2?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 느헤미야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nehemiah?lang=eng"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-jonah",
+    "collection": "ot",
+    "title": "요나의 여정",
+    "year": [
+      -826,
+      -790
+    ],
+    "circa": true,
+    "summary": "요나가 욥바에서 다시스로 가는 배를 탔다가, 이후 니느웨로 가 외친 길. 선은 두 장소를 잇는 도식이며 실제 경로가 아니다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "joppa",
+        "eventId": "jonah-joppa",
+        "note": "욥바에서 배에 오름 (욘 1:1–3)"
+      },
+      {
+        "placeId": "nineveh",
+        "eventId": "jonah-nineveh",
+        "note": "니느웨의 회개 (욘 3:1–10)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 요나 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/1?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요나 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/3?lang=kor"
+      },
+      {
+        "label": "성경 사전(영문): 요나",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jonah?lang=eng"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  }
+]

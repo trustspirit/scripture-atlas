@@ -1,1 +1,1427 @@
-[]
+[
+  {
+    "id": "abraham-ur",
+    "placeId": "ur",
+    "collection": "ot",
+    "year": [
+      -1992,
+      -1920
+    ],
+    "circa": true,
+    "title": "갈대아인의 우르",
+    "text": "아브람의 가족이 살던 곳. 데라가 아들 아브람과 손자 롯, 며느리 사래를 데리고 우르를 떠나 가나안 땅으로 가려 했다.",
+    "refs": [
+      "창 11:27–31"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-haran",
+    "placeId": "haran",
+    "collection": "ot",
+    "year": [
+      -1920,
+      -1917
+    ],
+    "circa": true,
+    "title": "하란에 머묾",
+    "text": "데라의 가족이 하란에 이르러 거기 살았고, 데라가 하란에서 죽었다. 그 뒤 아브람이 하란을 떠나 가나안으로 갔다.",
+    "refs": [
+      "창 11:31–32",
+      "창 12:1–5"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-shechem",
+    "placeId": "shechem",
+    "collection": "ot",
+    "year": [
+      -1917,
+      -1917
+    ],
+    "circa": true,
+    "title": "세겜 모레 상수리나무",
+    "text": "아브람이 가나안 땅을 지나 세겜 땅 모레 상수리나무에 이르렀고, 거기서 제단을 쌓았다.",
+    "refs": [
+      "창 12:6–7"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-bethel",
+    "placeId": "bethel",
+    "collection": "ot",
+    "year": [
+      -1917,
+      -1917
+    ],
+    "circa": true,
+    "title": "벧엘 동쪽의 제단",
+    "text": "아브람이 벧엘 동쪽 산으로 옮겨 장막을 치고 제단을 쌓았다.",
+    "refs": [
+      "창 12:8"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-egypt",
+    "placeId": "egypt",
+    "collection": "ot",
+    "year": [
+      -1917,
+      -1915
+    ],
+    "circa": true,
+    "title": "기근을 피해 애굽으로",
+    "text": "그 땅에 기근이 들자 아브람이 애굽으로 내려가 얼마 동안 머물렀다.",
+    "refs": [
+      "창 12:10–20"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-bethel-ai",
+    "placeId": "ai",
+    "collection": "ot",
+    "year": [
+      -1916,
+      -1915
+    ],
+    "circa": true,
+    "title": "벧엘과 아이 사이",
+    "text": "아브람이 애굽에서 올라와 전에 장막을 쳤던 벧엘과 아이 사이로 돌아와 제단이 있던 곳에서 여호와의 이름을 불렀다.",
+    "refs": [
+      "창 13:1–4"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-hebron",
+    "placeId": "hebron",
+    "collection": "ot",
+    "year": [
+      -1915,
+      -1900
+    ],
+    "circa": true,
+    "title": "헤브론 마므레의 장막",
+    "text": "롯과 헤어진 뒤 아브람이 헤브론 마므레 상수리나무 곁으로 옮겨 장막을 치고 제단을 쌓았다.",
+    "refs": [
+      "창 13:18",
+      "창 18:1"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-beersheba",
+    "placeId": "beersheba",
+    "collection": "ot",
+    "year": [
+      -1890,
+      -1880
+    ],
+    "circa": true,
+    "title": "브엘세바의 언약",
+    "text": "아브라함이 아비멜렉과 언약을 맺고 브엘세바에 에셀 나무를 심었다.",
+    "refs": [
+      "창 21:22–34"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-moriah",
+    "placeId": "mount-moriah",
+    "collection": "ot",
+    "year": [
+      -1880,
+      -1860
+    ],
+    "circa": true,
+    "title": "모리아 땅에서 이삭을 바침",
+    "text": "아브라함이 모리아 땅의 한 산에서 이삭을 제물로 바치려 했으나 하나님의 천사가 막았고, 숫양을 대신 바쳤다.",
+    "refs": [
+      "창 22:1–14"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "sarah-machpelah",
+    "placeId": "hebron",
+    "collection": "ot",
+    "year": [
+      -1855,
+      -1855
+    ],
+    "circa": true,
+    "title": "사라를 막벨라 굴에 장사함",
+    "text": "사라가 헤브론에서 죽자 아브라함이 막벨라 굴이 있는 밭을 사서 사라를 장사했다.",
+    "refs": [
+      "창 23:1–20"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/23?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-leaves-beersheba",
+    "placeId": "beersheba",
+    "collection": "ot",
+    "year": [
+      -1755,
+      -1755
+    ],
+    "circa": true,
+    "title": "브엘세바를 떠남",
+    "text": "야곱이 브엘세바를 떠나 하란으로 향했다.",
+    "refs": [
+      "창 28:10"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-bethel-dream",
+    "placeId": "bethel",
+    "collection": "ot",
+    "year": [
+      -1755,
+      -1755
+    ],
+    "circa": true,
+    "title": "벧엘의 사닥다리 꿈",
+    "text": "야곱이 길에서 잠들어 땅에서 하늘에 닿은 사닥다리 꿈을 꾸고, 그곳을 벧엘이라 불렀다.",
+    "refs": [
+      "창 28:10–22"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-haran",
+    "placeId": "haran",
+    "collection": "ot",
+    "year": [
+      -1755,
+      -1735
+    ],
+    "circa": true,
+    "title": "하란에서 라반을 섬김",
+    "text": "야곱이 하란에서 외삼촌 라반을 섬기며 라헬과 레아를 아내로 맞았고, 여러 자녀를 얻은 뒤 가나안으로 돌아가려 떠났다.",
+    "refs": [
+      "창 29:1–30",
+      "창 31:17–21"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 29장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-penuel",
+    "placeId": "penuel",
+    "collection": "ot",
+    "year": [
+      -1735,
+      -1735
+    ],
+    "circa": true,
+    "title": "얍복 나루의 씨름",
+    "text": "야곱이 얍복 나루에서 밤새 한 사람과 씨름하고 이스라엘이라는 이름을 받았으며, 그곳을 브니엘이라 불렀다. 이튿날 에서를 만나 화해했다.",
+    "refs": [
+      "창 32:22–32",
+      "창 33:1–4"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-shechem",
+    "placeId": "shechem",
+    "collection": "ot",
+    "year": [
+      -1735,
+      -1730
+    ],
+    "circa": true,
+    "title": "세겜 땅을 삼",
+    "text": "야곱이 세겜 성읍 앞에 장막을 치고 그 땅을 사서 제단을 쌓았다.",
+    "refs": [
+      "창 33:18–20"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-bethel-return",
+    "placeId": "bethel",
+    "collection": "ot",
+    "year": [
+      -1733,
+      -1730
+    ],
+    "circa": true,
+    "title": "벧엘로 다시 올라감",
+    "text": "야곱이 벧엘로 올라가 제단을 쌓았고, 하나님이 그곳에서 다시 나타나셨다.",
+    "refs": [
+      "창 35:1–15"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-hebron",
+    "placeId": "hebron",
+    "collection": "ot",
+    "year": [
+      -1712,
+      -1712
+    ],
+    "circa": true,
+    "title": "헤브론에서 이삭이 죽음",
+    "text": "야곱이 마므레 곧 헤브론에서 아버지 이삭을 만났고, 이삭이 죽자 에서와 야곱이 장사했다.",
+    "refs": [
+      "창 35:27–29"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-sent",
+    "placeId": "hebron",
+    "collection": "ot",
+    "year": [
+      -1724,
+      -1724
+    ],
+    "circa": true,
+    "title": "헤브론에서 보냄받음",
+    "text": "야곱이 헤브론 골짜기에서 아들 요셉을 양 떼를 치는 형들에게 보냈다.",
+    "refs": [
+      "창 37:12–14"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-shechem",
+    "placeId": "shechem",
+    "collection": "ot",
+    "year": [
+      -1724,
+      -1724
+    ],
+    "circa": true,
+    "title": "세겜에서 형들을 찾음",
+    "text": "요셉이 세겜에 이르렀으나 형들이 도단으로 갔다는 말을 들었다.",
+    "refs": [
+      "창 37:14–17"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-dothan",
+    "placeId": "dothan",
+    "collection": "ot",
+    "year": [
+      -1724,
+      -1724
+    ],
+    "circa": true,
+    "title": "도단에서 팔림",
+    "text": "형들이 도단에서 요셉을 구덩이에 던졌다가 지나가던 상인들에게 팔아 넘겼다.",
+    "refs": [
+      "창 37:17–28"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-egypt",
+    "placeId": "egypt",
+    "collection": "ot",
+    "year": [
+      -1724,
+      -1702
+    ],
+    "circa": true,
+    "title": "애굽의 총리가 됨",
+    "text": "애굽으로 팔려 간 요셉이 바로 앞에 서서 애굽의 총리가 되었고, 기근 때 찾아온 형제들에게 자기를 밝혔다. 이후 야곱의 가족이 애굽으로 내려갔다.",
+    "refs": [
+      "창 41:39–46",
+      "창 45:1–8",
+      "창 46:5–7"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 창세기 41장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 45장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 창세기 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-rameses",
+    "placeId": "rameses",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1487
+    ],
+    "circa": true,
+    "title": "라암셋을 떠남",
+    "text": "이스라엘 자손이 라암셋을 떠나 숙곳으로 향했다. 기록에 따르면 어린아이를 빼고 걸어서 가는 장정만 육십만 명쯤이었다.",
+    "refs": [
+      "출 12:37"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 출애굽기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/12?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-succoth",
+    "placeId": "succoth",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1487
+    ],
+    "circa": true,
+    "title": "숙곳에서 에담으로",
+    "text": "이스라엘 자손이 숙곳을 떠나 광야 끝 에담에 진을 쳤다.",
+    "refs": [
+      "출 13:20–22"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 출애굽기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-red-sea",
+    "placeId": "red-sea-crossing",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1487
+    ],
+    "circa": true,
+    "title": "바다를 건넘",
+    "text": "이스라엘 백성이 바다 가운데 마른 땅을 걸어 건넜고, 뒤쫓던 애굽 군대는 물에 빠졌다.",
+    "refs": [
+      "출 14:21–31"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 출애굽기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-marah",
+    "placeId": "marah",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1487
+    ],
+    "circa": true,
+    "title": "마라의 쓴 물",
+    "text": "백성이 마라에 이르러 쓴 물을 마실 수 없었으나, 쓴 물이 단 물로 변했다.",
+    "refs": [
+      "출 15:22–25"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 출애굽기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-elim",
+    "placeId": "elim",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1487
+    ],
+    "circa": true,
+    "title": "엘림의 샘과 종려나무",
+    "text": "이스라엘이 엘림에 이르러 물 샘 열둘과 종려나무 칠십 그루 곁에 진을 쳤다.",
+    "refs": [
+      "출 15:27"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 출애굽기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-sinai",
+    "placeId": "mount-sinai",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1486
+    ],
+    "circa": true,
+    "title": "시내 산에서 열 계명을 받음",
+    "text": "이스라엘이 출애굽 석 달 만에 시내 광야에 이르러 산 앞에 진을 쳤다. 모세가 산에 올라 하나님께 열 계명을 받았다.",
+    "refs": [
+      "출 19:1–2",
+      "출 20:1–17"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 출애굽기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 출애굽기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-kadesh",
+    "placeId": "kadesh-barnea",
+    "collection": "ot",
+    "year": [
+      -1485,
+      -1485
+    ],
+    "circa": true,
+    "title": "가데스의 정탐꾼 보고",
+    "text": "모세가 가데스에서 열두 정탐꾼을 가나안으로 보냈고, 돌아온 정탐꾼들이 백성에게 보고했다. 백성이 순종하지 않아 사십 년을 광야에서 지내게 되었다.",
+    "refs": [
+      "민 13:1–3",
+      "민 13:26",
+      "민 14:33–34"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 민수기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-edom",
+    "placeId": "edom",
+    "collection": "ot",
+    "year": [
+      -1448,
+      -1447
+    ],
+    "circa": true,
+    "title": "에돔을 돌아감",
+    "text": "모세가 가데스에서 에돔 왕에게 사자를 보내 땅을 지나가게 해 달라고 청했으나 에돔이 허락하지 않았다. 이스라엘은 에돔 땅을 돌아서 갔다.",
+    "refs": [
+      "민 20:14–21"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 민수기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-heshbon",
+    "placeId": "heshbon",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "아모리 왕 시혼을 이김",
+    "text": "이스라엘이 아모리 왕 시혼에게 통과를 청했으나 거절당했고, 싸움에서 이겨 헤스본을 비롯한 아모리 성읍들을 차지했다.",
+    "refs": [
+      "민 21:21–26"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-moab",
+    "placeId": "shittim",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "모압 평지의 싯딤",
+    "text": "이스라엘 자손이 요단 건너 여리고 맞은편 모압 평지에 진을 쳤고, 싯딤에 머물렀다.",
+    "refs": [
+      "민 22:1",
+      "민 25:1"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 민수기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 민수기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/25?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-nebo",
+    "placeId": "mount-nebo",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "느보 산의 모세",
+    "text": "모세가 모압 평지에서 느보 산 비스가 꼭대기에 올라 약속의 땅을 바라보았다. 모세의 생애가 그곳 모압 땅에서 끝났다.",
+    "refs": [
+      "신 34:1–5"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 신명기 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-jordan",
+    "placeId": "gilgal",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "요단을 건너 길갈에 진침",
+    "text": "이스라엘 백성이 요단 강을 마른 땅으로 건넜고, 여리고 동쪽 길갈에 진을 쳐 요단에서 가져온 열두 돌을 세웠다.",
+    "refs": [
+      "수 3:14–17",
+      "수 4:19–20"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 여호수아 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/3?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-jericho",
+    "placeId": "jericho-ot",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "여리고 성이 무너짐",
+    "text": "이스라엘 백성이 여호수아의 인도로 여리고 성을 돌았고, 성벽이 무너져 여리고를 점령했다.",
+    "refs": [
+      "수 6:1–20"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 여호수아 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-ai",
+    "placeId": "ai",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1446
+    ],
+    "circa": true,
+    "title": "아이 성 점령",
+    "text": "이스라엘이 첫 공격에서 아이 사람들 앞에서 패했다가, 이후 두 번째 공격으로 아이를 점령했다.",
+    "refs": [
+      "수 7:2–5",
+      "수 8:1–29"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 여호수아 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/7?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-ebal",
+    "placeId": "mount-ebal",
+    "collection": "ot",
+    "year": [
+      -1446,
+      -1446
+    ],
+    "circa": true,
+    "title": "에발 산의 제단과 율법",
+    "text": "아이를 점령한 뒤 여호수아가 에발 산에 제단을 쌓고 모세의 율법을 돌에 기록하여 온 백성 앞에서 읽었다.",
+    "refs": [
+      "수 8:30–35"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 여호수아 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-gibeon",
+    "placeId": "gibeon",
+    "collection": "ot",
+    "year": [
+      -1446,
+      -1445
+    ],
+    "circa": true,
+    "title": "기브온과의 화친과 전투",
+    "text": "기브온 사람들이 속임수로 이스라엘과 화친을 맺었다. 이스라엘이 기브온을 치러 온 아모리 왕들과 싸워 이겼다.",
+    "refs": [
+      "수 9:3–15",
+      "수 10:1–14"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 여호수아 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-hazor",
+    "placeId": "hazor",
+    "collection": "ot",
+    "year": [
+      -1445,
+      -1440
+    ],
+    "circa": true,
+    "title": "하솔의 패배",
+    "text": "하솔 왕 야빈이 북쪽 왕들을 모아 맞섰으나 여호수아가 물가에서 이기고 하솔을 불살랐다.",
+    "refs": [
+      "수 11:1–13"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 여호수아 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/11?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-shiloh",
+    "placeId": "shiloh",
+    "collection": "ot",
+    "year": [
+      -1440,
+      -1440
+    ],
+    "circa": true,
+    "title": "실로에 회막을 세움",
+    "text": "이스라엘 회중이 실로에 모여 회막을 세웠고, 남은 땅을 제비 뽑아 나누었다.",
+    "refs": [
+      "수 18:1–10"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 여호수아 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah-tishbe",
+    "placeId": "tishbe",
+    "collection": "ot",
+    "year": [
+      -914,
+      -910
+    ],
+    "circa": true,
+    "title": "디셉 사람 엘리야",
+    "text": "길르앗에 사는 디셉 사람 엘리야가 아합 왕에게 나타나 이스라엘에 가뭄이 들 것을 알렸다.",
+    "refs": [
+      "왕상 17:1"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah-cherith",
+    "placeId": "cherith",
+    "collection": "ot",
+    "year": [
+      -914,
+      -911
+    ],
+    "circa": true,
+    "title": "그릿 시냇가에 숨음",
+    "text": "엘리야가 요단 앞 그릿 시냇가에 숨어 시냇물을 마셨고, 까마귀들이 아침저녁으로 떡과 고기를 가져다주었다.",
+    "refs": [
+      "왕상 17:2–7"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah-zarephath",
+    "placeId": "zarephath",
+    "collection": "ot",
+    "year": [
+      -912,
+      -910
+    ],
+    "circa": true,
+    "title": "사르밧의 과부",
+    "text": "엘리야가 시돈에 속한 사르밧의 과부 집에 머물렀고, 과부의 아들이 죽자 엘리야가 기도하여 아이가 살아났다.",
+    "refs": [
+      "왕상 17:8–24"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah-carmel",
+    "placeId": "mount-carmel",
+    "collection": "ot",
+    "year": [
+      -910,
+      -908
+    ],
+    "circa": true,
+    "title": "갈멜 산의 대결",
+    "text": "엘리야가 아합의 요청으로 바알 선지자들과 갈멜 산에서 맞섰고, 여호와께서 불로 응답하셨다.",
+    "refs": [
+      "왕상 18:17–40"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기상 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah-jezreel",
+    "placeId": "jezreel",
+    "collection": "ot",
+    "year": [
+      -910,
+      -908
+    ],
+    "circa": true,
+    "title": "이스르엘로 달려감",
+    "text": "큰 비가 내리자 엘리야가 허리를 동이고 아합의 마차보다 앞서 이스르엘로 달려갔다.",
+    "refs": [
+      "왕상 18:41–46"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기상 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah-beersheba",
+    "placeId": "beersheba",
+    "collection": "ot",
+    "year": [
+      -910,
+      -908
+    ],
+    "circa": true,
+    "title": "브엘세바로 피함",
+    "text": "이세벨의 위협을 들은 엘리야가 목숨을 건지려 유다 브엘세바로 가서 사환을 남겨 두고 광야로 들어갔다.",
+    "refs": [
+      "왕상 19:1–4"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah-horeb",
+    "placeId": "mount-sinai",
+    "collection": "ot",
+    "year": [
+      -910,
+      -908
+    ],
+    "circa": true,
+    "title": "호렙 산의 세미한 소리",
+    "text": "엘리야가 사십 주야를 걸어 하나님의 산 호렙에 이르러 굴에 머물렀다. 큰 바람과 지진과 불이 지난 뒤 세미한 소리가 들렸다.",
+    "refs": [
+      "왕상 19:8–13"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jerusalem-fall",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -587,
+      -587
+    ],
+    "title": "예루살렘의 함락",
+    "text": "바벨론 왕 느부갓네살의 군대가 예루살렘을 점령하여 성전과 성벽을 허물었고, 남은 백성은 바벨론으로 끌려갔다.",
+    "refs": [
+      "왕하 25:1–12"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기하 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exile-babylon",
+    "placeId": "babylon",
+    "collection": "ot",
+    "year": [
+      -587,
+      -538
+    ],
+    "circa": true,
+    "title": "바벨론의 유다 포로",
+    "text": "예루살렘에서 끌려온 유다 사람들이 바벨론에서 포로로 살았다.",
+    "refs": [
+      "대하 36:17–21",
+      "왕하 25:11"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 역대하 36장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/36?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 열왕기하 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exile-chebar",
+    "placeId": "chebar",
+    "collection": "ot",
+    "year": [
+      -593,
+      -593
+    ],
+    "circa": true,
+    "title": "그발 강가의 에스겔",
+    "text": "에스겔이 그발 강가에 있던 포로들 가운데서 하나님의 환상을 보았다.",
+    "refs": [
+      "겔 1:1–3"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 에스겔 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "return-decree",
+    "placeId": "babylon",
+    "collection": "ot",
+    "year": [
+      -538,
+      -537
+    ],
+    "circa": true,
+    "title": "귀환을 허락한 고레스의 칙령",
+    "text": "바사 왕 고레스 원년에 유다 사람들이 예루살렘으로 돌아가 성전을 다시 짓도록 허락하는 칙령이 내려졌다. 칙령이 내려진 정확한 장소는 기록되지 않았다.",
+    "refs": [
+      "스 1:1–4"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 에스라 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "return-temple-foundation",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -537,
+      -536
+    ],
+    "circa": true,
+    "title": "성전 기초를 놓음",
+    "text": "돌아온 사람들이 스룹바벨과 함께 제단을 쌓고 성전의 기초를 놓았다.",
+    "refs": [
+      "스 3:1–13"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 에스라 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ezra-departure",
+    "placeId": "babylon",
+    "collection": "ot",
+    "year": [
+      -458,
+      -458
+    ],
+    "circa": true,
+    "title": "에스라가 바벨론을 떠남",
+    "text": "에스라가 아닥사스다 왕의 허락을 받아 바벨론에서 예루살렘으로 올라갔다.",
+    "refs": [
+      "스 7:1–9"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 에스라 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/7?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ezra-arrival",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -458,
+      -458
+    ],
+    "circa": true,
+    "title": "에스라가 예루살렘에 이름",
+    "text": "에스라 일행이 아하와 강가에서 출발한 지 몇 달 만에 예루살렘에 이르러 사흘 동안 머물렀다.",
+    "refs": [
+      "스 8:31–32"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 에스라 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nehemiah-susa",
+    "placeId": "susa",
+    "collection": "ot",
+    "year": [
+      -445,
+      -444
+    ],
+    "circa": true,
+    "title": "수산 궁의 느헤미야",
+    "text": "수산 궁에 있던 느헤미야가 예루살렘 성벽이 무너졌다는 소식을 듣고 슬퍼했고, 아닥사스다 왕의 허락을 받아 예루살렘으로 가게 되었다.",
+    "refs": [
+      "느 1:1–4",
+      "느 2:1–8"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 느헤미야 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/1?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 느헤미야 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nehemiah-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -444,
+      -444
+    ],
+    "circa": true,
+    "title": "느헤미야의 성벽 재건 시작",
+    "text": "느헤미야가 예루살렘에 이르러 밤에 성벽을 살펴본 뒤 백성에게 성벽을 다시 쌓자고 말했다.",
+    "refs": [
+      "느 2:11–18"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 느헤미야 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "david-anointed",
+    "placeId": "bethlehem",
+    "collection": "ot",
+    "year": [
+      -1063,
+      -1063
+    ],
+    "circa": true,
+    "title": "다윗이 기름부음을 받음",
+    "text": "사무엘이 베들레헴의 이새의 아들 다윗에게 기름을 부었다.",
+    "refs": [
+      "삼상 16:1–13"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사무엘상 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "david-goliath",
+    "placeId": "azekah",
+    "collection": "ot",
+    "year": [
+      -1063,
+      -1055
+    ],
+    "circa": true,
+    "title": "다윗과 골리앗",
+    "text": "블레셋이 소고와 아세가 사이에 진을 쳤을 때 다윗이 블레셋의 골리앗과 맞서 그를 쓰러뜨렸다.",
+    "refs": [
+      "삼상 17:1–3",
+      "삼상 17:48–51"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사무엘상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saul-gilboa",
+    "placeId": "mount-gilboa",
+    "collection": "ot",
+    "year": [
+      -1055,
+      -1055
+    ],
+    "circa": true,
+    "title": "길보아 산의 사울",
+    "text": "이스라엘이 블레셋과 싸우다 패하여 사울과 그의 아들들이 길보아 산에서 죽었다.",
+    "refs": [
+      "삼상 31:1–6"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사무엘상 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "david-hebron",
+    "placeId": "hebron",
+    "collection": "ot",
+    "year": [
+      -1055,
+      -1047
+    ],
+    "circa": true,
+    "title": "헤브론의 다윗 왕",
+    "text": "다윗이 헤브론에서 유다의 왕이 되었고, 훗날 이스라엘 모든 지파의 장로들이 헤브론으로 와 그를 왕으로 세웠다.",
+    "refs": [
+      "삼하 2:1–4",
+      "삼하 5:1–5"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사무엘하 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/2?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사무엘하 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "david-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -1047,
+      -1047
+    ],
+    "circa": true,
+    "title": "다윗 성이 된 시온 산성",
+    "text": "다윗이 예루살렘의 시온 산성을 점령하고 다윗 성이라 불렀다.",
+    "refs": [
+      "삼하 5:6–9"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사무엘하 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "solomon-temple",
+    "placeId": "mount-moriah",
+    "collection": "ot",
+    "year": [
+      -1012,
+      -1005
+    ],
+    "circa": true,
+    "title": "솔로몬이 성전을 짓기 시작함",
+    "text": "솔로몬이 예루살렘 모리아 산에 여호와의 성전을 짓기 시작했다.",
+    "refs": [
+      "대하 3:1–2",
+      "왕상 6:1"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 역대하 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/3?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 열왕기상 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jonah-gath-hepher",
+    "placeId": "gath-hepher",
+    "collection": "ot",
+    "year": [
+      -826,
+      -790
+    ],
+    "circa": true,
+    "title": "가드헤벨의 선지자 요나",
+    "text": "열왕기하는 선지자 요나를 가드헤벨 사람 아밋대의 아들로 소개한다.",
+    "refs": [
+      "왕하 14:25"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기하 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jonah-joppa",
+    "placeId": "joppa",
+    "collection": "ot",
+    "year": [
+      -826,
+      -790
+    ],
+    "circa": true,
+    "title": "욥바에서 배에 오름",
+    "text": "요나가 여호와의 낯을 피해 욥바에서 다시스로 가는 배를 탔다.",
+    "refs": [
+      "욘 1:1–3"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 요나 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jonah-nineveh",
+    "placeId": "nineveh",
+    "collection": "ot",
+    "year": [
+      -826,
+      -790
+    ],
+    "circa": true,
+    "title": "니느웨의 회개",
+    "text": "요나가 니느웨에 들어가 외치자 니느웨 사람들이 금식하며 회개했고, 하나님이 뜻을 돌이키셨다.",
+    "refs": [
+      "욘 3:1–10"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 요나 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/3?lang=kor"
+      }
+    ]
+  }
+]
