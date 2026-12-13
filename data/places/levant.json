@@ -147,10 +147,10 @@
       }
     ],
     "modern": {
-      "nameKo": "크파르 카나",
-      "nameEn": "Kafr Kanna",
+      "nameKo": "호르밧 카나 (키르벳 카나) (유적)",
+      "nameEn": "Horbat Qana (Khirbet Qana)",
       "country": "이스라엘",
-      "note": "추정 위치. 호르밧 카나(키르벳 카나) 등 다른 후보지도 있다."
+      "note": "추정 위치. 전통적 후보지는 크파르 카나(Kafr Kanna)."
     }
   },
   {
@@ -397,7 +397,7 @@
     "modern": {
       "nameKo": "헤르몬 산",
       "nameEn": "Mount Hermon",
-      "country": "레바논·시리아 국경",
+      "country": "레바논·시리아 국경 (남쪽 사면은 이스라엘 점령 골란 고원)",
       "note": "이 지도는 헤르몬 산을 기준으로 한다. 다볼 산 등 다른 후보도 제안된다."
     }
   },
@@ -586,7 +586,7 @@
       }
     ],
     "modern": {
-      "nameKo": "텔 엘-알라이크 (유적)",
+      "nameKo": "툴룰 아부 엘-알라이크 (유적)",
       "nameEn": "Tulul Abu el-Alayiq (Tell el-Alayiq)",
       "country": "팔레스타인 (서안 지구)",
       "note": "신약 시대 헤롯의 여리고 유적. 구약의 여리고는 텔 에스-술탄(Tell es-Sultan)이다."
@@ -1028,9 +1028,10 @@
       }
     ],
     "modern": {
-      "nameKo": "가자",
-      "nameEn": "Gaza City",
-      "country": "팔레스타인 (가자 지구)"
+      "nameKo": "텔 하루베 (유적)",
+      "nameEn": "Tell Harube",
+      "country": "팔레스타인 (가자 지구)",
+      "note": "오늘날 가자 시 안."
     }
   },
   {

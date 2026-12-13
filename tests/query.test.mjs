@@ -94,3 +94,9 @@ test('search matches modern names', () => {
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '구시가' })).mapped), ['jerusalem']);
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: 'old CITY' })).mapped), ['jerusalem']);
 });
+
+test('search matches modern note', () => {
+  const d = { ...ds, places: ds.places.map(p => (p.id === 'jerusalem' ? { ...p, modern: { nameKo: '호르밧', nameEn: 'Horbat', country: '이스라엘', note: '전통적 후보지는 크파르 카나(Kafr Kanna).' } } : p)) };
+  const idx = buildIndex(d);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: 'kafr' })).mapped), ['jerusalem']);
+});
