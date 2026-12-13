@@ -2,6 +2,7 @@ import { journeyToGeoJSON } from '../core/journey.js';
 import { formatYear } from '../core/commons.js';
 import { setJourney, setJourneyProgress, fitTo } from '../map/map.js';
 import { el } from './dom.js';
+import { sourceGroupsEl } from './sources.js';
 import { getSheet, setSheet, isMobile } from './sheet.js';
 
 const STEP_MS = 3500;
@@ -33,7 +34,9 @@ export function renderPlayer(root, ds, index, store, map) {
   const nextBtn = el('button', { class: 'pl-btn', type: 'button', text: '다음 ▶' });
   const counter = el('span', { class: 'pl-count' });
   const controls = el('div', { class: 'pl-controls' }, [prevBtn, playBtn, nextBtn, counter, closeBtn]);
-  const card = el('section', { class: 'pl-card', 'aria-label': '여정 재생' }, [title, caption, controls]);
+  const srcBody = el('div', { class: 'pl-sources__body' });
+  const srcBox = el('details', { class: 'pl-sources' }, [el('summary', { text: '여정 출처' }), srcBody]);
+  const card = el('section', { class: 'pl-card', 'aria-label': '여정 재생' }, [title, caption, controls, srcBox]);
   root.replaceChildren(card);
   card.hidden = true;
 
@@ -135,6 +138,10 @@ export function renderPlayer(root, ds, index, store, map) {
   function open(j) {
     journey = j;
     title.textContent = j.title;
+    const srcEl = sourceGroupsEl(j.sources, 'd-sources');
+    srcBody.replaceChildren(...(srcEl ? [srcEl] : []));
+    srcBox.hidden = !srcEl;
+    srcBox.open = false;
     card.hidden = false;
     document.documentElement.dataset.journey = 'true';
     const color = colorById.get(j.collection) || '#111111';

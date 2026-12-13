@@ -1,6 +1,8 @@
 import { placeItems } from '../core/query.js';
 import { commonsThumbUrl, commonsPageUrl, googleMapsUrl, googleSatelliteUrl, formatYear } from '../core/commons.js';
+import { collectSources } from '../core/sources.js';
 import { el } from './dom.js';
+import { sourceGroupsEl } from './sources.js';
 
 const CERTAINTY_BADGE = { probable: '추정 위치', unknown: '위치 미상' };
 
@@ -132,10 +134,11 @@ export function renderDetail(root, placeId, ds, index, store) {
       link('Google 위성 지도로 자세히 보기 ↗', googleSatelliteUrl(place.coord, zoom), 'link d-maplink'),
     ]));
   }
-  if (place.sources && place.sources.length) {
-    parts.push(section('출처', el('ul', { class: 'd-list d-sources' }, place.sources.map(s =>
-      el('li', { class: 'd-row' }, [link(s.label, s.url)])))));
-  }
+  // Place sources + sources of the events shown above + the selected journey (when it passes here).
+  const journey = state.selectedJourneyId ? index.journeyById.get(state.selectedJourneyId) : null;
+  const shownJourney = journey && items.journeys.includes(journey) ? journey : null;
+  const sourcesEl = sourceGroupsEl(collectSources(place, items.events, shownJourney));
+  if (sourcesEl) parts.push(section('출처', sourcesEl));
 
   root.append(...parts.filter(Boolean));
 }
