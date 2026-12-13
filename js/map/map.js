@@ -21,9 +21,29 @@ export function createMap(container) {
   return map;
 }
 
+// Per-map state: style-ready flag, queued updates, and the places click handler.
+// `load` fires once; isStyleLoaded() is false whenever tiles are in flight, so it
+// cannot be used to decide whether to defer.
+const states = new WeakMap();
+
+function stateOf(map) {
+  let st = states.get(map);
+  if (!st) {
+    st = { ready: false, queue: [], clickHandler: null };
+    states.set(map, st);
+    map.once('load', () => {
+      st.ready = true;
+      const q = st.queue.splice(0);
+      for (const fn of q) fn();
+    });
+  }
+  return st;
+}
+
 function whenReady(map, fn) {
-  if (map.isStyleLoaded()) fn();
-  else map.once('load', fn);
+  const st = stateOf(map);
+  if (st.ready) fn();
+  else st.queue.push(fn);
 }
 
 function upsertSource(map, id, data) {
@@ -31,8 +51,6 @@ function upsertSource(map, id, data) {
   if (src) src.setData(data);
   else map.addSource(id, { type: 'geojson', data });
 }
-
-let placeClickHandler = null;
 
 export function setPlaces(map, places, colorFor, onClick) {
   const data = {
@@ -70,12 +88,13 @@ export function setPlaces(map, places, colorFor, onClick) {
       map.on('mouseenter', 'places-circle', () => { map.getCanvas().style.cursor = 'pointer'; });
       map.on('mouseleave', 'places-circle', () => { map.getCanvas().style.cursor = ''; });
     }
-    if (placeClickHandler) map.off('click', 'places-circle', placeClickHandler);
-    placeClickHandler = (e) => {
+    const st = stateOf(map);
+    if (st.clickHandler) map.off('click', 'places-circle', st.clickHandler);
+    st.clickHandler = (e) => {
       const f = e.features && e.features[0];
       if (f && onClick) onClick(f.properties.id);
     };
-    map.on('click', 'places-circle', placeClickHandler);
+    map.on('click', 'places-circle', st.clickHandler);
   });
 }
 
