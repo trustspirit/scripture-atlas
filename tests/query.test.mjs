@@ -87,3 +87,10 @@ test('placeCollection priority and null', () => {
   assert.equal(placeCollection(idx, ds, 'zarahemla', st({ collections: new Set(['saints']) })), 'saints');
   assert.equal(placeCollection(idx, ds, 'lonely', st()), null);
 });
+
+test('search matches modern names', () => {
+  const d = { ...ds, places: ds.places.map(p => (p.id === 'jerusalem' ? { ...p, modern: { nameKo: '예루살렘 구시가', nameEn: 'Old City', country: '이스라엘' } } : p)) };
+  const idx = buildIndex(d);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '구시가' })).mapped), ['jerusalem']);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: 'old CITY' })).mapped), ['jerusalem']);
+});

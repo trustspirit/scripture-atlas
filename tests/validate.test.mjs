@@ -108,3 +108,24 @@ test('journey stop eventId must exist', () => {
   assert.ok(has(validate(ds({ journeys: [mk('nope')] })), 'unknown event: nope in journey j1'));
   assert.deepEqual(validate(ds({ journeys: [mk('e1')] })), []);
 });
+
+test('valid modern passes', () => {
+  const modern = { nameKo: '크파르 카나', nameEn: 'Kafr Kanna', country: '이스라엘', note: '추정' };
+  assert.deepEqual(validate(ds({ places: [place({ modern })] })), []);
+  assert.deepEqual(validate(ds({ places: [place({ modern: { nameKo: 'a', country: 'b' } })] })), []);
+});
+
+test('invalid modern', () => {
+  const bad = [
+    'x', [], { country: '이스라엘' }, { nameKo: '', country: 'x' }, { nameKo: 'a' },
+    { nameKo: 'a', country: 'b', nameEn: 3 }, { nameKo: 'a', country: 'b', note: 3 },
+  ];
+  for (const modern of bad) {
+    assert.ok(has(validate(ds({ places: [place({ modern })] })), 'invalid modern: p1'), JSON.stringify(modern));
+  }
+});
+
+test('modern on unknown place', () => {
+  const p = place({ certainty: 'unknown', coord: null, modern: { nameKo: 'a', country: 'b' } });
+  assert.ok(has(validate(ds({ places: [p] })), 'modern on unknown place: p1'));
+});

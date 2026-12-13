@@ -159,7 +159,7 @@ export function renderSidebar(root, ds, index, store, { map, colorFor }) {
     const { mapped, unmapped } = visiblePlaces(index, ds, state);
     const placeRow = (p) => {
       return listItem({
-        id: p.id, title: p.nameKo, meta: p.nameEn, color: colorFor(p.id, state),
+        id: p.id, title: p.nameKo, meta: p.modern ? `${p.nameEn} · 오늘날 ${p.modern.nameKo}` : p.nameEn, color: colorFor(p.id, state),
         selected: state.selectedPlaceId === p.id,
         onClick: () => {
           store.set({ selectedPlaceId: p.id });

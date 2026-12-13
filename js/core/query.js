@@ -63,7 +63,8 @@ export function placeCollection(index, ds, placeId, state) {
 function matchesQuery(place, events, query) {
   const q = query.trim().toLowerCase();
   if (!q) return true;
-  const hay = [place.nameKo, place.nameEn, ...events.map(e => e.title)];
+  const m = place.modern || {};
+  const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, ...events.map(e => e.title)];
   return hay.some(s => typeof s === 'string' && s.toLowerCase().includes(q));
 }
 

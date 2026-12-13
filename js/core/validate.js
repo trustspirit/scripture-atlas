@@ -3,6 +3,7 @@ const HYMN_KINDS = ['written', 'setting'];
 
 const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const arr = v => (Array.isArray(v) ? v : []);
+const isStr = v => typeof v === 'string' && v.trim() !== '';
 const isYear = y => Number.isInteger(y) && y !== 0;
 
 function checkYears(errs, label, year) {
@@ -64,6 +65,14 @@ export function validate(ds) {
     }
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);
     if (p.certainty !== 'unknown' && p.coord === null) errs.push(`null coord requires unknown certainty: ${p.id}`);
+    if (p.modern !== undefined) {
+      const m = p.modern;
+      const ok = isObj(m) && isStr(m.nameKo) && isStr(m.country)
+        && (m.nameEn === undefined || typeof m.nameEn === 'string')
+        && (m.note === undefined || typeof m.note === 'string');
+      if (!ok) errs.push(`invalid modern: ${p.id}`);
+      if (p.coord === null) errs.push(`modern on unknown place: ${p.id}`);
+    }
   }
 
   for (const e of events) {

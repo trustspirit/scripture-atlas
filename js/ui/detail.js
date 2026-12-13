@@ -52,6 +52,16 @@ export function renderDetail(root, placeId, ds, index, store) {
     el('div', { class: 'd-en', text: place.nameEn }),
   ]);
 
+  const modern = place.modern
+    ? el('div', { class: 'd-modern' }, [
+      el('div', { class: 'd-modern__line' }, [
+        el('span', { class: 'd-modern__label', text: '오늘날' }),
+        el('span', { class: 'd-modern__name', text: `${place.modern.nameKo}${place.modern.nameEn ? ` (${place.modern.nameEn})` : ''} · ${place.modern.country}` }),
+      ]),
+      place.modern.note ? el('div', { class: 'd-modern__note', text: place.modern.note }) : null,
+    ])
+    : null;
+
   const badge = CERTAINTY_BADGE[place.certainty]
     ? el('div', { class: 'd-certainty' }, [
       el('span', { class: 'd-badge', text: CERTAINTY_BADGE[place.certainty] }),
@@ -59,7 +69,7 @@ export function renderDetail(root, placeId, ds, index, store) {
     ])
     : null;
 
-  const parts = [close, photoFigure(place.photos && place.photos[0]), head, badge];
+  const parts = [close, photoFigure(place.photos && place.photos[0]), head, modern, badge];
   if (place.summary) parts.push(el('p', { class: 'd-summary', text: place.summary }));
   if (place.background) parts.push(section('역사적 배경', el('p', { class: 'd-text', text: place.background })));
 
