@@ -1,9 +1,12 @@
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 const HYMN_KINDS = ['written', 'setting'];
+const MODES = ['land', 'sea', 'river'];
 
 const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const arr = v => (Array.isArray(v) ? v : []);
 const isStr = v => typeof v === 'string' && v.trim() !== '';
+const isCoord = c => Array.isArray(c) && c.length === 2 && c.every(Number.isFinite)
+  && Math.abs(c[0]) <= 180 && Math.abs(c[1]) <= 90;
 const isYear = y => Number.isInteger(y) && y !== 0;
 
 function checkYears(errs, label, year) {
@@ -58,11 +61,7 @@ export function validate(ds) {
     checkId(p.id);
     checkSources(p.id, p.sources);
     checkEnum(p.certainty, CERTAINTIES, 'certainty', `place ${p.id}`);
-    if (p.coord !== null) {
-      const ok = Array.isArray(p.coord) && p.coord.length === 2 && p.coord.every(Number.isFinite)
-        && Math.abs(p.coord[0]) <= 180 && Math.abs(p.coord[1]) <= 90;
-      if (!ok) errs.push(`invalid coord in place ${p.id}`);
-    }
+    if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);
     if (p.certainty !== 'unknown' && p.coord === null) errs.push(`null coord requires unknown certainty: ${p.id}`);
     if (p.modern !== undefined) {
@@ -95,6 +94,8 @@ export function validate(ds) {
       checkPlace(s.placeId, 'journey', j.id);
       if (s.eventId !== undefined && !eventIds.has(s.eventId)) errs.push(`unknown event: ${s.eventId} in journey ${j.id}`);
       if (s.certainty !== undefined) checkEnum(s.certainty, CERTAINTIES, 'certainty', `stop ${i} of journey ${j.id}`);
+      if (s.via !== undefined && !(Array.isArray(s.via) && s.via.every(isCoord))) errs.push(`invalid via: ${j.id}#${i}`);
+      if (s.mode !== undefined && !MODES.includes(s.mode)) errs.push(`invalid mode: ${j.id}#${i}`);
     });
   }
 

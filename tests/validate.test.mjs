@@ -135,3 +135,15 @@ test('modern on unknown place', () => {
   const p = place({ certainty: 'unknown', coord: null, modern: { nameKo: 'a', country: 'b' } });
   assert.ok(has(validate(ds({ places: [p] })), 'modern on unknown place: p1'));
 });
+
+test('journey stop via and mode', () => {
+  const j = (stop) => ({ id: 'j1', collection: 'nt', title: 't', year: [30, 31], certainty: 'known', summary: '',
+    stops: [{ placeId: 'p1', note: '', ...stop }, { placeId: 'p1', note: '' }], sources: src });
+  assert.deepEqual(validate(ds({ journeys: [j({ via: [[35, 31], [35.5, 31.2]], mode: 'sea' })] })), []);
+  assert.deepEqual(validate(ds({ journeys: [j({ mode: 'river' })] })), []);
+  assert.ok(has(validate(ds({ journeys: [j({ via: [[35, 31], [200, 31]] })] })), 'invalid via: j1#0'));
+  assert.ok(has(validate(ds({ journeys: [j({ via: [[35]] })] })), 'invalid via: j1#0'));
+  assert.ok(has(validate(ds({ journeys: [j({ via: 'x' })] })), 'invalid via: j1#0'));
+  assert.ok(has(validate(ds({ journeys: [j({ via: [[35, 95]] })] })), 'invalid via: j1#0'));
+  assert.ok(has(validate(ds({ journeys: [j({ mode: 'air' })] })), 'invalid mode: j1#0'));
+});

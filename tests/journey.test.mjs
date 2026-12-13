@@ -36,7 +36,7 @@ test('geojson upToStep limits lines and points', () => {
   const part = journeyToGeoJSON(j, placeById, 1);
   const lines = part.features.filter(f => f.geometry.type === 'LineString');
   assert.equal(lines.length, 1);
-  assert.deepEqual(lines[0].properties, { dashed: false, index: 0 });
+  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', open: false });
   assert.equal(part.features.filter(f => f.geometry.type === 'Point').length, 2);
 });
 
@@ -45,4 +45,47 @@ test('geojson skips null-coord points', () => {
   const pts = g.features.filter(f => f.geometry.type === 'Point');
   assert.deepEqual(pts.map(p => p.properties.order), [0, 2]);
   assert.equal(g.features.filter(f => f.geometry.type === 'LineString').length, 0);
+});
+
+test('segment coords run through via waypoints, smoothed, with mode', () => {
+  const j = J([{ placeId: 'a', via: [[1, 0.5]], mode: 'sea' }, { placeId: 'c' }, { placeId: 'd' }]);
+  const segs = journeySegments(j, placeById);
+  assert.equal(segs[0].mode, 'sea');
+  assert.equal(segs[1].mode, 'land');
+  const c = segs[0].coords;
+  assert.deepEqual(c[0], [0, 0]);
+  assert.deepEqual(c[c.length - 1], [2, 2]);
+  assert.ok(c.some(p => Math.abs(p[0] - 1) < 1e-9 && Math.abs(p[1] - 0.5) < 1e-9), 'passes the waypoint');
+  assert.ok(c.length > 3, 'smoothed');
+  const g = journeyToGeoJSON(j, placeById);
+  const line = g.features.find(f => f.geometry.type === 'LineString' && f.properties.index === 0);
+  assert.equal(line.properties.mode, 'sea');
+  assert.deepEqual(line.geometry.coordinates, c);
+});
+
+test('straight segments stay straight', () => {
+  const segs = journeySegments(J([{ placeId: 'a' }, { placeId: 'c' }]), placeById);
+  for (const [x, y] of segs[0].coords) assert.ok(Math.abs(x - y) < 1e-9);
+});
+
+test('via on a stop next to a null-coord stop is dropped with the segment', () => {
+  const segs = journeySegments(J([{ placeId: 'a', via: [[1, 1]] }, { placeId: 'b' }, { placeId: 'c' }]), placeById);
+  assert.deepEqual(segs, []);
+});
+
+test('via on the last stop draws an open leg reached at the last step', () => {
+  const j = J([{ placeId: 'a' }, { placeId: 'c', via: [[3, 1], [4, 0]], mode: 'sea' }]);
+  const segs = journeySegments(j, placeById);
+  assert.equal(segs.length, 2);
+  const open = segs[1];
+  assert.equal(open.open, true);
+  assert.equal(open.index, 1);
+  assert.equal(open.toIndex, 1);
+  assert.equal(open.to, null);
+  assert.deepEqual(open.coords[0], [2, 2]);
+  assert.deepEqual(open.coords[open.coords.length - 1], [4, 0]);
+  assert.equal(journeyToGeoJSON(j, placeById, 0).features.filter(f => f.geometry.type === 'LineString').length, 0);
+  const atEnd = journeyToGeoJSON(j, placeById, 1).features.filter(f => f.geometry.type === 'LineString');
+  assert.equal(atEnd.length, 2);
+  assert.equal(atEnd[1].properties.open, true);
 });
