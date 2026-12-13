@@ -5,10 +5,11 @@ import { formatYear } from '../core/commons.js';
 import { el } from './dom.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
+import { mapPadding } from './layout.js';
 
 const MODE_LABEL = { land: '걸어서', sea: '배로', river: '강으로' };
 
-export function renderBrowse(root, ds, index, store, { map, colorFor }) {
+export function renderBrowse(root, ds, index, store, { map }) {
   const colById = new Map(ds.collections.map(c => [c.id, c]));
   const order = ds.collections.map(c => c.id);
 
@@ -83,7 +84,8 @@ export function renderBrowse(root, ds, index, store, { map, colorFor }) {
     ]);
     b.addEventListener('click', () => {
       store.set({ selectedPlaceId: p.id });
-      if (p.coord) map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600 });
+      // Centre in the area the panels leave free (the drawer has just opened).
+      if (p.coord) map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600, padding: mapPadding() });
     });
     return b;
   }
