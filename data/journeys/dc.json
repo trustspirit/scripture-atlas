@@ -406,7 +406,6 @@
       {
         "placeId": "kirtland-oh",
         "note": "6월 13일 커틀랜드에서 출발",
-        "mode": "land",
         "via": [
           [
             -80.6,
@@ -512,7 +511,6 @@
         "placeId": "liverpool",
         "eventId": "dc-liverpool-arrivals",
         "note": "7월 20일 리버풀 도착",
-        "mode": "land",
         "via": [
           [
             -2.95,
@@ -566,7 +564,7 @@
       1839,
       1840
     ],
-    "summary": "교리와 성약 118편의 부름에 따라 십이사도는 1839년 가을 나부를 떠나 영국으로 갔다. 윌포드 우드럽과 존 테일러는 1840년 1월 11일 리버풀에 먼저 도착했고, 우드럽은 프레스턴과 스태퍼드셔를 거쳐 헤리퍼드셔의 벤보우 농장에서 형제 연합회 사람들을 가르쳤다. 미국 안의 육로는 히버 시 킴볼의 경로(인디애나, 커틀랜드, 뉴욕)를 따른 대략적인 선이다.",
+    "summary": "교리와 성약 118편의 부름에 따라 십이사도는 1839년 가을 나부를 떠나 영국으로 갔다. 윌포드 우드럽과 존 테일러는 1840년 1월 11일 리버풀에 먼저 도착했고, 우드럽은 프레스턴과 스태퍼드셔를 거쳐 헤리퍼드셔의 벤보우 농장에서 형제 연합회 사람들을 가르쳤다. 두 사람은 인디애나를 거쳐 뉴욕에서 만나 1839년 12월 19일 출항했다. 미국 안의 육로는 대략적인 선이다.",
     "certainty": "known",
     "links": [
       {
@@ -582,7 +580,6 @@
       {
         "placeId": "nauvoo-il",
         "note": "1839년 8월 초부터 사도들이 차례로 출발",
-        "mode": "land",
         "via": [
           [
             -88.5,
@@ -641,11 +638,11 @@
             41.0
           ]
         ],
-        "legNote": "킴볼은 인디애나와 커틀랜드를 거쳐 뉴욕으로"
+        "legNote": "인디애나를 거쳐 뉴욕으로, 대략적인 선"
       },
       {
         "placeId": "new-york-city",
-        "note": "뉴욕에서 배에 오름",
+        "note": "1839년 12월 19일 뉴욕에서 출항",
         "mode": "sea",
         "via": [
           [
@@ -703,7 +700,6 @@
         "placeId": "liverpool",
         "eventId": "dc-liverpool-arrivals",
         "note": "1840년 1월 11일 우드럽과 테일러 도착",
-        "mode": "land",
         "via": [
           [
             -2.95,
@@ -718,7 +714,6 @@
       {
         "placeId": "preston",
         "note": "조셉 필딩과 윌라드 리차즈를 만남",
-        "mode": "land",
         "via": [
           [
             -2.55,
@@ -763,16 +758,16 @@
         "url": "https://www.churchofjesuschrist.org/study/ensign/1987/03/among-family-and-friends-john-taylor-mission-to-the-british-isles?lang=eng"
       },
       {
+        "label": "교회 · 「때가 찬 경륜의 시대의 교회 역사」(영문) 18장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/church-history-in-the-fulness-of-times/chapter-eighteen?lang=eng"
+      },
+      {
         "label": "교회 · Global Histories: England Chronology (영문)",
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
       },
       {
         "label": "교회 · Global Histories: “The United Brethren” (영문)",
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-02-the-united-brethren?lang=eng"
-      },
-      {
-        "label": "기타 · Wikipedia: Heber C. Kimball (영문)",
-        "url": "https://en.wikipedia.org/wiki/Heber_C._Kimball"
       }
     ]
   },
@@ -1009,7 +1004,6 @@
         "placeId": "busan-songdo",
         "eventId": "dc-korea-first-baptisms",
         "note": "1952년 8월 3일 첫 침례",
-        "mode": "land",
         "via": [
           [
             128.6,
