@@ -36,7 +36,7 @@ test('geojson upToStep limits lines and points', () => {
   const part = journeyToGeoJSON(j, placeById, 1);
   const lines = part.features.filter(f => f.geometry.type === 'LineString');
   assert.equal(lines.length, 1);
-  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', open: false, arrow: true, back: false });
+  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', open: false, arrow: true, back: false, pass: 0 });
   assert.equal(part.features.filter(f => f.geometry.type === 'Point').length, 2);
 });
 
@@ -127,6 +127,13 @@ test('a leg retracing an earlier leg is marked back (drawn offset)', () => {
   const pl = new Map([['a', P('a', [0, 0])], ['m', P('m', [1, 0])], ['z', P('z', [1, 1])]]);
   const segs = journeySegments(J([{ placeId: 'a' }, { placeId: 'm' }, { placeId: 'a' }, { placeId: 'z' }]), pl);
   assert.deepEqual(segs.map(s => s.back), [false, true, false]);
+});
+
+test('repeated round trips count their passes so each can be drawn apart', () => {
+  const pl = new Map([['a', P('a', [0, 0])], ['m', P('m', [1, 0])], ['z', P('z', [1, 1])]]);
+  const segs = journeySegments(J([{ placeId: 'a' }, { placeId: 'm' }, { placeId: 'a' }, { placeId: 'm' }, { placeId: 'a' }, { placeId: 'm' }, { placeId: 'z' }]), pl);
+  assert.deepEqual(segs.map(s => s.pass), [0, 1, 2, 3, 4, 0]);
+  assert.deepEqual(segs.map(s => s.back), [false, true, true, true, true, false]);
 });
 
 test('formatSteps writes 1-based steps, collapsing runs of three or more', () => {

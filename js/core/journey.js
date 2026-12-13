@@ -109,16 +109,18 @@ export function journeySegments(journey, placeById) {
     });
   }
   const segments = [];
-  const seen = [];
+  const earlierLegs = [];
   for (const leg of legs) {
     const all = leg.parts.flatMap(p => p.coords);
-    const back = retraces(all, seen);
-    seen.push(...all);
+    // pass = how many earlier legs this one runs over (0 = first time along this way).
+    const pass = earlierLegs.filter(prev => retraces(all, prev)).length;
+    const back = pass > 0;
+    earlierLegs.push(all);
     let longest = 0;
     leg.parts.forEach((p, k) => { p.km = pathLength(p.coords); if (p.km > leg.parts[longest].km) longest = k; });
     leg.parts.forEach((p, k) => segments.push({
       from: leg.from, to: leg.to, index: leg.index, toIndex: leg.toIndex, dashed: leg.dashed, open: leg.open,
-      mode: p.mode, coords: p.coords, part: k, parts: leg.parts.length, arrow: k === longest, back,
+      mode: p.mode, coords: p.coords, part: k, parts: leg.parts.length, arrow: k === longest, back, pass,
     }));
   }
   return segments;
@@ -126,7 +128,7 @@ export function journeySegments(journey, placeById) {
 
 /** GeoJSON properties shared by the drawn route and the animated progress lines. */
 export const segmentProps = (seg) => ({
-  dashed: seg.dashed, index: seg.index, toIndex: seg.toIndex, mode: seg.mode, open: seg.open, arrow: seg.arrow, back: seg.back,
+  dashed: seg.dashed, index: seg.index, toIndex: seg.toIndex, mode: seg.mode, open: seg.open, arrow: seg.arrow, back: seg.back, pass: seg.pass || 0,
 });
 
 /**

@@ -1,6 +1,7 @@
 import { badgeWidth } from '../core/journey.js';
 import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
+import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
 // as the map. No DOM overlays that track coordinates.
@@ -302,9 +303,21 @@ const JOURNEY_LAYERS = [
 ];
 const isLine = ['==', ['geometry-type'], 'LineString'];
 const isSea = ['in', ['get', 'mode'], ['literal', ['sea', 'river']]];
-// A leg retracing an earlier one is shifted to its right so out and back stay distinguishable.
+// A leg retracing earlier ones is shifted to its right so every pass stays distinguishable: out and
+// back already fall on opposite sides, so passes 1–2 sit one step out, passes 3–4 two steps, …
 const BACK_OFFSET = 4;
-const lineOffset = ['case', ['==', ['get', 'back'], true], BACK_OFFSET, 0];
+const passStep = ['ceil', ['/', ['coalesce', ['get', 'pass'], ['case', ['==', ['get', 'back'], true], 1, 0]], 2]];
+const lineOffset = ['*', BACK_OFFSET, passStep];
+/** Footprint offset (icon units): walker's left/right foot plus the pass shift. */
+function footOffset(size) {
+  const out = ['case'];
+  for (const k of [1, 2, 3]) {
+    out.push(['all', ['==', ['get', 'side'], 'L'], ['==', passStep, k]], ['literal', [(-6 + k * BACK_OFFSET) / size, 0]]);
+    out.push(['==', passStep, k], ['literal', [(6 + k * BACK_OFFSET) / size, 0]]);
+  }
+  out.push(['==', ['get', 'side'], 'L'], ['literal', [-6 / size, 0]], ['literal', [6 / size, 0]]);
+  return out;
+}
 const EMPTY = { type: 'FeatureCollection', features: [] };
 
 function clearJourney(map) {
@@ -374,19 +387,6 @@ function footShape(g, mirror) {
   g.restore();
 }
 
-function hullShape(g, w, h) {
-  // Top-down hull, bow up: pointed bow, straight sides, square stern.
-  const m = 2;
-  g.beginPath();
-  g.moveTo(w / 2, m);
-  g.quadraticCurveTo(w - m, h * 0.3, w - m, h * 0.55);
-  g.lineTo(w - m - 1, h - m);
-  g.lineTo(m + 1, h - m);
-  g.lineTo(m, h * 0.55);
-  g.quadraticCurveTo(m, h * 0.3, w / 2, m);
-  g.closePath();
-}
-
 function drawIcon(name) {
   const [, kind, color, arg] = name.split(':');
   switch (kind) {
@@ -397,19 +397,13 @@ function drawIcon(name) {
         g.lineWidth = 2; g.strokeStyle = '#fff'; g.lineJoin = 'round';
         g.stroke(); g.fillStyle = color; g.fill();
       });
-    case 'ship':
-    case 'boat': {
-      const [w, h] = kind === 'ship' ? [16, 30] : [12, 21];
-      return canvasImage(w, h, g => {
-        hullShape(g, w, h);
-        g.lineWidth = 3; g.strokeStyle = '#fff'; g.lineJoin = 'round'; g.stroke();
-        g.fillStyle = color; g.fill();
-        g.lineWidth = 1; g.strokeStyle = INK; g.stroke();
-        // sail yard across the beam (ship) / a thwart (boat)
-        g.fillStyle = '#fff';
-        if (kind === 'ship') { g.fillRect(2.5, h * 0.42, w - 5, 2.6); g.fillRect(w / 2 - 1, h * 0.28, 2, h * 0.5); }
-        else g.fillRect(2.5, h * 0.55, w - 5, 1.8);
-      });
+    case 'ship-L':
+    case 'ship-R':
+    case 'boat-L':
+    case 'boat-R': {
+      const [vk, face] = kind.split('-');
+      const v = VESSELS[vk];
+      return canvasImage(v.w, v.h, g => drawVesselCanvas(g, vk, face, color));
     }
     case 'arrow':
       return canvasImage(14, 14, g => {
@@ -478,11 +472,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
         'icon-rotation-alignment': 'map',
         'icon-pitch-alignment': 'map',
         // icon-offset is in icon units, rotated with the print: +x is to the walker's right.
-        'icon-offset': ['case',
-          ['all', ['==', ['get', 'side'], 'L'], ['==', ['get', 'back'], true]], ['literal', [(-6 + BACK_OFFSET) / FOOT_SIZE, 0]],
-          ['==', ['get', 'back'], true], ['literal', [(6 + BACK_OFFSET) / FOOT_SIZE, 0]],
-          ['==', ['get', 'side'], 'L'], ['literal', [-6 / FOOT_SIZE, 0]],
-          ['literal', [6 / FOOT_SIZE, 0]]],
+        'icon-offset': footOffset(FOOT_SIZE),
         'icon-size': FOOT_SIZE,
         'icon-allow-overlap': true,
         'icon-ignore-placement': true,
@@ -505,11 +495,13 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
     map.addLayer({
       id: 'journey-traveler', type: 'symbol', source: 'journey-traveler',
       layout: {
-        'icon-image': ['concat', 'atl:', ['get', 'kind'], ':', color],
-        'icon-rotate': ['get', 'bearing'],
-        'icon-rotation-alignment': 'map',
-        'icon-pitch-alignment': 'map',
-        'icon-size': 1.25,
+        // A side view stays upright; it only turns to face west or east (see faceOf).
+        'icon-image': ['concat', 'atl:', ['get', 'kind'], '-', ['get', 'face'], ':', color],
+        'icon-rotation-alignment': 'viewport',
+        'icon-pitch-alignment': 'viewport',
+        'icon-anchor': 'bottom',
+        'icon-offset': [0, 8],
+        'icon-size': 1,
         'icon-allow-overlap': true,
         'icon-ignore-placement': true,
       },
@@ -613,7 +605,7 @@ export function setJourneyTravel(map, foot, traveler) {
         type: 'FeatureCollection',
         features: (foot || []).map(p => ({
           type: 'Feature', geometry: { type: 'Point', coordinates: p.coord },
-          properties: { bearing: p.bearing, side: p.side, cur: !!p.cur, back: !!p.back },
+          properties: { bearing: p.bearing, side: p.side, cur: !!p.cur, back: !!p.back, pass: p.pass || 0 },
         })),
       });
     }
@@ -622,7 +614,7 @@ export function setJourneyTravel(map, foot, traveler) {
         type: 'FeatureCollection',
         features: traveler ? [{
           type: 'Feature', geometry: { type: 'Point', coordinates: traveler.coord },
-          properties: { bearing: traveler.bearing, kind: traveler.kind },
+          properties: { bearing: traveler.bearing, kind: traveler.kind, face: faceOf(traveler.bearing) },
         }] : [],
       });
     }

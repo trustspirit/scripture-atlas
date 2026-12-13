@@ -72,7 +72,7 @@ function frame(segs, step, tOf, zoom) {
       const { spacing, prints } = printsOf(seg, zoom);
       const d = t * kmOf(seg);
       const n = t >= 1 ? prints.length : d < spacing / 2 ? 0 : Math.min(prints.length, Math.floor((d - spacing / 2) / spacing) + 1);
-      for (let k = 0; k < n; k++) foot.push({ ...prints[k], cur: arriving, back: !!seg.back });
+      for (let k = 0; k < n; k++) foot.push({ ...prints[k], cur: arriving, back: !!seg.back, pass: seg.pass || 0 });
       key.push(`${seg.index}.${seg.part}.${n}.${arriving ? 1 : 0}`);
     }
   }
