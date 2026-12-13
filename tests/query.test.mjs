@@ -1,0 +1,89 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { buildIndex, visiblePlaces, placeItems, placeCollection } from '../js/core/query.js';
+
+const place = (id, coord, extra = {}) => ({ id, nameKo: id, nameEn: id, coord, certainty: coord ? 'known' : 'unknown', ...extra });
+const ds = {
+  collections: [],
+  places: [
+    place('jerusalem', [35.2, 31.8], { nameKo: '예루살렘', nameEn: 'Jerusalem' }),
+    place('sinai', [33.9, 28.5]),
+    place('zarahemla', null),
+    place('lonely', [1, 1]),
+    place('rome', [12.5, 41.9]),
+  ],
+  events: [
+    { id: 'e-ot', placeId: 'jerusalem', collection: 'ot', year: [-1000, -970], title: '성전 건축' },
+    { id: 'e-nt', placeId: 'jerusalem', collection: 'nt', year: [30, 33], title: '십자가 사건' },
+    { id: 'e-exo', placeId: 'sinai', collection: 'ot', year: [-1446, -1445], title: '출애굽' },
+    { id: 'e-bom', placeId: 'zarahemla', collection: 'bom', year: [-90, -80], title: '앨마의 설교' },
+  ],
+  journeys: [{ id: 'j1', collection: 'nt', year: [47, 48], stops: [{ placeId: 'rome' }, { placeId: 'jerusalem' }] }],
+  hymns: [{ id: 'h1', titleKo: '찬송', places: [{ placeId: 'rome', kind: 'written' }] }],
+  saints: [{ id: 's1', year: [1830, 1831], placeIds: ['zarahemla'] }],
+};
+const all = new Set(['ot', 'nt', 'bom', 'dc', 'pgp', 'saints', 'hymns']);
+const st = (o = {}) => ({ collections: all, yearRange: null, query: '', ...o });
+const ids = ps => ps.map(p => p.id).sort();
+
+test('collection filter keeps only matching events at shared place', () => {
+  const idx = buildIndex(ds);
+  const state = st({ collections: new Set(['nt']) });
+  assert.deepEqual(placeItems(idx, 'jerusalem', state).events.map(e => e.id), ['e-nt']);
+  assert.ok(!ids(visiblePlaces(idx, ds, state).mapped).includes('sinai'));
+});
+
+test('all collections off yields empty mapped', () => {
+  const idx = buildIndex(ds);
+  const r = visiblePlaces(idx, ds, st({ collections: new Set() }));
+  assert.deepEqual(r.mapped, []);
+  assert.deepEqual(r.unmapped, []);
+});
+
+test('coord null places only in unmapped; unlinked places hidden', () => {
+  const idx = buildIndex(ds);
+  const r = visiblePlaces(idx, ds, st());
+  assert.deepEqual(ids(r.unmapped), ['zarahemla']);
+  assert.ok(!ids(r.mapped).includes('zarahemla'));
+  assert.ok(!ids(r.mapped).includes('lonely'));
+});
+
+test('yearRange filters events; hymns pass any range', () => {
+  const idx = buildIndex(ds);
+  const r = visiblePlaces(idx, ds, st({ yearRange: [-1500, -1200] }));
+  assert.deepEqual(ids(r.mapped), ['rome', 'sinai']);
+  assert.deepEqual(placeItems(idx, 'sinai', st({ yearRange: [-1500, -1200] })).events.map(e => e.id), ['e-exo']);
+  assert.deepEqual(placeItems(idx, 'jerusalem', st({ yearRange: [-1500, -1200] })).events, []);
+});
+
+test('year range overlap is inclusive', () => {
+  const idx = buildIndex(ds);
+  const r = visiblePlaces(idx, ds, st({ collections: new Set(['nt']), yearRange: [33, 40] }));
+  assert.ok(ids(r.mapped).includes('jerusalem'));
+});
+
+test('search matches names and event titles case-insensitively', () => {
+  const idx = buildIndex(ds);
+  assert.deepEqual(ids(visiblePlaces(idx, ds, st({ query: 'JERU' })).mapped), ['jerusalem']);
+  assert.deepEqual(ids(visiblePlaces(idx, ds, st({ query: '출애굽' })).mapped), ['sinai']);
+  assert.deepEqual(ids(visiblePlaces(idx, ds, st({ query: 'nomatch' })).mapped), []);
+});
+
+test('placeItems sorts events ascending and includes journeys/hymns/saints', () => {
+  const idx = buildIndex(ds);
+  assert.deepEqual(placeItems(idx, 'jerusalem', st()).events.map(e => e.id), ['e-ot', 'e-nt']);
+  assert.deepEqual(placeItems(idx, 'jerusalem', st()).journeys.map(j => j.id), ['j1']);
+  assert.deepEqual(placeItems(idx, 'rome', st()).hymns.map(h => h.id), ['h1']);
+  assert.deepEqual(placeItems(idx, 'zarahemla', st()).saints.map(s => s.id), ['s1']);
+  assert.deepEqual(placeItems(idx, 'rome', st({ collections: new Set(['nt']) })).hymns, []);
+  assert.deepEqual(placeItems(idx, 'nope', st()), { events: [], journeys: [], hymns: [], saints: [] });
+});
+
+test('placeCollection priority and null', () => {
+  const idx = buildIndex(ds);
+  assert.equal(placeCollection(idx, ds, 'jerusalem', st()), 'ot');
+  assert.equal(placeCollection(idx, ds, 'jerusalem', st({ collections: new Set(['nt']) })), 'nt');
+  assert.equal(placeCollection(idx, ds, 'rome', st({ collections: new Set(['hymns']) })), 'hymns');
+  assert.equal(placeCollection(idx, ds, 'zarahemla', st({ collections: new Set(['saints']) })), 'saints');
+  assert.equal(placeCollection(idx, ds, 'lonely', st()), null);
+});
