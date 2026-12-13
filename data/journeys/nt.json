@@ -13,18 +13,59 @@
     "stops": [
       {
         "placeId": "nazareth",
-        "note": "요셉과 마리아가 베들레헴으로 떠남 (눅 2:4)"
+        "note": "요셉과 마리아가 베들레헴으로 떠남 (눅 2:4)",
+        "mode": "land",
+        "via": [
+          [35.3, 32.55],
+          [35.3, 32.45],
+          [35.27, 32.3],
+          [35.27, 32.12],
+          [35.24, 31.93],
+          [35.22, 31.8]
+        ]
       },
       {
         "placeId": "bethlehem",
         "eventId": "jesus-birth",
-        "note": "예수 그리스도의 탄생 (눅 2:4–7)"
+        "note": "예수 그리스도의 탄생 (눅 2:4–7)",
+        "mode": "land",
+        "via": [
+          [35.05, 31.62],
+          [34.75, 31.55],
+          [34.46, 31.47],
+          [34.25, 31.29],
+          [33.8, 31.1],
+          [33.3, 31.0],
+          [32.9, 30.97],
+          [32.57, 30.98],
+          [32.25, 30.83],
+          [31.85, 30.55],
+          [31.5, 30.27]
+        ]
       },
       {
         "placeId": "egypt",
         "eventId": "flight-to-egypt",
         "note": "헤롯을 피해 애굽으로 (마 2:13–15)",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [31.5, 30.27],
+          [31.85, 30.55],
+          [32.25, 30.83],
+          [32.57, 30.98],
+          [32.9, 30.97],
+          [33.3, 31.0],
+          [33.8, 31.1],
+          [34.25, 31.29],
+          [34.46, 31.47],
+          [34.6, 31.68],
+          [34.85, 31.95],
+          [34.95, 32.2],
+          [34.99, 32.42],
+          [35.1, 32.52],
+          [35.2, 32.62]
+        ]
       },
       {
         "placeId": "nazareth",
@@ -48,6 +89,10 @@
       {
         "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   },
@@ -66,52 +111,114 @@
       {
         "placeId": "bethany-beyond-jordan",
         "eventId": "baptism-of-jesus",
-        "note": "침례를 받으심 (마 3:13–17; 위치는 JST 요 1:34·성경 사전 '베다바라'에 따름)"
+        "note": "침례를 받으심 (마 3:13–17; 위치는 JST 요 1:34·성경 사전 '베다바라'에 따름)",
+        "mode": "land",
+        "via": [
+          [35.54, 32.05],
+          [35.55, 32.3],
+          [35.51, 32.48],
+          [35.4, 32.57],
+          [35.33, 32.66]
+        ]
       },
       {
         "placeId": "cana",
         "eventId": "water-into-wine",
-        "note": "첫 번째 표적 (요 2:1–11)"
+        "note": "첫 번째 표적 (요 2:1–11)",
+        "mode": "land",
+        "via": [
+          [35.3, 32.7],
+          [35.29, 32.55],
+          [35.3, 32.45],
+          [35.27, 32.31]
+        ]
       },
       {
         "placeId": "sychar",
         "eventId": "samaritan-woman",
-        "note": "사마리아 여인과의 대화 (요 4:4–42)"
+        "note": "사마리아 여인과의 대화 (요 4:4–42)",
+        "mode": "land",
+        "via": [
+          [35.25, 32.32],
+          [35.27, 32.46],
+          [35.29, 32.58]
+        ]
       },
       {
         "placeId": "nazareth",
         "eventId": "rejected-at-nazareth",
-        "note": "고향에서 배척받으심 (눅 4:16–30)"
+        "note": "고향에서 배척받으심 (눅 4:16–30)",
+        "mode": "land",
+        "via": [
+          [35.38, 32.76],
+          [35.47, 32.83],
+          [35.53, 32.87]
+        ]
       },
       {
         "placeId": "capernaum",
         "eventId": "capernaum-ministry",
-        "note": "사역의 중심지 (눅 4:31–37)"
+        "note": "사역의 중심지 (눅 4:31–37)",
+        "mode": "river",
+        "via": [
+          [35.585, 32.86]
+        ]
       },
       {
         "placeId": "sea-of-galilee",
         "eventId": "calling-fishermen",
-        "note": "어부들을 제자로 부르심 (마 4:18–22)"
+        "note": "어부들을 제자로 부르심 (마 4:18–22)",
+        "mode": "land",
+        "via": [
+          [35.545, 32.8],
+          [35.48, 32.72],
+          [35.4, 32.66]
+        ]
       },
       {
         "placeId": "nain",
         "eventId": "widow-of-nain",
-        "note": "과부의 아들을 살리심 (눅 7:11–17)"
+        "note": "과부의 아들을 살리심 (눅 7:11–17)",
+        "mode": "land",
+        "via": [
+          [35.43, 32.7],
+          [35.47, 32.8],
+          [35.5, 32.87],
+          [35.57, 32.9]
+        ]
       },
       {
         "placeId": "bethsaida",
         "eventId": "feeding-five-thousand",
-        "note": "오천 명을 먹이심 (눅 9:10–17)"
+        "note": "오천 명을 먹이심 (눅 9:10–17)",
+        "mode": "land",
+        "via": [
+          [35.56, 32.97],
+          [35.49, 33.03],
+          [35.4, 33.11],
+          [35.28, 33.2],
+          [35.23, 33.26]
+        ]
       },
       {
         "placeId": "tyre",
         "eventId": "syrophoenician-woman",
-        "note": "두로와 시돈 지방 (마 15:21–28)"
+        "note": "두로와 시돈 지방 (마 15:21–28)",
+        "mode": "land",
+        "via": [
+          [35.33, 33.26],
+          [35.48, 33.22],
+          [35.6, 33.24]
+        ]
       },
       {
         "placeId": "caesarea-philippi",
         "eventId": "peters-testimony",
-        "note": "베드로의 증거 (마 16:13–20)"
+        "note": "베드로의 증거 (마 16:13–20)",
+        "mode": "land",
+        "via": [
+          [35.76, 33.3]
+        ]
       },
       {
         "placeId": "mount-of-transfiguration",
@@ -192,6 +299,14 @@
       {
         "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
+      },
+      {
+        "label": "교회 · 성경 지도 1. 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   },
@@ -210,44 +325,79 @@
       {
         "placeId": "jericho",
         "eventId": "zacchaeus",
-        "note": "여리고를 지나심 (눅 19:1–10)"
+        "note": "여리고를 지나심 (눅 19:1–10)",
+        "mode": "land",
+        "via": [
+          [35.39, 31.835],
+          [35.34, 31.805],
+          [35.29, 31.785]
+        ]
       },
       {
         "placeId": "bethany",
         "eventId": "anointing-at-bethany",
-        "note": "유월절 엿새 전 베다니 (요 12:1–8)"
+        "note": "유월절 엿새 전 베다니 (요 12:1–8)",
+        "mode": "land",
+        "via": [
+          [35.25, 31.786],
+          [35.235, 31.783]
+        ]
       },
       {
         "placeId": "jerusalem",
         "eventId": "triumphal-entry",
-        "note": "예루살렘 입성 (마 21:1–13)"
+        "note": "예루살렘 입성 (마 21:1–13)",
+        "mode": "land",
+        "via": [
+          [35.232, 31.776]
+        ]
       },
       {
         "placeId": "mount-of-olives",
         "eventId": "olivet-discourse",
-        "note": "감람 산에서 가르치심 (마 24:1–3)"
+        "note": "감람 산에서 가르치심 (마 24:1–3)",
+        "mode": "land",
+        "via": [
+          [35.236, 31.781]
+        ]
       },
       {
         "placeId": "jerusalem",
         "eventId": "last-supper",
-        "note": "마지막 만찬 (눅 22:7–20)"
+        "note": "마지막 만찬 (눅 22:7–20)",
+        "mode": "land",
+        "via": [
+          [35.232, 31.782]
+        ]
       },
       {
         "placeId": "gethsemane",
         "eventId": "gethsemane-prayer",
         "note": "겟세마네에서 기도하심 (마 26:36–46)",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.232, 31.774]
+        ]
       },
       {
         "placeId": "jerusalem",
         "eventId": "jesus-trial",
-        "note": "대제사장과 빌라도 앞에서 (마 26:57–68; 27:11–26)"
+        "note": "대제사장과 빌라도 앞에서 (마 26:57–68; 27:11–26)",
+        "mode": "land",
+        "via": [
+          [35.222, 31.781]
+        ]
       },
       {
         "placeId": "golgotha",
         "eventId": "crucifixion",
         "note": "십자가에 못 박히심 (마 27:33–50)",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.222, 31.775]
+        ]
       },
       {
         "placeId": "jerusalem",
@@ -311,6 +461,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       }
     ]
   },
@@ -328,22 +482,49 @@
     "stops": [
       {
         "placeId": "jerusalem",
-        "note": "스데반의 일 이후 큰 박해가 일어남 (행 8:1)"
+        "note": "스데반의 일 이후 큰 박해가 일어남 (행 8:1)",
+        "mode": "land",
+        "via": [
+          [35.23, 31.9],
+          [35.26, 32.05],
+          [35.27, 32.19],
+          [35.22, 32.25]
+        ]
       },
       {
         "placeId": "samaria",
         "eventId": "philip-in-samaria",
-        "note": "사마리아 성에서 전도 (행 8:5–13)"
+        "note": "사마리아 성에서 전도 (행 8:5–13)",
+        "mode": "land",
+        "via": [
+          [35.15, 32.1],
+          [35.05, 31.92],
+          [34.98, 31.8],
+          [34.88, 31.62],
+          [34.65, 31.54]
+        ]
       },
       {
         "placeId": "gaza",
         "eventId": "ethiopian-eunuch",
-        "note": "가사로 내려가는 길에서 내시를 만남 (행 8:26–39)"
+        "note": "가사로 내려가는 길에서 내시를 만남 (행 8:26–39)",
+        "mode": "land",
+        "via": [
+          [34.53, 31.6],
+          [34.6, 31.69]
+        ]
       },
       {
         "placeId": "ashdod",
         "eventId": "philip-at-azotus",
-        "note": "아소도에 나타남 (행 8:40)"
+        "note": "아소도에 나타남 (행 8:40)",
+        "mode": "land",
+        "via": [
+          [34.74, 31.86],
+          [34.84, 32.05],
+          [34.88, 32.2],
+          [34.92, 32.38]
+        ]
       },
       {
         "placeId": "caesarea",
@@ -358,6 +539,10 @@
       {
         "label": "교회 · 성경 지도 11. 신약 시대의 성지",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   },
@@ -376,17 +561,28 @@
       {
         "placeId": "lydda",
         "eventId": "peter-heals-aeneas",
-        "note": "중풍병자 애니아를 고침 (행 9:32–35)"
+        "note": "중풍병자 애니아를 고침 (행 9:32–35)",
+        "mode": "land",
+        "via": [
+          [34.83, 32.0]
+        ]
       },
       {
         "placeId": "joppa",
         "eventId": "peter-raises-dorcas",
-        "note": "다비다를 살림 (행 9:36–43)"
+        "note": "다비다를 살림 (행 9:36–43)",
+        "mode": "land"
       },
       {
         "placeId": "joppa",
         "eventId": "peters-vision-joppa",
-        "note": "지붕 위에서 환상을 봄 (행 10:9–23)"
+        "note": "지붕 위에서 환상을 봄 (행 10:9–23)",
+        "mode": "land",
+        "via": [
+          [34.82, 32.15],
+          [34.87, 32.3],
+          [34.905, 32.42]
+        ]
       },
       {
         "placeId": "caesarea",
@@ -406,6 +602,10 @@
       {
         "label": "교회 · 성경 지도 11. 신약 시대의 성지",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   },
@@ -423,22 +623,67 @@
     "stops": [
       {
         "placeId": "jerusalem",
-        "note": "대제사장에게 다메섹 회당에 가져갈 공문을 청함 (행 9:1–2)"
+        "note": "대제사장에게 다메섹 회당에 가져갈 공문을 청함 (행 9:1–2)",
+        "mode": "land",
+        "via": [
+          [35.24, 31.93],
+          [35.28, 32.21],
+          [35.31, 32.46],
+          [35.43, 32.7],
+          [35.47, 32.86],
+          [35.56, 32.96],
+          [35.63, 33.01],
+          [35.8, 33.1],
+          [36.05, 33.3],
+          [36.2, 33.44]
+        ]
       },
       {
         "placeId": "damascus",
         "eventId": "paul-conversion",
-        "note": "길에서 주를 만나고 침례를 받음 (행 9:1–19)"
+        "note": "길에서 주를 만나고 침례를 받음 (행 9:1–19)",
+        "mode": "land",
+        "via": [
+          [36.15, 33.25],
+          [36.05, 32.9],
+          [36.0, 32.65],
+          [35.8, 32.55],
+          [35.6, 32.52],
+          [35.5, 32.3],
+          [35.47, 32.0],
+          [35.33, 31.83]
+        ]
       },
       {
         "placeId": "jerusalem",
         "eventId": "paul-first-visit-jerusalem",
-        "note": "회심 후 첫 방문 (행 9:26–29)"
+        "note": "회심 후 첫 방문 (행 9:26–29)",
+        "mode": "land",
+        "via": [
+          [35.12, 31.88],
+          [35.0, 31.97],
+          [34.93, 32.1],
+          [34.92, 32.3]
+        ]
       },
       {
         "placeId": "caesarea",
         "eventId": "paul-sent-to-tarsus",
-        "note": "가이사랴로 데려감 (행 9:30)"
+        "note": "가이사랴로 데려감 (행 9:30)",
+        "mode": "sea",
+        "via": [
+          [34.8, 32.62],
+          [34.95, 32.95],
+          [35.1, 33.3],
+          [35.3, 33.75],
+          [35.45, 34.1],
+          [35.7, 34.55],
+          [35.75, 35.0],
+          [35.6, 35.5],
+          [35.35, 36.0],
+          [35.0, 36.45],
+          [34.93, 36.74]
+        ]
       },
       {
         "placeId": "tarsus",
@@ -473,6 +718,18 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "기타 · ORBIS: The Stanford Geospatial Network Model of the Roman World (경로 근거, 영문)",
+        "url": "https://orbis.stanford.edu/"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   },
@@ -491,69 +748,161 @@
       {
         "placeId": "antioch-syria",
         "eventId": "paul1-sent-from-antioch",
-        "note": "바나바와 사울이 보내짐 (행 13:1–3)"
+        "note": "바나바와 사울이 보내짐 (행 13:1–3)",
+        "mode": "land",
+        "via": [
+          [36.1, 36.2],
+          [36.0, 36.15]
+        ]
       },
       {
         "placeId": "seleucia",
         "eventId": "paul1-seleucia",
-        "note": "실루기아에서 배를 탐 (행 13:4)"
+        "note": "실루기아에서 배를 탐 (행 13:4)",
+        "mode": "sea",
+        "via": [
+          [35.8, 36.03],
+          [35.5, 35.85],
+          [35.05, 35.55],
+          [34.55, 35.33],
+          [34.18, 35.22],
+          [33.99, 35.19]
+        ]
       },
       {
         "placeId": "salamis",
         "eventId": "paul1-salamis",
-        "note": "살라미의 회당들 (행 13:5)"
+        "note": "살라미의 회당들 (행 13:5)",
+        "mode": "land",
+        "via": [
+          [33.62, 35.08],
+          [33.52, 34.97],
+          [33.3, 34.82],
+          [33.08, 34.75],
+          [32.86, 34.72],
+          [32.62, 34.77]
+        ]
       },
       {
         "placeId": "paphos",
         "eventId": "paul1-paphos",
-        "note": "총독 서기오 바울 (행 13:6–12)"
+        "note": "총독 서기오 바울 (행 13:6–12)",
+        "mode": "sea",
+        "via": [
+          [32.3, 34.8],
+          [32.08, 35.2],
+          [31.6, 35.85],
+          [31.1, 36.45],
+          [30.87, 36.8]
+        ]
       },
       {
         "placeId": "perga",
         "eventId": "paul1-perga",
-        "note": "버가에 이름, 요한이 떠남 (행 13:13)"
+        "note": "버가에 이름, 요한이 떠남 (행 13:13)",
+        "mode": "land",
+        "via": [
+          [30.8, 37.2],
+          [30.97, 37.45],
+          [31.05, 37.7],
+          [31.15, 37.95],
+          [31.2, 38.15]
+        ]
       },
       {
         "placeId": "antioch-pisidia",
         "eventId": "paul1-antioch-pisidia",
-        "note": "비시디아 안디옥의 회당 (행 13:14–52)"
+        "note": "비시디아 안디옥의 회당 (행 13:14–52)",
+        "mode": "land",
+        "via": [
+          [31.5, 38.22],
+          [31.85, 38.05],
+          [32.2, 37.95]
+        ]
       },
       {
         "placeId": "iconium",
         "eventId": "paul1-iconium",
-        "note": "이고니온에서의 전도 (행 13:51–14:6)"
+        "note": "이고니온에서의 전도 (행 13:51–14:6)",
+        "mode": "land",
+        "via": [
+          [32.44, 37.74]
+        ]
       },
       {
         "placeId": "lystra",
         "eventId": "paul1-lystra",
-        "note": "루스드라에서 돌에 맞음 (행 14:6–20)"
+        "note": "루스드라에서 돌에 맞음 (행 14:6–20)",
+        "mode": "land",
+        "via": [
+          [32.7, 37.52],
+          [33.05, 37.4]
+        ]
       },
       {
         "placeId": "derbe",
         "eventId": "paul1-derbe",
-        "note": "더베에서의 전도 (행 14:20–21)"
+        "note": "더베에서의 전도 (행 14:20–21)",
+        "mode": "land",
+        "via": [
+          [33.0, 37.45],
+          [32.65, 37.56]
+        ]
       },
       {
         "placeId": "lystra",
-        "note": "교회를 굳게 하며 돌아감 (행 14:21)"
+        "note": "교회를 굳게 하며 돌아감 (행 14:21)",
+        "mode": "land",
+        "via": [
+          [32.37, 37.76]
+        ]
       },
       {
         "placeId": "iconium",
-        "note": "교회를 굳게 하며 돌아감 (행 14:21)"
+        "note": "교회를 굳게 하며 돌아감 (행 14:21)",
+        "mode": "land",
+        "via": [
+          [32.15, 37.99],
+          [31.75, 38.13],
+          [31.45, 38.25]
+        ]
       },
       {
         "placeId": "antioch-pisidia",
         "eventId": "paul1-return-churches",
-        "note": "장로를 세움 (행 14:21–23)"
+        "note": "장로를 세움 (행 14:21–23)",
+        "mode": "land",
+        "via": [
+          [31.12, 38.02],
+          [31.0, 37.72],
+          [30.97, 37.4],
+          [30.85, 37.15]
+        ]
       },
       {
         "placeId": "perga",
-        "note": "버가에서 말씀을 전함 (행 14:25)"
+        "note": "버가에서 말씀을 전함 (행 14:25)",
+        "mode": "land",
+        "via": [
+          [30.78, 36.93]
+        ]
       },
       {
         "placeId": "attalia",
         "eventId": "paul1-attalia",
-        "note": "앗달리아에서 배를 탐 (행 14:25–26)"
+        "note": "앗달리아에서 배를 탐 (행 14:25–26)",
+        "mode": "sea",
+        "via": [
+          [30.75, 36.7],
+          [31.5, 36.35],
+          [32.5, 35.95],
+          [33.5, 35.92],
+          [34.5, 35.95],
+          [35.3, 36.0],
+          [35.82, 36.07],
+          [36.0, 36.15],
+          [36.1, 36.2]
+        ]
       },
       {
         "placeId": "antioch-syria",
@@ -589,6 +938,14 @@
       {
         "label": "교회 · 성경 사전(영문): Cyprus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cyprus?lang=eng"
+      },
+      {
+        "label": "기타 · ORBIS: The Stanford Geospatial Network Model of the Roman World (경로 근거, 영문)",
+        "url": "https://orbis.stanford.edu/"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   },
@@ -607,66 +964,220 @@
       {
         "placeId": "antioch-syria",
         "eventId": "paul2-departure",
-        "note": "실라를 택하고 떠남 (행 15:36–41)"
+        "note": "실라를 택하고 떠남 (행 15:36–41)",
+        "mode": "land",
+        "via": [
+          [36.3, 36.35],
+          [36.2, 36.5],
+          [36.22, 36.62],
+          [36.24, 36.88],
+          [35.95, 37.05],
+          [35.62, 36.98],
+          [35.32, 37.0],
+          [35.05, 36.95]
+        ]
       },
       {
         "placeId": "tarsus",
         "note": "수리아와 길리기아를 지남 (행 15:41)",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [34.85, 37.1],
+          [34.78, 37.3],
+          [34.55, 37.45],
+          [34.1, 37.45],
+          [33.7, 37.38]
+        ]
       },
       {
         "placeId": "derbe",
-        "note": "더베에 이름 (행 16:1)"
+        "note": "더베에 이름 (행 16:1)",
+        "mode": "land",
+        "via": [
+          [32.85, 37.47]
+        ]
       },
       {
         "placeId": "lystra",
         "eventId": "paul2-derbe-lystra",
-        "note": "디모데를 만남 (행 16:1–5)"
+        "note": "디모데를 만남 (행 16:1–5)",
+        "mode": "land",
+        "via": [
+          [32.45, 37.8],
+          [31.6, 38.2],
+          [30.6, 38.7],
+          [30.0, 39.25],
+          [29.2, 39.65],
+          [28.2, 39.8],
+          [27.2, 39.75],
+          [26.6, 39.72]
+        ]
       },
       {
         "placeId": "troas",
         "eventId": "paul2-troas-vision",
-        "note": "마게도냐 환상 (행 16:8–10)"
+        "note": "마게도냐 환상 (행 16:8–10)",
+        "mode": "sea",
+        "via": [
+          [26.05, 39.74],
+          [25.8, 39.92],
+          [25.55, 40.05],
+          [25.42, 40.3],
+          [25.2, 40.4],
+          [25.0, 40.72],
+          [24.72, 40.83],
+          [24.45, 40.92],
+          [24.36, 40.98]
+        ]
       },
       {
         "placeId": "philippi",
         "eventId": "paul2-philippi",
-        "note": "루디아와 감옥 (행 16:11–40)"
+        "note": "루디아와 감옥 (행 16:11–40)",
+        "mode": "land",
+        "via": [
+          [24.0, 40.92],
+          [23.84, 40.82],
+          [23.68, 40.75],
+          [23.62, 40.68],
+          [23.55, 40.59],
+          [23.3, 40.6],
+          [23.18, 40.63]
+        ]
       },
       {
         "placeId": "thessalonica",
         "eventId": "paul2-thessalonica",
-        "note": "회당에서 강론 (행 17:1–9)"
+        "note": "회당에서 강론 (행 17:1–9)",
+        "mode": "land",
+        "via": [
+          [22.85, 40.68],
+          [22.55, 40.62],
+          [22.35, 40.56]
+        ]
       },
       {
         "placeId": "berea",
         "eventId": "paul2-berea",
-        "note": "날마다 성경을 상고함 (행 17:10–14)"
+        "note": "날마다 성경을 상고함 (행 17:10–14)",
+        "mode": "sea",
+        "via": [
+          [22.45, 40.45],
+          [22.7, 40.3],
+          [23.1, 39.95],
+          [23.6, 39.6],
+          [24.2, 39.45],
+          [24.4, 39.1],
+          [24.3, 38.8],
+          [24.75, 38.4],
+          [24.66, 38.12],
+          [24.62, 38.02],
+          [24.55, 37.85],
+          [24.1, 37.62],
+          [23.9, 37.6],
+          [23.6, 37.8],
+          [23.62, 37.92]
+        ]
       },
       {
         "placeId": "athens",
         "eventId": "paul2-athens",
-        "note": "아레오바고 연설 (행 17:15–34)"
+        "note": "아레오바고 연설 (행 17:15–34)",
+        "mode": "land",
+        "via": [
+          [23.64, 38.02],
+          [23.54, 38.065],
+          [23.35, 38.0],
+          [23.15, 37.98],
+          [22.99, 37.93]
+        ]
       },
       {
         "placeId": "corinth",
         "eventId": "paul2-corinth",
-        "note": "1년 6개월 머묾 (행 18:1–18)"
+        "note": "1년 6개월 머묾 (행 18:1–18)",
+        "mode": "sea",
+        "via": [
+          [22.99, 37.88],
+          [23.1, 37.86],
+          [23.25, 37.85],
+          [23.4, 37.81],
+          [23.55, 37.8],
+          [23.75, 37.72],
+          [23.95, 37.6],
+          [24.15, 37.55],
+          [24.35, 37.505],
+          [24.65, 37.48],
+          [25.0, 37.3],
+          [25.55, 37.38],
+          [25.75, 37.55],
+          [26.1, 37.75],
+          [26.6, 37.85],
+          [27.0, 37.88],
+          [27.22, 37.94]
+        ]
       },
       {
         "placeId": "ephesus",
         "eventId": "paul2-ephesus",
-        "note": "에베소 회당에서 강론 (행 18:19–21)"
+        "note": "에베소 회당에서 강론 (행 18:19–21)",
+        "mode": "sea",
+        "via": [
+          [27.12, 37.8],
+          [27.1, 37.72],
+          [27.07, 37.697],
+          [27.03, 37.695],
+          [27.0, 37.66],
+          [27.03, 37.6],
+          [27.13, 37.45],
+          [27.12, 37.15],
+          [27.18, 36.97],
+          [27.4, 36.93],
+          [27.45, 36.8],
+          [27.3, 36.63],
+          [27.7, 36.47],
+          [28.25, 36.52],
+          [28.45, 36.42],
+          [29.3, 36.1],
+          [30.5, 35.9],
+          [32.4, 34.45],
+          [33.8, 33.5],
+          [34.7, 32.7]
+        ]
       },
       {
         "placeId": "caesarea",
         "eventId": "paul2-caesarea",
-        "note": "가이사랴에 상륙 (행 18:22)"
+        "note": "가이사랴에 상륙 (행 18:22)",
+        "mode": "land",
+        "via": [
+          [34.93, 32.3],
+          [34.93, 32.1],
+          [35.05, 31.95],
+          [35.15, 31.86]
+        ]
       },
       {
         "placeId": "jerusalem",
         "note": "올라가 교회의 안부를 물음 (행 18:22)",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.25, 32.05],
+          [35.3, 32.45],
+          [35.45, 32.85],
+          [35.58, 33.25],
+          [35.7, 33.55],
+          [35.95, 33.85],
+          [36.2, 34.0],
+          [36.45, 34.45],
+          [36.48, 34.75],
+          [36.62, 35.05],
+          [36.45, 35.4],
+          [36.32, 35.8],
+          [36.25, 36.05]
+        ]
       },
       {
         "placeId": "antioch-syria",
@@ -713,6 +1224,14 @@
       {
         "label": "교회 · 성경 사전(영문): Achaia",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/achaia?lang=eng"
+      },
+      {
+        "label": "기타 · ORBIS: The Stanford Geospatial Network Model of the Roman World (경로 근거, 영문)",
+        "url": "https://orbis.stanford.edu/"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   },
@@ -731,43 +1250,190 @@
       {
         "placeId": "antioch-syria",
         "eventId": "paul3-departure",
-        "note": "얼마 지낸 뒤 떠남 (행 18:23)"
+        "note": "얼마 지낸 뒤 떠남 (행 18:23)",
+        "mode": "land",
+        "via": [
+          [36.3, 36.35],
+          [36.2, 36.5],
+          [36.22, 36.62],
+          [36.24, 36.88],
+          [35.95, 37.05],
+          [35.32, 37.0],
+          [34.92, 37.02],
+          [34.8, 37.15],
+          [34.78, 37.32],
+          [34.4, 37.45],
+          [33.5, 37.4],
+          [32.8, 37.55],
+          [32.5, 37.82],
+          [31.9, 38.05],
+          [31.3, 38.24],
+          [31.05, 38.32],
+          [30.85, 38.33],
+          [30.6, 38.2],
+          [30.4, 38.1],
+          [29.6, 37.92],
+          [29.1, 37.82],
+          [28.5, 37.9],
+          [27.85, 37.86],
+          [27.55, 37.9]
+        ]
       },
       {
         "placeId": "ephesus",
         "eventId": "paul3-ephesus",
-        "note": "두 해 동안 강론 (행 19:1–41)"
+        "note": "두 해 동안 강론 (행 19:1–41)",
+        "mode": "sea",
+        "via": [
+          [27.22, 37.94],
+          [27.0, 37.9],
+          [26.6, 37.87],
+          [26.1, 37.78],
+          [25.75, 37.58],
+          [25.55, 37.35],
+          [25.0, 37.27],
+          [24.65, 37.48],
+          [24.35, 37.505],
+          [24.15, 37.55],
+          [23.95, 37.6],
+          [23.75, 37.72],
+          [23.55, 37.8],
+          [23.4, 37.81],
+          [23.25, 37.85],
+          [23.1, 37.86],
+          [22.99, 37.88]
+        ]
       },
       {
         "placeId": "corinth",
         "eventId": "paul3-greece",
         "note": "헬라에서 석 달 (행 20:2–3)",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [23.15, 37.99],
+          [23.35, 38.02],
+          [23.38, 38.18],
+          [23.32, 38.32],
+          [22.85, 38.49],
+          [22.6, 38.7],
+          [22.53, 38.8],
+          [22.43, 38.92],
+          [22.38, 39.3],
+          [22.42, 39.64],
+          [22.58, 39.88],
+          [22.5, 40.17],
+          [22.45, 40.48],
+          [22.6, 40.62],
+          [22.8, 40.68],
+          [22.95, 40.66],
+          [23.18, 40.63],
+          [23.3, 40.6],
+          [23.55, 40.59],
+          [23.62, 40.68],
+          [23.68, 40.75],
+          [23.84, 40.82],
+          [24.05, 40.93]
+        ]
       },
       {
         "placeId": "philippi",
         "eventId": "paul3-philippi",
-        "note": "빌립보에서 배를 탐 (행 20:6)"
+        "note": "빌립보에서 배를 탐 (행 20:6)",
+        "mode": "sea",
+        "via": [
+          [24.38, 40.96],
+          [24.5, 40.9],
+          [24.74, 40.81],
+          [25.05, 40.75],
+          [25.2, 40.4],
+          [25.42, 40.3],
+          [25.55, 40.05],
+          [25.8, 39.95],
+          [26.05, 39.88],
+          [26.12, 39.8]
+        ]
       },
       {
         "placeId": "troas",
         "eventId": "paul3-troas",
-        "note": "유두고를 일으킴 (행 20:6–12)"
+        "note": "유두고를 일으킴 (행 20:6–12)",
+        "mode": "sea",
+        "via": [
+          [26.08, 39.7],
+          [26.0, 39.5],
+          [26.25, 39.43],
+          [26.5, 39.33],
+          [26.63, 39.15],
+          [26.68, 39.02],
+          [26.55, 38.85],
+          [26.3, 38.68],
+          [26.29, 38.55],
+          [26.28, 38.52],
+          [26.25, 38.45],
+          [26.22, 38.35],
+          [26.2, 38.3],
+          [26.22, 38.2],
+          [26.3, 38.08],
+          [26.6, 37.9],
+          [26.95, 37.86],
+          [27.12, 37.8],
+          [27.1, 37.72],
+          [27.07, 37.697],
+          [27.03, 37.695],
+          [27.0, 37.66],
+          [27.03, 37.6],
+          [27.13, 37.55]
+        ]
       },
       {
         "placeId": "miletus",
         "eventId": "paul3-miletus",
-        "note": "에베소 장로들에게 작별 설교 (행 20:15–38)"
+        "note": "에베소 장로들에게 작별 설교 (행 20:15–38)",
+        "mode": "sea",
+        "via": [
+          [27.15, 37.45],
+          [27.12, 37.15],
+          [27.18, 36.97],
+          [27.4, 36.93],
+          [27.45, 36.8],
+          [27.3, 36.63],
+          [27.7, 36.47],
+          [28.25, 36.52],
+          [28.45, 36.42],
+          [28.8, 36.45],
+          [29.25, 36.2],
+          [29.6, 36.0],
+          [31.0, 35.3],
+          [32.5, 34.3],
+          [33.8, 33.7],
+          [34.9, 33.35]
+        ]
       },
       {
         "placeId": "tyre",
         "eventId": "paul3-tyre",
-        "note": "이레를 머묾 (행 21:3–6)"
+        "note": "이레를 머묾 (행 21:3–6)",
+        "mode": "sea",
+        "via": [
+          [35.12, 33.22],
+          [35.0, 33.0],
+          [34.93, 32.86],
+          [34.85, 32.66]
+        ]
       },
       {
         "placeId": "caesarea",
         "eventId": "paul3-caesarea",
-        "note": "빌립의 집에 머묾 (행 21:8–14)"
+        "note": "빌립의 집에 머묾 (행 21:8–14)",
+        "mode": "land",
+        "via": [
+          [34.95, 32.35],
+          [34.95, 32.08],
+          [34.98, 31.93],
+          [35.1, 31.86],
+          [35.17, 31.82]
+        ]
       },
       {
         "placeId": "jerusalem",
@@ -807,6 +1473,14 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "기타 · ORBIS: The Stanford Geospatial Network Model of the Roman World (경로 근거, 영문)",
+        "url": "https://orbis.stanford.edu/"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   },
@@ -825,37 +1499,125 @@
       {
         "placeId": "jerusalem",
         "eventId": "paul-arrest-jerusalem",
-        "note": "성전에서 체포됨 (행 21:27–36)"
+        "note": "성전에서 체포됨 (행 21:27–36)",
+        "mode": "land",
+        "via": [
+          [35.15, 31.87],
+          [35.05, 31.97],
+          [34.93, 32.1],
+          [34.93, 32.3]
+        ]
       },
       {
         "placeId": "caesarea",
         "eventId": "paul-prisoner-caesarea",
-        "note": "총독들 앞에서 변론 (행 23:23–26:32)"
+        "note": "총독들 앞에서 변론 (행 23:23–26:32)",
+        "mode": "sea",
+        "via": [
+          [34.84, 32.65],
+          [34.93, 32.85],
+          [35.02, 33.05],
+          [35.13, 33.3],
+          [35.25, 33.5]
+        ]
       },
       {
         "placeId": "sidon",
         "eventId": "paul-voyage-sidon",
-        "note": "시돈에 닿음 (행 27:3)"
+        "note": "시돈에 닿음 (행 27:3)",
+        "mode": "sea",
+        "via": [
+          [35.25, 33.9],
+          [35.2, 34.6],
+          [34.95, 35.5],
+          [34.6, 35.85],
+          [33.8, 35.95],
+          [32.5, 35.95],
+          [31.5, 36.3],
+          [30.6, 36.1],
+          [30.0, 36.15],
+          [29.5, 36.05],
+          [29.0, 36.3],
+          [28.3, 36.5],
+          [27.95, 36.5],
+          [27.7, 36.6],
+          [27.45, 36.64],
+          [27.2, 36.4],
+          [26.8, 35.9],
+          [26.5, 35.45],
+          [26.38, 35.2],
+          [26.1, 34.92],
+          [25.5, 34.9],
+          [25.05, 34.86]
+        ]
       },
       {
         "placeId": "fair-havens",
         "eventId": "paul-voyage-fair-havens",
-        "note": "미항에 이름 (행 27:8)"
+        "note": "미항에 이름 (행 27:8)",
+        "mode": "sea",
+        "via": [
+          [24.6, 34.88],
+          [24.1, 34.75],
+          [22.0, 35.0],
+          [19.0, 35.4],
+          [16.5, 35.7],
+          [14.75, 35.95],
+          [14.48, 35.97]
+        ]
       },
       {
         "placeId": "malta",
         "eventId": "paul-shipwreck-malta",
-        "note": "파선하여 멜리데에 오름 (행 27:39–28:10)"
+        "note": "파선하여 멜리데에 오름 (행 27:39–28:10)",
+        "mode": "sea",
+        "via": [
+          [14.6, 36.1],
+          [15.05, 36.58],
+          [15.25, 36.65],
+          [15.38, 36.88],
+          [15.36, 37.0],
+          [15.33, 37.05]
+        ]
       },
       {
         "placeId": "syracuse",
         "eventId": "paul-voyage-syracuse",
-        "note": "수라구사에서 사흘 (행 28:12)"
+        "note": "수라구사에서 사흘 (행 28:12)",
+        "mode": "sea",
+        "via": [
+          [15.4, 37.2],
+          [15.35, 37.6],
+          [15.45, 37.95],
+          [15.61, 38.18],
+          [15.625, 38.23],
+          [15.64, 38.265],
+          [15.55, 38.55],
+          [15.5, 39.0],
+          [15.0, 39.9],
+          [14.45, 40.45],
+          [14.15, 40.48],
+          [14.1, 40.65],
+          [14.13, 40.79]
+        ]
       },
       {
         "placeId": "puteoli",
         "eventId": "paul-voyage-puteoli",
-        "note": "보디올에서 이레 (행 28:13–14)"
+        "note": "보디올에서 이레 (행 28:13–14)",
+        "mode": "land",
+        "via": [
+          [14.15, 40.95],
+          [13.95, 41.1],
+          [13.86, 41.18],
+          [13.62, 41.29],
+          [13.42, 41.37],
+          [13.25, 41.31],
+          [13.05, 41.47],
+          [12.85, 41.62],
+          [12.65, 41.73],
+          [12.55, 41.83]
+        ]
       },
       {
         "placeId": "rome",
@@ -911,6 +1673,14 @@
       {
         "label": "교회 · 성경 사전(영문): Crete",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/crete?lang=eng"
+      },
+      {
+        "label": "기타 · ORBIS: The Stanford Geospatial Network Model of the Roman World (경로 근거, 영문)",
+        "url": "https://orbis.stanford.edu/"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
       }
     ]
   }
