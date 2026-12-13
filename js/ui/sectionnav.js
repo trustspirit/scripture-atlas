@@ -10,7 +10,7 @@ const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matc
 
 /**
  * Builds the nav and cue for `scroller`; the caller inserts `nav` (just below the title) and `cue`
- * (last child of the scroller). Returns { nav, cue } or null when there are fewer than two sections.
+ * (last child of the scroller). Returns { nav, cue, update, destroy } or null when there are fewer than two sections.
  */
 export function sectionNav(scroller, sections, { label = '이 카드의 구역' } = {}) {
   if (sections.length < 2) return null;
@@ -76,8 +76,15 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
   let raf = 0;
   const schedule = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; update(); }); };
   scroller.addEventListener('scroll', schedule, { passive: true });
-  const ro = new ResizeObserver(() => { if (!scroller.isConnected) ro.disconnect(); else schedule(); });
+  const ro = new ResizeObserver(schedule);
   ro.observe(scroller);
   requestAnimationFrame(update);
-  return { nav, cue, update };
+  // The scroller outlives the nav (journey detail re-renders into the same element): release its hooks.
+  const destroy = () => {
+    scroller.removeEventListener('scroll', schedule);
+    ro.disconnect();
+    if (raf) cancelAnimationFrame(raf);
+    raf = 0;
+  };
+  return { nav, cue, update, destroy };
 }

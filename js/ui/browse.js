@@ -207,9 +207,10 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
   }
 
   let jdFor = null;
+  let jdNav = null; // section nav of the open journey; re-created (and the old one released) on every render
   function renderJourneyDetail(state) {
     const j = index.journeyById.get(state.selectedJourneyId);
-    if (!j) { jd.replaceChildren(); jdFor = null; return; }
+    if (!j) { if (jdNav) { jdNav.destroy(); jdNav = null; } jd.replaceChildren(); jdFor = null; return; }
     const col = colById.get(j.collection);
     const color = col ? col.color : '#111';
     const keepScroll = jdFor === j.id ? jd.scrollTop : 0;
@@ -257,7 +258,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       ]),
       play,
     ]);
-    const nav = sectionNav(jd, [intro, ...body], { label: '여정 구역' });
+    if (jdNav) jdNav.destroy();
+    const nav = jdNav = sectionNav(jd, [intro, ...body], { label: '여정 구역' });
     jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), intro, ...body, ...(nav ? [nav.cue] : []));
     jd.scrollTop = keepScroll;
     jdFor = j.id;
@@ -280,6 +282,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     if (state.selectedJourneyId) {
       renderJourneyDetail(state);
     } else {
+      if (jdNav) { jdNav.destroy(); jdNav = null; }
       jd.replaceChildren(); jdFor = null;
       if (listChanged) {
         const top = list.scrollTop;
