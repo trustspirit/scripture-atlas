@@ -53,5 +53,29 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
       }
     ]
+  },
+  {
+    "id": "nazareth",
+    "nameKo": "나사렛",
+    "nameEn": "Nazareth",
+    "coord": [
+      35.29769,
+      32.70214
+    ],
+    "certainty": "known",
+    "summary": "갈릴리에 있는 성읍. 요셉과 마리아가 살았고 예수 그리스도께서 자라신 곳.",
+    "background": "신약 시대 갈릴리 지방의 작은 마을이었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 도서관: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      }
+    ]
   }
 ]

@@ -1,1 +1,46 @@
-[]
+[
+  {
+    "id": "jesus-childhood",
+    "collection": "nt",
+    "title": "예수님의 탄생과 애굽 피신",
+    "year": [
+      -5,
+      -4
+    ],
+    "circa": true,
+    "summary": "나사렛에서 베들레헴으로 가 예수 그리스도께서 태어나신 뒤, 애굽으로 피신했다가 나사렛으로 돌아온 여정.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "nazareth",
+        "note": "요셉과 마리아가 베들레헴으로 떠남 (눅 2:4)"
+      },
+      {
+        "placeId": "bethlehem",
+        "eventId": "jesus-birth",
+        "note": "예수 그리스도의 탄생 (눅 2:4–7)"
+      },
+      {
+        "placeId": "egypt",
+        "eventId": "flight-to-egypt",
+        "note": "헤롯을 피해 애굽으로 (마 2:13–15)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "nazareth",
+        "eventId": "return-to-nazareth",
+        "note": "나사렛으로 돌아와 삶 (마 2:19–23)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 도서관: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "복음 도서관: 마태복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      }
+    ]
+  }
+]

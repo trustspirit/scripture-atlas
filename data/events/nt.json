@@ -3,13 +3,63 @@
     "id": "jesus-birth",
     "placeId": "bethlehem",
     "collection": "nt",
-    "year": [-5, -5],
+    "year": [
+      -5,
+      -5
+    ],
     "circa": true,
     "title": "예수 그리스도의 탄생",
     "text": "예수 그리스도께서 베들레헴에서 태어나신 사건.",
-    "refs": ["눅 2:1–7"],
+    "refs": [
+      "눅 2:1–7"
+    ],
     "sources": [
-      { "label": "복음 도서관: 누가복음 2장", "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor" }
+      {
+        "label": "복음 도서관: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "flight-to-egypt",
+    "placeId": "egypt",
+    "collection": "nt",
+    "year": [
+      -5,
+      -4
+    ],
+    "circa": true,
+    "title": "애굽으로 피신하심",
+    "text": "천사의 지시를 받은 요셉이 마리아와 아기 예수를 데리고 헤롯을 피해 애굽으로 갔다.",
+    "refs": [
+      "마 2:13–15"
+    ],
+    "sources": [
+      {
+        "label": "복음 도서관: 마태복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "return-to-nazareth",
+    "placeId": "nazareth",
+    "collection": "nt",
+    "year": [
+      -4,
+      -4
+    ],
+    "circa": true,
+    "title": "나사렛으로 돌아오심",
+    "text": "헤롯이 죽은 뒤 요셉의 가족이 애굽에서 돌아와 갈릴리의 나사렛에 살았다.",
+    "refs": [
+      "마 2:19–23"
+    ],
+    "sources": [
+      {
+        "label": "복음 도서관: 마태복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      }
     ]
   }
 ]

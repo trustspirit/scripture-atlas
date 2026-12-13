@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "egypt",
+    "nameKo": "애굽",
+    "nameEn": "Egypt",
+    "coord": [
+      31.3075,
+      30.129444
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경에는 애굽의 어느 곳에 머물렀는지 기록되어 있지 않습니다. 지도의 점은 OpenBible.info가 애굽 지역을 대표하도록 둔 위치(헬리오폴리스 부근)이며 정확한 장소가 아닙니다.",
+    "summary": "나일 강 유역의 나라. 요셉의 가족이 헤롯을 피해 머문 곳.",
+    "background": "구약과 신약 시대 모두 이스라엘 주변의 큰 나라였다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 도서관: 마태복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      }
+    ]
+  }
+]
