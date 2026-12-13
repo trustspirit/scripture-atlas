@@ -1,9 +1,9 @@
 [
-  { "id": "ot", "nameKo": "구약전서", "color": "#C0392B" },
-  { "id": "nt", "nameKo": "신약전서", "color": "#1F5FBF" },
-  { "id": "bom", "nameKo": "몰몬경", "color": "#1E8C4E" },
-  { "id": "dc", "nameKo": "교리와 성약", "color": "#7A3FB0" },
-  { "id": "pgp", "nameKo": "값진 진주", "color": "#D9822B" },
+  { "id": "ot", "nameKo": "구약전서", "color": "#C62F2F" },
+  { "id": "nt", "nameKo": "신약전서", "color": "#1F66D1" },
+  { "id": "bom", "nameKo": "몰몬경", "color": "#23803A" },
+  { "id": "dc", "nameKo": "교리와 성약", "color": "#7F2A9E" },
+  { "id": "pgp", "nameKo": "값진 진주", "color": "#B5590B" },
   { "id": "saints", "nameKo": "성도들", "color": "#111111" },
-  { "id": "hymns", "nameKo": "찬송가", "color": "#0E8C8C" }
+  { "id": "hymns", "nameKo": "찬송가", "color": "#00808F" }
 ]
