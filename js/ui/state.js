@@ -23,6 +23,8 @@ export function initialState(ds) {
     selectedPlaceId: null,
     selectedJourneyId: null,
     step: 0,
+    view: 'journeys', // index panel tab: 'journeys' | 'places'
+    player: false, // journey player open (index collapses to a rail, ruler becomes the player)
     satellite: false,
   };
 }

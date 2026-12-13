@@ -1,16 +1,18 @@
-// Mobile bottom-sheet height. The level is mirrored on <html> so CSS can position the
-// journey player directly above the sheet (--sheet-h).
+// Mobile bottom-sheet height. The level is mirrored on <html> so CSS can size the sheet.
 export const SHEET_LEVELS = ['peek', 'half', 'full'];
+const MOBILE_MQ = '(max-width: 899px)';
 
 export function getSheet() {
-  return document.documentElement.dataset.sheet || 'peek';
+  return document.documentElement.dataset.sheet || 'half';
 }
 
 export function setSheet(level) {
   if (!SHEET_LEVELS.includes(level)) return;
   document.documentElement.dataset.sheet = level;
-  const sidebar = document.getElementById('sidebar');
-  if (sidebar) sidebar.dataset.sheet = level;
 }
 
-export const isMobile = () => window.matchMedia('(max-width: 899px)').matches;
+export const isMobile = () => window.matchMedia(MOBILE_MQ).matches;
+
+export function onMobileChange(fn) {
+  window.matchMedia(MOBILE_MQ).addEventListener('change', fn);
+}

@@ -1,11 +1,15 @@
 import { loadAll } from './core/load.js';
 import { buildIndex, placeCollection, visiblePlaces } from './core/query.js';
-import { createMap, setPlaces, setSelectedPlace } from './map/map.js';
+import { createMap, setPlaces, setSelectedPlace, setSatellite } from './map/map.js';
 import { createStore, initialState } from './ui/state.js';
-import { renderSidebar } from './ui/sidebar.js';
-import { renderDetail, renderDetailEmpty } from './ui/detail.js';
+import { renderTopbar, modesEl } from './ui/topbar.js';
+import { renderBrowse } from './ui/browse.js';
+import { renderRuler } from './ui/ruler.js';
+import { renderDetail } from './ui/detail.js';
 import { renderPlayer } from './ui/player.js';
-import { setSheet, isMobile } from './ui/sheet.js';
+import { applyLayout, mountResponsive, mapPadding } from './ui/layout.js';
+import { SHEET_LEVELS, getSheet, setSheet, isMobile } from './ui/sheet.js';
+import { el } from './ui/dom.js';
 
 const ds = await loadAll(async p => {
   const r = await fetch(p);
@@ -22,60 +26,98 @@ const store = createStore(initialState(ds));
 const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
 const colorFor = (placeId, state) =>
   colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
+const $ = (id) => document.getElementById(id);
+
+// Layout attributes first, so every later subscriber sees the panels already in place.
+store.subscribe(applyLayout);
+applyLayout(store.get());
 
 const map = createMap('map');
-const { mapToggle } = renderSidebar(document.getElementById('sidebar'), ds, index, store, { map, colorFor });
-document.getElementById('map-overlay').append(mapToggle);
 
-// Redraw the map only when filter state changes (not on selection/step changes).
+const { basemap } = renderTopbar($('topbar'), ds, index, store, map);
+renderBrowse($('index'), ds, index, store, { map });
+renderRuler($('ruler'), ds, index, store);
+
+// ---------- mobile sheet: grab handle + view switch, then the same panels as desktop ----------
+const sheet = $('sheet');
+const grab = el('button', { class: 'sheet__grab', type: 'button', 'aria-label': '패널 높이 바꾸기' });
+grab.addEventListener('click', () => {
+  setSheet(SHEET_LEVELS[(SHEET_LEVELS.indexOf(getSheet()) + 1) % SHEET_LEVELS.length]);
+});
+const sheetBody = el('div', { class: 'sheet__body' });
+sheet.append(grab, modesEl(ds, index, store, 'modes--sheet'), sheetBody);
+setSheet('half');
+mountResponsive($('stage'), [
+  [$('ruler'), sheetBody], [$('index'), sheetBody], [$('drawer'), sheetBody], [$('player'), sheetBody],
+]);
+// On phones the terrain/satellite switch floats over the map under the search bar.
+const toolsHome = $('topbar');
+mountResponsive(toolsHome, [[basemap, $('map-tools')]]);
+
+// ---------- map ----------
 const FILTER_KEYS = ['collections', 'yearRange', 'query'];
 let lastFilters = null;
+function onPlaceClick(id) {
+  const s = store.get();
+  store.set({ selectedPlaceId: id, player: false, ...(s.selectedJourneyId ? {} : { view: 'places' }) });
+}
 function renderMap(state) {
   const filters = FILTER_KEYS.map(k => state[k]);
   if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
   lastFilters = filters;
-  setPlaces(map, visiblePlaces(index, ds, state).mapped, (id) => colorFor(id, state),
-    (id) => store.set({ selectedPlaceId: id }));
+  setPlaces(map, visiblePlaces(index, ds, state).mapped, (id) => colorFor(id, state), onPlaceClick);
 }
 store.subscribe(renderMap);
+renderMap(store.get());
 let lastSelected;
+let lastSat = false;
 store.subscribe((state) => {
-  if (state.selectedPlaceId === lastSelected) return;
-  lastSelected = state.selectedPlaceId;
-  setSelectedPlace(map, lastSelected);
+  if (state.selectedPlaceId !== lastSelected) {
+    lastSelected = state.selectedPlaceId;
+    setSelectedPlace(map, lastSelected);
+  }
+  if (state.satellite !== lastSat) { lastSat = state.satellite; setSatellite(map, state.satellite); }
 });
 setSelectedPlace(map, store.get().selectedPlaceId);
-renderMap(store.get());
 
-// Detail panel: re-render when the selection or any filter that affects its lists changes.
-const detailRoot = document.getElementById('detail');
-const sidebarRoot = document.getElementById('sidebar');
-
-// On mobile the detail lives inside the bottom sheet (replacing the list); on desktop it is its own column.
-const mobileMq = window.matchMedia('(max-width: 899px)');
-function placeDetail() {
-  if (mobileMq.matches) sidebarRoot.append(detailRoot);
-  else document.getElementById('app').append(detailRoot);
-}
-mobileMq.addEventListener('change', placeDetail);
-placeDetail();
-const DETAIL_KEYS = ['selectedPlaceId', ...FILTER_KEYS];
+// ---------- place drawer ----------
+const drawer = $('drawer');
+const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS];
 let lastDetail = null;
-let prevHadPlace = false;
-function renderDetailPanel(state) {
+function renderDrawer(state) {
   const keys = DETAIL_KEYS.map(k => state[k]);
   if (lastDetail && keys.every((v, i) => v === lastDetail[i])) return;
   const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
   lastDetail = keys;
-  detailRoot.dataset.open = String(!!state.selectedPlaceId);
-  sidebarRoot.dataset.detail = String(!!state.selectedPlaceId);
-  if (placeChanged && state.selectedPlaceId && !prevHadPlace && isMobile()) setSheet('half');
-  prevHadPlace = !!state.selectedPlaceId;
-  if (state.selectedPlaceId) renderDetail(detailRoot, state.selectedPlaceId, ds, index, store);
-  else renderDetailEmpty(detailRoot);
-  if (placeChanged) detailRoot.scrollTop = 0;
+  if (state.selectedPlaceId) {
+    renderDetail(drawer, state.selectedPlaceId, ds, index, store);
+    if (placeChanged) {
+      const card = drawer.querySelector('.drawer__card');
+      if (card) card.scrollTop = 0;
+      if (isMobile() && getSheet() === 'peek') setSheet('half');
+    }
+  } else drawer.replaceChildren();
 }
-store.subscribe(renderDetailPanel);
-renderDetailPanel(store.get());
+store.subscribe(renderDrawer);
+renderDrawer(store.get());
 
-renderPlayer(document.getElementById('player'), ds, index, store, map);
+renderPlayer($('player'), ds, index, store, map);
+
+// Esc closes the innermost layer: place card, then player, then journey.
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || e.defaultPrevented) return;
+  const t = e.target;
+  if (t && ['INPUT', 'TEXTAREA'].includes(t.tagName) && t.value) return;
+  const s = store.get();
+  if (s.selectedPlaceId && !(s.selectedJourneyId && s.player)) store.set({ selectedPlaceId: null });
+  else if (s.player) store.set({ player: false });
+  else if (s.selectedJourneyId) store.set({ selectedJourneyId: null, step: 0 });
+});
+
+// First view: the Bible lands, framed inside the area the panels leave free.
+map.once('load', () => {
+  map.fitBounds([[20, 27.5], [48.5, 41.5]], { padding: mapPadding(16), duration: 0 });
+});
+
+// Map container size changes with the layout only through CSS on the overlays; keep the canvas in sync.
+new ResizeObserver(() => map.resize()).observe($('map'));
