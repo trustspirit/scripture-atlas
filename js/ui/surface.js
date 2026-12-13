@@ -1,13 +1,14 @@
 // Switching between the world map and the Book of Mormon schematic: cross-fade, focus and
 // announcement, URL hash + browser history, the one-time explainer and the Lehi bridge panel.
 import { parseHash, hashFor } from '../core/hash.js';
+import { settleInitial } from '../core/surface.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
 
 const INTRO_KEY = 'scripture-atlas.schematic-intro.v1';
 // Owner correction (2026-12-14): the places are not "unset by the Church" — their real locations are
 // not known, and the Church takes no position on specific geography (주제 및 질문 「몰몬경의 지리」).
-const INTRO_TEXT = '몰몬경 신대륙 장소는 실제 위치가 알려져 있지 않아, 본문의 묘사로 그린 개략도에서 보여 드립니다. 교회는 구체적인 지리적 위치에 대해 어떤 입장도 취하지 않습니다.';
+const INTRO_TEXT = '몰몬경 미 대륙 장소는 실제 위치가 알려져 있지 않아, 본문의 묘사로 그린 개략도에서 보여 드립니다. 교회는 구체적인 지리적 위치에 대해 어떤 입장도 취하지 않습니다.';
 const ANNOUNCE = { schematic: '몰몬경 개략도로 전환됨', map: '세계 지도로 전환됨' };
 
 const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -24,7 +25,7 @@ export function stateFromHash(hash, index) {
   };
 }
 
-export function mountSurface({ store, index, sch, map, view, stage }) {
+export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   const html = document.documentElement;
   const mapHeading = el('h2', { class: 'sr-only map-title', tabindex: '-1', text: '세계 지도' });
   const live = el('div', { class: 'sr-only', 'aria-live': 'polite', role: 'status' });
@@ -94,12 +95,16 @@ export function mountSurface({ store, index, sch, map, view, stage }) {
       selectedJourneyId: h.journeyId && index.journeyById.has(h.journeyId) ? h.journeyId : null,
       player: false, step: 0, bridge: null,
     });
+    const fix = settleInitial(store.get(), ctx);
+    if (fix) store.set(fix);
     fromHistory = false;
   });
 
   let lastKeys = null;
   store.subscribe((s) => {
     const changed = s.surface !== applied;
+    // The Lehi landfall (ship + banner) lasts only while the bridge state is on the schematic.
+    if (view.hasArrival() && (s.surface !== 'schematic' || !s.bridge)) view.endArrival();
     if (changed) applySurface(s);
     renderBanners(s);
     const keys = [s.surface, s.selectedPlaceId, s.selectedJourneyId].join('|');

@@ -33,3 +33,14 @@ export function surfacePatch(next, patch, prev, ctx) {
   if (bridge && (surface === 'map' || ('selectedJourneyId' in patch && next.selectedJourneyId))) out.bridge = null;
   return Object.keys(out).length ? out : null;
 }
+
+/**
+ * Extra patch for a state read from a deep link: the view follows the linked journey or place, so
+ * `#journey=<schematic journey>` opens the schematic and `#view=schematic&place=<mapped place>` the map.
+ */
+export function settleInitial(state, ctx) {
+  const patch = {};
+  if (state.selectedJourneyId) patch.selectedJourneyId = state.selectedJourneyId;
+  if (state.selectedPlaceId) patch.selectedPlaceId = state.selectedPlaceId;
+  return surfacePatch(state, patch, state, ctx);
+}

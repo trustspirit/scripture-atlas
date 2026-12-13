@@ -8,6 +8,7 @@ import {
 } from '../core/schematic.js';
 import { smoothPath } from '../core/path.js';
 import { el } from './dom.js';
+import { VESSELS, vesselSvgParts } from '../map/vessel.js';
 import { mapPadding, isMobile } from './layout.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -80,6 +81,22 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const layers = {};
 
   // ---------- layout ----------
+  // The plate is a fixed-shape drawing: one grid unit is ASPECT times wider than tall at every size,
+  // so it is only ever scaled uniformly (never stretched to the free area).
+  const ASPECT = 1.1;
+  const MAX_ZOOM = 2.2;
+
+  /** Grid bbox [x0, y0, x1, y1] of the shown journey (stops + trail), or null. */
+  function journeyBox() {
+    if (!journey) return null;
+    const pts = [];
+    for (const st of journey.stops) { const n = nodeById.get(st.placeId); if (n) pts.push([n.x, n.y]); }
+    for (const l of legs) pts.push(...l.coords);
+    if (!pts.length) return null;
+    const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
+    return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+  }
+
   function computeArea() {
     const r = root.getBoundingClientRect();
     const W = r.width, H = r.height;
@@ -87,21 +104,39 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const pad = mapPadding(0);
     const s0 = store.get();
     const cardOpen = document.documentElement.dataset.place === 'true';
-    let L, R, T, B;
+    // free box the plate may use (panels, player, sheet and overlays excluded)
+    let FL, FR, FT, FB;
     if (m) {
-      L = 24; R = W - 24; T = pad.top + 58; B = H - pad.bottom - 64;
+      FL = 24; FR = W - 24; FT = pad.top + 58; FB = H - pad.bottom - 64;
     } else {
       const quietRight = cardOpen || !!s0.selectedJourneyId;
-      L = pad.left + Math.min(110, Math.max(70, (W - pad.left) * 0.09));
-      R = W - pad.right - (quietRight ? 70 : Math.min(290, (W - pad.left - pad.right) * 0.28));
-      T = pad.top + 60; B = H - pad.bottom - 64;
-      // Keep the plate from getting much wider than tall (it is a diagram, not a projection).
-      const maxW = (B - T) * (s0.selectedJourneyId ? 1.9 : 1.3);
-      if (R - L > maxW) { const c = (L + R) / 2; L = c - maxW / 2; R = c + maxW / 2; }
+      FL = pad.left + Math.min(110, Math.max(70, (W - pad.left) * 0.09));
+      FR = W - pad.right - (quietRight ? 70 : Math.min(290, (W - pad.left - pad.right) * 0.28));
+      FT = pad.top + 60; FB = H - pad.bottom - 64;
     }
-    if (B - T < 160) B = T + 160;
-    return { L, R, T, B, W, H, m, pad };
+    if (FB - FT < 120) FB = FT + 120;
+    if (FR - FL < 120) FR = FL + 120;
+    const FW = FR - FL, FH = FB - FT;
+    // whole plate: largest ASPECT-shaped box that fits, centred
+    const h = Math.min(FH, FW / ASPECT);
+    let ux = (h * ASPECT) / 100, uy = h / 100;
+    let L = FL + (FW - h * ASPECT) / 2, T = FT + (FH - h) / 2;
+    // while a journey plays, zoom (uniformly) onto its part of the plate
+    const box = playerOpen ? journeyBox() : null;
+    if (box) {
+      const PADU = 9;
+      const bw = Math.max(26, box[2] - box[0] + PADU * 2), bh = Math.max(22, box[3] - box[1] + PADU * 2);
+      const f = Math.max(1, Math.min(MAX_ZOOM, FW / (bw * ux), FH / (bh * uy)));
+      if (f > 1.05) {
+        ux *= f; uy *= f;
+        const cx = (box[0] + box[2]) / 2, cy = (box[1] + box[3]) / 2;
+        L = FL + FW / 2 - cx * ux;
+        T = FT + FH / 2 - cy * uy;
+      }
+    }
+    return { L, R: L + 100 * ux, T, B: T + 100 * uy, W, H, m, pad, zoomed: ux * 100 > h * ASPECT * 1.01 };
   }
+
   const X = (x) => area.L + (x / 100) * (area.R - area.L);
   const Y = (y) => area.T + (y / 100) * (area.B - area.T);
   const P = ([x, y]) => [X(x), Y(y)];
@@ -166,7 +201,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         g.append(s('text', { transform: `translate(${X(lb.x)} ${Y(lb.y)}) rotate(-90)`, 'text-anchor': 'middle', 'font-size': rfs + 1, fill: SEA, 'font-weight': 700, 'letter-spacing': '.45em' }, [
           t(lb.text), A.m ? null : tspan(refs, { 'font-weight': 500, 'letter-spacing': 0, 'font-size': rfs - 1, dx: 10 }),
         ]));
-      } else if (lb.kind === 'neck') {
+      } else if (lb.kind === 'neck' && !(A.m && journey)) {
         const [fx, fy] = P(lb.from);
         const tx = X(lb.x) - (A.m ? X(lb.x) - X(lb.from[0] + 4.5) : 0);
         g.append(s('path', { d: `M${fx} ${fy} H${tx}`, stroke: '#555' }));
@@ -179,7 +214,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       }
     }
     // north arrow
-    const nx = A.m ? A.W - 34 : X(96), ny = A.m ? A.pad.top + 30 : A.T - 30;
+    const nx = A.m ? A.W - 34 : A.zoomed ? A.W - A.pad.right - 60 : X(96);
+    const ny = A.m ? A.pad.top + 30 : A.zoomed ? A.pad.top + 30 : A.T - 30;
     g.append(s('g', { transform: `translate(${nx} ${ny})` }, [
       s('path', { d: 'M0 18 V-6 M-5 1 L0 -7 L5 1', fill: 'none', stroke: '#111', 'stroke-width': 1.5 }),
       s('text', { y: 32, 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 700, class: 'sch-lbl' }, [t('본문 기준 북')]),
@@ -380,7 +416,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // Tag positions chosen once per layout (see placeTags) and reused by every animation frame.
   let tagPos = new Map();
   const TAG_TRIES = [];
-  for (const f of [0.5, 0.36, 0.64, 0.24, 0.76]) for (const gap of [8, 20]) for (const side of [1, -1]) TAG_TRIES.push({ f, side, gap });
+  for (const gap of [8, 20, 34]) for (const f of [0.5, 0.36, 0.64, 0.24, 0.76]) for (const side of [1, -1]) TAG_TRIES.push({ f, side, gap });
 
   function durationTag(leg, stop, done) {
     if (!stop.duration) return null;
@@ -394,14 +430,14 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     ]);
   }
 
-  function badge(i, last, state, cx, cy, disputed) {
+  function badge(i, last, state, cx, cy, disputed, name) {
     const end = i === 0 || i === last;
     const col = state === 'cur' ? '#111' : state === 'todo' ? TODO : BOM;
     const fill = state === 'cur' ? '#111' : (end && state !== 'todo') ? BOM : '#fff';
     const tcol = state === 'cur' || (end && state !== 'todo') ? '#fff' : state === 'todo' ? '#666' : BOM;
     const r = state === 'cur' ? 14 : 12;
     return s('g', {
-      class: 'sch-badge', 'data-step': i, role: 'button', tabindex: 0, 'aria-label': `${i + 1}번 정거장`,
+      class: 'sch-badge', 'data-step': i, role: 'button', tabindex: 0, 'aria-label': `${i + 1}번 정거장 · ${name}`,
     }, [
       s('circle', { cx, cy, r: area.m ? 22 : 18, fill: 'transparent' }),
       end ? s('rect', { x: cx - r, y: cy - r, width: r * 2, height: r * 2, fill, stroke: col, 'stroke-width': 2 })
@@ -437,7 +473,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         const upto = leg.toIndex === step ? tArr * planarLength(leg.ps) : Infinity;
         for (const p of prints) if (p.d <= upto) fgPrints.push(footprint(p, leg.toIndex === step ? 0.95 : 0.45));
       }
-      g.append(durationTag(leg, stop, leg.toIndex <= step && (leg.toIndex < step || tArr >= 1)) || '');
+      // Phones: only the leg being walked carries its tag (the strip lists every duration).
+      if (!area.m || leg.toIndex === step) g.append(durationTag(leg, stop, leg.toIndex <= step && (leg.toIndex < step || tArr >= 1)) || '');
     });
     g.append(...fgPrints);
     // "경로 방향: 해석에 따라 다름" next to the first disputed leg (desktop)
@@ -469,37 +506,93 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       cx += k * 28;
       const arrived = i < step || (i === step && tArr >= 1);
       const state = !playerOpen ? 'all' : i === step ? 'cur' : arrived ? 'done' : 'todo';
-      g.append(badge(i, last, state, cx, cy, n.disputed));
+      const place = index.placeById.get(st.placeId);
+      g.append(badge(i, last, state, cx, cy, n.disputed, place ? place.nameKo : st.placeId));
     });
     return g;
   }
 
+  let allLegs = new Map(); // journey id → screen legs, for title placement
+
   function drawAllJourneys() {
     const g = s('g', { class: 'sch-alltrails' });
-    const tags = sch.tags || {};
+    allLegs = new Map();
     for (const j of ds.journeys) {
       if (j.view !== 'schematic') continue;
       const ls = schematicLegs(j, sch).map(l => ({ ...l, ps: l.coords.map(P) }));
       if (!ls.length) continue;
+      allLegs.set(j.id, ls);
       ls.forEach(l => g.append(...trail(l.ps, BOM, l.disputed ? 0.5 : 0.85)));
       const sp = ls[0].ps[0], ep = ls[ls.length - 1].ps.slice(-1)[0];
       g.append(s('rect', { x: sp[0] - 5, y: sp[1] - 5, width: 10, height: 10, fill: BOM, stroke: '#fff' }),
         s('rect', { x: ep[0] - 5, y: ep[1] - 5, width: 10, height: 10, fill: '#fff', stroke: BOM, 'stroke-width': 2 }));
       if (!area.m) {
-        const tg = tags[j.id] || { leg: 0, f: 0.5, dx: 14, dy: 0 };
-        const leg = ls[Math.min(tg.leg || 0, ls.length - 1)];
-        const p = planarPointAt(leg.ps, tg.f ?? 0.5);
         const w = textWidth(j.title, 12.5) + 12;
-        const dx = tg.dx === 'left' ? -w - 14 : (tg.dx ?? 14);
-        const b = s('g', { class: 'sch-jtag', 'data-journey': j.id, role: 'button', tabindex: 0, 'aria-label': `${j.title} 여정 열기`, transform: `translate(${fmt(p.x + dx)} ${fmt(p.y + (tg.dy || 0))})` }, [
+        const p = besideLeg(ls[0].ps, 0.5, 1, 6, w, 20);
+        g.append(s('g', { class: 'sch-jtag', 'data-journey': j.id, 'data-w': fmt(w), role: 'button', tabindex: 0, 'aria-label': `${j.title} 여정 열기`, transform: `translate(${fmt(p.x)} ${fmt(p.y)})` }, [
           s('rect', { x: 0, y: -10, width: w, height: 20, fill: '#fff', stroke: BOM }),
           s('text', { x: 6, y: 4.5, 'font-size': 12.5, 'font-weight': 700, fill: '#111' }, [t(j.title)]),
-        ]);
-        g.append(b);
+        ]));
       }
     }
     return g;
   }
+
+  /** Screen rects (svg coordinates) of the HTML overlays drawn over the plate. */
+  function overlayBoxes() {
+    const sb = svg.getBoundingClientRect();
+    const out = [];
+    for (const n of [heading, caption, legend, inset, ...banners.children]) {
+      if (n.hidden || !n.isConnected) continue;
+      const r = n.getBoundingClientRect();
+      if (r.width && r.height) out.push({ l: r.left - sb.left - 4, t: r.top - sb.top - 4, r: r.right - sb.left + 4, b: r.bottom - sb.top + 4 });
+    }
+    return out;
+  }
+
+  /**
+   * Journey titles on the overview: each goes to the first spot beside one of its legs that
+   * overlaps no other title, region lettering, visible label, route line or overlay panel.
+   */
+  function placeTitles() {
+    const tags = [...svg.querySelectorAll('.sch-jtag')];
+    if (!tags.length) return;
+    const sb = svg.getBoundingClientRect();
+    const boxes = [...overlayBoxes()];
+    for (const n of svg.querySelectorAll('.sch-reg, .sch-nodes text, .sch-arrival text, .sch-river text')) {
+      const r = n.getBoundingClientRect();
+      if (r.width && r.height) boxes.push({ l: r.left - sb.left - 2, t: r.top - sb.top - 2, r: r.right - sb.left + 2, b: r.bottom - sb.top + 2 });
+    }
+    // route lines, sampled into small squares
+    const lines = [];
+    for (const ls of allLegs.values()) for (const l of ls) {
+      const n = Math.max(2, Math.ceil(planarLength(l.ps) / 6));
+      for (let k = 0; k <= n; k++) { const p = planarPointAt(l.ps, k / n); lines.push({ l: p.x - 3, t: p.y - 3, r: p.x + 3, b: p.y + 3 }); }
+    }
+    const ov = (a, o) => Math.max(0, Math.min(a.r, o.r) - Math.max(a.l, o.l)) * Math.max(0, Math.min(a.b, o.b) - Math.max(a.t, o.t));
+    const placed = [];
+    const FS = [0.5, 0.35, 0.65, 0.22, 0.78, 0.1, 0.9];
+    for (const tag of tags) {
+      const ls = allLegs.get(tag.dataset.journey) || [];
+      const w = Number(tag.dataset.w), h = 20;
+      let best = null;
+      search: for (const gap of [6, 16, 30]) for (const f of FS) for (const l of ls) for (const side of [1, -1]) {
+        const p = besideLeg(l.ps, f, side, gap, w, h);
+        const b = { l: p.x - 2, t: p.y - h / 2 - 2, r: p.x + w + 2, b: p.y + h / 2 + 2 };
+        const inside = b.l >= 4 && b.r <= area.W - 4 && b.t >= 4 && b.b <= area.H - 4;
+        let cost = inside ? 0 : 1e7;
+        for (const o of placed) cost += ov(b, o) * 50;
+        for (const o of boxes) cost += ov(b, o) * 10;
+        for (const o of lines) cost += ov(b, o);
+        if (!best || cost < best.cost) best = { cost, p, b };
+        if (cost === 0) break search;
+      }
+      if (!best) continue;
+      placed.push(best.b);
+      tag.setAttribute('transform', `translate(${fmt(best.p.x)} ${fmt(best.p.y)})`);
+    }
+  }
+
 
   // ---------- full render ----------
   function context() {
@@ -529,6 +622,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     svg.setAttribute('width', A.W);
     svg.setAttribute('height', A.H);
     svg.setAttribute('viewBox', `0 0 ${A.W} ${A.H}`);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     const ctx = context();
     const st = store.get();
     layers.base = drawBase();
@@ -545,8 +639,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const badges = [...layers.journey.querySelectorAll('.sch-badge')];
       for (const b of badges) svg.append(b);
     }
-    if (layers.journey) placeTags();
     placeOverlays(ctx);
+    if (layers.journey) placeTags();
+    if (layers.all) placeTitles();
     // A running leg animation keeps going: its next frame redraws the (new) journey layer.
     if (arrival) drawShip(arrival.t >= 1 ? 1 : 0.5 - Math.cos(Math.PI * arrival.t) / 2);
   }
@@ -565,6 +660,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const r = n.getBoundingClientRect();
       if (r.width && r.height) obstacles.push(box(rel(r)));
     }
+    obstacles.push(...overlayBoxes());
     const hits = (b) => obstacles.reduce((sum, o) => sum + Math.max(0, Math.min(b.r, o.r) - Math.max(b.l, o.l)) * Math.max(0, Math.min(b.b, o.b) - Math.max(b.t, o.t)), 0);
     const items = [...svg.querySelectorAll('.sch-dur'), ...svg.querySelectorAll('.sch-dnote')];
     tagPos = new Map();
@@ -669,6 +765,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
 
   // ---------- journey API (driven by the player) ----------
   function cancelAnim() { if (raf) cancelAnimationFrame(raf); raf = 0; }
+  let arrivalRaf = 0;
+  function cancelArrivalAnim() { if (arrivalRaf) cancelAnimationFrame(arrivalRaf); arrivalRaf = 0; }
 
   function swapJourneyLayer(tArr) {
     if (!area || !layers.journey) return;
@@ -723,23 +821,42 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     onStopClick(fn) { stopClick = fn; },
     /** Lehi bridge: a ship sails in from the open sea to the dashed landfall marker. */
     playArrival() {
+      cancelArrivalAnim();
       arrival = { t: reducedMotion() ? 1 : 0 };
       render();
       if (arrival.t >= 1) return 0;
       const ms = 1800;
       const t0 = performance.now();
       const tick = (now) => {
+        arrivalRaf = 0;
         if (!arrival) return;
         arrival.t = Math.min(1, (now - t0) / ms);
         drawShip(0.5 - Math.cos(Math.PI * arrival.t) / 2);
-        if (arrival.t < 1) requestAnimationFrame(tick);
+        if (arrival.t < 1) arrivalRaf = requestAnimationFrame(tick);
       };
-      requestAnimationFrame(tick);
+      arrivalRaf = requestAnimationFrame(tick);
       return ms;
     },
-    endArrival() { arrival = null; render(); },
+    hasArrival: () => !!arrival,
+    /** Ends the landfall: stops the sailing animation, removes the ship, restores the overview. */
+    endArrival() {
+      cancelArrivalAnim();
+      if (!arrival) return;
+      arrival = null;
+      if (layers.ship) layers.ship.replaceChildren();
+      render();
+    },
     banners,
   };
+
+  /** Upright side-view vessel whose waterline sits on (x, y); mirrored when heading west. */
+  function vessel(kind, x, y, face, color) {
+    const v = VESSELS[kind];
+    const k = area && area.m ? 0.85 : 1;
+    const flip = face === 'L' ? ` translate(${v.w} 0) scale(-1 1)` : '';
+    return s('g', { class: 'sch-vessel', transform: `translate(${fmt(x - (v.w * k) / 2)} ${fmt(y - 21 * k)}) scale(${k})${flip}` },
+      vesselSvgParts(kind, color).map(p => s(p.tag, p.attrs)));
+  }
 
   function drawShip(u) {
     const a = sch.arrival;
@@ -750,10 +867,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const end = planarPointAt(path, Math.min(u, 0.93));
     layers.ship.replaceChildren(
       s('path', { d: dOf(ps), fill: 'none', stroke: '#111', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-dasharray': '0.1 6' }),
-      s('g', { transform: `translate(${fmt(end.x)} ${fmt(end.y)}) rotate(${fmt(end.angle)})` }, [
-        s('path', { d: 'M-11 -1 H9 L5 5 H-8 Z', fill: '#fff', stroke: '#111', 'stroke-width': 1.5 }),
-        s('path', { d: 'M-1 -1 V-13 L7 -3 Z', fill: '#111' }),
-      ]),
+      vessel('ship', end.x, end.y, Math.cos((end.angle * Math.PI) / 180) < 0 ? 'L' : 'R', '#fff'),
     );
   }
 

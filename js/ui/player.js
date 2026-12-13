@@ -75,7 +75,9 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   let appliedStep = -1;
   let appliedPlayer = false;
   let lastTravelMs = 0;
-  let onSchematic = false; // the open journey is drawn on the schematic, not the map
+  let onSchematic = false;
+  // the open journey is drawn on the schematic, not the map
+  let bridgeTimer = 0; // pending switch to the schematic after the Lehi ship sails off
   const travel = createTravel(map, { reducedMotion });
 
   const lastStep = () => (journey ? journey.stops.length - 1 : 0);
@@ -142,7 +144,15 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       map.easeTo({ center: end, duration: 1200, essential: true });
       ms = Math.min(1400, travel.animate(shown, last));
     }
-    setTimeout(() => store.set({ surface: 'schematic', bridge: journey ? journey.id : null, selectedJourneyId: null, player: false, step: 0 }), ms);
+    const id = journey.id;
+    clearTimeout(bridgeTimer);
+    bridgeTimer = setTimeout(() => {
+      bridgeTimer = 0;
+      const st = store.get();
+      // Only continue if nothing else was chosen while the ship sailed off.
+      if (st.selectedJourneyId !== id || st.surface !== 'map') return;
+      store.set({ surface: 'schematic', bridge: id, selectedJourneyId: null, player: false, step: 0 });
+    }, ms);
   });
   cardBtn.addEventListener('click', () => {
     const stop = journey && journey.stops[store.get().step];
@@ -446,6 +456,14 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     }
   }
   setPlayUi(false);
+  // Any new choice while the Lehi ship sails off cancels the pending switch to the schematic.
+  store.subscribe((state, patch) => {
+    if (!bridgeTimer) return;
+    if (['selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player'].some(k => k in patch)) {
+      clearTimeout(bridgeTimer);
+      bridgeTimer = 0;
+    }
+  });
   store.subscribe(onState);
   onState(store.get());
 }

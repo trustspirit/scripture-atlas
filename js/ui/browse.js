@@ -143,7 +143,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       const box = el('details', { class: 'grp-sec unmapped schematic-grp' }, [
         el('summary', { class: 'grp grp--toggle' }, [
           el('span', { class: 'grp__bar', style: `--c:${colById.has('bom') ? colById.get('bom').color : '#111'}`, 'aria-hidden': 'true' }),
-          el('span', { text: '몰몬경 신대륙 (개략도)' }),
+          el('span', { text: '몰몬경 미 대륙 (개략도)' }),
           showBtn,
           el('span', { class: 'grp__num num', text: String(onSch.length) }),
         ]),

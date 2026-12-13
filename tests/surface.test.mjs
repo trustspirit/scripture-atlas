@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { surfacePatch } from '../js/core/surface.js';
+import { surfacePatch, settleInitial } from '../js/core/surface.js';
 
 const ctx = {
   journeyView: (id) => ({ 'bom-alma-flight': 'schematic', 'paul-journey-1': 'map', 'bom-lehi-arabia': 'map' }[id] || null),
@@ -57,4 +57,17 @@ test('returning over the bridge selects the map journey on the map', () => {
   const prev = { ...base, surface: 'schematic', bridge: 'bom-lehi-arabia' };
   const patch = { surface: 'map', selectedJourneyId: 'bom-lehi-arabia', step: 4, player: true, bridge: null };
   assert.deepEqual(run(prev, patch), {});
+});
+
+test('a deep link settles on the view its selection needs', () => {
+  const st = (o) => ({ ...base, ...o });
+  // a schematic journey linked without view= opens the schematic
+  assert.deepEqual(settleInitial(st({ selectedJourneyId: 'bom-alma-flight' }), ctx), { surface: 'schematic' });
+  // a mapped place linked with view=schematic opens the map
+  assert.deepEqual(settleInitial(st({ surface: 'schematic', selectedPlaceId: 'jerusalem' }), ctx), { surface: 'map' });
+  // a map journey linked with view=schematic opens the map
+  assert.deepEqual(settleInitial(st({ surface: 'schematic', selectedJourneyId: 'paul-journey-1' }), ctx), { surface: 'map' });
+  // a place that is on neither keeps the linked view
+  assert.equal(settleInitial(st({ surface: 'schematic', selectedPlaceId: 'tishbe' }), ctx), null);
+  assert.equal(settleInitial(st({ surface: 'schematic', selectedPlaceId: 'zarahemla' }), ctx), null);
 });

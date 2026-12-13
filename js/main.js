@@ -10,7 +10,7 @@ import { renderPlayer } from './ui/player.js';
 import { applyLayout, mountResponsive, mapPadding } from './ui/layout.js';
 import { SHEET_LEVELS, getSheet, setSheet, isMobile } from './ui/sheet.js';
 import { el } from './ui/dom.js';
-import { surfacePatch } from './core/surface.js';
+import { surfacePatch, settleInitial } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
@@ -39,8 +39,7 @@ const store = createStore(
 );
 {
   // the hash may name a journey drawn in the other view: let the rules settle it once
-  const s = store.get();
-  const fix = surfacePatch(s, { selectedJourneyId: s.selectedJourneyId, selectedPlaceId: s.selectedPlaceId, surface: s.surface }, s, surfaceCtx);
+  const fix = settleInitial(store.get(), surfaceCtx);
   if (fix) store.set(fix);
 }
 const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
@@ -139,7 +138,7 @@ if (schematicView) {
   new ResizeObserver(schedule).observe($('stage'));
   new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-sheet', 'data-place', 'data-player', 'data-journey'] });
   if (document.fonts) document.fonts.ready.then(schedule);
-  mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage') });
+  mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
 }
 
 // Esc closes the innermost layer: place card, then player, then journey.
