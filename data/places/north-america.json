@@ -1,1 +1,231 @@
-[]
+[
+  {
+    "id": "sharon-vt",
+    "nameKo": "샤론 (조셉 스미스 생가)",
+    "nameEn": "Sharon, Vermont",
+    "coord": [
+      -72.47252,
+      43.823783
+    ],
+    "certainty": "known",
+    "summary": "조셉 스미스가 1805년 12월 23일에 태어난 버몬트주의 마을.",
+    "background": "조셉 스미스—역사는 그가 버몬트주 윈저 군 샤론 읍에서 태어났다고 기록한다. 출생 당시 가족은 루시의 아버지 솔로몬 맥이 소유한 농장의 작은 집에 살았다. 교회는 탄생 100주년을 기념해 이곳에 화강암 기념비를 세웠고, 지금은 생가터와 방문자 센터가 있다.",
+    "photos": [
+      {
+        "file": "Joseph Smith Birthplace 1907.jpg",
+        "author": "Unknown author (Improvement Era, 1907)",
+        "license": "Public domain",
+        "caption": "1907년 발행된 잡지에 실린 샤론 생가터 사진"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 교회 장소 안내: 조셉 스미스 생가",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/joseph-smith-birthplace?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 조셉 스미스 생가",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/joseph-smith-birthplace?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Joseph Smith Birthplace Memorial (영문)",
+        "url": "https://en.wikipedia.org/wiki/Joseph_Smith_Birthplace_Memorial"
+      }
+    ],
+    "modern": {
+      "nameKo": "샤론 (조셉 스미스 생가 기념지)",
+      "nameEn": "Sharon, Vermont",
+      "country": "미국",
+      "note": "버몬트주 윈저 군. 좌표는 생가 기념지."
+    }
+  },
+  {
+    "id": "palmyra-ny",
+    "nameKo": "팔마이라",
+    "nameEn": "Palmyra, New York",
+    "coord": [
+      -77.23333333,
+      43.06388889
+    ],
+    "certainty": "known",
+    "summary": "스미스 가족이 버몬트를 떠나 정착한 뉴욕주의 마을.",
+    "background": "조셉 스미스—역사는 조셉이 아홉 살 무렵 부친이 가족과 함께 버몬트를 떠나 뉴욕주 팔마이라로 이사했고, 약 사 년 뒤 팔마이라 남쪽의 맨체스터로 옮겼다고 기록한다. 「성도들」 1권 1장은 1816년의 흉작이 이 이주의 배경이었다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 1장 “믿음으로 구하고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Palmyra, New York (영문)",
+        "url": "https://en.wikipedia.org/wiki/Palmyra,_New_York"
+      }
+    ],
+    "modern": {
+      "nameKo": "팔마이라",
+      "nameEn": "Palmyra, New York",
+      "country": "미국",
+      "note": "뉴욕주 웨인 군."
+    }
+  },
+  {
+    "id": "sacred-grove",
+    "nameKo": "성스러운 숲",
+    "nameEn": "Sacred Grove",
+    "coord": [
+      -77.240893,
+      43.038234
+    ],
+    "certainty": "known",
+    "certaintyNote": "지도의 점은 위키백과가 밝힌 스미스 가족 농장 좌표이며 숲의 정확한 중심이 아닐 수 있다.",
+    "summary": "1820년 이른 봄 소년 조셉 스미스가 기도하다 하나님 아버지와 아들을 본 숲.",
+    "background": "조셉 스미스—역사는 조셉이 1820년 이른 봄 숲으로 들어가 기도했고, 하나님 아버지와 아들이 나타나셨다고 기록한다. 경전 안내서는 가족의 집에서 서쪽으로 가까운 곳에 큰 나무들이 있는 숲이 있었다고 설명한다. 교회는 1907년에 이 숲을 매입했고, 지금도 산책로로 개방되어 있다.",
+    "photos": [
+      {
+        "file": "SacredGroveEntrance.jpg",
+        "author": "Jake from Utah",
+        "license": "CC BY-SA 2.0",
+        "caption": "성스러운 숲 입구 쪽 모습"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 교회 장소 안내: 성스러운 숲",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/sacred-grove?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 첫번째 시현",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/first-vision?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 성스러운 숲",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/sacred-grove?lang=kor"
+      },
+      {
+        "label": "BYU · Boatright, \"The Sacred Grove: Its History, Preservation, and Regeneration\" (RSC, 영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-his-first-vision/sacred-grove"
+      },
+      {
+        "label": "좌표 · Wikipedia: Smith Family Farm (영문)",
+        "url": "https://en.wikipedia.org/wiki/Smith_Family_Farm"
+      }
+    ],
+    "modern": {
+      "nameKo": "성스러운 숲 (팔마이라 인근)",
+      "nameEn": "Sacred Grove",
+      "country": "미국",
+      "note": "뉴욕주 맨체스터. 스미스 가족 농장 부지."
+    }
+  },
+  {
+    "id": "hill-cumorah-ny",
+    "nameKo": "쿠모라 산 (뉴욕)",
+    "nameEn": "Hill Cumorah",
+    "coord": [
+      -77.2241,
+      43.0065
+    ],
+    "certainty": "known",
+    "summary": "조셉 스미스가 모로나이 천사를 만나고 금판을 받은 뉴욕주의 산.",
+    "background": "조셉 스미스—역사는 맨체스터 마을 인근의 큰 산 꼭대기 가까이에 판이 묻혀 있었고, 조셉이 1827년 9월 22일에 천사에게서 판을 받았다고 기록한다. 초기 성도들은 이 산을 쿠모라라 불렀다. 이 산이 몰몬경에 나오는 쿠모라와 같은 곳인지에 대해서는 교회가 입장을 취하지 않는다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "교회 · 교회 장소 안내: 쿠모라 산",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/hill-cumorah?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 금판",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gold-plates?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 쿠모라 산",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/hill-cumorah?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Cumorah (영문)",
+        "url": "https://en.wikipedia.org/wiki/Cumorah"
+      }
+    ],
+    "modern": {
+      "nameKo": "쿠모라 산 (맨체스터 인근)",
+      "nameEn": "Hill Cumorah",
+      "country": "미국",
+      "note": "뉴욕주 팔마이라 남쪽."
+    }
+  },
+  {
+    "id": "harmony-pa",
+    "nameKo": "하모니 (신권 회복 유적지)",
+    "nameEn": "Harmony, Pennsylvania",
+    "coord": [
+      -75.6387,
+      41.9512
+    ],
+    "certainty": "known",
+    "summary": "조셉이 에머 헤일을 만나 함께 살며 몰몬경을 번역하고, 1829년 아론 신권을 받은 사스케하나 강가의 마을.",
+    "background": "조셉 스미스—역사는 조셉이 펜실베이니아주 사스케하나 군 하모니에서 에머 헤일을 처음 만났고, 1829년 5월 15일 올리버 카우드리와 함께 숲에서 침례에 관해 기도할 때 하늘의 사자가 아론 신권을 부여했다고 기록한다. 경전 안내서는 침례 요한이 하모니 인근 사스케하나 강 둑에서 이 신권을 부여했다고 설명한다. 교회는 오늘날 오클랜드 타운십 일대의 이곳을 신권 회복 유적지로 보존하고 있다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "교회 · 교회 장소 안내: 신권 회복 유적지",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/priesthood-restoration-site?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아론 신권",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaronic-priesthood?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Aaronic Priesthood",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/aaronic-priesthood?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 신권 회복 유적지",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/priesthood-restoration-site?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Priesthood Restoration Site (영문)",
+        "url": "https://en.wikipedia.org/wiki/Priesthood_Restoration_Site"
+      }
+    ],
+    "modern": {
+      "nameKo": "신권 회복 유적지 (오클랜드 타운십)",
+      "nameEn": "Priesthood Restoration Site, Oakland Township",
+      "country": "미국",
+      "note": "펜실베이니아주 사스케하나 군. 옛 하모니."
+    }
+  }
+]

@@ -1,1 +1,203 @@
-[]
+[
+  {
+    "id": "bom-lehi-arabia",
+    "collection": "bom",
+    "title": "리하이의 아라비아 여정",
+    "year": [
+      -600,
+      -591
+    ],
+    "circa": true,
+    "summary": "리하이 일행이 예루살렘을 떠나 홍해 가까운 광야를 따라 남쪽으로 가다 동쪽으로 방향을 바꿔 풍요에 이른 길. 학자들의 제안 위치이며 교회 공식 위치가 아닙니다. 아메리카로의 항해는 그리지 않는다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "eventId": "lehi-jerusalem",
+        "note": "예루살렘을 떠남 (니전 2:2–4)",
+        "mode": "land",
+        "via": [
+          [
+            35.3,
+            31.45
+          ],
+          [
+            35.45,
+            31.0
+          ],
+          [
+            35.3,
+            30.4
+          ],
+          [
+            35.15,
+            29.9
+          ],
+          [
+            35.0,
+            29.55
+          ],
+          [
+            34.9,
+            29.1
+          ]
+        ]
+      },
+      {
+        "placeId": "valley-of-lemuel",
+        "eventId": "lehi-valley-of-lemuel",
+        "note": "레뮤엘의 골짜기에 장막을 침 (니전 2:5–6)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [
+            35.0,
+            28.35
+          ]
+        ]
+      },
+      {
+        "placeId": "shazer",
+        "eventId": "lehi-shazer",
+        "note": "세이저 (니전 16:13)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [
+            36.3,
+            27.2
+          ],
+          [
+            37.95,
+            26.6
+          ],
+          [
+            39.6,
+            24.5
+          ],
+          [
+            39.8,
+            21.4
+          ],
+          [
+            41.4,
+            19.4
+          ],
+          [
+            42.8,
+            18.2
+          ],
+          [
+            44.2,
+            17.5
+          ],
+          [
+            44.35,
+            16.6
+          ]
+        ]
+      },
+      {
+        "placeId": "nahom",
+        "eventId": "lehi-nahom",
+        "note": "이스마엘이 죽어 네이홈에 묻힘 (니전 16:34)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [
+            45.3,
+            15.46
+          ],
+          [
+            46.4,
+            14.8
+          ],
+          [
+            47.6,
+            15.1
+          ],
+          [
+            49.2,
+            15.9
+          ],
+          [
+            51.0,
+            16.6
+          ],
+          [
+            52.5,
+            17.0
+          ],
+          [
+            53.3,
+            16.95
+          ]
+        ]
+      },
+      {
+        "placeId": "bountiful-arabia",
+        "eventId": "lehi-bountiful",
+        "note": "풍요에 이름 (니전 17:5–6)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 리하이, 니파이의 아버지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-father-of-nephi?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 홍해",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/red-sea?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arabia, Arabians",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arabia?lang=eng"
+      },
+      {
+        "label": "기타 · Scripture Central: 리하이 여정 개관(영문)",
+        "url": "https://scripturecentral.org/evidence/book-of-mormon-evidence-overview-of-lehi-s-journey"
+      },
+      {
+        "label": "기타 · Wikipedia: Incense trade route (영문)",
+        "url": "https://en.wikipedia.org/wiki/Incense_trade_route"
+      },
+      {
+        "label": "BYU · Aston, \"A History of NaHoM\", BYU Studies (영문)",
+        "url": "https://byustudies.byu.edu/article/a-history-of-nahom"
+      },
+      {
+        "label": "BYU · Aston, \"Across Arabia with Lehi and Sariah\", JBMS 15/2 (영문)",
+        "url": "https://scholarsarchive.byu.edu/jbms/vol15/iss2/4"
+      },
+      {
+        "label": "좌표 · OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/11871768499"
+      },
+      {
+        "label": "좌표 · OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/5796927641"
+      },
+      {
+        "label": "좌표 · OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/6936997032"
+      },
+      {
+        "label": "좌표 · Wikipedia: Nihm district (영문)",
+        "url": "https://en.wikipedia.org/wiki/Nihm_District"
+      }
+    ]
+  }
+]

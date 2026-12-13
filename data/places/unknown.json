@@ -12,12 +12,478 @@
     "links": [],
     "sources": [
       {
-        "label": "성경 사전(영문): 엘리야",
+        "label": "교회 · 성경 사전(영문): 엘리야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elijah?lang=eng"
       },
       {
-        "label": "복음 자료실: 열왕기상 17장",
+        "label": "교회 · 복음 자료실: 열왕기상 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-nephi",
+    "nameKo": "니파이 땅",
+    "nameEn": "Land of Nephi",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이를 따르는 사람들이 레이맨과 레뮤엘에게서 떨어져 나와 터를 잡은 곳.",
+    "background": "경전 안내서는 니파이를 리하이와 새라이아의 의로운 아들로 설명한다. 니파이후서는 니파이의 백성이 형들에게서 떨어져 나와 새 땅에 정착하고 그곳을 니파이라 불렀다고 기록한다. 이곳에 성전이 지어졌다. 후대의 모사이야서에도 같은 이름의 땅이 나온다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 리하이의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-lehi?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zarahemla",
+    "nameKo": "제이라헤믈라",
+    "nameEn": "Zarahemla",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "모사이야가 이끈 사람들이 제이라헤믈라 백성을 만난 땅이자 성.",
+    "background": "경전 안내서는 제이라헤믈라가 뮬레크의 이주단을 인도한 사람이자 그의 이름을 딴 도시, 땅, 백성을 가리킨다고 설명한다. 옴나이서는 모사이야와 그를 따르는 사람들이 광야를 지나 제이라헤믈라 땅으로 내려와 제이라헤믈라 백성을 발견했다고 기록한다. 이 백성은 시드기야 때 예루살렘에서 나온 사람들이었다. 이후 제이라헤믈라는 니파이인의 중심 성이 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 제3니파이 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 제이라헤믈라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zarahemla?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "waters-of-mormon",
+    "nameKo": "몰몬의 물",
+    "nameEn": "Waters of Mormon",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앨마가 노아 왕을 피해 가르침을 베풀고 침례를 준 맑은 물가의 숲.",
+    "background": "모사이야서는 앨마가 왕의 수색을 피해 몰몬이라 하는 곳의 맑은 물 가까운 숲에 숨어 가르쳤고, 믿는 사람들이 그곳에서 침례를 받고 교회가 조직되었다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-helam",
+    "nameKo": "힐램 땅",
+    "nameEn": "Land of Helam",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앨마와 그의 백성이 정착해 힐램 성을 세운 땅.",
+    "background": "모사이야서는 앨마의 백성이 노아 왕에게서 도망해 번영하기 시작한 땅을 힐램이라 불렀고, 성을 세워 힐램 성이라 했다고 기록한다. 이후 레이맨인들이 이 땅을 정복했다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/23?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-shilom",
+    "nameKo": "샤일롬 땅",
+    "nameEn": "Land of Shilom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "제니프의 백성이 리하이-니파이 땅과 함께 소유한 땅.",
+    "background": "모사이야서는 제니프가 레이맨인 왕과 언약을 맺고 리하이-니파이 땅과 샤일롬 땅을 소유하게 되었다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "river-sidon",
+    "nameKo": "시돈 강",
+    "nameEn": "River Sidon",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "제이라헤믈라 땅 곁으로 흐르는 강. 앰나이후 언덕 전투가 이 강 동편에서 있었다.",
+    "background": "앨마서는 시돈 강이 제이라헤믈라 땅 곁으로 흘렀고, 애믈리싸이인들이 그 동편 앰나이후 언덕에 올라와 니파이인들과 싸웠다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-gideon",
+    "nameKo": "기드온 골짜기",
+    "nameEn": "Valley of Gideon",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앨마가 가르치러 간, 기드온 성이 있는 골짜기.",
+    "background": "앨마서는 앨마가 제이라헤믈라의 교회를 정돈한 뒤 시돈 강 동편의 기드온 골짜기로 들어갔고, 그곳에 기드온 성이 세워져 있었다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/6?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-melek",
+    "nameKo": "밀렉 땅",
+    "nameEn": "Land of Melek",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "시돈 강 서편에 있던 땅. 앨마가 앰몬아이하로 가기 전에 들른 곳.",
+    "background": "앨마서는 앨마가 시돈 강 서편의 밀렉 땅으로 넘어가 가르쳤고, 그곳에서 북편으로 사흘 길에 앰몬아이하 성이 있었다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/8?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ammonihah",
+    "nameKo": "앰몬아이하",
+    "nameEn": "Ammonihah",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앨마와 앰율레크가 회개를 외친 성.",
+    "background": "앨마서는 앨마가 밀렉 땅 북편으로 사흘 길을 가 앰몬아이하라는 성에 이르렀고, 앰율레크의 영접을 받아 함께 가르쳤다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앰율레크",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amulek?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-ishmael",
+    "nameKo": "이스마엘 땅",
+    "nameEn": "Land of Ishmael",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "레이맨인이 된 이스마엘의 아들들의 이름을 딴 땅. 암몬이 선교를 시작한 곳.",
+    "background": "앨마서는 암몬이 이스마엘 땅에 들어가 레이맨인들에게 잡혀 왕 앞으로 끌려갔다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 암몬, 모사이야의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ammon-son-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-jershon",
+    "nameKo": "여어숀 땅",
+    "nameEn": "Land of Jershon",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앤타이-니파이-리하이 백성(암몬 백성)이 기업으로 받은 땅.",
+    "background": "앨마서는 니파이인들이 동편 바닷가의 여어숀 땅을 앤타이-니파이-리하이 백성에게 주기로 했고, 그들이 암몬 백성이라 일컬어졌다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/27?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "antionum",
+    "nameKo": "앤티오눔",
+    "nameEn": "Antionum",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "조램인들이 모여 있던 땅.",
+    "background": "앨마서는 조램인들이 앤티오눔이라 일컫는 땅에 모였고, 그곳이 제이라헤믈라 땅 동편, 여어숀 땅 남쪽, 바닷가 가까이에 있었다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/31?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-manti",
+    "nameKo": "맨타이 땅",
+    "nameEn": "Land of Manti",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "시돈 강의 발원지 가까이 있던 땅.",
+    "background": "앨마서는 레이맨인들이 맨타이 땅을 점령하려고 앤티오눔을 떠나 시돈 강의 발원지를 지나 광야를 돌아 여행했다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/43?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-moroni",
+    "nameKo": "모로나이 성",
+    "nameEn": "City of Moroni",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이인들이 동해 가까이에 세운 성.",
+    "background": "앨마서는 니파이인들이 동해 가까이, 레이맨인의 땅 경계 가까이에 성을 세워 모로나이라 했다고 기록한다. 이 성은 그리스도께서 죽으셨을 때 바다로 가라앉았다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 제3니파이 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/8?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-bountiful",
+    "nameKo": "풍요 땅",
+    "nameEn": "Land of Bountiful",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이인의 땅 북쪽 끝에서 황무 땅과 맞닿은 땅.",
+    "background": "앨마서는 니파이인의 땅이 북쪽으로 그들이 풍요라 일컫는 땅까지 이르렀고, 그 북쪽에 황무라 일컫는 땅이 있었다고 기록한다. 리하이 일행이 아라비아에서 이름 붙인 풍요와는 다른 곳이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-desolation",
+    "nameKo": "황무 땅",
+    "nameEn": "Land of Desolation",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "풍요 땅 북쪽에 있던 땅. 사람들이 살았다가 멸망당한 땅과 닿아 있었다.",
+    "background": "앨마서는 풍요 땅이 황무라 일컫는 땅과 경계를 접했고, 그 북쪽은 사람들이 살았다가 멸망당한 땅이었다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-mulek",
+    "nameKo": "뮬레크 땅",
+    "nameEn": "Land of Mulek",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "시드기야의 아들 뮬레크의 이름을 딴 북쪽 땅.",
+    "background": "경전 안내서는 뮬레크를 시드기야 왕의 아들(주전 589년경)로 설명하며, 성경은 시드기야의 모든 아들이 죽임당했다고 하나 몰몬경은 뮬레크가 살아남았다고 밝힌다. 힐라맨서는 남쪽 땅을 리하이, 북쪽 땅을 시드기야의 아들의 이름을 따라 뮬레크라 했다고 기록한다. 옴나이서는 제이라헤믈라 백성이 시드기야 때 예루살렘에서 나온 사람들이라고 전한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 뮬레크",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mulek?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "temple-bountiful",
+    "nameKo": "풍요 땅의 성전",
+    "nameEn": "Temple in the Land Bountiful",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "부활하신 예수 그리스도께서 니파이 백성에게 나타나신 곳의 성전.",
+    "background": "성경 사전은 성전을 주의 집, 곧 거룩한 의식이 행해지는 성소로 설명한다. 제3니파이는 큰 무리가 풍요 땅에 있는 성전 주위에 모여 일어난 변화를 이야기하고 있을 때 하늘에서 음성이 들렸다고 기록한다. 이곳은 니파이인의 땅의 풍요 땅이며, 유타주의 바운티풀 성전과 관계가 없다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제3니파이 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Temple",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/temple?lang=eng"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "cumorah-bom",
+    "nameKo": "쿠모라 (몰몬경)",
+    "nameEn": "Cumorah (Book of Mormon)",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이인의 마지막 싸움이 있던 쿠모라 땅과 몰몬이 기록을 감춘 쿠모라 산.",
+    "background": "몰몬서는 몰몬이 레이맨인의 왕에게 청하여 쿠모라라 칭하는 산 옆 쿠모라 땅에 백성을 모았고, 이곳에서 마지막 싸움이 벌어졌으며 몰몬이 거룩한 기록을 쿠모라 산에 감추었다고 기록한다. 이더서는 같은 산을 레이마 산이라 부른다. 뉴욕의 쿠모라 산은 별도 항목이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모로나이, 몰몬의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-son-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
       }
     ]
   }

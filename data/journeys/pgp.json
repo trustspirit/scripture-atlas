@@ -1,1 +1,75 @@
-[]
+[
+  {
+    "id": "pgp-smith-family-move",
+    "collection": "pgp",
+    "title": "스미스 가족의 이주 (샤론에서 팔마이라로)",
+    "year": [
+      1816,
+      1817
+    ],
+    "circa": true,
+    "summary": "흉작을 겪은 스미스 가족이 더 좋은 땅을 찾아 버몬트를 떠나 뉴욕주 팔마이라로 간 길. 이주 사실은 기록에 근거하나 선은 대략적인 도식이며 기록된 경로가 아니다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "sharon-vt",
+        "eventId": "js-birth-sharon",
+        "note": "조셉 스미스가 태어난 샤론 (조역 1:3)",
+        "mode": "land",
+        "via": [
+          [
+            -72.97,
+            43.61
+          ],
+          [
+            -73.45,
+            43.2
+          ],
+          [
+            -73.75,
+            42.65
+          ],
+          [
+            -74.5,
+            42.85
+          ],
+          [
+            -75.23,
+            43.1
+          ],
+          [
+            -76.15,
+            43.05
+          ],
+          [
+            -76.57,
+            42.93
+          ],
+          [
+            -76.98,
+            42.87
+          ]
+        ]
+      },
+      {
+        "placeId": "palmyra-ny",
+        "eventId": "js-palmyra-move",
+        "note": "팔마이라에 정착 (조역 1:3)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 1장 “믿음으로 구하고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 조셉 스미스 생가",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/joseph-smith-birthplace?lang=kor"
+      }
+    ]
+  }
+]

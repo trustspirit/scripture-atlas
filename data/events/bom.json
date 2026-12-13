@@ -1,1 +1,634 @@
-[]
+[
+  {
+    "id": "lehi-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "bom",
+    "year": [
+      -600,
+      -600
+    ],
+    "circa": true,
+    "title": "리하이 가족이 예루살렘을 떠남",
+    "text": "경전 안내서는 리하이를 주전 600년경 가족을 예루살렘에서 약속의 땅으로 인도한 히브리 선지자로 설명한다. 주께서 꿈으로 리하이에게 가족을 데리고 광야로 떠나라고 명하셨고, 리하이는 집과 재산을 두고 가족과 함께 광야로 떠났다.",
+    "refs": [
+      "니전 1:4",
+      "니전 2:2–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 리하이, 니파이의 아버지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-father-of-nephi?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi-valley-of-lemuel",
+    "placeId": "valley-of-lemuel",
+    "collection": "bom",
+    "year": [
+      -600,
+      -592
+    ],
+    "circa": true,
+    "title": "레뮤엘의 골짜기에 장막을 침",
+    "text": "리하이는 홍해 해안에 가까운 광야를 따라 사흘을 간 뒤 물이 흐르는 강 옆 골짜기에 장막을 쳤고, 이곳에서 아들들이 놋쇠판을 얻으러 예루살렘에 다녀왔다.",
+    "refs": [
+      "니전 2:5–6",
+      "니전 2:14",
+      "니전 3:1–2"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi-shazer",
+    "placeId": "shazer",
+    "collection": "bom",
+    "year": [
+      -600,
+      -592
+    ],
+    "circa": true,
+    "title": "세이저에서 사냥함",
+    "text": "일행은 레이맨 강을 건너 거의 남남동으로 나흘을 여행해 세이저에 장막을 쳤고, 활과 화살로 양식을 잡은 뒤 같은 방향으로 계속 나아갔다.",
+    "refs": [
+      "니전 16:12–14"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi-nahom",
+    "placeId": "nahom",
+    "collection": "bom",
+    "year": [
+      -600,
+      -592
+    ],
+    "circa": true,
+    "title": "이스마엘의 죽음과 네이홈",
+    "text": "이스마엘이 죽어 네이홈이라 하는 곳에 묻혔고, 그의 딸들이 슬퍼하며 불평했다. 레이맨이 아버지와 니파이를 죽이자고 제안했다.",
+    "refs": [
+      "니전 16:34–39"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi-bountiful",
+    "placeId": "bountiful-arabia",
+    "collection": "bom",
+    "year": [
+      -592,
+      -591
+    ],
+    "circa": true,
+    "title": "풍요에 이름",
+    "text": "일행은 거의 동쪽으로 여행하며 광야에서 팔 년을 머문 끝에 과실과 들꿀이 풍성한 땅에 이르러 풍요라 불렀고, 바닷가에 장막을 쳤다.",
+    "refs": [
+      "니전 17:1–6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jaredites-babel",
+    "placeId": "babel",
+    "collection": "bom",
+    "year": [
+      -4000,
+      -2000
+    ],
+    "circa": true,
+    "title": "야렛과 그의 형제가 큰 탑에서 나옴",
+    "text": "주께서 사람들의 언어를 혼잡하게 하실 때 야렛과 그의 형제, 그들의 가족과 친구들은 큰 탑에서 나왔고, 야렛의 형제의 부르짖음으로 그들의 언어는 혼잡하게 되지 않았다. 연대는 알려져 있지 않으며 성경 연대표의 초기 족장 시대 범위로 둔다.",
+    "refs": [
+      "이더 1:33–37"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Babylon or Babel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/babylon?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "bom-zarahemla-destroyed",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      33,
+      34
+    ],
+    "circa": true,
+    "title": "제이라헤믈라가 불탐",
+    "text": "그리스도께서 십자가에 못 박히신 때 큰 폭풍이 일어나 제이라헤믈라 성에 불이 붙었다.",
+    "refs": [
+      "3니 8:5–8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제3니파이 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-nephi",
+    "placeId": "land-of-nephi",
+    "collection": "bom",
+    "year": [
+      -588,
+      -559
+    ],
+    "circa": true,
+    "title": "니파이의 백성이 새 땅에 정착함",
+    "text": "니파이를 따르는 사람들이 레이맨과 레뮤엘에게서 떨어져 나와 새 땅에 정착했고, 그곳을 니파이라 불렀다.",
+    "refs": [
+      "니후 5:5–8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/7?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-zarahemla",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -323,
+      -130
+    ],
+    "circa": true,
+    "title": "모사이야가 제이라헤믈라 백성을 만남",
+    "text": "모사이야와 그의 백성이 제이라헤믈라 땅에서 제이라헤믈라 백성을 만나 함께 살게 되었고, 모사이야가 그들의 왕이 되었다.",
+    "refs": [
+      "옴 1:13–15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 제3니파이 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-waters-of-mormon",
+    "placeId": "waters-of-mormon",
+    "collection": "bom",
+    "year": [
+      -147,
+      -145
+    ],
+    "circa": true,
+    "title": "앨마가 몰몬의 물가에서 가르침",
+    "text": "앨마가 몰몬이라 하는 곳의 물가에서 사람들을 가르쳤고, 믿는 사람들이 침례를 받아 교회가 세워졌다.",
+    "refs": [
+      "모사 18:4–5",
+      "모사 18:30"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-helam",
+    "placeId": "land-of-helam",
+    "collection": "bom",
+    "year": [
+      -145,
+      -121
+    ],
+    "circa": true,
+    "title": "앨마의 백성이 힐램 땅에 정착함",
+    "text": "앨마의 백성이 한 땅에서 번영하기 시작해 그 땅을 힐램이라 불렀고, 성을 세워 힐램 성이라 했다.",
+    "refs": [
+      "모사 23:19–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/23?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-shilom",
+    "placeId": "land-of-shilom",
+    "collection": "bom",
+    "year": [
+      -200,
+      -187
+    ],
+    "circa": true,
+    "title": "제니프가 샤일롬 땅을 소유함",
+    "text": "제니프가 레이맨인 왕과 언약을 맺고 리하이-니파이 땅과 샤일롬 땅을 소유하게 되었다.",
+    "refs": [
+      "모사 9:6–7"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-river-sidon",
+    "placeId": "river-sidon",
+    "collection": "bom",
+    "year": [
+      -87,
+      -87
+    ],
+    "circa": true,
+    "title": "시돈 강 동편의 전투",
+    "text": "애믈리싸이인들이 시돈 강 동편 앰나이후 언덕에 올라와 니파이인들과 싸우기 시작했다.",
+    "refs": [
+      "앨 2:15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-valley-of-gideon",
+    "placeId": "valley-of-gideon",
+    "collection": "bom",
+    "year": [
+      -83,
+      -83
+    ],
+    "circa": true,
+    "title": "앨마가 기드온으로 감",
+    "text": "앨마가 제이라헤믈라를 떠나 시돈 강 동편을 넘어 기드온 골짜기로 들어갔다.",
+    "refs": [
+      "앨 6:7"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-melek",
+    "placeId": "land-of-melek",
+    "collection": "bom",
+    "year": [
+      -82,
+      -82
+    ],
+    "circa": true,
+    "title": "앨마가 밀렉 땅에서 사역함",
+    "text": "앨마가 시돈 강 서편의 밀렉 땅으로 가서 자신의 일을 마친 뒤 그곳을 떠났다.",
+    "refs": [
+      "앨 8:3–6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-ammonihah",
+    "placeId": "ammonihah",
+    "collection": "bom",
+    "year": [
+      -82,
+      -82
+    ],
+    "circa": true,
+    "title": "앨마와 앰율레크가 앰몬아이하에서 가르침",
+    "text": "앨마가 앰몬아이하 성에 이르렀고, 앰율레크의 영접을 받은 뒤 두 사람이 그곳에서 가르침을 베풀었다.",
+    "refs": [
+      "앨 8:6–7"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-ishmael",
+    "placeId": "land-of-ishmael",
+    "collection": "bom",
+    "year": [
+      -91,
+      -91
+    ],
+    "circa": true,
+    "title": "암몬이 이스마엘 땅에 들어감",
+    "text": "암몬이 이스마엘 땅에 들어가자 레이맨인들이 그를 붙잡아 결박했고, 왕 앞으로 데려갔다.",
+    "refs": [
+      "앨 17:19–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-jershon",
+    "placeId": "land-of-jershon",
+    "collection": "bom",
+    "year": [
+      -90,
+      -77
+    ],
+    "circa": true,
+    "title": "암몬 백성에게 여어숀 땅을 줌",
+    "text": "니파이인들이 동편 바닷가 풍요 땅 남쪽의 여어숀 땅을 앤타이-니파이-리하이 백성에게 기업으로 주었다.",
+    "refs": [
+      "앨 27:22–24"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-antionum",
+    "placeId": "antionum",
+    "collection": "bom",
+    "year": [
+      -74,
+      -74
+    ],
+    "circa": true,
+    "title": "조램인들이 앤티오눔에 모임",
+    "text": "조램인들이 앤티오눔이라 일컫는 땅에 함께 모였고, 그곳은 남방 광야와 닿아 있었다.",
+    "refs": [
+      "앨 31:3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/31?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-manti",
+    "placeId": "land-of-manti",
+    "collection": "bom",
+    "year": [
+      -74,
+      -74
+    ],
+    "circa": true,
+    "title": "레이맨인들이 맨타이로 향함",
+    "text": "레이맨인들이 맨타이 땅을 점령하려고 앤티오눔에서 광야로 들어가 시돈 강 발원지를 지나 돌아갔다.",
+    "refs": [
+      "앨 43:22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/43?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-moroni",
+    "placeId": "city-of-moroni",
+    "collection": "bom",
+    "year": [
+      -72,
+      -67
+    ],
+    "circa": true,
+    "title": "모로나이 성이 세워짐",
+    "text": "니파이인들이 한 성읍을 세우기 시작해 모로나이라 했고, 그곳은 동해 가까이 남쪽 레이맨인의 땅 경계 가까이에 있었다.",
+    "refs": [
+      "앨 50:13"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 제3니파이 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-bountiful",
+    "placeId": "land-of-bountiful",
+    "collection": "bom",
+    "year": [
+      -90,
+      -77
+    ],
+    "circa": true,
+    "title": "니파이인의 땅이 풍요 땅까지 이름",
+    "text": "니파이인들은 시돈 강 발원지에서 광야와 닿은 북쪽 땅을 차지했고, 북쪽으로는 풍요라 일컫는 땅에까지 이르렀다.",
+    "refs": [
+      "앨 22:29–33"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-desolation",
+    "placeId": "land-of-desolation",
+    "collection": "bom",
+    "year": [
+      -90,
+      -77
+    ],
+    "circa": true,
+    "title": "풍요 땅과 황무 땅의 경계",
+    "text": "니파이인의 땅이 북쪽으로 풍요 땅에 이르렀고, 그 땅은 황무라 일컫는 땅과 경계를 접했다.",
+    "refs": [
+      "앨 22:30–32"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-mulek",
+    "placeId": "land-of-mulek",
+    "collection": "bom",
+    "year": [
+      -29,
+      -23
+    ],
+    "circa": true,
+    "title": "북쪽 땅이 뮬레크라 불림",
+    "text": "남쪽 땅은 리하이, 북쪽 땅은 시드기야의 아들의 이름을 따라 뮬레크라 했다.",
+    "refs": [
+      "힐 6:10",
+      "옴 1:15–16"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-temple-bountiful",
+    "placeId": "temple-bountiful",
+    "collection": "bom",
+    "year": [
+      34,
+      34
+    ],
+    "circa": true,
+    "title": "풍요 땅의 성전에 모인 무리",
+    "text": "니파이 백성의 큰 무리가 풍요 땅의 성전 주위에 모여 서로 일어난 크고 기이한 변화를 이야기했다.",
+    "refs": [
+      "3니 11:1"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제3니파이 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/11?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-cumorah-bom",
+    "placeId": "cumorah-bom",
+    "collection": "bom",
+    "year": [
+      385,
+      385
+    ],
+    "circa": true,
+    "title": "니파이인이 쿠모라 땅에 모임",
+    "text": "몰몬이 쿠모라 땅에 니파이 백성을 모았고, 자신이 가진 기록을 쿠모라 산에 감추었다.",
+    "refs": [
+      "몰 6:2–6",
+      "이더 15:11"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "beit-lehi-proposed",
+    "placeId": "beit-lehi",
+    "collection": "bom",
+    "year": [
+      -600,
+      -600
+    ],
+    "circa": true,
+    "title": "리하이의 기업의 땅 후보지로 제안된 곳",
+    "text": "니파이전서는 리하이가 집과 기업의 땅, 금과 은을 두고 광야로 떠났고, 아들들이 나중에 기업의 땅으로 내려가 재물을 가져왔다고 기록한다. 일부 연구자는 이 유적을 그 후보지로 제안하지만, 이를 뒷받침하는 증거가 없다는 반론이 있으며 교회는 입장을 밝히지 않았다.",
+    "refs": [
+      "니전 1:4",
+      "니전 2:4",
+      "니전 3:16",
+      "니전 3:22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=kor"
+      },
+      {
+        "label": "BYU · Chadwick, \"Khirbet Beit Lei and the Book of Mormon: An Archaeologist's Evaluation\", Religious Educator 10/3 (영문)",
+        "url": "https://rsc.byu.edu/vol-10-no-3-2009/khirbet-beit-lei-book-mormon-archaeologists-evaluation"
+      },
+      {
+        "label": "기타 · Beit Lehi Foundation (영문)",
+        "url": "https://beitlehi.org/"
+      }
+    ]
+  }
+]

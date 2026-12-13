@@ -1,1 +1,190 @@
-[]
+[
+  {
+    "id": "valley-of-lemuel",
+    "nameKo": "레뮤엘의 골짜기",
+    "nameEn": "Valley of Lemuel",
+    "coord": [
+      34.8155516,
+      28.5967914
+    ],
+    "certainty": "probable",
+    "certaintyNote": "학자들의 제안 위치이며 교회 공식 위치가 아닙니다. 와디 타이브 알-이슴은 학자들이 내놓은 후보 하나이며 다른 제안도 있다. 지도의 점은 그 이름의 오늘날 지명(OpenStreetMap) 위치다.",
+    "summary": "리하이의 가족이 홍해 가까운 광야에서 사흘 길을 간 뒤 장막을 친, 물이 흐르는 골짜기.",
+    "background": "경전 안내서는 리하이를 주전 600년경 가족과 그를 따르는 사람들을 예루살렘에서 약속의 땅으로 인도한 히브리 선지자로 설명한다. 성경 사전은 남부 아라비아에 욕단 자손, 중부에 이스마엘 자손, 북부에 미디안 같은 떠돌이 부족이 살았다고 설명한다. 니파이전서는 리하이가 홍해 해안에 가까운 변경을 따라 내려가 사흘 만에 강 옆 골짜기에 장막을 쳤다고 기록한다. 리하이는 이 골짜기에 레뮤엘의 이름을 붙였다. 이곳에서 니파이는 형들과 함께 예루살렘으로 돌아가 놋쇠판을 얻어 왔다. 학자들은 아카바 만 남쪽 타북 지방의 와디 타이브 알-이슴을 후보로 제안한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 리하이, 니파이의 아버지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-father-of-nephi?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arabia, Arabians",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arabia?lang=eng"
+      },
+      {
+        "label": "기타 · Scripture Central: 리하이 여정 개관(영문)",
+        "url": "https://scripturecentral.org/evidence/book-of-mormon-evidence-overview-of-lehi-s-journey"
+      },
+      {
+        "label": "좌표 · OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/11871768499"
+      }
+    ],
+    "modern": {
+      "nameKo": "타이브 알-이슴 (와디)",
+      "nameEn": "Wadi Tayyib al-Ism",
+      "country": "사우디아라비아",
+      "note": "학자들의 제안 위치."
+    }
+  },
+  {
+    "id": "shazer",
+    "nameKo": "세이저",
+    "nameEn": "Shazer",
+    "coord": [
+      35.242029,
+      28.0306558
+    ],
+    "certainty": "probable",
+    "certaintyNote": "학자들의 제안 위치이며 교회 공식 위치가 아닙니다. 와디 아가르(와디 에슈-샤르마)는 하나의 제안이며, 지도의 점은 그 일대의 오늘날 마을 샤르마 위치다.",
+    "summary": "리하이 일행이 레뮤엘의 골짜기에서 거의 남남동으로 나흘을 가 장막을 치고 사냥한 곳.",
+    "background": "니파이전서는 일행이 레이맨 강을 건너 거의 남남동 방향으로 나흘 동안 여행한 뒤 이곳에 장막을 치고 세이저라 불렀다고 기록한다. 일행은 활과 화살로 양식을 잡은 뒤 홍해에 가까운 광야의 비옥한 지역을 따라 계속 나아갔다. 학자들은 와디 아가르(와디 에슈-샤르마) 일대를 후보로 제안한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arabia, Arabians",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arabia?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 홍해",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/red-sea?lang=kor"
+      },
+      {
+        "label": "기타 · Scripture Central: 리하이 여정 개관(영문)",
+        "url": "https://scripturecentral.org/evidence/book-of-mormon-evidence-overview-of-lehi-s-journey"
+      },
+      {
+        "label": "좌표 · OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/5796927641"
+      }
+    ],
+    "modern": {
+      "nameKo": "샤르마 일대 (와디 아가르)",
+      "nameEn": "Sharma / Wadi Agharr",
+      "country": "사우디아라비아",
+      "note": "학자들의 제안 위치."
+    }
+  },
+  {
+    "id": "nahom",
+    "nameKo": "네이홈",
+    "nameEn": "Nahom",
+    "coord": [
+      44.5,
+      15.75
+    ],
+    "certainty": "probable",
+    "certaintyNote": "학자들의 제안 위치이며 교회 공식 위치가 아닙니다. NHM 부족 이름과 네이홈을 연결하는 데에는 이견도 있다. 지도의 점은 님 지구의 중심 좌표다.",
+    "summary": "이스마엘이 죽어 묻힌 곳. 이곳에서 일행은 큰 슬픔과 불평을 겪었다.",
+    "background": "니파이전서는 이스마엘이 죽어 네이홈이라 하는 곳에 묻혔고, 그의 딸들이 슬퍼하며 불평했다고 기록한다. 이후 일행은 거의 동쪽으로 방향을 바꾸었다. 학자들은 예멘 사나 북동쪽 님(NHM) 부족 지역을 후보로 제안하며, 그 지역 제단 비문에 NHM이라는 이름이 나온다는 점을 근거로 든다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arabia, Arabians",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arabia?lang=eng"
+      },
+      {
+        "label": "BYU · Aston, \"A History of NaHoM\", BYU Studies (영문)",
+        "url": "https://byustudies.byu.edu/article/a-history-of-nahom"
+      },
+      {
+        "label": "BYU · Aston, \"Across Arabia with Lehi and Sariah\", JBMS 15/2 (영문)",
+        "url": "https://scholarsarchive.byu.edu/jbms/vol15/iss2/4"
+      },
+      {
+        "label": "기타 · Scripture Central: 리하이 여정 개관(영문)",
+        "url": "https://scripturecentral.org/evidence/book-of-mormon-evidence-overview-of-lehi-s-journey"
+      },
+      {
+        "label": "기타 · Wikipedia: Nahom (영문)",
+        "url": "https://en.wikipedia.org/wiki/Nahom"
+      },
+      {
+        "label": "좌표 · Wikipedia: Nihm district (영문)",
+        "url": "https://en.wikipedia.org/wiki/Nihm_District"
+      }
+    ],
+    "modern": {
+      "nameKo": "님 지구 (Nihm)",
+      "nameEn": "Nihm District",
+      "country": "예멘",
+      "note": "학자들의 제안 위치. 사나 북동쪽."
+    }
+  },
+  {
+    "id": "bountiful-arabia",
+    "nameKo": "풍요 (아라비아의 바닷가)",
+    "nameEn": "Bountiful (Arabia)",
+    "coord": [
+      53.336553,
+      16.730079
+    ],
+    "certainty": "probable",
+    "certaintyNote": "학자들의 제안 위치이며 교회 공식 위치가 아닙니다. 후보로는 코르 카르포트(와디 사이크 어귀)가 가장 자주 거론되며, 코르 로리 등 다른 제안도 있다. 지도의 점은 와디 사이크 지점이다.",
+    "summary": "과실과 들꿀이 풍성하여 풍요라 부른 바닷가. 리하이 일행이 여러 해의 광야 생활 끝에 이른 곳.",
+    "background": "니파이전서는 일행이 팔 년 동안 광야에 머문 끝에 과실과 들꿀이 풍성한 땅에 이르러 풍요라 불렀고, 바닷가에 장막을 쳤다고 기록한다. 학자들은 오만 도파르 지방의 코르 카르포트(와디 사이크 어귀)와 살랄라 인근의 코르 로리 등을 후보로 제안한다. 아메리카로 건너가는 항해는 이 지도에 그리지 않는다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 리하이, 니파이의 아버지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-father-of-nephi?lang=kor"
+      },
+      {
+        "label": "BYU · Aston, \"Across Arabia with Lehi and Sariah\", JBMS 15/2 (영문)",
+        "url": "https://scholarsarchive.byu.edu/jbms/vol15/iss2/4"
+      },
+      {
+        "label": "기타 · Scripture Central: 리하이 여정 개관(영문)",
+        "url": "https://scripturecentral.org/evidence/book-of-mormon-evidence-overview-of-lehi-s-journey"
+      },
+      {
+        "label": "좌표 · OpenStreetMap",
+        "url": "https://www.openstreetmap.org/node/6936997032"
+      }
+    ],
+    "modern": {
+      "nameKo": "와디 사이크 일대 (코르 카르포트 후보)",
+      "nameEn": "Wadi Sayq / Khor Kharfot",
+      "country": "오만",
+      "note": "학자들의 제안 위치. 도파르 지방."
+    }
+  }
+]
