@@ -20,8 +20,18 @@
       {
         "label": "성구 안내서: 예루살렘",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jerusalem?lang=kor"
+      },
+      {
+        "label": "Wikipedia: East Jerusalem (영문)",
+        "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "예루살렘 (구시가)",
+      "nameEn": "Jerusalem (Old City)",
+      "country": "이스라엘",
+      "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
   },
   {
     "id": "bethlehem",
@@ -59,8 +69,17 @@
       {
         "label": "BYU Studies: When Was Jesus Born? (영문)",
         "url": "https://byustudies.byu.edu/article/when-was-jesus-born-a-response-to-a-recent-proposal"
+      },
+      {
+        "label": "Wikipedia: Bethlehem (영문)",
+        "url": "https://en.wikipedia.org/wiki/Bethlehem"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "베들레헴",
+      "nameEn": "Bethlehem (Beit Lahm)",
+      "country": "팔레스타인 (서안 지구)"
+    }
   },
   {
     "id": "nazareth",
@@ -84,7 +103,12 @@
         "label": "복음 자료실: 누가복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "나사렛",
+      "nameEn": "Nazareth (an-Nasira)",
+      "country": "이스라엘"
+    }
   },
   {
     "id": "cana",
@@ -121,7 +145,13 @@
         "label": "BYU RSC: Understanding the Physical and Metaphysical Geography of the New Testament (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "크파르 카나",
+      "nameEn": "Kafr Kanna",
+      "country": "이스라엘",
+      "note": "추정 위치. 호르밧 카나(키르벳 카나) 등 다른 후보지도 있다."
+    }
   },
   {
     "id": "capernaum",
@@ -156,7 +186,12 @@
         "label": "복음 자료실: 누가복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "텔 훔 (유적)",
+      "nameEn": "Tell Hum (Capernaum)",
+      "country": "이스라엘"
+    }
   },
   {
     "id": "bethsaida",
@@ -189,7 +224,13 @@
         "label": "복음 자료실: 누가복음 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/9?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "엣텔 (유적)",
+      "nameEn": "et-Tell",
+      "country": "이스라엘",
+      "note": "추정 위치. 엘-아라지, 엘-메스아디예 등 다른 후보지도 있다."
+    }
   },
   {
     "id": "sea-of-galilee",
@@ -228,7 +269,12 @@
         "label": "복음 자료실: 마태복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "갈릴리 호수 (키네레트 호)",
+      "nameEn": "Sea of Galilee (Lake Kinneret)",
+      "country": "이스라엘"
+    }
   },
   {
     "id": "nain",
@@ -256,7 +302,12 @@
         "label": "복음 자료실: 누가복음 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "네인",
+      "nameEn": "Nein",
+      "country": "이스라엘"
+    }
   },
   {
     "id": "caesarea-philippi",
@@ -290,8 +341,18 @@
       {
         "label": "복음 자료실: 마태복음 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=kor"
+      },
+      {
+        "label": "Wikipedia: Banias (영문)",
+        "url": "https://en.wikipedia.org/wiki/Banias"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "바니아스 (유적)",
+      "nameEn": "Banias",
+      "country": "이스라엘 (골란 고원)",
+      "note": "골란 고원은 이스라엘이 통치하지만 국제적으로는 시리아 영토로 본다."
+    }
   },
   {
     "id": "mount-of-transfiguration",
@@ -327,8 +388,18 @@
       {
         "label": "교회 교재 Jesus the Christ 23장: 변형 (영문)",
         "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-23?lang=eng"
+      },
+      {
+        "label": "Wikipedia: Mount Hermon (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mount_Hermon"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "헤르몬 산",
+      "nameEn": "Mount Hermon",
+      "country": "레바논·시리아 국경",
+      "note": "이 지도는 헤르몬 산을 기준으로 한다. 다볼 산 등 다른 후보도 제안된다."
+    }
   },
   {
     "id": "sychar",
@@ -357,7 +428,13 @@
         "label": "복음 자료실: 요한복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "아스카르",
+      "nameEn": "Askar",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "나블루스 인근."
+    }
   },
   {
     "id": "bethany-beyond-jordan",
@@ -386,7 +463,13 @@
         "label": "복음 자료실: 요한복음 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "알-마그타스 (유적)",
+      "nameEn": "Al-Maghtas",
+      "country": "요르단",
+      "note": "추정 위치. 요단 강 서안(이스라엘·서안 지구) 쪽 지점도 같은 곳으로 전해진다."
+    }
   },
   {
     "id": "tyre",
@@ -418,7 +501,12 @@
         "label": "복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "티레 (수르)",
+      "nameEn": "Tyre (Sour)",
+      "country": "레바논"
+    }
   },
   {
     "id": "sidon",
@@ -446,7 +534,12 @@
         "label": "복음 자료실: 사도행전 27장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "시돈 (사이다)",
+      "nameEn": "Sidon (Saida)",
+      "country": "레바논"
+    }
   },
   {
     "id": "jericho",
@@ -486,8 +579,18 @@
       {
         "label": "복음 자료실: 누가복음 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/19?lang=kor"
+      },
+      {
+        "label": "Wikipedia: Tulul Abu el-Alayiq (영문)",
+        "url": "https://en.wikipedia.org/wiki/Tulul_Abu_el-Alayiq"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "텔 엘-알라이크 (유적)",
+      "nameEn": "Tulul Abu el-Alayiq (Tell el-Alayiq)",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "신약 시대 헤롯의 여리고 유적. 구약의 여리고는 텔 에스-술탄(Tell es-Sultan)이다."
+    }
   },
   {
     "id": "bethany",
@@ -524,7 +627,12 @@
         "label": "복음 자료실: 요한복음 12장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "알-아이자리야",
+      "nameEn": "al-Eizariya",
+      "country": "팔레스타인 (서안 지구)"
+    }
   },
   {
     "id": "mount-of-olives",
@@ -563,8 +671,18 @@
       {
         "label": "복음 자료실: 마태복음 24장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=kor"
+      },
+      {
+        "label": "Wikipedia: East Jerusalem (영문)",
+        "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "올리브 산",
+      "nameEn": "Mount of Olives",
+      "country": "이스라엘",
+      "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
   },
   {
     "id": "gethsemane",
@@ -604,8 +722,18 @@
       {
         "label": "복음 자료실: 마태복음 26장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
+      },
+      {
+        "label": "Wikipedia: East Jerusalem (영문)",
+        "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "겟세마네 (올리브 산 기슭)",
+      "nameEn": "Gethsemane",
+      "country": "이스라엘",
+      "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
   },
   {
     "id": "golgotha",
@@ -616,7 +744,7 @@
       31.778444
     ],
     "certainty": "probable",
-    "certaintyNote": "성묘 교회 자리가 전통적이고 가장 널리 받아들여지는 후보이다. 19세기에 성 북쪽의 해골 모양 언덕(고든의 갈보리)과 동산 무덤이 대안으로 제안되었으며, BYU RSC 글은 동산 무덤이 고고학적 기준에 맞지 않는다고 본다. OpenBible도 고든의 갈보리를 낮은 점수의 후보로 둔다.",
+    "certaintyNote": "성묘 교회 자리가 전통적이고 가장 널리 받아들여지는 후보이다. 19세기에 성 북쪽의 해골 모양 언덕(고든의 갈보리)과 동산 무덤이 대안으로 제안되었으며, BYU RSC 글은 해골 모양 지형 자체는 골고다였을 가능성이 높다고 긍정적으로 보지만, 동산 무덤은 고고학적 기준에 맞지 않는다고 본다. OpenBible도 고든의 갈보리를 낮은 점수의 후보로 둔다.",
     "summary": "예수 그리스도께서 십자가에 못 박히신 곳. '해골의 곳'이라는 뜻.",
     "background": "성경 사전은 골고다를 '해골'이라는 뜻의 아람어 이름으로, 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다. 이름의 유래는 분명하지 않다. 십자가 연도는 학자마다 달라, BYU Studies는 AD 30년을 다수 견해로 소개하고 교회 Ensign 연표는 33년으로 표시한다. 이 지도는 마지막 주를 33년경으로 표시했다.",
     "photos": [
@@ -657,8 +785,18 @@
       {
         "label": "Ensign 2020년 1월: Seeing the Lord's Hand (영문)",
         "url": "https://www.churchofjesuschrist.org/study/ensign/2020/01/seeing-the-lords-hand?lang=eng"
+      },
+      {
+        "label": "Wikipedia: East Jerusalem (영문)",
+        "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "성묘 교회",
+      "nameEn": "Church of the Holy Sepulchre",
+      "country": "이스라엘",
+      "note": "전통적 위치. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
   },
   {
     "id": "damascus",
@@ -698,7 +836,12 @@
         "label": "복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "다마스쿠스",
+      "nameEn": "Damascus",
+      "country": "시리아"
+    }
   },
   {
     "id": "lydda",
@@ -721,8 +864,17 @@
       {
         "label": "복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "Wikipedia: Lod (영문)",
+        "url": "https://en.wikipedia.org/wiki/Lod"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "로드",
+      "nameEn": "Lod",
+      "country": "이스라엘"
+    }
   },
   {
     "id": "joppa",
@@ -761,7 +913,12 @@
         "label": "복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "야파 (텔아비브-야파)",
+      "nameEn": "Jaffa",
+      "country": "이스라엘"
+    }
   },
   {
     "id": "caesarea",
@@ -789,7 +946,12 @@
         "label": "복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "카이사레아 마리티마 (유적)",
+      "nameEn": "Caesarea Maritima",
+      "country": "이스라엘"
+    }
   },
   {
     "id": "samaria",
@@ -821,8 +983,17 @@
       {
         "label": "복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "Wikipedia: Sebastia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Sebastia,_Nablus"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "세바스티야 (유적)",
+      "nameEn": "Sebastia",
+      "country": "팔레스타인 (서안 지구)"
+    }
   },
   {
     "id": "gaza",
@@ -850,8 +1021,17 @@
       {
         "label": "복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "Wikipedia: Gaza City (영문)",
+        "url": "https://en.wikipedia.org/wiki/Gaza_City"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "가자",
+      "nameEn": "Gaza City",
+      "country": "팔레스타인 (가자 지구)"
+    }
   },
   {
     "id": "ashdod",
@@ -879,7 +1059,12 @@
         "label": "복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "텔 아슈도드 (유적)",
+      "nameEn": "Tel Ashdod",
+      "country": "이스라엘"
+    }
   },
   {
     "id": "antioch-syria",
@@ -907,7 +1092,12 @@
         "label": "복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "안타키아",
+      "nameEn": "Antakya",
+      "country": "튀르키예"
+    }
   },
   {
     "id": "seleucia",
@@ -930,7 +1120,17 @@
       {
         "label": "복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "Wikipedia: Seleucia Pieria (영문)",
+        "url": "https://en.wikipedia.org/wiki/Seleucia_Pieria"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "세레우키아 피에리아 (유적)",
+      "nameEn": "Seleucia Pieria",
+      "country": "튀르키예",
+      "note": "체블리크 인근."
+    }
   }
 ]

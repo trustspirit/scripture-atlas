@@ -32,7 +32,12 @@
         "label": "복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "타르수스",
+      "nameEn": "Tarsus",
+      "country": "튀르키예"
+    }
   },
   {
     "id": "salamis",
@@ -56,7 +61,13 @@
         "label": "복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "살라미스 (유적)",
+      "nameEn": "Salamis",
+      "country": "키프로스",
+      "note": "파마구스타 인근."
+    }
   },
   {
     "id": "paphos",
@@ -80,7 +91,12 @@
         "label": "복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "파포스 (네아 파포스 유적)",
+      "nameEn": "Paphos (Nea Paphos)",
+      "country": "키프로스"
+    }
   },
   {
     "id": "perga",
@@ -108,7 +124,12 @@
         "label": "복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "페르게 (유적)",
+      "nameEn": "Perge",
+      "country": "튀르키예"
+    }
   },
   {
     "id": "antioch-pisidia",
@@ -136,7 +157,13 @@
         "label": "복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "피시디아 안티오키아 (유적)",
+      "nameEn": "Antioch of Pisidia",
+      "country": "튀르키예",
+      "note": "얄바츠 인근."
+    }
   },
   {
     "id": "iconium",
@@ -164,7 +191,12 @@
         "label": "복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "콘야",
+      "nameEn": "Konya",
+      "country": "튀르키예"
+    }
   },
   {
     "id": "lystra",
@@ -192,7 +224,13 @@
         "label": "복음 자료실: 사도행전 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "리스트라 (유적)",
+      "nameEn": "Lystra",
+      "country": "튀르키예",
+      "note": "하투나사라이 인근."
+    }
   },
   {
     "id": "derbe",
@@ -217,7 +255,13 @@
         "label": "복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "데르베 (유적)",
+      "nameEn": "Derbe (Kerti Hüyük)",
+      "country": "튀르키예",
+      "note": "추정 위치. 데브리 셰히리 등 다른 후보지도 있다."
+    }
   },
   {
     "id": "attalia",
@@ -241,7 +285,12 @@
         "label": "복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "안탈리아",
+      "nameEn": "Antalya",
+      "country": "튀르키예"
+    }
   },
   {
     "id": "troas",
@@ -269,7 +318,12 @@
         "label": "복음 자료실: 사도행전 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "알렉산드리아 트로아스 (유적)",
+      "nameEn": "Alexandria Troas",
+      "country": "튀르키예"
+    }
   },
   {
     "id": "philippi",
@@ -304,7 +358,12 @@
         "label": "복음 자료실: 사도행전 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "필리피 (유적)",
+      "nameEn": "Philippi",
+      "country": "그리스"
+    }
   },
   {
     "id": "thessalonica",
@@ -332,7 +391,12 @@
         "label": "복음 자료실: 사도행전 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "테살로니키",
+      "nameEn": "Thessaloniki",
+      "country": "그리스"
+    }
   },
   {
     "id": "berea",
@@ -356,7 +420,12 @@
         "label": "복음 자료실: 사도행전 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "베리아",
+      "nameEn": "Veria",
+      "country": "그리스"
+    }
   },
   {
     "id": "athens",
@@ -391,7 +460,12 @@
         "label": "복음 자료실: 사도행전 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "아테네",
+      "nameEn": "Athens",
+      "country": "그리스"
+    }
   },
   {
     "id": "corinth",
@@ -426,7 +500,12 @@
         "label": "복음 자료실: 사도행전 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "고대 코린토스 (유적)",
+      "nameEn": "Ancient Corinth",
+      "country": "그리스"
+    }
   },
   {
     "id": "ephesus",
@@ -461,7 +540,13 @@
         "label": "복음 자료실: 사도행전 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/19?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "에페소스 (유적)",
+      "nameEn": "Ephesus",
+      "country": "튀르키예",
+      "note": "셀추크 인근."
+    }
   },
   {
     "id": "miletus",
@@ -485,7 +570,12 @@
         "label": "복음 자료실: 사도행전 20장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "밀레토스 (유적)",
+      "nameEn": "Miletus",
+      "country": "튀르키예"
+    }
   },
   {
     "id": "fair-havens",
@@ -509,7 +599,13 @@
         "label": "복음 자료실: 사도행전 27장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "칼로이 리메네스",
+      "nameEn": "Kaloi Limenes",
+      "country": "그리스",
+      "note": "크레타 섬 남해안."
+    }
   },
   {
     "id": "malta",
@@ -540,7 +636,12 @@
         "label": "복음 자료실: 사도행전 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "몰타",
+      "nameEn": "Malta",
+      "country": "몰타"
+    }
   },
   {
     "id": "syracuse",
@@ -564,7 +665,12 @@
         "label": "복음 자료실: 사도행전 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "시라쿠사",
+      "nameEn": "Syracuse (Siracusa)",
+      "country": "이탈리아"
+    }
   },
   {
     "id": "puteoli",
@@ -595,7 +701,12 @@
         "label": "복음 자료실: 사도행전 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "포추올리",
+      "nameEn": "Pozzuoli",
+      "country": "이탈리아"
+    }
   },
   {
     "id": "rome",
@@ -635,6 +746,11 @@
         "label": "복음 자료실: 사도행전 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "로마",
+      "nameEn": "Rome",
+      "country": "이탈리아"
+    }
   }
 ]

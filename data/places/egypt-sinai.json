@@ -22,6 +22,11 @@
         "label": "복음 자료실: 마태복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
       }
-    ]
+    ],
+    "modern": {
+      "nameKo": "이집트",
+      "nameEn": "Egypt",
+      "country": "이집트"
+    }
   }
 ]
