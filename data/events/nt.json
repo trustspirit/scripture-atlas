@@ -1,0 +1,15 @@
+[
+  {
+    "id": "jesus-birth",
+    "placeId": "bethlehem",
+    "collection": "nt",
+    "year": [-5, -5],
+    "circa": true,
+    "title": "예수 그리스도의 탄생",
+    "text": "예수 그리스도께서 베들레헴에서 태어나신 사건.",
+    "refs": ["눅 2:1–7"],
+    "sources": [
+      { "label": "복음 도서관: 누가복음 2장", "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor" }
+    ]
+  }
+]

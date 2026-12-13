@@ -1,0 +1,30 @@
+[
+  {
+    "id": "jerusalem",
+    "nameKo": "예루살렘",
+    "nameEn": "Jerusalem",
+    "coord": [35.2163, 31.7784],
+    "certainty": "known",
+    "summary": "유다 왕국의 수도이자 성전이 있던 도시.",
+    "background": "구약 시대부터 신약 시대에 이르기까지 이스라엘 신앙의 중심지였다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      { "label": "OpenBible.info Bible Geocoding (CC BY 4.0)", "url": "https://www.openbible.info/geo/" }
+    ]
+  },
+  {
+    "id": "bethlehem",
+    "nameKo": "베들레헴",
+    "nameEn": "Bethlehem",
+    "coord": [35.2025, 31.7054],
+    "certainty": "known",
+    "summary": "예루살렘 남쪽에 있는 작은 성읍. 예수 그리스도께서 탄생하신 곳.",
+    "background": "다윗의 성읍으로 불렸다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      { "label": "OpenBible.info Bible Geocoding (CC BY 4.0)", "url": "https://www.openbible.info/geo/" }
+    ]
+  }
+]
