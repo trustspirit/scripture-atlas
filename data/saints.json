@@ -185,9 +185,10 @@
     ],
     "placeIds": [
       "fayette-ny",
-      "harmony-pa"
+      "harmony-pa",
+      "kirtland-oh"
     ],
-    "summary": "조직 직후 페이에트와 콜스빌에서 침례가 이어지지만 반대가 거세지고, 선교사들이 서부로 떠난다.",
+    "summary": "조직 직후 페이에트와 콜스빌에서 침례가 이어지지만 반대가 거세지고, 서부로 떠난 선교사들이 커틀랜드에서 시드니 리그돈을 만난다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor",
     "sources": [
       {
@@ -771,6 +772,7 @@
     ],
     "placeIds": [
       "nauvoo-il",
+      "benbow-farm",
       "mount-of-olives"
     ],
     "summary": "영국 개종자들이 나부로 모여들고, 올슨 하이드는 1841년 10월 예루살렘의 감람산에 오른다.",
@@ -1080,6 +1082,27 @@
     ]
   },
   {
+    "id": "saints-2-06",
+    "volume": 2,
+    "chapter": 6,
+    "titleKo": "일곱 우레가 울리듯",
+    "year": [
+      1847,
+      1847
+    ],
+    "placeIds": [
+      "winter-quarters-ne"
+    ],
+    "summary": "윈터쿼터스로 돌아온 브리검 영이 제일회장단 재조직을 제안하고, 1847년 12월 27일 미주리강 동편 대회에서 회장으로 지지된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/06-seven-thunders-rolling?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 6장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/06-seven-thunders-rolling?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-07",
     "volume": 2,
     "chapter": 7,
@@ -1194,7 +1217,8 @@
       1877
     ],
     "placeIds": [
-      "st-george-ut"
+      "st-george-ut",
+      "salt-lake-valley"
     ],
     "summary": "1877년 1월 1일 세인트조지 성전 일부가 헌납되어 죽은 자를 위한 엔다우먼트가 처음 행해진다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/28-until-the-coming-of-the-son-of-man?lang=kor",
@@ -1291,23 +1315,87 @@
     ]
   },
   {
+    "id": "saints-3-05",
+    "volume": 3,
+    "chapter": 5,
+    "titleKo": "필수적인 준비 사항",
+    "year": [
+      1898,
+      1899
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "st-george-ut"
+    ],
+    "summary": "1898년 로렌조 스노우가 교회 회장으로 지지되고, 1899년 5월 세인트조지를 찾아가 성도들에게 십일조에 대해 말한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 5장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-3-07",
     "volume": 3,
     "chapter": 7,
     "titleKo": "심문 대상",
     "year": [
       1901,
-      1901
+      1904
     ],
     "placeIds": [
       "salt-lake-valley"
     ],
-    "summary": "조지 큐 캐넌의 건강이 나빠진 가운데, 1901년 조셉 에프 스미스가 교회의 제6대 회장으로 지지된다.",
+    "summary": "1901년 제6대 회장이 된 조셉 에프 스미스가 1904년 워싱턴의 스무트 청문회에서 닷새 동안 증언하고, 4월 대회에서 새 성명서를 낭독한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/07-on-trial?lang=kor",
     "sources": [
       {
         "label": "교회 · 「성도들」 3권 7장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/07-on-trial?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-08",
+    "volume": 3,
+    "chapter": 8,
+    "titleKo": "계시의 반석",
+    "year": [
+      1904,
+      1906
+    ],
+    "placeIds": [
+      "sharon-vt"
+    ],
+    "summary": "스무트 청문회가 이어지는 가운데, 1905년 12월 조셉 에프 스미스 회장이 버몬트주 샤론의 조셉 스미스 탄생지에 기념비를 헌납한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 8장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-11",
+    "volume": 3,
+    "chapter": 11,
+    "titleKo": "너무도 무거운",
+    "year": [
+      1914,
+      1915
+    ],
+    "placeIds": [
+      "laie-hi"
+    ],
+    "summary": "제1차 세계 대전으로 유럽 성도들이 고난을 겪는 가운데, 1915년 조셉 에프 스미스 회장이 하와이 라이에에서 성전 부지를 헌납한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/11-too-heavy?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 11장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/11-too-heavy?lang=kor"
       }
     ]
   },
@@ -1339,7 +1427,7 @@
     "titleKo": "빛과 희망의 샘",
     "year": [
       1918,
-      1919
+      1921
     ],
     "placeIds": [
       "salt-lake-valley"
@@ -1350,6 +1438,27 @@
       {
         "label": "교회 · 「성도들」 3권 14장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-36",
+    "volume": 3,
+    "chapter": 36,
+    "titleKo": "기도하는 마음으로 신중하게",
+    "year": [
+      1951,
+      1952
+    ],
+    "placeIds": [
+      "bern-ch"
+    ],
+    "summary": "제일회장단이 영국과 함께 스위스에도 성전을 짓기로 결정하고, 1952년 맥케이 회장이 유럽을 순방한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 36장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor"
       }
     ]
   },
@@ -1381,7 +1490,7 @@
     "titleKo": "중요한 건 시간",
     "year": [
       1966,
-      1967
+      1968
     ],
     "placeIds": [
       "new-york-city",
@@ -1424,7 +1533,7 @@
     "titleKo": "영원한 성약을 기뻐하며",
     "year": [
       1972,
-      1972
+      1973
     ],
     "placeIds": [
       "jerusalem"
@@ -1487,7 +1596,7 @@
     "titleKo": "놀랍고 경이로운 방법",
     "year": [
       1979,
-      1979
+      1980
     ],
     "placeIds": [
       "mount-of-olives"
