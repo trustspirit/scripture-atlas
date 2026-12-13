@@ -33,7 +33,7 @@
     ],
     "certainty": "known",
     "summary": "예루살렘 남쪽에 있는 작은 성읍. 예수 그리스도께서 탄생하신 곳.",
-    "background": "다윗의 성읍으로 불렸다.",
+    "background": "다윗의 성읍으로 불렸다. 예수 그리스도의 탄생 연도는 학자마다 달라 기원전 6~4년 사이로 보며, 헤롯 대왕이 기원전 4년에 죽었다는 견해가 널리 받아들여진다. BYU Studies의 한 글은 기원전 5년 12월경을 제안한다. 이 지도는 기원전 5년경으로 표시했다.",
     "photos": [
       {
         "file": "Church of the Nativity (Bethlehem) 03.jpg",
@@ -51,6 +51,14 @@
       {
         "label": "복음 자료실: 누가복음 2장 (다윗의 성읍, 눅 2:4)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "BYU Studies: Dating the Birth of Christ (영문)",
+        "url": "https://byustudies.byu.edu/article/dating-the-birth-of-christ"
+      },
+      {
+        "label": "BYU Studies: When Was Jesus Born? (영문)",
+        "url": "https://byustudies.byu.edu/article/when-was-jesus-born-a-response-to-a-recent-proposal"
       }
     ]
   },
@@ -87,7 +95,7 @@
       32.8222
     ],
     "certainty": "probable",
-    "certaintyNote": "호르밧 카나가 유력한 후보이나, 전통적으로는 나사렛 북동쪽의 케파르 카나(Kafr Kanna)를 가나로 보기도 한다.",
+    "certaintyNote": "OpenBible의 최선 후보인 호르밧 카나(키르벳 카나)에 점을 찍었다. BYU RSC 글은 가나를 키르벳 카나로 보는 최근 연구를 소개한다. 관광객이 찾는 전통적 장소는 나사렛 인근의 케프르 켄나(Kefr Kenna)이나, BAS는 그곳에 로마 시대 유적이 없다고 지적한다.",
     "summary": "갈릴리의 마을. 예수 그리스도께서 첫 번째 표적을 행하신 곳.",
     "background": "요한복음은 가나의 혼례(요 2:1–11)와 왕의 신하의 아들을 고치신 일(요 4:46–54)을 기록한다. 이 지도는 OpenBible의 최선 후보인 호르밧 카나(Horbat Qana)에 점을 찍었다.",
     "photos": [],
@@ -100,6 +108,18 @@
       {
         "label": "복음 자료실: 요한복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=kor"
+      },
+      {
+        "label": "Biblical Archaeology Society: Where Did Jesus Turn Water into Wine? (영문)",
+        "url": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/biblical-archaeology-places/where-did-jesus-turn-water-into-wine/"
+      },
+      {
+        "label": "Biblical Archaeology Society: A Wedding at Cana—Whose and Where? (영문)",
+        "url": "https://www.biblicalarchaeology.org/daily/people-cultures-in-the-bible/jesus-historical-jesus/mark-and-john-a-wedding-at-cana-whose-and-where/"
+      },
+      {
+        "label": "BYU RSC: Understanding the Physical and Metaphysical Geography of the New Testament (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ]
   },
@@ -282,14 +302,14 @@
       33.4
     ],
     "certainty": "probable",
-    "certaintyNote": "산 이름이 성경에 없다. 가이사랴 빌립보에 가까운 헤르몬 산을 제안하는 견해가 있으나 전통적으로는 다볼 산이 지목되어 왔다. 이 지도는 헤르몬 산에 표시했다.",
+    "certaintyNote": "성경은 산 이름을 밝히지 않는다. 교회 성경 지도는 헤르몬 산으로 보는 사람도, 다볼 산으로 보는 사람도 있다고 하고, 교회 교재 Jesus the Christ 23장은 다볼 산이 전통적 지목이었으나 지금은 헤르몬 산이 일반적으로 여겨진다고 한다. 지도의 점은 제안된 장소 중 헤르몬 산을 편집상 선택해 표시한 것이며(좌표는 OpenBible의 헤르몬 산), OpenBible이 변형의 산을 식별한 것은 아니다.",
     "summary": "예수 그리스도께서 베드로, 야고보, 요한 앞에서 영광스러운 모습으로 변형되신 높은 산.",
     "background": "복음서는 산의 이름을 밝히지 않고 '높은 산'이라고만 기록한다. 마태복음은 이 일을 가이사랴 빌립보에서의 사건 직후에 기록한다. 성경 사전은 이 일에서 베드로, 야고보, 요한이 신권의 열쇠를 받았다고 설명한다.",
     "photos": [],
     "links": [],
     "sources": [
       {
-        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0) — 헤르몬 산 좌표만 사용",
         "url": "https://www.openbible.info/geo/"
       },
       {
@@ -299,6 +319,14 @@
       {
         "label": "복음 자료실: 마태복음 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/17?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 성경 지도 11. 신약 시대의 성지 (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=eng"
+      },
+      {
+        "label": "교회 교재 Jesus the Christ 23장: 변형 (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/jesus-the-christ/chapter-23?lang=eng"
       }
     ]
   },
@@ -311,7 +339,7 @@
       32.21776
     ],
     "certainty": "probable",
-    "certaintyNote": "오늘날의 아스카르(Askar)가 유력한 후보이나, 인근 세겜(텔 발라타) 일대로 보는 견해도 있다.",
+    "certaintyNote": "OpenBible은 아스카르(Askar)를 최선 후보로 보고, 세겜(Shechem)의 다른 이름일 가능성은 낮은 점수로 제시한다. 성경 사전은 수가 항목에서 세겜을 참조하라고 한다.",
     "summary": "사마리아의 동네. 야곱의 우물 곁에서 예수 그리스도께서 사마리아 여인과 말씀하신 곳.",
     "background": "성경 사전은 수가를 야곱의 우물이 있던 곳으로 설명하고 세겜을 참조하라고 한다. 요한복음 4장은 사마리아를 지나시던 예수 그리스도께서 수가라는 동네에 이르셨다고 기록한다.",
     "photos": [],
@@ -588,9 +616,9 @@
       31.778444
     ],
     "certainty": "probable",
-    "certaintyNote": "전통적으로 성묘 교회 자리로 본다. 성 북쪽의 동산 무덤(Garden Tomb) 일대를 지목하는 견해도 있다.",
+    "certaintyNote": "성묘 교회 자리가 전통적이고 가장 널리 받아들여지는 후보이다. 19세기에 성 북쪽의 해골 모양 언덕(고든의 갈보리)과 동산 무덤이 대안으로 제안되었으며, BYU RSC 글은 동산 무덤이 고고학적 기준에 맞지 않는다고 본다. OpenBible도 고든의 갈보리를 낮은 점수의 후보로 둔다.",
     "summary": "예수 그리스도께서 십자가에 못 박히신 곳. '해골의 곳'이라는 뜻.",
-    "background": "성경 사전은 골고다를 '해골'이라는 뜻의 아람어 이름으로, 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다. 이름의 유래는 분명하지 않다.",
+    "background": "성경 사전은 골고다를 '해골'이라는 뜻의 아람어 이름으로, 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다. 이름의 유래는 분명하지 않다. 십자가 연도는 학자마다 달라, BYU Studies는 AD 30년을 다수 견해로 소개하고 교회 Ensign 연표는 33년으로 표시한다. 이 지도는 마지막 주를 33년경으로 표시했다.",
     "photos": [
       {
         "file": "Church of the Holy Sepulchre.jpg",
@@ -617,6 +645,18 @@
       {
         "label": "복음 자료실: 마태복음 27장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
+      },
+      {
+        "label": "BYU RSC: Revisiting Golgotha and the Garden Tomb (영문)",
+        "url": "https://rsc.byu.edu/vol-4-no-1-2003/revisiting-golgotha-garden-tomb"
+      },
+      {
+        "label": "BYU Studies: Dating the Death of Jesus Christ (영문)",
+        "url": "https://byustudies.byu.edu/article/dating-the-death-of-jesus-christ"
+      },
+      {
+        "label": "Ensign 2020년 1월: Seeing the Lord's Hand (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2020/01/seeing-the-lords-hand?lang=eng"
       }
     ]
   },
