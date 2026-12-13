@@ -65,3 +65,46 @@ test('saints place integrity', () => {
   const c = { id: 'saints-1-01', volume: 1, chapter: 1, titleKo: '', year: [1805, 1805], placeIds: ['nope'], summary: '', url: 'https://x', sources: src };
   assert.ok(has(validate(ds({ saints: [c] })), 'unknown place: nope in saints saints-1-01'));
 });
+
+test('null coord requires unknown certainty', () => {
+  const errs = validate(ds({ places: [place({ coord: null, certainty: 'known' })] }));
+  assert.ok(has(errs, 'null coord requires unknown certainty: p1'));
+});
+
+test('year start after end', () => {
+  assert.ok(has(validate(ds({ events: [event({ year: [30, 10] })] })), 'year start after end in event e1'));
+});
+
+test('does not throw on malformed input', () => {
+  const bad = ds({
+    places: [null, place({ sources: undefined })],
+    events: [null, event({ year: undefined })],
+    journeys: [null, { id: 'j', collection: 'nt', stops: [null, { placeId: 'p1' }] }],
+    hymns: [{ id: 'h', places: [null] }],
+    saints: [{ id: 's' }],
+  });
+  let errs;
+  assert.doesNotThrow(() => { errs = validate(bad); });
+  assert.ok(errs.length > 0);
+  assert.doesNotThrow(() => validate({}));
+  assert.doesNotThrow(() => validate(null));
+});
+
+test('invalid certainty enums', () => {
+  assert.ok(has(validate(ds({ places: [place({ certainty: 'certain' })] })), 'invalid certainty: certain in place p1'));
+  const j = { id: 'j1', collection: 'nt', title: 't', year: [30, 31], summary: '', certainty: 'sure', stops: [{ placeId: 'p1', note: '', certainty: 'maybe' }], sources: src };
+  const errs = validate(ds({ journeys: [j] }));
+  assert.ok(has(errs, 'invalid certainty: sure in journey j1'));
+  assert.ok(has(errs, 'invalid certainty: maybe in stop 0 of journey j1'));
+});
+
+test('invalid hymn kind', () => {
+  const h = { id: 'h1', titleKo: '', titleEn: '', numbers: {}, author: '', places: [{ placeId: 'p1', kind: 'sung', note: '' }], story: '', sources: src };
+  assert.ok(has(validate(ds({ hymns: [h] })), 'invalid kind: sung in hymn h1'));
+});
+
+test('journey stop eventId must exist', () => {
+  const mk = eventId => ({ id: 'j1', collection: 'nt', title: 't', year: [30, 31], summary: '', certainty: 'known', stops: [{ placeId: 'p1', eventId, note: '' }], sources: src });
+  assert.ok(has(validate(ds({ journeys: [mk('nope')] })), 'unknown event: nope in journey j1'));
+  assert.deepEqual(validate(ds({ journeys: [mk('e1')] })), []);
+});

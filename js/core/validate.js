@@ -1,3 +1,8 @@
+const CERTAINTIES = ['known', 'probable', 'unknown'];
+const HYMN_KINDS = ['written', 'setting'];
+
+const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+const arr = v => (Array.isArray(v) ? v : []);
 const isYear = y => Number.isInteger(y) && y !== 0;
 
 function checkYears(errs, label, year) {
@@ -10,11 +15,26 @@ function checkYears(errs, label, year) {
 
 export function validate(ds) {
   const errs = [];
-  const collectionIds = new Set(ds.collections.map(c => c.id));
-  const placeIds = new Set(ds.places.map(p => p.id));
+  if (!isObj(ds)) return ['invalid dataset'];
+  const lists = {};
+  for (const key of ['collections', 'places', 'events', 'journeys', 'hymns', 'saints']) {
+    if (!Array.isArray(ds[key])) errs.push(`invalid dataset: ${key} is not an array`);
+    // Drop malformed entries (reporting each) so later checks can assume objects.
+    lists[key] = arr(ds[key]).filter((e, i) => {
+      if (isObj(e)) return true;
+      errs.push(`invalid entry in ${key}[${i}]`);
+      return false;
+    });
+  }
+  const { collections, places, events, journeys, hymns, saints } = lists;
+
+  const collectionIds = new Set(collections.map(c => c.id));
+  const placeIds = new Set(places.map(p => p.id));
+  const eventIds = new Set(events.map(e => e.id));
   const seen = new Set();
 
   const checkId = id => {
+    if (typeof id !== 'string' || id === '') errs.push(`invalid id: ${String(id)}`);
     if (seen.has(id)) errs.push(`duplicate id: ${id}`);
     seen.add(id);
   };
@@ -27,12 +47,16 @@ export function validate(ds) {
   const checkCollection = (cid, kind, id) => {
     if (!collectionIds.has(cid)) errs.push(`unknown collection: ${cid} in ${kind} ${id}`);
   };
+  const checkEnum = (value, allowed, what, id) => {
+    if (!allowed.includes(value)) errs.push(`invalid ${what}: ${String(value)} in ${id}`);
+  };
 
-  for (const c of ds.collections) checkId(c.id);
+  for (const c of collections) checkId(c.id);
 
-  for (const p of ds.places) {
+  for (const p of places) {
     checkId(p.id);
     checkSources(p.id, p.sources);
+    checkEnum(p.certainty, CERTAINTIES, 'certainty', `place ${p.id}`);
     if (p.coord !== null) {
       const ok = Array.isArray(p.coord) && p.coord.length === 2 && p.coord.every(Number.isFinite)
         && Math.abs(p.coord[0]) <= 180 && Math.abs(p.coord[1]) <= 90;
@@ -42,7 +66,7 @@ export function validate(ds) {
     if (p.certainty !== 'unknown' && p.coord === null) errs.push(`null coord requires unknown certainty: ${p.id}`);
   }
 
-  for (const e of ds.events) {
+  for (const e of events) {
     checkId(e.id);
     checkSources(e.id, e.sources);
     checkPlace(e.placeId, 'event', e.id);
@@ -50,25 +74,38 @@ export function validate(ds) {
     checkYears(errs, `event ${e.id}`, e.year);
   }
 
-  for (const j of ds.journeys) {
+  for (const j of journeys) {
     checkId(j.id);
     checkSources(j.id, j.sources);
     checkCollection(j.collection, 'journey', j.id);
     checkYears(errs, `journey ${j.id}`, j.year);
-    for (const s of j.stops || []) checkPlace(s.placeId, 'journey', j.id);
+    checkEnum(j.certainty, CERTAINTIES, 'certainty', `journey ${j.id}`);
+    if (!Array.isArray(j.stops)) errs.push(`invalid stops in journey ${j.id}`);
+    arr(j.stops).forEach((s, i) => {
+      if (!isObj(s)) { errs.push(`invalid stop ${i} in journey ${j.id}`); return; }
+      checkPlace(s.placeId, 'journey', j.id);
+      if (s.eventId !== undefined && !eventIds.has(s.eventId)) errs.push(`unknown event: ${s.eventId} in journey ${j.id}`);
+      if (s.certainty !== undefined) checkEnum(s.certainty, CERTAINTIES, 'certainty', `stop ${i} of journey ${j.id}`);
+    });
   }
 
-  for (const h of ds.hymns) {
+  for (const h of hymns) {
     checkId(h.id);
     checkSources(h.id, h.sources);
-    for (const hp of h.places || []) checkPlace(hp.placeId, 'hymn', h.id);
+    if (!Array.isArray(h.places)) errs.push(`invalid places in hymn ${h.id}`);
+    arr(h.places).forEach((hp, i) => {
+      if (!isObj(hp)) { errs.push(`invalid place entry ${i} in hymn ${h.id}`); return; }
+      checkPlace(hp.placeId, 'hymn', h.id);
+      checkEnum(hp.kind, HYMN_KINDS, 'kind', `hymn ${h.id}`);
+    });
   }
 
-  for (const c of ds.saints) {
+  for (const c of saints) {
     checkId(c.id);
     checkSources(c.id, c.sources);
     checkYears(errs, `saints ${c.id}`, c.year);
-    for (const pid of c.placeIds || []) checkPlace(pid, 'saints', c.id);
+    if (!Array.isArray(c.placeIds)) errs.push(`invalid placeIds in saints ${c.id}`);
+    for (const pid of arr(c.placeIds)) checkPlace(pid, 'saints', c.id);
   }
 
   return errs;

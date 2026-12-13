@@ -10,7 +10,8 @@
     "photos": [],
     "links": [],
     "sources": [
-      { "label": "OpenBible.info Bible Geocoding (CC BY 4.0)", "url": "https://www.openbible.info/geo/" }
+      { "label": "OpenBible.info Bible Geocoding (CC BY 4.0)", "url": "https://www.openbible.info/geo/" },
+      { "label": "성구 안내서: 예루살렘", "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jerusalem?lang=kor" }
     ]
   },
   {
@@ -24,7 +25,8 @@
     "photos": [],
     "links": [],
     "sources": [
-      { "label": "OpenBible.info Bible Geocoding (CC BY 4.0)", "url": "https://www.openbible.info/geo/" }
+      { "label": "OpenBible.info Bible Geocoding (CC BY 4.0)", "url": "https://www.openbible.info/geo/" },
+      { "label": "복음 도서관: 누가복음 2장 (다윗의 성읍, 눅 2:4)", "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor" }
     ]
   }
 ]
