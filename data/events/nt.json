@@ -989,7 +989,7 @@
     ],
     "circa": true,
     "title": "바보의 총독 서기오 바울",
-    "text": "바보에서 총독 서기오 바울이 말씀을 들으려 했고, 마술사 엘루마가 이를 막으려다 눈이 멀었다. 성경 사전에 따르면 바울이라는 이름은 이 대목에서 처음 나온다.",
+    "text": "바보에서 총독 서기오 바울이 말씀을 들으려 했고, 마술사 엘루마가 이를 막으려다 눈이 멀었다. 성경 사전에 따르면 그의 라틴어 이름 바울은 이방인 사역이 시작되는 이 대목에서 처음 언급된다(행 13:9).",
     "refs": [
       "행 13:6–12"
     ],
@@ -997,6 +997,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
       }
     ]
   },
