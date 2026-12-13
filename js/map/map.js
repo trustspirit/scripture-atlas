@@ -1,3 +1,4 @@
+import { badgeWidth } from '../core/journey.js';
 import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
 
@@ -230,7 +231,7 @@ function bindPlaceInteraction(map, st) {
     const tol = isTouch(e) ? TOL_TOUCH : TOL_MOUSE;
     // A numbered journey stop wins over the dot under it: it jumps to that step.
     const badge = badgeAt(map, e.point, Math.min(tol, 14));
-    if (badge && st.onStopClick) { st.onStopClick(JSON.parse(badge.properties.steps), badge.properties.placeId); return; }
+    if (badge && st.onStopClick) { st.onStopClick(JSON.parse(badge.properties.steps)); return; }
     const cands = candidatesAt(map, e.point, tol);
     if (!cands.length) return;
     const labelIds = labelsAt(map, e.point);
@@ -301,6 +302,9 @@ const JOURNEY_LAYERS = [
 ];
 const isLine = ['==', ['geometry-type'], 'LineString'];
 const isSea = ['in', ['get', 'mode'], ['literal', ['sea', 'river']]];
+// A leg retracing an earlier one is shifted to its right so out and back stay distinguishable.
+const BACK_OFFSET = 4;
+const lineOffset = ['case', ['==', ['get', 'back'], true], BACK_OFFSET, 0];
 const EMPTY = { type: 'FeatureCollection', features: [] };
 
 function clearJourney(map) {
@@ -314,9 +318,9 @@ function addJourneyLayers(map, source, prefix, color, width) {
   map.addLayer({
     id: `${prefix}-casing`, type: 'line', source, filter: isLine,
     layout: { 'line-cap': 'round', 'line-join': 'round' },
-    paint: { 'line-color': '#fff', 'line-width': width + 3, 'line-opacity': ['case', isSea, 0.5, 0.9] },
+    paint: { 'line-color': '#fff', 'line-width': width + 3, 'line-opacity': ['case', isSea, 0.5, 0.9], 'line-offset': lineOffset },
   }, before);
-  const line = { 'line-color': color, 'line-width': width };
+  const line = { 'line-color': color, 'line-width': width, 'line-offset': lineOffset };
   // line-dasharray cannot be data-driven, so each line style gets its own layer.
   map.addLayer({
     id: `${prefix}-line`, type: 'line', source,
@@ -342,6 +346,7 @@ function addJourneyLayers(map, source, prefix, color, width) {
 // ---- icons drawn in code (registered on demand through `styleimagemissing`) ----
 // Names: atl:<kind>:<color>[:<width>]. Colours are #rrggbb. Drawn at 2× for crisp edges.
 const PR = 2;
+const FOOT_SIZE = 1.15;
 
 function canvasImage(w, h, draw) {
   const c = document.createElement('canvas');
@@ -444,8 +449,7 @@ function onImageMissing(map) {
 }
 
 const BADGE_TEXT = ['Noto Sans Bold'];
-/** Pill width (px) that fits a stop label such as "3" or "3·5·7·9". */
-const badgeWidth = (label) => Math.max(22, Math.ceil(label.length * 7.2 + 10));
+
 
 /**
  * Draws the journey: `fc` is the whole route, `progressFc` the part reached so far. With progress
@@ -473,15 +477,20 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
         'icon-rotate': ['get', 'bearing'],
         'icon-rotation-alignment': 'map',
         'icon-pitch-alignment': 'map',
-        'icon-offset': ['case', ['==', ['get', 'side'], 'L'], ['literal', [-6, 0]], ['literal', [6, 0]]],
-        'icon-size': 0.9,
+        // icon-offset is in icon units, rotated with the print: +x is to the walker's right.
+        'icon-offset': ['case',
+          ['all', ['==', ['get', 'side'], 'L'], ['==', ['get', 'back'], true]], ['literal', [(-6 + BACK_OFFSET) / FOOT_SIZE, 0]],
+          ['==', ['get', 'back'], true], ['literal', [(6 + BACK_OFFSET) / FOOT_SIZE, 0]],
+          ['==', ['get', 'side'], 'L'], ['literal', [-6 / FOOT_SIZE, 0]],
+          ['literal', [6 / FOOT_SIZE, 0]]],
+        'icon-size': FOOT_SIZE,
         'icon-allow-overlap': true,
         'icon-ignore-placement': true,
       },
       paint: { 'icon-opacity': ['case', ['get', 'cur'], 1, 0.45] },
     }, below);
     map.addLayer({
-      id: 'journey-arrows', type: 'symbol', source: 'journey', filter: isLine,
+      id: 'journey-arrows', type: 'symbol', source: 'journey', filter: ['all', isLine, ['==', ['get', 'arrow'], true]],
       layout: {
         'symbol-placement': 'line-center',
         'icon-image': `atl:arrow:${playing ? TODO_GREY : color}`,
@@ -591,17 +600,20 @@ export function setJourneyBadges(map, badges) {
   });
 }
 
-/** Footprints (`foot`: [{coord, bearing, side, cur}]) and the ship/boat (`traveler`: {coord, bearing, kind} | null). */
+/**
+ * Footprints (`foot`: [{coord, bearing, side, cur, back}]; undefined leaves them as they are) and
+ * the ship/boat (`traveler`: {coord, bearing, kind} | null).
+ */
 export function setJourneyTravel(map, foot, traveler) {
   whenReady(map, () => {
     const f = map.getSource('journey-foot');
     const t = map.getSource('journey-traveler');
-    if (f) {
+    if (f && foot !== undefined) {
       f.setData({
         type: 'FeatureCollection',
         features: (foot || []).map(p => ({
           type: 'Feature', geometry: { type: 'Point', coordinates: p.coord },
-          properties: { bearing: p.bearing, side: p.side, cur: !!p.cur },
+          properties: { bearing: p.bearing, side: p.side, cur: !!p.cur, back: !!p.back },
         })),
       });
     }
@@ -697,6 +709,7 @@ const SVG_NS = 'http://www.w3.org/2000/svg';
 function legendSample(kind) {
   const svg = document.createElementNS(SVG_NS, 'svg');
   svg.setAttribute('width', '30'); svg.setAttribute('height', '8'); svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('viewBox', '0 0 30 8'); svg.setAttribute('preserveAspectRatio', 'none');
   const ln = document.createElementNS(SVG_NS, 'line');
   for (const [k, v] of Object.entries({ x1: 2, y1: 4, x2: 28, y2: 4, stroke: 'currentColor', 'stroke-width': kind === 'sea' ? 3.5 : 3 })) ln.setAttribute(k, String(v));
   if (kind === 'sea') { ln.setAttribute('stroke-dasharray', '0 6.5'); ln.setAttribute('stroke-linecap', 'round'); }
@@ -738,11 +751,25 @@ class RouteLegend {
   }
 }
 
+/**
+ * Fit padding on top of the map's own padding. flyTo/easeTo with `padding` leave it set on the map,
+ * and fitBounds/cameraForBounds add their padding to it, so pass the difference to get `pad`.
+ */
+export function relativePadding(map, pad) {
+  const cur = map.getPadding();
+  const p = typeof pad === 'number' ? { top: pad, right: pad, bottom: pad, left: pad } : pad;
+  return {
+    top: Math.max(0, p.top - (cur.top || 0)), right: Math.max(0, p.right - (cur.right || 0)),
+    bottom: Math.max(0, p.bottom - (cur.bottom || 0)), left: Math.max(0, p.left - (cur.left || 0)),
+  };
+}
+
 export function fitTo(map, coords, options = {}) {
   if (!coords || !coords.length) return;
   const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
   for (const c of coords) b.extend(c);
-  map.fitBounds(b, { padding: 60, maxZoom: 9, duration: 600, ...options });
+  const opts = { padding: 60, maxZoom: 9, duration: 600, ...options };
+  map.fitBounds(b, { ...opts, padding: relativePadding(map, opts.padding) });
 }
 
 export function setSatellite(map, on) {

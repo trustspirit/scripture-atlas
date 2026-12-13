@@ -55,6 +55,12 @@ export function mapPadding(extra = 32) {
     else if (tall && r.left <= m.left + 1) pad.left = Math.max(pad.left, r.right - m.left);
     else if (tall && r.right >= m.right - 1) pad.right = Math.max(pad.right, m.right - r.left);
   }
+  // Phones: the route legend sits under the top bar, across most of the width.
+  const legend = isMobile() && mapEl.querySelector('.atl-legend:not([hidden])');
+  if (legend) {
+    const r = legend.getBoundingClientRect();
+    if (r.height && r.top < m.top + m.height * 0.4) pad.top = Math.max(pad.top, r.bottom - m.top);
+  }
   const out = {};
   for (const k of Object.keys(pad)) out[k] = Math.round(pad[k] + extra);
   // Never leave less than ~120px of map in either direction.

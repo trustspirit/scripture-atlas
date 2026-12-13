@@ -3,9 +3,10 @@
 // setJourneyProgress). One requestAnimationFrame loop at a time; cancel() stops it for good.
 import { pathLength, pointAlong, footprintsAlong, pathUpTo } from '../core/path.js';
 import { setJourneyProgress, setJourneyTravel } from '../map/map.js';
+import { segmentProps } from '../core/journey.js';
 
-const PRINT_PX = 15; // footprint spacing on screen
-const MAX_PRINTS = 160; // per leg
+const PRINT_PX = 22; // footprint spacing on screen
+const MAX_PRINTS = 160; // per part
 const SHIP_REST_PX = 24; // distance from the stop where an arrived ship waits
 const LEG_MS_MIN = 1800;
 const LEG_MS_MAX = 4000;
@@ -18,25 +19,34 @@ const ease = (t) => 0.5 - Math.cos(Math.PI * t) / 2;
 /** Km per screen pixel at `zoom` and latitude `lat` (512 px tiles). */
 const kmPerPx = (zoom, lat) => (40075.016686 * Math.cos((lat * Math.PI) / 180)) / (512 * 2 ** zoom);
 
-function spacingFor(seg, zoom) {
+const lengthOf = new WeakMap();
+const kmOf = (seg) => {
+  if (!lengthOf.has(seg)) lengthOf.set(seg, pathLength(seg.coords));
+  return lengthOf.get(seg);
+};
+
+// Footprints of a whole part at a given spacing, computed once and reused every frame: a print k
+// sits at spacing/2 + k·spacing, so a partly walked part shows the first n of them.
+const printCache = new WeakMap();
+function printsOf(seg, zoom) {
   const mid = seg.coords[Math.floor(seg.coords.length / 2)];
-  const len = pathLength(seg.coords);
-  return Math.max(PRINT_PX * kmPerPx(zoom, mid[1]), len / MAX_PRINTS, 0.05);
+  const spacing = Math.max(PRINT_PX * kmPerPx(zoom, mid[1]), kmOf(seg) / MAX_PRINTS, 0.05);
+  const hit = printCache.get(seg);
+  if (hit && hit.spacing === spacing) return hit;
+  const entry = { spacing, prints: footprintsAlong(seg.coords, spacing) };
+  printCache.set(seg, entry);
+  return entry;
 }
 
-const lineFeature = (seg, coords) => ({
-  type: 'Feature',
-  properties: { dashed: seg.dashed, index: seg.index, toIndex: seg.toIndex, mode: seg.mode, open: seg.open },
-  geometry: { type: 'LineString', coordinates: coords },
-});
-
 /**
- * Reached route at `step`. `tOf(seg)` gives how far along each leg arriving at `step` the traveller
- * is (0..1); earlier legs are complete. Returns the progress lines, footprints and the traveller.
+ * Reached route at `step`. `tOf(seg)` gives how far along each part arriving at `step` the
+ * traveller is (0..1); earlier parts are complete. Returns the progress lines, footprints (with a
+ * key that changes only when the prints change) and the traveller.
  */
 function frame(segs, step, tOf, zoom) {
   const lines = [];
   const foot = [];
+  const key = [];
   let traveler = null;
   for (const seg of segs) {
     if (seg.toIndex > step) continue;
@@ -44,30 +54,46 @@ function frame(segs, step, tOf, zoom) {
     const t = arriving ? tOf(seg) : 1;
     if (t <= 0) continue;
     const coords = t >= 1 ? seg.coords : pathUpTo(seg.coords, t);
-    if (coords.length >= 2) lines.push(lineFeature(seg, coords));
+    if (coords.length >= 2) lines.push({ type: 'Feature', properties: segmentProps(seg), geometry: { type: 'LineString', coordinates: coords } });
     if (seg.mode === 'sea' || seg.mode === 'river') {
       if (arriving) {
-        // Once arrived, the ship waits just off the port so the numbered stop stays readable.
-        const len = pathLength(seg.coords);
-        const rest = len > 0 ? 1 - Math.min(0.5, (SHIP_REST_PX * kmPerPx(zoom, coords[coords.length - 1][1])) / len) : 1;
-        const p = pointAlong(seg.coords, seg.open ? t : Math.min(t, rest));
+        // A ship that has reached the stop waits just off the port so the numbered badge stays
+        // readable; one that landed mid-leg (the walk continues) stays where it landed.
+        let tt = t;
+        if (!seg.open && seg.part === seg.parts - 1) {
+          const len = kmOf(seg);
+          const end = seg.coords[seg.coords.length - 1];
+          tt = Math.min(t, len > 0 ? 1 - Math.min(0.5, (SHIP_REST_PX * kmPerPx(zoom, end[1])) / len) : 1);
+        }
+        const p = pointAlong(seg.coords, tt);
         traveler = { coord: p.coord, bearing: p.bearing, kind: seg.mode === 'river' ? 'boat' : 'ship' };
       }
     } else {
-      for (const p of footprintsAlong(coords, spacingFor(seg, zoom))) foot.push({ ...p, cur: arriving });
+      const { spacing, prints } = printsOf(seg, zoom);
+      const d = t * kmOf(seg);
+      const n = t >= 1 ? prints.length : d < spacing / 2 ? 0 : Math.min(prints.length, Math.floor((d - spacing / 2) / spacing) + 1);
+      for (let k = 0; k < n; k++) foot.push({ ...prints[k], cur: arriving, back: !!seg.back });
+      key.push(`${seg.index}.${seg.part}.${n}.${arriving ? 1 : 0}`);
     }
   }
-  return { progress: { type: 'FeatureCollection', features: lines }, foot, traveler };
+  return { progress: { type: 'FeatureCollection', features: lines }, foot, footKey: `${zoom}|${key.join(',')}`, traveler };
 }
 
 export function createTravel(map, { reducedMotion }) {
   let raf = 0;
   let live = null; // {segs, step} of the state shown, for re-spacing prints after zoom
+  let lastFootKey = null;
+
+  // Footprints are re-sent only when they change (not on every frame while a ship sails).
+  function put(f) {
+    setJourneyProgress(map, f.progress);
+    const footChanged = f.footKey !== lastFootKey;
+    lastFootKey = f.footKey;
+    setJourneyTravel(map, footChanged ? f.foot : undefined, f.traveler);
+  }
 
   function draw(segs, step, tOf) {
-    const f = frame(segs, step, tOf, map.getZoom());
-    setJourneyProgress(map, f.progress);
-    setJourneyTravel(map, f.foot, f.traveler);
+    put(frame(segs, step, tOf, map.getZoom()));
   }
 
   function cancel() {
@@ -76,7 +102,7 @@ export function createTravel(map, { reducedMotion }) {
   }
 
   map.on('zoomend', () => {
-    if (!raf && live) draw(live.segs, live.step, () => 1);
+    if (!raf && live) { lastFootKey = null; draw(live.segs, live.step, () => 1); }
   });
 
   return {
@@ -84,6 +110,7 @@ export function createTravel(map, { reducedMotion }) {
     show(segs, step) {
       cancel();
       live = { segs, step };
+      lastFootKey = null;
       draw(segs, step, () => 1);
     },
     /**
@@ -93,28 +120,33 @@ export function createTravel(map, { reducedMotion }) {
     animate(segs, step, { zoom } = {}) {
       cancel();
       live = { segs, step };
-      const legs = segs.filter(s => s.toIndex === step);
-      if (!legs.length || reducedMotion()) { draw(segs, step, () => 1); return 0; }
-      const spans = legs.map(s => legDuration(pathLength(s.coords)));
+      lastFootKey = null;
+      const parts = segs.filter(s => s.toIndex === step);
+      if (!parts.length || reducedMotion()) { draw(segs, step, () => 1); return 0; }
+      // Each leg gets one duration for its whole length, shared by its parts in proportion to length.
+      const legKm = new Map();
+      for (const s of parts) legKm.set(`${s.index}${s.open}`, (legKm.get(`${s.index}${s.open}`) || 0) + kmOf(s));
+      const spans = parts.map(s => {
+        const km = legKm.get(`${s.index}${s.open}`);
+        return km > 0 ? legDuration(km) * (kmOf(s) / km) : legDuration(0) / s.parts;
+      });
       const total = spans.reduce((a, b) => a + b, 0);
       const z = zoom ?? map.getZoom();
       const t0 = performance.now();
       const tick = (now) => {
         let left = now - t0;
         const ts = new Map();
-        legs.forEach((s, i) => {
+        parts.forEach((s, i) => {
           const t = Math.max(0, Math.min(1, left / spans[i]));
           ts.set(s, ease(t));
           left -= spans[i];
         });
-        const f = frame(segs, step, (s) => ts.get(s) ?? 1, z);
-        setJourneyProgress(map, f.progress);
-        setJourneyTravel(map, f.foot, f.traveler);
+        put(frame(segs, step, (s) => ts.get(s) ?? 1, z));
         if (now - t0 < total) raf = requestAnimationFrame(tick);
-        else { raf = 0; draw(segs, step, () => 1); }
+        else { raf = 0; lastFootKey = null; draw(segs, step, () => 1); }
       };
       raf = requestAnimationFrame(tick);
-      return total;
+      return Math.round(total);
     },
     /** Stops any animation and forgets the journey (no further map updates). */
     clear() {

@@ -2,13 +2,17 @@
 // its ordered stop list. While the player is open (desktop) it collapses to a narrow rail.
 import { visibleJourneys, visiblePlaces, groupByCollection, placeCollection } from '../core/query.js';
 import { formatYear } from '../core/commons.js';
-import { journeySegments } from '../core/journey.js';
+import { journeySegments, legHowKo } from '../core/journey.js';
 import { el } from './dom.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
 
-const MODE_LABEL = { land: '걸어서', sea: '배로', river: '강으로' };
+/** "배로·걸어서 · 네압볼리에 상륙 (행 16:11)": how the leg from this stop went, and its note. */
+function legText(stop, isLast) {
+  if (isLast && !(stop.via && stop.via.length)) return '';
+  return [legHowKo(stop, { open: isLast }), stop.legNote].filter(Boolean).join(' · ');
+}
 
 export function renderBrowse(root, ds, index, store, { map }) {
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -147,7 +151,7 @@ export function renderBrowse(root, ds, index, store, { map }) {
           !place || !place.coord ? el('small', { class: 'stop__flag', text: '위치 미상' }) : unsure ? el('small', { class: 'stop__flag', text: '추정' }) : null,
         ]),
         stop.note ? el('span', { class: 'stop__nt', text: stop.note }) : null,
-        i < last && stop.mode ? el('span', { class: 'stop__leg', text: MODE_LABEL[stop.mode] || '' }) : null,
+        legText(stop, i === last) ? el('span', { class: 'stop__leg', text: legText(stop, i === last) }) : null,
       ]),
     ]);
     b.addEventListener('click', () => {

@@ -356,9 +356,13 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   #map .maplibregl-ctrl-bottom-right { top: 66px; bottom: auto !important; right: 0 !important; }
   #map .maplibregl-ctrl-bottom-right .atl-attrib { margin: 0 10px 0 0 !important; flex-direction: row-reverse; align-items: flex-start; }
   .atl-attrib__btn { width: 44px; height: 44px; font-size: 17px; }
-  #map .atl-legend { margin: 0 !important; padding: 4px 8px; font-size: 12px; }
-  .atl-legend ul { gap: 9px; }
-  .atl-legend p { font-size: 11px; }
+  /* one compact line: samples, then the note */
+  #map .atl-legend { margin: 0 !important; padding: 3px 7px; font-size: 11.5px; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+  #map .atl-legend[hidden] { display: none; }
+  .atl-legend ul { gap: 7px; }
+  .atl-legend li { gap: 4px; }
+  .atl-legend svg { width: 20px; }
+  .atl-legend p { margin: 0; font-size: 11px; }
 
   #sheet { display: flex; flex-direction: column; position: absolute; left: 0; right: 0; bottom: 0; z-index: 15; background: var(--paper); border-top: 1px solid var(--rule);
     height: 46dvh; transition: height 0.18s ease; }

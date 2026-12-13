@@ -1,7 +1,7 @@
-import { journeyToGeoJSON, journeySegments } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges } from '../core/journey.js';
 import { formatYear } from '../core/commons.js';
 import {
-  setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, setRouteLegend, onJourneyStopClick, fitTo,
+  setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, setRouteLegend, onJourneyStopClick, fitTo, relativePadding,
 } from '../map/map.js';
 import { createTravel } from './travel.js';
 import { el } from './dom.js';
@@ -16,7 +16,6 @@ const APPROX_NOTE = '경로는 대략적인 묘사입니다.';
 const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const PROBABLE_JOURNEY_NOTE = '교회가 공식적으로 정한 위치는 없습니다. 지도의 점은 학자들이 제안한 후보지입니다.';
 const NO_COORD_NOTE = '위치 미상 — 지도에는 표시되지 않습니다.';
-const MODE_KICKER = { land: '걸어서', sea: '배로', river: '강으로' };
 
 const isTyping = (t) =>
   !!t && (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName));
@@ -176,8 +175,10 @@ export function renderPlayer(root, ds, index, store, map) {
     const prev = step > 0 ? index.placeById.get(journey.stops[step - 1].placeId) : null;
     const ev = stop.eventId ? eventById.get(stop.eventId) : null;
     const last = lastStep();
-    const how = step > 0 && journey.stops[step - 1].mode ? ` ${MODE_KICKER[journey.stops[step - 1].mode] || ''}` : '';
-    kicker.textContent = step === 0 ? '출발' : `${prev ? prev.nameKo : ''}에서${how} 이동${step === last ? ' · 도착' : ''}`;
+    const word = step > 0 ? legHowKo(journey.stops[step - 1]) : '';
+    const how = word ? ` ${word}` : '';
+    const legNote = step > 0 ? journey.stops[step - 1].legNote : '';
+    kicker.textContent = step === 0 ? '출발' : `${prev ? prev.nameKo : ''}에서${how} 이동${legNote ? ` · ${legNote}` : ''}${step === last ? ' · 도착' : ''}`;
     warn.textContent = journey.certainty === 'probable' && journey.collection === 'bom' ? PROBABLE_JOURNEY_NOTE : '';
     warn.hidden = !warn.textContent;
     count.textContent = `${step + 1}/${journey.stops.length}`;
@@ -231,14 +232,24 @@ export function renderPlayer(root, ds, index, store, map) {
       if (playerOpen) state = steps.includes(step) ? 'cur' : steps.some(i => i < step) ? 'done' : 'todo';
       badges.push({
         coord: place.coord, placeId: place.id, name: place.nameKo, steps, state,
-        label: steps.map(i => i + 1).join('·'),
+        label: formatSteps(steps),
         role: start && end ? 'startend' : start ? 'start' : end ? 'end' : 'mid',
       });
       (state === 'todo' ? half : full).push(place.id);
     }
-    setJourneyBadges(map, badges);
+    shownBadges = badges;
+    placeBadges();
     setPlaceFocus(map, { full, half });
   }
+
+  // Badges that would overlap at the current zoom are combined into one ("3·5·7·9", "2–9").
+  let shownBadges = null;
+  function placeBadges() {
+    if (!shownBadges) { setJourneyBadges(map, null); return; }
+    const screen = shownBadges.map(b => { const p = map.project(b.coord); return { ...b, x: p.x, y: p.y }; });
+    setJourneyBadges(map, mergeBadges(screen));
+  }
+  map.on('zoomend', () => { if (journey && shownBadges) placeBadges(); });
 
   function fitJourney() {
     const coords = segs.flatMap(s => s.coords);
@@ -277,7 +288,7 @@ export function renderPlayer(root, ds, index, store, map) {
     const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
     for (const x of coords) b.extend(x);
     const maxZoom = Math.max(map.getZoom(), 6);
-    const cam = map.cameraForBounds(b, { padding: pad, maxZoom });
+    const cam = map.cameraForBounds(b, { padding: relativePadding(map, pad), maxZoom });
     if (!cam) return map.getZoom();
     map.easeTo({ ...cam, duration: reducedMotion() ? 0 : 700, essential: true });
     return cam.zoom;
@@ -336,19 +347,20 @@ export function renderPlayer(root, ds, index, store, map) {
     segs = [];
     appliedStep = -1;
     setJourney(map, null);
+    shownBadges = null;
     setJourneyBadges(map, null);
     setPlaceFocus(map, null);
     setRouteLegend(map, null);
   }
 
   // Numbered stop on the map: jump to that step (the next visit after the current one, if repeated).
-  onJourneyStopClick(map, (steps, placeId) => {
+  onJourneyStopClick(map, (steps) => {
     if (!journey) return;
     const cur = store.get().step;
     const step = steps.find(i => i > cur) ?? steps[0];
     pause();
     if (store.get().player) store.set({ step });
-    else store.set({ step, selectedPlaceId: placeId });
+    else store.set({ step, selectedPlaceId: journey.stops[step].placeId });
   });
 
   let lastId = null;
