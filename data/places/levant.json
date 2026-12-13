@@ -36,7 +36,7 @@
     "background": "다윗의 성읍으로 불렸다.",
     "photos": [
       {
-        "file": "Church of the Nativity (Bethlehem) 01.jpg",
+        "file": "Church of the Nativity (Bethlehem) 03.jpg",
         "author": "Immanuel Giel",
         "license": "CC BY-SA 4.0",
         "caption": "베들레헴 예수 탄생 교회"
@@ -49,7 +49,7 @@
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 도서관: 누가복음 2장 (다윗의 성읍, 눅 2:4)",
+        "label": "복음 자료실: 누가복음 2장 (다윗의 성읍, 눅 2:4)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
       }
     ]
@@ -73,8 +73,823 @@
         "url": "https://www.openbible.info/geo/"
       },
       {
-        "label": "복음 도서관: 누가복음 2장",
+        "label": "복음 자료실: 누가복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "cana",
+    "nameKo": "가나",
+    "nameEn": "Cana",
+    "coord": [
+      35.30269,
+      32.8222
+    ],
+    "certainty": "probable",
+    "certaintyNote": "호르밧 카나가 유력한 후보이나, 전통적으로는 나사렛 북동쪽의 케파르 카나(Kafr Kanna)를 가나로 보기도 한다.",
+    "summary": "갈릴리의 마을. 예수 그리스도께서 첫 번째 표적을 행하신 곳.",
+    "background": "요한복음은 가나의 혼례(요 2:1–11)와 왕의 신하의 아들을 고치신 일(요 4:46–54)을 기록한다. 이 지도는 OpenBible의 최선 후보인 호르밧 카나(Horbat Qana)에 점을 찍었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 요한복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "capernaum",
+    "nameKo": "가버나움",
+    "nameEn": "Capernaum",
+    "coord": [
+      35.575,
+      32.881111
+    ],
+    "certainty": "known",
+    "summary": "갈릴리 바다 북서쪽 해안의 성읍. 예수 그리스도께서 사역 중 머무신 곳.",
+    "background": "성경 사전은 가버나움이 갈릴리 바다 북단에 있었고 지금의 텔훔(Tell Hum) 터로 보이며, 당시 매우 번성한 지역이었다고 설명한다. 베드로와 안드레, 마태의 고향이기도 하며 여러 기적이 이곳에서 행해졌다.",
+    "photos": [
+      {
+        "file": "Ruins of the White Synagoge in Capernaum (34682858815).jpg",
+        "author": "Eduard Marmet",
+        "license": "CC BY-SA 2.0",
+        "caption": "가버나움 흰 회당 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 가버나움",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/capernaum?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 누가복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bethsaida",
+    "nameKo": "벳새다",
+    "nameEn": "Bethsaida",
+    "coord": [
+      35.63096,
+      32.91038
+    ],
+    "certainty": "probable",
+    "certaintyNote": "벳새다의 정확한 위치와 두 곳의 구분은 학자마다 견해가 다르며, 여기서는 OpenBible의 최선 후보(엣텔)를 사용했다.",
+    "summary": "갈릴리 바다 북동쪽의 성읍. 빌립, 안드레, 베드로의 고향.",
+    "background": "성경 사전은 신약에 같은 이름의 장소가 두 곳 있었을 것으로 본다. 오래된 어촌 마을은 갈릴리 바다 북동쪽에 있었고, 분봉왕 빌립이 그 북쪽에 벳새다 율리아스를 세웠다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 벳새다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethsaida?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "sea-of-galilee",
+    "nameKo": "갈릴리 바다",
+    "nameEn": "Sea of Galilee",
+    "coord": [
+      35.590033,
+      32.818906
+    ],
+    "certainty": "known",
+    "summary": "예수 그리스도의 사역 중심 무대가 된 큰 호수.",
+    "background": "성경 사전은 길이 약 12.5마일, 너비 약 7.5마일에 해수면보다 680피트 낮고, 갑작스러운 폭풍이 일기도 한다고 설명한다. 게네사렛 호수, 디베랴 바다로도 불렸다. 예수 그리스도 당시 호숫가에 아홉 개의 도시가 있었다.",
+    "photos": [
+      {
+        "file": "View on Sea of Galilee from Mount Arbel.JPG",
+        "author": "Zeromancer44",
+        "license": "CC BY-SA 3.0",
+        "caption": "아르벨 산에서 본 갈릴리 바다"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 갈릴리 바다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/galilee-sea-of?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 요한복음 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/6?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nain",
+    "nameKo": "나인",
+    "nameEn": "Nain",
+    "coord": [
+      35.350139,
+      32.630694
+    ],
+    "certainty": "known",
+    "summary": "갈릴리의 성. 예수 그리스도께서 과부의 아들을 살리신 곳.",
+    "background": "성경 사전은 나인이 잇사갈 지파 땅의 모레 산 북쪽 비탈, 엔돌 가까이에 있었다고 설명한다. 누가복음만 이 사건을 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 나인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nain?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "caesarea-philippi",
+    "nameKo": "빌립보 가이사랴",
+    "nameEn": "Caesarea Philippi",
+    "coord": [
+      35.693333,
+      33.246111
+    ],
+    "certainty": "known",
+    "summary": "헤르몬 산 기슭, 요단 강 수원 근처의 성읍. 예수 그리스도의 사역에서 가장 북쪽 지점.",
+    "background": "성경 사전에 따르면 분봉왕 빌립이 재건하고 확장한 도시이다. 이곳에서 베드로가 예수께서 그리스도이심을 증거했다.",
+    "photos": [
+      {
+        "file": "Banias Waterfall.jpg",
+        "author": "Grauesel",
+        "license": "CC BY-SA 3.0",
+        "caption": "바니아스(옛 가이사랴 빌립보) 인근의 폭포"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 가이사랴 빌립보",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caesarea-philippi?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 마태복음 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mount-of-transfiguration",
+    "nameKo": "변형의 산",
+    "nameEn": "Mount of Transfiguration",
+    "coord": [
+      35.85,
+      33.4
+    ],
+    "certainty": "probable",
+    "certaintyNote": "산 이름이 성경에 없다. 가이사랴 빌립보에 가까운 헤르몬 산을 제안하는 견해가 있으나 전통적으로는 다볼 산이 지목되어 왔다. 이 지도는 헤르몬 산에 표시했다.",
+    "summary": "예수 그리스도께서 베드로, 야고보, 요한 앞에서 영광스러운 모습으로 변형되신 높은 산.",
+    "background": "복음서는 산의 이름을 밝히지 않고 '높은 산'이라고만 기록한다. 마태복음은 이 일을 가이사랴 빌립보에서의 사건 직후에 기록한다. 성경 사전은 이 일에서 베드로, 야고보, 요한이 신권의 열쇠를 받았다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 변형의 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/transfiguration-mount-of?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 마태복음 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "sychar",
+    "nameKo": "수가",
+    "nameEn": "Sychar",
+    "coord": [
+      35.28897,
+      32.21776
+    ],
+    "certainty": "probable",
+    "certaintyNote": "오늘날의 아스카르(Askar)가 유력한 후보이나, 인근 세겜(텔 발라타) 일대로 보는 견해도 있다.",
+    "summary": "사마리아의 동네. 야곱의 우물 곁에서 예수 그리스도께서 사마리아 여인과 말씀하신 곳.",
+    "background": "성경 사전은 수가를 야곱의 우물이 있던 곳으로 설명하고 세겜을 참조하라고 한다. 요한복음 4장은 사마리아를 지나시던 예수 그리스도께서 수가라는 동네에 이르셨다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 수가",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sychar?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 요한복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bethany-beyond-jordan",
+    "nameKo": "요단 강 건너편 베다니",
+    "nameEn": "Bethany beyond the Jordan (Bethabara)",
+    "coord": [
+      35.550301,
+      31.837109
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 정확한 위치를 알 수 없고 전통적으로 여리고 가까이로 본다고 한다. 지도의 점은 OpenBible의 후보인 알 마그타스(Al Maghtas)이다.",
+    "summary": "침례 요한이 침례를 베푼 곳. 예수 그리스도께서 침례를 받으신 곳으로 전해진다.",
+    "background": "요한복음 1장 28절은 요한이 침례를 베풀던 곳을 요단 강 건너편 베다니라고 기록한다. 성경 사전은 이곳을 베다바라로 설명하며, 정확한 위치는 알 수 없으나 전통적으로 여리고 가까이로 본다고 한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 베다바라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethabara?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "tyre",
+    "nameKo": "두로",
+    "nameEn": "Tyre",
+    "coord": [
+      35.196111,
+      33.270833
+    ],
+    "certainty": "known",
+    "summary": "지중해 연안의 고대 무역 항구 도시.",
+    "background": "성경 사전은 두로를 시리아 해안의 중요한 상업 항구 도시로 소개한다. 복음서에서 예수 그리스도께서 두로와 시돈 지방에 가신 일이 기록되며, 사도행전에서는 바울이 두로에 이레를 머물렀다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 두로",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/tyre?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 마태복음 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "sidon",
+    "nameKo": "시돈",
+    "nameEn": "Sidon",
+    "coord": [
+      35.371944,
+      33.560985
+    ],
+    "certainty": "known",
+    "summary": "두로 북쪽의 지중해 연안 항구 도시.",
+    "background": "성경 사전은 구약 때부터 있던 도시로, 예수 그리스도께서 이 근처를 찾으신 일이 있다고 설명한다. 로마로 압송되던 바울의 배가 이곳에 들렀다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 시돈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sidon?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jericho",
+    "nameKo": "여리고",
+    "nameEn": "Jericho",
+    "coord": [
+      35.436238,
+      31.851872
+    ],
+    "certainty": "known",
+    "certaintyNote": "구약의 여리고(텔 에스술탄)와 신약 시대의 여리고는 위치가 다르다. 여기서는 신약 시대 여리고 후보를 사용했다.",
+    "summary": "요단 골짜기의 성읍. 예수 그리스도께서 예루살렘으로 가시는 마지막 길에 지나신 곳.",
+    "background": "성경 사전은 여리고를 해수면보다 약 800피트 낮은 요단 골짜기의 성으로 설명한다. OpenBible은 신약 구절(마 20:29, 막 10:46, 눅 18:35; 19:1)의 여리고를 구약의 여리고(텔 에스술탄)와 구분해 텔 엘 알라이크 일대로 식별한다.",
+    "photos": [
+      {
+        "file": "Jericho from Tell es-Sultan 01.jpg",
+        "author": "Davide Mauro",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 에스술탄에서 본 여리고 일대"
+      }
+    ],
+    "links": [
+      {
+        "label": "성구 안내서: 여리고",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jericho?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 여리고",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jericho?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 누가복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bethany",
+    "nameKo": "베다니",
+    "nameEn": "Bethany",
+    "coord": [
+      35.255903,
+      31.771661
+    ],
+    "certainty": "known",
+    "summary": "감람 산 동남쪽 비탈의 마을. 나사로, 마리아, 마르다의 집이 있던 곳.",
+    "background": "성경 사전은 베다니를 예루살렘에서 약 2마일 떨어진 마을로 설명한다. 예수 그리스도께서 마지막 주간에 이곳에 머무르셨다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "성구 안내서: 베다니",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/bethany?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 베다니",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethany?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 요한복음 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mount-of-olives",
+    "nameKo": "감람 산",
+    "nameEn": "Mount of Olives",
+    "coord": [
+      35.245686,
+      31.777946
+    ],
+    "certainty": "known",
+    "summary": "예루살렘 동쪽의 산등성이. 겟세마네와 베다니가 이 산자락에 있다.",
+    "background": "성경 사전은 기드론 골짜기를 사이에 두고 예루살렘 동쪽에 있는 석회암 언덕이라고 설명한다. 서쪽 비탈에는 겟세마네 동산이, 동쪽에는 벳바게와 베다니가 있었다.",
+    "photos": [
+      {
+        "file": "Sunset over Jerusalem from the Mount of Olives 01.jpg",
+        "author": "Davide Mauro",
+        "license": "CC BY-SA 4.0",
+        "caption": "감람 산에서 본 예루살렘"
+      }
+    ],
+    "links": [
+      {
+        "label": "성구 안내서: 감람 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/olives-mount-of?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 감람 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/olives-mount-of?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 마태복음 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gethsemane",
+    "nameKo": "겟세마네",
+    "nameEn": "Gethsemane",
+    "coord": [
+      35.239425,
+      31.779419
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경은 기드론 건너편 동산이라고만 하며, 현재의 위치는 오래된 전승에 따른 것이다.",
+    "summary": "감람 산 기슭의 동산. 예수 그리스도께서 잡히시기 전날 밤 기도하신 곳.",
+    "background": "성경 사전은 기드론 시내 건너편 감람 산 비탈의 동산으로, 마지막 만찬 후 예수 그리스도께서 가신 곳이라고 설명한다. 성 동쪽 벽에서 약 250야드 떨어진 지금의 동산이 오래된 전승으로 지목된다.",
+    "photos": [
+      {
+        "file": "Оld Olive trees in the Garden of Gethsemane, 05.jpg",
+        "author": "Beko",
+        "license": "CC BY-SA 4.0",
+        "caption": "겟세마네 동산의 오래된 감람나무"
+      }
+    ],
+    "links": [
+      {
+        "label": "성구 안내서: 겟세마네",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gethsemane?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 겟세마네",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gethsemane?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 마태복음 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "golgotha",
+    "nameKo": "골고다",
+    "nameEn": "Golgotha",
+    "coord": [
+      35.22975,
+      31.778444
+    ],
+    "certainty": "probable",
+    "certaintyNote": "전통적으로 성묘 교회 자리로 본다. 성 북쪽의 동산 무덤(Garden Tomb) 일대를 지목하는 견해도 있다.",
+    "summary": "예수 그리스도께서 십자가에 못 박히신 곳. '해골의 곳'이라는 뜻.",
+    "background": "성경 사전은 골고다를 '해골'이라는 뜻의 아람어 이름으로, 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다. 이름의 유래는 분명하지 않다.",
+    "photos": [
+      {
+        "file": "Church of the Holy Sepulchre.jpg",
+        "author": "Lior Golgher",
+        "license": "CC BY-SA 2.5",
+        "caption": "골고다의 전통적 위치에 세워진 성묘 교회"
+      }
+    ],
+    "links": [
+      {
+        "label": "성구 안내서: 골고다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/golgotha?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 골고다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/golgotha?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 마태복음 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "damascus",
+    "nameKo": "다메섹",
+    "nameEn": "Damascus",
+    "coord": [
+      36.30639,
+      33.511112
+    ],
+    "certainty": "known",
+    "summary": "시리아의 고대 도시. 사울이 부활하신 주를 만난 길의 목적지.",
+    "background": "성경 사전은 다메섹을 바라다 강이 적시는 사막 가장자리의 비옥한 평원에 선 고대 도시로 설명한다. 바울 시대에는 로마 황제에게 속한 아랍 군주 아레다의 영토였다고 한다. 사울은 이곳의 회당들에 갈 공문을 청하고 길을 떠났다.",
+    "photos": [
+      {
+        "file": "Damascus Straight Street.jpg",
+        "author": "Bassel Khabbaz",
+        "license": "CC BY-SA 4.0",
+        "caption": "다메섹 구시가의 거리"
+      }
+    ],
+    "links": [
+      {
+        "label": "성구 안내서: 다메섹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/damascus?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 다메섹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/damascus?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lydda",
+    "nameKo": "룻다",
+    "nameEn": "Lydda",
+    "coord": [
+      34.9,
+      31.95
+    ],
+    "certainty": "known",
+    "summary": "욥바에서 가까운 성읍. 베드로가 애니아를 고친 곳.",
+    "background": "사도행전은 룻다가 욥바에서 가깝다고 기록한다. 베드로는 이곳의 성도들을 찾아갔다가 중풍병자 애니아를 만났다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joppa",
+    "nameKo": "욥바",
+    "nameEn": "Joppa",
+    "coord": [
+      34.753039,
+      32.054481
+    ],
+    "certainty": "known",
+    "summary": "팔레스타인 남서쪽 해안의 항구. 베드로가 도르가를 살린 곳.",
+    "background": "성경 사전은 욥바를 예루살렘에서 가장 가까운 항구로 설명하며, 신약 시대에는 해안에서 유일하게 이방인보다 유대인이 더 많은 도시였다고 한다. 오늘의 야파이다.",
+    "photos": [
+      {
+        "file": "Jaffa Port.jpg",
+        "author": "Michael Plutchok",
+        "license": "CC BY-SA 3.0",
+        "caption": "야파(옛 욥바) 항구"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 욥바",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/joppa?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "caesarea",
+    "nameKo": "가이사랴",
+    "nameEn": "Caesarea",
+    "coord": [
+      34.891667,
+      32.5
+    ],
+    "certainty": "known",
+    "summary": "헤롯 대왕이 세운 지중해 항구 도시. 로마 총독의 관저가 있던 곳.",
+    "background": "성경 사전은 욥바 북쪽 약 33마일, 예루살렘에서 약 60마일 떨어진 항구라고 설명한다. 베드로가 이방인 백부장 고넬료에게 침례를 베풀었고 전도자 빌립이 활동했으며, 바울은 이곳에서 2년 동안 갇혀 있었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 가이사랴",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caesarea?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "samaria",
+    "nameKo": "사마리아",
+    "nameEn": "Samaria",
+    "coord": [
+      35.195,
+      32.276111
+    ],
+    "certainty": "known",
+    "summary": "구약 때 이스라엘 왕국의 수도였던 도시이며, 신약 시대에는 중부 지역 전체를 가리키는 이름.",
+    "background": "성경 사전은 오므리가 세운 성으로, 헤롯이 재건하여 세바스테라 불렀다고 설명한다. 신약 시대에 사마리아는 요단 서편 중부 지역의 이름이기도 했다. 박해 때 흩어진 빌립이 그곳에서 복음을 전했다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "성구 안내서: 사마리아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samaria?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 사마리아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/samaria?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gaza",
+    "nameKo": "가사",
+    "nameEn": "Gaza",
+    "coord": [
+      34.4644,
+      31.504
+    ],
+    "certainty": "known",
+    "certaintyNote": "이 길의 정확한 노선은 알려져 있지 않아 지도에는 가사 성읍 위치만 표시한다.",
+    "summary": "블레셋의 다섯 성읍 중 하나. 빌립이 에디오피아 내시를 만난 길의 목적지.",
+    "background": "성경 사전은 가사를 블레셋 다섯 성읍 가운데 하나로 설명한다. 사도행전은 천사가 빌립에게 예루살렘에서 가사로 내려가는 길로 가라고 했다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 가사",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gaza?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ashdod",
+    "nameKo": "아소도(아스돗)",
+    "nameEn": "Azotus (Ashdod)",
+    "coord": [
+      34.6578,
+      31.7572
+    ],
+    "certainty": "known",
+    "summary": "블레셋의 옛 성읍. 신약에서는 아소도로 불린다.",
+    "background": "성경 사전은 사도행전 8장 40절의 아소도가 아스돗이라고 설명한다. 빌립은 에디오피아 내시에게 침례를 베푼 뒤 이곳에 나타나 가이사랴까지 여러 성에서 복음을 전했다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 아소도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/azotus?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "antioch-syria",
+    "nameKo": "안디옥(수리아)",
+    "nameEn": "Antioch of Syria",
+    "coord": [
+      36.171743,
+      36.226691
+    ],
+    "certainty": "known",
+    "summary": "오론테스 강변의 큰 도시. 바울의 선교 여행이 시작된 교회가 있던 곳.",
+    "background": "성경 사전은 주전 300년경 셀레우코스가 세운 도시로, 신약 시대에는 로마 제국에서 세 번째로 큰 도시였고 동서가 만나는 길목이었다고 설명한다. 바울 시대 이방인 기독교의 중심지였다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 안디옥",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/antioch?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "seleucia",
+    "nameKo": "실루기아",
+    "nameEn": "Seleucia Pieria",
+    "coord": [
+      35.922,
+      36.124
+    ],
+    "certainty": "known",
+    "summary": "안디옥의 항구. 바울과 바나바가 구브로로 배를 탄 곳.",
+    "background": "사도행전 13장 4절은 성령의 보내심을 받은 두 사람이 실루기아에 내려가 거기서 배를 타고 구브로로 갔다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
       }
     ]
   }

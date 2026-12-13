@@ -1,1 +1,640 @@
-[]
+[
+  {
+    "id": "tarsus",
+    "nameKo": "다소",
+    "nameEn": "Tarsus",
+    "coord": [
+      34.892056,
+      36.913028
+    ],
+    "certainty": "known",
+    "summary": "길리기아의 수도. 바울의 고향.",
+    "background": "성경 사전은 다소를 길리기아의 수도이자 바울의 도시로 설명하며, 철학과 문학으로 유명한 학교가 있었다고 한다. 안디옥에서 길리기아 관문을 지나 아시아로 가는 큰길 위에 있었다.",
+    "photos": [
+      {
+        "file": "Cleopatra's Gate, Tarsus, Mersin Province.jpg",
+        "author": "Nedim Ardoğa",
+        "license": "CC BY-SA 3.0",
+        "caption": "타르수스(옛 다소)의 옛 성문 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 다소",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/tarsus?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "salamis",
+    "nameKo": "살라미",
+    "nameEn": "Salamis",
+    "coord": [
+      33.901944,
+      35.184944
+    ],
+    "certainty": "known",
+    "summary": "구브로 섬 동쪽 해안의 항구 도시. 바울과 바나바가 처음 복음을 전한 곳.",
+    "background": "사도행전은 실루기아에서 배를 탄 바울과 바나바가 살라미에 이르러 유대인의 여러 회당에서 하나님의 말씀을 전했다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paphos",
+    "nameKo": "바보",
+    "nameEn": "Paphos",
+    "coord": [
+      32.404167,
+      34.755667
+    ],
+    "certainty": "known",
+    "summary": "구브로 섬 서쪽 해안의 도시. 총독 서기오 바울이 있던 곳.",
+    "background": "사도행전은 바울과 바나바가 섬을 가로질러 바보에 이르러 총독 서기오 바울을 만났고, 마술사 엘루마가 맞섰다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "perga",
+    "nameKo": "버가",
+    "nameEn": "Perga",
+    "coord": [
+      30.853686,
+      36.960353
+    ],
+    "certainty": "known",
+    "summary": "소아시아 남쪽 밤빌리아의 도시.",
+    "background": "사도행전에 따르면 바울 일행은 바보에서 배를 타고 밤빌리아의 버가에 이르렀고, 요한이 그들을 떠나 예루살렘으로 돌아갔다. 돌아오는 길에도 이곳에서 말씀을 전했다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "antioch-pisidia",
+    "nameKo": "비시디아 안디옥",
+    "nameEn": "Antioch of Pisidia",
+    "coord": [
+      31.189167,
+      38.306111
+    ],
+    "certainty": "known",
+    "summary": "소아시아 중부의 로마 도시. 바울이 회당에서 전한 곳.",
+    "background": "성경 사전은 갈라디아 지방의 브루기아계 도시라고 설명한다. 사도행전은 바울과 바나바가 안식일에 이곳 회당에 들어갔다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 안디옥",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/antioch?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "iconium",
+    "nameKo": "이고니온",
+    "nameEn": "Iconium",
+    "coord": [
+      32.492331,
+      37.872202
+    ],
+    "certainty": "known",
+    "summary": "소아시아 고원의 도시. 오늘의 코니아.",
+    "background": "성경 사전은 브루기아와 루가오니아 경계의 도시이며, 바울이 첫 번째 여행에서 방문했고 그곳의 고난이 오래 기억되었다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 이고니온",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/iconium?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lystra",
+    "nameKo": "루스드라",
+    "nameEn": "Lystra",
+    "coord": [
+      32.3384,
+      37.6017
+    ],
+    "certainty": "known",
+    "summary": "루가오니아의 성. 바울이 두 번째 여행에서 디모데를 만난 곳.",
+    "background": "사도행전 14장은 바울과 바나바가 루가오니아의 두 성 루스드라와 더베로 갔다고 기록한다. 바울은 이곳에서 걷지 못하던 사람을 일으켰다가 돌에 맞았다. 두 번째 여행에서 디모데를 만난 곳도 이곳이다(행 16:1–3).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "derbe",
+    "nameKo": "더베",
+    "nameEn": "Derbe",
+    "coord": [
+      33.361453,
+      37.348569
+    ],
+    "certainty": "probable",
+    "certaintyNote": "정확한 위치는 학자마다 견해가 달라 OpenBible의 최선 후보(케르티 휘위크)를 사용했다.",
+    "summary": "루가오니아의 성. 바울의 첫 번째 여행에서 가장 멀리 간 곳.",
+    "background": "사도행전 14장 20–21절은 바울이 루스드라를 떠나 바나바와 더베로 가서 복음을 전했다고 기록한다. 이후 왔던 길을 되돌아갔다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "attalia",
+    "nameKo": "앗달리아",
+    "nameEn": "Attalia",
+    "coord": [
+      30.703614,
+      36.881272
+    ],
+    "certainty": "known",
+    "summary": "밤빌리아의 항구. 첫 번째 여행에서 안디옥으로 돌아가는 배를 탄 곳.",
+    "background": "사도행전 14장 25–26절은 버가에서 말씀을 전한 일행이 앗달리아로 내려가 거기서 배를 타고 안디옥으로 갔다고 기록한다. 오늘의 안탈리아이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "troas",
+    "nameKo": "드로아",
+    "nameEn": "Troas",
+    "coord": [
+      26.158611,
+      39.751944
+    ],
+    "certainty": "known",
+    "summary": "소아시아 북서쪽 해안의 로마 식민지. 바울이 마게도냐 환상을 본 곳.",
+    "background": "성경 사전은 알렉산드리아 트로아스로 트로이 남서쪽 해안에 있던 로마 식민지라고 설명한다. 두 번째 여행에서 바울은 이곳에서 밤에 환상을 보고 마게도냐로 건너갔고, 세 번째 여행 말미에도 이곳에 머물렀다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 드로아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/troas?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "philippi",
+    "nameKo": "빌립보",
+    "nameEn": "Philippi",
+    "coord": [
+      24.284576,
+      41.012072
+    ],
+    "certainty": "known",
+    "summary": "마게도냐의 로마 식민지. 유럽에서 처음 복음이 전해진 도시.",
+    "background": "성경 사전은 알렉산더 대왕의 아버지 빌립이 세운 도시로, 로마 식민지여서 로마 시민권자들이 살았고 교회는 주로 이방인으로 이루어졌다고 설명한다. 바울은 이곳에서 로마 시민의 권리를 주장했다.",
+    "photos": [
+      {
+        "file": "View on the forum and the basilica B with Pangaion Hills in the background, Philippi (7272348092).jpg",
+        "author": "Carole Raddato",
+        "license": "CC BY-SA 2.0",
+        "caption": "빌립보 광장과 성당 유적, 멀리 팡가이온 산지"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 빌립보",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/philippi?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "thessalonica",
+    "nameKo": "데살로니가",
+    "nameEn": "Thessalonica",
+    "coord": [
+      22.945767,
+      40.637771
+    ],
+    "certainty": "known",
+    "summary": "마게도냐의 수도. 오늘의 테살로니키.",
+    "background": "성경 사전은 마게도냐의 수도로, 알렉산더 대왕의 누이 데살로니가를 기려 이름 붙었다고 설명한다. 바울과 실라가 이곳에서 전했다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 데살로니가",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/thessalonica?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "berea",
+    "nameKo": "베뢰아",
+    "nameEn": "Berea",
+    "coord": [
+      22.2,
+      40.518333
+    ],
+    "certainty": "known",
+    "summary": "마게도냐의 성읍. 사람들이 날마다 성경을 상고한 곳.",
+    "background": "사도행전 17장은 형제들이 밤에 바울과 실라를 베뢰아로 보냈고, 그곳 사람들이 데살로니가 사람들보다 더 너그러워서 날마다 성경을 상고했다고 기록한다. 오늘의 베리아이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "athens",
+    "nameKo": "아덴",
+    "nameEn": "Athens",
+    "coord": [
+      23.726738,
+      37.971851
+    ],
+    "certainty": "known",
+    "summary": "아가야 지방의 옛 학문 중심지. 바울이 철학자들 앞에서 연설한 곳.",
+    "background": "성경 사전은 신약 시대에는 로마의 아가야 지방에 속했으며, 스토아와 에피쿠로스 철학이 대표적이었다고 설명한다. 바울은 두 번째 여행에서 이곳을 방문해 아레오바고(마르스 언덕)에서 연설했다.",
+    "photos": [
+      {
+        "file": "The Acropolis of Athens and the Areopagus (50960109717).jpg",
+        "author": "George E. Koronaios",
+        "license": "CC BY-SA 2.0",
+        "caption": "아덴의 아크로폴리스와 아레오바고 일대"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 아덴",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/athens?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "corinth",
+    "nameKo": "고린도",
+    "nameEn": "Corinth",
+    "coord": [
+      22.878741,
+      37.905785
+    ],
+    "certainty": "known",
+    "summary": "아가야 지방의 중심 도시. 바울이 1년 6개월 머문 곳.",
+    "background": "성경 사전은 두 바다를 잇는 지협 위의 도시로, 주전 146년 로마에 파괴되었다가 율리우스 카이사르가 재건했다고 설명한다. 바울은 두 번째 여행 중 이곳에서 1년 6개월을 살았다.",
+    "photos": [
+      {
+        "file": "Temple of Apollo Corinth.jpg",
+        "author": "Floodmfx",
+        "license": "CC BY-SA 4.0",
+        "caption": "고대 고린도의 아폴로 신전 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 고린도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/corinth?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ephesus",
+    "nameKo": "에베소",
+    "nameEn": "Ephesus",
+    "coord": [
+      27.3407,
+      37.939125
+    ],
+    "certainty": "known",
+    "summary": "소아시아 아시아 지방의 수도이자 큰 상업 도시.",
+    "background": "성경 사전은 에베소가 바다에서 3마일 떨어진 카이스터 강변에 있었고, 아르테미스 신전으로 유명했다고 설명한다. 바울은 두 번째 여행이 끝날 무렵 이곳을 방문했고 세 번째 여행에서는 2년을 머물렀다.",
+    "photos": [
+      {
+        "file": "Library of Celsus.jpg",
+        "author": "Carl Campbell",
+        "license": "CC BY 2.0",
+        "caption": "에베소의 셀수스 도서관 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 에베소",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ephesus?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "miletus",
+    "nameKo": "밀레도",
+    "nameEn": "Miletus",
+    "coord": [
+      27.275556,
+      37.531111
+    ],
+    "certainty": "known",
+    "summary": "소아시아 해안의 항구. 바울이 에베소 장로들에게 작별 설교를 한 곳.",
+    "background": "사도행전 20장은 바울이 에베소를 지나치기로 하고 밀레도에서 사람을 보내 에베소 교회의 장로들을 청했다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "fair-havens",
+    "nameKo": "미항",
+    "nameEn": "Fair Havens",
+    "coord": [
+      24.800306,
+      34.929694
+    ],
+    "certainty": "known",
+    "summary": "그레데 섬 남쪽 연안의 포구. 로마로 가던 바울의 배가 머문 곳.",
+    "background": "사도행전 27장 8절은 배가 그레데 해안을 따라 미항이라는 곳에 이르렀고 라새아 시에서 가까웠다고 기록한다. 그 항구가 겨울을 지내기에 불편하다 하여 더 많은 사람이 뵈닉스로 가자고 했다(행 27:12).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "malta",
+    "nameKo": "멜리데(몰타)",
+    "nameEn": "Malta (Melita)",
+    "coord": [
+      14.411732,
+      35.933464
+    ],
+    "certainty": "known",
+    "summary": "바울이 탄 배가 파선한 뒤 겨울을 난 섬.",
+    "background": "사도행전 28장은 구조된 뒤에야 그 섬이 멜리데임을 알았고, 원주민들이 특별한 동정을 베풀어 불을 피워 맞이했다고 기록한다. 바울 일행은 석 달 뒤 그곳에서 겨울을 난 알렉산드리아 배를 타고 떠났다.",
+    "photos": [
+      {
+        "file": "Fishing Boats St Pauls Bay 1 (6956248699).jpg",
+        "author": "Tony Hisgett",
+        "license": "CC BY 2.0",
+        "caption": "몰타의 세인트폴스 만(전통적으로 바울의 상륙지로 전해짐)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "syracuse",
+    "nameKo": "수라구사",
+    "nameEn": "Syracuse",
+    "coord": [
+      15.293056,
+      37.063889
+    ],
+    "certainty": "known",
+    "summary": "시칠리아 섬 동쪽의 항구. 바울의 배가 사흘 머문 곳.",
+    "background": "사도행전 28장 12절은 배가 수라구사에 대고 사흘을 지냈다고 기록한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "puteoli",
+    "nameKo": "보디올",
+    "nameEn": "Puteoli",
+    "coord": [
+      14.120556,
+      40.826111
+    ],
+    "certainty": "known",
+    "summary": "이탈리아 반도 서쪽의 항구. 바울이 상륙해 이레를 머문 곳.",
+    "background": "사도행전 28장 13–14절은 배가 보디올에 이르렀고, 바울 일행이 그곳에서 형제들을 만나 그들의 청으로 이레를 함께 머물렀다고 기록한다. 오늘의 포추올리이다.",
+    "photos": [
+      {
+        "file": "Serapeum (Pozzuoli) -1.jpg",
+        "author": "Ferdinando Marfella",
+        "license": "CC BY-SA 2.0",
+        "caption": "포추올리(옛 보디올)의 로마 시대 시장터 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "rome",
+    "nameKo": "로마",
+    "nameEn": "Rome",
+    "coord": [
+      12.4852,
+      41.8922
+    ],
+    "certainty": "known",
+    "summary": "로마 제국의 수도. 바울이 압송되어 복음을 전한 곳.",
+    "background": "성경 사전은 로마를 테베레 강변의 고대 세계의 수도로 설명한다. 사도행전은 바울이 군인의 감시 아래 따로 거처하며 2년 동안 이곳에서 전도했다고 기록한다.",
+    "photos": [
+      {
+        "file": "Roman Forum.jpg",
+        "author": "Ismael Alonso Malarrama",
+        "license": "CC BY-SA 3.0",
+        "caption": "로마 포룸의 세베루스 개선문 일대"
+      }
+    ],
+    "links": [
+      {
+        "label": "성구 안내서: 로마",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rome?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "성경 사전(영문): 로마",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rome?lang=eng"
+      },
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      }
+    ]
+  }
+]

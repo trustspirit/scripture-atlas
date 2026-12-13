@@ -15,7 +15,7 @@
     ],
     "sources": [
       {
-        "label": "복음 도서관: 누가복음 2장",
+        "label": "복음 자료실: 누가복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
       }
     ]
@@ -36,7 +36,7 @@
     ],
     "sources": [
       {
-        "label": "복음 도서관: 마태복음 2장",
+        "label": "복음 자료실: 마태복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
       }
     ]
@@ -57,8 +57,1633 @@
     ],
     "sources": [
       {
-        "label": "복음 도서관: 마태복음 2장",
+        "label": "복음 자료실: 마태복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "baptism-of-jesus",
+    "placeId": "bethany-beyond-jordan",
+    "collection": "nt",
+    "year": [
+      30,
+      30
+    ],
+    "circa": true,
+    "title": "예수 그리스도의 침례",
+    "text": "침례 요한이 요단 강 건너편 베다니에서 예수 그리스도께 침례를 베풀었다.",
+    "refs": [
+      "마 3:13–17",
+      "요 1:28–34"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "water-into-wine",
+    "placeId": "cana",
+    "collection": "nt",
+    "year": [
+      30,
+      31
+    ],
+    "circa": true,
+    "title": "가나의 혼례",
+    "text": "예수 그리스도께서 갈릴리 가나의 혼례에서 물을 포도주로 만드셨다. 요한복음이 기록한 첫 번째 표적이다.",
+    "refs": [
+      "요 2:1–11"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 요한복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "samaritan-woman",
+    "placeId": "sychar",
+    "collection": "nt",
+    "year": [
+      30,
+      31
+    ],
+    "circa": true,
+    "title": "수가의 사마리아 여인",
+    "text": "사마리아를 지나시던 예수 그리스도께서 수가의 야곱의 우물 곁에서 한 여인과 말씀을 나누셨다.",
+    "refs": [
+      "요 4:4–42"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 요한복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "rejected-at-nazareth",
+    "placeId": "nazareth",
+    "collection": "nt",
+    "year": [
+      30,
+      31
+    ],
+    "circa": true,
+    "title": "나사렛에서 배척받으심",
+    "text": "예수 그리스도께서 고향 나사렛의 회당에서 가르치셨으나 사람들이 받아들이지 않았다.",
+    "refs": [
+      "눅 4:16–30"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 누가복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "capernaum-ministry",
+    "placeId": "capernaum",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "가버나움에서의 사역",
+    "text": "예수 그리스도께서 갈릴리의 가버나움으로 내려가 안식일에 가르치시고 더러운 귀신 들린 사람을 고치셨다.",
+    "refs": [
+      "눅 4:31–37",
+      "마 4:13"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 누가복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "calling-fishermen",
+    "placeId": "sea-of-galilee",
+    "collection": "nt",
+    "year": [
+      30,
+      31
+    ],
+    "circa": true,
+    "title": "갈릴리 호숫가에서 제자를 부르심",
+    "text": "예수 그리스도께서 갈릴리 호숫가에서 어부인 시몬 베드로와 안드레, 야고보와 요한을 제자로 부르셨다.",
+    "refs": [
+      "마 4:18–22",
+      "눅 5:1–11"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "widow-of-nain",
+    "placeId": "nain",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "나인 성 과부의 아들",
+    "text": "예수 그리스도께서 나인 성에서 과부의 죽은 아들을 살리셨다.",
+    "refs": [
+      "눅 7:11–17"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "feeding-five-thousand",
+    "placeId": "bethsaida",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "오천 명을 먹이심",
+    "text": "예수 그리스도께서 벳새다라는 성읍 가까이에서 많은 무리를 먹이셨다.",
+    "refs": [
+      "눅 9:10–17",
+      "막 6:30–44"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 누가복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "syrophoenician-woman",
+    "placeId": "tyre",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "두로와 시돈 지방에서",
+    "text": "예수 그리스도께서 두로와 시돈 지방으로 가셔서 한 여인의 딸을 고치셨다.",
+    "refs": [
+      "마 15:21–28",
+      "막 7:24–30"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "peters-testimony",
+    "placeId": "caesarea-philippi",
+    "collection": "nt",
+    "year": [
+      31,
+      32
+    ],
+    "circa": true,
+    "title": "베드로의 증거",
+    "text": "빌립보 가이사랴 지방에서 베드로가 예수께서 그리스도이심을 증거했다.",
+    "refs": [
+      "마 16:13–20",
+      "막 8:27–30"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "transfiguration",
+    "placeId": "mount-of-transfiguration",
+    "collection": "nt",
+    "year": [
+      31,
+      32
+    ],
+    "circa": true,
+    "title": "변형되심",
+    "text": "예수 그리스도께서 베드로, 야고보, 요한을 데리고 높은 산에 올라가 영광스러운 모습으로 변형되셨다.",
+    "refs": [
+      "마 17:1–9",
+      "막 9:2–10",
+      "눅 9:28–36"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/17?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zacchaeus",
+    "placeId": "jericho",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "여리고의 삭개오",
+    "text": "예루살렘으로 가시던 예수 그리스도께서 여리고에 들어가셔서 삭개오의 집에 머무셨다.",
+    "refs": [
+      "눅 19:1–10"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 누가복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "anointing-at-bethany",
+    "placeId": "bethany",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "베다니에서의 향유",
+    "text": "유월절 엿새 전 예수 그리스도께서 베다니에 이르셨을 때 마리아가 향유를 부었다.",
+    "refs": [
+      "요 12:1–8",
+      "막 14:3–9"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 요한복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "triumphal-entry",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "예루살렘 입성과 성전 정결",
+    "text": "예수 그리스도께서 감람 산 벳바게에서 예루살렘으로 들어가셨고, 성전에 들어가 장사하는 사람들을 내쫓으셨다.",
+    "refs": [
+      "마 21:1–13"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "olivet-discourse",
+    "placeId": "mount-of-olives",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "감람 산에서 가르치심",
+    "text": "예수 그리스도께서 감람 산에 앉으셨을 때 제자들이 와서 마지막 때에 대해 물었고 가르침을 주셨다.",
+    "refs": [
+      "마 24:1–3",
+      "막 13:3–4"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "last-supper",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "마지막 만찬",
+    "text": "예수 그리스도께서 유월절 식사를 제자들과 함께 하시며 성찬을 베푸셨다.",
+    "refs": [
+      "눅 22:7–20",
+      "마 26:17–30"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 누가복음 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gethsemane-prayer",
+    "placeId": "gethsemane",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "겟세마네에서의 기도",
+    "text": "예수 그리스도께서 제자들과 겟세마네로 가셔서 기도하셨고, 그곳에서 잡히셨다.",
+    "refs": [
+      "마 26:36–50",
+      "눅 22:39–46"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jesus-trial",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "대제사장과 빌라도 앞에서",
+    "text": "예수 그리스도께서 대제사장 가야바 앞에서 심문을 받으시고, 총독 빌라도 앞으로 넘겨지셨다.",
+    "refs": [
+      "마 26:57–68",
+      "마 27:11–26"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "crucifixion",
+    "placeId": "golgotha",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "십자가에 못 박히심",
+    "text": "예수 그리스도께서 골고다에서 십자가에 못 박혀 돌아가셨다.",
+    "refs": [
+      "마 27:33–50",
+      "요 19:17–30"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "resurrection",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "부활",
+    "text": "안식일 다음 날 이른 아침, 여인들이 무덤에 갔을 때 예수 그리스도께서 부활하셨음을 알게 되었다.",
+    "refs": [
+      "마 28:1–10",
+      "요 20:1–18"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/28?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "philip-in-samaria",
+    "placeId": "samaria",
+    "collection": "nt",
+    "year": [
+      34,
+      35
+    ],
+    "circa": true,
+    "title": "빌립이 사마리아에서 전도함",
+    "text": "박해로 흩어진 빌립이 사마리아 성에 내려가 그리스도를 전파했다.",
+    "refs": [
+      "행 8:1–13"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ethiopian-eunuch",
+    "placeId": "gaza",
+    "collection": "nt",
+    "year": [
+      34,
+      35
+    ],
+    "circa": true,
+    "title": "에디오피아 내시",
+    "text": "빌립이 예루살렘에서 가사로 내려가는 길에서 에디오피아 내시에게 복음을 전하고 침례를 베풀었다.",
+    "refs": [
+      "행 8:26–39"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "philip-at-azotus",
+    "placeId": "ashdod",
+    "collection": "nt",
+    "year": [
+      34,
+      35
+    ],
+    "circa": true,
+    "title": "아소도에서 가이사랴까지",
+    "text": "빌립은 아소도에 나타나 여러 성을 지나며 복음을 전하고 가이사랴에 이르렀다.",
+    "refs": [
+      "행 8:40"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "peter-heals-aeneas",
+    "placeId": "lydda",
+    "collection": "nt",
+    "year": [
+      36,
+      44
+    ],
+    "circa": true,
+    "title": "룻다에서 애니아를 고침",
+    "text": "베드로가 룻다에서 여덟 해 동안 중풍병으로 누워 있던 애니아를 고쳤다.",
+    "refs": [
+      "행 9:32–35"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "peter-raises-dorcas",
+    "placeId": "joppa",
+    "collection": "nt",
+    "year": [
+      36,
+      44
+    ],
+    "circa": true,
+    "title": "욥바의 다비다(도르가)",
+    "text": "베드로가 욥바에서 죽은 여제자 다비다를 살렸다.",
+    "refs": [
+      "행 9:36–43"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "peters-vision-joppa",
+    "placeId": "joppa",
+    "collection": "nt",
+    "year": [
+      36,
+      44
+    ],
+    "circa": true,
+    "title": "욥바 지붕 위의 환상",
+    "text": "베드로가 욥바에서 기도하던 중 환상을 보았고, 고넬료가 보낸 사람들이 그를 찾아왔다.",
+    "refs": [
+      "행 10:9–23"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "cornelius",
+    "placeId": "caesarea",
+    "collection": "nt",
+    "year": [
+      36,
+      44
+    ],
+    "circa": true,
+    "title": "백부장 고넬료",
+    "text": "베드로가 가이사랴에서 이방인 백부장 고넬료의 집에 가서 복음을 전했고, 그들이 침례를 받았다.",
+    "refs": [
+      "행 10:1–48"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-conversion",
+    "placeId": "damascus",
+    "collection": "nt",
+    "year": [
+      35,
+      35
+    ],
+    "circa": true,
+    "title": "사울의 회심",
+    "text": "다메섹으로 가던 사울이 길에서 부활하신 주를 만났고, 다메섹에서 아나니아를 통해 시력을 되찾고 침례를 받았다.",
+    "refs": [
+      "행 9:1–19",
+      "행 22:6–16"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-flees-damascus",
+    "placeId": "damascus",
+    "collection": "nt",
+    "year": [
+      35,
+      38
+    ],
+    "circa": true,
+    "title": "다메섹을 떠남",
+    "text": "사울이 다메섹에서 전도하다가 위협을 받아 밤에 성벽 바구니로 내려져 떠났다.",
+    "refs": [
+      "행 9:19–25"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-first-visit-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      38,
+      38
+    ],
+    "circa": true,
+    "title": "회심 후 첫 예루살렘 방문",
+    "text": "사울이 예루살렘에 가서 제자들과 사귀려 했고 바나바가 사도들에게 그를 소개했다.",
+    "refs": [
+      "행 9:26–29",
+      "갈 1:18–19"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 갈라디아서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-sent-to-tarsus",
+    "placeId": "caesarea",
+    "collection": "nt",
+    "year": [
+      38,
+      38
+    ],
+    "circa": true,
+    "title": "다소로 보내짐",
+    "text": "형제들이 사울을 가이사랴로 데리고 내려가 다소로 보냈다.",
+    "refs": [
+      "행 9:30"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "barnabas-brings-saul",
+    "placeId": "antioch-syria",
+    "collection": "nt",
+    "year": [
+      42,
+      44
+    ],
+    "circa": true,
+    "title": "안디옥 교회",
+    "text": "바나바가 사울을 안디옥으로 데려왔고, 제자들이 안디옥에서 처음으로 그리스도인이라 불렸다.",
+    "refs": [
+      "행 11:19–26"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "council-of-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      49,
+      49
+    ],
+    "circa": true,
+    "title": "예루살렘 회의",
+    "text": "사도와 장로들이 이방인 개종자에게 율법을 요구할지를 의논했다.",
+    "refs": [
+      "행 15:1–29"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-sent-from-antioch",
+    "placeId": "antioch-syria",
+    "collection": "nt",
+    "year": [
+      45,
+      45
+    ],
+    "circa": true,
+    "title": "바나바와 사울이 보내짐",
+    "text": "안디옥 교회에서 성령의 지시에 따라 바나바와 사울을 따로 세워 안수하고 보냈다. 첫 번째 선교 여행의 시작이다.",
+    "refs": [
+      "행 13:1–3"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-seleucia",
+    "placeId": "seleucia",
+    "collection": "nt",
+    "year": [
+      45,
+      45
+    ],
+    "circa": true,
+    "title": "실루기아에서 구브로로",
+    "text": "두 사람은 실루기아에 내려가 배를 타고 구브로로 갔다.",
+    "refs": [
+      "행 13:4"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-salamis",
+    "placeId": "salamis",
+    "collection": "nt",
+    "year": [
+      45,
+      45
+    ],
+    "circa": true,
+    "title": "살라미의 회당들",
+    "text": "살라미에서 유대인의 여러 회당에서 하나님의 말씀을 전했다. 요한이 수행원으로 함께했다.",
+    "refs": [
+      "행 13:5"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-paphos",
+    "placeId": "paphos",
+    "collection": "nt",
+    "year": [
+      45,
+      45
+    ],
+    "circa": true,
+    "title": "바보의 총독 서기오 바울",
+    "text": "바보에서 총독 서기오 바울이 말씀을 들으려 했고, 마술사 엘루마가 이를 막으려다 눈이 멀었다. 성경 사전에 따르면 바울이라는 이름은 이 대목에서 처음 나온다.",
+    "refs": [
+      "행 13:6–12"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-perga",
+    "placeId": "perga",
+    "collection": "nt",
+    "year": [
+      45,
+      46
+    ],
+    "circa": true,
+    "title": "버가에서 요한이 돌아감",
+    "text": "일행이 밤빌리아의 버가에 이르렀을 때 요한이 떠나 예루살렘으로 돌아갔다.",
+    "refs": [
+      "행 13:13"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-antioch-pisidia",
+    "placeId": "antioch-pisidia",
+    "collection": "nt",
+    "year": [
+      45,
+      46
+    ],
+    "circa": true,
+    "title": "비시디아 안디옥의 회당",
+    "text": "바울이 안식일에 회당에서 권면하자 이튿날 안식일에 온 성이 모이다시피 했으나, 일부 유대인이 반대하여 이방인에게로 향했다.",
+    "refs": [
+      "행 13:14–52"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-iconium",
+    "placeId": "iconium",
+    "collection": "nt",
+    "year": [
+      45,
+      46
+    ],
+    "circa": true,
+    "title": "이고니온에서의 전도",
+    "text": "이고니온에서 유대인과 헬라인이 많이 믿었으나 반대자들이 일어나 일행이 그곳을 떠났다.",
+    "refs": [
+      "행 13:51–14:6"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-lystra",
+    "placeId": "lystra",
+    "collection": "nt",
+    "year": [
+      45,
+      46
+    ],
+    "circa": true,
+    "title": "루스드라에서 일으키고 돌에 맞음",
+    "text": "바울이 루스드라에서 걷지 못하는 사람을 일으키자 무리가 그들을 신으로 여겼다. 이후 유대인들이 와서 바울을 돌로 쳤다.",
+    "refs": [
+      "행 14:6–20"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-derbe",
+    "placeId": "derbe",
+    "collection": "nt",
+    "year": [
+      46,
+      47
+    ],
+    "circa": true,
+    "title": "더베에서의 전도",
+    "text": "바울과 바나바가 더베에서 복음을 전하고 많은 제자를 얻었다.",
+    "refs": [
+      "행 14:20–21"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-return-churches",
+    "placeId": "antioch-pisidia",
+    "collection": "nt",
+    "year": [
+      46,
+      47
+    ],
+    "circa": true,
+    "title": "교회를 굳게 하며 돌아옴",
+    "text": "일행은 루스드라, 이고니온, 비시디아 안디옥으로 돌아가 제자들의 마음을 굳게 하고 각 교회에 장로를 세웠다.",
+    "refs": [
+      "행 14:21–23"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-attalia",
+    "placeId": "attalia",
+    "collection": "nt",
+    "year": [
+      46,
+      47
+    ],
+    "circa": true,
+    "title": "앗달리아에서 안디옥으로",
+    "text": "버가에서 말씀을 전한 뒤 앗달리아로 내려가 배를 타고 안디옥으로 돌아왔다.",
+    "refs": [
+      "행 14:24–26"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul1-report",
+    "placeId": "antioch-syria",
+    "collection": "nt",
+    "year": [
+      46,
+      47
+    ],
+    "circa": true,
+    "title": "안디옥에 돌아와 보고함",
+    "text": "안디옥에 돌아온 일행이 교회를 모으고 하나님이 행하신 일과 이방인에게 믿음의 문을 여신 일을 보고했다.",
+    "refs": [
+      "행 14:26–28"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-departure",
+    "placeId": "antioch-syria",
+    "collection": "nt",
+    "year": [
+      50,
+      50
+    ],
+    "circa": true,
+    "title": "두 번째 선교 여행의 시작",
+    "text": "바울이 바나바와 의견이 갈려 실라를 택하고 수리아와 길리기아를 지나며 교회들을 굳게 했다.",
+    "refs": [
+      "행 15:36–41"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-derbe-lystra",
+    "placeId": "lystra",
+    "collection": "nt",
+    "year": [
+      50,
+      51
+    ],
+    "circa": true,
+    "title": "루스드라에서 디모데를 만남",
+    "text": "바울이 더베와 루스드라에 이르러 평판이 좋은 제자 디모데를 만나 함께 데리고 갔다.",
+    "refs": [
+      "행 16:1–5"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-troas-vision",
+    "placeId": "troas",
+    "collection": "nt",
+    "year": [
+      50,
+      51
+    ],
+    "circa": true,
+    "title": "드로아의 환상",
+    "text": "바울이 드로아에서 밤에 마게도냐 사람이 도와 달라고 청하는 환상을 보고, 마게도냐로 건너가기로 했다.",
+    "refs": [
+      "행 16:8–10"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-philippi",
+    "placeId": "philippi",
+    "collection": "nt",
+    "year": [
+      50,
+      51
+    ],
+    "circa": true,
+    "title": "빌립보의 루디아와 감옥",
+    "text": "바울과 실라가 빌립보에서 루디아를 만났고, 감옥에 갇혔다가 풀려났다. 바울은 로마 시민임을 밝혔다.",
+    "refs": [
+      "행 16:11–40"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-thessalonica",
+    "placeId": "thessalonica",
+    "collection": "nt",
+    "year": [
+      50,
+      51
+    ],
+    "circa": true,
+    "title": "데살로니가에서의 전도",
+    "text": "바울이 데살로니가의 회당에서 안식일마다 성경을 강론했고 일부 유대인의 반대로 소동이 일어났다.",
+    "refs": [
+      "행 17:1–9"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-berea",
+    "placeId": "berea",
+    "collection": "nt",
+    "year": [
+      50,
+      51
+    ],
+    "circa": true,
+    "title": "베뢰아 사람들",
+    "text": "베뢰아 사람들은 날마다 성경을 상고하며 말씀을 받았다.",
+    "refs": [
+      "행 17:10–14"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-athens",
+    "placeId": "athens",
+    "collection": "nt",
+    "year": [
+      50,
+      51
+    ],
+    "circa": true,
+    "title": "아덴의 아레오바고 연설",
+    "text": "바울이 아덴에서 철학자들과 변론하고 아레오바고에서 연설했다.",
+    "refs": [
+      "행 17:15–34"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-corinth",
+    "placeId": "corinth",
+    "collection": "nt",
+    "year": [
+      51,
+      52
+    ],
+    "circa": true,
+    "title": "고린도에서 1년 6개월",
+    "text": "바울이 고린도에서 아굴라와 브리스길라를 만나 함께 일하며 회당에서 강론했고, 그곳에 1년 6개월을 머물렀다.",
+    "refs": [
+      "행 18:1–18"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-ephesus",
+    "placeId": "ephesus",
+    "collection": "nt",
+    "year": [
+      52,
+      53
+    ],
+    "circa": true,
+    "title": "에베소를 잠시 방문함",
+    "text": "바울이 에베소의 회당에서 유대인들과 강론하고 다시 돌아오겠다는 뜻을 전한 뒤 배를 타고 떠났다.",
+    "refs": [
+      "행 18:19–21"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul2-caesarea",
+    "placeId": "caesarea",
+    "collection": "nt",
+    "year": [
+      52,
+      53
+    ],
+    "circa": true,
+    "title": "가이사랴를 거쳐 안디옥으로",
+    "text": "바울이 가이사랴에 상륙하여 올라가 교회의 안부를 묻고 안디옥으로 내려갔다.",
+    "refs": [
+      "행 18:22"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-departure",
+    "placeId": "antioch-syria",
+    "collection": "nt",
+    "year": [
+      53,
+      53
+    ],
+    "circa": true,
+    "title": "세 번째 선교 여행의 시작",
+    "text": "바울이 안디옥에서 얼마를 지낸 뒤 떠나 갈라디아와 브루기아 땅을 차례로 다니며 제자들을 굳게 했다.",
+    "refs": [
+      "행 18:23"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-ephesus",
+    "placeId": "ephesus",
+    "collection": "nt",
+    "year": [
+      53,
+      56
+    ],
+    "circa": true,
+    "title": "에베소에서의 사역",
+    "text": "바울이 에베소에서 두 해 동안 날마다 강론하여 아시아에 사는 모든 사람이 주의 말씀을 들었고, 은장색 데메드리오의 소동으로 그곳을 떠났다.",
+    "refs": [
+      "행 19:1–41",
+      "행 20:1"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/19?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-greece",
+    "placeId": "corinth",
+    "collection": "nt",
+    "year": [
+      56,
+      57
+    ],
+    "circa": true,
+    "title": "헬라에서 석 달",
+    "text": "바울이 마게도냐를 지나 헬라에 이르러 석 달을 머물렀다.",
+    "refs": [
+      "행 20:1–3"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-philippi",
+    "placeId": "philippi",
+    "collection": "nt",
+    "year": [
+      57,
+      57
+    ],
+    "circa": true,
+    "title": "빌립보에서 배를 탐",
+    "text": "무교절 후에 바울 일행이 빌립보에서 배를 타고 떠났다.",
+    "refs": [
+      "행 20:3–6"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-troas",
+    "placeId": "troas",
+    "collection": "nt",
+    "year": [
+      57,
+      57
+    ],
+    "circa": true,
+    "title": "드로아에서 유두고를 살림",
+    "text": "바울이 드로아에서 이레를 머물며 밤새 강론했고, 창에서 떨어져 죽은 청년 유두고를 일으켰다.",
+    "refs": [
+      "행 20:6–12"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-miletus",
+    "placeId": "miletus",
+    "collection": "nt",
+    "year": [
+      57,
+      57
+    ],
+    "circa": true,
+    "title": "밀레도의 고별 설교",
+    "text": "바울이 밀레도에서 에베소 교회의 장로들을 청하여 작별 설교를 했다.",
+    "refs": [
+      "행 20:15–38"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-tyre",
+    "placeId": "tyre",
+    "collection": "nt",
+    "year": [
+      57,
+      57
+    ],
+    "circa": true,
+    "title": "두로에서 이레를 머묾",
+    "text": "바울 일행이 두로에서 제자들을 찾아 이레를 머물렀다.",
+    "refs": [
+      "행 21:3–6"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-caesarea",
+    "placeId": "caesarea",
+    "collection": "nt",
+    "year": [
+      57,
+      57
+    ],
+    "circa": true,
+    "title": "가이사랴의 빌립의 집",
+    "text": "바울 일행이 가이사랴에서 일곱 집사 중 하나인 전도자 빌립의 집에 머물렀다.",
+    "refs": [
+      "행 21:8–14"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul3-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      57,
+      57
+    ],
+    "circa": true,
+    "title": "예루살렘 도착",
+    "text": "바울 일행이 예루살렘에 이르러 형제들의 영접을 받았다.",
+    "refs": [
+      "행 21:15–19"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-arrest-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      57,
+      57
+    ],
+    "circa": true,
+    "title": "예루살렘에서 체포됨",
+    "text": "바울이 성전에서 소동 끝에 붙잡혀 로마 군인들에게 넘겨졌다.",
+    "refs": [
+      "행 21:27–36"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-prisoner-caesarea",
+    "placeId": "caesarea",
+    "collection": "nt",
+    "year": [
+      57,
+      58
+    ],
+    "circa": true,
+    "title": "가이사랴의 수감",
+    "text": "바울이 가이사랴에서 벨릭스, 베스도, 아그립바 앞에서 변론하며 2년 동안 갇혀 있었고, 가이사에게 상소했다.",
+    "refs": [
+      "행 23:23–35",
+      "행 24:27",
+      "행 25:11–12",
+      "행 26:1–32"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/23?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/24?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/25?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/26?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-voyage-sidon",
+    "placeId": "sidon",
+    "collection": "nt",
+    "year": [
+      58,
+      58
+    ],
+    "circa": true,
+    "title": "시돈에 닿음",
+    "text": "백부장 율리오가 바울을 이탈리아로 압송하는 배가 시돈에 닿았고, 율리오는 바울이 친구들을 찾아가도록 허락했다.",
+    "refs": [
+      "행 27:1–3"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-voyage-fair-havens",
+    "placeId": "fair-havens",
+    "collection": "nt",
+    "year": [
+      58,
+      58
+    ],
+    "circa": true,
+    "title": "미항에 이름",
+    "text": "그레데 해안을 따라가던 배가 미항에 이르렀고, 바울은 항해가 위태하다고 권했다.",
+    "refs": [
+      "행 27:7–12"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-shipwreck-malta",
+    "placeId": "malta",
+    "collection": "nt",
+    "year": [
+      58,
+      59
+    ],
+    "circa": true,
+    "title": "멜리데의 파선",
+    "text": "폭풍 끝에 배가 부서졌으나 모두 구조되어 멜리데 섬에 올랐다. 바울은 섬에서 석 달을 지냈다.",
+    "refs": [
+      "행 27:39–28:10"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-voyage-syracuse",
+    "placeId": "syracuse",
+    "collection": "nt",
+    "year": [
+      59,
+      59
+    ],
+    "circa": true,
+    "title": "수라구사를 지남",
+    "text": "일행이 알렉산드리아 배를 타고 수라구사에 대어 사흘을 지냈다.",
+    "refs": [
+      "행 28:11–12"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-voyage-puteoli",
+    "placeId": "puteoli",
+    "collection": "nt",
+    "year": [
+      59,
+      59
+    ],
+    "circa": true,
+    "title": "보디올에서 이레",
+    "text": "일행이 보디올에 이르러 형제들의 청으로 이레를 함께 머물렀다.",
+    "refs": [
+      "행 28:13–14"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-in-rome",
+    "placeId": "rome",
+    "collection": "nt",
+    "year": [
+      59,
+      61
+    ],
+    "circa": true,
+    "title": "로마에서 2년",
+    "text": "바울이 로마에서 군인의 감시를 받으며 따로 살면서 2년 동안 찾아오는 사람들에게 하나님 나라를 전했다.",
+    "refs": [
+      "행 28:14–31"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
       }
     ]
   }

@@ -34,12 +34,755 @@
     ],
     "sources": [
       {
-        "label": "복음 도서관: 누가복음 2장",
+        "label": "복음 자료실: 누가복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
       },
       {
-        "label": "복음 도서관: 마태복음 2장",
+        "label": "복음 자료실: 마태복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jesus-galilee-ministry",
+    "collection": "nt",
+    "title": "예수님의 갈릴리 사역",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "summary": "침례를 받으신 뒤 가나와 가버나움, 갈릴리 바다 주변을 거쳐 북쪽 가이사랴 빌립보와 변형의 산에 이르기까지 사역의 주요 장소를 따라간다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "bethany-beyond-jordan",
+        "eventId": "baptism-of-jesus",
+        "note": "침례를 받으심 (마 3:13–17)"
+      },
+      {
+        "placeId": "cana",
+        "eventId": "water-into-wine",
+        "note": "첫 번째 표적 (요 2:1–11)"
+      },
+      {
+        "placeId": "sychar",
+        "eventId": "samaritan-woman",
+        "note": "사마리아 여인과의 대화 (요 4:4–42)"
+      },
+      {
+        "placeId": "nazareth",
+        "eventId": "rejected-at-nazareth",
+        "note": "고향에서 배척받으심 (눅 4:16–30)"
+      },
+      {
+        "placeId": "capernaum",
+        "eventId": "capernaum-ministry",
+        "note": "사역의 중심지 (눅 4:31–37)"
+      },
+      {
+        "placeId": "sea-of-galilee",
+        "eventId": "calling-fishermen",
+        "note": "어부들을 제자로 부르심 (마 4:18–22)"
+      },
+      {
+        "placeId": "nain",
+        "eventId": "widow-of-nain",
+        "note": "과부의 아들을 살리심 (눅 7:11–17)"
+      },
+      {
+        "placeId": "bethsaida",
+        "eventId": "feeding-five-thousand",
+        "note": "오천 명을 먹이심 (눅 9:10–17)"
+      },
+      {
+        "placeId": "tyre",
+        "eventId": "syrophoenician-woman",
+        "note": "두로와 시돈 지방 (마 15:21–28)"
+      },
+      {
+        "placeId": "caesarea-philippi",
+        "eventId": "peters-testimony",
+        "note": "베드로의 증거 (마 16:13–20)"
+      },
+      {
+        "placeId": "mount-of-transfiguration",
+        "eventId": "transfiguration",
+        "note": "변형되심 (마 17:1–9)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 마태복음 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/5?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/6?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/8?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/17?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jesus-last-week",
+    "collection": "nt",
+    "title": "예루살렘으로의 마지막 여정과 마지막 주",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "summary": "여리고와 베다니를 지나 예루살렘에 들어가신 뒤 마지막 만찬, 겟세마네, 골고다, 부활에 이르는 마지막 주간.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "jericho",
+        "eventId": "zacchaeus",
+        "note": "여리고를 지나심 (눅 19:1–10)"
+      },
+      {
+        "placeId": "bethany",
+        "eventId": "anointing-at-bethany",
+        "note": "유월절 엿새 전 베다니 (요 12:1–8)"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "triumphal-entry",
+        "note": "예루살렘 입성 (마 21:1–13)"
+      },
+      {
+        "placeId": "mount-of-olives",
+        "eventId": "olivet-discourse",
+        "note": "감람 산에서 가르치심 (마 24:1–3)"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "last-supper",
+        "note": "마지막 만찬 (눅 22:7–20)"
+      },
+      {
+        "placeId": "gethsemane",
+        "eventId": "gethsemane-prayer",
+        "note": "겟세마네에서 기도하심 (마 26:36–46)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "jesus-trial",
+        "note": "대제사장과 빌라도 앞에서 (마 26:57–68; 27:11–26)"
+      },
+      {
+        "placeId": "golgotha",
+        "eventId": "crucifixion",
+        "note": "십자가에 못 박히심 (마 27:33–50)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "resurrection",
+        "note": "부활 (마 28:1–10)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 누가복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/19?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/14?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/24?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마가복음 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 누가복음 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 마태복음 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/28?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 요한복음 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "philip-samaria-gaza",
+    "collection": "nt",
+    "title": "빌립의 전도: 사마리아에서 가이사랴까지",
+    "year": [
+      34,
+      35
+    ],
+    "circa": true,
+    "summary": "박해로 흩어진 빌립이 사마리아에서 전도하고, 가사로 가는 길에서 에디오피아 내시를 만난 뒤 아소도를 거쳐 가이사랴에 이르렀다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "note": "스데반의 일 이후 큰 박해가 일어남 (행 8:1)"
+      },
+      {
+        "placeId": "samaria",
+        "eventId": "philip-in-samaria",
+        "note": "사마리아 성에서 전도 (행 8:5–13)"
+      },
+      {
+        "placeId": "gaza",
+        "eventId": "ethiopian-eunuch",
+        "note": "가사로 내려가는 길에서 내시를 만남 (행 8:26–39)"
+      },
+      {
+        "placeId": "ashdod",
+        "eventId": "philip-at-azotus",
+        "note": "아소도에 나타남 (행 8:40)"
+      },
+      {
+        "placeId": "caesarea",
+        "note": "가이사랴에 이름 (행 8:40)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "peter-lydda-joppa-caesarea",
+    "collection": "nt",
+    "title": "베드로: 룻다, 욥바, 가이사랴",
+    "year": [
+      36,
+      44
+    ],
+    "circa": true,
+    "summary": "베드로가 룻다에서 애니아를 고치고 욥바에서 다비다를 살린 뒤, 가이사랴의 고넬료에게 가서 이방인에게 복음이 전해졌다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "lydda",
+        "eventId": "peter-heals-aeneas",
+        "note": "중풍병자 애니아를 고침 (행 9:32–35)"
+      },
+      {
+        "placeId": "joppa",
+        "eventId": "peter-raises-dorcas",
+        "note": "다비다를 살림 (행 9:36–43)"
+      },
+      {
+        "placeId": "joppa",
+        "eventId": "peters-vision-joppa",
+        "note": "지붕 위에서 환상을 봄 (행 10:9–23)"
+      },
+      {
+        "placeId": "caesarea",
+        "eventId": "cornelius",
+        "note": "고넬료의 집 (행 10:1–48)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-conversion-journey",
+    "collection": "nt",
+    "title": "사울의 회심",
+    "year": [
+      35,
+      38
+    ],
+    "circa": true,
+    "summary": "다메섹 도상에서 부활하신 주를 만난 사울이 다메섹에서 침례를 받고, 예루살렘을 거쳐 고향 다소로 가기까지.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "note": "대제사장에게 다메섹 회당에 가져갈 공문을 청함 (행 9:1–2)"
+      },
+      {
+        "placeId": "damascus",
+        "eventId": "paul-conversion",
+        "note": "길에서 주를 만나고 침례를 받음 (행 9:1–19)"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "paul-first-visit-jerusalem",
+        "note": "회심 후 첫 방문 (행 9:26–29)"
+      },
+      {
+        "placeId": "caesarea",
+        "eventId": "paul-sent-to-tarsus",
+        "note": "가이사랴로 데려감 (행 9:30)"
+      },
+      {
+        "placeId": "tarsus",
+        "note": "다소로 보내짐 (행 9:30)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/22?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 갈라디아서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-journey-1",
+    "collection": "nt",
+    "title": "바울의 1차 선교 여행",
+    "year": [
+      45,
+      47
+    ],
+    "circa": true,
+    "summary": "안디옥 교회에서 보내진 바나바와 사울이 구브로와 소아시아 남부를 다니며 전도하고 안디옥으로 돌아온 여정.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "antioch-syria",
+        "eventId": "paul1-sent-from-antioch",
+        "note": "바나바와 사울이 보내짐 (행 13:1–3)"
+      },
+      {
+        "placeId": "seleucia",
+        "eventId": "paul1-seleucia",
+        "note": "실루기아에서 배를 탐 (행 13:4)"
+      },
+      {
+        "placeId": "salamis",
+        "eventId": "paul1-salamis",
+        "note": "살라미의 회당들 (행 13:5)"
+      },
+      {
+        "placeId": "paphos",
+        "eventId": "paul1-paphos",
+        "note": "총독 서기오 바울 (행 13:6–12)"
+      },
+      {
+        "placeId": "perga",
+        "eventId": "paul1-perga",
+        "note": "버가에 이름, 요한이 떠남 (행 13:13)"
+      },
+      {
+        "placeId": "antioch-pisidia",
+        "eventId": "paul1-antioch-pisidia",
+        "note": "비시디아 안디옥의 회당 (행 13:14–52)"
+      },
+      {
+        "placeId": "iconium",
+        "eventId": "paul1-iconium",
+        "note": "이고니온에서의 전도 (행 13:51–14:6)"
+      },
+      {
+        "placeId": "lystra",
+        "eventId": "paul1-lystra",
+        "note": "루스드라에서 돌에 맞음 (행 14:6–20)"
+      },
+      {
+        "placeId": "derbe",
+        "eventId": "paul1-derbe",
+        "note": "더베에서의 전도 (행 14:20–21)"
+      },
+      {
+        "placeId": "lystra",
+        "note": "교회를 굳게 하며 돌아감 (행 14:21)"
+      },
+      {
+        "placeId": "iconium",
+        "note": "교회를 굳게 하며 돌아감 (행 14:21)"
+      },
+      {
+        "placeId": "antioch-pisidia",
+        "eventId": "paul1-return-churches",
+        "note": "장로를 세움 (행 14:21–23)"
+      },
+      {
+        "placeId": "perga",
+        "note": "버가에서 말씀을 전함 (행 14:25)"
+      },
+      {
+        "placeId": "attalia",
+        "eventId": "paul1-attalia",
+        "note": "앗달리아에서 배를 탐 (행 14:25–26)"
+      },
+      {
+        "placeId": "antioch-syria",
+        "eventId": "paul1-report",
+        "note": "안디옥에 돌아와 보고함 (행 14:26–28)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-journey-2",
+    "collection": "nt",
+    "title": "바울의 2차 선교 여행",
+    "year": [
+      50,
+      53
+    ],
+    "circa": true,
+    "summary": "바울이 실라와 함께 소아시아를 거쳐 마게도냐와 아가야로 건너가 빌립보, 데살로니가, 아덴, 고린도에서 전도한 여정.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "antioch-syria",
+        "eventId": "paul2-departure",
+        "note": "실라를 택하고 떠남 (행 15:36–41)"
+      },
+      {
+        "placeId": "tarsus",
+        "note": "수리아와 길리기아를 지남 (행 15:41)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "derbe",
+        "note": "더베에 이름 (행 16:1)"
+      },
+      {
+        "placeId": "lystra",
+        "eventId": "paul2-derbe-lystra",
+        "note": "디모데를 만남 (행 16:1–5)"
+      },
+      {
+        "placeId": "troas",
+        "eventId": "paul2-troas-vision",
+        "note": "마게도냐 환상 (행 16:8–10)"
+      },
+      {
+        "placeId": "philippi",
+        "eventId": "paul2-philippi",
+        "note": "루디아와 감옥 (행 16:11–40)"
+      },
+      {
+        "placeId": "thessalonica",
+        "eventId": "paul2-thessalonica",
+        "note": "회당에서 강론 (행 17:1–9)"
+      },
+      {
+        "placeId": "berea",
+        "eventId": "paul2-berea",
+        "note": "날마다 성경을 상고함 (행 17:10–14)"
+      },
+      {
+        "placeId": "athens",
+        "eventId": "paul2-athens",
+        "note": "아레오바고 연설 (행 17:15–34)"
+      },
+      {
+        "placeId": "corinth",
+        "eventId": "paul2-corinth",
+        "note": "1년 6개월 머묾 (행 18:1–18)"
+      },
+      {
+        "placeId": "ephesus",
+        "eventId": "paul2-ephesus",
+        "note": "에베소 회당에서 강론 (행 18:19–21)"
+      },
+      {
+        "placeId": "caesarea",
+        "eventId": "paul2-caesarea",
+        "note": "가이사랴에 상륙 (행 18:22)"
+      },
+      {
+        "placeId": "jerusalem",
+        "note": "올라가 교회의 안부를 물음 (행 18:22)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "antioch-syria",
+        "note": "안디옥으로 내려감 (행 18:22)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-journey-3",
+    "collection": "nt",
+    "title": "바울의 3차 선교 여행",
+    "year": [
+      53,
+      57
+    ],
+    "circa": true,
+    "summary": "바울이 안디옥을 떠나 에베소에서 두 해를 보내고, 마게도냐와 헬라를 지나 밀레도, 두로, 가이사랴를 거쳐 예루살렘에 이른 여정.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "antioch-syria",
+        "eventId": "paul3-departure",
+        "note": "얼마 지낸 뒤 떠남 (행 18:23)"
+      },
+      {
+        "placeId": "ephesus",
+        "eventId": "paul3-ephesus",
+        "note": "두 해 동안 강론 (행 19:1–41)"
+      },
+      {
+        "placeId": "corinth",
+        "eventId": "paul3-greece",
+        "note": "헬라에서 석 달 (행 20:2–3)",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "philippi",
+        "eventId": "paul3-philippi",
+        "note": "빌립보에서 배를 탐 (행 20:6)"
+      },
+      {
+        "placeId": "troas",
+        "eventId": "paul3-troas",
+        "note": "유두고를 일으킴 (행 20:6–12)"
+      },
+      {
+        "placeId": "miletus",
+        "eventId": "paul3-miletus",
+        "note": "에베소 장로들에게 작별 설교 (행 20:15–38)"
+      },
+      {
+        "placeId": "tyre",
+        "eventId": "paul3-tyre",
+        "note": "이레를 머묾 (행 21:3–6)"
+      },
+      {
+        "placeId": "caesarea",
+        "eventId": "paul3-caesarea",
+        "note": "빌립의 집에 머묾 (행 21:8–14)"
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "paul3-jerusalem",
+        "note": "예루살렘에 이름 (행 21:15–19)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/19?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-to-rome",
+    "collection": "nt",
+    "title": "바울의 로마 압송",
+    "year": [
+      57,
+      61
+    ],
+    "circa": true,
+    "summary": "예루살렘에서 체포된 바울이 가이사랴에서 2년 동안 갇혀 있다가 가이사에게 상소하여 배로 로마에 이르기까지의 여정.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "eventId": "paul-arrest-jerusalem",
+        "note": "성전에서 체포됨 (행 21:27–36)"
+      },
+      {
+        "placeId": "caesarea",
+        "eventId": "paul-prisoner-caesarea",
+        "note": "총독들 앞에서 변론 (행 23:23–26:32)"
+      },
+      {
+        "placeId": "sidon",
+        "eventId": "paul-voyage-sidon",
+        "note": "시돈에 닿음 (행 27:3)"
+      },
+      {
+        "placeId": "fair-havens",
+        "eventId": "paul-voyage-fair-havens",
+        "note": "미항에 이름 (행 27:8)"
+      },
+      {
+        "placeId": "malta",
+        "eventId": "paul-shipwreck-malta",
+        "note": "파선하여 멜리데에 오름 (행 27:39–28:10)"
+      },
+      {
+        "placeId": "syracuse",
+        "eventId": "paul-voyage-syracuse",
+        "note": "수라구사에서 사흘 (행 28:12)"
+      },
+      {
+        "placeId": "puteoli",
+        "eventId": "paul-voyage-puteoli",
+        "note": "보디올에서 이레 (행 28:13–14)"
+      },
+      {
+        "placeId": "rome",
+        "eventId": "paul-in-rome",
+        "note": "로마에서 2년 (행 28:14–31)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/23?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/24?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/25?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/26?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      },
+      {
+        "label": "복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
       }
     ]
   }
