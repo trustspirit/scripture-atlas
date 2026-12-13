@@ -700,7 +700,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     if (A.m) {
       Object.assign(caption.style, { left: '10px', right: '10px', bottom: `${A.pad.bottom + 8}px`, top: 'auto' });
       Object.assign(heading.style, { left: '10px', top: `${A.pad.top + 8}px` });
-      Object.assign(banners.style, { left: '10px', right: '10px', top: `${A.pad.top + 40}px` });
+      // leave the north arrow ("본문 기준 북", top right) clear
+      Object.assign(banners.style, { left: '10px', right: '78px', top: `${A.pad.top + 40}px` });
     } else {
       Object.assign(caption.style, { left: `${A.pad.left + 16}px`, right: 'auto', bottom: `${A.pad.bottom + 16}px`, top: 'auto' });
       Object.assign(heading.style, { left: `${A.pad.left + 16}px`, top: `${A.pad.top + 16}px` });

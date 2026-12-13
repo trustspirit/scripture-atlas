@@ -7,7 +7,7 @@ import { photoFigure } from './photo.js';
 import { icon } from './icons.js';
 import { isMobile } from './sheet.js';
 import { relationsOf, nodeOf, unplacedOf, refUrl } from '../core/schematic.js';
-import { videoList, relatedEl } from './media.js';
+import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -194,7 +194,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
     link('Google 지도에서 보기 ↗', googleMapsUrl(place.coord), 'pc-maplink'),
     link('Google 위성 지도로 자세히 보기 ↗', googleSatelliteUrl(place.coord, place.certainty === 'known' ? 16 : 12), 'pc-maplink'),
   ]) : null;
-  if (related) parts.push(section('관련 자료', [related, mapLinks], place.links.length));
+  if (related) parts.push(section('관련 자료', [related, mapLinks], relatedCount(place.links)));
   else if (mapLinks) parts.push(el('div', { class: 'pc-sec' }, [mapLinks]));
 
   // Place sources + sources of the events shown above + the selected journey (when it passes here).

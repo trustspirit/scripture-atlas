@@ -30,6 +30,9 @@ export function groupRelated(links) {
   return RELATED_GROUPS.filter(g => buckets.get(g.id).length).map(g => ({ ...g, items: buckets.get(g.id) }));
 }
 
+/** Number of distinct related links (as shown by groupRelated). */
+export const relatedCount = (links) => groupRelated(links).reduce((n, g) => n + g.items.length, 0);
+
 // YouTube channel names exactly as oEmbed `author_name` reports them (content guide item 15).
 const CHURCH_CHANNELS = [
   'The Church of Jesus Christ of Latter-day Saints',
@@ -89,7 +92,15 @@ export function sectionProgress(tops, { scrollTop, clientHeight, scrollHeight, o
  * boundary (which would read as "the end"). Grows past a boundary that is within `gap` of the cut so the
  * block below shows by `gap`; if that would reach the next boundary or `max`, shrinks into the block above.
  */
-export function cutHeight(h, boundaries, { gap = 32, max = Infinity } = {}) {
+export function cutHeight(h, boundaries, { gap = 32, max = Infinity, avoid = [] } = {}) {
+  const cut = cutAtBoundary(h, boundaries, gap, max);
+  // Controls (`avoid`: [top, bottom] ranges) must be wholly above the cut, or wholly below it.
+  const hit = avoid.find(([t, b]) => cut > t - 8 && cut < b + 12);
+  if (!hit) return cut;
+  return hit[1] + gap <= max ? hit[1] + gap : hit[0] - 8;
+}
+
+function cutAtBoundary(h, boundaries, gap, max) {
   const near = (y) => boundaries.some(b => Math.abs(b - y) < gap);
   const b = boundaries.find(x => Math.abs(x - h) < gap);
   if (b === undefined) return h;

@@ -8,7 +8,7 @@ import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
-import { videoList, relatedEl } from './media.js';
+import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
@@ -236,10 +236,10 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     const body = [
       el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color))),
       vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
-      related ? jsec('관련 자료', '관련 자료', j.links.length, [related]) : null,
+      related ? jsec('관련 자료', '관련 자료', relatedCount(j.links), [related]) : null,
       srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '여정 출처' }), srcEl]) : null,
     ].filter(Boolean);
-    const head = el('header', { class: 'jd__head', 'data-nav': '요약' }, [
+    const head = el('header', { class: 'jd__head' }, [
       el('div', { class: 'kicker' }, [
         el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
         el('span', { text: col ? col.nameKo : j.collection }),
@@ -247,6 +247,9 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
         isSchematicJourney(j) ? schTag() : null,
       ]),
       el('h2', { class: 'jd__title', text: j.title }),
+    ]);
+    // the section nav sits right under the title; the summary and 여정 재생 are its first section
+    const intro = el('div', { class: 'jd__intro', 'data-nav': '요약' }, [
       j.summary ? el('p', { class: 'jd__sum', text: j.summary }) : null,
       el('div', { class: 'jd__meta' }, [
         el('span', { text: `${j.stops.length}곳` }),
@@ -254,8 +257,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       ]),
       play,
     ]);
-    const nav = sectionNav(jd, [head, ...body], { label: '여정 구역' });
-    jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), ...body, ...(nav ? [nav.cue] : []));
+    const nav = sectionNav(jd, [intro, ...body], { label: '여정 구역' });
+    jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), intro, ...body, ...(nav ? [nav.cue] : []));
     jd.scrollTop = keepScroll;
     jdFor = j.id;
   }

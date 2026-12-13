@@ -1,6 +1,8 @@
 // "관련 영상" (embedded YouTube, privacy-enhanced) and "관련 자료" (further-study links) blocks.
 import { el } from './dom.js';
-import { groupRelated, videoKind, videoEmbedUrl, videoWatchUrl } from '../core/related.js';
+import { groupRelated, videoKind, videoEmbedUrl, videoWatchUrl, relatedCount } from '../core/related.js';
+
+export { relatedCount };
 
 const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
 
@@ -17,7 +19,6 @@ export function videoFigure(v, { cls = '' } = {}) {
   iframe.setAttribute('title', `YouTube 동영상: ${v.title}`);
   iframe.setAttribute('loading', 'lazy');
   iframe.setAttribute('allow', 'encrypted-media; picture-in-picture; fullscreen');
-  iframe.setAttribute('allowfullscreen', '');
   iframe.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
   iframe.addEventListener('load', () => { frame.dataset.state = 'loaded'; });
   frame.append(iframe);

@@ -38,6 +38,12 @@ export function fitSheetCut(sheet, scroller) {
     if (!r.height) continue;
     bounds.push(Math.round(r.top - sTop), Math.round(r.bottom - sTop));
   }
-  const fitted = cutHeight(visible, [...new Set(bounds)].sort((a, b) => a - b), { gap: 36, max: visible + 96 });
+  // Buttons (e.g. 여정 재생) are never cut through or hidden under the cue.
+  const avoid = [];
+  for (const c of scroller.querySelectorAll('button:not(.cue):not(.snav__chip), a.vid__yt, .vid__frame')) {
+    const r = c.getBoundingClientRect();
+    if (r.height && r.top - sTop < visible + 200) avoid.push([Math.round(r.top - sTop), Math.round(r.bottom - sTop)]);
+  }
+  const fitted = cutHeight(visible, [...new Set(bounds)].sort((a, b) => a - b), { gap: 36, max: visible + 96, avoid });
   if (fitted !== visible) sheet.style.setProperty('--half-h', `${base + fitted - visible}px`);
 }

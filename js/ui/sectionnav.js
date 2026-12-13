@@ -30,9 +30,21 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
   cue.addEventListener('click', () => { if (next >= 0) go(next); });
 
   const topOf = (node) => node.getBoundingClientRect().top - scroller.getBoundingClientRect().top + scroller.scrollTop;
+  // A tapped chip stays active once its section is scrolled to, even when the card cannot scroll far
+  // enough to bring it under the chips (the last short sections); a later scroll away releases it.
+  let pin = null; // { i, y, until, arrived }
   function go(i) {
     const y = i === 0 ? 0 : Math.max(0, topOf(sections[i]) - nav.offsetHeight);
+    pin = { i, y: Math.min(y, scroller.scrollHeight - scroller.clientHeight), until: performance.now() + 1500, arrived: false };
     scroller.scrollTo({ top: y, behavior: reduced() ? 'auto' : 'smooth' });
+    schedule();
+  }
+  function pinned() {
+    if (!pin) return -1;
+    const at = Math.abs(scroller.scrollTop - pin.y) <= 3;
+    if (at) pin.arrived = true;
+    else if (pin.arrived || performance.now() > pin.until) pin = null;
+    return pin ? pin.i : -1;
   }
 
   let active = -2;
@@ -48,7 +60,8 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
     next = p.next;
     cue.dataset.show = String(scrolls && p.next >= 0);
     cueName.textContent = p.next >= 0 ? sections[p.next].dataset.nav : '';
-    const a = Math.max(0, p.active);
+    const pi = pinned();
+    const a = pi >= 0 ? pi : Math.max(0, p.active);
     if (a !== active) {
       active = a;
       chips.forEach((c, i) => c.setAttribute('aria-current', i === a ? 'true' : 'false'));

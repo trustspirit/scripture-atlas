@@ -72,3 +72,22 @@ test('cutHeight: nudges the visible height off a block boundary so the next bloc
   assert.equal(cutHeight(400, [100, 390, 430], { gap: 32, max: 460 }), 358);
   assert.equal(cutHeight(400, [395], { gap: 32, max: 410 }), 363);
 });
+
+test('cutHeight never cuts through or right under a control (avoid ranges)', async () => {
+  const { cutHeight } = await import('../js/core/related.js');
+  // a button 300..352: a cut at 340 would hide it; cut below it (bottom + gap) when allowed
+  assert.equal(cutHeight(340, [100, 300, 352, 500], { gap: 36, max: 440, avoid: [[300, 352]] }), 388);
+  // a cut just above the button top is fine (button fully below the fold, next block visible above)
+  assert.equal(cutHeight(250, [100, 300, 352, 500], { gap: 36, max: 440, avoid: [[300, 352]] }), 250);
+  // too little room below: cut above the button
+  assert.equal(cutHeight(340, [100, 300, 352, 500], { gap: 36, max: 360, avoid: [[300, 352]] }), 292);
+  // a cut a few px below the button bottom still counts as covering it
+  assert.equal(cutHeight(356, [100, 300, 352, 500], { gap: 36, max: 440, avoid: [[300, 352]] }), 388);
+});
+
+test('relatedCount counts distinct related links', async () => {
+  const { relatedCount } = await import('../js/core/related.js');
+  const a = { label: '교회 · A', url: 'https://www.churchofjesuschrist.org/a' };
+  assert.equal(relatedCount([a, { ...a }, { label: 'BYU · B', url: 'https://rsc.byu.edu/b' }]), 2);
+  assert.equal(relatedCount(undefined), 0);
+});
