@@ -1,5 +1,5 @@
 import { placeItems } from '../core/query.js';
-import { commonsThumbUrl, commonsPageUrl, googleMapsUrl, formatYear } from '../core/commons.js';
+import { commonsThumbUrl, commonsPageUrl, googleMapsUrl, googleSatelliteUrl, formatYear } from '../core/commons.js';
 import { el } from './dom.js';
 
 const CERTAINTY_BADGE = { probable: '추정 위치', unknown: '위치 미상' };
@@ -126,7 +126,11 @@ export function renderDetail(root, placeId, ds, index, store) {
       el('li', { class: 'd-row' }, [link(l.label, l.url)])))));
   }
   if (place.coord) {
-    parts.push(el('div', { class: 'd-section' }, [link('Google 지도에서 보기 ↗', googleMapsUrl(place.coord), 'link d-maplink')]));
+    const zoom = place.certainty === 'known' ? 16 : 12;
+    parts.push(el('div', { class: 'd-section d-maplinks' }, [
+      link('Google 지도에서 보기 ↗', googleMapsUrl(place.coord), 'link d-maplink'),
+      link('Google 위성 지도로 자세히 보기 ↗', googleSatelliteUrl(place.coord, zoom), 'link d-maplink'),
+    ]));
   }
   if (place.sources && place.sources.length) {
     parts.push(section('출처', el('ul', { class: 'd-list d-sources' }, place.sources.map(s =>

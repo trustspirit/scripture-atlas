@@ -14,6 +14,13 @@ export function googleMapsUrl([lng, lat]) {
   return `https://www.google.com/maps/search/?api=1&query=${lat},${lng}`;
 }
 
+/** Google Maps satellite view centred on [lng, lat]; zoom is rounded and clamped to 3-20. */
+export function googleSatelliteUrl([lng, lat], zoom = 16) {
+  const z = Math.min(20, Math.max(3, Math.round(zoom)));
+  const r = (v) => Math.round(v * 1e6) / 1e6;
+  return `https://www.google.com/maps/@?api=1&map_action=map&center=${r(lat)},${r(lng)}&zoom=${z}&basemap=satellite`;
+}
+
 /** One year as "BC 2000" / "AD 46"; '' for missing or non-finite values. */
 export function formatSingleYear(y) {
   if (y == null || !Number.isFinite(y)) return '';

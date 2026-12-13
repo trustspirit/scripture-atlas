@@ -1,4 +1,5 @@
 import { visiblePlaces } from '../core/query.js';
+import { googleSatelliteUrl } from '../core/commons.js';
 import { setSatellite } from '../map/map.js';
 import { formatSingleYear } from '../core/commons.js';
 import { el } from './dom.js';
@@ -123,7 +124,17 @@ export function renderSidebar(root, ds, index, store, { map, colorFor }) {
   for (const b of [terrainBtn, satBtn]) {
     b.addEventListener('click', () => store.set({ satellite: b.dataset.sat === 'true' }));
   }
-  const mapToggle = el('div', { class: 'map-toggle', role: 'group', 'aria-label': '지도 종류' }, [terrainBtn, satBtn]);
+  const seg = el('div', { class: 'map-toggle', role: 'group', 'aria-label': '지도 종류' }, [terrainBtn, satBtn]);
+  // Opens Google's satellite view at the current map centre/zoom (our imagery is low-res).
+  const googleBtn = el('a', { class: 'map-google', href: '#', target: '_blank', rel: 'noopener', text: 'Google에서 크게 보기 ↗', hidden: true });
+  const refreshGoogleHref = () => {
+    const c = map.getCenter();
+    googleBtn.href = googleSatelliteUrl([c.lng, c.lat], map.getZoom());
+  };
+  googleBtn.addEventListener('click', refreshGoogleHref);
+  googleBtn.addEventListener('focus', refreshGoogleHref);
+  googleBtn.addEventListener('pointerenter', refreshGoogleHref);
+  const mapToggle = el('div', { class: 'map-tools' }, [seg, googleBtn]);
 
   function listItem({ id, title, meta, color, selected, onClick }) {
     const btn = el('button', { class: 'item', type: 'button', 'data-id': id, 'aria-current': selected ? 'true' : 'false' }, [
@@ -146,6 +157,7 @@ export function renderSidebar(root, ds, index, store, { map, colorFor }) {
     }
     terrainBtn.setAttribute('aria-pressed', String(!state.satellite));
     satBtn.setAttribute('aria-pressed', String(state.satellite));
+    googleBtn.hidden = !state.satellite;
 
     const journeys = ds.journeys.filter(j => journeyVisible(j, state));
     journeyCount.textContent = journeys.length;

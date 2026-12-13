@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { commonsThumbUrl, commonsPageUrl, googleMapsUrl, formatYear, formatSingleYear } from '../js/core/commons.js';
+import { commonsThumbUrl, commonsPageUrl, googleMapsUrl, googleSatelliteUrl, formatYear, formatSingleYear } from '../js/core/commons.js';
 
 test('commonsThumbUrl encodes file names with spaces', () => {
   assert.equal(
@@ -32,4 +32,18 @@ test('formatSingleYear', () => {
   assert.equal(formatSingleYear(-2000), 'BC 2000');
   assert.equal(formatSingleYear(46), 'AD 46');
   assert.equal(formatSingleYear(null), '');
+});
+
+test('googleSatelliteUrl uses lat,lng order, default zoom 16', () => {
+  assert.equal(
+    googleSatelliteUrl([35.2025, 31.7054]),
+    'https://www.google.com/maps/@?api=1&map_action=map&center=31.7054,35.2025&zoom=16&basemap=satellite',
+  );
+});
+
+test('googleSatelliteUrl honours zoom and clamps/rounds it to 3-20', () => {
+  assert.match(googleSatelliteUrl([1, 2], 12), /&zoom=12&/);
+  assert.match(googleSatelliteUrl([1, 2], 1.4), /&zoom=3&/);
+  assert.match(googleSatelliteUrl([1, 2], 25), /&zoom=20&/);
+  assert.match(googleSatelliteUrl([1, 2], 6.6), /&zoom=7&/);
 });

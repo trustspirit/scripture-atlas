@@ -1,3 +1,4 @@
+import { pickNearest, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
 
 const FONT = ['Noto Sans Regular'];
@@ -30,7 +31,7 @@ const states = new WeakMap();
 function stateOf(map) {
   let st = states.get(map);
   if (!st) {
-    st = { ready: false, queue: [], clickHandler: null };
+    st = { ready: false, queue: [], onClick: null, bound: false, selectedId: null };
     states.set(map, st);
     map.once('load', () => {
       st.ready = true;
@@ -88,16 +89,64 @@ export function setPlaces(map, places, colorFor, onClick) {
         },
         paint: { 'text-color': '#111', 'text-halo-color': '#fff', 'text-halo-width': 1.5 },
       });
-      map.on('mouseenter', 'places-circle', () => { map.getCanvas().style.cursor = 'pointer'; });
-      map.on('mouseleave', 'places-circle', () => { map.getCanvas().style.cursor = ''; });
+      map.addLayer({
+        id: 'places-selected', type: 'circle', source: 'places',
+        filter: ['==', ['get', 'id'], stateOf(map).selectedId || ''],
+        paint: {
+          'circle-radius': 10, 'circle-color': '#fff', 'circle-opacity': 0,
+          'circle-stroke-color': '#111', 'circle-stroke-width': 2.5,
+        },
+      }, 'places-label');
     }
     const st = stateOf(map);
-    if (st.clickHandler) map.off('click', 'places-circle', st.clickHandler);
-    st.clickHandler = (e) => {
-      const f = e.features && e.features[0];
-      if (f && onClick) onClick(f.properties.id);
-    };
-    map.on('click', 'places-circle', st.clickHandler);
+    st.onClick = onClick;
+    if (!st.bound) { st.bound = true; bindPlaceInteraction(map, st); }
+  });
+}
+
+const PLACE_LAYERS = ['places-circle', 'places-label'];
+const TOL_MOUSE = 12;
+const TOL_TOUCH = 22;
+const CLUSTER_ZOOM_STEP = 2;
+
+const isTouch = (e) =>
+  (e.originalEvent && e.originalEvent.pointerType === 'touch') ||
+  (typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches);
+
+/** Rendered place features (dots and labels) within `tol` px of `point`, as screen-space candidates. */
+function candidatesAt(map, point, tol) {
+  const box = [[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]];
+  const layers = PLACE_LAYERS.filter(id => map.getLayer(id));
+  if (!layers.length) return [];
+  return map.queryRenderedFeatures(box, { layers }).map(f => {
+    const p = map.project(f.geometry.coordinates);
+    return { id: f.properties.id, x: p.x, y: p.y };
+  });
+}
+
+function bindPlaceInteraction(map, st) {
+  map.on('mousemove', (e) => {
+    map.getCanvas().style.cursor = candidatesAt(map, e.point, TOL_MOUSE).length ? 'pointer' : '';
+  });
+  map.on('click', (e) => {
+    const tol = isTouch(e) ? TOL_TOUCH : TOL_MOUSE;
+    const cands = candidatesAt(map, e.point, tol);
+    if (!cands.length) return;
+    if (shouldZoomIn(e.point, cands, tol, map.getZoom())) {
+      map.easeTo({ center: e.lngLat, zoom: map.getZoom() + CLUSTER_ZOOM_STEP });
+      return;
+    }
+    const id = pickNearest(e.point, cands);
+    if (id && st.onClick) st.onClick(id);
+  });
+}
+
+/** Rings the selected place's dot (null clears). Safe to call before the style is ready. */
+export function setSelectedPlace(map, id) {
+  const st = stateOf(map);
+  st.selectedId = id || null;
+  whenReady(map, () => {
+    if (map.getLayer('places-selected')) map.setFilter('places-selected', ['==', ['get', 'id'], st.selectedId || '']);
   });
 }
 

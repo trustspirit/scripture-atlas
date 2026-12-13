@@ -1,6 +1,6 @@
 import { loadAll } from './core/load.js';
 import { buildIndex, placeCollection, visiblePlaces } from './core/query.js';
-import { createMap, setPlaces } from './map/map.js';
+import { createMap, setPlaces, setSelectedPlace } from './map/map.js';
 import { createStore, initialState } from './ui/state.js';
 import { renderSidebar } from './ui/sidebar.js';
 import { renderDetail, renderDetailEmpty } from './ui/detail.js';
@@ -38,6 +38,13 @@ function renderMap(state) {
     (id) => store.set({ selectedPlaceId: id }));
 }
 store.subscribe(renderMap);
+let lastSelected;
+store.subscribe((state) => {
+  if (state.selectedPlaceId === lastSelected) return;
+  lastSelected = state.selectedPlaceId;
+  setSelectedPlace(map, lastSelected);
+});
+setSelectedPlace(map, store.get().selectedPlaceId);
 renderMap(store.get());
 
 // Detail panel: re-render when the selection or any filter that affects its lists changes.

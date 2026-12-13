@@ -5,7 +5,7 @@ import { el } from './dom.js';
 import { getSheet, setSheet, isMobile } from './sheet.js';
 
 const STEP_MS = 3500;
-const PROBABLE_JOURNEY_NOTE = '학자들의 제안 위치이며 교회 공식 위치가 아닙니다.';
+const PROBABLE_JOURNEY_NOTE = '교회가 공식적으로 정한 위치는 없습니다. 지도의 점은 학자들이 제안한 후보지입니다.';
 const NO_COORD_NOTE = '위치 미상 — 지도에는 표시되지 않습니다.';
 
 const isTyping = (t) =>
@@ -95,7 +95,7 @@ export function renderPlayer(root, ds, index, store, map) {
     const stop = journey.stops[step];
     const place = index.placeById.get(stop.placeId);
     const ev = stop.eventId ? eventById.get(stop.eventId) : null;
-    warn.textContent = journey.certainty === 'probable' ? PROBABLE_JOURNEY_NOTE : '';
+    warn.textContent = journey.certainty === 'probable' && journey.collection === 'bom' ? PROBABLE_JOURNEY_NOTE : '';
     warn.hidden = !warn.textContent;
     stopName.textContent = place ? place.nameKo : stop.placeId;
     const bits = [];
