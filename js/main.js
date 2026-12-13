@@ -116,6 +116,9 @@ document.addEventListener('keydown', (e) => {
 
 // First view: the Bible lands, framed inside the area the panels leave free.
 map.once('load', () => {
+  // A journey or place picked before the style finished loading has already framed the map.
+  const s = store.get();
+  if (s.selectedJourneyId || s.selectedPlaceId) return;
   map.fitBounds([[20, 27.5], [48.5, 41.5]], { padding: mapPadding(16), duration: 0 });
 });
 

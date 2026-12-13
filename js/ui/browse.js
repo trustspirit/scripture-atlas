@@ -2,6 +2,7 @@
 // its ordered stop list. While the player is open (desktop) it collapses to a narrow rail.
 import { visibleJourneys, visiblePlaces, groupByCollection, placeCollection } from '../core/query.js';
 import { formatYear } from '../core/commons.js';
+import { journeySegments } from '../core/journey.js';
 import { el } from './dom.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
@@ -166,10 +167,12 @@ export function renderBrowse(root, ds, index, store, { map }) {
     back.addEventListener('click', () => store.set({ selectedJourneyId: null, player: false, step: 0, view: 'journeys' }));
     const play = el('button', { class: 'jd__play', type: 'button' }, [icon('play'), el('span', { text: '여정 재생' })]);
     play.addEventListener('click', () => store.set({ player: true }));
-    const dashed = j.stops.some((s, i) => {
-      const p = index.placeById.get(s.placeId);
-      return s.certainty === 'probable' || (p && p.certainty !== 'known');
-    });
+    const segs = journeySegments(j, index.placeById);
+    const kinds = [
+      [segs.some(s => s.mode === 'land' && !s.dashed), 'land', '육로'],
+      [segs.some(s => s.mode !== 'land'), 'sea', '뱃길'],
+      [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실'],
+    ].filter(k => k[0]);
     const srcEl = sourceGroupsEl(j.sources, 'd-sources');
     jd.replaceChildren(
       back,
@@ -183,7 +186,7 @@ export function renderBrowse(root, ds, index, store, { map }) {
         j.summary ? el('p', { class: 'jd__sum', text: j.summary }) : null,
         el('div', { class: 'jd__meta' }, [
           el('span', { text: `${j.stops.length}곳` }),
-          dashed ? el('span', { class: 'jd__legend' }, [el('span', { class: 'dash', style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: '점선은 추정 구간' })]) : null,
+          ...kinds.map(([, k, label]) => el('span', { class: 'jd__legend' }, [el('span', { class: `ln ln--${k}`, style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: label })])),
         ]),
         play,
       ]),

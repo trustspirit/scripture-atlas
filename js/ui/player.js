@@ -1,13 +1,19 @@
-import { journeyToGeoJSON } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments } from '../core/journey.js';
 import { formatYear } from '../core/commons.js';
-import { setJourney, setJourneyProgress, setJourneyCurrent, fitTo } from '../map/map.js';
+import {
+  setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, setRouteLegend, onJourneyStopClick, fitTo,
+} from '../map/map.js';
+import { createTravel } from './travel.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
 import { photoFigure } from './photo.js';
 import { mapPadding } from './layout.js';
 import { isMobile } from './sheet.js';
 
-const STEP_MS = 3500;
+const FIRST_MS = 2000; // pause on the first stop before autoplay moves on
+const DWELL_MS = 1800; // reading time at each stop after the travel animation ends
+const APPROX_NOTE = '경로는 대략적인 묘사입니다.';
+const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const PROBABLE_JOURNEY_NOTE = '교회가 공식적으로 정한 위치는 없습니다. 지도의 점은 학자들이 제안한 후보지입니다.';
 const NO_COORD_NOTE = '위치 미상 — 지도에는 표시되지 않습니다.';
 const MODE_KICKER = { land: '걸어서', sea: '배로', river: '강으로' };
@@ -51,7 +57,8 @@ export function renderPlayer(root, ds, index, store, map) {
   const nextBtn = el('button', { class: 'pl-btn', type: 'button', 'aria-label': '다음 정거장' }, [el('span', { class: 'pl-btn__t', text: '다음' }), icon('next')]);
   const titleEl = el('b', { class: 'pl-title' });
   const legend = el('span', { class: 'pl-legend' });
-  const info = el('div', { class: 'pl-info' }, [titleEl, legend]);
+  const approxEl = el('span', { class: 'pl-approx', text: APPROX_NOTE });
+  const info = el('div', { class: 'pl-info' }, [titleEl, legend, approxEl]);
   const closeBtn = el('button', { class: 'pl-btn pl-close', type: 'button', 'aria-label': '재생 끝내기' }, [el('span', { class: 'pl-btn__t', text: '재생 끝내기' }), icon('close')]);
   const controls = el('div', { class: 'pl-controls' }, [prevBtn, playBtn, nextBtn, info, closeBtn]);
   const track = el('div', { class: 'track' }, [stripBox, controls]);
@@ -59,9 +66,13 @@ export function renderPlayer(root, ds, index, store, map) {
   root.replaceChildren(card);
 
   let journey = null;
-  let timer = null;
+  let segs = [];
+  let playing = false;
+  let timer = 0;
   let appliedStep = -1;
   let appliedPlayer = false;
+  let lastTravelMs = 0;
+  const travel = createTravel(map, { reducedMotion });
 
   const lastStep = () => (journey ? journey.stops.length - 1 : 0);
 
@@ -73,27 +84,40 @@ export function renderPlayer(root, ds, index, store, map) {
   }
 
   function pause() {
-    if (timer) clearInterval(timer);
-    timer = null;
+    clearTimeout(timer);
+    timer = 0;
+    playing = false;
     setPlayUi(false);
+  }
+
+  // Autoplay waits for each leg's travel animation, then a short dwell, before moving on.
+  function schedule(ms) {
+    clearTimeout(timer);
+    timer = setTimeout(advance, ms);
+  }
+
+  function advance() {
+    timer = 0;
+    if (!journey || !playing) return;
+    const { step } = store.get();
+    if (step >= lastStep()) { pause(); return; }
+    store.set({ step: step + 1 });
+    if (!playing) return; // something in between paused playback
+    if (store.get().step >= lastStep()) pause();
+    else schedule(lastTravelMs + DWELL_MS);
   }
 
   function play() {
     if (!journey) return;
     if (store.get().step >= lastStep()) store.set({ step: 0 });
+    playing = true;
     setPlayUi(true);
-    if (timer) clearInterval(timer);
-    timer = setInterval(() => {
-      const { step } = store.get();
-      if (step >= lastStep()) { pause(); return; }
-      store.set({ step: step + 1 });
-      if (step + 1 >= lastStep()) pause();
-    }, STEP_MS);
+    schedule(FIRST_MS);
   }
 
   const togglePlay = () => {
     if (!store.get().player) { store.set({ player: true }); return; } // opening the player starts playback
-    if (timer) pause(); else play();
+    if (playing) pause(); else play();
   };
   const goto = (n) => { if (journey) store.set({ step: Math.max(0, Math.min(lastStep(), n)) }); };
 
@@ -180,27 +204,106 @@ export function renderPlayer(root, ds, index, store, map) {
     nextBtn.disabled = step >= last;
   }
 
-  const routeFc = () => journeyToGeoJSON(journey, index.placeById);
+  const colorOf = () => colorById.get(journey.collection) || '#111111';
 
   function drawRoute(playerOpen) {
-    const color = colorById.get(journey.collection) || '#111111';
-    setJourney(map, routeFc(), color, playerOpen ? { progressFc: journeyToGeoJSON(journey, index.placeById, store.get().step) } : {});
+    setJourney(map, journeyToGeoJSON(journey, index.placeById), colorOf(),
+      playerOpen ? { progressFc: { type: 'FeatureCollection', features: [] } } : {});
+  }
+
+  /** Numbered markers grouped by place ("1·5" for a place visited twice), and the dimming focus. */
+  function drawStops(step, playerOpen) {
+    const last = lastStep();
+    const groups = new Map();
+    journey.stops.forEach((s, i) => {
+      const p = index.placeById.get(s.placeId);
+      if (!p || !p.coord) return;
+      if (!groups.has(p.id)) groups.set(p.id, { place: p, steps: [] });
+      groups.get(p.id).steps.push(i);
+    });
+    const badges = [];
+    const full = [];
+    const half = [];
+    for (const { place, steps } of groups.values()) {
+      const start = steps.includes(0);
+      const end = steps.includes(last) && last > 0;
+      let state = 'all';
+      if (playerOpen) state = steps.includes(step) ? 'cur' : steps.some(i => i < step) ? 'done' : 'todo';
+      badges.push({
+        coord: place.coord, placeId: place.id, name: place.nameKo, steps, state,
+        label: steps.map(i => i + 1).join('·'),
+        role: start && end ? 'startend' : start ? 'start' : end ? 'end' : 'mid',
+      });
+      (state === 'todo' ? half : full).push(place.id);
+    }
+    setJourneyBadges(map, badges);
+    setPlaceFocus(map, { full, half });
   }
 
   function fitJourney() {
-    const coords = journey.stops.map(s => index.placeById.get(s.placeId)).filter(p => p && p.coord).map(p => p.coord);
+    const coords = segs.flatMap(s => s.coords);
+    for (const s of journey.stops) {
+      const p = index.placeById.get(s.placeId);
+      if (p && p.coord) coords.push(p.coord);
+    }
     // Let the layout (panels, sheet) settle before measuring the free map area.
-    requestAnimationFrame(() => requestAnimationFrame(() => fitTo(map, coords, { padding: mapPadding() })));
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      fitTo(map, coords, { padding: routePadding(), maxZoom: 11 });
+    }));
   }
 
-  function applyStep(step, { fly }) {
+  /** Free map area for a whole route: clear of the panels and of the route legend (top right). */
+  function routePadding() {
+    const pad = mapPadding(72);
+    const legendEl = map.getContainer().querySelector('.atl-legend:not([hidden])');
+    if (legendEl && !isMobile()) {
+      const top = legendEl.getBoundingClientRect().bottom - map.getContainer().getBoundingClientRect().top;
+      pad.top = Math.max(pad.top, Math.round(top + 16));
+    }
+    return pad;
+  }
+
+  /** Keeps the animated leg in view: moves the camera only if the leg is not already inside the free area. */
+  function frameLeg(legs) {
+    const coords = legs.flatMap(s => s.coords);
+    if (!coords.length) return map.getZoom();
+    const pad = mapPadding();
+    const c = map.getContainer();
+    const inside = coords.every(([lng, lat]) => {
+      const p = map.project([lng, lat]);
+      return p.x >= pad.left && p.x <= c.clientWidth - pad.right && p.y >= pad.top && p.y <= c.clientHeight - pad.bottom;
+    });
+    if (inside) return map.getZoom();
+    const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
+    for (const x of coords) b.extend(x);
+    const maxZoom = Math.max(map.getZoom(), 6);
+    const cam = map.cameraForBounds(b, { padding: pad, maxZoom });
+    if (!cam) return map.getZoom();
+    map.easeTo({ ...cam, duration: reducedMotion() ? 0 : 700, essential: true });
+    return cam.zoom;
+  }
+
+  function applyStep(step, { fly, animate = false }) {
+    const prev = appliedStep;
     appliedStep = step;
     const { player } = store.get();
+    lastTravelMs = 0;
     if (player) {
       renderNow(step);
       renderStrip(step);
-      setJourneyProgress(map, journeyToGeoJSON(journey, index.placeById, step));
+      const legs = segs.filter(s => s.toIndex === step);
+      // Only a single step forward animates; going back or jumping shows the final state at once.
+      if (animate && step === prev + 1 && legs.length && !reducedMotion()) {
+        const zoom = frameLeg(legs);
+        lastTravelMs = travel.animate(segs, step, { zoom });
+        fly = false;
+      } else {
+        travel.show(segs, step);
+      }
+    } else {
+      travel.clear();
     }
+    drawStops(step, player);
     const place = index.placeById.get(journey.stops[step].placeId);
     setJourneyCurrent(map, player && place && place.coord ? place.coord : null);
     if (fly && place && place.coord) {
@@ -210,10 +313,16 @@ export function renderPlayer(root, ds, index, store, map) {
 
   function open(j) {
     journey = j;
-    const color = colorById.get(j.collection) || '#111';
+    segs = journeySegments(j, index.placeById);
+    const color = colorOf();
     titleEl.textContent = j.title;
-    const dashed = journeyToGeoJSON(j, index.placeById).features.some(f => f.properties.dashed);
-    legend.replaceChildren(...(dashed ? [el('span', { class: 'dash', style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: '추정 구간' })] : []));
+    const dashed = segs.some(s => s.dashed && s.mode === 'land');
+    const sea = segs.some(s => s.mode !== 'land');
+    const land = segs.some(s => s.mode === 'land' && !s.dashed);
+    const approx = j.stops.some(s => Array.isArray(s.via) && s.via.length);
+    legend.replaceChildren(...(dashed ? [el('span', { class: 'dash', style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: '불확실 구간' })] : []));
+    approxEl.hidden = !approx;
+    setRouteLegend(map, segs.length ? { color, land, sea, dashed, approx } : null);
     appliedPlayer = !!store.get().player;
     drawRoute(appliedPlayer);
     fitJourney();
@@ -222,10 +331,25 @@ export function renderPlayer(root, ds, index, store, map) {
 
   function close() {
     pause();
+    travel.clear();
     journey = null;
+    segs = [];
     appliedStep = -1;
     setJourney(map, null);
+    setJourneyBadges(map, null);
+    setPlaceFocus(map, null);
+    setRouteLegend(map, null);
   }
+
+  // Numbered stop on the map: jump to that step (the next visit after the current one, if repeated).
+  onJourneyStopClick(map, (steps, placeId) => {
+    if (!journey) return;
+    const cur = store.get().step;
+    const step = steps.find(i => i > cur) ?? steps[0];
+    pause();
+    if (store.get().player) store.set({ step });
+    else store.set({ step, selectedPlaceId: placeId });
+  });
 
   let lastId = null;
   function onState(state) {
@@ -241,6 +365,7 @@ export function renderPlayer(root, ds, index, store, map) {
     if (!!state.player !== appliedPlayer) {
       appliedPlayer = !!state.player;
       drawRoute(appliedPlayer);
+      appliedStep = -1;
       applyStep(Math.min(state.step, lastStep()), { fly: false });
       fitJourney();
       if (appliedPlayer) play(); else pause();
@@ -249,7 +374,7 @@ export function renderPlayer(root, ds, index, store, map) {
     if (state.step !== appliedStep) {
       const step = Math.max(0, Math.min(lastStep(), state.step));
       if (step !== state.step) { store.set({ step }); return; }
-      applyStep(step, { fly: true });
+      applyStep(step, { fly: true, animate: true });
     }
   }
   setPlayUi(false);

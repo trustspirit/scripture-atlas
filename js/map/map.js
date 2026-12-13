@@ -121,7 +121,7 @@ export function setPlaces(map, places, colorFor, onClick) {
   };
   whenReady(map, () => {
     upsertSource(map, 'places', data);
-    if (!map.getLayer('places-circle')) addPlaceLayers(map);
+    if (!map.getLayer('places-circle')) { addPlaceLayers(map); applyFocus(map); }
     const st = stateOf(map);
     st.onClick = onClick;
     if (!st.bound) { st.bound = true; bindPlaceInteraction(map, st); }
@@ -221,12 +221,16 @@ function bindPlaceInteraction(map, st) {
     raf = requestAnimationFrame(() => {
       raf = 0;
       if (!pending || map.isMoving()) return;
-      map.getCanvas().style.cursor = candidatesAt(map, pending, TOL_MOUSE).length ? 'pointer' : '';
+      const hit = badgeAt(map, pending, TOL_MOUSE) || candidatesAt(map, pending, TOL_MOUSE).some(c => !isDimmed(st, c.id));
+      map.getCanvas().style.cursor = hit ? 'pointer' : '';
     });
   });
   map.on('movestart', () => { map.getCanvas().style.cursor = ''; });
   map.on('click', (e) => {
     const tol = isTouch(e) ? TOL_TOUCH : TOL_MOUSE;
+    // A numbered journey stop wins over the dot under it: it jumps to that step.
+    const badge = badgeAt(map, e.point, Math.min(tol, 14));
+    if (badge && st.onStopClick) { st.onStopClick(JSON.parse(badge.properties.steps), badge.properties.placeId); return; }
     const cands = candidatesAt(map, e.point, tol);
     if (!cands.length) return;
     const labelIds = labelsAt(map, e.point);
@@ -238,6 +242,20 @@ function bindPlaceInteraction(map, st) {
     const id = pickPlace(e.point, cands, labelIds);
     if (id && st.onClick) st.onClick(id);
   });
+}
+
+/** Dimmed = outside the selected journey (still clickable, but no hover cue). */
+const isDimmed = (st, id) => !!st.focus && id !== st.selectedId && !st.focus.full.includes(id) && !st.focus.half.includes(id);
+
+/** Topmost numbered journey badge (or its name) within `tol` px of `point`, nearest first. */
+function badgeAt(map, point, tol) {
+  const layers = ['journey-badge', 'journey-badge-label'].filter(id => map.getLayer(id));
+  if (!layers.length) return null;
+  const box = [[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]];
+  const feats = map.queryRenderedFeatures(box, { layers });
+  if (!feats.length) return null;
+  const d = (f) => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - point.x, p.y - point.y); };
+  return feats.sort((a, b) => d(a) - d(b))[0];
 }
 
 const LABEL_LAYERS = ['places-selected-label', 'places-label'];
@@ -259,23 +277,31 @@ export function setSelectedPlace(map, id) {
     map.setFilter('places-selected', selectedFilter(st.selectedId));
     map.setFilter('places-selected-label', selectedFilter(st.selectedId));
     map.setFilter('places-label', ['!', selectedFilter(st.selectedId)]);
+    if (st.focus) applyFocus(map);
   });
 }
 
 // ---------- journey ----------
-// Layer stack (bottom → top), all inserted under the place dots:
-//   journey-casing, journey-line(-dashed)            whole route (grey while playing, else colour)
-//   journey-progress-casing, journey-progress-line(-dashed)   reached part, collection colour
-//   journey-stops, journey-progress-stops
-//   journey-current                                  ring on the current stop (above dots)
-// Task 7d adds smoothing, arrows, numbered markers and travel animation on top of these sources.
-const JOURNEY_SOURCES = ['journey', 'journey-progress', 'journey-current'];
+// Layer stack (bottom → top). Lines, prints and arrows sit under the place dots; the traveller,
+// the current-stop ring, the numbered stop badges and their names sit above everything.
+//   journey-casing, journey-line, journey-line-dashed, journey-line-sea      whole route
+//   journey-progress-casing, journey-progress-line(-dashed, -sea)            reached part (player)
+//   journey-foot                  footprints along reached land legs (player)
+//   journey-arrows                one direction chevron per leg (line-center)
+//   — places-outline / places-circle / places-selected / places-label —
+//   journey-traveler              ship/boat on sea/river legs
+//   journey-current               ring on the current stop
+//   journey-badge, journey-badge-label   numbered stops (1, 2, "1·5"), start/end square, names
+// Line styles: solid = land, dotted = sea/river, dashed = uncertain land leg.
+const JOURNEY_SOURCES = ['journey', 'journey-progress', 'journey-foot', 'journey-traveler', 'journey-current', 'journey-badges'];
 const JOURNEY_LAYERS = [
-  'journey-casing', 'journey-line', 'journey-line-dashed', 'journey-stops',
-  'journey-progress-casing', 'journey-progress-line', 'journey-progress-line-dashed', 'journey-progress-stops',
-  'journey-current',
+  'journey-casing', 'journey-line', 'journey-line-dashed', 'journey-line-sea',
+  'journey-progress-casing', 'journey-progress-line', 'journey-progress-line-dashed', 'journey-progress-line-sea',
+  'journey-foot', 'journey-arrows', 'journey-traveler', 'journey-current', 'journey-badge', 'journey-badge-label',
 ];
 const isLine = ['==', ['geometry-type'], 'LineString'];
+const isSea = ['in', ['get', 'mode'], ['literal', ['sea', 'river']]];
+const EMPTY = { type: 'FeatureCollection', features: [] };
 
 function clearJourney(map) {
   for (const id of JOURNEY_LAYERS) if (map.getLayer(id)) map.removeLayer(id);
@@ -284,35 +310,142 @@ function clearJourney(map) {
 
 function addJourneyLayers(map, source, prefix, color, width) {
   const before = map.getLayer('places-outline') ? 'places-outline' : undefined;
-  // White casing keeps the line legible on relief and on satellite imagery.
+  // White casing keeps the line legible on relief and on satellite imagery (fainter under sea dots).
   map.addLayer({
     id: `${prefix}-casing`, type: 'line', source, filter: isLine,
     layout: { 'line-cap': 'round', 'line-join': 'round' },
-    paint: { 'line-color': '#fff', 'line-width': width + 3, 'line-opacity': 0.9 },
+    paint: { 'line-color': '#fff', 'line-width': width + 3, 'line-opacity': ['case', isSea, 0.5, 0.9] },
   }, before);
   const line = { 'line-color': color, 'line-width': width };
-  // line-dasharray cannot be data-driven, so dashed (uncertain) segments get their own layer.
+  // line-dasharray cannot be data-driven, so each line style gets its own layer.
   map.addLayer({
     id: `${prefix}-line`, type: 'line', source,
-    filter: ['all', isLine, ['!=', ['get', 'dashed'], true]],
+    filter: ['all', isLine, ['!', isSea], ['!=', ['get', 'dashed'], true]],
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: line,
   }, before);
   map.addLayer({
     id: `${prefix}-line-dashed`, type: 'line', source,
-    filter: ['all', isLine, ['==', ['get', 'dashed'], true]],
+    filter: ['all', isLine, ['!', isSea], ['==', ['get', 'dashed'], true]],
     layout: { 'line-join': 'round' },
-    paint: { ...line, 'line-dasharray': [1.6, 1.2] },
+    paint: { ...line, 'line-dasharray': [2.4, 1.4] },
   }, before);
+  // Sea and river legs: round dots (zero-length dashes with round caps).
   map.addLayer({
-    id: `${prefix}-stops`, type: 'circle', source,
-    filter: ['==', ['geometry-type'], 'Point'],
-    paint: {
-      'circle-radius': 5, 'circle-color': '#fff',
-      'circle-stroke-color': color, 'circle-stroke-width': 2.5,
-    },
+    id: `${prefix}-line-sea`, type: 'line', source,
+    filter: ['all', isLine, isSea],
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: { ...line, 'line-width': width + 0.5, 'line-dasharray': [0, 1.9] },
   }, before);
 }
+
+// ---- icons drawn in code (registered on demand through `styleimagemissing`) ----
+// Names: atl:<kind>:<color>[:<width>]. Colours are #rrggbb. Drawn at 2× for crisp edges.
+const PR = 2;
+
+function canvasImage(w, h, draw) {
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(w * PR); c.height = Math.ceil(h * PR);
+  const g = c.getContext('2d');
+  g.scale(PR, PR);
+  draw(g);
+  return g.getImageData(0, 0, c.width, c.height);
+}
+
+function footShape(g, mirror) {
+  // A single bare footprint, toes up (north): sole + heel, plus three toe dots.
+  g.save();
+  if (mirror) { g.translate(10, 0); g.scale(-1, 1); }
+  g.beginPath();
+  g.ellipse(5.4, 7.2, 2.9, 3.9, -0.12, 0, Math.PI * 2);
+  g.moveTo(6.6, 13.2);
+  g.ellipse(4.9, 13.2, 2.1, 2.5, 0, 0, Math.PI * 2);
+  g.moveTo(4.5, 2.4);
+  g.arc(3.6, 2.4, 1.05, 0, Math.PI * 2);
+  g.moveTo(6.6, 2.0);
+  g.arc(5.6, 2.0, 1.05, 0, Math.PI * 2);
+  g.moveTo(8.3, 2.9);
+  g.arc(7.5, 2.9, 0.95, 0, Math.PI * 2);
+  g.restore();
+}
+
+function hullShape(g, w, h) {
+  // Top-down hull, bow up: pointed bow, straight sides, square stern.
+  const m = 2;
+  g.beginPath();
+  g.moveTo(w / 2, m);
+  g.quadraticCurveTo(w - m, h * 0.3, w - m, h * 0.55);
+  g.lineTo(w - m - 1, h - m);
+  g.lineTo(m + 1, h - m);
+  g.lineTo(m, h * 0.55);
+  g.quadraticCurveTo(m, h * 0.3, w / 2, m);
+  g.closePath();
+}
+
+function drawIcon(name) {
+  const [, kind, color, arg] = name.split(':');
+  switch (kind) {
+    case 'foot-L':
+    case 'foot-R':
+      return canvasImage(10, 16, g => {
+        footShape(g, kind === 'foot-R');
+        g.lineWidth = 2; g.strokeStyle = '#fff'; g.lineJoin = 'round';
+        g.stroke(); g.fillStyle = color; g.fill();
+      });
+    case 'ship':
+    case 'boat': {
+      const [w, h] = kind === 'ship' ? [16, 30] : [12, 21];
+      return canvasImage(w, h, g => {
+        hullShape(g, w, h);
+        g.lineWidth = 3; g.strokeStyle = '#fff'; g.lineJoin = 'round'; g.stroke();
+        g.fillStyle = color; g.fill();
+        g.lineWidth = 1; g.strokeStyle = INK; g.stroke();
+        // sail yard across the beam (ship) / a thwart (boat)
+        g.fillStyle = '#fff';
+        if (kind === 'ship') { g.fillRect(2.5, h * 0.42, w - 5, 2.6); g.fillRect(w / 2 - 1, h * 0.28, 2, h * 0.5); }
+        else g.fillRect(2.5, h * 0.55, w - 5, 1.8);
+      });
+    }
+    case 'arrow':
+      return canvasImage(14, 14, g => {
+        g.lineCap = 'butt'; g.lineJoin = 'miter';
+        g.beginPath(); g.moveTo(2.5, 11); g.lineTo(7, 4); g.lineTo(11.5, 11);
+        g.lineWidth = 5.5; g.strokeStyle = '#fff'; g.stroke();
+        g.lineWidth = 2.4; g.strokeStyle = color; g.stroke();
+      });
+    case 'badge':
+    case 'badge-sq': {
+      const w = Math.max(22, Number(arg) || 22);
+      const h = 22;
+      return canvasImage(w, h, g => {
+        g.beginPath();
+        if (kind === 'badge') {
+          const r = h / 2 - 1;
+          g.arc(r + 1, h / 2, r, Math.PI / 2, Math.PI * 1.5);
+          g.arc(w - r - 1, h / 2, r, Math.PI * 1.5, Math.PI / 2);
+          g.closePath();
+        } else g.rect(1, 1, w - 2, h - 2);
+        g.fillStyle = color; g.fill();
+        g.lineWidth = 2; g.strokeStyle = '#fff'; g.stroke();
+      });
+    }
+    default:
+      return null;
+  }
+}
+
+function onImageMissing(map) {
+  return (e) => {
+    const id = e.id;
+    if (!id || !id.startsWith('atl:') || map.hasImage(id)) return;
+    const img = drawIcon(id);
+    if (img) map.addImage(id, img, { pixelRatio: PR });
+  };
+}
+
+const BADGE_TEXT = ['Noto Sans Bold'];
+/** Pill width (px) that fits a stop label such as "3" or "3·5·7·9". */
+const badgeWidth = (label) => Math.max(22, Math.ceil(label.length * 7.2 + 10));
 
 /**
  * Draws the journey: `fc` is the whole route, `progressFc` the part reached so far. With progress
@@ -320,22 +453,173 @@ function addJourneyLayers(map, source, prefix, color, width) {
  * Idempotent: replaces any previous journey. Pass null to clear.
  */
 export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
+  const st = stateOf(map);
+  st.journeyColor = color;
   whenReady(map, () => {
     clearJourney(map);
     if (!fc) return;
+    if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
+    const playing = !!progressFc;
     map.addSource('journey', { type: 'geojson', data: fc });
-    addJourneyLayers(map, 'journey', 'journey', progressFc ? TODO_GREY : color, progressFc ? 2.5 : 3.5);
-    map.addSource('journey-progress', { type: 'geojson', data: progressFc || { type: 'FeatureCollection', features: [] } });
-    addJourneyLayers(map, 'journey-progress', 'journey-progress', color, 4);
-    map.addSource('journey-current', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+    addJourneyLayers(map, 'journey', 'journey', playing ? TODO_GREY : color, playing ? 2.5 : 3.5);
+    map.addSource('journey-progress', { type: 'geojson', data: progressFc || EMPTY });
+    addJourneyLayers(map, 'journey-progress', 'journey-progress', color, 2.5);
+    const below = map.getLayer('places-outline') ? 'places-outline' : undefined;
+    map.addSource('journey-foot', { type: 'geojson', data: EMPTY });
+    map.addLayer({
+      id: 'journey-foot', type: 'symbol', source: 'journey-foot',
+      layout: {
+        'icon-image': ['concat', 'atl:foot-', ['get', 'side'], ':', color],
+        'icon-rotate': ['get', 'bearing'],
+        'icon-rotation-alignment': 'map',
+        'icon-pitch-alignment': 'map',
+        'icon-offset': ['case', ['==', ['get', 'side'], 'L'], ['literal', [-6, 0]], ['literal', [6, 0]]],
+        'icon-size': 0.9,
+        'icon-allow-overlap': true,
+        'icon-ignore-placement': true,
+      },
+      paint: { 'icon-opacity': ['case', ['get', 'cur'], 1, 0.45] },
+    }, below);
+    map.addLayer({
+      id: 'journey-arrows', type: 'symbol', source: 'journey', filter: isLine,
+      layout: {
+        'symbol-placement': 'line-center',
+        'icon-image': `atl:arrow:${playing ? TODO_GREY : color}`,
+        'icon-rotate': 90, // the chevron is drawn pointing north; along a line, 0 means "east"
+        'icon-rotation-alignment': 'map',
+        'icon-allow-overlap': false,
+        'icon-ignore-placement': true,
+        'icon-padding': 0,
+      },
+    }, below);
+    map.addSource('journey-traveler', { type: 'geojson', data: EMPTY });
+    map.addLayer({
+      id: 'journey-traveler', type: 'symbol', source: 'journey-traveler',
+      layout: {
+        'icon-image': ['concat', 'atl:', ['get', 'kind'], ':', color],
+        'icon-rotate': ['get', 'bearing'],
+        'icon-rotation-alignment': 'map',
+        'icon-pitch-alignment': 'map',
+        'icon-size': 1.25,
+        'icon-allow-overlap': true,
+        'icon-ignore-placement': true,
+      },
+    });
+    map.addSource('journey-current', { type: 'geojson', data: EMPTY });
     map.addLayer({
       id: 'journey-current', type: 'circle', source: 'journey-current',
       paint: {
-        'circle-radius': 15, 'circle-opacity': 0,
+        'circle-radius': 18, 'circle-opacity': 0,
         'circle-stroke-color': INK, 'circle-stroke-width': 3,
       },
-    }, map.getLayer('places-label') ? 'places-label' : undefined);
+    });
+    map.addSource('journey-badges', { type: 'geojson', data: st.badges || EMPTY });
+    map.addLayer({
+      id: 'journey-badge', type: 'symbol', source: 'journey-badges',
+      layout: {
+        'symbol-sort-key': ['get', 'rank'],
+        'icon-image': ['get', 'icon'],
+        'icon-size': ['case', ['==', ['get', 'state'], 'cur'], 1.2, 1],
+        'icon-allow-overlap': true,
+        'icon-ignore-placement': false,
+        'text-field': ['get', 'label'],
+        'text-font': BADGE_TEXT,
+        'text-size': ['case', ['==', ['get', 'state'], 'cur'], 14, 12],
+        'text-allow-overlap': true,
+        'text-ignore-placement': true,
+      },
+      paint: {
+        'text-color': '#fff',
+        'icon-opacity': ['case', ['==', ['get', 'state'], 'todo'], 0.5, 1],
+        'text-opacity': ['case', ['==', ['get', 'state'], 'todo'], 0.75, 1],
+      },
+    });
+    // Stop names beside the badges; they avoid the badges and each other (collision on).
+    map.addLayer({
+      id: 'journey-badge-label', type: 'symbol', source: 'journey-badges',
+      layout: {
+        'symbol-sort-key': ['get', 'rank'],
+        'text-field': ['case', ['!=', ['get', 'tag'], ''],
+          ['format', ['get', 'name'], {}, '  ', {}, ['get', 'tag'], { 'font-scale': 0.82, 'text-font': ['literal', FONT_BOLD] }],
+          ['get', 'name']],
+        'text-font': FONT_BOLD,
+        'text-size': ['interpolate', ['linear'], ['zoom'], 3, 13, 8, 14.5],
+        'text-variable-anchor': ['left', 'right', 'top', 'bottom', 'top-left', 'bottom-right'],
+        'text-radial-offset': ['+', 0.9, ['*', ['get', 'w'], 0.035]],
+        'text-justify': 'auto',
+        'text-allow-overlap': false,
+        'text-padding': 2,
+      },
+      paint: {
+        'text-color': ['case', ['==', ['get', 'state'], 'todo'], '#555555', INK],
+        'text-halo-color': '#fff', 'text-halo-width': 2.2, 'text-halo-blur': 0.3,
+      },
+    });
   });
+}
+
+/**
+ * Numbered stop markers. `badges`: [{coord, placeId, name, label, steps, role, state}] where role ∈
+ * start | end | startend | mid and state ∈ all | done | cur | todo. null clears.
+ */
+export function setJourneyBadges(map, badges) {
+  const st = stateOf(map);
+  const color = st.journeyColor || INK;
+  const fc = {
+    type: 'FeatureCollection',
+    features: (badges || []).map((b, i) => {
+      const w = badgeWidth(b.label);
+      const square = b.role !== 'mid';
+      const fill = b.state === 'cur' ? INK : color;
+      const tag = b.role === 'startend' ? '출발·도착' : b.role === 'start' ? '출발' : b.role === 'end' ? '도착' : '';
+      return {
+        type: 'Feature',
+        geometry: { type: 'Point', coordinates: b.coord },
+        properties: {
+          placeId: b.placeId, name: b.name, label: b.label, steps: JSON.stringify(b.steps), state: b.state, tag, w,
+          icon: `atl:${square ? 'badge-sq' : 'badge'}:${fill}:${w}`,
+          // Lower rank = placed first: current, then start/end, then the rest in order.
+          rank: b.state === 'cur' ? -2 : square ? -1 : i,
+        },
+      };
+    }),
+  };
+  st.badges = fc;
+  whenReady(map, () => {
+    const src = map.getSource('journey-badges');
+    if (src) src.setData(fc);
+  });
+}
+
+/** Footprints (`foot`: [{coord, bearing, side, cur}]) and the ship/boat (`traveler`: {coord, bearing, kind} | null). */
+export function setJourneyTravel(map, foot, traveler) {
+  whenReady(map, () => {
+    const f = map.getSource('journey-foot');
+    const t = map.getSource('journey-traveler');
+    if (f) {
+      f.setData({
+        type: 'FeatureCollection',
+        features: (foot || []).map(p => ({
+          type: 'Feature', geometry: { type: 'Point', coordinates: p.coord },
+          properties: { bearing: p.bearing, side: p.side, cur: !!p.cur },
+        })),
+      });
+    }
+    if (t) {
+      t.setData({
+        type: 'FeatureCollection',
+        features: traveler ? [{
+          type: 'Feature', geometry: { type: 'Point', coordinates: traveler.coord },
+          properties: { bearing: traveler.bearing, kind: traveler.kind },
+        }] : [],
+      });
+    }
+  });
+}
+
+/** Called with the clicked badge's step indices (sorted). */
+export function onJourneyStopClick(map, fn) {
+  stateOf(map).onStopClick = fn;
 }
 
 /** Updates only the reached (progress) part of the journey drawn by setJourney. */
@@ -356,6 +640,102 @@ export function setJourneyCurrent(map, coord) {
       features: coord ? [{ type: 'Feature', properties: {}, geometry: { type: 'Point', coordinates: coord } }] : [],
     });
   });
+}
+
+// ---------- focus (dim places outside the selected journey) ----------
+const DIM = 0.2;
+const FADE_MS = 300;
+const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/** Opacity expression for place dots: full / half (upcoming) / dimmed, the selected place always full. */
+function focusOpacity(st) {
+  const f = st.focus;
+  if (!f) return 1;
+  const full = [...f.full, ...(st.selectedId ? [st.selectedId] : [])];
+  return ['case',
+    ['in', ['get', 'id'], ['literal', full]], 1,
+    ['in', ['get', 'id'], ['literal', f.half]], 0.5,
+    DIM];
+}
+
+function applyFocus(map) {
+  const st = stateOf(map);
+  if (!map.getLayer('places-circle')) return;
+  const op = focusOpacity(st);
+  const t = { duration: reducedMotion() ? 0 : FADE_MS, delay: 0 };
+  for (const [layer, props] of [['places-circle', ['circle-opacity', 'circle-stroke-opacity']], ['places-outline', ['circle-opacity']]]) {
+    for (const prop of props) {
+      map.setPaintProperty(layer, `${prop}-transition`, t);
+      map.setPaintProperty(layer, prop, layer === 'places-outline' ? (st.focus ? ['*', 0.55, op] : 0.55) : op);
+    }
+  }
+  // Names of places outside the journey are hidden; stop names come from journey-badge-label.
+  map.setLayoutProperty('places-label', 'visibility', st.focus ? 'none' : 'visible');
+}
+
+/**
+ * Dims every place except the journey's stops. `focus`: {full: [placeId], half: [placeId]}
+ * (visited/current vs upcoming), or null to restore. Safe before the style is ready.
+ */
+export function setPlaceFocus(map, focus) {
+  const st = stateOf(map);
+  st.focus = focus ? { full: [...focus.full], half: [...(focus.half || [])] } : null;
+  whenReady(map, () => applyFocus(map));
+}
+
+/** Small legend for the selected journey's line styles; null hides it. */
+export function setRouteLegend(map, legend) {
+  const st = stateOf(map);
+  if (!st.legend) {
+    st.legend = new RouteLegend();
+    map.addControl(st.legend, 'top-right');
+  }
+  st.legend.update(legend);
+}
+
+const SVG_NS = 'http://www.w3.org/2000/svg';
+function legendSample(kind) {
+  const svg = document.createElementNS(SVG_NS, 'svg');
+  svg.setAttribute('width', '30'); svg.setAttribute('height', '8'); svg.setAttribute('aria-hidden', 'true');
+  const ln = document.createElementNS(SVG_NS, 'line');
+  for (const [k, v] of Object.entries({ x1: 2, y1: 4, x2: 28, y2: 4, stroke: 'currentColor', 'stroke-width': kind === 'sea' ? 3.5 : 3 })) ln.setAttribute(k, String(v));
+  if (kind === 'sea') { ln.setAttribute('stroke-dasharray', '0 6.5'); ln.setAttribute('stroke-linecap', 'round'); }
+  if (kind === 'dashed') ln.setAttribute('stroke-dasharray', '7 4');
+  svg.append(ln);
+  return svg;
+}
+
+class RouteLegend {
+  onAdd() {
+    const box = document.createElement('div');
+    box.className = 'maplibregl-ctrl atl-legend';
+    box.hidden = true;
+    this.box = box;
+    return box;
+  }
+  onRemove() { this.box.remove(); }
+  update(legend) {
+    if (!this.box) return;
+    this.box.hidden = !legend;
+    if (!legend) { this.box.replaceChildren(); return; }
+    this.box.style.setProperty('--c', legend.color || INK);
+    const rows = [['land', '육로'], ['sea', '뱃길'], ['dashed', '불확실']].filter(([k]) => legend[k]);
+    const list = document.createElement('ul');
+    list.setAttribute('aria-label', '경로 범례');
+    for (const [k, label] of rows) {
+      const li = document.createElement('li');
+      const t = document.createElement('span');
+      t.textContent = label;
+      li.append(legendSample(k), t);
+      list.append(li);
+    }
+    this.box.replaceChildren(list);
+    if (legend.approx) {
+      const p = document.createElement('p');
+      p.textContent = '경로는 대략적인 묘사입니다.';
+      this.box.append(p);
+    }
+  }
 }
 
 export function fitTo(map, coords, options = {}) {
