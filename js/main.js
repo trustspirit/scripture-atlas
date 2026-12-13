@@ -14,6 +14,7 @@ import { surfacePatch, settleInitial } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
+import { parseHash, placeCamera } from './core/hash.js';
 
 async function boot() {
   const ds = withContent(await loadAll(async p => {
@@ -172,11 +173,25 @@ async function boot() {
     else if (s.selectedJourneyId) store.set({ selectedJourneyId: null, step: 0 });
   });
 
+  // A `#place=<id>` link shows that place on the map, on startup and when the hash changes later.
+  function showLinkedPlace(id, duration) {
+    const cam = store.get().surface === 'map' ? placeCamera(index.placeById.get(id), map.getZoom()) : null;
+    if (cam) map.easeTo({ ...cam, duration, padding: mapPadding() });
+  }
+  addEventListener('hashchange', () => {
+    const { placeId, journeyId } = parseHash(location.hash);
+    if (!placeId || journeyId || !index.placeById.has(placeId)) return;
+    if (store.get().selectedPlaceId !== placeId) store.set({ selectedPlaceId: placeId, player: false, view: 'places' });
+    if (map.loaded()) showLinkedPlace(placeId, 600);
+  });
+
   // First view: the Bible lands, framed inside the area the panels leave free.
   map.once('load', () => {
-    // A journey or place picked before the style finished loading has already framed the map.
+    // A journey picked before the style finished loading has already framed the map.
     const s = store.get();
-    if (s.selectedJourneyId || s.selectedPlaceId) return;
+    if (s.selectedJourneyId) return;
+    if (s.selectedPlaceId && placeCamera(index.placeById.get(s.selectedPlaceId))) { showLinkedPlace(s.selectedPlaceId, 0); return; }
+    if (s.selectedPlaceId) return;
     map.fitBounds([[20, 27.5], [48.5, 41.5]], { padding: mapPadding(16), duration: 0 });
   });
 

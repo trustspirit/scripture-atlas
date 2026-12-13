@@ -26,6 +26,8 @@ test('formatYear', () => {
   assert.equal(formatYear([-4, 30]), 'BC 4–AD 30년');
   assert.equal(formatYear([-600, -592]), 'BC 600–592년');
   assert.equal(formatYear([46, 46]), 'AD 46년');
+  assert.equal(formatYear([1834, 1834]), '1834년');
+  assert.equal(formatYear([-4, 1830]), 'BC 4–1830년');
 });
 
 test('formatYear for undated events', () => {
@@ -35,6 +37,9 @@ test('formatYear for undated events', () => {
 test('formatSingleYear', () => {
   assert.equal(formatSingleYear(-2000), 'BC 2000');
   assert.equal(formatSingleYear(46), 'AD 46');
+  assert.equal(formatSingleYear(999), 'AD 999');
+  assert.equal(formatSingleYear(1000), '1000');
+  assert.equal(formatSingleYear(1952), '1952');
   assert.equal(formatSingleYear(null), '');
 });
 

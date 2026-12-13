@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseHash, hashFor } from '../js/core/hash.js';
+import { parseHash, hashFor, placeCamera, PLACE_LINK_ZOOM } from '../js/core/hash.js';
 
 test('parseHash reads view, place and journey', () => {
   assert.deepEqual(parseHash('#view=schematic&place=zarahemla'), { surface: 'schematic', placeId: 'zarahemla', journeyId: null });
@@ -29,4 +29,11 @@ test('hashFor and parseHash round-trip', () => {
   const s = { surface: 'schematic', selectedPlaceId: 'land-of-nephi', selectedJourneyId: 'bom-limhi-escape' };
   const p = parseHash(hashFor(s));
   assert.deepEqual(p, { surface: 'schematic', placeId: 'land-of-nephi', journeyId: 'bom-limhi-escape' });
+});
+
+test('placeCamera centres a linked place at the link zoom, never zooming out', () => {
+  assert.deepEqual(placeCamera({ coord: [126.99, 37.56] }, 3), { center: [126.99, 37.56], zoom: PLACE_LINK_ZOOM });
+  assert.deepEqual(placeCamera({ coord: [126.99, 37.56] }, 9), { center: [126.99, 37.56], zoom: 9 });
+  assert.equal(placeCamera({ coord: null }, 3), null);
+  assert.equal(placeCamera(undefined), null);
 });

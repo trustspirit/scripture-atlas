@@ -21,10 +21,10 @@ export function googleSatelliteUrl([lng, lat], zoom = 16) {
   return `https://www.google.com/maps/@?api=1&map_action=map&center=${r(lat)},${r(lng)}&zoom=${z}&basemap=satellite`;
 }
 
-/** One year as "BC 2000" / "AD 46"; '' for missing or non-finite values. */
+/** One year as "BC 2000" / "AD 46" / "1834" (AD only below 1000); '' for missing or non-finite values. */
 export function formatSingleYear(y) {
   if (y == null || !Number.isFinite(y)) return '';
-  return y < 0 ? `BC ${-y}` : `AD ${y}`;
+  return y < 0 ? `BC ${-y}` : y < 1000 ? `AD ${y}` : String(y);
 }
 
 /** Year range as "BC 1446년경", "30–33년", "BC 4–AD 30년". Years are integers, BC negative. */
