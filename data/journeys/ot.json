@@ -105,6 +105,18 @@
       {
         "label": "교회 · 구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
         "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Gee, \"The Wanderings of Abraham\" (영문)",
+        "url": "https://rsc.byu.edu/creation-sinai/wanderings-abraham"
+      },
+      {
+        "label": "BYU · RSC: Hoskisson, \"Where Was Ur of the Chaldees?\" (영문)",
+        "url": "https://rsc.byu.edu/pearl-great-price-revelations-god/where-was-ur-chaldees"
       }
     ]
   },
@@ -193,6 +205,10 @@
       {
         "label": "교회 · 구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
         "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
       }
     ]
   },
@@ -408,6 +424,22 @@
       {
         "label": "교회 · 구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
         "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 출애굽기",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/exodus?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Muhlestein, \"Israel, Egypt, and Canaan\" (영문)",
+        "url": "https://rsc.byu.edu/creation-sinai/israel-egypt-canaan"
+      },
+      {
+        "label": "BYU · RSC: Hardison, \"Theophany on Sinai\" (영문)",
+        "url": "https://rsc.byu.edu/ascending-mountain-lord/theophany-sinai"
       }
     ]
   },
@@ -523,6 +555,22 @@
       {
         "label": "교회 · 구약 학생 교재(창세기–사무엘하): 지도와 도표(영문)",
         "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-student-manual-genesis-2-samuel/maps-and-charts?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 여호수아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joshua?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Joshua, book of",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/joshua-book-of?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Calabro, \"'Thou Shalt Utterly Destroy': Understanding the Biblical Ḥērem\" (영문)",
+        "url": "https://rsc.byu.edu/wilderness-monarchy/thou-shalt-utterly-destroy"
       }
     ]
   },
@@ -596,6 +644,14 @@
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 엘리야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elijah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
       }
     ]
   },
@@ -671,6 +727,18 @@
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Captivities of the Israelites",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/captivities-of-the-israelites?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 6. 신 바빌로니아 제국 (느부갓네살)과 애굽 왕국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-6?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Lund, \"Ezekiel: Prophet of Judgment, Prophet of Promise\" (영문)",
+        "url": "https://rsc.byu.edu/isaiah-prophets/ezekiel-prophet-judgment-prophet-promise"
       }
     ]
   },
@@ -712,6 +780,10 @@
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 7. 바사 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-7?lang=kor"
       }
     ]
   },
@@ -754,6 +826,10 @@
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 7. 바사 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-7?lang=kor"
       }
     ]
   },
@@ -797,6 +873,18 @@
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 요나",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jonah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 5. 앗수르 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-5?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Davies, \"Jonah: Testimony of the Resurrection\" (영문)",
+        "url": "https://rsc.byu.edu/archived/isaiah-and-prophets-inspired-voices-old-testament/jonah-testimony-resurrection"
       }
     ]
   }

@@ -57,7 +57,7 @@
     "certainty": "probable",
     "certaintyNote": "OpenBible은 칸티르(Qantir)를 최선 후보로 제시하며, 인근 텔 엘-다바(아바리스)나 타니스 등 다른 후보를 지지하는 학자도 있다.",
     "summary": "애굽 동쪽 삼각주의 국고성과 그 일대. 이스라엘 자손이 출애굽을 시작한 곳.",
-    "background": "성경 사전은 라암셋을 애굽의 국고성이자 그 둘러싼 지역의 이름으로 설명한다. 출애굽기는 이스라엘 자손이 라암셋을 떠나 숙곳으로 갔다고 기록한다. 이 도시의 위치는 학자마다 의견이 갈린다.",
+    "background": "성경 사전은 라암셋을 애굽의 국고성이자 그 둘러싼 지역의 이름으로 설명한다. 출애굽기는 이스라엘 자손이 라암셋을 떠나 숙곳으로 갔다고 기록한다. 이 도시의 위치는 학자마다 의견이 갈린다. BYU의 Muhlestein은 라암셋이 오늘의 칸티르(Qantir) 일대로 아바리스 곁에 있었을 가능성이 높고, 출애굽이 이 부근에서 시작되었을 것이라고 본다.",
     "photos": [],
     "links": [],
     "sources": [
@@ -76,6 +76,14 @@
       {
         "label": "교회 · 성경 사전(영문): Wilderness of the Exodus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Muhlestein, \"Israel, Egypt, and Canaan\" (영문)",
+        "url": "https://rsc.byu.edu/creation-sinai/israel-egypt-canaan"
       }
     ],
     "modern": {
@@ -119,6 +127,10 @@
       {
         "label": "교회 · 성경 사전(영문): Wilderness of the Exodus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
       }
     ],
     "modern": {
@@ -139,7 +151,7 @@
     "certainty": "probable",
     "certaintyNote": "건넌 정확한 지점은 알려져 있지 않다. OpenBible이 최선 후보로 본 비터 호수 일대 외에 수에즈 만 북단, 팀사 호수 등이 제안되며, 아카바 만 부근을 주장하는 견해도 있다.",
     "summary": "이스라엘 자손이 바다를 마른 땅으로 건너고 애굽 군대가 물에 빠진 곳.",
-    "background": "성경 사전은 홍해를 애굽과 아라비아 사이의 바다로 설명하며, 이스라엘이 모세의 지도 아래 마른 땅으로 건넌 곳으로 가장 잘 알려져 있다고 한다. 건넌 지점은 성경이 정확히 밝히지 않아 지도의 점은 대략적인 후보지다.",
+    "background": "성경 사전은 홍해를 애굽과 아라비아 사이의 바다로 설명하며, 이스라엘이 모세의 지도 아래 마른 땅으로 건넌 곳으로 가장 잘 알려져 있다고 한다. 건넌 지점은 성경이 정확히 밝히지 않아 지도의 점은 대략적인 후보지다. 경전 안내서는 홍해 북쪽의 두 만이 시내 반도의 해안선을 이루며, 바다를 가른 일이 몰몬경과 현대 계시에서도 확인된다고 설명한다(니전 4:2; 힐 8:11; 교성 8:3; 모세 1:25).",
     "photos": [],
     "links": [],
     "sources": [
@@ -162,6 +174,10 @@
       {
         "label": "교회 · 성경 사전(영문): Wilderness of the Exodus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 홍해",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/red-sea?lang=kor"
       }
     ],
     "modern": {
@@ -197,6 +213,10 @@
       {
         "label": "교회 · 성경 사전(영문): Wilderness of the Exodus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
       }
     ],
     "modern": {
@@ -232,6 +252,10 @@
       {
         "label": "교회 · 성경 사전(영문): Wilderness of the Exodus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
       }
     ],
     "modern": {
@@ -252,7 +276,7 @@
     "certainty": "probable",
     "certaintyNote": "성경 사전은 시내 산의 위치가 논쟁 중이며 제벨 무사의 한 봉우리일 것으로 본다. 일부 학자는 에돔 땅을 주장한다. 그 밖에 제벨 세르발, 하르 카르콤, 사우디아라비아 북서부의 자발 알-라우즈 등이 제안된다.",
     "summary": "하나님이 이스라엘에게 열 계명을 주신 산. 엘리야가 이른 호렙 산과 같은 산으로 본다.",
-    "background": "성경 사전은 이스라엘이 출애굽 석 달 만에 시내 산 앞에 진을 쳤고 약 일 년 남짓 머물렀다고 설명한다. 호렙은 시내의 다른 이름이다. 전통적인 위치는 시나이 반도 남부의 제벨 무사다.",
+    "background": "성경 사전은 이스라엘이 출애굽 석 달 만에 시내 산 앞에 진을 쳤고 약 일 년 남짓 머물렀다고 설명한다. 호렙은 시내의 다른 이름이다. 전통적인 위치는 시나이 반도 남부의 제벨 무사다. 경전 안내서는 하나님이 이곳에서 이스라엘 집을 위해 율법을 주셨고 성막이 만들어졌다고 설명한다(출 19:2; 24:12). BYU의 Hardison은 이스라엘이 출애굽 약 7주 뒤 도착해 약 1년을 머물렀다고 설명하며, 성경 사전은 석 달 뒤 도착으로 본다.",
     "photos": [
       {
         "file": "Mount Sinai BW 4.jpg",
@@ -286,6 +310,22 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시내 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sinai-mount?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 2. 시내(호렙) 산과 시내 광야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-2?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Hardison, \"Theophany on Sinai\" (영문)",
+        "url": "https://rsc.byu.edu/ascending-mountain-lord/theophany-sinai"
       }
     ],
     "modern": {
@@ -333,6 +373,14 @@
       {
         "label": "교회 · 복음 자료실: 여호수아 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 4. 가데스바네아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-4?lang=kor"
       }
     ],
     "modern": {
