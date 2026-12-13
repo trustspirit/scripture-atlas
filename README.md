@@ -2,8 +2,8 @@
 
 성경과 몰몬경의 장소와 여정을 지도 위에서 따라가 보는 정적 웹사이트입니다. 빌드 과정 없이 ES 모듈과 MapLibre GL JS로 동작합니다.
 
-- 공개 주소: https://<user>.github.io/scripture-atlas/
-- TODO: 실제 공개 주소로 교체 (배포 담당자가 채움)
+- 공개 주소: https://trustspirit.github.io/scripture-atlas/
+- 저장소: https://github.com/trustspirit/scripture-atlas
 
 > **예수 그리스도 후기성도 교회의 공식 사이트가 아닙니다.** 개인이 만든 학습 보조 자료입니다.
 
@@ -18,6 +18,7 @@
 | 자료 | 용도 | 라이선스 / 출처 |
 | --- | --- | --- |
 | [OpenFreeMap](https://openfreemap.org) | 벡터 지도 타일 | 공개 서비스 |
+| © [OpenMapTiles](https://www.openmaptiles.org/) | 지도 타일 스키마 | CC BY 4.0 |
 | © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | 지도 데이터 | ODbL |
 | Esri | 음영기복도, 위성 영상 | Esri 이용 약관 (지도에 출처 표시) |
 | [OpenBible.info](https://www.openbible.info/geo/) Bible Geocoding Data | 성경 지명 좌표 | CC BY 4.0 |
