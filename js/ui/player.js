@@ -160,7 +160,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   });
 
   document.addEventListener('keydown', (e) => {
-    if (!journey || e.altKey || e.ctrlKey || e.metaKey || isTyping(e.target)) return;
+    if (!journey || e.defaultPrevented || e.target.closest?.('canvas') || e.altKey || e.ctrlKey || e.metaKey || isTyping(e.target)) return;
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
       e.preventDefault();
       pause();
