@@ -471,8 +471,8 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .basemap__google { min-height: 44px; }
   #map .maplibregl-ctrl-top-right { top: 120px; right: 10px; }
   #map .maplibregl-ctrl-top-right .maplibregl-ctrl-group { display: none; }
-  #map .maplibregl-ctrl-bottom-right { top: 66px; bottom: auto !important; right: 0 !important; }
-  #map .maplibregl-ctrl-bottom-right .atl-attrib { margin: 0 10px 0 0 !important; align-items: flex-start; max-width: calc(100vw - 170px); }
+  #map .maplibregl-ctrl-bottom-right { top: 118px; bottom: auto !important; right: 0 !important; }
+  #map .maplibregl-ctrl-bottom-right .atl-attrib { margin: 0 10px 0 0 !important; align-items: flex-start; max-width: calc(100vw - 20px); }
   .atl-attrib__text { font-size: 11px; line-height: 1.45; }
   .atl-attrib__btn { width: 44px; height: 44px; font-size: 17px; }
   /* one compact line: samples, then the note */

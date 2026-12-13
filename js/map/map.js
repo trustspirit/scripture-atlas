@@ -13,12 +13,13 @@ const TODO_GREY = '#6E6E6E';
 
 // Esri credit lines, shortened from each MapServer's "Copyright Text" (World_Hillshade: "Sources: Esri, Vantor,
 // Airbus DS, USGS, NGA, NASA, CGIAR, ..."; World_Imagery: the string below, verbatim). Checked 2026-12.
-const ESRI_HILLSHADE = 'Esri, USGS';
+const ESRI_HILLSHADE = 'Esri, Vantor, USGS';
 const ESRI_IMAGERY = 'Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community';
 const MOBILE_MQ = '(max-width: 899px)'; // same breakpoint as ui/sheet.js
 
 const CREDITS = [
   ['© OpenFreeMap', 'https://openfreemap.org'],
+  ['© OpenMapTiles', 'https://www.openmaptiles.org/'],
   ['© OpenStreetMap contributors', 'https://www.openstreetmap.org/copyright'],
   ['Coordinates: OpenBible.info (CC BY 4.0)', 'https://www.openbible.info/geo/'],
 ];
@@ -48,7 +49,7 @@ class AttributionToggle {
       panel.append(a);
     });
     const esri = document.createElement('a');
-    esri.href = 'https://www.esri.com'; esri.target = '_blank'; esri.rel = 'noopener';
+    esri.href = 'https://server.arcgisonline.com/arcgis/rest/services/Elevation/World_Hillshade/MapServer'; esri.target = '_blank'; esri.rel = 'noopener';
     esri.textContent = ESRI_HILLSHADE;
     panel.append(' · ', esri);
     const show = (open) => {
