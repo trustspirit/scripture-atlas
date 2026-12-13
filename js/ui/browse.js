@@ -8,6 +8,8 @@ import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
+import { videoList, relatedEl } from './media.js';
+import { sectionNav } from './sectionnav.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
@@ -225,26 +227,35 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실'],
     ].filter(k => k[0]);
     const srcEl = sourceGroupsEl(j.sources, 'd-sources');
-    jd.replaceChildren(
-      back,
-      el('header', { class: 'jd__head' }, [
-        el('div', { class: 'kicker' }, [
-          el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
-          el('span', { text: col ? col.nameKo : j.collection }),
-          el('span', { class: 'kicker__m num', text: formatYear(j.year, j.circa) }),
-          isSchematicJourney(j) ? schTag() : null,
-        ]),
-        el('h2', { class: 'jd__title', text: j.title }),
-        j.summary ? el('p', { class: 'jd__sum', text: j.summary }) : null,
-        el('div', { class: 'jd__meta' }, [
-          el('span', { text: `${j.stops.length}곳` }),
-          ...kinds.map(([, k, label]) => el('span', { class: 'jd__legend' }, [el('span', { class: `ln ln--${k}`, style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: label })])),
-        ]),
-        play,
+    const vids = videoList(j.videos);
+    const related = relatedEl(j.links);
+    const jsec = (title, nav, count, kids) => el('section', { class: 'jd__sec', 'data-nav': nav, ...(count ? { 'data-count': String(count) } : {}) }, [
+      el('h3', { class: 'sec-label' }, [el('span', { text: title }), count ? el('span', { class: 'sec-label__num num', text: String(count) }) : null]),
+      ...kids,
+    ]);
+    const body = [
+      el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color))),
+      vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
+      related ? jsec('관련 자료', '관련 자료', j.links.length, [related]) : null,
+      srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '여정 출처' }), srcEl]) : null,
+    ].filter(Boolean);
+    const head = el('header', { class: 'jd__head', 'data-nav': '요약' }, [
+      el('div', { class: 'kicker' }, [
+        el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
+        el('span', { text: col ? col.nameKo : j.collection }),
+        el('span', { class: 'kicker__m num', text: formatYear(j.year, j.circa) }),
+        isSchematicJourney(j) ? schTag() : null,
       ]),
-      el('ol', { class: 'stops', 'aria-label': '정거장 순서' }, j.stops.map((_, i) => stopRow(j, i, state, color))),
-      srcEl ? el('section', { class: 'jd__src' }, [el('h3', { class: 'sec-label', text: '여정 출처' }), srcEl]) : null,
-    );
+      el('h2', { class: 'jd__title', text: j.title }),
+      j.summary ? el('p', { class: 'jd__sum', text: j.summary }) : null,
+      el('div', { class: 'jd__meta' }, [
+        el('span', { text: `${j.stops.length}곳` }),
+        ...kinds.map(([, k, label]) => el('span', { class: 'jd__legend' }, [el('span', { class: `ln ln--${k}`, style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: label })])),
+      ]),
+      play,
+    ]);
+    const nav = sectionNav(jd, [head, ...body], { label: '여정 구역' });
+    jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), ...body, ...(nav ? [nav.cue] : []));
     jd.scrollTop = keepScroll;
     jdFor = j.id;
   }

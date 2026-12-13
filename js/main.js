@@ -1,5 +1,5 @@
 import { loadAll } from './core/load.js';
-import { buildIndex, placeCollection, visiblePlaces } from './core/query.js';
+import { buildIndex, placeCollection, visiblePlaces, withContent } from './core/query.js';
 import { createMap, setPlaces, setSelectedPlace, setSatellite } from './map/map.js';
 import { createStore, initialState } from './ui/state.js';
 import { renderTopbar, modesEl } from './ui/topbar.js';
@@ -8,18 +8,18 @@ import { renderRuler } from './ui/ruler.js';
 import { renderDetail } from './ui/detail.js';
 import { renderPlayer } from './ui/player.js';
 import { applyLayout, mountResponsive, mapPadding } from './ui/layout.js';
-import { SHEET_LEVELS, getSheet, setSheet, isMobile } from './ui/sheet.js';
+import { SHEET_LEVELS, getSheet, setSheet, isMobile, fitSheetCut } from './ui/sheet.js';
 import { el } from './ui/dom.js';
 import { surfacePatch, settleInitial } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
 
-const ds = await loadAll(async p => {
+const ds = withContent(await loadAll(async p => {
   const r = await fetch(p);
   if (!r.ok) throw new Error(`failed to load ${p}: HTTP ${r.status}`);
   return r.json();
-});
+}));
 console.log(
   `loaded: ${ds.places.length} places, ${ds.events.length} events, ${ds.journeys.length} journeys, ` +
   `${ds.hymns.length} hymns, ${ds.saints.length} saints`,
@@ -62,6 +62,7 @@ const sheet = $('sheet');
 const grab = el('button', { class: 'sheet__grab', type: 'button', 'aria-label': '패널 높이 바꾸기' });
 grab.addEventListener('click', () => {
   setSheet(SHEET_LEVELS[(SHEET_LEVELS.indexOf(getSheet()) + 1) % SHEET_LEVELS.length]);
+  fitCut();
 });
 const sheetBody = el('div', { class: 'sheet__body' });
 sheet.append(grab, modesEl(ds, index, store, 'modes--sheet'), sheetBody);
@@ -119,6 +120,24 @@ function renderDrawer(state) {
 }
 store.subscribe(renderDrawer);
 renderDrawer(store.get());
+
+// Phones: the half-height sheet cuts through a block of the open card (never on a section boundary),
+// so it is plain that the card goes on below.
+let lastCutFor = null;
+function fitCut() {
+  requestAnimationFrame(() => {
+    const d = document.documentElement.dataset;
+    const scroller = d.place ? drawer.querySelector('.drawer__card') : d.journey && !d.player ? $('index').querySelector('.jd') : null;
+    fitSheetCut($('sheet'), scroller);
+  });
+}
+store.subscribe((s) => {
+  const key = `${s.selectedPlaceId}|${s.selectedJourneyId}|${s.player}`;
+  if (key === lastCutFor) return;
+  lastCutFor = key;
+  fitCut();
+});
+fitCut();
 
 // ---------- Book of Mormon schematic (SVG, not a map) ----------
 const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store }) : null;

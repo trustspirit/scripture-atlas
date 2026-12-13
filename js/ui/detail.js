@@ -7,6 +7,8 @@ import { photoFigure } from './photo.js';
 import { icon } from './icons.js';
 import { isMobile } from './sheet.js';
 import { relationsOf, nodeOf, unplacedOf, refUrl } from '../core/schematic.js';
+import { videoList, relatedEl } from './media.js';
+import { sectionNav } from './sectionnav.js';
 
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
 
@@ -22,7 +24,7 @@ function schematicSection(sch, place, store) {
     return section('개략도에서의 위치 근거', [el('p', { class: 'pc-schnote' }, [
       el('span', { text: `개략도에 그리지 않음 · ${left.note} ` }),
       ...left.refs.flatMap((r, i) => [i ? el('span', { text: ' ' }) : null, refLink0(r)]),
-    ])]);
+    ])], 0, '개략도');
   }
   if (!node) return null;
   const rels = relationsOf(sch, place.id);
@@ -51,7 +53,7 @@ function schematicSection(sch, place, store) {
       ]),
     ]))));
   }
-  return section('개략도에서의 위치 근거', kids, rels.length);
+  return section('개략도에서의 위치 근거', kids, rels.length, '개략도');
 }
 
 const CERTAINTY_BADGE = { probable: '추정 위치', unknown: '위치 미상' };
@@ -59,16 +61,32 @@ const CERTAINTY_BADGE = { probable: '추정 위치', unknown: '위치 미상' };
 const link = (label, url, cls = 'link') =>
   el('a', { class: cls, href: url, target: '_blank', rel: 'noopener', text: label });
 
-function section(title, children, count) {
-  return el('section', { class: 'pc-sec' }, [
+/** A card section; `nav` is its chip label in the section nav (null = no chip). */
+function section(title, children, count, nav = title) {
+  return el('section', { class: 'pc-sec', ...(nav ? { 'data-nav': nav } : {}), ...(nav && count ? { 'data-count': String(count) } : {}) }, [
     el('h3', { class: 'sec-label' }, [el('span', { text: title }), count ? el('span', { class: 'sec-label__num num', text: String(count) }) : null]),
     ...[].concat(children),
+  ]);
+}
+
+/** Drawer header: kicker (collection colour square + "장소 · 신약전서") and a borderless × (44×44). */
+export function drawerBar(kind, col, onClose, closeLabel) {
+  const close = el('button', { class: 'drawer__close', type: 'button', 'aria-label': closeLabel }, [icon('close')]);
+  close.addEventListener('click', onClose);
+  return el('div', { class: 'drawer__bar' }, [
+    el('span', { class: 'drawer__kicker' }, [
+      col ? el('span', { class: 'sw', style: `--c:${col.color}`, 'aria-hidden': 'true' }) : null,
+      el('span', {}, [el('b', { text: kind }), col ? ` · ${col.nameKo}` : null]),
+    ]),
+    close,
   ]);
 }
 
 /**
  * Renders the place drawer for `placeId` into `root` (a bar with the close button + a scrolling card).
  * Event/journey/hymn/saints lists respect the active filters in `store`.
+ * Phones put the title first (the photo follows the section chips) so the half-height sheet shows
+ * what the card is and how much is below.
  */
 export function renderDetail(root, placeId, ds, index, store, { sch = null } = {}) {
   const place = index.placeById.get(placeId);
@@ -78,25 +96,24 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   const items = placeItems(index, placeId, state);
   const colorOf = new Map(ds.collections.map(c => [c.id, c]));
   const mainCol = colorOf.get(placeCollection(index, ds, placeId, state));
+  const mobile = isMobile();
 
-  const close = el('button', { class: 'drawer__close', type: 'button', 'aria-label': '장소 카드 닫기' }, [icon('close')]);
-  close.addEventListener('click', () => store.set({ selectedPlaceId: null }));
-  const bar = el('div', { class: 'drawer__bar' }, [
-    el('span', { class: 'drawer__kicker' }, [el('b', { text: '장소' }), mainCol ? el('span', { text: ` · ${mainCol.nameKo}` }) : null]),
-    close,
-  ]);
+  const bar = drawerBar('장소', mainCol, () => store.set({ selectedPlaceId: null }), '장소 카드 닫기');
 
   const frameWidth = root.clientWidth || (window.innerWidth < 900 ? window.innerWidth : 440);
-  const parts = [photoFigure(place.photos && place.photos[0], { frameWidth, cls: 'pc-photo' })];
-
-  parts.push(el('header', { class: 'pc-head' }, [
+  const photo = photoFigure(place.photos && place.photos[0], { frameWidth, cls: 'pc-photo' });
+  const top = [];
+  if (!mobile) top.push(photo);
+  top.push(el('header', { class: 'pc-head' }, [
     el('h2', { class: 'pc-name', text: place.nameKo }),
     el('span', { class: 'pc-en', text: place.nameEn }),
   ]));
 
+  const intro = [];
+  if (mobile && photo) intro.push(photo);
   if (place.modern) {
     const m = place.modern;
-    parts.push(el('dl', { class: 'pc-modern' }, [
+    intro.push(el('dl', { class: 'pc-modern' }, [
       el('dt', { text: '오늘날' }),
       el('dd', {}, [
         el('b', { text: `${m.nameKo}${m.nameEn ? ` (${m.nameEn})` : ''}` }),
@@ -108,19 +125,21 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
 
   if (CERTAINTY_BADGE[place.certainty]) {
     // The note (e.g. "학자들의 제안 위치이며 교회 공식 위치가 아닙니다.") stays visible, never collapsed.
-    parts.push(el('div', { class: 'pc-cert' }, [
+    intro.push(el('div', { class: 'pc-cert' }, [
       el('span', { class: 'pc-badge', text: CERTAINTY_BADGE[place.certainty] }),
       place.certaintyNote ? el('p', { class: 'pc-cert__note', text: place.certaintyNote }) : null,
     ]));
   }
+  if (place.summary) intro.push(el('p', { class: 'pc-summary', text: place.summary }));
 
-  if (place.summary) parts.push(el('p', { class: 'pc-summary', text: place.summary }));
-  if (place.background) parts.push(section('역사적 배경', el('p', { class: 'pc-text', text: place.background })));
+  const parts = [el('div', { class: 'pc-intro', 'data-nav': '요약' }, intro)];
+  if (place.background) parts.push(section('역사적 배경', el('p', { class: 'pc-text', text: place.background }), 0, '배경'));
   parts.push(schematicSection(sch, place, store));
 
   if (items.events.length) {
     parts.push(section('경전 사건', items.events.map(e => {
       const col = colorOf.get(e.collection);
+      const vids = videoList(e.videos);
       return el('article', { class: 'pc-ev' }, [
         el('div', { class: 'pc-ev__meta' }, [
           el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
@@ -130,8 +149,9 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
         el('h4', { class: 'pc-ev__title', text: e.title }),
         e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
         e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => el('span', { class: 'pc-ref', text: r }))) : null,
+        vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
       ]);
-    }), items.events.length));
+    }), items.events.length, '사건'));
   }
 
   if (items.journeys.length) {
@@ -145,8 +165,11 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
       // On phones the card and the journey share one sheet: close the card so the journey shows.
       btn.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false, view: 'journeys', ...(isMobile() ? { selectedPlaceId: null } : {}) }));
       return btn;
-    })));
+    }), items.journeys.length, '여정'));
   }
+
+  const vids = videoList(place.videos);
+  if (vids.length) parts.push(section('관련 영상', vids, vids.length, '영상'));
 
   if (items.saints.length) {
     parts.push(section('「성도들」', el('ul', { class: 'pc-list' }, items.saints.map(s => el('li', {}, [
@@ -165,22 +188,26 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
     }))));
   }
 
-  if (place.links && place.links.length) {
-    parts.push(section('자료', el('ul', { class: 'pc-list' }, place.links.map(l => el('li', {}, [link(l.label, l.url)])))));
-  }
-  if (place.coord) {
-    const zoom = place.certainty === 'known' ? 16 : 12;
-    parts.push(el('div', { class: 'pc-sec pc-maplinks' }, [
-      link('Google 지도에서 보기 ↗', googleMapsUrl(place.coord), 'pc-maplink'),
-      link('Google 위성 지도로 자세히 보기 ↗', googleSatelliteUrl(place.coord, zoom), 'pc-maplink'),
-    ]));
-  }
+  // Further study (not sources): 교회 / BYU / 독립 연구 단체, then the map links.
+  const related = relatedEl(place.links);
+  const mapLinks = place.coord ? el('div', { class: 'pc-maplinks' }, [
+    link('Google 지도에서 보기 ↗', googleMapsUrl(place.coord), 'pc-maplink'),
+    link('Google 위성 지도로 자세히 보기 ↗', googleSatelliteUrl(place.coord, place.certainty === 'known' ? 16 : 12), 'pc-maplink'),
+  ]) : null;
+  if (related) parts.push(section('관련 자료', [related, mapLinks], place.links.length));
+  else if (mapLinks) parts.push(el('div', { class: 'pc-sec' }, [mapLinks]));
+
   // Place sources + sources of the events shown above + the selected journey (when it passes here).
   const journey = state.selectedJourneyId ? index.journeyById.get(state.selectedJourneyId) : null;
   const shownJourney = journey && items.journeys.includes(journey) ? journey : null;
   const sourcesEl = sourceGroupsEl(collectSources(place, items.events, shownJourney));
   if (sourcesEl) parts.push(section('출처', sourcesEl));
 
-  const card = el('div', { class: 'drawer__card' }, parts.filter(Boolean));
+  const card = el('div', { class: 'drawer__card' }, [...top.filter(Boolean)]);
+  const body = parts.filter(Boolean);
+  const nav = sectionNav(card, body.filter(n => n.dataset.nav), { label: '장소 카드 구역' });
+  if (nav) card.append(nav.nav);
+  card.append(...body);
+  if (nav) card.append(nav.cue);
   root.append(bar, card);
 }
