@@ -1,5 +1,7 @@
 // Pure journey geometry helpers (no DOM).
-import { smoothPath } from './path.js';
+import { smoothPathKnots, pathLength } from './path.js';
+
+const MODES = ['land', 'sea', 'river'];
 
 function stopPlace(stop, placeById) {
   const place = placeById.get(stop.placeId);
@@ -11,32 +13,121 @@ const modeOf = (stop) => stop.mode || 'land';
 const unsure = (place, stop) => place.certainty !== 'known' || stop.certainty === 'probable';
 
 /**
- * Segments between consecutive stops that both have coordinates. Each segment's `coords` run
- * from the stop through its `via` waypoints to the next stop, smoothed. A `via` on the last stop
- * is an open leg (e.g. setting out to sea, destination unknown): `open: true`, `to: null`,
- * reached together with the last stop.
+ * Mode of each span of a stop's leg ([from, ...via, to], or [from, ...via] for an open leg).
+ * `modes` (one per span) overrides `mode`; a malformed `modes` falls back to `mode`.
+ */
+function spanModes(stop, spans) {
+  const m = stop.modes;
+  if (Array.isArray(m) && m.length === spans && m.every(x => MODES.includes(x))) return m.slice();
+  return Array(spans).fill(modeOf(stop));
+}
+
+/** The modes of a stop's leg in travel order, equal neighbours merged (e.g. ['sea', 'land']). */
+export function legModeRuns(stop, { open = false } = {}) {
+  const spans = Math.max(1, viaOf(stop).length + (open ? 0 : 1));
+  const runs = [];
+  for (const m of spanModes(stop, spans)) if (runs[runs.length - 1] !== m) runs.push(m);
+  return runs;
+}
+
+const HOW_KO = { land: '걸어서', sea: '배로', river: '강으로' };
+
+/**
+ * How a leg was travelled, in Korean and in travel order: "걸어서", "배로", "배로·걸어서".
+ * In a mixed leg a river span reads as "배로" too (by boat), and repeats collapse. A stop with
+ * neither `mode` nor `modes` gives "" (how the journey was made is not recorded; drawn as land).
+ */
+export function legHowKo(stop, { open = false } = {}) {
+  if (stop.mode === undefined && stop.modes === undefined) return '';
+  const runs = legModeRuns(stop, { open });
+  const words = runs.map(m => (runs.length > 1 && m === 'river' ? '배로' : HOW_KO[m]));
+  return words.filter((w, i) => w !== words[i - 1]).join('·');
+}
+
+/**
+ * Smooths one leg as a whole, then cuts it at the waypoints where the mode changes. Returns the
+ * parts in order, each {mode, coords}.
+ */
+function legParts(points, modes) {
+  const { coords, knots } = smoothPathKnots(points);
+  const parts = [];
+  let start = 0;
+  for (let k = 1; k <= modes.length; k++) {
+    if (k < modes.length && modes[k] === modes[start]) continue;
+    const c = coords.slice(knots[start], knots[k] + 1);
+    if (c.length >= 2) parts.push({ mode: modes[start], coords: c });
+    start = k;
+  }
+  return parts;
+}
+
+// Cheap planar distance (km) for overlap tests.
+function nearKm(a, b) {
+  const x = (b[0] - a[0]) * Math.cos(((a[1] + b[1]) / 2) * (Math.PI / 180));
+  return Math.hypot(x, b[1] - a[1]) * 111.2;
+}
+
+/** True when most of `coords` runs within a few km of `earlier` points (an out-and-back leg). */
+function retraces(coords, earlier) {
+  if (!earlier.length) return false;
+  const tol = Math.min(8, Math.max(0.3, pathLength(coords) * 0.1));
+  let near = 0;
+  for (const p of coords) if (earlier.some(q => nearKm(p, q) <= tol)) near++;
+  return near / coords.length >= 0.4;
+}
+
+/**
+ * Segments between consecutive stops that both have coordinates. A leg runs from the stop through
+ * its `via` waypoints to the next stop, smoothed as one curve; where its per-span `modes` change it
+ * is cut into parts that share `index`/`toIndex` (`part`/`parts` give the order). A `via` on the
+ * last stop is an open leg (e.g. setting out to sea, destination unknown): `open: true`,
+ * `to: null`, reached together with the last stop.
+ * `arrow` marks the longest part of each leg (one direction chevron per leg); `back` marks a leg
+ * that retraces an earlier one (drawn slightly offset so both stay visible).
  */
 export function journeySegments(journey, placeById) {
   const stops = journey.stops || [];
-  const segments = [];
+  const legs = [];
   for (let i = 0; i < stops.length - 1; i++) {
     const from = stopPlace(stops[i], placeById);
     const to = stopPlace(stops[i + 1], placeById);
     if (!from || !to) continue;
-    const dashed = unsure(from, stops[i]) || unsure(to, stops[i + 1]);
-    const coords = smoothPath([from.coord, ...viaOf(stops[i]), to.coord]);
-    segments.push({ from, to, index: i, toIndex: i + 1, dashed, mode: modeOf(stops[i]), open: false, coords });
+    const points = [from.coord, ...viaOf(stops[i]), to.coord];
+    legs.push({
+      from, to, index: i, toIndex: i + 1, open: false,
+      dashed: unsure(from, stops[i]) || unsure(to, stops[i + 1]),
+      parts: legParts(points, spanModes(stops[i], points.length - 1)),
+    });
   }
   const last = stops.length - 1;
   const end = last >= 0 ? stopPlace(stops[last], placeById) : null;
   if (end && viaOf(stops[last]).length) {
-    segments.push({
-      from: end, to: null, index: last, toIndex: last, dashed: unsure(end, stops[last]),
-      mode: modeOf(stops[last]), open: true, coords: smoothPath([end.coord, ...viaOf(stops[last])]),
+    const points = [end.coord, ...viaOf(stops[last])];
+    legs.push({
+      from: end, to: null, index: last, toIndex: last, open: true, dashed: unsure(end, stops[last]),
+      parts: legParts(points, spanModes(stops[last], points.length - 1)),
     });
+  }
+  const segments = [];
+  const seen = [];
+  for (const leg of legs) {
+    const all = leg.parts.flatMap(p => p.coords);
+    const back = retraces(all, seen);
+    seen.push(...all);
+    let longest = 0;
+    leg.parts.forEach((p, k) => { p.km = pathLength(p.coords); if (p.km > leg.parts[longest].km) longest = k; });
+    leg.parts.forEach((p, k) => segments.push({
+      from: leg.from, to: leg.to, index: leg.index, toIndex: leg.toIndex, dashed: leg.dashed, open: leg.open,
+      mode: p.mode, coords: p.coords, part: k, parts: leg.parts.length, arrow: k === longest, back,
+    }));
   }
   return segments;
 }
+
+/** GeoJSON properties shared by the drawn route and the animated progress lines. */
+export const segmentProps = (seg) => ({
+  dashed: seg.dashed, index: seg.index, toIndex: seg.toIndex, mode: seg.mode, open: seg.open, arrow: seg.arrow, back: seg.back,
+});
 
 /**
  * FeatureCollection of LineString segments and Point stops.
@@ -46,11 +137,7 @@ export function journeyToGeoJSON(journey, placeById, upToStep = Infinity) {
   const features = [];
   for (const seg of journeySegments(journey, placeById)) {
     if (seg.toIndex > upToStep) continue;
-    features.push({
-      type: 'Feature',
-      properties: { dashed: seg.dashed, index: seg.index, toIndex: seg.toIndex, mode: seg.mode, open: seg.open },
-      geometry: { type: 'LineString', coordinates: seg.coords },
-    });
+    features.push({ type: 'Feature', properties: segmentProps(seg), geometry: { type: 'LineString', coordinates: seg.coords } });
   }
   (journey.stops || []).forEach((stop, order) => {
     if (order > upToStep) return;
@@ -63,4 +150,69 @@ export function journeyToGeoJSON(journey, placeById, upToStep = Infinity) {
     });
   });
   return { type: 'FeatureCollection', features };
+}
+
+/** 1-based stop numbers for 0-based steps: runs of three or more collapse ("2–9"), others join with "·". */
+export function formatSteps(steps) {
+  const n = [...new Set(steps)].sort((a, b) => a - b).map(i => i + 1);
+  const out = [];
+  for (let i = 0; i < n.length;) {
+    let j = i;
+    while (j + 1 < n.length && n[j + 1] === n[j] + 1) j++;
+    if (j - i >= 2) out.push(`${n[i]}–${n[j]}`);
+    else for (let k = i; k <= j; k++) out.push(String(n[k]));
+    i = j + 1;
+  }
+  return out.join('·');
+}
+
+/** Pill width (px) that fits a stop label such as "3" or "3·5·7·9". */
+export const badgeWidth = (label) => Math.max(22, Math.ceil(label.length * 7.2 + 10));
+const BADGE_H = 22;
+
+const leadRank = (b) => (b.state === 'cur' ? 0 : b.role !== 'mid' ? 1 : 2);
+
+/**
+ * Combines numbered stop badges that would overlap on screen into one ("3·5·7·9", "2–9").
+ * `badges`: [{x, y, steps, placeId, name, state, role, ...}] in screen px. The merged badge sits
+ * where its lead sits (the current stop, else a start/end stop, else the earliest), keeps the
+ * lead's fields and lists every merged place in `members`.
+ */
+export function mergeBadges(badges) {
+  let groups = badges.map(b => ({ items: [b] }));
+  const summary = (g) => {
+    const lead = [...g.items].sort((a, b) => leadRank(a) - leadRank(b) || Math.min(...a.steps) - Math.min(...b.steps))[0];
+    const steps = [...new Set(g.items.flatMap(b => b.steps))].sort((a, b) => a - b);
+    const label = formatSteps(steps);
+    return { lead, steps, label, w: badgeWidth(label) };
+  };
+  const overlap = (a, b) => Math.abs(a.lead.x - b.lead.x) < (a.w + b.w) / 2 && Math.abs(a.lead.y - b.lead.y) < BADGE_H;
+  for (let changed = true; changed;) {
+    changed = false;
+    const s = groups.map(summary);
+    outer: for (let i = 0; i < groups.length; i++) {
+      for (let j = i + 1; j < groups.length; j++) {
+        if (!overlap(s[i], s[j])) continue;
+        groups[i] = { items: [...groups[i].items, ...groups[j].items] };
+        groups = groups.filter((_, k) => k !== j);
+        changed = true;
+        break outer;
+      }
+    }
+  }
+  return groups.map(g => {
+    const { lead, steps, label } = summary(g);
+    const items = g.items;
+    const has = (r) => items.some(b => b.role === r || b.role === 'startend');
+    const start = has('start');
+    const end = has('end');
+    const state = items.some(b => b.state === 'cur') ? 'cur' : items.some(b => b.state === 'all') ? 'all'
+      : items.some(b => b.state === 'done') ? 'done' : 'todo';
+    return {
+      ...lead, steps, label, state,
+      role: start && end ? 'startend' : start ? 'start' : end ? 'end' : 'mid',
+      name: items.length > 1 ? `${lead.name} 외 ${items.length - 1}곳` : lead.name,
+      members: items.map(b => b.placeId),
+    };
+  });
 }

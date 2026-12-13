@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { smoothPath, pathLength, pointAlong, footprintsAlong, pathUpTo } from '../js/core/path.js';
+import { smoothPath, smoothPathKnots, pathLength, pointAlong, footprintsAlong, pathUpTo } from '../js/core/path.js';
 
 const close = (a, b, eps = 1e-9) => Math.abs(a - b) <= eps;
 
@@ -88,4 +88,14 @@ test('pathUpTo cuts the path at a fraction of its length', () => {
   assert.equal(q.length, 3);
   assert.ok(close(q[2][1], 1.5, 1e-6));
   assert.equal(pathUpTo(line, 0).length, 1);
+});
+
+test('smoothPathKnots reports where each input point sits in the smoothed path', () => {
+  const pts = [[30, 30], [31, 31], [31, 31], [32, 30.5], [33, 32]];
+  const { coords, knots } = smoothPathKnots(pts, 8);
+  assert.deepEqual(coords, smoothPath(pts, 8));
+  assert.equal(knots.length, pts.length);
+  knots.forEach((k, i) => assert.deepEqual(coords[k], pts[i]));
+  assert.deepEqual(knots, [0, 8, 8, 16, 24]);
+  assert.deepEqual(smoothPathKnots([[1, 1]], 8), { coords: [[1, 1]], knots: [0] });
 });

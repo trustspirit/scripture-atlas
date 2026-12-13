@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { journeySegments, journeyToGeoJSON } from '../js/core/journey.js';
+import { journeySegments, journeyToGeoJSON, legModeRuns, legHowKo, formatSteps, mergeBadges } from '../js/core/journey.js';
 
 const P = (id, coord, certainty = 'known') => ({ id, coord, certainty });
 const placeById = new Map([
@@ -36,7 +36,7 @@ test('geojson upToStep limits lines and points', () => {
   const part = journeyToGeoJSON(j, placeById, 1);
   const lines = part.features.filter(f => f.geometry.type === 'LineString');
   assert.equal(lines.length, 1);
-  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', open: false });
+  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', open: false, arrow: true, back: false });
   assert.equal(part.features.filter(f => f.geometry.type === 'Point').length, 2);
 });
 
@@ -88,4 +88,83 @@ test('via on the last stop draws an open leg reached at the last step', () => {
   const atEnd = journeyToGeoJSON(j, placeById, 1).features.filter(f => f.geometry.type === 'LineString');
   assert.equal(atEnd.length, 2);
   assert.equal(atEnd[1].properties.open, true);
+});
+
+test('per-span modes split a leg into sub-segments that share index/toIndex', () => {
+  // spans: a→(1,0) sea, (1,0)→(2.5,0) sea, (2.5,0)→c land
+  const j = J([{ placeId: 'a', via: [[1, 0], [2.5, 0]], modes: ['sea', 'sea', 'land'] }, { placeId: 'c' }]);
+  const segs = journeySegments(j, placeById);
+  assert.equal(segs.length, 2);
+  assert.deepEqual(segs.map(s => s.mode), ['sea', 'land']);
+  assert.ok(segs.every(s => s.index === 0 && s.toIndex === 1 && !s.open));
+  assert.deepEqual(segs[0].coords[0], [0, 0]);
+  assert.deepEqual(segs[0].coords[segs[0].coords.length - 1], [2.5, 0]);
+  assert.deepEqual(segs[1].coords[0], [2.5, 0]);
+  assert.deepEqual(segs[1].coords[segs[1].coords.length - 1], [2, 2]);
+  assert.deepEqual(segs.map(s => [s.part, s.parts]), [[0, 2], [1, 2]]);
+  // the whole leg is smoothed once: the join is continuous with the unsplit spline
+  const whole = journeySegments(J([{ placeId: 'a', via: [[1, 0], [2.5, 0]] }, { placeId: 'c' }]), placeById)[0].coords;
+  assert.deepEqual([...segs[0].coords, ...segs[1].coords.slice(1)], whole);
+  // one arrow per leg, on the longest part
+  assert.deepEqual(segs.map(s => s.arrow), [true, false]);
+});
+
+test('modes override mode; wrong-length modes fall back to mode', () => {
+  const ok = journeySegments(J([{ placeId: 'a', via: [[1, 0]], mode: 'land', modes: ['river', 'land'] }, { placeId: 'c' }]), placeById);
+  assert.deepEqual(ok.map(s => s.mode), ['river', 'land']);
+  const bad = journeySegments(J([{ placeId: 'a', via: [[1, 0]], mode: 'sea', modes: ['land'] }, { placeId: 'c' }]), placeById);
+  assert.deepEqual(bad.map(s => s.mode), ['sea']);
+});
+
+test('legModeRuns lists the modes of a leg in travel order', () => {
+  assert.deepEqual(legModeRuns({ mode: 'sea' }), ['sea']);
+  assert.deepEqual(legModeRuns({}), ['land']);
+  assert.deepEqual(legModeRuns({ via: [[1, 1], [2, 2]], modes: ['land', 'sea', 'sea'] }), ['land', 'sea']);
+  assert.deepEqual(legModeRuns({ via: [[1, 1], [2, 2]], modes: ['land', 'sea', 'land'] }), ['land', 'sea', 'land']);
+});
+
+test('a leg retracing an earlier leg is marked back (drawn offset)', () => {
+  const pl = new Map([['a', P('a', [0, 0])], ['m', P('m', [1, 0])], ['z', P('z', [1, 1])]]);
+  const segs = journeySegments(J([{ placeId: 'a' }, { placeId: 'm' }, { placeId: 'a' }, { placeId: 'z' }]), pl);
+  assert.deepEqual(segs.map(s => s.back), [false, true, false]);
+});
+
+test('formatSteps writes 1-based steps, collapsing runs of three or more', () => {
+  assert.equal(formatSteps([0]), '1');
+  assert.equal(formatSteps([0, 4]), '1·5');
+  assert.equal(formatSteps([2, 4, 6, 8]), '3·5·7·9');
+  assert.equal(formatSteps([1, 2, 3, 4, 5, 6, 7, 8]), '2–9');
+  assert.equal(formatSteps([8, 0, 1, 2, 5, 6]), '1–3·6·7·9');
+});
+
+test('mergeBadges combines badges that overlap on screen', () => {
+  const b = (placeId, steps, x, y, extra = {}) => ({ placeId, steps, x, y, name: placeId, state: 'all', role: 'mid', ...extra });
+  const out = mergeBadges([
+    b('p', [0], 100, 100, { role: 'start' }),
+    b('q', [1, 3], 108, 104),
+    b('r', [2], 300, 100),
+    b('s', [4], 114, 98, { state: 'cur' }),
+  ]);
+  assert.equal(out.length, 2);
+  const m = out.find(o => o.steps.length > 1 && o.members.length === 3);
+  assert.deepEqual(m.steps, [0, 1, 3, 4]);
+  assert.equal(m.label, '1·2·4·5');
+  assert.equal(m.state, 'cur');
+  assert.equal(m.placeId, 's', 'the current stop leads the merged badge');
+  assert.equal(m.role, 'start');
+  assert.deepEqual(m.members.sort(), ['p', 'q', 's']);
+  const r = out.find(o => o.placeId === 'r');
+  assert.equal(r.label, '3');
+  assert.deepEqual(r.members, ['r']);
+  // far apart: nothing merges
+  assert.equal(mergeBadges([b('p', [0], 0, 0), b('q', [1], 100, 0)]).length, 2);
+});
+
+test('legHowKo words a leg in travel order', () => {
+  assert.equal(legHowKo({}), '', 'not recorded');
+  assert.equal(legHowKo({ mode: 'land' }), '걸어서');
+  assert.equal(legHowKo({ mode: 'river' }), '강으로');
+  assert.equal(legHowKo({ via: [[1, 1]], modes: ['sea', 'land'] }), '배로·걸어서');
+  assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['sea', 'river', 'land'] }), '배로·걸어서');
+  assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['land', 'sea', 'land'] }), '걸어서·배로·걸어서');
 });

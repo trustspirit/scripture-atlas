@@ -147,3 +147,18 @@ test('journey stop via and mode', () => {
   assert.ok(has(validate(ds({ journeys: [j({ via: [[35, 95]] })] })), 'invalid via: j1#0'));
   assert.ok(has(validate(ds({ journeys: [j({ mode: 'air' })] })), 'invalid mode: j1#0'));
 });
+
+test('journey stop modes per span', () => {
+  const j = (stop, last = {}) => ({ id: 'j1', collection: 'nt', title: 't', year: [30, 31], certainty: 'known', summary: '',
+    stops: [{ placeId: 'p1', note: '', ...stop }, { placeId: 'p1', note: '', ...last }], sources: src });
+  assert.deepEqual(validate(ds({ journeys: [j({ via: [[35, 31]], modes: ['sea', 'land'] })] })), []);
+  assert.deepEqual(validate(ds({ journeys: [j({ modes: ['river'] })] })), []);
+  // the last stop's open leg has one span per via point
+  assert.deepEqual(validate(ds({ journeys: [j({}, { via: [[35, 31], [36, 31]], modes: ['land', 'sea'] })] })), []);
+  assert.ok(has(validate(ds({ journeys: [j({ via: [[35, 31]], modes: ['sea'] })] })), 'invalid modes: j1#0'));
+  assert.ok(has(validate(ds({ journeys: [j({ modes: ['sea', 'boat'] })] })), 'invalid modes: j1#0'));
+  assert.ok(has(validate(ds({ journeys: [j({ modes: 'sea' })] })), 'invalid modes: j1#0'));
+  assert.ok(has(validate(ds({ journeys: [j({}, { modes: ['sea'] })] })), 'invalid modes: j1#1'));
+  assert.deepEqual(validate(ds({ journeys: [j({ legNote: '네압볼리에 상륙 (행 16:11)' })] })), []);
+  assert.ok(has(validate(ds({ journeys: [j({ legNote: 3 })] })), 'invalid legNote: j1#0'));
+});

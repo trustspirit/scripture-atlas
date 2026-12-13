@@ -96,6 +96,13 @@ export function validate(ds) {
       if (s.certainty !== undefined) checkEnum(s.certainty, CERTAINTIES, 'certainty', `stop ${i} of journey ${j.id}`);
       if (s.via !== undefined && !(Array.isArray(s.via) && s.via.every(isCoord))) errs.push(`invalid via: ${j.id}#${i}`);
       if (s.mode !== undefined && !MODES.includes(s.mode)) errs.push(`invalid mode: ${j.id}#${i}`);
+      if (s.legNote !== undefined && typeof s.legNote !== 'string') errs.push(`invalid legNote: ${j.id}#${i}`);
+      if (s.modes !== undefined) {
+        // One mode per span: [stop, ...via, next stop], or [stop, ...via] for the last stop's open leg.
+        const spans = (Array.isArray(s.via) ? s.via.length : 0) + (i === j.stops.length - 1 ? 0 : 1);
+        const ok = Array.isArray(s.modes) && s.modes.length === spans && spans > 0 && s.modes.every(m => MODES.includes(m));
+        if (!ok) errs.push(`invalid modes: ${j.id}#${i}`);
+      }
     });
   }
 

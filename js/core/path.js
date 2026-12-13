@@ -34,9 +34,22 @@ const knot = (a, b) => Math.max(1e-9, Math.sqrt(Math.hypot(b[0] - a[0], b[1] - a
  * loops/overshoot of the uniform variant. Two points give a straight, evenly sampled line.
  */
 export function smoothPath(coords, samplesPerSegment = 8) {
-  const pts = dedupe(coords || []);
-  if (pts.length < 2) return pts.map(p => [p[0], p[1]]);
+  return smoothPathKnots(coords, samplesPerSegment).coords;
+}
+
+/**
+ * smoothPath, plus `knots[i]`: the index in `coords` of input point i (repeated input points share
+ * an index). Lets a leg be smoothed once and then cut at its waypoints.
+ */
+export function smoothPathKnots(input, samplesPerSegment = 8) {
+  const src = input || [];
+  const knotOf = [];
+  let k = -1;
+  src.forEach((c, i) => { if (i === 0 || !samePoint(src[i - 1], c)) k++; knotOf.push(k); });
+  const pts = dedupe(src);
   const n = Math.max(1, Math.floor(samplesPerSegment));
+  const knots = knotOf.map(i => i * n);
+  if (pts.length < 2) return { coords: pts.map(p => [p[0], p[1]]), knots };
   const last = pts.length - 1;
   // Phantom end points continue the first/last span straight on.
   const at = (i) => {
@@ -55,7 +68,7 @@ export function smoothPath(coords, samplesPerSegment = 8) {
     for (let k = 1; k < n; k++) out.push(crPoint(p0, p1, p2, p3, t0, t1, t2, t3, t1 + (t2 - t1) * (k / n)));
   }
   out.push([pts[last][0], pts[last][1]]);
-  return out;
+  return { coords: out, knots };
 }
 
 /** Great-circle distance in km. */
