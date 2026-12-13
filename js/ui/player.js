@@ -14,7 +14,8 @@ const MODE_KICKER = { land: '걸어서', sea: '배로', river: '강으로' };
 
 const isTyping = (t) =>
   !!t && (t.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(t.tagName));
-const isActivatable = (t) => !!t && ['BUTTON', 'A', 'SUMMARY'].includes(t.tagName);
+// Space on these already means something (press, or a slider step), so it must not toggle playback.
+const isActivatable = (t) => !!t && (['BUTTON', 'A', 'SUMMARY'].includes(t.tagName) || t.getAttribute('role') === 'slider');
 
 /**
  * Journey drawing + playback. A selected journey is drawn in its colour; with the player open the

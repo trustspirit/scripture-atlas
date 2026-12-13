@@ -89,7 +89,7 @@ html:not([data-journey]) .jd { display: none; }
 
 .list { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
 .grp { display: flex; align-items: center; gap: 8px; padding: 16px 20px 8px; font-size: 15px; font-weight: 800; border-bottom: 1px solid var(--rule);
-  position: sticky; top: 0; background: var(--paper); z-index: 1; }
+  background: var(--paper); }
 .grp__bar { width: 4px; height: 16px; background: var(--c); flex: none; }
 .grp__bar--hollow { background: none; border: 1.5px dashed var(--ink); width: 6px; }
 .grp__num { margin-left: auto; font-weight: 500; color: var(--grey); }
@@ -205,6 +205,11 @@ html[data-place] #drawer { display: flex; }
 .d-sources { font-size: 14px; }
 .src-group + .src-group { margin-top: 12px; }
 .src-group__title { margin: 0 0 4px; font-size: 14px; font-weight: 800; }
+.src-more { margin-top: 12px; }
+.src-more__toggle { display: inline-flex; align-items: center; min-height: 40px; cursor: pointer; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; list-style: none; }
+.src-more__toggle::-webkit-details-marker { display: none; }
+.src-more[open] > .src-more__toggle { margin-bottom: 4px; }
+.src-more > .src-group:not(:has(.src-group__title)) { margin-bottom: 12px; }
 .d-list li { line-height: 1.5; }
 .d-list li + li { margin-top: 5px; }
 .d-sources .link { color: #333; }
@@ -238,7 +243,7 @@ html[data-player] #ruler { display: none; }
 .r-tick::before { content: ""; position: absolute; top: 0; left: 50%; height: 6px; border-left: 1px solid var(--ink); }
 .r-shade { position: absolute; top: 0; bottom: 30px; background: rgba(255, 255, 255, 0.72); pointer-events: none; z-index: 2; }
 .r-handle { position: absolute; top: 0; bottom: 0; width: 24px; margin-left: -12px; z-index: 4; cursor: ew-resize; touch-action: none; display: flex; justify-content: center; }
-.r-handle::before { content: ""; position: absolute; top: 0; bottom: 0; left: 11px; border-left: 2px solid var(--ink); }
+.r-handle::before { content: ""; position: absolute; top: 0; bottom: 30px; left: 11px; border-left: 2px solid var(--ink); }
 .r-grip { position: absolute; top: 30px; width: 12px; height: 30px; background: var(--ink); }
 .r-handle:focus-visible { outline: none; }
 .r-handle:focus-visible .r-grip, .r-handle.is-drag .r-grip { outline: 2px solid var(--ink); outline-offset: 2px; }
@@ -313,8 +318,8 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 #map .maplibregl-ctrl-group button + button { border-top: 1px solid var(--rule); }
 #map .maplibregl-ctrl-top-right .maplibregl-ctrl { margin: 0; }
 .atl-attrib { display: flex; align-items: flex-end; gap: 6px; margin: 0 8px 8px 0 !important; max-width: min(560px, 70vw); }
-.atl-attrib__btn { flex: none; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--rule); border-radius: 50%;
-  background: var(--paper); font: 700 13px/1 Georgia, serif; font-style: italic; }
+.atl-attrib__btn { flex: none; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--rule);
+  background: var(--paper); font-size: 15px; font-weight: 800; line-height: 1; }
 .atl-attrib__btn[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
 .atl-attrib__text { padding: 4px 8px; background: var(--paper); border: 1px solid var(--rule); font-size: 12px; line-height: 1.5; color: #333; }
 .atl-attrib__text a { color: #333; }
@@ -332,20 +337,20 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .search__input { font-size: 15px; }
   #map-tools { display: block; position: absolute; top: 66px; left: 10px; z-index: 9; }
   #map-tools .basemap { border: 1px solid var(--rule); }
-  .basemap__btn { min-height: 40px; padding: 0 14px; }
-  .basemap__google { min-height: 40px; }
+  .basemap__btn { min-height: 44px; padding: 0 16px; }
+  .basemap__google { min-height: 44px; }
   #map .maplibregl-ctrl-top-right { display: none; }
   #map .maplibregl-ctrl-bottom-right { top: 66px; bottom: auto !important; right: 0 !important; }
   #map .maplibregl-ctrl-bottom-right .atl-attrib { margin: 0 10px 0 0 !important; flex-direction: row-reverse; align-items: flex-start; }
-  .atl-attrib__btn { width: 32px; height: 32px; }
+  .atl-attrib__btn { width: 44px; height: 44px; font-size: 17px; }
 
   #sheet { display: flex; flex-direction: column; position: absolute; left: 0; right: 0; bottom: 0; z-index: 15; background: var(--paper); border-top: 1px solid var(--rule);
     height: 46dvh; transition: height 0.18s ease; }
-  html[data-sheet="peek"] #sheet { height: 118px; }
+  html[data-sheet="peek"] #sheet { height: 136px; }
   html[data-sheet="full"] #sheet { height: calc(100dvh - 68px); }
   html[data-player] #sheet { height: auto; max-height: 78dvh; }
   @media (prefers-reduced-motion: reduce) { #sheet { transition: none; } }
-  .sheet__grab { display: flex; align-items: center; justify-content: center; height: 26px; width: 100%; flex: none; }
+  .sheet__grab { display: flex; align-items: center; justify-content: center; height: 44px; width: 100%; flex: none; }
   .sheet__grab::before { content: ""; width: 44px; height: 4px; background: var(--ink); }
   html[data-player] .sheet__grab { display: none; }
   .modes--sheet { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); flex: none; }
@@ -362,7 +367,7 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 
   .filters { flex-wrap: nowrap; overflow-x: auto; padding: 8px 16px; scrollbar-width: none; }
   .chip, .chip-all { flex: none; }
-  .chip, .chip-all { min-height: 40px; }
+  .chip, .chip-all { min-height: 44px; }
   .item { padding: 11px 16px; }
   .grp { padding: 14px 16px 6px; }
   .jd__back { min-height: 44px; padding: 0 16px; }
@@ -380,11 +385,13 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .r-body { --bars-top: 32px; position: absolute; left: 14px; top: 0; bottom: 0; width: 1100px; right: auto; }
   .r-bars { height: 26px; }
   .r-bar { height: 7px; }
+  /* 44px-tall invisible hit area; the drawn bar stays 7px */
+  .r-bar::after { content: ""; position: absolute; inset: -19px -6px; }
   .r-axis { height: 26px; }
   .r-tick { padding-top: 6px; }
   .r-grip { top: 28px; height: 26px; width: 14px; }
-  .r-handle { width: 36px; margin-left: -18px; }
-  .r-handle::before { left: 17px; }
+  .r-handle { width: 44px; margin-left: -22px; }
+  .r-handle::before { left: 21px; bottom: 26px; }
   .r-shade { bottom: 26px; }
 
   .drawer__bar { min-height: 44px; padding-left: 16px; font-size: 14px; }
