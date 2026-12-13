@@ -51,3 +51,14 @@ test('googleSatelliteUrl honours zoom and clamps/rounds it to 3-20', () => {
   assert.match(googleSatelliteUrl([1, 2], 25), /&zoom=20&/);
   assert.match(googleSatelliteUrl([1, 2], 6.6), /&zoom=7&/);
 });
+
+import { photoWidth } from '../js/core/commons.js';
+
+test('photoWidth picks the smallest of 400/800/1200 covering panel px x dpr', () => {
+  assert.equal(photoWidth(392, 1), 400);
+  assert.equal(photoWidth(392, 2), 800);
+  assert.equal(photoWidth(440, 2), 1200);
+  assert.equal(photoWidth(440, 3), 1200);
+  assert.equal(photoWidth(0, 2), 400);
+  assert.equal(photoWidth(150, 0), 400);
+});

@@ -64,7 +64,7 @@ function matchesQuery(place, events, query) {
   const q = query.trim().toLowerCase();
   if (!q) return true;
   const m = place.modern || {};
-  const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, m.note, ...events.map(e => e.title)];
+  const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, m.note, ...events.flatMap(e => [e.title, ...(e.refs || [])])];
   return hay.some(s => typeof s === 'string' && s.toLowerCase().includes(q));
 }
 
@@ -78,4 +78,34 @@ export function visiblePlaces(index, ds, state) {
     (place.coord ? mapped : unmapped).push(place);
   }
   return { mapped, unmapped };
+}
+
+/** Journeys passing the collection + era filters and the search query (title, summary, a stop's note or place names). */
+export function visibleJourneys(index, ds, state) {
+  const q = (state.query || '').trim().toLowerCase();
+  return ds.journeys.filter(j => {
+    if (!passes(j.collection, j.year, state)) return false;
+    if (!q) return true;
+    const names = j.stops.flatMap(s => {
+      const p = index.placeById.get(s.placeId);
+      return [s.note, ...(p ? [p.nameKo, p.nameEn, p.modern && p.modern.nameKo] : [])];
+    });
+    return [j.title, j.summary, ...names].some(t => typeof t === 'string' && t.toLowerCase().includes(q));
+  });
+}
+
+/**
+ * Groups items by collection id in `order` (collections without items are dropped).
+ * `collectionOf(item)` gives the id; items with no collection land in a trailing group with id null.
+ */
+export function groupByCollection(items, order, collectionOf) {
+  const buckets = new Map(order.map(id => [id, []]));
+  const rest = [];
+  for (const it of items) {
+    const id = collectionOf(it);
+    if (buckets.has(id)) buckets.get(id).push(it); else rest.push(it);
+  }
+  const groups = order.filter(id => buckets.get(id).length).map(id => ({ id, items: buckets.get(id) }));
+  if (rest.length) groups.push({ id: null, items: rest });
+  return groups;
 }

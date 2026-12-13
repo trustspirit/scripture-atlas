@@ -115,3 +115,25 @@ test('undated events pass any yearRange and sort after dated ones', () => {
   const ranged = placeItems(idx, 'jerusalem', st({ yearRange: [-1500, -1200] })).events.map(e => e.id);
   assert.deepEqual(ranged, ['e-undated']);
 });
+
+import { visibleJourneys, groupByCollection } from '../js/core/query.js';
+
+test('search matches event scripture references', () => {
+  const ds2 = { ...ds, events: [{ id: 'e', placeId: 'jerusalem', collection: 'nt', year: [30, 33], title: 't', refs: ['행 17:15–34'] }] };
+  const idx = buildIndex(ds2);
+  assert.deepEqual(ids(visiblePlaces(idx, ds2, st({ query: '행 17' })).mapped), ['jerusalem']);
+});
+
+test('visibleJourneys respects collections, era and query (title or stop names)', () => {
+  const idx = buildIndex(ds);
+  assert.deepEqual(visibleJourneys(idx, ds, st()).map(j => j.id), ['j1']);
+  assert.deepEqual(visibleJourneys(idx, ds, st({ collections: new Set(['ot']) })), []);
+  assert.deepEqual(visibleJourneys(idx, ds, st({ yearRange: [100, 200] })), []);
+  assert.deepEqual(visibleJourneys(idx, ds, st({ query: '예루살렘' })).map(j => j.id), ['j1']);
+  assert.deepEqual(visibleJourneys(idx, ds, st({ query: 'nowhere' })), []);
+});
+
+test('groupByCollection keeps order, drops empty groups, collects the rest', () => {
+  const g = groupByCollection([{ c: 'nt' }, { c: 'ot' }, { c: null }, { c: 'nt' }], ['ot', 'nt', 'bom'], x => x.c);
+  assert.deepEqual(g.map(x => [x.id, x.items.length]), [['ot', 1], ['nt', 2], [null, 1]]);
+});

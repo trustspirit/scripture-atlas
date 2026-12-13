@@ -38,3 +38,11 @@ export function formatYear(year, circa = false) {
   else text = `${formatSingleYear(a)}–${formatSingleYear(b)}`;
   return `${text}${circa ? '년경' : '년'}`;
 }
+
+const PHOTO_WIDTHS = [400, 800, 1200];
+
+/** Commons thumbnail width for a frame `cssPx` wide at `dpr`: the smallest of 400/800/1200 that covers it. */
+export function photoWidth(cssPx, dpr = 1) {
+  const need = Math.max(0, cssPx || 0) * (dpr > 0 ? dpr : 1);
+  return PHOTO_WIDTHS.find(w => w >= need) || PHOTO_WIDTHS[PHOTO_WIDTHS.length - 1];
+}

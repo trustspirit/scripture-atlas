@@ -1,0 +1,77 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange, packLanes, collectionSpans,
+  MIN_YEAR, MAX_YEAR, ERAS, TICKS,
+} from '../js/core/era.js';
+
+test('scale is monotonic and spans 0..1', () => {
+  assert.equal(yearToFraction(MIN_YEAR), 0);
+  assert.equal(yearToFraction(MAX_YEAR), 1);
+  assert.equal(yearToFraction(-5000), 0);
+  assert.equal(yearToFraction(3000), 1);
+  let prev = -1;
+  for (let y = MIN_YEAR; y <= MAX_YEAR; y += 7) {
+    const f = yearToFraction(y);
+    assert.ok(f >= prev, `not monotonic at ${y}`);
+    prev = f;
+  }
+});
+
+test('apostolic era gets more room than the patriarchs per year', () => {
+  const perYear = (a, b) => (yearToFraction(b) - yearToFraction(a)) / (b - a);
+  assert.ok(perYear(30, 60) > 10 * perYear(-2000, -1500));
+});
+
+test('fractionToYear inverts yearToFraction and never yields year 0', () => {
+  for (const y of [-2000, -1446, -586, -4, 1, 33, 57, 1830, 2000]) {
+    assert.ok(Math.abs(fractionToYear(yearToFraction(y)) - y) <= 1, `round trip ${y}`);
+  }
+  for (let f = 0; f <= 1; f += 0.001) assert.notEqual(fractionToYear(f), 0);
+  assert.equal(fractionToYear(-1), MIN_YEAR);
+  assert.equal(fractionToYear(2), MAX_YEAR);
+});
+
+test('rangeFromFractions: full ruler is no filter, open ends are infinite', () => {
+  assert.equal(rangeFromFractions(0, 1), null);
+  const r = rangeFromFractions(0, yearToFraction(-1000));
+  assert.equal(r[0], -Infinity);
+  assert.ok(Math.abs(r[1] + 1000) <= 1);
+  const s = rangeFromFractions(1, yearToFraction(30)); // handles may cross
+  assert.ok(Math.abs(s[0] - 30) <= 1);
+  assert.equal(s[1], Infinity);
+});
+
+test('fractionsFromRange maps store ranges back to handles', () => {
+  assert.deepEqual(fractionsFromRange(null), [0, 1]);
+  assert.deepEqual(fractionsFromRange([-Infinity, Infinity]), [0, 1]);
+  const [a, b] = fractionsFromRange([-1000, 50]);
+  assert.equal(a, yearToFraction(-1000));
+  assert.equal(b, yearToFraction(50));
+});
+
+test('packLanes puts overlapping spans in different lanes and skips undated', () => {
+  const items = [
+    { id: 'a', year: [45, 47] }, { id: 'b', year: [46, 48] }, { id: 'c', year: [1830, 1831] }, { id: 'u', year: null },
+  ];
+  const out = packLanes(items);
+  assert.deepEqual(out.map(o => o.item.id), ['a', 'b', 'c']);
+  const lane = Object.fromEntries(out.map(o => [o.item.id, o.lane]));
+  assert.notEqual(lane.a, lane.b);
+  assert.equal(lane.c, 0);
+  for (const o of out) assert.ok(o.b > o.a);
+});
+
+test('collectionSpans covers dated events, journeys and saints', () => {
+  const spans = collectionSpans({
+    events: [{ collection: 'ot', year: [-1000, -970] }, { collection: 'ot', year: null }, { collection: 'nt', year: [30, 33] }],
+    journeys: [{ collection: 'ot', year: [-1992, -1855] }],
+    saints: [{ year: [1830, 1846] }],
+  });
+  assert.deepEqual(spans, { ot: [-1992, -970], nt: [30, 33], saints: [1830, 1846] });
+});
+
+test('eras and ticks lie on the ruler in order', () => {
+  for (let i = 1; i < ERAS.length; i++) assert.equal(ERAS[i].a, ERAS[i - 1].b);
+  for (const t of TICKS) assert.ok(t >= MIN_YEAR && t <= MAX_YEAR && t !== 0);
+});
