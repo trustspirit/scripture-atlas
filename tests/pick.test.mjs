@@ -28,3 +28,22 @@ test('shouldZoomIn needs 3+ distinct places nearby and zoom below 7', () => {
   assert.equal(shouldZoomIn(p, dense, 12, 7), false);
   assert.equal(shouldZoomIn(p, dense.slice(0, 2), 12, 4), false);
 });
+
+import { pickPlace } from '../js/core/pick.js';
+
+test('pickPlace: a label hit at the pointer beats a nearer neighbouring dot', () => {
+  // clicking the middle of 예루살렘's label (dot 40px left) while 여리고's dot is 15px away
+  const cands = [c('jerusalem', 60, 100), c('jericho', 100, 115)];
+  assert.equal(pickPlace({ x: 100, y: 100 }, cands, ['jerusalem']), 'jerusalem');
+});
+
+test('pickPlace: a dot directly under the pointer beats a label', () => {
+  const cands = [c('a', 50, 50), c('b', 90, 50)];
+  assert.equal(pickPlace({ x: 52, y: 51 }, cands, ['b']), 'a');
+});
+
+test('pickPlace: falls back to nearest candidate without label hits', () => {
+  const cands = [c('a', 50, 50), c('b', 70, 50)];
+  assert.equal(pickPlace({ x: 62, y: 50 }, cands, []), 'b');
+  assert.equal(pickPlace({ x: 0, y: 0 }, [], []), null);
+});

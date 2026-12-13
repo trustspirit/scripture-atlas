@@ -23,3 +23,15 @@ export function countWithin(point, candidates, radius) {
 export function shouldZoomIn(point, candidates, radius, zoom, { minPlaces = 3, maxZoom = 7 } = {}) {
   return zoom < maxZoom && countWithin(point, candidates, radius) >= minPlaces;
 }
+
+/**
+ * Which place a click means. A dot centre under the pointer (within `dotRadius` px, the dot core) wins; else a label hit
+ * exactly at the pointer (`labelIds`, topmost first) wins; else the nearest candidate in tolerance.
+ * Without the label step, clicking the middle of a long label picks whatever dot is nearest to it.
+ */
+export function pickPlace(point, candidates, labelIds = [], dotRadius = 4) {
+  const onDot = candidates.filter(c => dist(point, c) <= dotRadius);
+  if (onDot.length) return pickNearest(point, onDot);
+  if (labelIds.length) return labelIds[0];
+  return pickNearest(point, candidates);
+}

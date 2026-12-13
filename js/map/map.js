@@ -1,4 +1,4 @@
-import { pickNearest, shouldZoomIn } from '../core/pick.js';
+import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
@@ -229,13 +229,25 @@ function bindPlaceInteraction(map, st) {
     const tol = isTouch(e) ? TOL_TOUCH : TOL_MOUSE;
     const cands = candidatesAt(map, e.point, tol);
     if (!cands.length) return;
-    if (shouldZoomIn(e.point, cands, tol, map.getZoom())) {
+    const labelIds = labelsAt(map, e.point);
+    // A label hit exactly means that place, even inside a dense cluster.
+    if (!labelIds.length && shouldZoomIn(e.point, cands, tol, map.getZoom())) {
       map.easeTo({ center: e.lngLat, zoom: map.getZoom() + CLUSTER_ZOOM_STEP });
       return;
     }
-    const id = pickNearest(e.point, cands);
+    const id = pickPlace(e.point, cands, labelIds);
     if (id && st.onClick) st.onClick(id);
   });
+}
+
+const LABEL_LAYERS = ['places-selected-label', 'places-label'];
+
+/** Ids of place labels drawn exactly under `point` (1px box), topmost first. */
+function labelsAt(map, point) {
+  const layers = LABEL_LAYERS.filter(id => map.getLayer(id));
+  if (!layers.length) return [];
+  const box = [[point.x - 1, point.y - 1], [point.x + 1, point.y + 1]];
+  return map.queryRenderedFeatures(box, { layers }).map(f => f.properties.id);
 }
 
 /** Rings the selected place's dot and boxes its label (null clears). Safe to call before the style is ready. */
