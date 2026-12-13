@@ -248,7 +248,7 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=kor"
       },
       {
-        "label": "성구 안내서: 요셉(야곱의 아들)",
+        "label": "경전 안내서: 요셉(야곱의 아들)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joseph-son-of-jacob?lang=kor"
       },
       {
@@ -604,17 +604,17 @@
     "collection": "ot",
     "title": "바벨론 포로와 귀환",
     "year": [
-      -587,
+      -598,
       -536
     ],
     "circa": true,
-    "summary": "예루살렘이 함락되어 유다 사람들이 바벨론으로 끌려가고, 고레스의 칙령 뒤 예루살렘으로 돌아와 성전 기초를 놓기까지.",
+    "summary": "유다 사람들이 바벨론으로 끌려가고 예루살렘이 함락된 뒤, 고레스의 칙령으로 돌아와 성전 기초를 놓기까지.",
     "certainty": "known",
     "stops": [
       {
         "placeId": "jerusalem",
-        "eventId": "jerusalem-fall",
-        "note": "예루살렘의 함락 (왕하 25:1–12)"
+        "eventId": "jerusalem-deportation",
+        "note": "여호야긴과 백성이 끌려감 (왕하 24:10–16)"
       },
       {
         "placeId": "babylon",
@@ -628,6 +628,11 @@
         "certainty": "probable"
       },
       {
+        "placeId": "jerusalem",
+        "eventId": "jerusalem-fall",
+        "note": "예루살렘의 함락 (왕하 25:1–12)"
+      },
+      {
         "placeId": "babylon",
         "eventId": "return-decree",
         "note": "고레스의 귀환 허락 칙령 (스 1:1–4)"
@@ -639,6 +644,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "복음 자료실: 열왕기하 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/24?lang=kor"
+      },
       {
         "label": "복음 자료실: 열왕기하 25장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
@@ -754,10 +763,10 @@
     "title": "요나의 여정",
     "year": [
       -826,
-      -790
+      -826
     ],
     "circa": true,
-    "summary": "요나가 욥바에서 다시스로 가는 배를 탔다가, 이후 니느웨로 가 외친 길. 선은 두 장소를 잇는 도식이며 실제 경로가 아니다.",
+    "summary": "요나가 욥바에서 다시스로 가는 배를 탔다가, 이후 니느웨로 가 외친 길. 연대는 성경 연대표의 BC 826년(수정 연대 BC 790년)이며, 선은 두 장소를 잇는 도식이지 실제 경로가 아니다.",
     "certainty": "probable",
     "stops": [
       {

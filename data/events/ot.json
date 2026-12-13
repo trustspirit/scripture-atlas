@@ -187,7 +187,7 @@
     ],
     "circa": true,
     "title": "모리아 땅에서 이삭을 바침",
-    "text": "아브라함이 모리아 땅의 한 산에서 이삭을 제물로 바치려 했으나 하나님의 천사가 막았고, 숫양을 대신 바쳤다.",
+    "text": "아브라함이 모리아 땅의 한 산에서 이삭을 제물로 바치려 했으나, 여호와의 사자가 하늘에서 그를 불러 막았고 아브라함은 대신 숫양을 바쳤다.",
     "refs": [
       "창 22:1–14"
     ],
@@ -1027,6 +1027,30 @@
     ]
   },
   {
+    "id": "jerusalem-deportation",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -598,
+      -598
+    ],
+    "title": "여호야긴과 백성이 바벨론으로 끌려감",
+    "text": "느부갓네살의 군대가 예루살렘을 에워싸자 유다 왕 여호야긴이 바벨론 왕에게 나아갔고, 왕과 지도자들, 용사와 장인들이 바벨론으로 사로잡혀 갔다. 성경 연대표는 이 일을 BC 598년으로 두며, 학자에 따라 BC 597년으로 보기도 한다.",
+    "refs": [
+      "왕하 24:10–16"
+    ],
+    "sources": [
+      {
+        "label": "복음 자료실: 열왕기하 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/24?lang=kor"
+      },
+      {
+        "label": "성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
     "id": "jerusalem-fall",
     "placeId": "jerusalem",
     "collection": "ot",
@@ -1051,7 +1075,7 @@
     "placeId": "babylon",
     "collection": "ot",
     "year": [
-      -587,
+      -598,
       -538
     ],
     "circa": true,
@@ -1367,7 +1391,7 @@
     "collection": "ot",
     "year": [
       -826,
-      -790
+      -826
     ],
     "circa": true,
     "title": "가드헤벨의 선지자 요나",
@@ -1388,7 +1412,7 @@
     "collection": "ot",
     "year": [
       -826,
-      -790
+      -826
     ],
     "circa": true,
     "title": "욥바에서 배에 오름",
@@ -1409,7 +1433,7 @@
     "collection": "ot",
     "year": [
       -826,
-      -790
+      -826
     ],
     "circa": true,
     "title": "니느웨의 회개",

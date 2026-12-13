@@ -24,9 +24,10 @@
       }
     ],
     "modern": {
-      "nameKo": "이집트",
-      "nameEn": "Egypt",
-      "country": "이집트"
+      "nameKo": "카이로 북동쪽 일대",
+      "nameEn": "Area northeast of Cairo",
+      "country": "이집트",
+      "note": "대표 지점"
     }
   },
   {
