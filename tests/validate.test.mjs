@@ -220,3 +220,8 @@ test('related links need "<publisher> · <title>" labels matching their host', (
   assert.deepEqual(validate(ds({ journeys: [{ ...j, links: okLinks }] })), []);
   assert.ok(has(validate(ds({ journeys: [{ ...j, links: [bad[0]] }] })), 'invalid link: j1#0'));
 });
+
+test('source urls must be https', () => {
+  const errs = validate(ds({ places: [place({ sources: [{ label: 's', url: 'http://example.com' }] })] }));
+  assert.ok(has(errs, 'source url must be https: p1'));
+});

@@ -76,6 +76,7 @@ export function validate(ds) {
   };
   const checkSources = (id, sources) => {
     if (!Array.isArray(sources) || sources.length === 0) errs.push(`no sources: ${id}`);
+    else if (sources.some(x => !x || typeof x.url !== 'string' || !/^https:\/\//.test(x.url))) errs.push(`source url must be https: ${id}`);
   };
   const checkPlace = (pid, kind, id) => {
     if (!placeIds.has(pid)) errs.push(`unknown place: ${pid} in ${kind} ${id}`);
