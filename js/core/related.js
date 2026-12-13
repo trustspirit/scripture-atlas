@@ -34,9 +34,11 @@ export function groupRelated(links) {
 const CHURCH_CHANNELS = [
   'The Church of Jesus Christ of Latter-day Saints',
   'Book of Mormon Videos',
+  'Book of Mormon: Another Testament of Jesus Christ',
   'Bible Videos',
   'Church History',
-  '예수 그리스도 후기 성도 교회',
+  '예수 그리스도 후기 성도 교회', // @churchofjesuschrist_kr
+  '예수 그리스도 교회', // @MormonMessagesKOR (Church's Korean channel)
 ];
 const BYU_CHANNELS = ['BYU', 'BYU Religious Education', 'BYU Jerusalem Center', 'BYU Studies', 'BYU Speeches'];
 // Owner-approved independent research groups, shown only on their related place and labelled as such.
