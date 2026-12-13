@@ -174,6 +174,7 @@ async function boot() {
   });
 
   // A `#place=<id>` link shows that place on the map, on startup and when the hash changes later.
+  let mapReady = false;
   function showLinkedPlace(id, duration) {
     const cam = store.get().surface === 'map' ? placeCamera(index.placeById.get(id), map.getZoom()) : null;
     if (cam) map.easeTo({ ...cam, duration, padding: mapPadding() });
@@ -182,11 +183,13 @@ async function boot() {
     const { placeId, journeyId } = parseHash(location.hash);
     if (!placeId || journeyId || !index.placeById.has(placeId)) return;
     if (store.get().selectedPlaceId !== placeId) store.set({ selectedPlaceId: placeId, player: false, view: 'places' });
-    if (map.loaded()) showLinkedPlace(placeId, 600);
+    // before the first load the startup framing below shows the selected place
+    if (mapReady) showLinkedPlace(placeId, 600);
   });
 
   // First view: the Bible lands, framed inside the area the panels leave free.
   map.once('load', () => {
+    mapReady = true;
     // A journey picked before the style finished loading has already framed the map.
     const s = store.get();
     if (s.selectedJourneyId) return;
