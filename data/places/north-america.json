@@ -1081,5 +1081,75 @@
       "country": "미국",
       "note": "뉴욕주. 좌표는 코넬 대학교."
     }
+  },
+  {
+    "id": "hiram-oh",
+    "nameKo": "하이럼 (존 존슨 농장)",
+    "nameEn": "Hiram, Ohio (John Johnson Farm)",
+    "coord": [
+      -81.16806,
+      41.29667
+    ],
+    "certainty": "known",
+    "summary": "1831~1832년 조셉과 에머가 존 존슨 부부의 농가에 살며 성경 번역에 힘쓰고 여러 계시를 받은 오하이오주의 마을.",
+    "background": "교회 역사 지도 3에 따르면 조셉과 에머는 1831년 9월부터 1832년 9월까지 하이럼에서 살았고, 조셉과 시드니 리그돈은 이곳에서 조셉 스미스 역 성경 작업에 힘썼다. 교리와 성약 1편과 76편 등 여러 계시가 이곳에서 주어졌다. 「성도들」 1권 14장은 존슨 부부의 넓은 농가가 커틀랜드에서 남쪽으로 50여 킬로미터 떨어져 있었고, 1832년 3월 하순 폭도들이 밤에 조셉을 끌어내 습격했다고 전한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 1권 14장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: John Johnson Farm (영문)",
+        "url": "https://en.wikipedia.org/wiki/John_Johnson_Farm"
+      }
+    ],
+    "modern": {
+      "nameKo": "존 존슨 농장",
+      "nameEn": "John Johnson Farm",
+      "country": "미국",
+      "note": "오하이오주 하이럼"
+    }
+  },
+  {
+    "id": "hauns-mill-mo",
+    "nameKo": "혼즈밀",
+    "nameEn": "Haun's Mill, Missouri",
+    "coord": [
+      -93.839035,
+      39.670241
+    ],
+    "certainty": "known",
+    "summary": "1838년 10월 30일 무장한 미주리 주민들이 성도들을 습격해 남자와 소년 17명이 목숨을 잃은 콜드웰군의 작은 정착촌.",
+    "background": "「성도들」 1권 30장에 따르면 혼즈밀은 콜드웰군 숄크리크 강변의 작은 정착촌으로, 커틀랜드에서 늦게 출발한 성도 가족들이 파웨스트로 가는 길에 머물던 곳이기도 했다. 교회 역사 주제는 근절령이 내려진 며칠 뒤인 1838년 10월 30일 무장한 미주리 주민들이 이곳에서 성도들에게 총격을 가해 남자와 소년 17명을 죽였다고 설명하며, 이를 1838년 몰몬 미주리 전쟁에서 가장 끔찍한 사건으로 꼽는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/30-fight-like-angels?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Hawn's Mill massacre (영문)",
+        "url": "https://en.wikipedia.org/wiki/Hawn%27s_Mill_massacre"
+      }
+    ],
+    "modern": {
+      "nameKo": "혼즈밀 학살 유적",
+      "nameEn": "Haun's Mill site",
+      "country": "미국",
+      "note": "미주리주 콜드웰군 숄크리크 강변"
+    }
   }
 ]

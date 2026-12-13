@@ -1,1 +1,997 @@
-[]
+[
+  {
+    "id": "saints-1-01",
+    "volume": 1,
+    "chapter": 1,
+    "titleKo": "믿음으로 구하고",
+    "year": [
+      1815,
+      1819
+    ],
+    "placeIds": [
+      "palmyra-ny"
+    ],
+    "summary": "탐보라 화산 이후 흉작 속에 스미스 가족이 버몬트를 떠나 뉴욕주 팔마이라에 정착하고, 소년 조셉은 어느 교회가 옳은지 고민한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-02",
+    "volume": 1,
+    "chapter": 2,
+    "titleKo": "그의 말을 들으라",
+    "year": [
+      1820,
+      1820
+    ],
+    "placeIds": [
+      "sacred-grove",
+      "palmyra-ny"
+    ],
+    "summary": "1820년 봄, 조셉이 집 근처 숲에서 기도하다가 첫번째 시현을 받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/02-hear-him?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 2장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/02-hear-him?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-03",
+    "volume": 1,
+    "chapter": 3,
+    "titleKo": "금판",
+    "year": [
+      1823,
+      1823
+    ],
+    "placeIds": [
+      "palmyra-ny",
+      "hill-cumorah-ny"
+    ],
+    "summary": "1823년 9월 천사 모로나이가 조셉을 찾아와 근처 산에 묻힌 금판에 대해 알려 준다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/03-plates-of-gold?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 3장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/03-plates-of-gold?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-04",
+    "volume": 1,
+    "chapter": 4,
+    "titleKo": "깨어 있으라",
+    "year": [
+      1825,
+      1827
+    ],
+    "placeIds": [
+      "harmony-pa",
+      "hill-cumorah-ny"
+    ],
+    "summary": "조셉이 하모니에서 에머 헤일을 만나 1827년 1월 결혼하고, 그해 가을 금판을 받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/04-be-watchful?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 4장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/04-be-watchful?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-05",
+    "volume": 1,
+    "chapter": 5,
+    "titleKo": "모든 것을 잃다",
+    "year": [
+      1827,
+      1828
+    ],
+    "placeIds": [
+      "harmony-pa",
+      "palmyra-ny"
+    ],
+    "summary": "하모니에서 번역이 시작되지만, 마틴 해리스에게 맡긴 번역 원고를 잃어버린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 5장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-06",
+    "volume": 1,
+    "chapter": 6,
+    "titleKo": "하나님의 은사와 권능으로",
+    "year": [
+      1828,
+      1829
+    ],
+    "placeIds": [
+      "harmony-pa",
+      "palmyra-ny"
+    ],
+    "summary": "원고 분실 뒤 조셉이 다시 번역을 맡고, 올리버 카우드리가 하모니로 와서 서기가 된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/06-the-gift-and-power-of-god?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 6장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/06-the-gift-and-power-of-god?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-07",
+    "volume": 1,
+    "chapter": 7,
+    "titleKo": "동역자 된 종들",
+    "year": [
+      1829,
+      1829
+    ],
+    "placeIds": [
+      "harmony-pa",
+      "fayette-ny"
+    ],
+    "summary": "1829년 5월 하모니 근처에서 신권이 회복되고, 페이에트에서 번역을 마친 뒤 증인들이 금판을 본다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 7장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-08",
+    "volume": 1,
+    "chapter": 8,
+    "titleKo": "그리스도의 교회, 일어나다",
+    "year": [
+      1829,
+      1830
+    ],
+    "placeIds": [
+      "palmyra-ny",
+      "fayette-ny"
+    ],
+    "summary": "팔마이라에서 몰몬경이 출판되고, 1830년 4월 6일 페이에트의 휘트머 집에서 교회가 조직된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 8장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-09",
+    "volume": 1,
+    "chapter": 9,
+    "titleKo": "죽든지 살든지",
+    "year": [
+      1830,
+      1830
+    ],
+    "placeIds": [
+      "fayette-ny",
+      "harmony-pa"
+    ],
+    "summary": "조직 직후 페이에트와 콜스빌에서 침례가 이어지지만 반대가 거세지고, 선교사들이 서부로 떠난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 9장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-10",
+    "volume": 1,
+    "chapter": 10,
+    "titleKo": "모이다",
+    "year": [
+      1830,
+      1831
+    ],
+    "placeIds": [
+      "kirtland-oh"
+    ],
+    "summary": "선교사들이 커틀랜드 일대에서 많은 개종자를 얻고, 1831년 2월 조셉이 커틀랜드에 도착한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 10장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-11",
+    "volume": 1,
+    "chapter": 11,
+    "titleKo": "나의 율법을 받으라",
+    "year": [
+      1831,
+      1831
+    ],
+    "placeIds": [
+      "kirtland-oh"
+    ],
+    "summary": "커틀랜드에서 교회의 율법이 계시되고, 뉴욕의 성도들이 오하이오로 모일 준비를 한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 11장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-12",
+    "volume": 1,
+    "chapter": 12,
+    "titleKo": "많은 환난 후에",
+    "year": [
+      1831,
+      1831
+    ],
+    "placeIds": [
+      "independence-mo",
+      "kirtland-oh"
+    ],
+    "summary": "1831년 여름 조셉과 장로들이 미주리 인디펜던스에서 시온의 땅을 확인하고, 콜스빌 성도들이 정착한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/12-after-much-tribulation?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 12장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/12-after-much-tribulation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-13",
+    "volume": 1,
+    "chapter": 13,
+    "titleKo": "은사가 돌아오다",
+    "year": [
+      1831,
+      1831
+    ],
+    "placeIds": [
+      "kirtland-oh"
+    ],
+    "summary": "미주리에서 돌아온 지도자들이 비판에 맞서고, 1831년 11월 계시들을 책으로 펴내기로 한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/13-the-gift-has-returned?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 13장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/13-the-gift-has-returned?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-14",
+    "volume": 1,
+    "chapter": 14,
+    "titleKo": "시현과 악몽들",
+    "year": [
+      1832,
+      1832
+    ],
+    "placeIds": [
+      "hiram-oh",
+      "independence-mo"
+    ],
+    "summary": "오하이오주 하이럼의 존슨 집에서 조셉과 시드니가 영광의 왕국들에 관한 시현을 보고, 1832년 3월 조셉이 폭도에게 습격당한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 14장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-15",
+    "volume": 1,
+    "chapter": 15,
+    "titleKo": "거룩한 곳",
+    "year": [
+      1832,
+      1833
+    ],
+    "placeIds": [
+      "independence-mo",
+      "kirtland-oh"
+    ],
+    "summary": "시온에서 첫 세대 어린이들이 침례받고, 커틀랜드에서는 선지자 학교가 열리며 시온의 도시 계획이 보내진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 15장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-16",
+    "volume": 1,
+    "chapter": 16,
+    "titleKo": "서막에 불과할 뿐",
+    "year": [
+      1833,
+      1833
+    ],
+    "placeIds": [
+      "independence-mo"
+    ],
+    "summary": "1833년 여름 잭슨군 폭도들의 위협이 커지고, 인디펜던스의 성도들이 큰 시련을 맞는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 16장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-17",
+    "volume": 1,
+    "chapter": 17,
+    "titleKo": "폭도들에게 목숨을 잃을지라도",
+    "year": [
+      1833,
+      1833
+    ],
+    "placeIds": [
+      "independence-mo",
+      "kirtland-oh"
+    ],
+    "summary": "폭력 사태 끝에 시온의 성도들이 1833년 11월 잭슨군에서 쫓겨난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/17-though-the-mob-kill-us?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 17장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/17-though-the-mob-kill-us?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-18",
+    "volume": 1,
+    "chapter": 18,
+    "titleKo": "이스라엘 진영",
+    "year": [
+      1833,
+      1834
+    ],
+    "placeIds": [
+      "kirtland-oh",
+      "fishing-river-mo"
+    ],
+    "summary": "시온을 돕기 위해 이스라엘 진영이 커틀랜드에서 미주리로 행군하고, 피싱 강에서 계시를 받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/18-the-camp-of-israel?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 18장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/18-the-camp-of-israel?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-19",
+    "volume": 1,
+    "chapter": 19,
+    "titleKo": "성역을 위임받은 청지기들",
+    "year": [
+      1834,
+      1835
+    ],
+    "placeIds": [
+      "kirtland-oh",
+      "liberty-mo"
+    ],
+    "summary": "진영에 콜레라가 퍼진 뒤 클레이군에 고등평의회가 조직되고, 1835년 2월 커틀랜드에서 십이사도 정원회가 부름받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/19-stewards-over-this-ministry?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 19장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/19-stewards-over-this-ministry?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-20",
+    "volume": 1,
+    "chapter": 20,
+    "titleKo": "나를 버리지 말아 줘",
+    "year": [
+      1835,
+      1835
+    ],
+    "placeIds": [
+      "kirtland-oh"
+    ],
+    "summary": "커틀랜드에서 성전 공사가 이어지는 가운데 조셉이 이집트 파피루스를 사들이고, 가족 사이의 갈등을 겪는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/20-do-not-cast-me-off?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 20장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/20-do-not-cast-me-off?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-21",
+    "volume": 1,
+    "chapter": 21,
+    "titleKo": "하나님의 영",
+    "year": [
+      1836,
+      1836
+    ],
+    "placeIds": [
+      "kirtland-oh"
+    ],
+    "summary": "1836년 3월 27일 커틀랜드 성전이 헌납되고, 성전에서 조셉과 올리버가 시현을 본다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/21-the-spirit-of-god?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/21-the-spirit-of-god?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-22",
+    "volume": 1,
+    "chapter": 22,
+    "titleKo": "주님을 시험하라",
+    "year": [
+      1836,
+      1836
+    ],
+    "placeIds": [
+      "kirtland-oh",
+      "liberty-mo"
+    ],
+    "summary": "성전 헌납 후 커틀랜드는 희망에 차지만, 클레이군의 성도들은 다시 떠나라는 압박을 받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-23",
+    "volume": 1,
+    "chapter": 23,
+    "titleKo": "어떠한 덫이 놓일지라도",
+    "year": [
+      1836,
+      1837
+    ],
+    "placeIds": [
+      "kirtland-oh"
+    ],
+    "summary": "커틀랜드 세이프티 소사이어티가 문을 열지만 경제 위기 속에 흔들리고, 교회 안에 불화가 번진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-24",
+    "volume": 1,
+    "chapter": 24,
+    "titleKo": "진리는 이기리",
+    "year": [
+      1837,
+      1837
+    ],
+    "placeIds": [
+      "kirtland-oh",
+      "preston"
+    ],
+    "summary": "커틀랜드의 배도 속에서 히버 킴볼 등이 영국으로 부름받아 프레스턴에서 복음을 전한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 24장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-25",
+    "volume": 1,
+    "chapter": 25,
+    "titleKo": "서쪽으로",
+    "year": [
+      1837,
+      1838
+    ],
+    "placeIds": [
+      "preston",
+      "kirtland-oh",
+      "far-west-mo"
+    ],
+    "summary": "영국에서 개종자가 늘어나는 동안, 조셉과 시드니는 1838년 1월 커틀랜드를 떠나 파웨스트로 향한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-26",
+    "volume": 1,
+    "chapter": 26,
+    "titleKo": "거룩하고 성별된 땅",
+    "year": [
+      1838,
+      1838
+    ],
+    "placeIds": [
+      "far-west-mo",
+      "adam-ondi-ahman"
+    ],
+    "summary": "1838년 3월 조셉이 파웨스트에 도착하고, 6월 아담-온다이-아만에 시온의 새 스테이크가 조직된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-27",
+    "volume": 1,
+    "chapter": 27,
+    "titleKo": "우리에게 자유가 있음을 선포합니다",
+    "year": [
+      1838,
+      1838
+    ],
+    "placeIds": [
+      "far-west-mo"
+    ],
+    "summary": "파웨스트 성도들이 7월 4일 성전 기초를 기념하고, 십이사도는 이듬해 영국으로 떠나라는 지시를 받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-28",
+    "volume": 1,
+    "chapter": 28,
+    "titleKo": "할 만큼 했기에",
+    "year": [
+      1838,
+      1838
+    ],
+    "placeIds": [
+      "adam-ondi-ahman",
+      "far-west-mo"
+    ],
+    "summary": "1838년 8월 갤러틴 선거일의 충돌을 계기로 성도들과 미주리 주민들 사이의 갈등이 격화된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 28장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-29",
+    "volume": 1,
+    "chapter": 29,
+    "titleKo": "하나님과 자유",
+    "year": [
+      1838,
+      1838
+    ],
+    "placeIds": [
+      "adam-ondi-ahman",
+      "far-west-mo"
+    ],
+    "summary": "드윗이 함락된 뒤 무력 충돌이 커지고, 1838년 10월 27일 주지사가 근절령을 내린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 29장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-30",
+    "volume": 1,
+    "chapter": 30,
+    "titleKo": "천사처럼 싸우라",
+    "year": [
+      1838,
+      1838
+    ],
+    "placeIds": [
+      "hauns-mill-mo",
+      "far-west-mo"
+    ],
+    "summary": "1838년 10월 30일 혼즈밀에서 성도들이 습격당해 목숨을 잃고, 파웨스트는 민병대에 둘러싸인다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/30-fight-like-angels?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/30-fight-like-angels?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-31",
+    "volume": 1,
+    "chapter": 31,
+    "titleKo": "어찌해야 이 상황이 끝이 날까요?",
+    "year": [
+      1838,
+      1838
+    ],
+    "placeIds": [
+      "far-west-mo",
+      "liberty-mo"
+    ],
+    "summary": "조셉과 지도자들이 포로가 되어 리치몬드 법정을 거쳐 리버티 감옥에 갇힌다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/31-how-will-this-end?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/31-how-will-this-end?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-32",
+    "volume": 1,
+    "chapter": 32,
+    "titleKo": "온 지옥 떨며 떨어뜨리려 하나",
+    "year": [
+      1838,
+      1839
+    ],
+    "placeIds": [
+      "far-west-mo",
+      "liberty-mo"
+    ],
+    "summary": "굶주림과 추위 속에 파웨스트 성도들이 미주리를 떠나 일리노이 퀸시로 피난한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-33",
+    "volume": 1,
+    "chapter": 33,
+    "titleKo": "오 하나님이시여, 당신은 어디 계시나이까?",
+    "year": [
+      1839,
+      1839
+    ],
+    "placeIds": [
+      "liberty-mo",
+      "far-west-mo"
+    ],
+    "summary": "리버티 감옥의 조셉이 편지로 성도들을 격려하고, 1839년 4월 사도들이 파웨스트 성전 부지에 모인다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/33-o-god-where-art-thou?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/33-o-god-where-art-thou?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-34",
+    "volume": 1,
+    "chapter": 34,
+    "titleKo": "도시를 세우라",
+    "year": [
+      1839,
+      1840
+    ],
+    "placeIds": [
+      "nauvoo-il",
+      "liverpool"
+    ],
+    "summary": "성도들이 커머스에 정착하고 조셉은 워싱턴에 청원하며, 1840년 1월 사도들이 리버풀에 도착한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-35",
+    "volume": 1,
+    "chapter": 35,
+    "titleKo": "아름다운 곳",
+    "year": [
+      1840,
+      1841
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "말라리아를 이겨 낸 커머스가 나부라는 이름으로 자라나고, 1841년 1월 새 계시가 주어진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/35-a-beautiful-place?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/35-a-beautiful-place?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-36",
+    "volume": 1,
+    "chapter": 36,
+    "titleKo": "그들이 집합하게 하소서",
+    "year": [
+      1840,
+      1841
+    ],
+    "placeIds": [
+      "nauvoo-il",
+      "mount-of-olives"
+    ],
+    "summary": "영국 개종자들이 나부로 모여들고, 올슨 하이드는 1841년 10월 예루살렘의 감람산에 오른다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 36장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-37",
+    "volume": 1,
+    "chapter": 37,
+    "titleKo": "우리는 그들을 시험하여",
+    "year": [
+      1842,
+      1842
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "나부에서 아브라함서가 실리고, 1842년 3월 여성 상호부조회가 조직되며 엔다우먼트가 처음 베풀어진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/37-we-will-prove-them?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/37-we-will-prove-them?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-38",
+    "volume": 1,
+    "chapter": 38,
+    "titleKo": "반역자인지 참된 성도인지",
+    "year": [
+      1842,
+      1842
+    ],
+    "placeIds": [
+      "nauvoo-il",
+      "independence-mo"
+    ],
+    "summary": "인디펜던스에서 전 주지사 보그스가 저격당한 뒤 조셉이 혐의를 받고, 나부에서는 존 베넷의 비행이 드러난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/38-a-traitor-or-a-true-man?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 38장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/38-a-traitor-or-a-true-man?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-39",
+    "volume": 1,
+    "chapter": 39,
+    "titleKo": "일곱 번째 난관",
+    "year": [
+      1842,
+      1843
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "미주리 송환을 피해 숨어 지내던 조셉이 1843년 1월 스프링필드 법정에서 풀려난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/39-the-seventh-trouble?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/39-the-seventh-trouble?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-40",
+    "volume": 1,
+    "chapter": 40,
+    "titleKo": "영원한 성약 안에 하나 되어",
+    "year": [
+      1843,
+      1843
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "나부로 돌아온 조셉이 인봉의 원리를 가르치고, 1843년 5월 에머와 영원히 인봉된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/40-united-in-an-everlasting-covenant?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 40장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/40-united-in-an-everlasting-covenant?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-41",
+    "volume": 1,
+    "chapter": 41,
+    "titleKo": "하나님께서 심판자 되시니",
+    "year": [
+      1843,
+      1843
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "애디슨 프랫 등이 태평양 선교를 떠나고, 나부에서 결혼에 관한 계시가 기록된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 41장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-42",
+    "volume": 1,
+    "chapter": 42,
+    "titleKo": "어깨를 맞대고",
+    "year": [
+      1843,
+      1844
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "1844년 1월 조셉이 미국 대통령 후보로 지명되고, 사도들에게 모든 신권 열쇠를 맡긴다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 42장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-43",
+    "volume": 1,
+    "chapter": 43,
+    "titleKo": "사회적 골칫거리",
+    "year": [
+      1844,
+      1844
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "나부 익스포지터가 조셉을 공격하자 시의회가 인쇄기를 부수기로 하고, 위기가 커진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/43-a-public-nuisance?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 43장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/43-a-public-nuisance?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-44",
+    "volume": 1,
+    "chapter": 44,
+    "titleKo": "도살장으로 끌려가는 어린 양",
+    "year": [
+      1844,
+      1844
+    ],
+    "placeIds": [
+      "nauvoo-il",
+      "carthage-il"
+    ],
+    "summary": "조셉과 하이럼이 카테지 감옥에 갇히고, 1844년 6월 27일 그곳에서 순교한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/44-a-lamb-to-the-slaughter?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 44장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/44-a-lamb-to-the-slaughter?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-45",
+    "volume": 1,
+    "chapter": 45,
+    "titleKo": "전능한 기초",
+    "year": [
+      1844,
+      1844
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "선지자를 잃은 나부에서 1844년 8월 8일 성도들이 십이사도를 교회의 지도자로 지지한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/45-an-almighty-foundation?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 45장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/45-an-almighty-foundation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-1-46",
+    "volume": 1,
+    "chapter": 46,
+    "titleKo": "권능을 부여받아",
+    "year": [
+      1844,
+      1846
+    ],
+    "placeIds": [
+      "nauvoo-il"
+    ],
+    "summary": "나부 성전에서 엔다우먼트가 베풀어지고, 1846년 2월 성도들이 나부를 떠나기 시작한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 46장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      }
+    ]
+  }
+]
