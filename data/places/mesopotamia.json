@@ -60,7 +60,14 @@
       "nameEn": "Tell el-Muqayyar",
       "country": "이라크",
       "note": "오늘날 나시리야 인근의 우르 유적."
-    }
+    },
+    "videos": [
+      {
+        "youtubeId": "y1b00E9fwSw",
+        "title": "아브라함의 구출",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
   },
   {
     "id": "haran",
