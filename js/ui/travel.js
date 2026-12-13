@@ -1,13 +1,14 @@
 // Travel along journey legs during playback: footprints on land, a ship (sea) or boat (river) on water.
 // Geometry comes from js/core/path.js; everything drawn is a GL layer (map.js setJourneyTravel /
 // setJourneyProgress). One requestAnimationFrame loop at a time; cancel() stops it for good.
-import { pathLength, pointAlong, footprintsAlong, pathUpTo } from '../core/path.js';
+import { pathLength, pointAlong, footprintsAlong, pathUpTo, shipRestT } from '../core/path.js';
 import { setJourneyProgress, setJourneyTravel } from '../map/map.js';
 import { segmentProps } from '../core/journey.js';
 
 const PRINT_PX = 22; // footprint spacing on screen
 const MAX_PRINTS = 160; // per part
 const SHIP_REST_PX = 24; // distance from the stop where an arrived ship waits
+const SHIP_LEAVE_PX = 46; // a ship leaving the last stop appears clear of its badge ring and label
 const LEG_MS_MIN = 1800;
 const LEG_MS_MAX = 4000;
 
@@ -59,12 +60,12 @@ function frame(segs, step, tOf, zoom) {
       if (arriving) {
         // A ship that has reached the stop waits just off the port so the numbered badge stays
         // readable; one that landed mid-leg (the walk continues) stays where it landed.
-        let tt = t;
-        if (!seg.open && seg.part === seg.parts - 1) {
-          const len = kmOf(seg);
-          const end = seg.coords[seg.coords.length - 1];
-          tt = Math.min(t, len > 0 ? 1 - Math.min(0.5, (SHIP_REST_PX * kmPerPx(zoom, end[1])) / len) : 1);
-        }
+        // The open leg after the last stop starts off the port for the same reason.
+        const end = seg.coords[seg.open ? 0 : seg.coords.length - 1];
+        const tt = shipRestT(t, kmOf(seg), (seg.open ? SHIP_LEAVE_PX : SHIP_REST_PX) * kmPerPx(zoom, end[1]), {
+          arriving: !seg.open && seg.part === seg.parts - 1,
+          leaving: !!seg.open && seg.part === 0,
+        });
         const p = pointAlong(seg.coords, tt);
         traveler = { coord: p.coord, bearing: p.bearing, kind: seg.mode === 'river' ? 'boat' : 'ship' };
       }

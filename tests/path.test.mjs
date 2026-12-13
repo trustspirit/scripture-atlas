@@ -99,3 +99,18 @@ test('smoothPathKnots reports where each input point sits in the smoothed path',
   assert.deepEqual(knots, [0, 8, 8, 16, 24]);
   assert.deepEqual(smoothPathKnots([[1, 1]], 8), { coords: [[1, 1]], knots: [0] });
 });
+
+test('shipRestT keeps a ship clear of the numbered badge at both ends of a sea leg', async () => {
+  const { shipRestT } = await import('../js/core/path.js');
+  // arriving leg: waits `restKm` short of the stop
+  assert.equal(shipRestT(1, 100, 10, { arriving: true }), 0.9);
+  assert.equal(shipRestT(0.5, 100, 10, { arriving: true }), 0.5);
+  // leaving leg (open sea leg after the last stop): starts `restKm` out, never under the badge
+  assert.equal(shipRestT(0, 100, 10, { leaving: true }), 0.1);
+  assert.equal(shipRestT(0.6, 100, 10, { leaving: true }), 0.6);
+  // short legs: at most half the leg
+  assert.equal(shipRestT(1, 10, 10, { arriving: true }), 0.5);
+  assert.equal(shipRestT(0, 10, 10, { leaving: true }), 0.5);
+  assert.equal(shipRestT(0.3, 0, 10, { leaving: true }), 0.3);
+  assert.equal(shipRestT(0.3, 100, 10, {}), 0.3);
+});

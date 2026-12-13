@@ -164,3 +164,16 @@ export function pathUpTo(coords, t) {
   if (f > 0) out.push(lerp(coords[i], coords[i + 1], 1 - f, f));
   return out;
 }
+
+/**
+ * Where a ship is drawn along a sea leg (0..1) so it never sits on a stop's numbered badge: an
+ * arriving ship waits `restKm` short of the stop, a leaving one (the open leg after the last stop)
+ * starts `restKm` out. Never more than half the leg.
+ */
+export function shipRestT(t, lenKm, restKm, { arriving = false, leaving = false } = {}) {
+  if (!(lenKm > 0)) return t;
+  const f = Math.min(0.5, restKm / lenKm);
+  if (arriving) return Math.min(t, 1 - f);
+  if (leaving) return Math.max(t, f);
+  return t;
+}
