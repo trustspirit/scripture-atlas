@@ -18,6 +18,7 @@ export function createMap(container) {
     customAttribution: 'Map data © OpenFreeMap, © OpenStreetMap contributors · Relief & imagery © Esri · Coordinates: OpenBible.info (CC BY 4.0)',
   }));
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+  stateOf(map); // register the load listener now, before `load` can fire
   return map;
 }
 
@@ -34,7 +35,9 @@ function stateOf(map) {
     map.once('load', () => {
       st.ready = true;
       const q = st.queue.splice(0);
-      for (const fn of q) fn();
+      for (const fn of q) {
+        try { fn(); } catch (err) { console.error('map update failed', err); }
+      }
     });
   }
   return st;
