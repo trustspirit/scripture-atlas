@@ -149,3 +149,13 @@ test('withContent hides collections that have nothing yet', async () => {
   const more = { ...ds, saints: [{}], hymns: [{}] };
   assert.deepEqual(withContent(more).collections.map(c => c.id), ['ot', 'nt', 'saints', 'hymns']);
 });
+
+test('search matches 「성도들」 chapter titles and volume/chapter of chapters set at a place', () => {
+  const d = { ...ds, saints: [{ id: 's2', volume: 1, chapter: 14, titleKo: '시현과 악몽들', year: [1832, 1832], placeIds: ['sinai'] }] };
+  const idx = buildIndex(d);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '악몽' })).mapped), ['sinai']);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '1권 14장' })).mapped), ['sinai']);
+  // A chapter filtered out by the era or the collection chips does not make its place match.
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '악몽', yearRange: [1900, 1950] })).mapped), []);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '악몽', collections: new Set(['ot']) })).mapped), []);
+});

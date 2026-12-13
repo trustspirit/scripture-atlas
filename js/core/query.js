@@ -60,11 +60,14 @@ export function placeCollection(index, ds, placeId, state) {
   return null;
 }
 
-function matchesQuery(place, events, query) {
+function matchesQuery(place, items, query) {
   const q = query.trim().toLowerCase();
   if (!q) return true;
   const m = place.modern || {};
-  const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, m.note, ...events.flatMap(e => [e.title, ...(e.refs || [])])];
+  const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, m.note,
+    ...items.events.flatMap(e => [e.title, ...(e.refs || [])]),
+    // 「성도들」 chapters set here: "1권 14장 시현과 악몽들" matches by title or by volume/chapter.
+    ...items.saints.map(c => `${c.volume}권 ${c.chapter}장 ${c.titleKo}`)];
   return hay.some(s => typeof s === 'string' && s.toLowerCase().includes(q));
 }
 
@@ -74,7 +77,7 @@ export function visiblePlaces(index, ds, state) {
   for (const place of ds.places) {
     const items = placeItems(index, place.id, state);
     const linked = items.events.length + items.journeys.length + items.hymns.length + items.saints.length;
-    if (!linked || !matchesQuery(place, items.events, state.query || '')) continue;
+    if (!linked || !matchesQuery(place, items, state.query || '')) continue;
     (place.coord ? mapped : unmapped).push(place);
   }
   return { mapped, unmapped };
