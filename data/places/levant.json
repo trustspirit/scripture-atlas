@@ -9,7 +9,7 @@
     ],
     "certainty": "known",
     "summary": "유다 왕국의 수도이자 성전이 있던 도시.",
-    "background": "구약 시대부터 신약 시대에 이르기까지 이스라엘 신앙의 중심지였다.",
+    "background": "경전 안내서와 성경 사전에 따르면 본래 살렘으로 알려졌고, 다윗이 함락하기 전에는 여부스 족의 성이었다. 해발 약 800미터의 산지에 있어 북쪽을 뺀 삼면이 깊은 골짜기로 둘러싸였고, 동쪽 기드론 골짜기 건너편에 감람 산이 있다. 솔로몬이 성전을 지었고, 헤롯이 성벽과 성전을 재건했으나 서기 70년 로마인에게 완전히 파괴되었다. 구약 시대부터 신약 시대에 이르기까지 이스라엘 신앙의 중심지였다.",
     "photos": [],
     "links": [],
     "sources": [
@@ -24,6 +24,22 @@
       {
         "label": "기타 · Wikipedia: East Jerusalem (영문)",
         "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jerusalem",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jerusalem?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 8. 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-8?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ],
     "modern": {
@@ -43,7 +59,7 @@
     ],
     "certainty": "known",
     "summary": "예루살렘 남쪽에 있는 작은 성읍. 예수 그리스도께서 탄생하신 곳.",
-    "background": "다윗의 성읍으로 불렸다. 예수 그리스도의 탄생 연도는 학자마다 달라 기원전 6~4년 사이로 보며, 헤롯 대왕이 기원전 4년에 죽었다는 견해가 널리 받아들여진다. BYU Studies의 한 글은 기원전 5년 12월경을 제안한다. 이 지도는 기원전 5년경으로 표시했다.",
+    "background": "경전 안내서는 예루살렘 남쪽 약 8킬로미터의 작은 도시로 '떡의 집'을 뜻하며 에브랏으로도 불렸다고 설명한다. 라헬이 묻힌 곳이고(창 35:19), 룻과 보아스가 살았으며, 사무엘이 다윗에게 기름을 부은 곳이다(삼상 16장). 다윗의 성읍으로 불렸다. 예수 그리스도의 탄생 연도는 학자마다 달라 기원전 6~4년 사이로 보며, 헤롯 대왕이 기원전 4년에 죽었다는 견해가 널리 받아들여진다. BYU Studies의 한 글은 기원전 5년 12월경을 제안한다. 이 지도는 기원전 5년경으로 표시했다.",
     "photos": [
       {
         "file": "Church of the Nativity (Bethlehem) 03.jpg",
@@ -73,6 +89,22 @@
       {
         "label": "기타 · Wikipedia: Bethlehem (영문)",
         "url": "https://en.wikipedia.org/wiki/Bethlehem"
+      },
+      {
+        "label": "교회 · 경전 안내서: 베들레헴",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/bethlehem?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Bethlehem",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethlehem?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 7. 베들레헴",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-7?lang=kor"
       }
     ],
     "modern": {
@@ -91,7 +123,7 @@
     ],
     "certainty": "known",
     "summary": "갈릴리에 있는 성읍. 요셉과 마리아가 살았고 예수 그리스도께서 자라신 곳.",
-    "background": "신약 시대 갈릴리 지방의 작은 마을이었다.",
+    "background": "신약 시대 갈릴리 지방의 작은 마을이었다. 성경 사전은 갈릴리 구릉 사이 우묵한 곳, 에스드라엘론 평야 바로 위에 있어 그 지역의 여러 주요 도로 가까이에 있었다고 설명한다. 예수 그리스도께서는 이곳 회당에서 이사야 61장 1–2절의 성취자로 자신을 밝히셨고(눅 4:16–30), 배척당하신 뒤로는 다시 찾지 않으신 것으로 보인다고 한다. BYU의 Pierce는 요한복음 1장 46절이 나사렛의 보잘것없는 이름을 보여 준다고 설명한다.",
     "photos": [],
     "links": [],
     "sources": [
@@ -102,6 +134,26 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 나사렛",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nazareth?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Nazareth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nazareth?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 27. 나사렛",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-27?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ],
     "modern": {
@@ -121,7 +173,7 @@
     "certainty": "probable",
     "certaintyNote": "OpenBible의 최선 후보인 호르밧 카나(키르벳 카나)에 점을 찍었다. BYU RSC 글은 가나를 키르벳 카나로 보는 최근 연구를 소개한다. 관광객이 찾는 전통적 장소는 나사렛 인근의 케프르 켄나(Kefr Kenna)이나, BAS는 그곳에 로마 시대 유적이 없다고 지적한다.",
     "summary": "갈릴리의 마을. 예수 그리스도께서 첫 번째 표적을 행하신 곳.",
-    "background": "요한복음은 가나의 혼례(요 2:1–11)와 왕의 신하의 아들을 고치신 일(요 4:46–54)을 기록한다. 이 지도는 OpenBible의 최선 후보인 호르밧 카나(Horbat Qana)에 점을 찍었다.",
+    "background": "요한복음은 가나의 혼례(요 2:1–11)와 왕의 신하의 아들을 고치신 일(요 4:46–54)을 기록한다. 이 지도는 OpenBible의 최선 후보인 호르밧 카나(Horbat Qana)에 점을 찍었다. 성경 사전은 나사렛에서 몇 마일 떨어진 성읍이며 정확한 위치는 불확실하다고 하고, 나다나엘의 고향이라고 한다(요 21:2).",
     "photos": [],
     "links": [],
     "sources": [
@@ -144,6 +196,14 @@
       {
         "label": "BYU · RSC: Understanding the Physical and Metaphysical Geography of the New Testament (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Cana of Galilee",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cana-of-galilee?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       }
     ],
     "modern": {
@@ -163,7 +223,7 @@
     ],
     "certainty": "known",
     "summary": "갈릴리 바다 북서쪽 해안의 성읍. 예수 그리스도께서 사역 중 머무신 곳.",
-    "background": "성경 사전은 가버나움이 갈릴리 바다 북단에 있었고 지금의 텔훔(Tell Hum) 터로 보이며, 당시 매우 번성한 지역이었다고 설명한다. 베드로와 안드레, 마태의 고향이기도 하며 여러 기적이 이곳에서 행해졌다.",
+    "background": "성경 사전은 가버나움이 갈릴리 바다 북단에 있었고 지금의 텔훔(Tell Hum) 터로 보이며, 당시 매우 번성한 지역이었다고 설명한다. 베드로와 안드레, 마태의 고향이기도 하며 여러 기적이 이곳에서 행해졌다. 성경 사전에 따르면 '나훔의 마을'이라는 뜻이며, 예수 그리스도께서 이곳 회당에서 말씀하셨으나(요 6:59) 후에 주민들의 배척을 책망하셨다(마 11:23).",
     "photos": [
       {
         "file": "Ruins of the White Synagoge in Capernaum (34682858815).jpg",
@@ -185,6 +245,18 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 24. 가버나움",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-24?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ],
     "modern": {
@@ -204,7 +276,7 @@
     "certainty": "probable",
     "certaintyNote": "벳새다의 정확한 위치와 두 곳의 구분은 학자마다 견해가 다르며, 여기서는 OpenBible의 최선 후보(엣텔)를 사용했다.",
     "summary": "갈릴리 바다 북동쪽의 성읍. 빌립, 안드레, 베드로의 고향.",
-    "background": "성경 사전은 신약에 같은 이름의 장소가 두 곳 있었을 것으로 본다. 오래된 어촌 마을은 갈릴리 바다 북동쪽에 있었고, 분봉왕 빌립이 그 북쪽에 벳새다 율리아스를 세웠다.",
+    "background": "성경 사전은 신약에 같은 이름의 장소가 두 곳 있었을 것으로 본다. 오래된 어촌 마을은 갈릴리 바다 북동쪽에 있었고, 분봉왕 빌립이 그 북쪽에 벳새다 율리아스를 세웠다. BYU의 Pierce는 벳새다를 가버나움, 고라신과 함께 예수 그리스도의 갈릴리 사역과 연결된 갈릴리 바다 주변 마을로 소개한다.",
     "photos": [],
     "links": [],
     "sources": [
@@ -223,6 +295,14 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ],
     "modern": {
@@ -242,7 +322,7 @@
     ],
     "certainty": "known",
     "summary": "예수 그리스도의 사역 중심 무대가 된 큰 호수.",
-    "background": "성경 사전은 길이 약 12.5마일, 너비 약 7.5마일에 해수면보다 680피트 낮고, 갑작스러운 폭풍이 일기도 한다고 설명한다. 게네사렛 호수, 디베랴 바다로도 불렸다. 예수 그리스도 당시 호숫가에 아홉 개의 도시가 있었다.",
+    "background": "성경 사전은 길이 약 12.5마일, 너비 약 7.5마일에 해수면보다 680피트 낮고, 갑작스러운 폭풍이 일기도 한다고 설명한다. 게네사렛 호수, 디베랴 바다로도 불렸다. 예수 그리스도 당시 호숫가에 아홉 개의 도시가 있었다. 경전 안내서는 길이 약 20킬로미터, 가장 넓은 폭 약 12킬로미터이며 호수의 어업이 큰 수출 교역과 부의 원천이었다고 설명한다.",
     "photos": [
       {
         "file": "View on Sea of Galilee from Mount Arbel.JPG",
@@ -268,6 +348,18 @@
       {
         "label": "교회 · 복음 자료실: 마태복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 갈릴리",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/galilee?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 23. 갈릴리 바다와 수훈 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-23?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ],
     "modern": {
@@ -286,7 +378,7 @@
     ],
     "certainty": "known",
     "summary": "갈릴리의 성. 예수 그리스도께서 과부의 아들을 살리신 곳.",
-    "background": "성경 사전은 나인이 잇사갈 지파 땅의 모레 산 북쪽 비탈, 엔돌 가까이에 있었다고 설명한다. 누가복음만 이 사건을 기록한다.",
+    "background": "성경 사전은 나인이 잇사갈 지파 땅의 모레 산 북쪽 비탈, 엔돌 가까이에 있었다고 설명한다. 누가복음만 이 사건을 기록한다. 성경 사전은 가버나움에서 약 25마일 떨어져 있었다고 한다(눅 7:11).",
     "photos": [],
     "links": [],
     "sources": [
@@ -301,6 +393,10 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       }
     ],
     "modern": {
@@ -319,7 +415,7 @@
     ],
     "certainty": "known",
     "summary": "헤르몬 산 기슭, 요단 강 수원 근처의 성읍. 예수 그리스도의 사역에서 가장 북쪽 지점.",
-    "background": "성경 사전에 따르면 분봉왕 빌립이 재건하고 확장한 도시이다. 이곳에서 베드로가 예수께서 그리스도이심을 증거했다.",
+    "background": "성경 사전에 따르면 분봉왕 빌립이 재건하고 확장한 도시이다. 이곳에서 베드로가 예수께서 그리스도이심을 증거했다. BYU의 Pierce는 이곳이 성지 최북단, 요단 강의 발원지 근처에 있었다고 설명한다.",
     "photos": [
       {
         "file": "Banias Waterfall.jpg",
@@ -345,6 +441,18 @@
       {
         "label": "기타 · Wikipedia: Banias (영문)",
         "url": "https://en.wikipedia.org/wiki/Banias"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 26. 가이사랴 빌립보",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-26?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ],
     "modern": {
@@ -365,7 +473,7 @@
     "certainty": "probable",
     "certaintyNote": "성경은 산 이름을 밝히지 않는다. 교회 성경 지도는 헤르몬 산으로 보는 사람도, 다볼 산으로 보는 사람도 있다고 하고, 교회 교재 Jesus the Christ 23장은 다볼 산이 전통적 지목이었으나 지금은 헤르몬 산이 일반적으로 여겨진다고 한다. 지도의 점은 제안된 장소 중 헤르몬 산을 편집상 선택해 표시한 것이며(좌표는 OpenBible의 헤르몬 산), OpenBible이 변형의 산을 식별한 것은 아니다.",
     "summary": "예수 그리스도께서 베드로, 야고보, 요한 앞에서 영광스러운 모습으로 변형되신 높은 산.",
-    "background": "복음서는 산의 이름을 밝히지 않고 '높은 산'이라고만 기록한다. 마태복음은 이 일을 가이사랴 빌립보에서의 사건 직후에 기록한다. 성경 사전은 이 일에서 베드로, 야고보, 요한이 신권의 열쇠를 받았다고 설명한다.",
+    "background": "복음서는 산의 이름을 밝히지 않고 '높은 산'이라고만 기록한다. 마태복음은 이 일을 가이사랴 빌립보에서의 사건 직후에 기록한다. 성경 사전은 이 일에서 베드로, 야고보, 요한이 신권의 열쇠를 받았다고 설명한다. 성경 사전은 베드로가 하늘 왕국의 열쇠를 약속받은 지 약 일주일 뒤의 일이며, 십자가 약 여섯 달 전인 10월경으로 본다.",
     "photos": [],
     "links": [],
     "sources": [
@@ -427,6 +535,10 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       }
     ],
     "modern": {
@@ -462,6 +574,10 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       }
     ],
     "modern": {
@@ -481,7 +597,7 @@
     ],
     "certainty": "known",
     "summary": "지중해 연안의 고대 무역 항구 도시.",
-    "background": "성경 사전은 두로를 시리아 해안의 중요한 상업 항구 도시로 소개한다. 복음서에서 예수 그리스도께서 두로와 시돈 지방에 가신 일이 기록되며, 사도행전에서는 바울이 두로에 이레를 머물렀다.",
+    "background": "성경 사전은 두로를 시리아 해안의 중요한 상업 항구 도시로 소개한다. 복음서에서 예수 그리스도께서 두로와 시돈 지방에 가신 일이 기록되며, 사도행전에서는 바울이 두로에 이레를 머물렀다. 성경 사전은 '바위'를 뜻하는 이름으로, 다윗과 솔로몬과 동맹을 맺었고(삼하 5:11; 왕상 5장) 선지자들이 그 멸망을 예언했다고 한다(겔 26장).",
     "photos": [],
     "links": [],
     "sources": [
@@ -500,6 +616,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
       }
     ],
     "modern": {
@@ -518,7 +642,7 @@
     ],
     "certainty": "known",
     "summary": "두로 북쪽의 지중해 연안 항구 도시.",
-    "background": "성경 사전은 구약 때부터 있던 도시로, 예수 그리스도께서 이 근처를 찾으신 일이 있다고 설명한다. 로마로 압송되던 바울의 배가 이곳에 들렀다.",
+    "background": "성경 사전은 구약 때부터 있던 도시로, 예수 그리스도께서 이 근처를 찾으신 일이 있다고 설명한다. 로마로 압송되던 바울의 배가 이곳에 들렀다. 성경 사전은 가나안의 맏아들의 이름이자 성읍의 이름이라고 한다(창 10:15, 19).",
     "photos": [],
     "links": [],
     "sources": [
@@ -533,6 +657,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 27장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
       }
     ],
     "modern": {
@@ -583,6 +715,18 @@
       {
         "label": "기타 · Wikipedia: Tulul Abu el-Alayiq (영문)",
         "url": "https://en.wikipedia.org/wiki/Tulul_Abu_el-Alayiq"
+      },
+      {
+        "label": "교회 · 경전 안내서: 여리고",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jericho?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 15. 여리고",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-15?lang=kor"
       }
     ],
     "modern": {
@@ -602,7 +746,7 @@
     ],
     "certainty": "known",
     "summary": "감람 산 동남쪽 비탈의 마을. 나사로, 마리아, 마르다의 집이 있던 곳.",
-    "background": "성경 사전은 베다니를 예루살렘에서 약 2마일 떨어진 마을로 설명한다. 예수 그리스도께서 마지막 주간에 이곳에 머무르셨다.",
+    "background": "성경 사전은 베다니를 예루살렘에서 약 2마일 떨어진 마을로 설명한다. 예수 그리스도께서 마지막 주간에 이곳에 머무르셨다. BYU의 Griffin은 예수의 개선 입성이 감람 산 동쪽의 베다니·벳바게 일대에서 시작되었다고 소개한다.",
     "photos": [],
     "links": [
       {
@@ -626,6 +770,18 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 12장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 베다니",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/bethany?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ],
     "modern": {
@@ -644,7 +800,7 @@
     ],
     "certainty": "known",
     "summary": "예루살렘 동쪽의 산등성이. 겟세마네와 베다니가 이 산자락에 있다.",
-    "background": "성경 사전은 기드론 골짜기를 사이에 두고 예루살렘 동쪽에 있는 석회암 언덕이라고 설명한다. 서쪽 비탈에는 겟세마네 동산이, 동쪽에는 벳바게와 베다니가 있었다.",
+    "background": "성경 사전은 기드론 골짜기를 사이에 두고 예루살렘 동쪽에 있는 석회암 언덕이라고 설명한다. 서쪽 비탈에는 겟세마네 동산이, 동쪽에는 벳바게와 베다니가 있었다. 경전 안내서는 이 산이 성경의 많은 사건의 무대이며(마 24:3) 후일의 사건에서도 중요한 곳이 될 것이라고 한다(슥 14:3–5; 교성 45:48–54). BYU의 Griffin은 예수께서 자주 가신 곳이라고 소개한다.",
     "photos": [
       {
         "file": "Sunset over Jerusalem from the Mount of Olives 01.jpg",
@@ -675,6 +831,18 @@
       {
         "label": "기타 · Wikipedia: East Jerusalem (영문)",
         "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
+      },
+      {
+        "label": "교회 · 경전 안내서: 감람 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/olives-mount-of?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 11. 감람 산과 올슨 하이드 공원",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-11?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ],
     "modern": {
@@ -695,7 +863,7 @@
     "certainty": "probable",
     "certaintyNote": "성경은 기드론 건너편 동산이라고만 하며, 현재의 위치는 오래된 전승에 따른 것이다.",
     "summary": "감람 산 기슭의 동산. 예수 그리스도께서 잡히시기 전날 밤 기도하신 곳.",
-    "background": "성경 사전은 기드론 시내 건너편 감람 산 비탈의 동산으로, 마지막 만찬 후 예수 그리스도께서 가신 곳이라고 설명한다. 성 동쪽 벽에서 약 250야드 떨어진 지금의 동산이 오래된 전승으로 지목된다.",
+    "background": "성경 사전은 기드론 시내 건너편 감람 산 비탈의 동산으로, 마지막 만찬 후 예수 그리스도께서 가신 곳이라고 설명한다. 성 동쪽 벽에서 약 250야드 떨어진 지금의 동산이 오래된 전승으로 지목된다. 경전 안내서는 아람어로 '올리브 압착기'를 뜻하며 예수께서 이곳에서 기도하시고 인류의 죄를 위해 고통을 겪으셨다고 설명한다(교성 19:15–19). BYU의 Griffin은 올리브 나무 숲과 올리브 압착기가 있던 동굴을 소개한다.",
     "photos": [
       {
         "file": "Оld Olive trees in the Garden of Gethsemane, 05.jpg",
@@ -726,6 +894,26 @@
       {
         "label": "기타 · Wikipedia: East Jerusalem (영문)",
         "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
+      },
+      {
+        "label": "교회 · 경전 안내서: 겟세마네",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gethsemane?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 겟세마네 동산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/garden-of-gethsemane?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 12. 겟세마네 동산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ],
     "modern": {
@@ -746,7 +934,7 @@
     "certainty": "probable",
     "certaintyNote": "성묘 교회 자리가 전통적이고 가장 널리 받아들여지는 후보이다. 19세기에 성 북쪽의 해골 모양 언덕(고든의 갈보리)과 동산 무덤이 대안으로 제안되었으며, BYU RSC 글은 해골 모양 지형 자체는 골고다였을 가능성이 높다고 긍정적으로 보지만, 동산 무덤은 고고학적 기준에 맞지 않는다고 본다. OpenBible도 고든의 갈보리를 낮은 점수의 후보로 둔다.",
     "summary": "예수 그리스도께서 십자가에 못 박히신 곳. '해골의 곳'이라는 뜻.",
-    "background": "성경 사전은 골고다를 '해골'이라는 뜻의 아람어 이름으로, 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다. 이름의 유래는 분명하지 않다. 십자가 연도는 학자마다 달라, BYU Studies는 AD 30년을 다수 견해로 소개하고 교회 Ensign 연표는 33년으로 표시한다. 이 지도는 마지막 주를 33년경으로 표시했다.",
+    "background": "성경 사전은 골고다를 '해골'이라는 뜻의 아람어 이름으로, 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다. 이름의 유래는 분명하지 않다. 십자가 연도는 학자마다 달라, BYU Studies는 AD 30년을 다수 견해로 소개하고 교회 Ensign 연표는 33년으로 표시한다. 이 지도는 마지막 주를 33년경으로 표시했다. 경전 안내서는 라틴어 이름이 갈보리라고 하고(눅 23:33), 성경 사전은 조셉 스미스 역 마 27:35가 이곳을 '매장하는 곳'으로 정의한다고 한다. BYU의 Griffin은 위치에 논란이 있어 성묘 교회와 동산 무덤(고든 갈보리) 두 전승이 있다고 소개한다.",
     "photos": [
       {
         "file": "Church of the Holy Sepulchre.jpg",
@@ -789,6 +977,22 @@
       {
         "label": "기타 · Wikipedia: East Jerusalem (영문)",
         "url": "https://en.wikipedia.org/wiki/East_Jerusalem"
+      },
+      {
+        "label": "교회 · 경전 안내서: 골고다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/golgotha?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 13. 골고다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ],
     "modern": {
@@ -808,7 +1012,7 @@
     ],
     "certainty": "known",
     "summary": "시리아의 고대 도시. 사울이 부활하신 주를 만난 길의 목적지.",
-    "background": "성경 사전은 다메섹을 바라다 강이 적시는 사막 가장자리의 비옥한 평원에 선 고대 도시로 설명한다. 바울 시대에는 로마 황제에게 속한 아랍 군주 아레다의 영토였다고 한다. 사울은 이곳의 회당들에 갈 공문을 청하고 길을 떠났다.",
+    "background": "성경 사전은 다메섹을 바라다 강이 적시는 사막 가장자리의 비옥한 평원에 선 고대 도시로 설명한다. 바울 시대에는 로마 황제에게 속한 아랍 군주 아레다의 영토였다고 한다. 사울은 이곳의 회당들에 갈 공문을 청하고 길을 떠났다. 성경 사전은 아브라함의 청지기 엘리에셀의 출생지로 처음 언급되며(창 15:2), 다윗에게 점령되었고 기원전 733년경 앗수르에 함락되어 주민이 포로로 끌려갔다고 한다. BYU의 Frederick은 예루살렘에서 약 135마일 떨어진 곳이라고 정리한다.",
     "photos": [
       {
         "file": "Damascus Straight Street.jpg",
@@ -835,6 +1039,22 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 다메섹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/damascus?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
       }
     ],
     "modern": {
@@ -912,6 +1132,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 20. 욥바",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-20?lang=kor"
       }
     ],
     "modern": {
@@ -930,7 +1158,7 @@
     ],
     "certainty": "known",
     "summary": "헤롯 대왕이 세운 지중해 항구 도시. 로마 총독의 관저가 있던 곳.",
-    "background": "성경 사전은 욥바 북쪽 약 33마일, 예루살렘에서 약 60마일 떨어진 항구라고 설명한다. 베드로가 이방인 백부장 고넬료에게 침례를 베풀었고 전도자 빌립이 활동했으며, 바울은 이곳에서 2년 동안 갇혀 있었다.",
+    "background": "성경 사전은 욥바 북쪽 약 33마일, 예루살렘에서 약 60마일 떨어진 항구라고 설명한다. 베드로가 이방인 백부장 고넬료에게 침례를 베풀었고 전도자 빌립이 활동했으며, 바울은 이곳에서 2년 동안 갇혀 있었다. BYU의 Frederick은 바울이 총독 벨릭스 아래서 이곳에 2년 동안 갇혀 있었다고 정리한다.",
     "photos": [],
     "links": [],
     "sources": [
@@ -945,6 +1173,22 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 19. 가이사랴와 갈멜 산에 이르는 사론 평지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-19?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
       }
     ],
     "modern": {
@@ -963,7 +1207,7 @@
     ],
     "certainty": "known",
     "summary": "구약 때 이스라엘 왕국의 수도였던 도시이며, 신약 시대에는 중부 지역 전체를 가리키는 이름.",
-    "background": "성경 사전은 오므리가 세운 성으로, 헤롯이 재건하여 세바스테라 불렀다고 설명한다. 신약 시대에 사마리아는 요단 서편 중부 지역의 이름이기도 했다. 박해 때 흩어진 빌립이 그곳에서 복음을 전했다.",
+    "background": "성경 사전은 오므리가 세운 성으로, 헤롯이 재건하여 세바스테라 불렀다고 설명한다. 신약 시대에 사마리아는 요단 서편 중부 지역의 이름이기도 했다. 박해 때 흩어진 빌립이 그곳에서 복음을 전했다. BYU의 Pierce는 이곳이 헤롯 대왕의 왕국에 속했고 그가 건물을 짓거나 재건한 곳이라고 설명한다.",
     "photos": [],
     "links": [
       {
@@ -987,6 +1231,18 @@
       {
         "label": "기타 · Wikipedia: Sebastia (영문)",
         "url": "https://en.wikipedia.org/wiki/Sebastia,_Nablus"
+      },
+      {
+        "label": "교회 · 경전 안내서: 사마리아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samaria?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ],
     "modern": {
@@ -1025,6 +1281,14 @@
       {
         "label": "기타 · Wikipedia: Gaza City (영문)",
         "url": "https://en.wikipedia.org/wiki/Gaza_City"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
       }
     ],
     "modern": {
@@ -1059,6 +1323,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       }
     ],
     "modern": {
@@ -1077,7 +1345,7 @@
     ],
     "certainty": "known",
     "summary": "오론테스 강변의 큰 도시. 바울의 선교 여행이 시작된 교회가 있던 곳.",
-    "background": "성경 사전은 주전 300년경 셀레우코스가 세운 도시로, 신약 시대에는 로마 제국에서 세 번째로 큰 도시였고 동서가 만나는 길목이었다고 설명한다. 바울 시대 이방인 기독교의 중심지였다.",
+    "background": "성경 사전은 주전 300년경 셀레우코스가 세운 도시로, 신약 시대에는 로마 제국에서 세 번째로 큰 도시였고 동서가 만나는 길목이었다고 설명한다. 바울 시대 이방인 기독교의 중심지였다. BYU의 Frederick은 시리아 속주의 수도였고 이곳에서 제자들이 처음 그리스도인이라 불렸다고 소개한다(행 11:26).",
     "photos": [],
     "links": [],
     "sources": [
@@ -1092,6 +1360,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
       }
     ],
     "modern": {

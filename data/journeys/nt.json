@@ -40,6 +40,14 @@
       {
         "label": "교회 · 복음 자료실: 마태복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ]
   },
@@ -172,6 +180,18 @@
       {
         "label": "교회 · 복음 자료실: 마가복음 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/9?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 갈릴리",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/galilee?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
       }
     ]
   },
@@ -283,6 +303,14 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 20장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ]
   },
@@ -326,6 +354,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       }
     ]
   },
@@ -370,6 +402,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
       }
     ]
   },
@@ -421,6 +457,22 @@
       {
         "label": "교회 · 복음 자료실: 갈라디아서 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/paul?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
       }
     ]
   },
@@ -517,6 +569,26 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/paul?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Cyprus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cyprus?lang=eng"
       }
     ]
   },
@@ -617,6 +689,30 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/paul?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Macedonia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/macedonia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Achaia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/achaia?lang=eng"
       }
     ]
   },
@@ -695,6 +791,22 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/paul?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
       }
     ]
   },
@@ -779,6 +891,26 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/paul?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Crete",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/crete?lang=eng"
       }
     ]
   }

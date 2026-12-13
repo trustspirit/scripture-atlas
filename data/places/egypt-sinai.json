@@ -10,7 +10,7 @@
     "certainty": "probable",
     "certaintyNote": "성경에는 애굽의 어느 곳에 머물렀는지 기록되어 있지 않습니다. 지도의 점은 OpenBible.info가 애굽 지역의 대표점(representative point)으로 둔 좌표(오늘의 카이로 북동쪽 일대)이며 정확한 장소가 아닙니다.",
     "summary": "나일 강 유역의 나라. 요셉의 가족이 헤롯을 피해 머문 곳.",
-    "background": "구약과 신약 시대 모두 이스라엘 주변의 큰 나라였다.",
+    "background": "구약과 신약 시대 모두 이스라엘 주변의 큰 나라였다. 경전 안내서는 주민 대부분이 약 890킬로미터에 걸친 나일 계곡에 산다고 설명하고, 성경 사전은 파라오가 다스린 왕국으로 야곱의 가족이 고센에 정착했다가 훗날 이스라엘 사람들이 강제 노역을 했다고 한다. 신약에서는 천사가 요셉에게 마리아와 예수를 데리고 애굽으로 피하라고 한 곳이다(마 2:13).",
     "photos": [],
     "links": [],
     "sources": [
@@ -29,6 +29,14 @@
       {
         "label": "교회 · 성경 사전(영문): Egypt",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/egypt?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 1. 나일 강과 애굽",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-1?lang=kor"
       }
     ],
     "modern": {
