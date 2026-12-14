@@ -8,7 +8,7 @@
 import { portalVisible, portalCue } from '../core/bridge.js';
 import { setPortal } from '../map/map.js';
 import { el } from './dom.js';
-import { mapPadding } from './layout.js';
+import { mapPadding, isMobile } from './layout.js';
 
 /** `enter({lngLat, point})` is called when the portal is clicked. */
 export function mountPortal({ store, index, map, enter }) {
@@ -53,7 +53,9 @@ export function mountPortal({ store, index, map, enter }) {
     const opts = { journeyCollection: j ? j.collection : null };
     // (kept on while the schematic is up: the plate unfolds from and folds back into it)
     // not over a journey being played: its own last stop offers the way on (the bridge button)
-    placeCue(s.surface === 'map' && !s.player ? portalCue(v, map.getZoom(), opts) : null);
+    // phones: no cue over an open journey's route (the journey's last stop offers the way over the sea)
+    const crowded = isMobile() && !!s.selectedJourneyId;
+    placeCue(s.surface === 'map' && !s.player && !crowded ? portalCue(v, map.getZoom(), opts) : null);
     const on = portalVisible(v, map.getZoom(), opts);
     keyBox.hidden = !(on && s.surface === 'map' && !s.player);
     if (on === shown) return;
