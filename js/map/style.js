@@ -1,19 +1,31 @@
-// MapLibre style: a quiet base without modern place labels — land, relief, water, faint modern borders
-// and a few Korean sea names. Overlays (places, journeys) are added by map.js.
+// MapLibre style, d1 「동판 지도책」 (copperplate atlas): white plate paper, a light relief, pale blue seas
+// with three engraved water lines along every coast, faint modern borders only when zoomed in, and a
+// few Korean sea names. No roads, no modern place labels. Overlays (places, journeys) are added by map.js.
 const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services';
 
 export const GLYPHS = 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf';
 
 export const COLORS = {
-  land: '#F1F0EA',
-  water: '#BFD4E2',
-  waterway: '#8FB3CB',
-  border: '#ADADA6',
-  seaLabel: '#355A72',
+  land: '#FBFBF8',
+  water: '#E4ECF0',
+  waterLine: '#8FADBF',
+  coast: '#5F8299',
+  waterway: '#7FA3B8',
+  border: '#C9CCC8',
+  seaLabel: '#3F6E8A',
 };
 
+// Water lines (수선): offset into the water from each coast. Below zoom 5 the tiles are too coarse for
+// offset lines (coasts turn into staircases and tile seams show), so they fade out there.
+const WATER_RINGS = [
+  { offset: 3.5, width: 0.7, opacity: 0.85 },
+  { offset: 7.5, width: 0.6, opacity: 0.5 },
+  { offset: 12, width: 0.5, opacity: 0.28 },
+];
+const ringOpacity = (op) => ['interpolate', ['linear'], ['zoom'], 4.6, 0, 5.6, op];
+
 /** Layer ids shown only in the default (non-satellite) view. */
-export const VECTOR_LAYER_IDS = ['hillshade', 'water', 'waterway', 'border', 'sea-label'];
+export const VECTOR_LAYER_IDS = ['hillshade', 'water', ...WATER_RINGS.map((_, i) => `water-line-${i}`), 'coast', 'waterway', 'border', 'sea-label'];
 
 // Decorative sea names (not data): Korean names as used in the Korean scriptures / atlases.
 const SEAS = [
@@ -54,24 +66,35 @@ export function baseStyle({ satellite = false } = {}) {
     layers: [
       { id: 'background', type: 'background', paint: { 'background-color': COLORS.land } },
       { id: 'imagery', type: 'raster', source: 'imagery', layout: vis(!map) },
-      // Relief under the water fill so seas stay a clean flat blue and the land reads as terrain.
+      // A light relief under the water fill: seas stay flat and the routes stay the strongest lines.
       {
         id: 'hillshade', type: 'raster', source: 'hillshade',
-        layout: vis(map), paint: { 'raster-opacity': 0.55, 'raster-contrast': 0.15 },
+        layout: vis(map), paint: { 'raster-opacity': 0.3, 'raster-contrast': 0.05 },
       },
       {
         id: 'water', type: 'fill', source: 'ofm', 'source-layer': 'water',
         layout: vis(map), paint: { 'fill-color': COLORS.water },
       },
+      ...WATER_RINGS.map((r, i) => ({
+        id: `water-line-${i}`, type: 'line', source: 'ofm', 'source-layer': 'water', minzoom: 4.6,
+        layout: { ...vis(map), 'line-join': 'round' },
+        paint: { 'line-color': COLORS.waterLine, 'line-width': r.width, 'line-offset': r.offset, 'line-opacity': ringOpacity(r.opacity) },
+      })),
       {
-        id: 'waterway', type: 'line', source: 'ofm', 'source-layer': 'waterway',
-        layout: vis(map), paint: { 'line-color': COLORS.waterway, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.8, 9, 1.6] },
+        id: 'coast', type: 'line', source: 'ofm', 'source-layer': 'water',
+        layout: { ...vis(map), 'line-join': 'round' },
+        paint: { 'line-color': COLORS.coast, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 0.5, 6, 0.9], 'line-opacity': 0.85 },
       },
       {
-        id: 'border', type: 'line', source: 'ofm', 'source-layer': 'boundary',
+        id: 'waterway', type: 'line', source: 'ofm', 'source-layer': 'waterway',
+        layout: vis(map), paint: { 'line-color': COLORS.waterway, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.7, 9, 1.4] },
+      },
+      // Modern borders: only from zoom 5, hairline and pale, so they never read as a route.
+      {
+        id: 'border', type: 'line', source: 'ofm', 'source-layer': 'boundary', minzoom: 5,
         filter: ['all', ['==', ['get', 'admin_level'], 2], ['!=', ['get', 'maritime'], 1]],
         layout: vis(map),
-        paint: { 'line-color': COLORS.border, 'line-width': 0.8, 'line-dasharray': [4, 2] },
+        paint: { 'line-color': COLORS.border, 'line-width': 0.6, 'line-dasharray': [3, 3], 'line-opacity': ['interpolate', ['linear'], ['zoom'], 5, 0, 6, 0.8] },
       },
       {
         id: 'sea-label', type: 'symbol', source: 'seas', maxzoom: 7,
@@ -79,11 +102,11 @@ export function baseStyle({ satellite = false } = {}) {
           ...vis(map),
           'text-field': ['get', 'name'],
           'text-font': ['Noto Sans Regular'],
-          'text-size': 13,
-          'text-letter-spacing': 0.08,
+          'text-size': 13.5,
+          'text-letter-spacing': 0.5,
           'text-allow-overlap': false,
         },
-        paint: { 'text-color': COLORS.seaLabel, 'text-halo-color': COLORS.water, 'text-halo-width': 1 },
+        paint: { 'text-color': COLORS.seaLabel, 'text-halo-color': COLORS.water, 'text-halo-width': 1.5 },
       },
     ],
   };
