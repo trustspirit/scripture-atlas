@@ -2,13 +2,19 @@
 // geographic map — no MapLibre). Grid 0–100 from data/schematic/bom.json is fitted into the area the
 // panels leave free. Places open the normal place card; journeys are drawn and animated here when
 // the player drives a `view: "schematic"` journey.
+// Zoom and pan (Task 24): wheel / trackpad pinch around the cursor, drag, touch pinch, double-click or
+// double-tap, the +/−/전체 보기 buttons and +/−/arrow keys. The plate is redrawn through the view
+// (core/zoom.js), so labels and strokes keep their screen size; minor labels come in when zoomed.
+// Leaving: the 「← 세계 지도로」 button, Escape (js/main.js), or zooming out past the fit.
 import { visiblePlaces } from '../core/query.js';
 import {
   schematicLegs, relationsOf, refUrl, planarPointAt, planarUpTo, planarFootprints, planarLength,
 } from '../core/schematic.js';
 import { smoothPath } from '../core/path.js';
+import { IDENTITY, zoomAbout, panBy, clampView, fitView, lerpView, exitPull } from '../core/zoom.js';
 import { el } from './dom.js';
 import { VESSELS, vesselSvgParts } from '../map/vessel.js';
+import { templePath } from '../map/glyphs.js';
 import { mapPadding, isMobile } from './layout.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -73,7 +79,16 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const id = originBtn.dataset.place;
     if (id) store.set({ surface: 'map', bridge: null, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: id, view: 'places' });
   });
-  root.replaceChildren(svg, heading, banners, caption, legend, inset, originBtn);
+  // Way out (Task 24 addendum 7): back to the world map, folding the plate into the portal.
+  const exitBtn = el('button', { class: 'sch-exit', type: 'button', 'aria-label': '세계 지도로 돌아가기' }, [el('span', { 'aria-hidden': 'true', text: '←' }), el('span', { text: '세계 지도로' })]);
+  exitBtn.addEventListener('click', () => store.set({ surface: 'map' }));
+  const zbtn = (label, text, fn, cls = '') => { const b = el('button', { class: `sch-zoom__b ${cls}`, type: 'button', 'aria-label': label, text }); b.addEventListener('click', fn); return b; };
+  const zoomIn = zbtn('확대', '+', () => zoomStep(1.6));
+  const zoomOut = zbtn('축소', '−', () => zoomStep(1 / 1.6));
+  const zoomAll = zbtn('전체 보기', '전체', () => animateView(IDENTITY), 'sch-zoom__all');
+  const zoomBox = el('div', { class: 'sch-zoom', role: 'group', 'aria-label': '개략도 확대·축소' }, [zoomIn, zoomOut, zoomAll]);
+  const exitHint = el('p', { class: 'sch-exithint', 'aria-hidden': 'true', hidden: true }, [el('span', { text: '세계 지도로 나가기' })]);
+  root.replaceChildren(svg, heading, exitBtn, banners, caption, legend, inset, zoomBox, exitHint, originBtn);
   // the plate is fitted below the banners: refit when one appears or is dismissed
   { let seenH = -1; new ResizeObserver(() => { const h = banners.offsetHeight; if (h !== seenH) { seenH = h; requestAnimationFrame(render); } }).observe(banners); }
   buildLegend();
@@ -93,7 +108,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // The plate is a fixed-shape drawing: one grid unit is ASPECT times wider than tall at every size,
   // so it is only ever scaled uniformly (never stretched to the free area).
   const ASPECT = 1.1;
-  const MAX_ZOOM = 2.2;
+  const MAX_ZOOM = 2.2; // a played journey is fitted up to this zoom
+  let view = { ...IDENTITY }; // zoom/pan over the 1× fit (core/zoom.js)
+  let autoFit = false; // the view was set by a played journey (undone when it closes)
 
   /** Grid bbox [x0, y0, x1, y1] of the shown journey (stops + trail), or null. */
   function journeyBox() {
@@ -120,7 +137,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     // phones: the origin chip of a landfall gets its own row under the banners
     if (m && arrival && bannerH) bannerH += 52;
     if (m) {
-      FL = 24; FR = W - 24; FT = Math.max(pad.top + 58, bannerH ? pad.top + 40 + bannerH : 0); FB = H - pad.bottom - 64;
+      // phones (parked d): the plate takes nearly the whole width; only the caption line is kept clear
+      FL = 8; FR = W - 8; FT = Math.max(pad.top + 58, bannerH ? pad.top + 60 + bannerH : 0); FB = H - pad.bottom - Math.max(30, caption.offsetHeight + 14);
     } else {
       const quietRight = cardOpen || !!s0.selectedJourneyId;
       FL = pad.left + Math.min(110, Math.max(70, (W - pad.left) * 0.09));
@@ -134,20 +152,14 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const h = Math.min(FH, FW / ASPECT);
     let ux = (h * ASPECT) / 100, uy = h / 100;
     let L = FL + (FW - h * ASPECT) / 2, T = FT + (FH - h) / 2;
-    // while a journey plays, zoom (uniformly) onto its part of the plate
-    const box = playerOpen ? journeyBox() : null;
-    if (box) {
-      const PADU = 9;
-      const bw = Math.max(26, box[2] - box[0] + PADU * 2), bh = Math.max(22, box[3] - box[1] + PADU * 2);
-      const f = Math.max(1, Math.min(MAX_ZOOM, FW / (bw * ux), FH / (bh * uy)));
-      if (f > 1.05) {
-        ux *= f; uy *= f;
-        const cx = (box[0] + box[2]) / 2, cy = (box[1] + box[3]) / 2;
-        L = FL + FW / 2 - cx * ux;
-        T = FT + FH / 2 - cy * uy;
-      }
-    }
-    return { L, R: L + 100 * ux, T, B: T + 100 * uy, W, H, m, pad, zoomed: ux * 100 > h * ASPECT * 1.01 };
+    const base = { L, T, R: L + 100 * ux, B: T + 100 * uy };
+    const free = { L: FL, T: FT, R: FR, B: FB };
+    view = clampView(view, base, free);
+    const k = view.k;
+    return {
+      L: k * base.L + view.tx, R: k * base.R + view.tx, T: k * base.T + view.ty, B: k * base.B + view.ty,
+      W, H, m, pad, k, base, free, zoomed: k > 1.01, lite: m && k < 2,
+    };
   }
 
   const X = (x) => area.L + (x / 100) * (area.R - area.L);
@@ -201,18 +213,18 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const refs = (lb.refs || []).join('; ');
       if (lb.kind === 'region') {
         const x = X(A.m && lb.mx != null ? lb.mx : lb.x), y = Y(A.m && lb.my != null ? lb.my : lb.y);
-        const extra = A.m ? '' : [lb.sub, refs].filter(Boolean).join(' · ');
+        const extra = A.lite ? '' : [lb.sub, refs].filter(Boolean).join(' · ');
         g.append(s('text', { x, y, class: 'sch-reg sch-lbl', 'font-size': rfs + 1, fill: '#555', 'letter-spacing': '.38em' }, [
           t(lb.text), extra ? tspan(extra, { 'font-weight': 500, fill: '#666', 'font-size': rfs - 2, 'letter-spacing': 0, dx: 8 }) : null,
         ]));
       } else if (lb.kind === 'strip') {
-        const sub = A.m ? refs : [lb.sub, refs].filter(Boolean).join(' · ');
+        const sub = A.lite ? refs : [lb.sub, refs].filter(Boolean).join(' · ');
         g.append(s('text', { x: X(lb.x), y: Y(lb.y) + 4.5, class: 'sch-reg sch-lbl', 'font-size': rfs, fill: '#444', 'letter-spacing': '.12em' }, [
           t(lb.text), tspan(sub, { 'font-weight': 500, fill: '#666', 'letter-spacing': 0, dx: 6 }),
         ]));
       } else if (lb.kind === 'sea') {
         g.append(s('text', { transform: `translate(${X(lb.x)} ${Y(lb.y)}) rotate(-90)`, 'text-anchor': 'middle', 'font-size': rfs + 1, fill: SEA, 'font-weight': 700, 'letter-spacing': '.45em' }, [
-          t(lb.text), A.m ? null : tspan(refs, { 'font-weight': 500, 'letter-spacing': 0, 'font-size': rfs - 1, dx: 10 }),
+          t(lb.text), A.lite ? null : tspan(refs, { 'font-weight': 500, 'letter-spacing': 0, 'font-size': rfs - 1, dx: 10 }),
         ]));
       } else if (lb.kind === 'neck' && !(A.m && journey)) {
         const [fx, fy] = P(lb.from);
@@ -227,7 +239,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       }
     }
     // north arrow
-    const nx = A.m ? A.W - 34 : A.zoomed ? A.W - A.pad.right - 60 : X(96);
+    const nx = A.m ? A.W - 34 : A.zoomed ? A.W - A.pad.right - 110 : X(96);
     const ny = A.m ? A.pad.top + 30 : A.zoomed ? A.pad.top + 30 : A.T - 30;
     g.append(s('g', { transform: `translate(${nx} ${ny})` }, [
       s('path', { d: 'M0 18 V-6 M-5 1 L0 -7 L5 1', fill: 'none', stroke: '#111', 'stroke-width': 1.5 }),
@@ -246,7 +258,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       s('path', { d: dOf(smoothPath(rv.lower, 10).map(P)), stroke: SEA, 'stroke-width': 2, 'stroke-dasharray': '5 4', fill: 'none' }),
       s('circle', { cx: X(rv.source.x), cy: Y(rv.source.y), r: 3.2, fill: SEA }),
     );
-    if (!A.m && !quiet) {
+    if (!A.lite && (!quiet || A.k >= 2)) {
       g.append(s('text', { x: X(rv.source.x) + 8, y: Y(rv.source.y) + 4, 'font-size': 12, fill: SEA, class: 'sch-lbl' }, [t(`${rv.source.text} · ${rv.source.refs.join('; ')}`)]));
       if (!focus) g.append(s('text', { x: X(rv.lowerNote.x) - 8, y: Y(rv.lowerNote.y), 'font-size': 12, fill: SEA, class: 'sch-lbl', 'text-anchor': 'end' }, [t(rv.lowerNote.text)]));
     }
@@ -265,7 +277,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       case 'hill': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-11 5 Q-4 -9 0 -8 Q5 -8 11 5 Z', fill: '#E1DFD8', stroke: '#555', 'stroke-width': 1.2, 'stroke-dasharray': dash, opacity: op });
       case 'water': return s('ellipse', { cx, cy, rx: 10 * k, ry: 4.8 * k, fill: '#DCE6EC', stroke: SEA, 'stroke-width': 1.3, 'stroke-dasharray': dash, opacity: op });
       case 'valley': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-10 -4 Q-4 -3 0 4 Q4 -3 10 -4', fill: 'none', stroke: '#555', 'stroke-width': 1.4, 'stroke-dasharray': dash, opacity: op });
-      case 'temple': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-7 5 h14 v-3 h-2 v-3 h-2 v-4 h-6 v4 h-2 v3 h-2 Z', fill: BOM, stroke: '#111', 'stroke-width': 1.1, opacity: op });
+      // the atlas's own temple symbol (js/map/glyphs.js): a building with one spire, the door cut out
+      case 'temple': return s('path', { transform: `translate(${cx} ${cy}) scale(${k * 1.15})`, d: templePath(), fill: BOM, 'fill-rule': 'evenodd', stroke: '#111', 'stroke-width': 1, 'stroke-linejoin': 'round', opacity: op });
       case 'spot': return s('circle', { cx, cy, r: 5, fill: '#fff', stroke: BOM, 'stroke-width': 1.8, 'stroke-dasharray': '3 2.4', opacity: op });
       case 'way': return s('path', { transform: `translate(${cx} ${cy})`, d: 'M-7 0 H7 M-7 -4 V4 M7 -4 V4', stroke: '#555', 'stroke-width': 1.4, 'stroke-dasharray': '2 1.5', opacity: op });
       default: return null;
@@ -307,9 +320,15 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         if (isFocus) grp.append(s('circle', { cx, cy, r: 17, fill: 'none', stroke: '#111', 'stroke-width': 2 }));
         const gl = glyph(n, cx, cy, dim ? 0.35 : 1);
         if (gl) grp.append(gl);
+        // a place with a temple in the text (e.g. the land of Nephi): the small ink temple badge, as on the map
+        if (place && place.temple && n.kind !== 'temple') {
+          const bk = A.m ? 0.45 : 0.55;
+          grp.append(s('path', { d: templePath(bk, cx + 9 * bk * 1.6, cy - 9), fill: '#1B1E23', 'fill-rule': 'evenodd', stroke: '#FBFBF8', 'stroke-width': 0.8, 'paint-order': 'stroke', opacity: dim ? 0.35 : 1 }));
+        }
       }
       // label
-      const showLabel = !(A.m && ctx.focus && !isFocus) && !(dim && (A.m || ctx.quiet) && !isStop);
+      // zoomed in (k ≥ 2) the quiet and dimmed names come back: there is room for them
+      const showLabel = !(A.lite && ctx.focus && !isFocus) && !(dim && (A.lite || (ctx.quiet && A.k < 2)) && !isStop);
       if (showLabel) {
         const land = n.kind === 'land' && !isStop;
         const off = isStop ? 18 : isFocus ? 22 : land ? 0 : 13;
@@ -323,16 +342,16 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         const weight = isFocus || isStop ? 800 : land ? 700 : n.kind === 'city' ? 700 : 600;
         const todo = isStop && ctx.playerOpen && Math.min(...stopSteps) > ctx.step;
         const colr = todo ? '#6A6A6A' : land ? '#444' : n.kind === 'water' ? '#3E5A6B' : (n.kind === 'hill' || n.kind === 'valley') ? '#333' : '#111';
-        const showRef = !A.m && !ctx.quiet && !ctx.focus && ['hill', 'water', 'temple'].includes(n.kind);
+        const showRef = !A.lite && (!ctx.quiet || A.k >= 2.5) && !ctx.focus && ['hill', 'water', 'temple'].includes(n.kind);
         const kids = [t(name)];
-        if (n.alt && !A.m) kids.push(tspan(`(${n.alt})`, { 'font-weight': 600, fill: '#555', dx: 4 }));
-        if (n.disputed && !A.m && !ctx.journeyShown) kids.push(tspan('위치 추정', { 'font-size': fs - 3, 'font-weight': 600, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
+        if (n.alt && !A.lite) kids.push(tspan(`(${n.alt})`, { 'font-weight': 600, fill: '#555', dx: 4 }));
+        if (n.disputed && !A.lite && !ctx.journeyShown) kids.push(tspan('위치 추정', { 'font-size': fs - 3, 'font-weight': 600, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
         if (showRef) kids.push(tspan(n.refs.join('; '), { 'font-size': fs - 3, 'font-weight': 500, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
         grp.append(s('text', {
           x: lx, y: ly + size * 0.36, class: 'sch-lbl', 'text-anchor': anchor, 'font-size': size, 'font-weight': weight, fill: colr,
           'letter-spacing': land ? '.22em' : null, opacity: dim ? 0.45 : 1,
         }, kids));
-        if (n.sub && !A.m && !isStop) {
+        if (n.sub && !A.lite && !isStop) {
           grp.append(s('text', { x: lx, y: ly + size * 0.36 + 15, class: 'sch-lbl', 'text-anchor': anchor, 'font-size': fs - 2, 'font-weight': 600, fill: '#555', 'letter-spacing': '.15em', opacity: dim ? 0.45 : 1 }, [t(n.sub)]));
         }
       }
@@ -580,7 +599,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   function overlayBoxes() {
     const sb = svg.getBoundingClientRect();
     const out = [];
-    for (const n of [heading, caption, legend, inset, ...banners.children]) {
+    for (const n of [heading, exitBtn, zoomBox, caption, legend, inset, ...banners.children]) {
       if (n.hidden || !n.isConnected) continue;
       const r = n.getBoundingClientRect();
       if (r.width && r.height) out.push({ l: r.left - sb.left - 4, t: r.top - sb.top - 4, r: r.right - sb.left + 4, b: r.bottom - sb.top + 4 });
@@ -794,15 +813,23 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     legend.hidden = !showSide;
     inset.hidden = !(showSide && store.get().view !== 'journeys');
     Object.assign(legend.style, { right: `${A.pad.right + 16}px`, bottom: `${A.pad.bottom + 16}px` });
-    Object.assign(inset.style, { right: `${A.pad.right + 16}px`, top: `${A.pad.top + 16}px` });
+    Object.assign(inset.style, { right: `${A.pad.right + 16}px`, top: `${A.pad.top + 16 + zoomBox.offsetHeight + 12}px` });
+    const exitW = exitBtn.offsetWidth + 8;
+    zoomOut.disabled = A.k <= 1.001;
+    zoomAll.disabled = A.k <= 1.001;
+    zoomIn.disabled = A.k >= 5.999;
     if (A.m) {
+      Object.assign(exitBtn.style, { left: '10px', top: `${A.pad.top + 8}px` });
       Object.assign(caption.style, { left: '10px', right: '10px', bottom: `${A.pad.bottom + 8}px`, top: 'auto' });
-      Object.assign(heading.style, { left: '10px', top: `${A.pad.top + 8}px` });
+      Object.assign(heading.style, { left: `${10 + exitW}px`, top: `${A.pad.top + 8}px` });
+      Object.assign(zoomBox.style, { right: '10px', left: 'auto', top: 'auto', bottom: `${A.pad.bottom + 8 + caption.offsetHeight + 10}px` });
       // leave the north arrow ("본문 기준 북", top right) clear
-      Object.assign(banners.style, { left: '10px', right: '78px', top: `${A.pad.top + 40}px` });
+      Object.assign(banners.style, { left: '10px', right: '78px', top: `${A.pad.top + 60}px` });
     } else {
+      Object.assign(exitBtn.style, { left: `${A.pad.left + 16}px`, top: `${A.pad.top + 16}px` });
       Object.assign(caption.style, { left: `${A.pad.left + 16}px`, right: 'auto', bottom: `${A.pad.bottom + 16}px`, top: 'auto' });
-      Object.assign(heading.style, { left: `${A.pad.left + 16}px`, top: `${A.pad.top + 16}px` });
+      Object.assign(heading.style, { left: `${A.pad.left + 16 + exitW}px`, top: `${A.pad.top + 16}px` });
+      Object.assign(zoomBox.style, { right: `${A.pad.right + 16}px`, left: 'auto', bottom: 'auto', top: `${A.pad.top + 16}px` });
       Object.assign(banners.style, { left: `${A.pad.left + 16}px`, right: 'auto', top: `${A.pad.top + 60}px` });
     }
     // In narrow free areas (card open) the legend would cover the caption: lift it above.
@@ -869,7 +896,167 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     }
     return false;
   }
-  svg.addEventListener('click', (e) => { activate(e.target); });
+  svg.addEventListener('click', (e) => {
+    if (dragged) { dragged = false; e.stopPropagation(); return; } // the end of a pan is not a click
+    activate(e.target);
+  });
+
+  // ---------- zoom / pan ----------
+  let viewRaf = 0;
+  const html = document.documentElement;
+  function setView(v) {
+    view = v;
+    render();
+  }
+  /** Eases to `target` (reduced motion: jumps). */
+  function animateView(target, ms = 420) {
+    cancelAnimationFrame(viewRaf);
+    viewRaf = 0;
+    if (!area) { view = { ...target }; return; }
+    const from = { ...view };
+    const to = clampView(target, area.base, area.free);
+    if (reducedMotion() || ms <= 0) { setView(to); return; }
+    const t0 = performance.now();
+    const tick = (now) => {
+      const u = Math.min(1, (now - t0) / ms);
+      setView(lerpView(from, to, 1 - Math.pow(1 - u, 3)));
+      viewRaf = u < 1 ? requestAnimationFrame(tick) : 0;
+    };
+    viewRaf = requestAnimationFrame(tick);
+  }
+  const freeCentre = () => [(area.free.L + area.free.R) / 2, (area.free.T + area.free.B) / 2];
+  function zoomStep(f, at) {
+    if (!area) return;
+    autoFit = false;
+    animateView(zoomAbout(view, f, at || freeCentre()), 260);
+  }
+  const local = (e) => { const r = root.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+
+  // Zooming out past the fit folds back to the map (not with reduced motion: the button is the way out).
+  let pull = 0;
+  let pullTimer = 0;
+  function pullOut(f) {
+    if (reducedMotion()) return;
+    const r = exitPull(pull, view, f);
+    pull = r.pull;
+    exitHint.hidden = r.state === 'none';
+    exitHint.style.setProperty('--p', String(Math.min(1, pull / 0.55)));
+    clearTimeout(pullTimer);
+    pullTimer = setTimeout(() => { pull = 0; exitHint.hidden = true; }, 700);
+    if (r.state === 'exit') { pull = 0; exitHint.hidden = true; store.set({ surface: 'map' }); }
+  }
+
+  root.addEventListener('wheel', (e) => {
+    if (html.dataset.surface !== 'schematic' || !area || e.target.closest('.sch-legend, .sch-inset, .sch-banners')) return;
+    e.preventDefault();
+    autoFit = false;
+    // trackpad pinch arrives as ctrl+wheel with small deltas; a mouse wheel notch is ~100
+    const dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
+    const f = Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.0022));
+    if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(view, -e.deltaX, 0), area.base, area.free)); return; }
+    cancelAnimationFrame(viewRaf); viewRaf = 0;
+    if (f < 1) pullOut(f); else { pull = 0; exitHint.hidden = true; }
+    if (html.dataset.surface !== 'schematic') return;
+    setView(zoomAbout(view, f, local(e)));
+  }, { passive: false });
+
+  // pointers: one = pan (after a few px, so taps stay clicks), two = pinch about their midpoint
+  const pts = new Map();
+  let dragged = false;
+  let gesture = null; // {x, y, d, view}
+  let lastTap = null;
+  const mid = () => { const [a, b] = [...pts.values()]; return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, Math.hypot(a[0] - b[0], a[1] - b[1])]; };
+  svg.addEventListener('pointerdown', (e) => {
+    if (e.button > 0 || html.dataset.surface !== 'schematic') return;
+    pts.set(e.pointerId, local(e));
+    cancelAnimationFrame(viewRaf); viewRaf = 0;
+    if (pts.size === 1) { const [x, y] = local(e); gesture = { x, y, view: { ...view }, moved: false, d: 0 }; dragged = false; }
+    else if (pts.size === 2) { const [x, y, d] = mid(); gesture = { x, y, d, view: { ...view }, moved: true }; }
+  });
+  svg.addEventListener('pointermove', (e) => {
+    if (!pts.has(e.pointerId) || !gesture) return;
+    pts.set(e.pointerId, local(e));
+    if (pts.size >= 2) {
+      const [x, y, d] = mid();
+      const f = gesture.d ? d / gesture.d : 1;
+      const z = zoomAbout(gesture.view, f, [gesture.x, gesture.y]);
+      if (f < 1 && gesture.view.k <= 1.001) pullOut(Math.max(0.9, f));
+      if (html.dataset.surface !== 'schematic') return;
+      setView(clampView(panBy(z, x - gesture.x, y - gesture.y), area.base, area.free));
+      dragged = true;
+      autoFit = false;
+      return;
+    }
+    const [x, y] = local(e);
+    if (!gesture.moved && Math.hypot(x - gesture.x, y - gesture.y) < 5) return;
+    if (!gesture.moved) { gesture.moved = true; svg.setPointerCapture(e.pointerId); }
+    dragged = true;
+    autoFit = false;
+    setView(clampView(panBy(gesture.view, x - gesture.x, y - gesture.y), area.base, area.free));
+  });
+  const pointerEnd = (e) => {
+    if (!pts.has(e.pointerId)) return;
+    const wasTap = gesture && !gesture.moved && pts.size === 1;
+    pts.delete(e.pointerId);
+    if (pts.size === 1) { const [p] = [...pts.values()]; gesture = { x: p[0], y: p[1], view: { ...view }, moved: true, d: 0 }; return; }
+    if (pts.size === 0) gesture = null;
+    // double-tap (touch) zooms in; mouse double-clicks come as dblclick
+    if (wasTap && e.pointerType === 'touch') {
+      const p = local(e);
+      const now = performance.now();
+      if (lastTap && now - lastTap.t < 320 && Math.hypot(p[0] - lastTap.p[0], p[1] - lastTap.p[1]) < 30) { lastTap = null; zoomStep(2, p); }
+      else lastTap = { t: now, p };
+    }
+  };
+  svg.addEventListener('pointerup', pointerEnd);
+  svg.addEventListener('pointercancel', pointerEnd);
+  svg.addEventListener('dblclick', (e) => { e.preventDefault(); zoomStep(2, local(e)); });
+  // keys while the plate (or something on it) has focus
+  root.addEventListener('keydown', (e) => {
+    if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || !area) return;
+    if (e.target.closest('button, a, input')) return;
+    const PAN = 80;
+    const k = e.key;
+    if (k === '+' || k === '=') zoomStep(1.6);
+    else if (k === '-' || k === '_') zoomStep(1 / 1.6);
+    else if (k.startsWith('Arrow') && view.k > 1.001) {
+      const d = { ArrowLeft: [PAN, 0], ArrowRight: [-PAN, 0], ArrowUp: [0, PAN], ArrowDown: [0, -PAN] }[k];
+      autoFit = false;
+      animateView(panBy(view, d[0], d[1]), 160);
+    } else return;
+    e.preventDefault();
+  });
+  // The plate unfolds at 1× (Task 19): any zoom is dropped once it has folded away.
+  new MutationObserver(() => {
+    if (html.dataset.surface !== 'schematic') { cancelAnimationFrame(viewRaf); viewRaf = 0; view = { ...IDENTITY }; autoFit = false; pull = 0; exitHint.hidden = true; }
+  }).observe(html, { attributes: true, attributeFilter: ['data-surface'] });
+
+  /** Eases the view onto a grid box [x0, y0, x1, y1] (a played journey), once the plate is open. */
+  function fitGrid(box, max) {
+    if (!box || !area) return;
+    if (html.classList.contains('surface-zoom-in')) { setTimeout(() => { if (journey && playerOpen && autoFit) fitGrid(journeyBox(), max); }, 200); return; }
+    const PADU = 6;
+    const bx = (x) => area.base.L + (x / 100) * (area.base.R - area.base.L);
+    const by = (y) => area.base.T + (y / 100) * (area.base.B - area.base.T);
+    const r = { L: bx(box[0] - PADU), T: by(box[1] - PADU), R: bx(box[2] + PADU), B: by(box[3] + PADU) };
+    animateView(fitView(r, area.base, area.free, { pad: 0, max }), 520);
+  }
+  /** Selecting a place off screen while zoomed: bring it to the middle of the free area. */
+  let lastSel = store.get().selectedPlaceId;
+  store.subscribe((st) => {
+    if (st.selectedPlaceId === lastSel) return;
+    lastSel = st.selectedPlaceId;
+    const n = st.selectedPlaceId && nodeById.get(st.selectedPlaceId);
+    if (!n || !area || view.k <= 1.001 || html.dataset.surface !== 'schematic') return;
+    requestAnimationFrame(() => {
+      if (!area) return;
+      const [x, y] = nodeXY(n);
+      const f = area.free;
+      if (x > f.L + 30 && x < f.R - 30 && y > f.T + 30 && y < f.B - 30) return;
+      const [cx, cy] = freeCentre();
+      animateView(panBy(view, cx - x, cy - y));
+    });
+  });
   svg.addEventListener('keydown', (e) => {
     if (e.key !== 'Enter' && e.key !== ' ') return;
     if (activate(e.target)) { e.preventDefault(); e.stopPropagation(); }
@@ -900,6 +1087,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     isSchematicId,
     showJourney(j) {
       cancelAnim();
+      if (journey && journey !== j && playerOpen) { autoFit = true; requestAnimationFrame(() => fitGrid(journeyBox(), MAX_ZOOM)); }
       journey = j;
       legs = schematicLegs(j, sch);
       arrival = null;
@@ -909,13 +1097,19 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       cancelAnim();
       journey = null;
       legs = [];
+      if (autoFit) { autoFit = false; animateView(IDENTITY); }
       render();
     },
     /** Shows `stepN`; animates the arriving leg when asked. Returns the animation length in ms. */
     setStep(stepN, { player, animate }) {
       cancelAnim();
       step = stepN;
+      const opened = !!player && !playerOpen;
+      const closed = !player && playerOpen;
       playerOpen = !!player;
+      // playing: ease onto the journey's part of the plate once; closing the player gives the plate back
+      if (opened && journey) { autoFit = true; requestAnimationFrame(() => fitGrid(journeyBox(), MAX_ZOOM)); }
+      if (closed && autoFit) { autoFit = false; animateView(IDENTITY); }
       if (document.documentElement.dataset.surface !== 'schematic' || !area) { render(); return 0; }
       render();
       const leg = legs.find(l => l.toIndex === stepN);
@@ -969,6 +1163,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       render();
     },
     banners,
+    exitButton: exitBtn,
   };
 
   /** Upright side-view vessel whose waterline sits on (x, y); mirrored when heading west. */

@@ -2,7 +2,9 @@
 // shown while zoomed out with the Americas in view (core/bridge.js), hidden while a journey from
 // another collection is open. While the Americas are off screen (the default view opens on the Bible
 // lands) an edge cue — a map-control-style button, focusable — points the way and runs the same
-// zoom-through. The top bar's "몰몬경 개략도" switch is the other keyboard path.
+// zoom-through. While the portal itself is on screen, a map-control button (under the zoom buttons) is
+// its keyboard twin. There is no top-bar switch (Task 24, addendum 7): these, the Book of Mormon places
+// and journeys in the lists and search, and #view=schematic are the ways in.
 import { portalVisible, portalCue } from '../core/bridge.js';
 import { setPortal } from '../map/map.js';
 import { el } from './dom.js';
@@ -16,6 +18,11 @@ export function mountPortal({ store, index, map, enter }) {
   const cue = el('button', { type: 'button', class: 'portal-cue', hidden: true }, [arrow, el('span', {}, ['미 대륙 · 몰몬경 개략도'])]);
   cue.addEventListener('click', () => enter({}));
   map.getContainer().append(cue);
+  // keyboard twin of the GL portal, shown only while the portal is
+  const key = el('button', { type: 'button', class: 'portal-key', title: '몰몬경 개략도로 들어가기' }, ['몰몬경 개략도']);
+  key.addEventListener('click', () => enter({}));
+  const keyBox = el('div', { class: 'maplibregl-ctrl maplibregl-ctrl-group portal-key-box', hidden: true }, [key]);
+  map.addControl({ onAdd: () => keyBox, onRemove: () => keyBox.remove() }, 'top-right');
   let cueSide = null;
   function placeCue(side) {
     if (side !== cueSide) {
@@ -48,6 +55,7 @@ export function mountPortal({ store, index, map, enter }) {
     // not over a journey being played: its own last stop offers the way on (the bridge button)
     placeCue(s.surface === 'map' && !s.player ? portalCue(v, map.getZoom(), opts) : null);
     const on = portalVisible(v, map.getZoom(), opts);
+    keyBox.hidden = !(on && s.surface === 'map' && !s.player);
     if (on === shown) return;
     shown = on;
     setPortal(map, { visible: on });
@@ -59,6 +67,8 @@ export function mountPortal({ store, index, map, enter }) {
   });
   map.on('move', schedule);
   map.on('resize', schedule);
+  // phones: the sheet settled on another height — centre the cue again in the map left free
+  addEventListener('sheet:snap', schedule);
   let last = null;
   store.subscribe((s) => {
     const key = `${s.selectedJourneyId}|${s.surface}|${s.selectedPlaceId}|${s.player}`;

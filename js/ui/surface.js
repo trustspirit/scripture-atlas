@@ -235,6 +235,7 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   });
 
   let lastKeys = null;
+  let lastBridge = store.get().bridge || null;
   store.subscribe((s) => {
     const changed = s.surface !== applied;
     // The Lehi landfall (ship + banner) lasts only while the bridge state is on the schematic.
@@ -243,6 +244,11 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     renderBanners(s);
     const keys = [s.surface, s.selectedPlaceId, s.selectedJourneyId].join('|');
     if (keys !== lastKeys) { syncHash(s, changed); lastKeys = keys; }
+    else if ((s.bridge || null) !== lastBridge && !fromHistory) {
+      // the landfall ended (or began) with the hash unchanged: this entry must not bring it back
+      history.replaceState({ ...(history.state || {}), surface: s.surface, bridge: s.bridge || null }, '', location.href);
+    }
+    lastBridge = s.bridge || null;
   });
   const s0 = store.get();
   applySurface(s0, { initial: true });
