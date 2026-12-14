@@ -226,8 +226,8 @@ function addPlaceLayers(map) {
       'text-field': ['get', 'nameKo'],
       'text-font': ['case', ['==', ['get', 'tier'], 3], ['literal', FONT_BOLD], ['literal', FONT]],
       'text-size': ['interpolate', ['linear'], ['zoom'],
-        3, ['match', ['get', 'tier'], 3, 14, 2, 12.5, 12],
-        8, ['match', ['get', 'tier'], 3, 16, 2, 14, 13]],
+        3, ['match', ['get', 'tier'], 3, 15, 2, 12.5, 12],
+        8, ['match', ['get', 'tier'], 3, 17, 2, 14, 13]],
       'text-letter-spacing': ['match', ['get', 'lab'], 'region', 0.3, 'water', 0.08, 0],
       'text-variable-anchor': ['left', 'right', 'top', 'bottom'],
       'text-radial-offset': ['match', ['get', 'tier'], 3, 0.95, 2, 0.8, 0.7],
@@ -247,13 +247,13 @@ function addPlaceLayers(map) {
     layout: {
       'text-field': ['get', 'nameKo'],
       'text-font': FONT_BOLD,
-      'text-size': 17,
+      'text-size': 18,
       'text-anchor': 'left',
       'text-offset': [1.35, 0],
       'text-allow-overlap': true,
       'text-ignore-placement': true,
     },
-    paint: { 'text-color': INK, 'text-halo-color': SEA_HALO, 'text-halo-width': 2.8, 'text-halo-blur': 0 },
+    paint: { 'text-color': INK, 'text-halo-color': SEA_HALO, 'text-halo-width': 3, 'text-halo-blur': 0 },
   });
 }
 
@@ -739,13 +739,13 @@ function applyFocus(map) {
   const t = { duration: reducedMotion() ? 0 : FADE_MS, delay: 0 };
   map.setPaintProperty('places-symbol', 'icon-opacity-transition', t);
   if (!st.focus) {
-    map.setLayoutProperty('places-symbol', 'icon-image', PLACE_ICON);
+    map.setFilter('places-symbol', null);
     map.setPaintProperty('places-symbol', 'icon-opacity', 1);
   } else {
-    // Places outside the journey become small grey specks without names (d1); upcoming stops are half-tone.
+    // While a journey is open, places outside it are hidden entirely (d2 「안내판」, a filter swap, not a data
+    // rewrite); upcoming stops are half-tone.
     const { full, half } = focusSets(st);
-    const inJourney = ['in', ['get', 'id'], ['literal', [...full, ...half]]];
-    map.setLayoutProperty('places-symbol', 'icon-image', ['case', inJourney, PLACE_ICON, 'atl:speck']);
+    map.setFilter('places-symbol', ['in', ['get', 'id'], ['literal', [...full, ...half]]]);
     map.setPaintProperty('places-symbol', 'icon-opacity', ['case', ['in', ['get', 'id'], ['literal', half]], 0.5, 1]);
   }
   // Names of places outside the journey are hidden; stop names come from journey-badge-label.
