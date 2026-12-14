@@ -41,7 +41,19 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
 
   // ---------- banners on the schematic: explainer, Lehi bridge ----------
   const introBtn = el('button', { class: 'sch-banner__close', type: 'button', 'aria-label': '안내 닫기' }, [icon('close')]);
-  const intro = el('div', { class: 'sch-banner sch-banner--intro', role: 'note' }, [el('p', { text: INTRO_TEXT }), introBtn]);
+  // Phones: one compact line that opens to the full note (the plate keeps its height); wide screens: the note.
+  const introFull = el('p', { class: 'sch-banner__full', id: 'sch-intro-full', text: INTRO_TEXT });
+  const introMore = el('button', { class: 'sch-banner__more', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'sch-intro-full' }, [
+    el('span', { class: 'sch-banner__short', text: '실제 위치가 알려져 있지 않아 본문 묘사로 그린 개략도입니다.' }),
+    el('span', { class: 'sch-banner__toggle', text: '자세히' }),
+  ]);
+  introMore.addEventListener('click', () => {
+    const open = intro.classList.toggle('is-open');
+    introMore.setAttribute('aria-expanded', String(open));
+    introMore.lastChild.textContent = open ? '접기' : '자세히';
+    view.render();
+  });
+  const intro = el('div', { class: 'sch-banner sch-banner--intro', role: 'note' }, [introMore, introFull, introBtn]);
   introBtn.addEventListener('click', () => { rememberIntro(); intro.remove(); view.render(); });
 
   // Bridge banner: which crossing has just landed, and the way back to that journey's last stop.

@@ -125,6 +125,8 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 .sch-banner p { flex: 1; margin: 0; }
 .sch-banner--intro { border-left-width: 1px; }
 .sch-banner__close { flex: none; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; }
+.sch-banner__more { display: none; }
+.sch-banner--intro .sch-banner__full { flex: 1; }
 .sch-banner__close:hover, .sch-bridge__back:hover { background: var(--tint); }
 /* edge cue to the Americas (map chrome, js/ui/portal.js) */
 #map .portal-cue { position: absolute; z-index: 3; display: flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; background: #fff; border: 1.5px solid #23803A; color: #135A25; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
@@ -735,6 +737,15 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .sch-bridge__back { min-height: 44px; }
   .sch-origin { min-height: 44px; font-size: 13px; }
   .sch-banner__close { width: 44px; height: 44px; }
+  /* compact explainer: one line, opens to the full note */
+  .sch-banner--intro { flex-wrap: wrap; padding: 0 0 0 10px; }
+  .sch-banner--intro .sch-banner__more { display: flex; flex: 1; min-width: 0; align-items: center; gap: 6px; min-height: 44px; text-align: left; font-size: 12.5px; line-height: 1.35; }
+  .sch-banner__short { flex: 1; min-width: 0; }
+  .sch-banner__toggle { flex: none; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  .sch-banner--intro .sch-banner__full { display: none; order: 3; flex-basis: 100%; padding: 0 10px 8px 0; font-size: 12.5px; }
+  .sch-banner--intro.is-open .sch-banner__full { display: block; }
+  .sch-banner--intro.is-open .sch-banner__short { visibility: hidden; }
+  .sch-bridge p > span { display: none; } /* the refs stay in the card and the player */
   .sch-exit { height: 44px; font-size: 13.5px; padding: 0 10px; }
   .sch-zoom__b { width: 44px; height: 44px; }
 }
