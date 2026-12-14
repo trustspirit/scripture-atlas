@@ -143,7 +143,7 @@
       "ko": 30
     },
     "author": "James Montgomery",
-    "composer": "George Coles",
+    "composer": "George Coles 개작",
     "url": "https://www.churchofjesuschrist.org/study/manual/hymns/a-poor-wayfaring-man-of-grief?lang=kor",
     "places": [
       {
@@ -275,7 +275,7 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/hymns/the-morning-breaks?lang=kor"
       },
       {
-        "label": "교회 · Church News: Weaver, “Elder Parley P. Pratt and ‘The Morning Breaks’” (2023, 영문)",
+        "label": "기타 · Church News: Weaver, “Elder Parley P. Pratt and ‘The Morning Breaks’” (2023, 영문)",
         "url": "https://www.thechurchnews.com/living-faith/2023/3/18/23642792/sarah-jane-weaver-urgency-early-latter-day-saint-missionaries-parley-p-pratt-morning-breaks/"
       },
       {
@@ -359,35 +359,6 @@
     ]
   },
   {
-    "id": "high-on-the-mountain-top",
-    "titleKo": "높은 산 언덕 위",
-    "titleEn": "High on the Mountain Top",
-    "numbers": {
-      "ko": 2
-    },
-    "author": "Joel H. Johnson",
-    "composer": "Ebenezer Beesley",
-    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/high-on-the-mountain-top?lang=kor",
-    "places": [
-      {
-        "placeId": "salt-lake-valley",
-        "kind": "setting",
-        "note": "원래 제목은 ‘Deseret’. 개척자들이 계곡에 도착한 뒤인 1853년에 씀"
-      }
-    ],
-    "story": "조엘 에이치 존슨이 1853년에 쓴 시로, 원래 제목은 ‘Deseret’이었다. 개척자들이 1847년 솔트레이크 계곡에 도착한 뒤에 쓰였고, 1854년 에버니저 비즐리가 곡을 붙였다. 찬송가에 실린 성구 참조는 마지막 날에 주의 집의 산이 산들의 꼭대기에 굳게 서리라는 이사야 2:2–3이다.",
-    "sources": [
-      {
-        "label": "교회 · 찬송가 2장 “높은 산 언덕 위”",
-        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/high-on-the-mountain-top?lang=kor"
-      },
-      {
-        "label": "기타 · Wikipedia: High on the Mountain Top (영문)",
-        "url": "https://en.wikipedia.org/wiki/High_on_the_Mountain_Top"
-      }
-    ]
-  },
-  {
     "id": "far-far-away-on-judeas-plains",
     "titleKo": "저 멀리 유대의 넓은 들에",
     "titleEn": "Far, Far Away on Judea’s Plains",
@@ -401,7 +372,7 @@
       {
         "placeId": "st-george-ut",
         "kind": "written",
-        "note": "1869년 겨울 세인트조지 합창단의 성탄 노래로 지음"
+        "note": "1869년 겨울 지은 성탄 노래. 맥팔레인이 지휘하던 세인트조지 교회 합창단이 처음 부름"
       },
       {
         "placeId": "bethlehem",
@@ -409,19 +380,19 @@
         "note": "목자들이 천사의 소식을 듣고 아기 예수를 찾아간 일(누가복음 2:8–20)"
       }
     ],
-    "story": "세인트조지 정착에 함께한 합창단 지휘자 존 맥팔레인이 1869년 겨울, 자신의 합창단이 부를 성탄 노래를 원해 가사와 곡을 모두 지었다. 1889년 12월 15일 「주버나일 인스트럭터」에 처음 실렸고, 찬송가의 성구 참조는 누가복음 2:8–20이다.",
+    "story": "세인트조지 정착에 함께한 합창단 지휘자 존 맥팔레인이 1869년 겨울, 자신의 합창단이 부를 성탄 노래를 원해 가사와 곡을 모두 지었다. 이 노래는 세인트조지에서 그가 지휘하던 교회 합창단이 처음 불렀으며, 후기 성도가 지은 몇 안 되는 전통 성탄 캐럴 가운데 하나다. 찬송가의 성구 참조는 누가복음 2:8–20이다.",
     "sources": [
       {
         "label": "교회 · 찬송가 128장 “저 멀리 유대의 넓은 들에”",
         "url": "https://www.churchofjesuschrist.org/study/manual/hymns/far-far-away-on-judeas-plains?lang=kor"
       },
       {
-        "label": "교회 · 캐나다 교회 웹사이트: “Far Far Away on Judea’s Plains” (영문)",
-        "url": "https://ca.churchofjesuschrist.org/far-far-away-on-judeas-plains"
+        "label": "교회 · 「프렌드」 1972년 12월: “Christmas Carols” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/1972/12/christmas-carols?lang=eng"
       },
       {
-        "label": "기타 · Wikipedia: Far, Far Away on Judea’s Plains (영문)",
-        "url": "https://en.wikipedia.org/wiki/Far,_Far_Away_on_Judea%27s_Plains"
+        "label": "교회 · 캐나다 교회 웹사이트: “Far Far Away on Judea’s Plains” (영문)",
+        "url": "https://ca.churchofjesuschrist.org/far-far-away-on-judeas-plains"
       }
     ]
   },
@@ -471,11 +442,15 @@
         "note": "예수 그리스도께서 탄생하신 밤(누가복음 2:7–14)"
       }
     ],
-    "story": "오스트리아의 젊은 사제 요제프 모어가 1816년에 쓴 시에, 1818년 성탄 전야 오베른도르프 성 니콜라우스 교회 미사를 위해 프란츠 그루버가 곡을 붙였다. 이 노래는 그날 밤 그 교회에서 처음 불렸다. 찬송가에 실린 성구 참조는 누가복음 2:7–14과 앨마서 7:10–12이다.",
+    "story": "오스트리아 오베른도르프의 젊은 사제 요제프 모어가 쓴 시에, 교사이자 교회 오르간 연주자였던 친구 프란츠 그루버가 두 목소리와 기타 반주를 위한 곡을 붙였다. 1818년 성탄 전야 오베른도르프 교회 예배에서 그루버의 기타 반주로 두 사람이 이 노래를 처음 불렀다. 찬송가에 실린 성구 참조는 누가복음 2:7–14과 앨마서 7:10–12이다.",
     "sources": [
       {
         "label": "교회 · 찬송가 134장 “고요한 밤”",
         "url": "https://www.churchofjesuschrist.org/study/manual/hymns/silent-night?lang=kor"
+      },
+      {
+        "label": "교회 · 「프렌드」 1971년 12월: “The Tyrolese Song” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/1971/12/the-tyrolese-song?lang=eng"
       },
       {
         "label": "기타 · Wikipedia: Silent Night (영문)",
