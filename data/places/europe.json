@@ -405,5 +405,109 @@
       "nameEn": "Copenhagen",
       "country": "덴마크"
     }
+  },
+  {
+    "id": "hamburg",
+    "nameKo": "함부르크",
+    "nameEn": "Hamburg",
+    "kind": "city",
+    "coord": [
+      10,
+      53.55
+    ],
+    "certainty": "known",
+    "summary": "제2차 세계 대전 중 헬무트 휴베너가 친구들과 반나치 전단을 만들어 돌린 독일의 항구 도시.",
+    "background": "교회 역사 주제 「헬무트 휴베너」에 따르면 1925년 함부르크에서 태어난 휴베너는 지부 회원이었고, 1941년부터 연합국 라디오 방송 원고 등을 실은 전단을 만들어 칼하인츠 슈니베, 루돌프(우디) 바베 등과 함께 도시 곳곳에 돌렸다. 1942년 2월 게슈타포에 체포되었고, 8월 11일 베를린 특별 인민 재판소의 판사들 앞에서 재판을 받아 사형을 선고받았으며 10월 27일 처형되었다. 「성도들」 3권 27·28장이 이 이야기를 전한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 헬무트 휴베너",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/helmuth-hubener?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 27장 “키는 하나님께서 잡고 계십니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/27-god-is-at-the-helm?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 28장 “우리의 단합된 노력”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/28-our-united-efforts?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Hamburg (영문)",
+        "url": "https://en.wikipedia.org/wiki/Hamburg"
+      }
+    ],
+    "modern": {
+      "nameKo": "함부르크",
+      "nameEn": "Hamburg",
+      "country": "독일"
+    }
+  },
+  {
+    "id": "berlin",
+    "nameKo": "베를린",
+    "nameEn": "Berlin",
+    "kind": "city",
+    "coord": [
+      13.405,
+      52.52
+    ],
+    "certainty": "known",
+    "summary": "1946년 에즈라 태프트 벤슨 장로가 방문한 선교부 본부가 있던 독일의 수도.",
+    "background": "「성도들」 3권 32장에 따르면 벤슨 장로는 베를린의 선교부 본부를 방문해, 파울 랑하인리히와 선교사들이 천 명이 넘는 성도에게 음식과 옷, 연료와 거처를 마련하면서도 산더미 같은 계보 기록을 찾아낸 것에 깊은 감명을 받았다. 1942년 헬무트 휴베너가 처형된 곳도 베를린의 플뢰첸체 감옥이다(교회 역사 주제 「헬무트 휴베너」).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 32장 “형제와 자매”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 헬무트 휴베너",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/helmuth-hubener?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Berlin (영문)",
+        "url": "https://en.wikipedia.org/wiki/Berlin"
+      }
+    ],
+    "modern": {
+      "nameKo": "베를린",
+      "nameEn": "Berlin",
+      "country": "독일"
+    }
+  },
+  {
+    "id": "zelwagi",
+    "nameKo": "제우봉기",
+    "nameEn": "Zełwągi (Selbongen)",
+    "kind": "city",
+    "coord": [
+      21.49365,
+      53.80153
+    ],
+    "certainty": "known",
+    "summary": "1946년 에즈라 태프트 벤슨 장로가 군용 지프를 타고 찾아가 성도들에게 식량과 돈을 전한 폴란드의 마을.",
+    "background": "「성도들」 3권 32장에 따르면 독일 이름 셀봉겐으로 불리던 이 마을의 지부는 1929년 독일 최초의 후기 성도 집회소를 지었다. 전쟁 뒤 마을은 폴란드 땅이 되었고, 성도들은 서방의 원조를 받지 못한 채 힘겹게 살았다. 1946년 벤슨 장로는 비자를 얻어 이곳에 와서 집회에서 말씀하고 지부 회장에게 식량과 돈을 전했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 32장 “형제와 자매”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 에즈라 태프트 벤슨",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/ezra-taft-benson?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Zełwągi (Q197102)",
+        "url": "https://www.wikidata.org/wiki/Q197102"
+      }
+    ],
+    "modern": {
+      "nameKo": "제우봉기",
+      "nameEn": "Zełwągi",
+      "country": "폴란드",
+      "note": "바르미아마주리주"
+    }
   }
 ]

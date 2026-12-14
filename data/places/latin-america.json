@@ -214,5 +214,74 @@
       "country": "멕시코",
       "note": "치와와주 누에보카사스그란데스 근처"
     }
+  },
+  {
+    "id": "buenos-aires",
+    "nameKo": "부에노스아이레스",
+    "nameEn": "Buenos Aires",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -58.38194,
+      -34.59972
+    ],
+    "certainty": "known",
+    "summary": "1925년 성탄절 아침 멜빈 제이 밸라드 장로가 팔레르모 공원에서 선교 사업을 위해 남미를 헌납한 아르헨티나의 수도.",
+    "background": "「성도들」 3권 16장에 따르면 1920년대 초 독일에서 이주한 후기 성도들이 부에노스아이레스에서 모임을 하고 있었다. 제일회장단은 사도 멜빈 제이 밸라드와 칠십인 레이 엘 프랫, 룰론 에스 웰스를 보내 남미를 헌납하고 지부를 세우게 했다. 그들은 1925년 12월 12일 첫 침례를 주었고, 2주 뒤 성탄절 아침 팔레르모 공원에서 남미 대륙을 헌납했다. 아르헨티나 부에노스아이레스 성전은 1986년 1월 17일 헌납되었다(교회 성전 안내).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 16장 “하늘에도 기록되어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 아르헨티나 부에노스아이레스 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/buenos-aires-argentina-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Buenos Aires (Q1486)",
+        "url": "https://www.wikidata.org/wiki/Q1486"
+      }
+    ],
+    "modern": {
+      "nameKo": "부에노스아이레스",
+      "nameEn": "Buenos Aires",
+      "country": "아르헨티나"
+    }
+  },
+  {
+    "id": "sao-paulo",
+    "nameKo": "상파울루",
+    "nameEn": "São Paulo",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -46.63395,
+      -23.55039
+    ],
+    "certainty": "known",
+    "summary": "1978년 10월 30일 브라질 상파울루 성전이 헌납된 브라질의 도시.",
+    "background": "교회 성전 안내에 따르면 브라질 상파울루 성전은 1975년 3월 1일 발표되고 1978년 10월 30일 헌납되었다. 「성도들」 4권 19장은 같은 해 6월 신권과 성전 축복이 인종과 관계없이 모든 합당한 회원에게 주어진다는 계시가 발표된 뒤, 마르틴스 가족이 11월 이 성전에서 엔다우먼트를 받고 인봉되는 이야기를 전한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 19장 “가족으로 하나가 될 거란다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/19-united-as-a-family?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 브라질 상파울루 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/sao-paulo-brazil-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: São Paulo (Q174)",
+        "url": "https://www.wikidata.org/wiki/Q174"
+      }
+    ],
+    "modern": {
+      "nameKo": "상파울루",
+      "nameEn": "São Paulo",
+      "country": "브라질",
+      "note": "상파울루주"
+    }
   }
 ]

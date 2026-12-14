@@ -1,4 +1,4 @@
-const REGIONS = ['levant', 'egypt-sinai', 'mesopotamia', 'arabia', 'mediterranean', 'north-america', 'latin-america', 'europe', 'asia-pacific', 'unknown'];
+const REGIONS = ['levant', 'egypt-sinai', 'mesopotamia', 'arabia', 'mediterranean', 'north-america', 'latin-america', 'europe', 'africa', 'asia-pacific', 'unknown'];
 const SCRIPTURES = ['ot', 'nt', 'bom', 'dc', 'pgp'];
 
 // Every data file the app reads, grouped by Dataset key.

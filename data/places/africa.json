@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cape-coast",
+    "nameKo": "케이프코스트",
+    "nameEn": "Cape Coast",
+    "kind": "city",
+    "coord": [
+      -1.25,
+      5.1
+    ],
+    "certainty": "known",
+    "summary": "빌리 존슨이 교회가 들어오기 전부터 스스로 ‘후기 성도’라 부르는 교구들을 세워 선교사를 기다린 가나의 해안 도시.",
+    "background": "「성도들」 4권 11장에 따르면 가나의 빌리 존슨은 복음을 전하는 데 전념하려고 직장을 그만두고 아크라 남서쪽의 케이프코스트로 옮겨 교구를 시작했다. 1972년 무렵 그의 교구들에는 수백 명의 충실한 회원이 있었고(13장), 약 4천 명의 가나인이 자신들을 후기 성도라 불렀다(17장). 1978년 6월 그는 라디오 BBC 뉴스로 신권 계시 소식을 들었다(19장).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 11장 “다른 나라에서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 13장 “불멸의 지식”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/13-an-undying-knowledge?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 17장 “과거로 돌아가는 일은 없습니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/17-no-going-back?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 19장 “가족으로 하나가 될 거란다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/19-united-as-a-family?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Cape Coast (영문)",
+        "url": "https://en.wikipedia.org/wiki/Cape_Coast"
+      }
+    ],
+    "modern": {
+      "nameKo": "케이프코스트",
+      "nameEn": "Cape Coast",
+      "country": "가나",
+      "note": "중부 주"
+    }
+  }
+]

@@ -266,5 +266,39 @@
       "country": "미국",
       "note": "하와이주 마우이섬, 이아오밸리 어귀"
     }
+  },
+  {
+    "id": "yokohama",
+    "nameKo": "요코하마",
+    "nameEn": "Yokohama",
+    "kind": "city",
+    "coord": [
+      139.63806,
+      35.44417
+    ],
+    "certainty": "known",
+    "summary": "1901년 8월 일본에 온 첫 후기 성도 선교사들이 배에서 내린 항구.",
+    "background": "세계사 「선교사들이 일본에 도착하다」에 따르면 1901년 8월 12일 아침 엠프레스 오브 인디아호가 히버 제이 그랜트(당시 십이사도 정원회 일원), 루이스 에이 켈시, 호러스 에스 엔사인, 앨마 오 테일러를 태우고 요코하마 항에 들어왔다. 일본어를 하는 사람은 없었고, 선교는 더디게 진행되어 1924년까지 침례를 받은 일본인은 176명이었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 일본 「선교사들이 일본에 도착하다」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/japan/stories-of-faith/jp-01-missionaries-arrive-in-japan?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 히버 제이 그랜트",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/heber-j-grant?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Yokohama (영문)",
+        "url": "https://en.wikipedia.org/wiki/Yokohama"
+      }
+    ],
+    "modern": {
+      "nameKo": "요코하마",
+      "nameEn": "Yokohama",
+      "country": "일본",
+      "note": "가나가와현"
+    }
   }
 ]

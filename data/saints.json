@@ -1566,6 +1566,91 @@
     ]
   },
   {
+    "id": "saints-3-16",
+    "volume": 3,
+    "chapter": 16,
+    "titleKo": "하늘에도 기록되어",
+    "year": [
+      1925,
+      1926
+    ],
+    "placeIds": [
+      "buenos-aires"
+    ],
+    "summary": "부에노스아이레스의 독일 이민 성도들이 침례를 받고, 밸라드 장로가 남미를 헌납한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 16장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-27",
+    "volume": 3,
+    "chapter": 27,
+    "titleKo": "키는 하나님께서 잡고 계십니다",
+    "year": [
+      1941,
+      1942
+    ],
+    "placeIds": [
+      "hamburg"
+    ],
+    "summary": "함부르크 지부의 헬무트 휴베너와 친구들이 반나치 전단을 돌리다 체포된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/27-god-is-at-the-helm?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/27-god-is-at-the-helm?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-28",
+    "volume": 3,
+    "chapter": 28,
+    "titleKo": "우리의 단합된 노력",
+    "year": [
+      1942,
+      1942
+    ],
+    "placeIds": [
+      "hamburg"
+    ],
+    "summary": "함부르크 감옥의 휴베너와 친구들이 인민 재판소에서 재판을 받고, 휴베너가 처형된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/28-our-united-efforts?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 28장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/28-our-united-efforts?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-32",
+    "volume": 3,
+    "chapter": 32,
+    "titleKo": "형제와 자매",
+    "year": [
+      1946,
+      1947
+    ],
+    "placeIds": [
+      "zelwagi",
+      "berlin"
+    ],
+    "summary": "에즈라 태프트 벤슨 장로가 전쟁으로 폐허가 된 유럽을 다니며 성도들에게 구호품을 전한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-3-36",
     "volume": 3,
     "chapter": 36,
@@ -1639,7 +1724,9 @@
       1969
     ],
     "placeIds": [
-      "seoul"
+      "seoul",
+      "cape-coast",
+      "mexico-city"
     ],
     "summary": "황근옥과 송죽원 소녀들의 노래 그룹이 한국과 미국에서 사랑받고, 소녀들을 돕는 텐더 애플즈 재단이 세워진다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor",
@@ -1647,6 +1734,29 @@
       {
         "label": "교회 · 「성도들」 4권 11장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-13",
+    "volume": 4,
+    "chapter": 13,
+    "titleKo": "불멸의 지식",
+    "year": [
+      1971,
+      1972
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "mexico-city",
+      "cape-coast"
+    ],
+    "summary": "데리어스 그레이 등 흑인 성도들이 사도들을 만나고, 멕시코 성도들이 메사 성전에 가며, 케이프코스트의 교구들이 자란다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/13-an-undying-knowledge?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 13장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/13-an-undying-knowledge?lang=kor"
       }
     ]
   },
@@ -1693,6 +1803,28 @@
     ]
   },
   {
+    "id": "saints-4-17",
+    "volume": 4,
+    "chapter": 17,
+    "titleKo": "과거로 돌아가는 일은 없습니다",
+    "year": [
+      1975,
+      1976
+    ],
+    "placeIds": [
+      "cape-coast",
+      "new-orleans-la"
+    ],
+    "summary": "가나의 빌리 존슨과 나이지리아의 앤서니 오비나가 교회가 오기를 기다리며 신앙을 지킨다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/17-no-going-back?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 17장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/17-no-going-back?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-19",
     "volume": 4,
     "chapter": 19,
@@ -1702,7 +1834,9 @@
       1978
     ],
     "placeIds": [
-      "salt-lake-valley"
+      "salt-lake-valley",
+      "sao-paulo",
+      "cape-coast"
     ],
     "summary": "1978년 6월 모든 합당한 남성이 인종과 관계없이 신권을 받을 수 있다는 계시가 발표되고, 가나와 브라질 성도들이 기뻐한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/19-united-as-a-family?lang=kor",
