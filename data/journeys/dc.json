@@ -539,11 +539,11 @@
         "url": "https://rsc.byu.edu/field-white/church-britain-before-1840"
       },
       {
-        "label": "교회 · Global Histories: England Chronology (영문)",
+        "label": "교회 · 세계사: England Chronology (영문)",
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
       },
       {
-        "label": "교회 · Global Histories: “Opening the British Isles” (영문)",
+        "label": "교회 · 세계사: “Opening the British Isles” (영문)",
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-01-opening-the-british-isles?lang=eng"
       },
       {
@@ -762,11 +762,11 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/church-history-in-the-fulness-of-times/chapter-eighteen?lang=eng"
       },
       {
-        "label": "교회 · Global Histories: England Chronology (영문)",
+        "label": "교회 · 세계사: England Chronology (영문)",
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
       },
       {
-        "label": "교회 · Global Histories: “The United Brethren” (영문)",
+        "label": "교회 · 세계사: “The United Brethren” (영문)",
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-02-the-united-brethren?lang=eng"
       },
       {
@@ -778,12 +778,12 @@
   {
     "id": "dc-pioneer-trek",
     "collection": "dc",
-    "title": "개척자 행렬 (나부에서 솔트레이크 계곡으로)",
+    "title": "개척자 행렬 (나부에서 솔트레이크밸리으로)",
     "year": [
       1846,
       1847
     ],
-    "summary": "1846년 2월 성도들은 미시시피강을 건너 나부를 떠났고, 아이오와를 가로질러 가든 그로브와 마운트 피스가에 임시 정착지를 세우며 미주리 강가의 윈터쿼터스에 이르렀다. 1847년 4월 브리검 영이 이끈 선발 부대는 플랫 강 북쪽 기슭을 따라 포트래러미, 사우스 패스, 포트브리저를 지나 7월 24일 솔트레이크 계곡에 도착했다.",
+    "summary": "1846년 2월 성도들은 미시시피강을 건너 나부를 떠났고, 아이오와를 가로질러 가든 그로브와 마운트 피스가에 임시 정착지를 세우며 미주리 강가의 윈터쿼터스에 이르렀다. 1847년 4월 브리검 영이 이끈 선발 부대는 플랫 강 북쪽 기슭을 따라 래러미 요새, 사우스 패스, 포트브리저를 지나 7월 24일 솔트레이크밸리에 도착했다.",
     "certainty": "known",
     "links": [
       {
@@ -946,7 +946,7 @@
             40.77
           ]
         ],
-        "legNote": "플랫 강 북쪽 기슭 · 포트래러미 · 인디펜던스 록 · 사우스 패스 · 포트브리저 · 에코 캐니언"
+        "legNote": "플랫 강 북쪽 기슭 · 래러미 요새 · 인디펜던스 록 · 사우스 패스 · 포트브리저 · 에코 캐니언"
       },
       {
         "placeId": "salt-lake-valley",
@@ -1498,12 +1498,12 @@
   {
     "id": "dc-orson-hyde-mission",
     "collection": "dc",
-    "title": "올슨 하이드의 성지 헌납 여행 (나부에서 감람산으로)",
+    "title": "올슨 하이드의 성지 헌납 여행 (나부에서 감람 산으로)",
     "year": [
       1840,
       1841
     ],
-    "summary": "1840년 4월 나부를 떠난 올슨 하이드는 미국 동부를 거쳐 1841년 3월 리버풀에 도착했다. 런던에서 북해를 건너 로테르담과 독일을 지나 레겐스부르크에 머문 뒤, 도나우 강을 따라 흑해로 나가 콘스탄티노플, 스미르나(서머나, 오늘날 이즈미르), 베이루트를 거쳐 10월 자파(욥바)에 상륙했고, 10월 24일 감람산에서 성지를 헌납하는 기도를 드렸다. 그는 이집트와 트리에스테, 독일, 런던을 거쳐 1842년 12월 나부로 돌아왔다. 유럽과 지중해 구간은 조셉 스미스 문서의 지도를 따랐고, 미국과 영국 안의 선은 대략적이다.",
+    "summary": "1840년 4월 나부를 떠난 올슨 하이드는 미국 동부를 거쳐 1841년 3월 리버풀에 도착했다. 런던에서 북해를 건너 로테르담과 독일을 지나 레겐스부르크에 머문 뒤, 도나우 강을 따라 흑해로 나가 콘스탄티노플, 스미르나(서머나, 오늘날 이즈미르), 베이루트를 거쳐 10월 자파(욥바)에 상륙했고, 10월 24일 감람 산에서 성지를 헌납하는 기도를 드렸다. 그는 이집트와 트리에스테, 독일, 런던을 거쳐 1842년 12월 나부로 돌아왔다. 유럽과 지중해 구간은 조셉 스미스 문서의 지도를 따랐고, 미국과 영국 안의 선은 대략적이다.",
     "certainty": "known",
     "stops": [
       {
