@@ -1,10 +1,11 @@
 import { badgeWidth } from '../core/journey.js';
 import { pickPlace, shouldZoomIn } from '../core/pick.js';
-import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
+import { baseStyle, VECTOR_LAYER_IDS, COLORS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
 import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
 import { symbolKey, labelClass } from '../core/symbols.js';
 import { symbolParts, paintParts, SYMBOL_BOX, PAPER, WATER, INK } from './glyphs.js';
+const SEA_HALO = COLORS.water; // label halo: the sea colour
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
 // as the map. No DOM overlays that track coordinates.
@@ -236,7 +237,8 @@ function addPlaceLayers(map) {
       // busier places claim their label spot first
       'symbol-sort-key': ['-', 4, ['get', 'tier']],
     },
-    paint: { 'text-color': LABEL_COLOR, 'text-halo-color': PAPER, 'text-halo-width': 2, 'text-halo-blur': 0.3 },
+    // a solid halo in the sea colour: water lines and coasts never cross the glyphs (and it is barely seen on land)
+    paint: { 'text-color': LABEL_COLOR, 'text-halo-color': SEA_HALO, 'text-halo-width': 2.2, 'text-halo-blur': 0 },
   });
   // Selected place: its name larger and bold beside the crosshair, always shown.
   map.addLayer({
@@ -251,7 +253,7 @@ function addPlaceLayers(map) {
       'text-allow-overlap': true,
       'text-ignore-placement': true,
     },
-    paint: { 'text-color': INK, 'text-halo-color': PAPER, 'text-halo-width': 2.6, 'text-halo-blur': 0.2 },
+    paint: { 'text-color': INK, 'text-halo-color': SEA_HALO, 'text-halo-width': 2.8, 'text-halo-blur': 0 },
   });
 }
 
@@ -627,7 +629,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
       },
       paint: {
         'text-color': ['case', ['==', ['get', 'state'], 'todo'], '#555555', INK],
-        'text-halo-color': PAPER, 'text-halo-width': 2.2, 'text-halo-blur': 0.3,
+        'text-halo-color': SEA_HALO, 'text-halo-width': 2.4, 'text-halo-blur': 0,
       },
     });
   });

@@ -1,5 +1,5 @@
 // MapLibre style, d1 「동판 지도책」 (copperplate atlas): white plate paper, a light relief, pale blue seas
-// with three engraved water lines along every coast, faint modern borders only when zoomed in, and a
+// with two faint engraved water lines along every coast (z5–z8), faint modern borders only when zoomed in, and a
 // few Korean sea names. No roads, no modern place labels. Overlays (places, journeys) are added by map.js.
 const ESRI = 'https://server.arcgisonline.com/ArcGIS/rest/services';
 
@@ -8,21 +8,21 @@ export const GLYPHS = 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.p
 export const COLORS = {
   land: '#FBFBF8',
   water: '#E4ECF0',
-  waterLine: '#8FADBF',
+  waterLine: '#AFC4D1', // light blue-grey, never ink
   coast: '#5F8299',
   waterway: '#7FA3B8',
   border: '#C9CCC8',
   seaLabel: '#3F6E8A',
 };
 
-// Water lines (수선): offset into the water from each coast. Below zoom 5 the tiles are too coarse for
-// offset lines (coasts turn into staircases and tile seams show), so they fade out there.
+// Water lines (수선): two faint offset lines in the water along each coast, only at z5–z8. Below z5 the
+// tiles are too coarse (coasts turn into staircases); above z8 labels crowd the coast. They sit in the
+// base style, under every label and symbol, and are hidden with the rest of the vector base on satellite.
 const WATER_RINGS = [
-  { offset: 3.5, width: 0.7, opacity: 0.85 },
-  { offset: 7.5, width: 0.6, opacity: 0.5 },
-  { offset: 12, width: 0.5, opacity: 0.28 },
+  { offset: 4, width: 0.5, opacity: 0.45 },
+  { offset: 9, width: 0.45, opacity: 0.22 },
 ];
-const ringOpacity = (op) => ['interpolate', ['linear'], ['zoom'], 4.6, 0, 5.6, op];
+const ringOpacity = (op) => ['interpolate', ['linear'], ['zoom'], 4.6, 0, 5.2, op, 7.6, op, 8.2, 0];
 
 /** Layer ids shown only in the default (non-satellite) view. */
 export const VECTOR_LAYER_IDS = ['hillshade', 'water', ...WATER_RINGS.map((_, i) => `water-line-${i}`), 'coast', 'waterway', 'border', 'sea-label'];
@@ -76,7 +76,7 @@ export function baseStyle({ satellite = false } = {}) {
         layout: vis(map), paint: { 'fill-color': COLORS.water },
       },
       ...WATER_RINGS.map((r, i) => ({
-        id: `water-line-${i}`, type: 'line', source: 'ofm', 'source-layer': 'water', minzoom: 4.6,
+        id: `water-line-${i}`, type: 'line', source: 'ofm', 'source-layer': 'water', minzoom: 4.6, maxzoom: 8.2,
         layout: { ...vis(map), 'line-join': 'round' },
         paint: { 'line-color': COLORS.waterLine, 'line-width': r.width, 'line-offset': r.offset, 'line-opacity': ringOpacity(r.opacity) },
       })),
