@@ -107,10 +107,21 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     const p = map.project(lngLat);
     return { lngLat, x: p.x, y: p.y };
   }
-  function animatePlate(o, opening, ms) {
+  const FOLDED = { opacity: 0, transform: `scale(${PLATE_SCALE})` };
+  /**
+   * The plate as it is on screen right now, while it is still unfolding (null once open): the running
+   * animation's computed state, or folded when it has not started yet.
+   */
+  function plateMidway() {
+    if (!html.classList.contains('surface-zoom-in')) return null;
+    if (!anim) return { ...FOLDED };
+    const cs = getComputedStyle(plate);
+    return { opacity: Number(cs.opacity), transform: cs.transform === 'none' ? 'scale(1)' : cs.transform };
+  }
+  function animatePlate(o, opening, ms, from = null) {
     plate.style.transformOrigin = `${Math.round(o.x)}px ${Math.round(o.y)}px`;
-    const folded = { opacity: 0, transform: `scale(${PLATE_SCALE})` };
-    const open = { opacity: 1, transform: 'scale(1)' };
+    const folded = FOLDED;
+    const open = from || { opacity: 1, transform: 'scale(1)' };
     anim = plate.animate(opening ? [folded, open] : [open, folded], {
       duration: ms, easing: opening ? 'cubic-bezier(.22,.7,.25,1)' : 'cubic-bezier(.55,0,.8,.3)', fill: 'both',
     });
@@ -146,7 +157,8 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     return map.cameraForBounds(b, { padding: relativePadding(map, mapPadding(16)) });
   }
 
-  function zoomOut(s) {
+  /** `midway`: the plate's state when a zoom-in was cut short (plateMidway), so the fold starts there. */
+  function zoomOut(s, midway = null) {
     const reduced = reducedMotion();
     const tl = zoomTimeline('out', { reduced });
     const target = returnCamera(s, { reduced });
@@ -164,8 +176,14 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
       map.jumpTo({ zoom: map.getZoom() + THROUGH_ZOOM, around: o.lngLat });
     }
     zoomedIn = false;
+    if (midway && midway.opacity < 0.05) {
+      // the plate never showed: no fold, only the flight back
+      later(0, () => { if (target) map.flyTo({ ...target, duration: tl.fly[1], essential: true }); });
+      return tl.fly[1];
+    }
     html.classList.add('surface-zoom-out');
-    animatePlate(originNow(), false, tl.plate[1]).finished.then(() => { if (anim) { anim.cancel(); anim = null; } html.classList.remove('surface-zoom-out'); plate.style.transformOrigin = ''; }, () => {});
+    const foldMs = midway ? Math.max(120, Math.round(tl.plate[1] * midway.opacity)) : tl.plate[1];
+    animatePlate(originNow(), false, foldMs, midway).finished.then(() => { if (anim) { anim.cancel(); anim = null; } html.classList.remove('surface-zoom-out'); plate.style.transformOrigin = ''; }, () => {});
     later(tl.fly[0], () => { if (target) map.flyTo({ ...target, duration: tl.fly[1], essential: true }); });
     return tl.total;
   }
@@ -179,10 +197,11 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     if (s.surface === 'schematic') view.render();
     else map.resize();
     if (initial) return;
+    const midway = s.surface !== 'schematic' ? plateMidway() : null; // read before stopZoom cancels it
     stopZoom();
     let ms = 0;
     if (s.surface === 'schematic') ms = zoomIn(s);
-    else ms = zoomOut(s);
+    else ms = zoomOut(s, midway);
     live.textContent = ANNOUNCE[s.surface];
     const target = s.surface === 'schematic' ? view.heading : mapHeading;
     target.focus({ preventScroll: true });
