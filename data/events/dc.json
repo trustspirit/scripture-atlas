@@ -1883,5 +1883,57 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/19-united-as-a-family?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-zelph-mound",
+    "placeId": "zelph-mound-il",
+    "collection": "dc",
+    "year": [
+      1834,
+      1834
+    ],
+    "title": "시온 진영 대원들이 기록한 고분의 유골",
+    "text": "1834년 6월 초 시온 진영 대원 몇 사람이 일리노이강 근처의 높은 고분에 올라 흙을 파고 갈비뼈 사이에 돌화살촉이 박힌 유골을 발견했다. 참가자들의 일지를 바탕으로 나중에 편찬된 조셉 스미스의 역사는 조셉이 그 사람을 젤프라는 이름의 ‘백인 레이맨인’ 전사로 알게 되었다고 기록한다(조셉 스미스 문서, History A-1). 여러 참가자의 기록은 세부가 서로 다르다(BYU 스터디즈, 고드프리). 이는 참가자들이 말하고 기록한 내용이며, 교회는 몰몬경 사건의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않는다(「몰몬경의 지리」).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: History, 1838–1856, volume A-1, 483쪽 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/489"
+      },
+      {
+        "label": "BYU · BYU Studies: Godfrey, “The Zelph Story” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-zelph-story"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-emma-letter-1834",
+    "placeId": "mississippi-bank-il",
+    "collection": "dc",
+    "year": [
+      1834,
+      1834
+    ],
+    "title": "미시시피강 기슭에서 에머에게 쓴 편지",
+    "text": "1834년 6월 4일 이스라엘 진영은 미시시피강에 이르렀고, 조셉 스미스는 강둑에서 아내 에머에게 편지를 썼다(「성도들」 1권 18장). 편지에서 그는 행군 중에 “니파이인들이 누비던 평원을 거닐며 이따금 몰몬경의 역사를 이야기”했으며 한때 주님의 사랑을 받았던 백성들의 무덤을 돌아다녔다고 적었다(「몰몬경의 지리」에 실린 번역). 이는 조셉이 행군 중에 느낀 것을 적은 편지이며, 교회는 몰몬경 사건의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않는다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 4 June 1834 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-4-june-1834/1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 18장 “이스라엘 진영”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/18-the-camp-of-israel?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
   }
 ]

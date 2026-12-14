@@ -2034,5 +2034,83 @@
       "country": "미국",
       "note": "텍사스주, 멕시코 시우다드후아레스 맞은편"
     }
+  },
+  {
+    "id": "zelph-mound-il",
+    "nameKo": "일리노이강 기슭의 고분 (밸리시티 남쪽)",
+    "nameEn": "Naples-Russell Mound 8, Pike County, Illinois",
+    "kind": "mountain",
+    "coord": [
+      -90.64889,
+      39.69358
+    ],
+    "certainty": "probable",
+    "certaintyNote": "BYU 스터디즈의 고드프리 글은 1834년 기록의 고분을 밸리시티 남쪽 약 1.6km의 네이플스-러셀 8호 고분으로 본다.",
+    "summary": "1834년 6월 시온 진영 대원들이 올라가 유골을 발견했다고 기록한 일리노이주 파이크 군의 선사 시대 고분.",
+    "background": "시온 진영은 미주리로 가는 길에 일리노이강을 건너 이 지역을 지났다. BYU 스터디즈에 실린 고드프리의 글은 이 고분이 밸리시티에서 남쪽으로 약 1.6km 떨어진 네이플스-러셀 8호 고분이며, 미시시피강 유역의 전형적인 선사 시대 고분이라고 설명한다. 교회는 몰몬경 사건의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않는다(「몰몬경의 지리」).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Godfrey, “The Zelph Story” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-zelph-story"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: History, 1838–1856, volume A-1, 483쪽 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/489"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Naples Mound 8 (Q6964979)",
+        "url": "https://www.wikidata.org/wiki/Q6964979"
+      }
+    ],
+    "modern": {
+      "nameKo": "네이플스-러셀 8호 고분",
+      "nameEn": "Naples-Russell Mound 8",
+      "country": "미국",
+      "note": "일리노이주 파이크 군, 밸리시티 남쪽"
+    }
+  },
+  {
+    "id": "mississippi-bank-il",
+    "nameKo": "미시시피강 동쪽 기슭 (일리노이주 파이크 군)",
+    "nameEn": "East bank of the Mississippi, Pike County, Illinois",
+    "kind": "river",
+    "coord": [
+      -91.03,
+      39.45
+    ],
+    "certainty": "probable",
+    "certaintyNote": "편지는 미시시피강 기슭(파이크 군)에서 썼다고만 밝힌다. 진영이 미주리주 루이지애나 근처에서 강을 건넜으므로 그 맞은편 기슭에 대략 표시했다.",
+    "summary": "1834년 6월 4일 시온 진영이 도착해 강을 건너기 전에 머문 곳. 조셉 스미스는 이곳에서 에머에게 편지를 썼다.",
+    "background": "「성도들」 1권 18장에 따르면 이스라엘 진영은 행군을 시작한 지 한 달 만인 6월 4일 미시시피강에 이르렀다. 강폭은 1.6km가 넘었고 배는 한 척뿐이어서, 진영은 6월 5~6일 루이지애나(미주리주) 근처에서 차례로 강을 건넜다(「엔사인」 2005년 6월).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 18장 “이스라엘 진영”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/18-the-camp-of-israel?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 4 June 1834 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-4-june-1834/1"
+      },
+      {
+        "label": "교회 · 「엔사인」 2005년 6월: Baugh, “Joseph Smith and Zion’s Camp” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2005/06/joseph-smith-and-zions-camp?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: Louisiana, Missouri (영문)",
+        "url": "https://en.wikipedia.org/wiki/Louisiana,_Missouri"
+      }
+    ],
+    "modern": {
+      "nameKo": "미시시피강 동안 (파이크 군)",
+      "nameEn": "Mississippi River, Pike County",
+      "country": "미국",
+      "note": "추정 위치. 미주리주 루이지애나 맞은편."
+    }
   }
 ]
