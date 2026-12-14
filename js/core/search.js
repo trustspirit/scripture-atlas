@@ -2,6 +2,7 @@
 // type badge per row, opened with ↑↓ and Enter. Pure, no DOM. Respects the scripture and era filters.
 import { placeItems, includesAtBoundary } from './query.js';
 import { formatYear } from './commons.js';
+import { normalizeQuery } from './aliases.js';
 
 export const RESULT_TYPES = ['place', 'journey', 'event', 'saints', 'hymn'];
 export const TYPE_KO = { place: '장소', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가' };
@@ -16,7 +17,7 @@ const rank = (title, q) => (String(title).toLowerCase().startsWith(q) || String(
  * then journeys, events, 「성도들」 chapters and hymns; within a type, titles that start with the query first.
  */
 export function searchResults(index, ds, state, { limit = 40 } = {}) {
-  const q = String(state.query || '').trim().toLowerCase();
+  const q = normalizeQuery(state.query);
   if (!q) return [];
   const on = (c) => state.collections.has(c);
   const out = { place: [], journey: [], event: [], saints: [], hymn: [] };

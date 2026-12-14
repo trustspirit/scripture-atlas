@@ -1,0 +1,72 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { buildIndex, visiblePlaces, visibleJourneys } from '../js/core/query.js';
+import { searchResults } from '../js/core/search.js';
+import { ALIASES, normalizeQuery } from '../js/core/aliases.js';
+
+// Known wrong forms of the Church's official Korean terms (see the 공식 표기 rules); they must not return.
+const WRONG = [
+  [/모르몬/, '몰몬'],
+  [/제니프/, '지니프'],
+  [/솔트레이크 ?계곡/, '솔트레이크밸리'],
+  [/포트 ?래러미/, '래러미 요새'],
+  [/제 ?[34]니파이|제[34] 니파이/, '제 3 니파이 / 제 4 니파이'],
+  [/후기성도/, '후기 성도'],
+  [/봉헌/, '헌납'],
+  [/Global Histories/, '세계사'],
+  [/Church History Topics/, '교회 역사 주제'],
+  [/감람산/, '감람 산'],
+  [/더블유/, '더블류'],
+  [/[가-힣] F\. 스미스/, '조셉 에프 스미스'],
+];
+
+function* files(dir) {
+  for (const n of readdirSync(dir)) {
+    const p = join(dir, n);
+    if (statSync(p).isDirectory()) yield* files(p);
+    else if (/\.(json|js|html)$/.test(n)) yield p;
+  }
+}
+
+test('no known wrong Korean term forms in data, UI copy or index.html', () => {
+  const targets = [...files('data'), ...files('js/ui'), 'index.html'];
+  const hits = [];
+  for (const f of targets) {
+    const text = readFileSync(f, 'utf8');
+    for (const [re, official] of WRONG) {
+      const m = text.match(re);
+      if (m) hits.push(`${f}: "${m[0]}" → ${official}`);
+    }
+  }
+  assert.deepEqual(hits, []);
+});
+
+test('aliases map old spellings to official forms and never to themselves', () => {
+  for (const [from, to] of ALIASES) assert.notEqual(from, to);
+  assert.equal(normalizeQuery('  모르몬 트레일 '), '몰몬 트레일');
+  assert.equal(normalizeQuery('Global Histories'), '세계사');
+  assert.equal(normalizeQuery('예루살렘'), '예루살렘');
+  assert.equal(normalizeQuery(undefined), '');
+});
+
+const ds = {
+  places: [
+    { id: 'fl', nameKo: '래러미 요새', nameEn: 'Fort Laramie', coord: [1, 1] },
+    { id: 'sl', nameKo: '솔트레이크밸리', nameEn: 'Salt Lake Valley', coord: [2, 2] },
+  ],
+  events: [{ id: 'e1', placeId: 'sl', collection: 'dc', year: [1847, 1847], title: '개척자들이 솔트레이크밸리에 도착하다' }],
+  journeys: [{ id: 'j1', collection: 'dc', year: [1847, 1847], title: '몰몬 트레일', summary: '', stops: [{ placeId: 'fl' }, { placeId: 'sl' }] }],
+  hymns: [], saints: [],
+};
+const state = (query) => ({ collections: new Set(['dc']), yearRange: null, query });
+
+test('search still finds places, journeys and events by an old spelling', () => {
+  const idx = buildIndex(ds);
+  assert.deepEqual(visiblePlaces(idx, ds, state('포트래러미')).mapped.map(p => p.id), ['fl']);
+  assert.deepEqual(visiblePlaces(idx, ds, state('솔트레이크 계곡')).mapped.map(p => p.id), ['sl']);
+  assert.deepEqual(visibleJourneys(idx, ds, state('모르몬 트레일')).map(j => j.id), ['j1']);
+  const r = searchResults(idx, ds, state('솔트레이크 계곡'));
+  assert.deepEqual(r.map(x => `${x.type}:${x.id}`), ['place:sl', 'event:e1']);
+});

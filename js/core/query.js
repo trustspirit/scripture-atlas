@@ -1,4 +1,5 @@
 // Pure filtering/index helpers (no DOM).
+import { normalizeQuery } from './aliases.js';
 
 function push(map, key, value) {
   if (!map.has(key)) map.set(key, []);
@@ -61,7 +62,7 @@ export function placeCollection(index, ds, placeId, state) {
 }
 
 function matchesQuery(place, items, query) {
-  const q = query.trim().toLowerCase();
+  const q = normalizeQuery(query);
   if (!q) return true;
   const m = place.modern || {};
   const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, m.note,
@@ -96,7 +97,7 @@ export function visiblePlaces(index, ds, state) {
 
 /** Journeys passing the collection + era filters and the search query (title, summary, a stop's note or place names). */
 export function visibleJourneys(index, ds, state) {
-  const q = (state.query || '').trim().toLowerCase();
+  const q = normalizeQuery(state.query);
   return ds.journeys.filter(j => {
     if (!passes(j.collection, j.year, state)) return false;
     if (!q) return true;
