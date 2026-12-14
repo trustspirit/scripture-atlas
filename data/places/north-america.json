@@ -1222,5 +1222,393 @@
       "country": "미국",
       "note": "아이오와주 웨인군. 야영지는 사유지라 공개되지 않는다."
     }
+  },
+  {
+    "id": "council-bluffs-ia",
+    "nameKo": "카운슬블러프스",
+    "nameEn": "Council Bluffs, Iowa",
+    "coord": [
+      -95.85194,
+      41.23667
+    ],
+    "certainty": "known",
+    "summary": "1846년 몰몬 대대가 소집된 미주리 강 동쪽 기슭, 아이오와의 성도 정착 지역.",
+    "background": "나부를 떠난 성도들은 1846년 여름 미주리 강가의 카운슬블러프스 일대에 임시 정착지를 세웠다. 교회 사적지 글에 따르면 미군 제임스 앨런 대위가 브리검 영과 함께 지원자를 모집했고, 약 500명이 1년 복무를 지원해 이 지역에서 소집되었다. RSC의 Porter는 7월 1일 모스키토 크리크의 존 테일러 진영에서 앨런 대위와 지도자들의 회의가 열렸다고 적는다. 대대가 받은 급여는 성도들의 서부 이주 기금이 되었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 2장 “충분한 영광”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/02-glory-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Council Bluffs, Iowa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Council_Bluffs,_Iowa"
+      }
+    ],
+    "modern": {
+      "nameKo": "카운슬블러프스",
+      "nameEn": "Council Bluffs, Iowa",
+      "country": "미국",
+      "note": "아이오와주 포타와터미 군. 좌표는 시가지."
+    }
+  },
+  {
+    "id": "fort-leavenworth-ks",
+    "nameKo": "포트 레번워스",
+    "nameEn": "Fort Leavenworth",
+    "coord": [
+      -94.92111,
+      39.355
+    ],
+    "certainty": "known",
+    "summary": "몰몬 대대가 장비를 받고 산타페로 출발한 미주리 강가의 미군 요새.",
+    "background": "교회 역사 주제에 따르면 몰몬 대대는 1846년 7월 20일 캔자스준주의 포트 레번워스를 향해 떠났다. RSC의 Porter는 대대가 미주리 강 동쪽 기슭을 약 260km 행군한 뒤 8월 1일 배로 강을 건너 요새에 도착했고, 이곳에서 천막과 무기, 장비를 받았다고 설명한다. 사도들이 와서 대대원들이 받은 피복비 중 일부를 가족과 교회를 위해 모았다. 대대장 앨런 중령은 병이 들어 요새에 남았다가 8월 23일 세상을 떠났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "좌표 · Wikipedia: Fort Leavenworth (영문)",
+        "url": "https://en.wikipedia.org/wiki/Fort_Leavenworth"
+      }
+    ],
+    "modern": {
+      "nameKo": "포트 레번워스",
+      "nameEn": "Fort Leavenworth, Kansas",
+      "country": "미국",
+      "note": "캔자스주. 지금도 미 육군 기지."
+    }
+  },
+  {
+    "id": "santa-fe-nm",
+    "nameKo": "산타페",
+    "nameEn": "Santa Fe, New Mexico",
+    "coord": [
+      -105.93861,
+      35.6875
+    ],
+    "certainty": "known",
+    "summary": "몰몬 대대가 1846년 10월에 도착해 쿡 중령에게 지휘권이 넘어가고 병자들이 푸에블로로 보내진 곳.",
+    "background": "RSC의 Porter에 따르면 대대는 캔자스를 가로질러 현재의 콜로라도 남동쪽 모퉁이와 오클라호마 팬핸들 북서쪽 끝을 지나 1846년 10월 9일(선발대) 산타페에 도착했다. 이곳에서 필립 세인트 조지 쿡이 지휘를 맡았고, 행군을 계속할 수 없는 병자와 대부분의 여성·어린이는 브라운 대위의 분견대로 콜로라도 푸에블로에 보내졌다. 교회 사적지 글은 세 분견대가 푸에블로에서 겨울을 나고 훗날 솔트레이크로 갔다고 설명한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: Santa Fe, New Mexico (영문)",
+        "url": "https://en.wikipedia.org/wiki/Santa_Fe,_New_Mexico"
+      }
+    ],
+    "modern": {
+      "nameKo": "산타페",
+      "nameEn": "Santa Fe, New Mexico",
+      "country": "미국",
+      "note": "뉴멕시코주의 주도."
+    }
+  },
+  {
+    "id": "tucson-az",
+    "nameKo": "투손",
+    "nameEn": "Tucson, Arizona",
+    "coord": [
+      -110.97139,
+      32.22194
+    ],
+    "certainty": "known",
+    "summary": "몰몬 대대가 전투 없이 들어간 멕시코령 요새 마을, 현재 애리조나주.",
+    "background": "교회 역사 주제는 대대가 투손을 점령하라는 명령을 받았지만 한 번도 전투를 치르지 않았다고 설명한다. 대대가 출발할 무렵 투손은 멕시코령이었는데, 멕시코 병사들은 싸우지 않고 물러났고 주민들은 병사들에게 음식을 내주기도 했다. RSC의 Porter에 따르면 대대는 1846년 12월 16일 투손에 들어갔고, 쿡 중령은 주민과 재산을 존중하라고 지시했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "좌표 · Wikipedia: Tucson, Arizona (영문)",
+        "url": "https://en.wikipedia.org/wiki/Tucson,_Arizona"
+      }
+    ],
+    "modern": {
+      "nameKo": "투손",
+      "nameEn": "Tucson, Arizona",
+      "country": "미국",
+      "note": "애리조나주."
+    }
+  },
+  {
+    "id": "san-diego-ca",
+    "nameKo": "샌디에이고 (몰몬 대대 유적지)",
+    "nameEn": "San Diego, California",
+    "coord": [
+      -117.19407,
+      32.75427
+    ],
+    "certainty": "known",
+    "summary": "몰몬 대대가 1847년 1월 29일 도착한 태평양 연안의 마을, 지금은 교회의 몰몬 대대 유적지가 있다.",
+    "background": "교회 사적지 글에 따르면 1847년 1월 29일 약 330명이 해진 옷차림으로 샌디에이고에 들어섰고, 미군의 지휘 아래 약 3,200km를 행군한 뒤였다. RSC의 Porter는 대대가 그날 해 질 무렵 샌디에이고 선교원에 도착했다고 적는다. 전쟁은 이미 끝나 가고 있었으므로 대대원들은 샌디에이고, 샌루이스레이, 로스앤젤레스에 배치되었고 1847년 7월 1년 복무를 마쳤다. 현재 올드 타운에 있는 교회의 몰몬 대대 유적지가 그들의 봉사와 희생을 기린다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: Mormon Battalion Historic Site at San Diego (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/california/mormon-battalion-historic-site?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "좌표 · 교회 사적지 지도: Mormon Battalion Historic Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/california/mormon-battalion-historic-site?lang=eng#map"
+      }
+    ],
+    "modern": {
+      "nameKo": "샌디에이고 올드 타운",
+      "nameEn": "Old Town, San Diego",
+      "country": "미국",
+      "note": "캘리포니아주. 좌표는 교회의 몰몬 대대 유적지(2510 Juan St.)."
+    }
+  },
+  {
+    "id": "iowa-city-ia",
+    "nameKo": "아이오와시티",
+    "nameEn": "Iowa City, Iowa",
+    "coord": [
+      -91.49472,
+      41.62083
+    ],
+    "certainty": "known",
+    "summary": "1856년 손수레 부대가 서부로 여정을 시작한 철도 종착지.",
+    "background": "「성도들」 2권 15장에 따르면 영국에서 온 이주자들은 보스턴에서 기차를 타고 아이오와시티로 갔고, 이곳이 서부로 가는 여정의 출발점이었다. 그해 여름 이미 세 손수레 부대가 떠났고, 제임스 윌리의 네 번째 부대도 곧 출발할 참이었다. 뒤이어 도착한 이주자들은 에드워드 마틴과 제시 헤이븐의 두 손수레 부대와 두 우마차 부대로 나뉘어 7월 말과 8월 초에 출발했다. 손수레마다 다섯 명가량이 배정되었고, 각자 약 8kg의 개인 물품만 가져갈 수 있었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 15장 “평안할 때도 폭풍이 몰아칠 때도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/15-in-storms-and-in-calms?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 손수레 부대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/handcart-companies?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Iowa City, Iowa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Iowa_City,_Iowa"
+      }
+    ],
+    "modern": {
+      "nameKo": "아이오와시티",
+      "nameEn": "Iowa City, Iowa",
+      "country": "미국",
+      "note": "아이오와주 존슨 군."
+    }
+  },
+  {
+    "id": "fort-laramie-wy",
+    "nameKo": "포트래러미 (래러미 요새)",
+    "nameEn": "Fort Laramie",
+    "coord": [
+      -104.53586,
+      42.20917
+    ],
+    "certainty": "known",
+    "summary": "모르몬 트레일이 오리건 트레일과 만나는 노스플랫강가의 군 전초기지.",
+    "background": "「엔사인」 1979년 기사에 따르면 1847년 선발대는 플랫강 유역을 따라 약 960km(600마일)를 간 끝에 6월 초 포트래러미(래러미 요새)에 이르렀고, 이곳에서 플랫강을 남쪽으로 건너 오리건 트레일을 따라갔다. 「성도들」 2권 16장은 1856년 10월 마틴 손수레 부대가 플로렌스와 솔트레이크시티 중간에 있는 이 군 전초기지에 야영했다고 기록한다. 그때 이주자들의 식량은 줄어들고 있었고 분지에서 오는 구조대는 아직 보이지 않았다.",
+    "photos": [
+      {
+        "file": "Fort Laramie NHS-Gate.jpg",
+        "author": "Chris Light",
+        "license": "CC BY-SA 3.0",
+        "caption": "포트 래러미 국립 사적지 입구"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1979년 9월: “The Mormon Pioneer Trail, 1846–47” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/09/the-mormon-pioneer-trail-1846-47?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 16장 “의심하거나 절망하지 않고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/16-not-doubting-nor-despairing?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Fort Laramie National Historic Site (영문)",
+        "url": "https://en.wikipedia.org/wiki/Fort_Laramie_National_Historic_Site"
+      }
+    ],
+    "modern": {
+      "nameKo": "포트 래러미 국립 사적지",
+      "nameEn": "Fort Laramie National Historic Site",
+      "country": "미국",
+      "note": "와이오밍주 고션 군."
+    }
+  },
+  {
+    "id": "martins-cove-wy",
+    "nameKo": "마틴스코브",
+    "nameEn": "Martin’s Cove",
+    "coord": [
+      -107.23833,
+      42.45417
+    ],
+    "certainty": "known",
+    "summary": "1856년 11월 마틴 손수레 부대가 눈보라를 피해 머문 스위트워터 강가의 골짜기.",
+    "background": "교회 사적지 안내에 따르면 1856년 11월 4일 영국 제도에서 온 약 500명의 마틴 손수레 부대는 구조대와 함께 차가운 스위트워터강을 건너 이 골짜기에 천막을 쳤고, 11월 9일까지 병자들을 실어 갈 우마차를 기다렸다. 「성도들」 2권 16장은 한 이주자가 이곳을 “발 디딜 틈 없는 무덤”이라고 묘사했다고 전한다. 구조대원 세 명이 모든 사람을 업어 건넸다는 이야기는 교회 역사 주제와 BYU Studies의 Orton이 지적하듯 여러 기록마다 세부가 다르고 미화된 면이 있다. 현재 교회의 방문자 센터와 기념물이 있다.",
+    "photos": [
+      {
+        "file": "MartinsCove.JPG",
+        "author": "Ryan Reeder",
+        "license": "Public domain",
+        "caption": "마틴스코브 (2004년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 사적지: Martin’s Cove: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/martins-cove?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 16장 “의심하거나 절망하지 않고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/16-not-doubting-nor-despairing?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 손수레 부대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/handcart-companies?lang=kor"
+      },
+      {
+        "label": "BYU · BYU Studies: Orton, “The Martin Handcart Company at the Sweetwater: Another Look” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-martin-handcart-company-at-the-sweetwater-another-look/"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Remembering Handcart Pioneers in the Sweetwater Valley” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/wyoming/discover/remembering-handcart-pioneers-in-the-sweetwater-valley?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: Martin’s Cove (영문)",
+        "url": "https://en.wikipedia.org/wiki/Martin%27s_Cove"
+      }
+    ],
+    "modern": {
+      "nameKo": "마틴스코브 (모르몬 트레일 사적지)",
+      "nameEn": "Martin’s Cove: Mormon Trail Site",
+      "country": "미국",
+      "note": "와이오밍주 내트로나 군, 데블스게이트 서쪽."
+    }
+  },
+  {
+    "id": "sixth-crossing-wy",
+    "nameKo": "식스 크로싱",
+    "nameEn": "Sixth Crossing",
+    "coord": [
+      -108.17844,
+      42.53942
+    ],
+    "certainty": "known",
+    "summary": "모르몬 트레일이 스위트워터강을 여섯 번째로 건너는 곳으로, 1856년 10월 21일 윌리 손수레 부대가 첫 구조 우마차를 만났다.",
+    "background": "교회 사적지 안내에 따르면 모르몬 트레일이 스위트워터강을 여섯 번째로 건너는 곳이라 이 이름이 붙었다. 1856년 10월 19일 심한 눈보라가 와이오밍 평원을 덮쳤고, 영국 제도에서 온 약 400명의 윌리 손수레 부대는 이틀 뒤인 10월 21일 이곳에서 조지 디 그랜트 구조대의 첫 우마차를 만났다. 구조 후에도 몇몇 부대원이 이곳에서 숨졌고, 구조대는 생존자들이 남은 435km를 지나 11월 9일까지 솔트레이크시티에 도착하도록 도왔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 사적지: Sixth Crossing: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/sixth-crossing?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Remembering Handcart Pioneers in the Sweetwater Valley” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/wyoming/discover/remembering-handcart-pioneers-in-the-sweetwater-valley?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 손수레 부대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/handcart-companies?lang=kor"
+      },
+      {
+        "label": "좌표 · 교회 사적지 지도: Sixth Crossing 방문자 센터 (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/sixth-crossing?lang=eng#map"
+      }
+    ],
+    "modern": {
+      "nameKo": "식스 크로싱 (모르몬 트레일 사적지)",
+      "nameEn": "Sixth Crossing: Mormon Trail Site",
+      "country": "미국",
+      "note": "와이오밍주 프리몬트 군. 좌표는 방문자 센터이며, 실제 도하 지점은 남서쪽 약 5km."
+    }
+  },
+  {
+    "id": "rock-creek-hollow-wy",
+    "nameKo": "록 크리크 할로",
+    "nameEn": "Rock Creek Hollow",
+    "coord": [
+      -108.62385,
+      42.44028
+    ],
+    "certainty": "known",
+    "summary": "1856년 10월 윌리 손수레 부대가 눈보라 속에 로키리지를 넘은 뒤 머문 야영지.",
+    "background": "교회 사적지 안내에 따르면 록 크리크 할로는 약 5km에 걸쳐 180m를 오르는 험한 구간인 로키리지 서쪽의 야영지였다. 1856년 10월 23일 윌리 부대는 눈보라 속에 로키리지를 넘었고, 어떤 이들은 가족과 동료를 돕기 위해 그 길을 여러 번 오갔다. 부대는 10월 25일 이곳을 떠나기 전에 15명을 묻었다. 1933년에 세운 기념비는 13명이 묻힌 합장 묘를 기리지만 실제 묘의 위치는 알려지지 않았다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 사적지: Rock Creek Hollow: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/rock-creek-hollow-mormon-trail-site?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Remembering Handcart Pioneers in the Sweetwater Valley” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/wyoming/discover/remembering-handcart-pioneers-in-the-sweetwater-valley?lang=eng"
+      },
+      {
+        "label": "좌표 · 교회 사적지 지도: Rock Creek Hollow (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/rock-creek-hollow-mormon-trail-site?lang=eng#map"
+      }
+    ],
+    "modern": {
+      "nameKo": "록 크리크 할로 (모르몬 트레일 사적지)",
+      "nameEn": "Rock Creek Hollow: Mormon Trail Site",
+      "country": "미국",
+      "note": "와이오밍주 프리몬트 군, 랜더 남쪽."
+    }
   }
 ]

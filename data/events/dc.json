@@ -822,5 +822,305 @@
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-battalion-muster",
+    "placeId": "council-bluffs-ia",
+    "collection": "dc",
+    "year": [
+      1846,
+      1846
+    ],
+    "title": "몰몬 대대 소집",
+    "text": "1846년 6월 미군 장교들이 아이오와의 성도 진영을 찾아와 1년간 복무할 500명을 모집했다. 처음에는 정부에 대한 의심이 컸지만, 브리검 영과 지도자들이 대대 소집을 지지하자 약 500명이 지원했다. 다섯 개 중대가 카운슬블러프스 지역에서 소집되었고, 30여 명의 여성과 40여 명의 어린이가 동행했다. 교회 역사 주제는 대대가 7월 20일 포트 레번워스로 출발하고 이틀 뒤 한 중대가 뒤따랐다고 전하며, 교회 역사 지도 6과 RSC의 Porter는 출발일을 7월 21일로 적는다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 2장 “충분한 영광”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/02-glory-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 3장 “주의 말씀과 뜻”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/03-word-and-will-of-the-lord?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-battalion-leavenworth",
+    "placeId": "fort-leavenworth-ks",
+    "collection": "dc",
+    "year": [
+      1846,
+      1846
+    ],
+    "title": "포트 레번워스에서 장비를 받다",
+    "text": "대대는 8월 1일 미주리 강을 건너 포트 레번워스에 도착해 천막과 무기, 장비를 받았다. 대대원들은 피복비 중 5,192달러를 가족과 교회를 위해 사도들에게 맡겼다. 8월 13일부터 중대들이 산타페로 출발했고, 대대장 앨런 중령은 8월 23일 요새에서 세상을 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-battalion-santa-fe",
+    "placeId": "santa-fe-nm",
+    "collection": "dc",
+    "year": [
+      1846,
+      1846
+    ],
+    "title": "산타페 도착과 푸에블로 분견대",
+    "text": "대대 선발대는 1846년 10월 9일 산타페에 도착했다. 이곳에서 쿡 중령이 지휘를 맡았고, 병자와 대부분의 여성·어린이는 브라운 대위의 분견대로 10월 18일 콜로라도 푸에블로로 떠났다. 쿡이 이끄는 본대는 10월 19일 캘리포니아로 출발했다. 앞서 아칸소 강가에서, 그리고 뒤에 리오그란데 강가에서 보낸 분견대까지 세 분견대가 푸에블로에서 겨울을 났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-battalion-tucson",
+    "placeId": "tucson-az",
+    "collection": "dc",
+    "year": [
+      1846,
+      1846
+    ],
+    "title": "투손 입성",
+    "text": "대대는 산페드로강에서 들소 떼의 공격을 받은 뒤 물이 거의 없는 땅을 지나 투손으로 향했다. 멕시코 수비대는 싸우지 않고 물러났고, 대대는 1846년 12월 16일 투손에 들어갔다. 교회 역사 주제는 대대가 한 번도 전투를 치르지 않았다고 강조한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코-미국 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mexican-american-war?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-battalion-san-diego",
+    "placeId": "san-diego-ca",
+    "collection": "dc",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "태평양에 이른 몰몬 대대",
+    "text": "1847년 1월 29일 대대는 샌디에이고 선교원에 도착했다. 쿡 중령은 이튿날 날짜의 명령서에서 대대의 행군을 치하했다. 대대원들은 샌디에이고, 샌루이스레이, 로스앤젤레스에 배치되었다가 1847년 7월 제대했고, 약 80명은 재입대했다. 퇴역 군인들은 여러 길로 동쪽의 가족을 찾아갔으며, 일부는 서터 제재소에서 일하다 1848년 금이 발견되는 자리에 있었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: Mormon Battalion Historic Site at San Diego (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/california/mormon-battalion-historic-site?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 5장 “숨 막히게 무거운 마음”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-handcart-iowa-city",
+    "placeId": "iowa-city-ia",
+    "collection": "dc",
+    "year": [
+      1856,
+      1856
+    ],
+    "title": "손수레 부대 출발",
+    "text": "1856년 손수레를 이용한 이주가 시작되었다. 영구 이주 기금의 지원을 받은 영국 성도들은 기차로 아이오와시티에 도착해 손수레를 마련했다. 제임스 윌리의 부대가 먼저 떠났고, 에드워드 마틴과 제시 헤이븐의 손수레 부대와 두 우마차 부대가 7월 말과 8월 초에 이곳을 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 15장 “평안할 때도 폭풍이 몰아칠 때도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/15-in-storms-and-in-calms?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 손수레 부대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/handcart-companies?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-handcart-florence",
+    "placeId": "winter-quarters-ne",
+    "collection": "dc",
+    "year": [
+      1856,
+      1856
+    ],
+    "title": "플로렌스에서의 결정",
+    "text": "8월 말 부대들은 옛 윈터쿼터스 자리에서 가까운 플로렌스에 멈추었다. 프랭클린 리차즈는 늦은 출발이 위험하다고 경고하며 플로렌스에서 겨울을 나도 된다고 했지만, 대다수 이주자는 계속 가기로 했다. 윌리 부대도 2주 전 같은 고민 끝에 길을 계속 가기로 했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 15장 “평안할 때도 폭풍이 몰아칠 때도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/15-in-storms-and-in-calms?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-martin-fort-laramie",
+    "placeId": "fort-laramie-wy",
+    "collection": "dc",
+    "year": [
+      1856,
+      1856
+    ],
+    "title": "포트래러미의 마틴 부대",
+    "text": "첫 구조대들이 동쪽으로 길을 재촉할 무렵, 마틴 손수레 부대는 래러미 요새(포트래러미)에 야영했다. 식량은 줄어들고 있었고, 마틴 부장은 요새를 떠난 뒤 하루 밀가루 배급량을 4분의 3으로 줄였다. 10월 19일 부대는 노스플랫강을 건넜고, 그날 겨울 폭풍이 닥쳤다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 16장 “의심하거나 절망하지 않고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/16-not-doubting-nor-despairing?lang=kor"
+      },
+      {
+        "label": "BYU · BYU Studies: Orton, “The Martin Handcart Company at the Sweetwater: Another Look” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-martin-handcart-company-at-the-sweetwater-another-look/"
+      }
+    ]
+  },
+  {
+    "id": "dc-martins-cove",
+    "placeId": "martins-cove-wy",
+    "collection": "dc",
+    "year": [
+      1856,
+      1856
+    ],
+    "title": "마틴스코브",
+    "text": "10월 31일 마틴 부대는 조지 디 그랜트의 구조대를 만났다. 11월 4일 부대는 구조대의 도움으로 스위트워터강을 건너 바람을 피할 수 있는 골짜기에 천막을 쳤고, 그곳은 훗날 마틴스코브라고 불렸다. 11월 9일 날이 개자 손수레 대부분을 남겨 두고 서쪽으로 출발했으며, 생존자들은 11월 30일 솔트레이크시티에 도착했다. 부대에서 백 명이 넘는 사람이 목숨을 잃었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 16장 “의심하거나 절망하지 않고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/16-not-doubting-nor-despairing?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지: Martin’s Cove: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/martins-cove?lang=eng"
+      },
+      {
+        "label": "BYU · BYU Studies: Orton, “The Martin Handcart Company at the Sweetwater: Another Look” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-martin-handcart-company-at-the-sweetwater-another-look/"
+      }
+    ]
+  },
+  {
+    "id": "dc-willie-sixth-crossing",
+    "placeId": "sixth-crossing-wy",
+    "collection": "dc",
+    "year": [
+      1856,
+      1856
+    ],
+    "title": "윌리 부대와 첫 구조 우마차",
+    "text": "1856년 10월 19일 눈보라 속에서도 윌리 손수레 부대는 스위트워터강의 여섯 번째 도하 지점으로 나아갔다. 이틀 뒤인 10월 21일 솔트레이크시티에서 보낸 구조 우마차들이 이곳에 도착해 식량과 옷을 건넸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 사적지: Sixth Crossing: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/sixth-crossing?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Remembering Handcart Pioneers in the Sweetwater Valley” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/wyoming/discover/remembering-handcart-pioneers-in-the-sweetwater-valley?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-willie-rock-creek",
+    "placeId": "rock-creek-hollow-wy",
+    "collection": "dc",
+    "year": [
+      1856,
+      1856
+    ],
+    "title": "로키리지와 록 크리크 할로",
+    "text": "10월 23일 윌리 부대는 심한 눈보라 속에 로키리지를 넘어 록 크리크 할로에 야영했다. 부대는 10월 25일 이곳을 떠나기 전 15명을 묻었고, 구조대의 도움으로 사우스패스를 넘어 11월 9일 솔트레이크시티에 도착했다. 1994년 고든 비 힝클리 회장이 이곳을 헌납했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 사적지: Rock Creek Hollow: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/rock-creek-hollow-mormon-trail-site?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Remembering Handcart Pioneers in the Sweetwater Valley” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/wyoming/discover/remembering-handcart-pioneers-in-the-sweetwater-valley?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-handcart-rescue-call",
+    "placeId": "salt-lake-valley",
+    "collection": "dc",
+    "year": [
+      1856,
+      1856
+    ],
+    "title": "브리검 영의 구조 요청",
+    "text": "1856년 10월 4일 프랭클린 리차즈가 아직 천 명이 넘는 이주자가 로키산맥 동편에 있다고 보고하자, 브리검 영은 이튿날 예배에서 그들을 구해야 한다고 촉구했다. 감독들은 노새와 물품을 모았고, 여성들은 담요와 옷을 모았으며, 이틀 뒤 오십여 명의 남성과 스무 대의 우마차가 구조에 나섰다. 300명이 넘는 구조대원의 도움으로 1,200명이 넘는 사람이 목숨을 구했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 15장 “평안할 때도 폭풍이 몰아칠 때도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/15-in-storms-and-in-calms?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 16장 “의심하거나 절망하지 않고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/16-not-doubting-nor-despairing?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 손수레 부대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/handcart-companies?lang=kor"
+      }
+    ]
   }
 ]
