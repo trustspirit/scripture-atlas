@@ -230,7 +230,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
   function openResult(r) {
     if (!r) return;
     if (r.type === 'journey') { store.set({ selectedJourneyId: r.journeyId, step: 0, player: false, view: 'journeys' }); return; }
-    if (!r.placeId) return;
+    // a chapter or hymn tied to no place opens where it is published (복음 자료실)
+    if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
     store.set({ selectedPlaceId: r.placeId });
     const p = index.placeById.get(r.placeId);
     if (p && p.coord && store.get().surface === 'map') map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600, padding: mapPadding() });
@@ -260,7 +261,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       }, [
         el('span', { class: `badge badge--${r.type}`, text: TYPE_KO[r.type] }),
         el('span', { class: 'sr__t', text: r.title }),
-        r.meta ? el('span', { class: 'sr__m', text: r.meta }) : null,
+        r.meta || (!r.placeId && r.url) ? el('span', { class: 'sr__m', text: [r.meta, !r.placeId && r.url ? '복음 자료실에서 열기 ↗' : ''].filter(Boolean).join(' · ') }) : null,
       ]);
       row.addEventListener('click', () => { active = i; paintActive(); openResult(r); });
       return row;

@@ -12,7 +12,7 @@ const has = (s, q) => typeof s === 'string' && includesAtBoundary(s.toLowerCase(
 const rank = (title, q) => (String(title).toLowerCase().startsWith(q) || String(title).toLowerCase().includes(` ${q}`) ? 0 : 1);
 
 /**
- * Results for `state.query`: [{type, id, title, meta, collection, placeId?, journeyId?}], places first,
+ * Results for `state.query`: [{type, id, title, meta, collection, placeId?, journeyId?, url?}], places first,
  * then journeys, events, 「성도들」 chapters and hymns; within a type, titles that start with the query first.
  */
 export function searchResults(index, ds, state, { limit = 40 } = {}) {
@@ -50,14 +50,14 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
     for (const c of ds.saints) {
       const label = `${c.volume}권 ${c.chapter}장`;
       if (!inRange(c.year, state.yearRange) || !(has(c.titleKo, q) || has(`${label} ${c.titleKo}`, q))) continue;
-      out.saints.push({ type: 'saints', id: c.id, placeId: (c.placeIds || [])[0] || null, title: c.titleKo, meta: label, collection: 'saints' });
+      out.saints.push({ type: 'saints', id: c.id, placeId: (c.placeIds || [])[0] || null, url: c.url || null, title: c.titleKo, meta: label, collection: 'saints' });
     }
   }
   if (on('hymns')) {
     for (const h of ds.hymns) {
       const no = h.numbers && h.numbers.ko ? `${h.numbers.ko}장` : '';
       if (![h.titleKo, h.titleEn, no ? `${no} ${h.titleKo}` : null].some(s => has(s, q))) continue;
-      out.hymn.push({ type: 'hymn', id: h.id, placeId: ((h.places || [])[0] || {}).placeId || null, title: h.titleKo, meta: [no, h.titleEn].filter(Boolean).join(' · '), collection: 'hymns' });
+      out.hymn.push({ type: 'hymn', id: h.id, placeId: ((h.places || [])[0] || {}).placeId || null, url: h.url || null, title: h.titleKo, meta: [no, h.titleEn].filter(Boolean).join(' · '), collection: 'hymns' });
     }
   }
   const list = [];

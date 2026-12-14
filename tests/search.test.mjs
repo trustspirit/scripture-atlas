@@ -54,3 +54,14 @@ test('arrow keys wrap through the list', () => {
   assert.equal(stepActive(1, 1, 0), -1);
   assert.equal(TYPE_KO.saints, '「성도들」');
 });
+
+test('chapters and hymns carry their 복음 자료실 link (for results tied to no place)', async () => {
+  const { searchResults } = await import('../js/core/search.js');
+  const { loadAllFromDisk } = await import('./helpers.mjs');
+  const { buildIndex, withContent } = await import('../js/core/query.js');
+  const ds = withContent(loadAllFromDisk('.'));
+  const index = buildIndex(ds);
+  const state = { query: '성도들아', collections: new Set(ds.collections.map(c => c.id)), yearRange: null };
+  const hymn = searchResults(index, ds, state).find(r => r.type === 'hymn');
+  assert.ok(hymn && /churchofjesuschrist\.org/.test(hymn.url));
+});
