@@ -1,5 +1,6 @@
 import { placeItems, placeCollection } from '../core/query.js';
 import { googleMapsUrl, googleSatelliteUrl, formatYear } from '../core/commons.js';
+import { placeFacts, modernLabel, formatCoord } from '../core/placefacts.js';
 import { collectSources } from '../core/sources.js';
 import { el, refEl } from './dom.js';
 import { sourceGroupsEl } from './sources.js';
@@ -139,26 +140,36 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   if (!mobile) top.push(photo);
 
   const intro = [];
-  if (mobile && photo) intro.push(photo);
+  // Info table (d3 「박물관 도록」): 경전 · 사건 연대 · 오늘날 · 위치 — over every scripture, whatever is filtered.
+  const all = placeItems(index, placeId, { collections: new Set(ds.collections.map(c => c.id)), yearRange: null });
+  const facts = placeFacts(all, ds.collections.map(c => c.id));
+  const row = (k, v) => [el('dt', { text: k }), el('dd', {}, v)];
+  const rows = [];
+  if (facts.collections.length) {
+    rows.push(...row('경전', facts.collections.map(id => {
+      const c = colorOf.get(id);
+      return el('span', { class: 'pc-facts__col' }, [el('span', { class: 'sw', style: `--c:${c ? c.color : '#1B1E23'}`, 'aria-hidden': 'true' }), c ? c.nameKo : id]);
+    })));
+  }
+  if (facts.year) rows.push(...row('사건 연대', [el('span', { class: 'num', text: formatYear(facts.year, facts.circa) })]));
   if (place.modern) {
     const m = place.modern;
-    intro.push(el('dl', { class: 'pc-modern' }, [
-      el('dt', { text: '오늘날' }),
-      el('dd', {}, [
-        el('b', { text: `${m.nameKo}${m.nameEn ? ` (${m.nameEn})` : ''}` }),
-        el('span', { text: ` · ${m.country}` }),
-        m.note ? el('span', { class: 'pc-note', text: m.note }) : null,
-      ]),
+    rows.push(...row('오늘날', [
+      el('b', { text: modernLabel(m) }),
+      m.country ? el('span', { text: ` · ${m.country}` }) : null,
+      m.note ? el('span', { class: 'pc-note', text: m.note }) : null,
     ]));
   }
+  rows.push(...row('위치', [
+    CERTAINTY_BADGE[place.certainty] ? el('span', { class: 'pc-badge', text: CERTAINTY_BADGE[place.certainty] }) : null,
+    place.coord ? el('span', { class: 'num', text: `${CERTAINTY_BADGE[place.certainty] ? ' ' : ''}${formatCoord(place.coord)} ` }) : (CERTAINTY_BADGE[place.certainty] ? null : el('span', { text: '지도에 표시하지 않음' })),
+    place.coord ? link('Google 지도 ↗', googleMapsUrl(place.coord), 'link pc-facts__g') : null,
+    // the note (e.g. "학자들의 제안 위치이며 교회 공식 위치가 아닙니다.") stays visible, never collapsed
+    place.certaintyNote ? el('span', { class: 'pc-note', text: place.certaintyNote }) : null,
+  ]));
+  intro.push(el('dl', { class: 'pc-facts' }, rows));
+  if (mobile && photo) intro.push(photo); // phones: the table first, so it shows at the half snap
 
-  if (CERTAINTY_BADGE[place.certainty]) {
-    // The note (e.g. "학자들의 제안 위치이며 교회 공식 위치가 아닙니다.") stays visible, never collapsed.
-    intro.push(el('div', { class: 'pc-cert' }, [
-      el('span', { class: 'pc-badge', text: CERTAINTY_BADGE[place.certainty] }),
-      place.certaintyNote ? el('p', { class: 'pc-cert__note', text: place.certaintyNote }) : null,
-    ]));
-  }
   if (place.summary) intro.push(el('p', { class: 'pc-summary', text: place.summary }));
 
   const parts = [el('div', { class: 'pc-intro', 'data-nav': '요약' }, intro)];
