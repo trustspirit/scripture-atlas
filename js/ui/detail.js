@@ -62,15 +62,51 @@ function section(title, children, count, nav = title) {
   ]);
 }
 
-/** Drawer header: kicker (collection colour square + "장소 · 신약전서") and a borderless × (44×44). */
-export function drawerBar(kind, col, onClose, closeLabel) {
+/** Copies the page's deep link (the hash names the open place) and says so on the button for 2 s. */
+function copyLinkButton() {
+  const text = el('span', { class: 'pc-copy__t', text: '링크 복사' });
+  const live = el('span', { class: 'sr-only', role: 'status', 'aria-live': 'polite' });
+  const b = el('button', { class: 'pc-copy', type: 'button', title: '이 장소로 바로 오는 링크를 복사합니다' }, [icon('link'), text, live]);
+  let timer = 0;
+  const done = (msg) => {
+    text.textContent = msg; live.textContent = msg;
+    clearTimeout(timer);
+    timer = setTimeout(() => { text.textContent = '링크 복사'; live.textContent = ''; }, 2000);
+  };
+  b.addEventListener('click', async () => {
+    const url = location.href;
+    try {
+      await navigator.clipboard.writeText(url);
+      done('복사했습니다');
+    } catch {
+      // no clipboard permission (e.g. an insecure origin): select the link in a prompt-free fallback
+      const ta = el('textarea', { class: 'sr-only', 'aria-hidden': 'true' });
+      ta.value = url;
+      document.body.append(ta);
+      ta.select();
+      const ok = document.execCommand && document.execCommand('copy');
+      ta.remove();
+      done(ok ? '복사했습니다' : '복사하지 못했습니다');
+    }
+  });
+  return b;
+}
+
+/**
+ * Drawer header (d1): kicker (colour square + "장소 · 신약전서"), 링크 복사 and a borderless × on one line.
+ * On phones it is the sheet's drag handle area too.
+ */
+export function drawerBar(kind, col, onClose, closeLabel, { copy = true } = {}) {
   const close = el('button', { class: 'drawer__close', type: 'button', 'aria-label': closeLabel }, [icon('close')]);
   close.addEventListener('click', onClose);
-  return el('div', { class: 'drawer__bar' }, [
+  return el('div', { class: 'drawer__bar sheet-drag' }, [
     el('span', { class: 'drawer__kicker' }, [
       col ? el('span', { class: 'sw', style: `--c:${col.color}`, 'aria-hidden': 'true' }) : null,
-      el('span', {}, [el('b', { text: kind }), col ? ` · ${col.nameKo}` : null]),
+      el('b', { text: kind }),
+      col ? el('span', { class: 'drawer__col', text: col.nameKo }) : null,
     ]),
+    el('span', { class: 'drawer__sp' }),
+    copy ? copyLinkButton() : null,
     close,
   ]);
 }
@@ -93,14 +129,14 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
 
   const bar = drawerBar('장소', mainCol, () => store.set({ selectedPlaceId: null }), '장소 카드 닫기');
 
-  const frameWidth = root.clientWidth || (window.innerWidth < 900 ? window.innerWidth : 440);
+  const frameWidth = root.clientWidth || (window.innerWidth <= 600 ? window.innerWidth : 440);
   const photo = photoFigure(place.photos && place.photos[0], { frameWidth, cls: 'pc-photo' });
-  const top = [];
-  if (!mobile) top.push(photo);
-  top.push(el('header', { class: 'pc-head' }, [
+  // d1: the name first, then the framed photo (phones: the photo follows the section strip)
+  const top = [el('header', { class: 'pc-head sheet-drag peek-end' }, [
     el('h2', { class: 'pc-name', text: place.nameKo }),
     el('span', { class: 'pc-en', text: place.nameEn }),
-  ]));
+  ])];
+  if (!mobile) top.push(photo);
 
   const intro = [];
   if (mobile && photo) intro.push(photo);
@@ -205,6 +241,5 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   const nav = sectionNav(card, body.filter(n => n.dataset.nav), { label: '장소 카드 구역' });
   if (nav) card.append(nav.nav);
   card.append(...body);
-  if (nav) card.append(nav.cue);
   root.append(bar, card);
 }

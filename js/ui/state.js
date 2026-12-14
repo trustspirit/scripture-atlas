@@ -36,5 +36,6 @@ export function initialState(ds) {
     surface: 'map', // 'map' | 'schematic' (Book of Mormon text-derived schematic)
     bridge: null, // journey id while the Lehi sea crossing continues on the schematic
     playerHold: false, // open the player paused (returning over the bridge)
+    intro: false, // first-visit start panel in the index (what you can do here)
   };
 }

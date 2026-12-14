@@ -10,6 +10,7 @@ const SHAPES = {
   pause: [14, 14, [['rect', { x: 2, y: 1, width: 3.5, height: 12, fill: 'currentColor' }], ['rect', { x: 8.5, y: 1, width: 3.5, height: 12, fill: 'currentColor' }]]],
   prev: [14, 14, [['path', { d: 'M2 1v12M13 1L4 7l9 6z', fill: 'currentColor', stroke: 'currentColor', 'stroke-width': 1.2 }]]],
   next: [14, 14, [['path', { d: 'M12 1v12M1 1l9 6-9 6z', fill: 'currentColor', stroke: 'currentColor', 'stroke-width': 1.2 }]]],
+  link: [16, 16, [['path', { d: 'M6.5 9.5l3-3M5.6 7.6L4.2 9a2.4 2.4 0 0 0 3.4 3.4l1.4-1.4M10.4 8.4L11.8 7a2.4 2.4 0 0 0-3.4-3.4L7 5', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.5, 'stroke-linecap': 'round' }]]],
   close: [16, 16, [['path', { d: 'M2 2l12 12M14 2L2 14', stroke: 'currentColor', 'stroke-width': 1.8 }]]],
 };
 

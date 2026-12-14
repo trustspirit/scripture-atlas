@@ -10,6 +10,7 @@ import { mapPadding } from './layout.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
+import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
@@ -176,6 +177,97 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
   let lastUnmappedOpen = false;
   let lastSchOpen = false;
 
+  // ---------- first-visit start panel (d1): what you can do here ----------
+  const FEATURED = ['paul-journey-2', 'ot-exodus', 'dc-pioneer-trek', 'bom-lehi-arabia'];
+  function renderStart(state) {
+    const nPlaces = ds.places.length;
+    const feat = FEATURED.map(id => index.journeyById.get(id)).filter(j => j && state.collections.has(j.collection));
+    const example = (q) => {
+      const b = el('button', { class: 'start__ex', type: 'button', text: q });
+      b.addEventListener('click', () => { store.set({ query: q, intro: false }); const i = document.querySelector('.search__input'); if (i) i.focus(); });
+      return b;
+    };
+    const all = el('button', { class: 'start__all', type: 'button', text: `여정 ${ds.journeys.length}개 모두 보기 →` });
+    all.addEventListener('click', () => store.set({ intro: false, view: 'journeys' }));
+    return [el('div', { class: 'start' }, [
+      el('h2', { class: 'start__t', text: '경전의 장소와 여정을 지도에서 따라가 보세요' }),
+      el('p', { class: 'start__p', text: `구약전서부터 「성도들」까지, 장소 ${nPlaces}곳과 여정 ${ds.journeys.length}개를 담았습니다.` }),
+      el('ol', { class: 'ways' }, [
+        el('li', { class: 'way' }, [
+          el('h3', { class: 'way__t', text: '여정 따라가기' }),
+          el('p', { class: 'way__p', text: '정거장을 하나씩 지나며 재생합니다.' }),
+          el('ul', { class: 'feat' }, feat.map(j => {
+            const col = colById.get(j.collection);
+            const b = el('button', { class: 'feat__b', type: 'button' }, [
+              el('span', { class: 'sw', style: `--c:${col ? col.color : '#1B1E23'}`, 'aria-hidden': 'true' }),
+              el('span', { class: 'feat__t', text: j.title }),
+              el('span', { class: 'feat__y num', text: formatYear(j.year, j.circa) }),
+            ]);
+            b.addEventListener('click', () => store.set({ intro: false, selectedJourneyId: j.id, step: 0, player: false, view: 'journeys' }));
+            return el('li', {}, [b]);
+          })),
+          all,
+        ]),
+        el('li', { class: 'way' }, [
+          el('h3', { class: 'way__t', text: '장소 찾기' }),
+          el('p', { class: 'way__p' }, ['장소 이름, 오늘날 지명, 성구로 찾습니다. 예: ', example('행 17'), ' ', example('나부'), ' ', example('시내 산')]),
+        ]),
+        el('li', { class: 'way' }, [
+          el('h3', { class: 'way__t', text: '시대 고르기' }),
+          el('p', { class: 'way__p', text: '아래 연대 눈금자의 양끝을 끌어 시대를 좁힙니다.' }),
+        ]),
+        el('li', { class: 'way' }, [
+          el('h3', { class: 'way__t', text: '몰몬경 미 대륙' }),
+          el('p', { class: 'way__p', text: '지도 왼쪽 끝의 「미 대륙 · 몰몬경 개략도」로 들어가, 본문의 묘사로 그린 개략도를 봅니다.' }),
+        ]),
+      ]),
+    ])];
+  }
+
+  // ---------- search results (combobox list driven from the search box) ----------
+  let results = [];
+  let active = -1;
+  function openResult(r) {
+    if (!r) return;
+    if (r.type === 'journey') { store.set({ selectedJourneyId: r.journeyId, step: 0, player: false, view: 'journeys' }); return; }
+    if (!r.placeId) return;
+    store.set({ selectedPlaceId: r.placeId });
+    const p = index.placeById.get(r.placeId);
+    if (p && p.coord && store.get().surface === 'map') map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600, padding: mapPadding() });
+  }
+  function paintActive() {
+    const rows = list.querySelectorAll('.sr__r');
+    rows.forEach((row, i) => row.setAttribute('aria-selected', String(i === active)));
+    const input = document.querySelector('.search__input');
+    if (input) {
+      if (active >= 0 && rows[active]) { input.setAttribute('aria-activedescendant', rows[active].id); rows[active].scrollIntoView({ block: 'nearest' }); }
+      else input.removeAttribute('aria-activedescendant');
+    }
+  }
+  function renderResults(state) {
+    results = searchResults(index, ds, state);
+    active = results.length ? 0 : -1;
+    const q = state.query.trim();
+    const head = el('div', { class: 'sr__h' }, [
+      el('span', { text: `「${q}」 결과 ${results.length}건` }),
+      el('span', { class: 'sr__kb', 'aria-hidden': 'true' }, [el('kbd', { text: '↑' }), el('kbd', { text: '↓' }), ' 고르기 ', el('kbd', { text: 'Enter' }), ' 열기']),
+    ]);
+    if (!results.length) return [head, el('p', { class: 'empty', text: '검색 결과가 없습니다' })];
+    const ul = el('ul', { class: 'sr', id: 'search-results', role: 'listbox', 'aria-label': '검색 결과' }, results.map((r, i) => {
+      const col = colById.get(r.collection);
+      const row = el('li', {
+        class: 'sr__r', id: `sr-${i}`, role: 'option', 'aria-selected': String(i === active), style: `--c:${col ? col.color : '#1B1E23'}`,
+      }, [
+        el('span', { class: `badge badge--${r.type}`, text: TYPE_KO[r.type] }),
+        el('span', { class: 'sr__t', text: r.title }),
+        r.meta ? el('span', { class: 'sr__m', text: r.meta }) : null,
+      ]);
+      row.addEventListener('click', () => { active = i; paintActive(); openResult(r); });
+      return row;
+    }));
+    return [head, ul];
+  }
+
   // ---------- journey detail ----------
   function stopRow(j, i, state, color) {
     const stop = j.stops[i];
@@ -240,7 +332,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       related ? jsec('관련 자료', '관련 자료', relatedCount(j.links), [related]) : null,
       srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '여정 출처' }), srcEl]) : null,
     ].filter(Boolean);
-    const head = el('header', { class: 'jd__head' }, [
+    const head = el('header', { class: 'jd__head sheet-drag peek-end' }, [
       el('div', { class: 'kicker' }, [
         el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
         el('span', { text: col ? col.nameKo : j.collection }),
@@ -260,13 +352,13 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     ]);
     if (jdNav) jdNav.destroy();
     const nav = jdNav = sectionNav(jd, [intro, ...body], { label: '여정 구역' });
-    jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), intro, ...body, ...(nav ? [nav.cue] : []));
+    jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), intro, ...body);
     jd.scrollTop = keepScroll;
     jdFor = j.id;
   }
 
   // ---------- render ----------
-  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player'];
+  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro'];
   let last = null;
   function render(state) {
     const keys = KEYS.map(k => state[k]);
@@ -278,7 +370,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       b.setAttribute('aria-pressed', String(on));
     }
     allBtn.textContent = state.collections.size === order.length ? '전체 해제' : '전체 선택';
-    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6].some(i => prev[i] !== keys[i]);
+    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9].some(i => prev[i] !== keys[i]);
     if (state.selectedJourneyId) {
       renderJourneyDetail(state);
     } else {
@@ -286,7 +378,9 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       jd.replaceChildren(); jdFor = null;
       if (listChanged) {
         const top = list.scrollTop;
-        list.replaceChildren(...(state.view === 'places' ? renderPlaces(state) : renderJourneys(state)));
+        const searching = !!(state.query || '').trim();
+        list.replaceChildren(...(searching ? renderResults(state) : state.intro ? renderStart(state) : state.view === 'places' ? renderPlaces(state) : renderJourneys(state)));
+        if (searching) paintActive(); else { results = []; active = -1; paintActive(); }
         list.scrollTop = prev && prev[3] === keys[3] ? top : 0;
         const sel = list.querySelector('[aria-current="true"]');
         if (sel && prev && prev[5] !== keys[5]) sel.scrollIntoView({ block: 'nearest' });
@@ -295,4 +389,15 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
   }
   store.subscribe(render);
   render(store.get());
+
+  return {
+    /** Keyboard from the search box: ↑↓ pick a result, Enter opens it. True when the key was used. */
+    searchKey(e) {
+      if (!results.length || store.get().selectedJourneyId) return false;
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { active = stepActive(active, e.key === 'ArrowDown' ? 1 : -1, results.length); paintActive(); return true; }
+      if (e.key === 'Enter' && active >= 0) { openResult(results[active]); return true; }
+      return false;
+    },
+    hasResults: () => results.length > 0,
+  };
 }
