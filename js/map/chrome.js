@@ -1,7 +1,9 @@
 // Map margin furniture (d1, full-bleed as in d3 — no neat-line frame): graticule ticks along the inner
 // edges of the map area the panels leave free, and a cartouche with a true-scale bar at its lower left.
-// This is chrome like MapLibre's own scale control (aria-hidden, no pointer events), not map content:
-// places and routes stay GL layers. Wide screens only.
+// EXCEPTION to "map content is GL only" (Task 24 review ruling): edge-only margin furniture — ticks on the
+// map's inner edge and the scale cartouche — may be DOM, like MapLibre's ScaleControl: aria-hidden, no
+// pointer events, redrawn on the map's 'render' so it never lags the GL frame. Anything anchored to an
+// interior map point (labels, grid lines across the map) must be a GL layer. Wide screens only.
 import { graticuleStep, tickValues, formatLon, formatLat, metersPerPixel, niceScale, formatKm } from '../core/graticule.js';
 
 const div = (cls, text) => { const d = document.createElement('div'); d.className = cls; if (text != null) d.textContent = text; return d; };
@@ -74,7 +76,16 @@ export function mountChrome(map, { free, title, enabled }) {
     cart.style.bottom = `${pad.bottom + 30}px`;
   }
   const schedule = () => { if (!raf) raf = requestAnimationFrame(update); };
-  map.on('move', schedule);
+  // In step with the GL frame: redrawn on the map's own render when the camera or size changed.
+  let lastKey = '';
+  map.on('render', () => {
+    const c = map.getCenter();
+    const key = `${c.lng.toFixed(5)},${c.lat.toFixed(5)},${map.getZoom().toFixed(4)},${map.getContainer().clientWidth}x${map.getContainer().clientHeight}`;
+    if (key === lastKey) return;
+    lastKey = key;
+    if (raf) { cancelAnimationFrame(raf); raf = 0; }
+    update();
+  });
   map.on('resize', schedule);
   map.once('load', schedule);
   return { update: schedule };
