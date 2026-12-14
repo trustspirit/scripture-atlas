@@ -48,7 +48,7 @@ class AttributionToggle {
     const short = document.createElement('a');
     short.className = 'atl-attrib__short';
     short.href = 'https://www.openstreetmap.org/copyright'; short.target = '_blank'; short.rel = 'noopener';
-    short.textContent = '© OpenStreetMap';
+    short.textContent = '© OpenStreetMap · Esri'; // Esri's hillshade (terrain) or imagery (satellite) is always on
     const panel = document.createElement('p');
     panel.className = 'atl-attrib__text';
     panel.id = 'map-credits';
@@ -75,8 +75,14 @@ class AttributionToggle {
       if (folded) return;
       folded = true;
       clearTimeout(timer);
-      // keep it open while the reader is in it (keyboard focus on a credit link)
-      if (!box.contains(document.activeElement) || document.activeElement === btn) show(false);
+      // keep it open while the reader is in it (keyboard focus on a credit link); fold once they leave
+      if (!box.contains(document.activeElement) || document.activeElement === btn) { show(false); return; }
+      const leave = (e) => {
+        if (box.contains(e.relatedTarget)) return;
+        box.removeEventListener('focusout', leave);
+        show(false);
+      };
+      box.addEventListener('focusout', leave);
     };
     const timer = window.matchMedia(MOBILE_MQ).matches ? setTimeout(fold, FOLD_MS) : 0;
     map.on('movestart', (e) => { if (e.originalEvent) fold(); });
@@ -92,7 +98,6 @@ class AttributionToggle {
     document.addEventListener('keydown', first, true);
     attribs.set(map, { setSatellite: (on) => {
       esri.textContent = on ? ESRI_IMAGERY : ESRI_HILLSHADE;
-      short.textContent = on ? '© OpenStreetMap · Esri' : '© OpenStreetMap'; // the imagery is credited folded too
     } });
     short.hidden = true;
     box.append(btn, short, panel);
