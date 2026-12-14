@@ -47,12 +47,12 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   const cardBtn = el('button', { class: 'now__card', type: 'button', text: '장소 카드 보기' });
   const quoteEl = el('p', { class: 'now__quote' });
   // Last stop of a journey that crosses the sea (Lehi, …): it continues on the Book of Mormon schematic.
-  const bridgeBtn = el('button', { class: 'now__bridge', type: 'button' }, [el('span', { text: '바다를 건너 약속의 땅으로 — 개략도에서 이어 보기 →' })]);
+  const bridgeBtn = el('button', { class: 'now__bridge', type: 'button' }, [el('span', { text: '바다를 건너 — 개략도에서 이어 보기 →' })]);
   const photoSlot = el('div', { class: 'now__photo' });
-  const text = el('div', { class: 'now__text' }, [
-    warn, el('h2', { class: 'now__h' }, [count, stopName]), evTitle, noteEl, quoteEl, refsEl, certEl, bridgeBtn, cardBtn,
-  ]);
-  const now = el('div', { class: 'now', 'aria-live': 'polite' }, [kicker, el('div', { class: 'now__body' }, [text, photoSlot])]);
+  const text = el('div', { class: 'now__text' }, [warn, evTitle, noteEl, quoteEl, refsEl, certEl, cardBtn]);
+  // Head (which stop, from where): on phones it is what the peeking sheet shows above the controls.
+  const head = el('div', { class: 'now__head sheet-drag', 'aria-live': 'polite' }, [kicker, el('h2', { class: 'now__h' }, [count, stopName])]);
+  const now = el('div', { class: 'now' }, [el('div', { class: 'now__body' }, [text, photoSlot])]);
 
   // ---- stop strip + controls ----
   const strip = el('ol', { class: 'strip', 'aria-label': '정거장' });
@@ -66,9 +66,9 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   const approxEl = el('span', { class: 'pl-approx', text: APPROX_NOTE });
   const info = el('div', { class: 'pl-info' }, [titleEl, legend, approxEl]);
   const closeBtn = el('button', { class: 'pl-btn pl-close', type: 'button', 'aria-label': '재생 끝내기' }, [el('span', { class: 'pl-btn__t', text: '재생 끝내기' }), icon('close')]);
-  const controls = el('div', { class: 'pl-controls' }, [prevBtn, playBtn, nextBtn, info, closeBtn]);
-  const track = el('div', { class: 'track' }, [stripBox, controls]);
-  const card = el('section', { class: 'player', 'aria-label': '여정 재생' }, [now, track]);
+  // The way on over the sea (last stop of Lehi's journey) sits with the controls: never below the fold.
+  const controls = el('div', { class: 'pl-controls peek-end' }, [el('div', { class: 'pl-btns' }, [prevBtn, playBtn, nextBtn]), bridgeBtn, info, closeBtn]);
+  const card = el('section', { class: 'player', 'aria-label': '여정 재생' }, [head, controls, now, stripBox]);
   root.replaceChildren(card);
 
   let journey = null;
@@ -224,11 +224,17 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const n = journey.stops.length;
     const last = n - 1;
     strip.style.setProperty('--n', String(Math.max(1, last)));
+    // Names run level (d1), alternating below and above the line; when stops are close only every
+    // `every`-th is named (plus the current stop and both ends) — the rest on hover and in the list.
+    const slot = (strip.clientWidth || 600) / Math.max(1, last);
+    const every = Math.max(1, Math.ceil(92 / (2 * slot)));
     strip.replaceChildren(...journey.stops.map((s, i) => {
       const p = index.placeById.get(s.placeId);
       const state = i < step ? 'done' : i === step ? 'cur' : 'todo';
+      const named = i % every === 0 || i === step || i === 0 || i === last;
+      const up = Math.floor(i / every) % 2 === 1;
       const b = el('button', {
-        class: `st st--${state}${i === 0 ? ' st--start' : ''}${i === last ? ' st--end' : ''}`,
+        class: `st st--${state}${i === 0 ? ' st--start' : ''}${i === last ? ' st--end' : ''}${named ? '' : ' st--quiet'}${up ? ' st--up' : ''}`,
         type: 'button', style: `--c:${color};--i:${i}`, 'aria-current': i === step ? 'step' : 'false',
         'aria-label': `${i + 1}. ${p ? p.nameKo : s.placeId}`,
       }, [
@@ -337,6 +343,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     setJourneyBadges(map, mergeBadges(screen));
   }
   map.on('zoomend', () => { if (journey && shownBadges) placeBadges(); });
+  // Phones: once the sheet settles on another height, frame the route again in the map left free.
+  addEventListener('sheet:snap', () => { if (journey && !onSchematic && !playing && isMobile()) fitJourney(); });
 
   function fitJourney() {
     const coords = segs.flatMap(s => s.coords);

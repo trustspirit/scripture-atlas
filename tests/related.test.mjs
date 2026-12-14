@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   relatedGroup, groupRelated, videoKind, videoEmbedUrl, videoWatchUrl, videoThumbUrl,
-  sectionProgress, cutHeight,
+  sectionProgress,
 } from '../js/core/related.js';
 
 test('relatedGroup: church, BYU, everything else is independent', () => {
@@ -61,29 +61,6 @@ test('sectionProgress: active section, next section and end of scroll', () => {
   assert.deepEqual(sectionProgress([], { scrollTop: 0, clientHeight: 400, scrollHeight: 1000 }), { active: -1, next: -1, atEnd: false });
 });
 
-test('cutHeight: nudges the visible height off a block boundary so the next block shows partly', () => {
-  // no boundary near the cut: unchanged
-  assert.equal(cutHeight(400, [100, 250, 600], { gap: 32 }), 400);
-  // boundary 10px below the cut: grow until the block below shows by `gap`
-  assert.equal(cutHeight(400, [100, 410, 600], { gap: 32 }), 442);
-  // boundary 10px above the cut: also grow past it
-  assert.equal(cutHeight(400, [100, 390, 600], { gap: 32 }), 422);
-  // growing would hit the next boundary or the max: shrink instead to sit inside the block above
-  assert.equal(cutHeight(400, [100, 390, 430], { gap: 32, max: 460 }), 358);
-  assert.equal(cutHeight(400, [395], { gap: 32, max: 410 }), 363);
-});
-
-test('cutHeight never cuts through or right under a control (avoid ranges)', async () => {
-  const { cutHeight } = await import('../js/core/related.js');
-  // a button 300..352: a cut at 340 would hide it; cut below it (bottom + gap) when allowed
-  assert.equal(cutHeight(340, [100, 300, 352, 500], { gap: 36, max: 440, avoid: [[300, 352]] }), 388);
-  // a cut just above the button top is fine (button fully below the fold, next block visible above)
-  assert.equal(cutHeight(250, [100, 300, 352, 500], { gap: 36, max: 440, avoid: [[300, 352]] }), 250);
-  // too little room below: cut above the button
-  assert.equal(cutHeight(340, [100, 300, 352, 500], { gap: 36, max: 360, avoid: [[300, 352]] }), 292);
-  // a cut a few px below the button bottom still counts as covering it
-  assert.equal(cutHeight(356, [100, 300, 352, 500], { gap: 36, max: 440, avoid: [[300, 352]] }), 388);
-});
 
 test('relatedCount counts distinct related links', async () => {
   const { relatedCount } = await import('../js/core/related.js');

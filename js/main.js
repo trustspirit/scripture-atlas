@@ -8,8 +8,10 @@ import { renderRuler } from './ui/ruler.js';
 import { renderDetail } from './ui/detail.js';
 import { renderPlayer } from './ui/player.js';
 import { applyLayout, mountResponsive, mapPadding } from './ui/layout.js';
-import { SHEET_LEVELS, getSheet, setSheet, isMobile, fitSheetCut } from './ui/sheet.js';
+import { getSheet, setSheet, isMobile, mountSheet } from './ui/sheet.js';
 import { el } from './ui/dom.js';
+import { createLayers } from './ui/layers.js';
+import { mountChrome } from './map/chrome.js';
 import { surfacePatch, settleInitial } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
@@ -37,8 +39,13 @@ async function boot() {
     placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
   };
   const fromHash = stateFromHash(location.hash, index);
+  // First visit (and nothing linked): the index opens on the start panel.
+  const INTRO_KEY = 'scripture-atlas.intro.v1';
+  let introSeen = false;
+  try { introSeen = localStorage.getItem(INTRO_KEY) === '1'; } catch { /* private mode */ }
+  const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && fromHash.surface !== 'schematic';
   const store = createStore(
-    { ...initialState(ds), ...fromHash, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
+    { ...initialState(ds), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
     { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
   );
   {
@@ -53,32 +60,52 @@ async function boot() {
   const scores = importanceScores(ds);
   const tierOf = (id) => importanceTier(scores.get(id) || 0);
 
+  // The start panel is shown once: leaving it (or opening a journey) ends it for good.
+  store.subscribe((s) => {
+    if (s.intro && s.selectedJourneyId) { store.set({ intro: false }); return; }
+    if (!s.intro && intro) { try { localStorage.setItem(INTRO_KEY, '1'); } catch { /* private mode */ } }
+  });
+
   // Layout attributes first, so every later subscriber sees the panels already in place.
   store.subscribe(applyLayout);
   applyLayout(store.get());
 
   const map = createMap('map');
+  // Graticule ticks and the scale cartouche (wide screens); the start view carries the plate title.
+  const chrome = mountChrome(map, {
+    free: () => mapPadding(0),
+    enabled: () => !isMobile() && store.get().surface === 'map',
+    title: () => {
+      const s = store.get();
+      if (!s.intro || s.selectedPlaceId || s.selectedJourneyId) return null;
+      // the plate title belongs to the plate: only while the Bible lands fill the view
+      const c = map.getCenter();
+      const onPlate = map.getZoom() >= 3.3 && c.lng > 12 && c.lng < 55 && c.lat > 22 && c.lat < 46;
+      return onPlate ? ['제1도', '지중해와 근동', '구약전서와 신약전서의 땅'] : null;
+    },
+  });
+  store.subscribe(() => chrome.update());
+  new ResizeObserver(() => chrome.update()).observe(document.getElementById('stage'));
 
-  const { basemap } = renderTopbar($('topbar'), ds, index, store, map);
-  renderBrowse($('index'), ds, index, store, { map, sch });
+  let browse = null;
+  const { layersSlot } = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), isMobile });
+  browse = renderBrowse($('index'), ds, index, store, { map, sch });
   renderRuler($('ruler'), ds, index, store);
 
   // ---------- mobile sheet: grab handle + view switch, then the same panels as desktop ----------
   const sheet = $('sheet');
-  const grab = el('button', { class: 'sheet__grab', type: 'button', 'aria-label': '패널 높이 바꾸기' });
-  grab.addEventListener('click', () => {
-    setSheet(SHEET_LEVELS[(SHEET_LEVELS.indexOf(getSheet()) + 1) % SHEET_LEVELS.length]);
-    fitCut();
-  });
+  const grab = el('button', { class: 'sheet__grab', type: 'button' });
   const sheetBody = el('div', { class: 'sheet__body' });
-  sheet.append(grab, modesEl(ds, index, store, 'modes--sheet'), sheetBody);
-  setSheet('half');
+  const sheetModes = modesEl(ds, index, store, 'modes--sheet');
+  sheetModes.classList.add('peek-end');
+  sheet.append(grab, sheetModes, sheetBody);
   mountResponsive($('stage'), [
     [$('ruler'), sheetBody], [$('index'), sheetBody], [$('drawer'), sheetBody], [$('player'), sheetBody],
   ]);
-  // On phones the terrain/satellite switch floats over the map under the search bar.
-  const toolsHome = $('topbar');
-  mountResponsive(toolsHome, [[basemap, $('map-tools')]]);
+  mountSheet({ sheet, grab, topbar: $('topbar') });
+  // The layers button sits in the top bar; on phones it floats over the map, top right.
+  const layers = createLayers({ store, map, places: ds.places });
+  mountResponsive(layersSlot, [[layers, $('map-tools')]]);
 
   // ---------- map ----------
   const FILTER_KEYS = ['collections', 'yearRange', 'query'];
@@ -127,24 +154,6 @@ async function boot() {
   store.subscribe(renderDrawer);
   renderDrawer(store.get());
 
-  // Phones: the half-height sheet cuts through a block of the open card (never on a section boundary),
-  // so it is plain that the card goes on below.
-  let lastCutFor = null;
-  function fitCut() {
-    requestAnimationFrame(() => {
-      const d = document.documentElement.dataset;
-      const scroller = d.place ? drawer.querySelector('.drawer__card') : d.journey && !d.player ? $('index').querySelector('.jd') : null;
-      fitSheetCut($('sheet'), scroller);
-    });
-  }
-  store.subscribe((s) => {
-    const key = `${s.selectedPlaceId}|${s.selectedJourneyId}|${s.player}`;
-    if (key === lastCutFor) return;
-    lastCutFor = key;
-    fitCut();
-  });
-  fitCut();
-
   // ---------- Book of Mormon schematic (SVG, not a map) ----------
   const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store }) : null;
   renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch });
@@ -161,6 +170,7 @@ async function boot() {
       schedule();
     });
     new ResizeObserver(schedule).observe($('stage'));
+    addEventListener('sheet:snap', schedule);
     new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-sheet', 'data-place', 'data-player', 'data-journey'] });
     if (document.fonts) document.fonts.ready.then(schedule);
     const surface = mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
@@ -168,15 +178,31 @@ async function boot() {
     mountPortal({ store, index, map, enter: surface.enter });
   }
 
-  // Esc closes the innermost layer: place card, then player, then journey.
+  // Phones: after the sheet settles on a snap, the selected place is re-centred in the map left free.
+  let reframe = 0;
+  addEventListener('sheet:snap', () => {
+    clearTimeout(reframe);
+    reframe = setTimeout(() => {
+      const s = store.get();
+      if (!isMobile() || s.surface !== 'map' || s.selectedJourneyId || !s.selectedPlaceId) return;
+      const p = index.placeById.get(s.selectedPlaceId);
+      if (p && p.coord) map.easeTo({ center: p.coord, padding: mapPadding(), duration: 400 });
+    }, 120);
+  });
+
+  // Esc closes the innermost layer: place card, then player, then journey. On phones a full sheet first
+  // folds to half.
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape' || e.defaultPrevented) return;
     const t = e.target;
     if (t && ['INPUT', 'TEXTAREA'].includes(t.tagName) && t.value) return;
+    if (isMobile() && getSheet() === 'full') { setSheet('half'); return; }
     const s = store.get();
     if (s.selectedPlaceId && !(s.selectedJourneyId && s.player)) store.set({ selectedPlaceId: null });
     else if (s.player) store.set({ player: false });
     else if (s.selectedJourneyId) store.set({ selectedJourneyId: null, step: 0 });
+    // nothing left open on the plate: Escape leaves it, folding back to the map (as 「← 세계 지도로」)
+    else if (s.surface === 'schematic' && !document.documentElement.classList.contains('surface-zoom-in')) store.set({ surface: 'map' });
   });
 
   // A `#place=<id>` link shows that place on the map, on startup and when the hash changes later.

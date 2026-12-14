@@ -86,26 +86,3 @@ export function sectionProgress(tops, { scrollTop, clientHeight, scrollHeight, o
   const next = atEnd || active + 1 >= tops.length ? -1 : active + 1;
   return { active, next, atEnd };
 }
-
-/**
- * Visible height for a sheet so its bottom edge cuts through a block instead of landing on a block
- * boundary (which would read as "the end"). Grows past a boundary that is within `gap` of the cut so the
- * block below shows by `gap`; if that would reach the next boundary or `max`, shrinks into the block above.
- */
-export function cutHeight(h, boundaries, { gap = 32, max = Infinity, avoid = [] } = {}) {
-  const cut = cutAtBoundary(h, boundaries, gap, max);
-  // Controls (`avoid`: [top, bottom] ranges) must be wholly above the cut, or wholly below it.
-  const hit = avoid.find(([t, b]) => cut > t - 8 && cut < b + 12);
-  if (!hit) return cut;
-  return hit[1] + gap <= max ? hit[1] + gap : hit[0] - 8;
-}
-
-function cutAtBoundary(h, boundaries, gap, max) {
-  const near = (y) => boundaries.some(b => Math.abs(b - y) < gap);
-  const b = boundaries.find(x => Math.abs(x - h) < gap);
-  if (b === undefined) return h;
-  const grow = b + gap;
-  if (grow <= max && !boundaries.some(x => x !== b && Math.abs(x - grow) < gap)) return grow;
-  const shrink = b - gap;
-  return near(shrink) && boundaries.some(x => x !== b && Math.abs(x - shrink) < gap) ? h : shrink;
-}

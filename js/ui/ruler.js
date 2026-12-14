@@ -1,18 +1,18 @@
-// Bottom era ruler: era bands, journey bars per collection, coverage lines, and a draggable,
+// Bottom era ruler, drawn as a map scale bar (d1): era bands alternate ink and paper under their names,
+// journeys are thin survey lines with end ticks in lanes clear of the year labels, and a draggable,
 // keyboard-operable year range (replaces the numeric year inputs).
 import {
-  ERAS, TICKS, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange, packLanes, collectionSpans,
+  ERAS, TICKS, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange, packLanes,
 } from '../core/era.js';
 import { formatSingleYear, formatYear } from '../core/commons.js';
 import { el } from './dom.js';
 
 const pct = (f) => `${(f * 100).toFixed(3)}%`;
-const LANE_H = 12;
 const KEY_STEP = 0.01;
 
 const measureCtx = document.createElement('canvas').getContext('2d');
 function eraLabel(era, px) {
-  measureCtx.font = "600 13px Pretendard, 'Apple SD Gothic Neo', sans-serif";
+  measureCtx.font = "700 12.5px Pretendard, 'Apple SD Gothic Neo', sans-serif";
   if (era.name && measureCtx.measureText(era.name).width + 12 < px) return era.name;
   if (era.short && measureCtx.measureText(era.short).width + 12 < px) return era.short;
   return '';
@@ -31,10 +31,10 @@ export function renderRuler(root, ds, index, store) {
   const order = ds.collections.map(c => c.id);
 
   const rangeEl = el('span', { class: 'r-range num' });
-  const hint = el('span', { class: 'r-hint', text: '양끝을 끌어 시대를 좁혀 보세요. 구간마다 축척이 다릅니다.' });
+  const hint = el('span', { class: 'r-hint', text: '양끝을 끌어 시대를 좁힙니다. 구간마다 축척이 다릅니다.' });
   const reset = el('button', { class: 'r-reset', type: 'button', text: '전체 기간' });
   reset.addEventListener('click', () => store.set({ yearRange: null }));
-  const label = el('div', { class: 'r-label' }, [el('b', { class: 'r-title', text: '연대' }), rangeEl, reset, hint]);
+  const label = el('div', { class: 'r-label' }, [el('span', { class: 'r-title', text: '연 대' }), rangeEl, reset, hint]);
 
   const eras = el('div', { class: 'r-eras', 'aria-hidden': 'true' });
   const bars = el('div', { class: 'r-bars' });
@@ -59,21 +59,14 @@ export function renderRuler(root, ds, index, store) {
     const bar = el('button', {
       class: 'r-bar', type: 'button', tabindex: '-1', title: `${j.title} · ${formatYear(j.year, j.circa)}`,
       'aria-label': `${j.title} ${formatYear(j.year, j.circa)}`, 'data-id': j.id, 'data-col': j.collection,
-      style: `left:${pct(a)};width:${pct(b - a)};top:${lane * LANE_H}px;--c:${col ? col.color : '#111'}`,
+      style: `left:${pct(a)};width:${pct(b - a)};top:calc(${lane} * var(--lane-h));--c:${col ? col.color : '#111'}`,
     });
     return bar;
   });
+  // the bar area is exactly as tall as its lanes, so the year labels below are never covered
   const laneCount = lanes.reduce((m, l) => Math.max(m, l.lane + 1), 0);
-  const spans = collectionSpans(ds);
-  const covEls = order.filter(id => spans[id]).map((id, k) => {
-    const [y0, y1] = spans[id];
-    const a = yearToFraction(y0);
-    return el('div', {
-      class: 'r-cov', 'data-col': id, title: `${colById.get(id).nameKo} ${formatYear([y0, y1])}`,
-      style: `left:${pct(a)};width:${pct(Math.max(yearToFraction(y1) - a, 0.004))};top:${laneCount * LANE_H + 4 + k * 4}px;--c:${colById.get(id).color}`,
-    });
-  });
-  bars.append(...covEls, ...barEls);
+  track.style.setProperty('--lanes', String(laneCount));
+  bars.append(...barEls);
 
   // Bars are drawn 7–9px tall; a tap near one picks the bar nearest to the pointer (within a
   // 44px-tall reach), so a tap on a bar's own centre always selects that bar, never a neighbour.
@@ -99,10 +92,10 @@ export function renderRuler(root, ds, index, store) {
 
   function layoutEras() {
     const w = track.clientWidth || 1000;
-    eras.replaceChildren(...ERAS.map(e => {
+    eras.replaceChildren(...ERAS.map((e, i) => {
       const a = yearToFraction(e.a);
       const b = yearToFraction(e.b);
-      return el('div', { class: `r-era${e.gap ? ' r-era--gap' : ''}`, style: `left:${pct(a)};width:${pct(b - a)}`, title: e.name, text: eraLabel(e, (b - a) * w) });
+      return el('div', { class: `r-era r-era--${i % 2 ? 'b' : 'a'}${e.gap ? ' r-era--gap' : ''}`, style: `left:${pct(a)};width:${pct(b - a)}`, title: e.name }, [el('span', { class: 'r-era__n', text: eraLabel(e, (b - a) * w) })]);
     }));
   }
   new ResizeObserver(layoutEras).observe(track);
@@ -181,7 +174,6 @@ export function renderRuler(root, ds, index, store) {
       bar.classList.toggle('is-sel', s.selectedJourneyId === j.id);
       bar.classList.toggle('is-dim', !!s.selectedJourneyId && s.selectedJourneyId !== j.id);
     }
-    for (const c of covEls) c.classList.toggle('is-off', !s.collections.has(c.dataset.col));
     const j = s.selectedJourneyId && index.journeyById.get(s.selectedJourneyId);
     callout.hidden = !j || !j.year; // undated journeys have no bar
     if (j && j.year) {

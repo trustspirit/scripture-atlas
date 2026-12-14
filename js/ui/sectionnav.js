@@ -1,16 +1,15 @@
-// Section chips + "next section" cue for a scrolling card (place card, journey detail, schematic card).
+// Section chips for a scrolling card (place card, journey detail): a sticky compact strip that shows
+// which section you are in and jumps to the others.
 // Sections are the scroll container's descendants marked `data-nav="<chip label>"` (optional
-// `data-count`). The chips stick to the top of the card; the cue is a slim bar pinned to the bottom
-// ("아래로 ↓ 역사적 배경") that hides at the end. Mobile shows both; desktop shows the chips only when
-// the card actually scrolls.
+// `data-count`). Mobile shows the strip always; desktop only when the card actually scrolls.
 import { el } from './dom.js';
 import { sectionProgress } from '../core/related.js';
 
 const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /**
- * Builds the nav and cue for `scroller`; the caller inserts `nav` (just below the title) and `cue`
- * (last child of the scroller). Returns { nav, cue, update, destroy } or null when there are fewer than two sections.
+ * Builds the nav for `scroller`; the caller inserts `nav` just below the title.
+ * Returns { nav, update, destroy } or null when there are fewer than two sections.
  */
 export function sectionNav(scroller, sections, { label = '이 카드의 구역' } = {}) {
   if (sections.length < 2) return null;
@@ -24,10 +23,6 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
     return b;
   });
   const nav = el('nav', { class: 'snav', 'aria-label': label }, [el('div', { class: 'snav__row' }, chips)]);
-  const cueName = el('span', { class: 'cue__name' });
-  const cue = el('button', { class: 'cue', type: 'button' }, [el('span', { class: 'cue__k', text: '아래로 ↓' }), cueName]);
-  let next = -1;
-  cue.addEventListener('click', () => { if (next >= 0) go(next); });
 
   const topOf = (node) => node.getBoundingClientRect().top - scroller.getBoundingClientRect().top + scroller.scrollTop;
   // A tapped chip stays active once its section is scrolled to, even when the card cannot scroll far
@@ -57,9 +52,6 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
       scrollTop: scroller.scrollTop, clientHeight: scroller.clientHeight, scrollHeight: scroller.scrollHeight,
       offset: nav.offsetHeight + Math.round(scroller.clientHeight * 0.25),
     });
-    next = p.next;
-    cue.dataset.show = String(scrolls && p.next >= 0);
-    cueName.textContent = p.next >= 0 ? sections[p.next].dataset.nav : '';
     const pi = pinned();
     const a = pi >= 0 ? pi : Math.max(0, p.active);
     if (a !== active) {
@@ -86,5 +78,5 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
     if (raf) cancelAnimationFrame(raf);
     raf = 0;
   };
-  return { nav, cue, update, destroy };
+  return { nav, update, destroy };
 }
