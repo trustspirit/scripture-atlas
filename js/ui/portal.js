@@ -45,7 +45,8 @@ export function mountPortal({ store, index, map, enter }) {
     const v = { west: b.getWest(), south: b.getSouth(), east: b.getEast(), north: b.getNorth() };
     const opts = { journeyCollection: j ? j.collection : null };
     // (kept on while the schematic is up: the plate unfolds from and folds back into it)
-    placeCue(s.surface === 'map' ? portalCue(v, map.getZoom(), opts) : null);
+    // not over a journey being played: its own last stop offers the way on (the bridge button)
+    placeCue(s.surface === 'map' && !s.player ? portalCue(v, map.getZoom(), opts) : null);
     const on = portalVisible(v, map.getZoom(), opts);
     if (on === shown) return;
     shown = on;
