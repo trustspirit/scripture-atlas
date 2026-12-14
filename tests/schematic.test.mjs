@@ -50,7 +50,7 @@ const sch = () => ({
   trails: { j1: [[[20, 30]], []] },
   arrivals: [
     { journeyId: 'j2', origin: 'k', x: 9, y: 91, from: [-16, 101], label: 'l', note: 'n', hint: 'h', refs: ['니전 18:23'],
-      crossing: [[55, 15], [200, -10]], crossingNote: '경로 미상' },
+      crossing: [[55, 15], [65, 5]], crossingNote: '경로 미상', crossingLabel: '바다를 건넘' },
   ],
 });
 
@@ -109,6 +109,7 @@ test('validateSchematic checks arrivals (point or area, origin on the map, cross
     'invalid ref: 행 1:1',
     'invalid crossing: j6',
     'no crossingNote: arrival j6',
+    'no crossingLabel: arrival j6',
     'duplicate arrival: j5',
     'invalid arrival area: j5',
   ]) assert.ok(errs.includes(e), `missing "${e}" in ${JSON.stringify(errs)}`);

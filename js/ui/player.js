@@ -4,7 +4,7 @@ import {
   setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, setRouteLegend, onJourneyStopClick, fitTo, relativePadding,
   setCrossing, setJourneyTravel,
 } from '../map/map.js';
-import { arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing } from '../core/bridge.js';
+import { arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing, fadeAt } from '../core/bridge.js';
 import { smoothPath, pointAlong } from '../core/path.js';
 import { createTravel } from './travel.js';
 import { isSchematicJourney } from '../core/schematic.js';
@@ -138,7 +138,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   nextBtn.addEventListener('click', () => { pause(); goto(store.get().step + 1); });
   playBtn.addEventListener('click', togglePlay);
   closeBtn.addEventListener('click', () => store.set({ player: false }));
-  const SAIL_MS = 3400;
+  const SAIL_MS = 2600;
   function stopSailing() {
     clearTimeout(bridgeTimer);
     bridgeTimer = 0;
@@ -151,8 +151,9 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     setCrossing(map, null);
   }
   /**
-   * The ship goes on from the last stop along the arrival's illustrative crossing (route unknown: faint
-   * dots, legend and note say so) while the camera follows. Returns the duration in ms.
+   * The ship sails off from the last stop out to open sea and fades away along a dotted line that fades
+   * too (route and landing unknown: the label, legend and note say so; it never reaches a coast) while
+   * the camera follows. The zoom-through into the schematic then continues the story. Returns ms.
    */
   function sail(a) {
     const coords = smoothPath(a.crossing, 10);
@@ -162,16 +163,17 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     if (legendNow) setRouteLegend(map, { ...legendNow, unknown: true });
     certEl.textContent = a.crossingNote;
     certEl.hidden = false;
-    const end = coords[coords.length - 1];
-    map.easeTo({ center: end, zoom: Math.min(map.getZoom(), isMobile() ? 1.3 : 2.4), padding: mapPadding(), duration: SAIL_MS, easing: (x) => x, essential: true });
+        map.easeTo({ center: coords[Math.floor(coords.length * 0.6)], zoom: Math.min(map.getZoom(), isMobile() ? 2.6 : 3.4), padding: mapPadding(), duration: SAIL_MS, essential: true });
+    const label = a.crossingLabel;
     const t0 = performance.now();
     const tick = (now) => {
       const u = Math.min(1, (now - t0) / SAIL_MS);
-      const p = pointAlong(coords, 0.5 - Math.cos(Math.PI * u) / 2);
-      setCrossing(map, { coords, color, ship: { coord: p.coord, bearing: p.bearing } });
+      const f = 0.5 - Math.cos(Math.PI * u) / 2;
+      const p = pointAlong(coords, f);
+      setCrossing(map, { coords, color, label, ship: { coord: p.coord, bearing: p.bearing, opacity: fadeAt(f) } });
       sailRaf = u < 1 ? requestAnimationFrame(tick) : 0;
     };
-    setCrossing(map, { coords, color, ship: { coord: coords[0], bearing: 90 } });
+    setCrossing(map, { coords, color, label, ship: { coord: coords[0], bearing: 120 } });
     sailRaf = requestAnimationFrame(tick);
     return SAIL_MS;
   }

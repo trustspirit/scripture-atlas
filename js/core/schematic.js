@@ -105,6 +105,7 @@ export function validateSchematic(sch, ds) {
         && a.crossing.every(p => Array.isArray(p) && p.length === 2 && Math.abs(p[0]) <= 540 && Math.abs(p[1]) <= 85);
       if (!ok) errs.push(`invalid crossing: ${id}`);
       if (typeof a.crossingNote !== 'string' || !a.crossingNote.trim()) errs.push(`no crossingNote: arrival ${id}`);
+      if (typeof a.crossingLabel !== 'string' || !a.crossingLabel.trim()) errs.push(`no crossingLabel: arrival ${id}`);
     }
   }
 

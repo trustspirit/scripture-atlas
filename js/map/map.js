@@ -2,7 +2,7 @@ import { badgeWidth } from '../core/journey.js';
 import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
-import { portalGeoJSON } from '../core/bridge.js';
+import { portalGeoJSON, crossingFade } from '../core/bridge.js';
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
 // as the map. No DOM overlays that track coordinates.
@@ -808,18 +808,24 @@ export function setCrossing(map, crossing) {
   const st = stateOf(map);
   whenReady(map, () => {
     if (!crossing) {
-      for (const id of ['crossing-ship', 'crossing-line']) if (map.getLayer(id)) map.removeLayer(id);
+      for (const id of ['crossing-ship', 'crossing-label', 'crossing-line']) if (map.getLayer(id)) map.removeLayer(id);
       if (map.getSource('bridge-crossing')) map.removeSource('bridge-crossing');
       return;
     }
     if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
     const color = crossing.color || BOM_GREEN;
+    const end = crossing.coords[crossing.coords.length - 1];
     const fc = {
       type: 'FeatureCollection',
       features: [
-        { type: 'Feature', properties: { part: 'line' }, geometry: { type: 'LineString', coordinates: crossing.coords } },
+        // the dotted line fades out at sea (core/bridge.js crossingFade): it never reaches a coast
+        ...crossingFade(crossing.coords).map(p => ({
+          type: 'Feature', properties: { part: 'line', o: p.opacity },
+          geometry: { type: 'LineString', coordinates: p.coords },
+        })),
+        ...(crossing.label ? [{ type: 'Feature', properties: { part: 'label', text: crossing.label }, geometry: { type: 'Point', coordinates: end } }] : []),
         ...(crossing.ship ? [{
-          type: 'Feature', properties: { part: 'ship', face: faceOf(crossing.ship.bearing) },
+          type: 'Feature', properties: { part: 'ship', face: faceOf(crossing.ship.bearing), o: crossing.ship.opacity ?? 1 },
           geometry: { type: 'Point', coordinates: crossing.ship.coord },
         }] : []),
       ],
@@ -830,7 +836,16 @@ export function setCrossing(map, crossing) {
     map.addLayer({
       id: 'crossing-line', type: 'line', source: 'bridge-crossing', filter: ['==', ['get', 'part'], 'line'],
       layout: { 'line-cap': 'round', 'line-join': 'round' },
-      paint: { 'line-color': color, 'line-width': 2.6, 'line-opacity': 0.55, 'line-dasharray': [0, 2.4] },
+      paint: { 'line-color': color, 'line-width': 2.6, 'line-opacity': ['get', 'o'], 'line-dasharray': [0, 2.4] },
+    });
+    map.addLayer({
+      id: 'crossing-label', type: 'symbol', source: 'bridge-crossing', filter: ['==', ['get', 'part'], 'label'],
+      layout: {
+        'text-field': ['get', 'text'], 'text-font': FONT_BOLD, 'text-size': 13, 'text-line-height': 1.3,
+        'text-max-width': 13, 'text-anchor': 'top', 'text-offset': [0, 0.9],
+        'text-allow-overlap': true, 'text-ignore-placement': true,
+      },
+      paint: { 'text-color': '#135A25', 'text-halo-color': '#fff', 'text-halo-width': 2.2, 'text-halo-blur': 0.3 },
     });
     map.addLayer({
       id: 'crossing-ship', type: 'symbol', source: 'bridge-crossing', filter: ['==', ['get', 'part'], 'ship'],
@@ -842,6 +857,7 @@ export function setCrossing(map, crossing) {
         'icon-allow-overlap': true,
         'icon-ignore-placement': true,
       },
+      paint: { 'icon-opacity': ['get', 'o'] },
     });
   });
 }

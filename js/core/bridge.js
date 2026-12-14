@@ -142,6 +142,31 @@ export function bridgeNext(seq, event) {
   }
 }
 
+/**
+ * The world-map crossing only shows the ship leaving: from the port out to open sea, fading away. It
+ * never reaches another coast (the Church takes no position on where the voyage ended). Splits the
+ * path into `n` pieces whose opacity falls from `max` to 0 over the last `fadeFrom` share of it, and
+ * gives the ship's opacity at fraction `u` along the same path.
+ */
+export function crossingFade(coords, { n = 12, max = 0.6, fadeFrom = 0.45 } = {}) {
+  const pts = Array.isArray(coords) ? coords : [];
+  if (pts.length < 2) return [];
+  const pieces = [];
+  const per = (pts.length - 1) / n;
+  for (let k = 0; k < n; k++) {
+    const a = Math.round(k * per), b = Math.round((k + 1) * per);
+    if (b <= a) continue;
+    pieces.push({ coords: pts.slice(a, b + 1), opacity: max * fadeAt((k + 0.5) / n, fadeFrom) });
+  }
+  return pieces;
+}
+
+/** 1 until `fadeFrom`, then down linearly to 0 at the end (u in [0, 1]). */
+export function fadeAt(u, fadeFrom = 0.45) {
+  if (u <= fadeFrom) return 1;
+  return Math.max(0, Math.min(1, (1 - u) / (1 - fadeFrom)));
+}
+
 /** Store patch keys that cancel a ship still sailing on the world map (any new choice). */
 export const SAIL_CANCEL_KEYS = ['selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player'];
 

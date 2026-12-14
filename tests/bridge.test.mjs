@@ -1,8 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import {
   portalVisible, portalGeoJSON, nearestCopy, PORTAL_MAX_ZOOM, PORTAL_ANCHOR, AMERICAS,
   zoomTimeline, FLY_MS, arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing,
+  crossingFade, fadeAt,
 } from '../js/core/bridge.js';
 
 const view = (west, south, east, north) => ({ west, south, east, north });
@@ -89,7 +91,7 @@ test('zoom timeline: in = fly then unfold; out = fold then fly back; reduced = c
 
 const sch = {
   arrivals: [
-    { journeyId: 'bom-lehi-arabia', crossing: [[55, 15], [80, -3], [163, -13.8]] },
+    { journeyId: 'bom-lehi-arabia', crossing: [[55, 15], [62, 10], [68, 3]] },
     { journeyId: 'bom-mulek', area: [[10, 0], [90, 0], [50, 20]] },
   ],
 };
@@ -137,4 +139,31 @@ test('any new choice cancels a ship still sailing, nothing cancels other phases'
   assert.equal(cancelsSailing(sailing, { query: 'x' }), false);
   assert.equal(cancelsSailing({ ...sailing, phase: 'zoom' }, { surface: 'schematic' }), false);
   assert.equal(cancelsSailing(IDLE, { step: 1 }), false);
+});
+
+test('crossing fades out at sea: full opacity first, nothing at the end', () => {
+  const coords = Array.from({ length: 41 }, (_, i) => [55 + i * 0.3, 15 - i * 0.3]);
+  const pieces = crossingFade(coords, { n: 10, max: 0.6, fadeFrom: 0.45 });
+  assert.equal(pieces.length, 10);
+  assert.equal(pieces[0].opacity, 0.6);
+  assert.ok(pieces.at(-1).opacity < 0.1, 'last piece almost gone');
+  for (let i = 1; i < pieces.length; i++) assert.ok(pieces[i].opacity <= pieces[i - 1].opacity);
+  // pieces join up: each starts where the previous ended
+  for (let i = 1; i < pieces.length; i++) assert.deepEqual(pieces[i].coords[0], pieces[i - 1].coords.at(-1));
+  assert.deepEqual(crossingFade([[1, 1]]), []);
+  assert.equal(fadeAt(0.2), 1);
+  assert.equal(fadeAt(1), 0);
+});
+
+test("Lehi's world-map crossing only leaves Arabia: it stays in the Arabian Sea / Indian Ocean", () => {
+  // The Church takes no position on Book of Mormon geography: the line must not run toward the
+  // Pacific or reach any coast of the Americas. The zoom-through carries the story on.
+  const data = JSON.parse(readFileSync(new URL('../data/schematic/bom.json', import.meta.url), 'utf8'));
+  const a = arrivalOf(data[0], 'bom-lehi-arabia');
+  assert.ok(a && a.crossing.length >= 2);
+  for (const [lng, lat] of a.crossing) {
+    assert.ok(lng >= 50 && lng <= 75, `lng ${lng} inside the Arabian Sea band`);
+    assert.ok(lat >= 0 && lat <= 20, `lat ${lat} inside the Arabian Sea band`);
+  }
+  assert.match(a.crossingLabel, /경로와 상륙지는 알 수 없음/);
 });
