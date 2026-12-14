@@ -65,5 +65,154 @@
       "country": "칠레",
       "note": "발파라이소주"
     }
+  },
+  {
+    "id": "veracruz",
+    "nameKo": "베라크루스",
+    "nameEn": "Veracruz",
+    "kind": "city",
+    "coord": [
+      -96.15333,
+      19.19028
+    ],
+    "certainty": "known",
+    "summary": "1879년 멕시코시티로 가는 선교사들이 뉴올리언스에서 증기선을 타고 도착한 멕시코만의 항구.",
+    "background": "「성도들」 2권 31장에 따르면 모지스 대처, 멜리톤 트레호, 제임스 스튜어트는 1879년 11월 뉴올리언스에서 증기선을 타고 베라크루스에 왔고, 이곳에서 열차를 타고 멕시코시티로 갔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Veracruz (Q173270)",
+        "url": "https://www.wikidata.org/wiki/Q173270"
+      }
+    ],
+    "modern": {
+      "nameKo": "베라크루스",
+      "nameEn": "Veracruz",
+      "country": "멕시코",
+      "note": "베라크루스주"
+    }
+  },
+  {
+    "id": "mexico-city",
+    "nameKo": "멕시코시티",
+    "nameEn": "Mexico City",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -99.13333,
+      19.43333
+    ],
+    "certainty": "known",
+    "summary": "1879년 선교사들이 와서 멕시코 선교를 시작한 멕시코의 수도.",
+    "background": "「성도들」 2권 31장에 따르면 1879년 일행이 멕시코시티에 도착한 이튿날 그리스 출신 플로티노 로다카나티가 호텔로 찾아와, 복음을 받아들인 스무 명가량을 이끌고 있다고 했다. 멜리톤 트레호는 몇 해 전 멕시코로 떠난 첫 선교사들에게 자신이 번역한 몰몬경 발췌문 모음집을 건넨 사람이었다(「성도들」 2권 28장). 「성도들」 4권 13장은 1972년 이곳 성도들이 약 2,300km를 사흘 동안 여행해 애리조나주 메사 성전에 간 이야기를 전한다. 멕시코 멕시코시티 성전은 1983년 12월 2일 헌납되었다(교회 성전 안내).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 28장 “인자가 오실 때까지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/28-until-the-coming-of-the-son-of-man?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 11장 “다른 나라에서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 13장 “불멸의 지식”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/13-an-undying-knowledge?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 멕시코 멕시코시티 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/mexico-city-mexico-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Mexico City (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mexico_City"
+      }
+    ],
+    "modern": {
+      "nameKo": "멕시코시티",
+      "nameEn": "Mexico City",
+      "country": "멕시코"
+    }
+  },
+  {
+    "id": "colonia-juarez",
+    "nameKo": "콜로니아 후아레스",
+    "nameEn": "Colonia Juárez, Chihuahua",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -108.07639,
+      30.30944
+    ],
+    "certainty": "known",
+    "summary": "1880년대 후기 성도들이 멕시코 치와와주에 세운 정착지. 1912년 혁명 때 성도들이 피난했고, 1999년 성전이 헌납되었다.",
+    "background": "교회 역사 주제 「멕시코의 정착지」에 따르면 1885년 존 테일러 회장 일행이 멕시코로 가서 치와와주에 정착지를 정했고, 성도들은 피에드라스베르데스강에 댐을 쌓아 콜로니아 후아레스라는 도시를 세웠다. 1895년 후아레스를 본부로 멕시코 최초의 스테이크가 조직되었다. 1912년 혁명군의 위협으로 많은 성도가 엘패소로 피난했으나(「성도들」 3권 10장), 일부는 혁명 뒤 돌아왔다. 콜로니아후아레스 성전은 1999년 3월 6일 헌납되었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코의 정착지",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 멕시코 치와와 콜로니아후아레스 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/colonia-juarez-chihuahua-mexico-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Colonia Juárez (Q4228432)",
+        "url": "https://www.wikidata.org/wiki/Q4228432"
+      }
+    ],
+    "modern": {
+      "nameKo": "콜로니아 후아레스",
+      "nameEn": "Colonia Juárez",
+      "country": "멕시코",
+      "note": "치와와주"
+    }
+  },
+  {
+    "id": "colonia-dublan",
+    "nameKo": "콜로니아 두블란",
+    "nameEn": "Colonia Dublán, Chihuahua",
+    "kind": "city",
+    "coord": [
+      -107.9192,
+      30.446
+    ],
+    "certainty": "known",
+    "summary": "멕시코 북부에서 가장 큰 후기 성도 정착지. 1912년 7월 피난 열차가 이곳에서 더 많은 성도를 태웠다.",
+    "background": "교회 역사 주제 「멕시코의 정착지」에 따르면 1912년 혁명군 장군 호세 이네스 살라자르가 콜로니아 두블란을 향해 대포를 겨누자 스테이크 회장 주니우스 롬니는 정착지 철수를 결정했다. 「성도들」 3권 10장은 콜로니아 후아레스 성도들을 태운 열차가 북쪽 두블란에 들러 승객이 약 천 명이 되었다고 전한다. 1916년 이곳에서 멕시코 북부 최초의 스페인어 지부가 조직되었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코의 정착지",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Colonia Dublán (Q4228431)",
+        "url": "https://www.wikidata.org/wiki/Q4228431"
+      }
+    ],
+    "modern": {
+      "nameKo": "콜로니아 두블란",
+      "nameEn": "Colonia Dublán",
+      "country": "멕시코",
+      "note": "치와와주 누에보카사스그란데스 근처"
+    }
   }
 ]

@@ -2618,5 +2618,146 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-mexico-mission-1879",
+    "collection": "dc",
+    "title": "멕시코시티 선교 (뉴올리언스에서 멕시코시티까지)",
+    "year": [
+      1879,
+      1879
+    ],
+    "summary": "1879년 존 테일러 회장의 부름을 받은 멜리톤 트레호와 제임스 스튜어트, 사도 모지스 대처는 11월 뉴올리언스에서 만나 증기선으로 베라크루스에 갔고, 그곳에서 열차를 타고 멕시코시티로 갔다. 도착한 이튿날 플로티노 로다카나티가 복음을 받아들인 스무 명가량의 사람들과 함께 그들을 맞았다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "new-orleans-la",
+        "note": "1879년 11월 세 선교사가 만나 증기선을 탐",
+        "via": [
+          [
+            -89.7,
+            29.55
+          ],
+          [
+            -89.25,
+            29.1
+          ],
+          [
+            -90.5,
+            27
+          ],
+          [
+            -93.5,
+            23.5
+          ],
+          [
+            -95.6,
+            20.3
+          ]
+        ],
+        "modes": [
+          "river",
+          "river",
+          "sea",
+          "sea",
+          "sea",
+          "sea"
+        ],
+        "legNote": "미시시피강을 내려가 멕시코만을 건넘 (선은 대략적)"
+      },
+      {
+        "placeId": "veracruz",
+        "note": "열차로 갈아탐",
+        "via": [
+          [
+            -96.9,
+            18.9
+          ],
+          [
+            -97.6,
+            18.95
+          ],
+          [
+            -98.3,
+            19.3
+          ]
+        ],
+        "legNote": "열차로 멕시코시티까지 (철도 노선은 대략적)"
+      },
+      {
+        "placeId": "mexico-city",
+        "eventId": "dc-mexico-city-mission",
+        "note": "플로티노 로다카나티와 신자들을 만남"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 28장 “인자가 오실 때까지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/28-until-the-coming-of-the-son-of-man?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-mexico-exodus-1912",
+    "collection": "dc",
+    "title": "1912년 멕시코 정착지 철수 (콜로니아 후아레스에서 엘패소까지)",
+    "year": [
+      1912,
+      1912
+    ],
+    "summary": "1912년 7월 멕시코 혁명군이 더는 성도들을 보호하지 않겠다고 하자, 교회 지도자들은 여성과 어린이, 노인을 먼저 대피시켰다. 7월 28일 콜로니아 후아레스의 가족들은 16km 떨어진 기차역에서 열차를 탔고, 열차는 콜로니아 두블란에서 더 많은 성도를 태워 약 천 명을 싣고 북동쪽으로 밤새 달려 새벽에 텍사스주 엘패소에 닿았다. 철도 노선은 대략적이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "colonia-juarez",
+        "eventId": "dc-colonia-juarez",
+        "note": "7월 28일 아침 가장 가까운 기차역으로",
+        "via": [
+          [
+            -108,
+            30.38
+          ]
+        ],
+        "legNote": "마차로 16km 떨어진 기차역까지 간 뒤 열차로 북쪽 두블란에 (역 이름과 노선은 대략적)"
+      },
+      {
+        "placeId": "colonia-dublan",
+        "note": "두블란 성도들이 타며 승객이 약 천 명이 됨",
+        "via": [
+          [
+            -107.75,
+            30.7
+          ],
+          [
+            -107.3,
+            31.1
+          ],
+          [
+            -106.8,
+            31.5
+          ]
+        ],
+        "legNote": "낮과 밤을 꼬박 달려 북동쪽으로 · 혁명으로 부서진 철로는 천천히 지남"
+      },
+      {
+        "placeId": "el-paso-tx",
+        "eventId": "dc-el-paso-refugees",
+        "note": "새벽에 도착 · 빈 목재 저장소에 머묾"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코의 정착지",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=kor"
+      }
+    ]
   }
 ]

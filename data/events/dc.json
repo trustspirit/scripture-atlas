@@ -1672,5 +1672,71 @@
         "url": "https://www.churchofjesuschrist.org/study/history/topics/denmark?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-mexico-city-mission",
+    "placeId": "mexico-city",
+    "collection": "dc",
+    "year": [
+      1879,
+      1879
+    ],
+    "title": "멕시코시티의 첫 선교사들",
+    "text": "1875년 가을 대니얼 존스 등 선교사들은 멜리톤 트레호가 번역한 『몰몬경 발췌문 모음집』을 싣고 멕시코로 떠났다(「성도들」 2권 28장). 1879년 존 테일러 회장의 부름으로 트레호, 제임스 스튜어트, 사도 모지스 대처가 뉴올리언스와 베라크루스를 거쳐 멕시코시티에 왔다. 이튿날 플로티노 로다카나티가 찾아와 복음을 받아들인 스무 명가량을 이끌고 있다고 했다(「성도들」 2권 31장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 28장 “인자가 오실 때까지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/28-until-the-coming-of-the-son-of-man?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-colonia-juarez",
+    "placeId": "colonia-juarez",
+    "collection": "dc",
+    "year": [
+      1885,
+      1912
+    ],
+    "title": "멕시코의 후기 성도 정착지",
+    "text": "1885년 존 테일러 회장 일행은 복수결혼 단속을 피할 도피처를 찾아 멕시코 치와와주에 정착지를 정했다. 성도들은 콜로니아 후아레스를 세우고 두블란 등지로 퍼져 나갔으며, 1895년 후아레스에 멕시코 최초의 스테이크가 조직되었다. 20세기 초 정착지에는 약 4,000명이 살았다. 1912년 7월 혁명군의 위협으로 많은 성도가 엘패소로 피난했다(교회 역사 주제 「멕시코의 정착지」; 「성도들」 3권 10장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코의 정착지",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-el-paso-refugees",
+    "placeId": "el-paso-tx",
+    "collection": "dc",
+    "year": [
+      1912,
+      1912
+    ],
+    "title": "1912년 멕시코 정착지 철수",
+    "text": "1912년 7월 27일 반군 장군 호세 이네스 살라자르는 더는 성도들을 보호할 수 없다고 통보했다. 이튿날 콜로니아 후아레스의 가족들은 가장 가까운 기차역에서 열차를 탔고, 열차는 두블란에서 더 많은 성도를 태워 약 천 명을 싣고 밤새 달려 새벽에 엘패소에 닿았다. 엘패소 주민들은 피난민들을 빈 목재 저장소로 실어 날랐다(「성도들」 3권 10장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코의 정착지",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=kor"
+      }
+    ]
   }
 ]

@@ -1330,6 +1330,29 @@
     ]
   },
   {
+    "id": "saints-2-31",
+    "volume": 2,
+    "chapter": 31,
+    "titleKo": "부서진 삶의 파편들",
+    "year": [
+      1879,
+      1880
+    ],
+    "placeIds": [
+      "new-orleans-la",
+      "veracruz",
+      "mexico-city"
+    ],
+    "summary": "선교사들이 뉴올리언스와 베라크루스를 거쳐 멕시코시티에 가서 그곳 신자들을 만난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-40",
     "volume": 2,
     "chapter": 40,
@@ -1453,6 +1476,29 @@
       {
         "label": "교회 · 「성도들」 3권 8장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-10",
+    "volume": 3,
+    "chapter": 10,
+    "titleKo": "힘을 주시기를",
+    "year": [
+      1910,
+      1912
+    ],
+    "placeIds": [
+      "colonia-juarez",
+      "colonia-dublan",
+      "el-paso-tx"
+    ],
+    "summary": "멕시코 혁명 속에서 정착지의 성도들이 열차를 타고 엘패소로 피난한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 10장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
       }
     ]
   },

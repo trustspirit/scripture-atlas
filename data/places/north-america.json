@@ -1970,5 +1970,69 @@
       "country": "미국",
       "note": "캘리포니아주"
     }
+  },
+  {
+    "id": "new-orleans-la",
+    "nameKo": "뉴올리언스",
+    "nameEn": "New Orleans, Louisiana",
+    "kind": "city",
+    "coord": [
+      -90.0783,
+      29.9761
+    ],
+    "certainty": "known",
+    "summary": "1879년 11월 멕시코시티로 가는 선교사들이 만나 증기선을 탄 미시시피강 하류의 항구 도시.",
+    "background": "「성도들」 2권 31장에 따르면 멜리톤 트레호, 제임스 스튜어트, 새로 부름받은 사도 모지스 대처는 1879년 11월 뉴올리언스에서 만나 증기선으로 베라크루스에 갔다. 이 도시는 미시시피강이 멕시코만으로 흘러드는 어귀 위쪽에 있다(위키백과).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: New Orleans (영문)",
+        "url": "https://en.wikipedia.org/wiki/New_Orleans"
+      }
+    ],
+    "modern": {
+      "nameKo": "뉴올리언스",
+      "nameEn": "New Orleans",
+      "country": "미국",
+      "note": "루이지애나주"
+    }
+  },
+  {
+    "id": "el-paso-tx",
+    "nameKo": "엘패소",
+    "nameEn": "El Paso, Texas",
+    "kind": "city",
+    "coord": [
+      -106.48861,
+      31.75917
+    ],
+    "certainty": "known",
+    "summary": "1912년 7월 멕시코 정착지에서 철수한 후기 성도들이 기차로 피난한 미국 국경 바로 북쪽의 도시.",
+    "background": "「성도들」 3권 10장에 따르면 혁명군의 위협이 커지자 교회 지도자들은 여성과 어린이, 노인을 먼저 정착지에서 대피시켰다. 기차는 밤새 달려 새벽에 엘패소에 닿았고, 주민들은 피난민들을 마을 건너편의 빈 목재 저장소로 실어 날랐다. 교회 역사 주제 「멕시코의 정착지」는 피난민 대부분이 미국 서부로 옮겨 갔고, 약 4분의 1이 혁명 뒤 멕시코로 돌아갔다고 설명한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코의 정착지",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: El Paso, Texas (영문)",
+        "url": "https://en.wikipedia.org/wiki/El_Paso,_Texas"
+      }
+    ],
+    "modern": {
+      "nameKo": "엘패소",
+      "nameEn": "El Paso",
+      "country": "미국",
+      "note": "텍사스주, 멕시코 시우다드후아레스 맞은편"
+    }
   }
 ]
