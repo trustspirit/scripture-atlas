@@ -251,7 +251,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       // Keep the current stop visible in the horizontally scrolling strip (phones).
       const box = stripBox;
       const left = cur.offsetLeft - box.clientWidth / 2 + cur.offsetWidth / 2;
-      if (box.scrollWidth > box.clientWidth) box.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+      if (isMobile() && box.scrollWidth > box.clientWidth) box.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+      else if (!isMobile()) box.scrollLeft = 0; // desktop: the strip fits; never shift it under its left edge
     }
   }
 

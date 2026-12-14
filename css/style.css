@@ -522,6 +522,8 @@ html[data-player] #player { display: block; }
 .pl-legend { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .pl-approx { white-space: nowrap; }
 .pl-approx[hidden] { display: none; }
+/* with the way on over the sea shown, the journey title gives way (it is in the head and the index) */
+.pl-controls:has(.now__bridge:not([hidden])) .pl-title { display: none; }
 .pl-close { height: auto; padding: 0; border: 0; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
 .pl-close:hover:not(:disabled) { background: none; }
 .pl-close .ic { display: none; }
