@@ -1,5 +1,73 @@
 [
   {
+    "id": "bom-jaredites",
+    "collection": "bom",
+    "title": "야렛인의 여정",
+    "year": null,
+    "summary": "주께서 백성들의 언어를 혼잡하게 하실 때 야렛과 그의 형제, 그들의 가족과 친구들이 큰 탑에서 나와 니므롯 골짜기로 내려갔다. 그들은 광야를 지나 큰 바다에 이르러 그 바닷가를 모리안쿠머라 하고 사 년 동안 머문 뒤, 거룻배 여덟 척으로 삼백사십사 일 동안 물 위를 밀려 나아가 약속된 땅의 해안에 상륙했다. 바벨 밖의 경로와 장소는 알려져 있지 않으며, 연대도 경전에 기록되어 있지 않다. 바다를 건넌 뒤의 이야기는 몰몬경 개략도에서 이어 본다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "babel",
+        "eventId": "jaredites-babel",
+        "note": "야렛과 그의 형제, 가족과 친구들이 큰 탑에서 나옴 (이더 1:33)",
+        "legNote": "북편의 골짜기로 내려감 · 경로 미상 (이더 2:1)"
+      },
+      {
+        "placeId": "valley-of-nimrod",
+        "note": "양 떼와 씨앗, 꿀벌을 가지고 니므롯 골짜기로 내려감 (이더 2:1–3)",
+        "refs": [
+          "이더 2:1–3"
+        ],
+        "legNote": "광야를 여행하고 거룻배로 많은 물을 건넘 · 경로 미상 (이더 2:5–6)"
+      },
+      {
+        "placeId": "moriancumer",
+        "note": "큰 바다에 이르러 바닷가에서 사 년 동안 장막에 거함. 그 뒤 거룻배로 바다에 출항 (이더 2:13; 6:4)",
+        "refs": [
+          "이더 2:13",
+          "이더 3:1",
+          "이더 6:4",
+          "이더 6:11–12"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛의 형제",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jared-brother-of?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "bom-lehi-arabia",
     "videos": [
       {"youtubeId": "x-4gutKVNtw", "title": "[시즌1, 5편] 주께서 리하이의 여행을 인도하시다 | 니파이전서 16장", "channel": "예수 그리스도 교회"}
@@ -231,6 +299,68 @@
       {
         "label": "좌표 · Wikipedia: Nihm district (영문)",
         "url": "https://en.wikipedia.org/wiki/Nihm_District"
+      }
+    ]
+  },
+  {
+    "id": "bom-mulek",
+    "collection": "bom",
+    "title": "뮬레크 백성의 여정",
+    "year": [
+      -589,
+      -587
+    ],
+    "circa": true,
+    "summary": "제이라헤믈라 백성은 유다 왕 시드기야가 바벨론으로 사로잡혀 갈 때 예루살렘에서 나왔다. 그들은 광야를 여행하고 주의 손으로 인도되어 큰 물을 건너 모사이야가 그들을 발견한 땅에 이르렀다. 그들의 조상 뮬레크는 시드기야의 아들로, 다른 아들들이 죽임을 당할 때 살아남았다. 주께서 뮬레크를 북쪽 땅으로 데려 오셨고, 제이라헤믈라 백성이 처음 상륙한 곳은 아주 먼 북방이었다. 경로와 상륙지는 알려져 있지 않으며, 이어지는 이야기는 몰몬경 개략도에서 본다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "note": "유다 왕 시드기야가 바벨론으로 사로잡혀 갈 때 예루살렘에서 나옴 (옴 1:15)",
+        "refs": [
+          "옴 1:15",
+          "힐 8:21"
+        ],
+        "legNote": "광야를 여행하고 큰 물을 건넘 · 경로 미상 (옴 1:16)"
+      },
+      {
+        "placeId": "land-of-mulek",
+        "note": "주께서 뮬레크를 북쪽 땅으로 데려 오심. 처음 상륙한 곳은 아주 먼 북방 (힐 6:10; 앨 22:30)",
+        "refs": [
+          "힐 6:10",
+          "앨 22:30–31",
+          "모사 25:2"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 뮬레크",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mulek?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
       }
     ]
   },

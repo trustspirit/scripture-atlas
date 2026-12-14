@@ -123,6 +123,12 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 .sch-banner--intro { border-left-width: 1px; }
 .sch-banner__close { flex: none; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; }
 .sch-banner__close:hover, .sch-bridge__back:hover { background: var(--tint); }
+.sch-origin { position: absolute; z-index: 5; min-height: 36px; padding: 0 12px; background: #fff; border: 1px solid #23803A; color: #135A25; font-size: 13.5px; font-weight: 700; white-space: nowrap; }
+.sch-origin:hover { background: var(--tint); }
+.sch-origin[hidden] { display: none; }
+.sch-landing.is-new { animation: sch-landing-in 1s ease-out both; }
+@keyframes sch-landing-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .sch-landing.is-new { animation: none; } }
 .sch-bridge__back { flex: none; min-height: 40px; padding: 0 14px; border: 1px solid var(--ink); font-size: 14px; font-weight: 700; white-space: nowrap; }
 #sheet, #map-tools { display: none; }
 
@@ -474,6 +480,7 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .sch-caption { font-size: 11.5px; padding: 5px 8px; max-width: none; }
   .sch-banner { font-size: 13px; padding: 6px 6px 6px 10px; }
   .sch-bridge__back { min-height: 44px; }
+  .sch-origin { min-height: 44px; font-size: 13px; }
   .sch-banner__close { width: 44px; height: 44px; }
   #map-tools { display: block; position: absolute; top: 66px; left: 10px; z-index: 9; }
   #map-tools .basemap { border: 1px solid var(--rule); }

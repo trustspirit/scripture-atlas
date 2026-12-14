@@ -67,7 +67,13 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const legend = el('div', { class: 'sch-legend', 'aria-label': '범례' });
   const inset = el('div', { class: 'sch-inset' });
   const banners = el('div', { class: 'sch-banners' });
-  root.replaceChildren(svg, heading, banners, caption, legend, inset);
+  // Off-plate chip during a landfall: back to the world map, focused on where the people came from.
+  const originBtn = el('button', { class: 'sch-origin', type: 'button', hidden: true });
+  originBtn.addEventListener('click', () => {
+    const id = originBtn.dataset.place;
+    if (id) store.set({ surface: 'map', bridge: null, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: id, view: 'places' });
+  });
+  root.replaceChildren(svg, heading, banners, caption, legend, inset, originBtn);
   // the plate is fitted below the banners: refit when one appears or is dismissed
   { let seenH = -1; new ResizeObserver(() => { const h = banners.offsetHeight; if (h !== seenH) { seenH = h; requestAnimationFrame(render); } }).observe(banners); }
   buildLegend();
@@ -110,7 +116,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     // free box the plate may use (panels, player, sheet and overlays excluded)
     let FL, FR, FT, FB;
     // Banners (one-time explainer, Lehi landfall) stack under the heading: keep the plate below them.
-    const bannerH = banners.childElementCount ? banners.offsetHeight + 10 : 0;
+    let bannerH = banners.childElementCount ? banners.offsetHeight + 10 : 0;
+    // phones: the origin chip of a landfall gets its own row under the banners
+    if (m && arrival && bannerH) bannerH += 52;
     if (m) {
       FL = 24; FR = W - 24; FT = Math.max(pad.top + 58, bannerH ? pad.top + 40 + bannerH : 0); FB = H - pad.bottom - 64;
     } else {
@@ -350,6 +358,29 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         if (big && !A.m) g.append(s('text', { x: cx + 12, y: cy + 10, class: 'sch-lbl', 'font-size': 12, fill: '#555' }, [t(a.hint)]));
       }
     }
+    return g;
+  }
+
+  // Landfall in a whole land (Jaredites, Mulek): the text names the land but no landing place, so the
+  // land is shaded (dashed edge) and labelled — never a point.
+  const LANDING_LABEL_Y = 9;
+  function drawLanding() {
+    const a = arrival && arrival.a;
+    if (!a || !a.area) return null;
+    const pts = closedCurve(a.area).map(P);
+    const xs = pts.map(p => p[0]);
+    const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
+    // label in the middle of the land, clear of the region lettering and the banners above
+    const top = Y(LANDING_LABEL_Y) - 22;
+    const g = s('g', { class: `sch-landing${arrival.t < 1 ? ' is-new' : ''}` });
+    g.append(
+      s('path', { d: dOf(pts, true), fill: BOM, 'fill-opacity': 0.13, stroke: BOM, 'stroke-width': 2, 'stroke-dasharray': '7 5', 'clip-path': 'url(#sch-landclip)' }),
+      s('text', { x: cx, y: top + 22, 'text-anchor': 'middle', class: 'sch-lbl', 'font-size': area.m ? 13 : 15, 'font-weight': 800, fill: '#135A25' }, [
+        // phones: the banner above already gives the note and references
+        t(a.label), ...(area.m ? [] : [tspan(` (${a.note}, ${a.refs.join('; ')})`, { 'font-weight': 600, fill: '#444', 'font-size': 12.5 })]),
+      ]),
+    );
+    if (!area.m) g.append(s('text', { x: cx, y: top + 40, 'text-anchor': 'middle', class: 'sch-lbl', 'font-size': 12, fill: '#444' }, [t(a.hint)]));
     return g;
   }
 
@@ -639,8 +670,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     layers.journey = journey ? drawJourney(1) : null;
     layers.arrival = drawArrival(ctx);
     layers.nodes = drawNodes(ctx);
+    layers.landing = drawLanding();
     layers.ship = s('g', { class: 'sch-ship' });
-    svg.replaceChildren(...[layers.base, layers.river, layers.rel, layers.all, layers.journey, layers.arrival, layers.nodes, layers.ship].filter(Boolean));
+    svg.replaceChildren(...[layers.base, layers.river, layers.rel, layers.all, layers.journey, layers.arrival, layers.nodes, layers.landing, layers.ship].filter(Boolean));
     // nodes above the journey trail, but journey badges above nodes' labels
     if (layers.journey) {
       const badges = [...layers.journey.querySelectorAll('.sch-badge')];
@@ -692,7 +724,44 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     }
   }
 
+  function placeOrigin() {
+    const a = arrival && arrival.a;
+    const place = a && index.placeById.get(a.origin);
+    originBtn.hidden = !place;
+    if (!place) return;
+    originBtn.dataset.place = place.id;
+    originBtn.textContent = `← 세계 지도의 ${place.nameKo}에서`;
+    originBtn.setAttribute('aria-label', `세계 지도로 돌아가 ${place.nameKo} 보기`);
+    const A = area;
+    const w = originBtn.offsetWidth, h = originBtn.offsetHeight;
+    // At the plate edge on the side the crossing comes from: the open sea for a landfall point, the top
+    // (the land's far north) for a whole land.
+    let x, y;
+    if (A.m) {
+      // phones: a row of its own under the banners (computeArea leaves room for it)
+      const r = banners.getBoundingClientRect();
+      x = 10; y = r.bottom - root.getBoundingClientRect().top + 8;
+      Object.assign(originBtn.style, { left: `${x}px`, top: `${Math.round(y)}px` });
+      return;
+    }
+    if (a.area) {
+      // on the sea beside the shaded land (its east side), level with its label
+      const east = Math.max(...a.area.map(p => p[0]));
+      x = X(Math.min(100, east + 5)) + 8; y = Y(LANDING_LABEL_Y + 3) - h / 2;
+      if (x + w > A.W - 8) { x = X(50) - w / 2; y = Y(LANDING_LABEL_Y) + 30; } // phones: under the label
+    } else {
+      // on the open sea west of the plate, just above where the ship comes in
+      x = Math.max(A.pad.left + 8, A.L - w - 6);
+      y = Y(a.y) - h - 16;
+    }
+    const minY = Math.max(8, banners.childElementCount ? banners.getBoundingClientRect().bottom - root.getBoundingClientRect().top + 8 : 0);
+    x = Math.min(Math.max(8, x), A.W - w - 8);
+    y = Math.min(Math.max(minY, y), A.H - A.pad.bottom - h - 8);
+    Object.assign(originBtn.style, { left: `${Math.round(x)}px`, top: `${Math.round(y)}px` });
+  }
+
   function placeOverlays(ctx) {
+    placeOrigin();
     const A = area;
     // With the card open the free area is too narrow for the side panels: they would cover the plate.
     const showSide = !A.m && !ctx.journeyShown && !ctx.focus && document.documentElement.dataset.place !== 'true';
@@ -783,7 +852,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // ---------- journey API (driven by the player) ----------
   function cancelAnim() { if (raf) cancelAnimationFrame(raf); raf = 0; }
   let arrivalRaf = 0;
-  function cancelArrivalAnim() { if (arrivalRaf) cancelAnimationFrame(arrivalRaf); arrivalRaf = 0; }
+  let arrivalTimer = 0;
+  function cancelArrivalAnim() { if (arrivalRaf) cancelAnimationFrame(arrivalRaf); arrivalRaf = 0; clearTimeout(arrivalTimer); }
 
   function swapJourneyLayer(tArr) {
     if (!area || !layers.journey) return;
@@ -844,6 +914,13 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       arrival = { a, t: reducedMotion() ? 1 : 0 };
       render();
       if (arrival.t >= 1) return 0;
+      if (a.area) {
+        // the shaded land fades in (CSS); later renders draw it settled
+        const ms = 1000;
+        const mine = arrival;
+        arrivalTimer = setTimeout(() => { if (arrival === mine) arrival.t = 1; }, ms);
+        return ms;
+      }
       const ms = 1800;
       const t0 = performance.now();
       const tick = (now) => {

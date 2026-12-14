@@ -1038,5 +1038,57 @@
         "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
       }
     ]
+  },
+  {
+    "id": "valley-of-nimrod",
+    "nameKo": "니므롯 골짜기",
+    "nameEn": "Valley of Nimrod",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이더서는 야렛인들이 북편의 골짜기로 내려갔고 그 이름이 니므롯이었다고만 기록한다. 위치는 알려져 있지 않아 지도에 표시하지 않는다.",
+    "summary": "야렛인들이 큰 탑을 떠난 뒤 양 떼와 씨앗을 모아 내려간 북편의 골짜기.",
+    "background": "이더서는 야렛과 그의 형제, 그들의 가족과 친구들이 각종 양 떼의 암수와 함께 북편의 골짜기로 내려갔으며, 그 골짜기는 영걸한 사냥꾼 니므롯의 이름을 따라 불렸다고 기록한다(이더 2:1). 그들은 꿀벌인 데세레트와 온갖 씨앗도 가져갔다(이더 2:3). 그 뒤 광야로 나아가 거룻배를 지어 많은 물을 건넜다(이더 2:5–6).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "moriancumer",
+    "nameKo": "모리안쿠머",
+    "nameEn": "Moriancumer",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이더서는 땅들을 갈라놓는 큰 바다의 바닷가라고만 기록한다. 위치는 알려져 있지 않아 지도에 표시하지 않는다.",
+    "summary": "야렛인들이 큰 바다에 이르러 장막을 치고 사 년 동안 머문 바닷가.",
+    "background": "이더서는 주께서 야렛과 그의 동료들을 땅들을 갈라놓는 큰 바다로 인도하셨고, 그들이 그곳 이름을 모리안쿠머라 하고 사 년 동안 바닷가에서 장막에 거했다고 기록한다(이더 2:13). 그곳에서 예비된 배는 여덟 척이었다(이더 3:1). 그들은 양식과 짐승을 준비해 거룻배에 오르고 바다로 출항했다(이더 6:4).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
+      }
+    ]
   }
 ]

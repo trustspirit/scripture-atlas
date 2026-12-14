@@ -176,15 +176,15 @@ export function renderRuler(root, ds, index, store) {
     const range = s.yearRange;
     for (const bar of barEls) {
       const j = index.journeyById.get(bar.dataset.id);
-      const off = !s.collections.has(j.collection) || (range && !(j.year[0] <= range[1] && j.year[1] >= range[0]));
+      const off = !s.collections.has(j.collection) || (range && j.year && !(j.year[0] <= range[1] && j.year[1] >= range[0]));
       bar.classList.toggle('is-off', !!off);
       bar.classList.toggle('is-sel', s.selectedJourneyId === j.id);
       bar.classList.toggle('is-dim', !!s.selectedJourneyId && s.selectedJourneyId !== j.id);
     }
     for (const c of covEls) c.classList.toggle('is-off', !s.collections.has(c.dataset.col));
     const j = s.selectedJourneyId && index.journeyById.get(s.selectedJourneyId);
-    callout.hidden = !j;
-    if (j) {
+    callout.hidden = !j || !j.year; // undated journeys have no bar
+    if (j && j.year) {
       callout.textContent = `${j.title} · ${formatYear(j.year, j.circa)}`;
       const b = yearToFraction(j.year[1]);
       callout.classList.toggle('r-callout--left', b > 0.7);

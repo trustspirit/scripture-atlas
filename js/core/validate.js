@@ -131,7 +131,7 @@ export function validate(ds) {
     checkMedia(errs, j);
     checkSources(j.id, j.sources);
     checkCollection(j.collection, 'journey', j.id);
-    checkYears(errs, `journey ${j.id}`, j.year);
+    if (j.year !== null) checkYears(errs, `journey ${j.id}`, j.year); // null = undated (e.g. the Jaredites)
     checkEnum(j.certainty, CERTAINTIES, 'certainty', `journey ${j.id}`);
     if (j.view !== undefined) checkEnum(j.view, VIEWS, 'view', `journey ${j.id}`);
     if (!Array.isArray(j.stops)) errs.push(`invalid stops in journey ${j.id}`);

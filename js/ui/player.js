@@ -344,7 +344,9 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     }
     // Let the layout (panels, sheet) settle before measuring the free map area.
     requestAnimationFrame(() => requestAnimationFrame(() => {
-      fitTo(map, coords, { padding: routePadding(), maxZoom: 11 });
+      // A journey with a single mapped place (the rest unknown) frames that place, not a street.
+      const single = coords.every(c => c[0] === coords[0][0] && c[1] === coords[0][1]);
+      fitTo(map, coords, { padding: routePadding(), maxZoom: single ? 5 : 11 });
     }));
   }
 
