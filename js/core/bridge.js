@@ -92,3 +92,60 @@ export function zoomTimeline(direction, { reduced = false } = {}) {
   }
   return { kind: 'zoom', fly: [FOLD_LEAD_MS, FLY_MS], plate: [0, UNFOLD_MS], total: FOLD_LEAD_MS + FLY_MS };
 }
+
+// ---------- the sea-crossing bridge ----------
+
+/** The schematic arrival continuing a world-map journey, or null. */
+export function arrivalOf(sch, journeyId) {
+  const list = (sch && Array.isArray(sch.arrivals)) ? sch.arrivals : [];
+  return (journeyId && list.find(a => a.journeyId === journeyId)) || null;
+}
+
+/**
+ * Phases a bridge goes through, in order: 'sail' (the ship goes on along the illustrative crossing on
+ * the world map; only with a crossing and full motion), 'zoom' (zoom-through into the schematic; a
+ * cross-fade under reduced motion) and 'arrive' (the landfall on the schematic, which then stays).
+ */
+export function bridgePhases(arrival, { reduced = false } = {}) {
+  if (!arrival) return [];
+  const sail = Array.isArray(arrival.crossing) && arrival.crossing.length >= 2 && !reduced;
+  return [...(sail ? ['sail'] : []), 'zoom', 'arrive'];
+}
+
+export const IDLE = Object.freeze({ phase: 'idle', journeyId: null, phases: [] });
+
+/**
+ * Bridge sequence reducer. Events:
+ *   {type: 'start', journeyId, phases}  begin (from idle or after a finished/cancelled run)
+ *   {type: 'done', phase}               the named phase finished → next phase (stale events ignored)
+ *   {type: 'cancel'}                     anything else was chosen → idle
+ * 'arrive' is the last phase and lasts until cancelled.
+ */
+export function bridgeNext(seq, event) {
+  const s = seq || IDLE;
+  switch (event && event.type) {
+    case 'start': {
+      const phases = Array.isArray(event.phases) ? event.phases : [];
+      if (!event.journeyId || !phases.length) return IDLE;
+      return { phase: phases[0], journeyId: event.journeyId, phases };
+    }
+    case 'done': {
+      if (s.phase === 'idle' || event.phase !== s.phase) return s;
+      const i = s.phases.indexOf(s.phase);
+      if (i < 0 || i >= s.phases.length - 1) return s;
+      return { ...s, phase: s.phases[i + 1] };
+    }
+    case 'cancel':
+      return IDLE;
+    default:
+      return s;
+  }
+}
+
+/** Store patch keys that cancel a ship still sailing on the world map (any new choice). */
+export const SAIL_CANCEL_KEYS = ['selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player'];
+
+/** True when `patch` should cancel the sailing phase of `seq`. */
+export function cancelsSailing(seq, patch) {
+  return !!seq && seq.phase === 'sail' && !!patch && SAIL_CANCEL_KEYS.some(k => k in patch);
+}

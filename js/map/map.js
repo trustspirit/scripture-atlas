@@ -755,14 +755,16 @@ class RouteLegend {
     this.box.hidden = !legend;
     if (!legend) { this.box.replaceChildren(); return; }
     this.box.style.setProperty('--c', legend.color || INK);
-    const rows = [['land', '육로'], ['sea', '뱃길'], ['dashed', '불확실']].filter(([k]) => legend[k]);
+    const rows = [['land', '육로'], ['sea', '뱃길'], ['dashed', '불확실'], ['unknown', '경로 미상 (그림으로만)']].filter(([k]) => legend[k]);
     const list = document.createElement('ul');
     list.setAttribute('aria-label', '경로 범례');
     for (const [k, label] of rows) {
       const li = document.createElement('li');
       const t = document.createElement('span');
       t.textContent = label;
-      li.append(legendSample(k), t);
+      const sample = legendSample(k === 'unknown' ? 'sea' : k);
+      if (k === 'unknown') sample.style.opacity = '0.55';
+      li.append(sample, t);
       list.append(li);
     }
     this.box.replaceChildren(list);
@@ -793,6 +795,55 @@ export function fitTo(map, coords, options = {}) {
   for (const c of coords) b.extend(c);
   const opts = { padding: 60, maxZoom: 9, duration: 600, ...options };
   map.fitBounds(b, { ...opts, padding: relativePadding(map, opts.padding) });
+}
+
+// ---------- sea crossing (bridge to the schematic) ----------
+// The crossing after the last stop of a journey that continues on the schematic (Lehi): a faint dotted
+// line — purely illustrative, the route is unknown — and the ship sailing along it. GL layers only.
+/**
+ * `crossing`: {coords: [[lng, lat]...], ship: {coord, bearing} | null, color} or null to clear.
+ * Safe before the style is ready.
+ */
+export function setCrossing(map, crossing) {
+  const st = stateOf(map);
+  whenReady(map, () => {
+    if (!crossing) {
+      for (const id of ['crossing-ship', 'crossing-line']) if (map.getLayer(id)) map.removeLayer(id);
+      if (map.getSource('bridge-crossing')) map.removeSource('bridge-crossing');
+      return;
+    }
+    if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
+    const color = crossing.color || BOM_GREEN;
+    const fc = {
+      type: 'FeatureCollection',
+      features: [
+        { type: 'Feature', properties: { part: 'line' }, geometry: { type: 'LineString', coordinates: crossing.coords } },
+        ...(crossing.ship ? [{
+          type: 'Feature', properties: { part: 'ship', face: faceOf(crossing.ship.bearing) },
+          geometry: { type: 'Point', coordinates: crossing.ship.coord },
+        }] : []),
+      ],
+    };
+    const src = map.getSource('bridge-crossing');
+    if (src) { src.setData(fc); return; }
+    map.addSource('bridge-crossing', { type: 'geojson', data: fc });
+    map.addLayer({
+      id: 'crossing-line', type: 'line', source: 'bridge-crossing', filter: ['==', ['get', 'part'], 'line'],
+      layout: { 'line-cap': 'round', 'line-join': 'round' },
+      paint: { 'line-color': color, 'line-width': 2.6, 'line-opacity': 0.55, 'line-dasharray': [0, 2.4] },
+    });
+    map.addLayer({
+      id: 'crossing-ship', type: 'symbol', source: 'bridge-crossing', filter: ['==', ['get', 'part'], 'ship'],
+      layout: {
+        'icon-image': ['concat', 'atl:ship-', ['get', 'face'], ':', color],
+        'icon-rotation-alignment': 'viewport',
+        'icon-anchor': 'bottom',
+        'icon-offset': [0, 8],
+        'icon-allow-overlap': true,
+        'icon-ignore-placement': true,
+      },
+    });
+  });
 }
 
 // ---------- Book of Mormon portal ----------

@@ -48,6 +48,10 @@ const sch = () => ({
     { from: 'c', to: 'strip', kind: 'boundary', text: 't', refs: ['앨 22:27'], disputed: true },
   ],
   trails: { j1: [[[20, 30]], []] },
+  arrivals: [
+    { journeyId: 'j2', origin: 'k', x: 9, y: 91, from: [-16, 101], label: 'l', note: 'n', hint: 'h', refs: ['니전 18:23'],
+      crossing: [[55, 15], [200, -10]], crossingNote: '경로 미상' },
+  ],
 });
 
 test('valid schematic has no errors', () => {
@@ -81,6 +85,32 @@ test('validateSchematic reports bad nodes, relations and trails', () => {
     'trail legs != stops - 1: j1',
     'trail for a map journey: j2',
     'unknown journey in trails: jx',
+  ]) assert.ok(errs.includes(e), `missing "${e}" in ${JSON.stringify(errs)}`);
+});
+
+test('validateSchematic checks arrivals (point or area, origin on the map, crossing)', () => {
+  const d = { ...ds, journeys: [...ds.journeys, { id: 'j5', stops: [{ placeId: 'k' }] }, { id: 'j6', stops: [{ placeId: 'k' }] }] };
+  const s = sch();
+  s.arrivals.push({ journeyId: 'j5', origin: 'k', area: [[10, 0], [90, 0], [50, 20]], label: 'l', note: 'n', hint: 'h', refs: ['힐 6:10'] });
+  assert.deepEqual(validateSchematic(s, d), []);
+  s.arrivals.push(
+    { journeyId: 'nope', origin: 'k', area: [] },
+    { journeyId: 'j1', origin: 'a', x: 5, y: 5, from: [0, 0], label: 'l', note: 'n', hint: 'h', refs: ['앨 1:1'] },
+    { journeyId: 'j6', origin: 'k', x: 150, y: 5, from: [0, 0], label: '', note: 'n', hint: 'h', refs: ['행 1:1'], crossing: [[1, 1]] },
+    { journeyId: 'j5', origin: 'k', area: [[1, 1]], label: 'l', note: 'n', hint: 'h', refs: ['힐 6:10'] },
+  );
+  const errs = validateSchematic(s, d);
+  for (const e of [
+    'unknown journey in arrivals: nope',
+    'arrival for a schematic journey: j1',
+    'arrival origin not on the map: j1',
+    'invalid arrival point: j6',
+    'no label: arrival j6',
+    'invalid ref: 행 1:1',
+    'invalid crossing: j6',
+    'no crossingNote: arrival j6',
+    'duplicate arrival: j5',
+    'invalid arrival area: j5',
   ]) assert.ok(errs.includes(e), `missing "${e}" in ${JSON.stringify(errs)}`);
 });
 

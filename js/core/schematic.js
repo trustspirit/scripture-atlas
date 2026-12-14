@@ -81,6 +81,33 @@ export function validateSchematic(sch, ds) {
     if (r.disputed !== undefined && typeof r.disputed !== 'boolean') errs.push(`invalid disputed: relation ${r.from}→${r.to}`);
   }
 
+  // Arrivals: a world-map journey that continues on the schematic (the sea crossings). Either a landfall
+  // point (x, y, coming in `from` off the plate) or an `area` (a whole land, when the text names no
+  // landing place); `origin` is the mapped place the world-map chip returns to; `crossing` an
+  // illustrative sea path on the world map ([lng, lat], may run past 180° eastward).
+  const arrivalIds = new Set();
+  for (const a of arr(sch.arrivals)) {
+    const id = a && a.journeyId;
+    const j = journeyById.get(id);
+    if (!j) { errs.push(`unknown journey in arrivals: ${id}`); continue; }
+    if (isSchematicJourney(j)) errs.push(`arrival for a schematic journey: ${id}`);
+    if (arrivalIds.has(id)) errs.push(`duplicate arrival: ${id}`);
+    arrivalIds.add(id);
+    const origin = placeById.get(a.origin);
+    if (!origin || !origin.coord) errs.push(`arrival origin not on the map: ${id}`);
+    const point = a.x !== undefined || a.y !== undefined;
+    if (point && (!inGrid(a.x) || !inGrid(a.y) || !nearGrid(a.from))) errs.push(`invalid arrival point: ${id}`);
+    if (!point && !(Array.isArray(a.area) && a.area.length >= 3 && a.area.every(nearGrid))) errs.push(`invalid arrival area: ${id}`);
+    for (const k of ['label', 'note', 'hint']) if (typeof a[k] !== 'string' || !a[k].trim()) errs.push(`no ${k}: arrival ${id}`);
+    checkRefs(a.refs, `arrival ${id}`);
+    if (a.crossing !== undefined) {
+      const ok = Array.isArray(a.crossing) && a.crossing.length >= 2
+        && a.crossing.every(p => Array.isArray(p) && p.length === 2 && Math.abs(p[0]) <= 540 && Math.abs(p[1]) <= 85);
+      if (!ok) errs.push(`invalid crossing: ${id}`);
+      if (typeof a.crossingNote !== 'string' || !a.crossingNote.trim()) errs.push(`no crossingNote: arrival ${id}`);
+    }
+  }
+
   const trails = sch.trails || {};
   for (const [jid, legs] of Object.entries(trails)) {
     const j = journeyById.get(jid);

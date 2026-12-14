@@ -3,7 +3,7 @@
 // Lehi bridge panel.
 import { parseHash, hashFor, placeCamera } from '../core/hash.js';
 import { settleInitial } from '../core/surface.js';
-import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy } from '../core/bridge.js';
+import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf } from '../core/bridge.js';
 import { relativePadding } from '../map/map.js';
 import { mapPadding } from './layout.js';
 import { el } from './dom.js';
@@ -44,25 +44,29 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   const intro = el('div', { class: 'sch-banner sch-banner--intro', role: 'note' }, [el('p', { text: INTRO_TEXT }), introBtn]);
   introBtn.addEventListener('click', () => { rememberIntro(); intro.remove(); view.render(); });
 
-  const arrival = sch.arrival;
+  // Bridge banner: which crossing has just landed, and the way back to that journey's last stop.
+  let arrival = null;
+  const bridgeHead = el('b');
+  const bridgeNote = el('span');
   const backBtn = el('button', { class: 'sch-bridge__back', type: 'button' }, [el('span', { text: '← 세계 지도로' })]);
-  const bridge = el('div', { class: 'sch-banner sch-bridge' }, [
-    el('p', {}, [
-      el('b', { text: '바다를 건너 약속의 땅에 도착' }),
-      el('span', { text: ` · ${arrival ? `${arrival.note}, ${arrival.refs.join('; ')}` : ''}` }),
-    ]),
-    backBtn,
-  ]);
+  const bridge = el('div', { class: 'sch-banner sch-bridge' }, [el('p', {}, [bridgeHead, bridgeNote]), backBtn]);
   backBtn.addEventListener('click', () => {
     const j = arrival && index.journeyById.get(arrival.journeyId);
     if (!j) { store.set({ surface: 'map', bridge: null }); return; }
     store.set({ surface: 'map', bridge: null, selectedJourneyId: j.id, step: j.stops.length - 1, player: true, playerHold: true, selectedPlaceId: null });
   });
+  function fillBridge(a) {
+    arrival = a;
+    if (!a) return;
+    bridgeHead.textContent = a.title || '바다를 건너 약속의 땅에 도착';
+    bridgeNote.textContent = ` · ${a.note}, ${a.refs.join('; ')}`;
+  }
 
   function renderBanners(s) {
     const kids = [];
     if (s.surface === 'schematic' && !seenIntro()) kids.push(intro);
-    if (s.surface === 'schematic' && s.bridge) kids.push(bridge);
+    fillBridge(s.surface === 'schematic' && s.bridge ? arrivalOf(sch, s.bridge) : null);
+    if (arrival) kids.push(bridge);
     view.banners.replaceChildren(...kids);
   }
 
@@ -183,7 +187,7 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     const target = s.surface === 'schematic' ? view.heading : mapHeading;
     target.focus({ preventScroll: true });
     // The landfall plays once the plate is open.
-    if (s.surface === 'schematic' && s.bridge) later(ms, () => { if (store.get().bridge) view.playArrival(); });
+    if (s.surface === 'schematic' && s.bridge) later(ms, () => { const b = store.get().bridge; if (b) view.playArrival(b); });
   }
 
   // ---------- URL hash + history ----------

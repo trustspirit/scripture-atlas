@@ -79,7 +79,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   let playerOpen = false;
   let raf = 0;
   let stopClick = () => {};
-  let arrival = null; // {t} while the Lehi bridge ship sails in; {t: 1} after
+  let arrival = null; // {a, t} while a bridge landfall plays (a = sch.arrivals entry); t = 1 once arrived
+  const pointArrivals = (sch.arrivals || []).filter(a => a.x !== undefined);
   const layers = {};
 
   // ---------- layout ----------
@@ -332,20 +333,22 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     return g;
   }
 
-  // Lehi's landfall: a dashed coast marker, always shown in the overview.
+  // Landfall points (Lehi): a dashed coast marker, always shown in the overview; labelled large while
+  // that bridge plays.
   function drawArrival(ctx) {
-    const a = sch.arrival;
-    if (!a || ctx.journeyShown) return null;
+    if (!pointArrivals.length || ctx.journeyShown) return null;
     const A = area;
-    const [cx, cy] = P([a.x, a.y]);
     const g = s('g', { class: 'sch-arrival' });
-    g.append(s('circle', { cx, cy, r: 7, fill: '#fff', stroke: '#111', 'stroke-width': 1.5, 'stroke-dasharray': '3 2.5' }));
-    const big = !!arrival;
-    if (!A.m || big) {
-      g.append(s('text', { x: cx + 12, y: cy + (big ? -8 : 4), class: 'sch-lbl', 'font-size': big ? 14 : 12, 'font-weight': 700 }, [
-        t(a.label), tspan(` (${a.note}, ${a.refs.join('; ')})`, { 'font-weight': 600, fill: '#555' }),
-      ]));
-      if (big && !A.m) g.append(s('text', { x: cx + 12, y: cy + 10, class: 'sch-lbl', 'font-size': 12, fill: '#555' }, [t(a.hint)]));
+    for (const a of pointArrivals) {
+      const [cx, cy] = P([a.x, a.y]);
+      g.append(s('circle', { cx, cy, r: 7, fill: '#fff', stroke: '#111', 'stroke-width': 1.5, 'stroke-dasharray': '3 2.5' }));
+      const big = !!arrival && arrival.a === a;
+      if (!A.m || big) {
+        g.append(s('text', { x: cx + 12, y: cy + (big ? -8 : 4), class: 'sch-lbl', 'font-size': big ? 14 : 12, 'font-weight': 700 }, [
+          t(a.label), tspan(` (${a.note}, ${a.refs.join('; ')})`, { 'font-weight': 600, fill: '#555' }),
+        ]));
+        if (big && !A.m) g.append(s('text', { x: cx + 12, y: cy + 10, class: 'sch-lbl', 'font-size': 12, fill: '#555' }, [t(a.hint)]));
+      }
     }
     return g;
   }
@@ -833,10 +836,12 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       return ms;
     },
     onStopClick(fn) { stopClick = fn; },
-    /** Lehi bridge: a ship sails in from the open sea to the dashed landfall marker. */
-    playArrival() {
+    /** Bridge landfall for `journeyId`: a ship sails in from the open sea to the dashed marker. */
+    playArrival(journeyId) {
       cancelArrivalAnim();
-      arrival = { t: reducedMotion() ? 1 : 0 };
+      const a = (sch.arrivals || []).find(x => x.journeyId === journeyId);
+      if (!a) return 0;
+      arrival = { a, t: reducedMotion() ? 1 : 0 };
       render();
       if (arrival.t >= 1) return 0;
       const ms = 1800;
@@ -873,8 +878,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   }
 
   function drawShip(u) {
-    const a = sch.arrival;
-    if (!a || !layers.ship || !area) return;
+    const a = arrival && arrival.a;
+    if (!a || a.x === undefined || !layers.ship || !area) return;
     const from = P(a.from), to = P([a.x, a.y]);
     const path = smoothPath([from, [from[0] + (to[0] - from[0]) * 0.55, from[1] + (to[1] - from[1]) * 0.35], to], 12);
     const ps = planarUpTo(path, Math.max(0.001, u));

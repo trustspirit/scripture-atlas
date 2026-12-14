@@ -2,7 +2,10 @@ import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges }
 import { formatYear } from '../core/commons.js';
 import {
   setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, setRouteLegend, onJourneyStopClick, fitTo, relativePadding,
+  setCrossing, setJourneyTravel,
 } from '../map/map.js';
+import { arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing } from '../core/bridge.js';
+import { smoothPath, pointAlong } from '../core/path.js';
 import { createTravel } from './travel.js';
 import { isSchematicJourney } from '../core/schematic.js';
 import { el } from './dom.js';
@@ -43,7 +46,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   const certEl = el('p', { class: 'now__cert' });
   const cardBtn = el('button', { class: 'now__card', type: 'button', text: '장소 카드 보기' });
   const quoteEl = el('p', { class: 'now__quote' });
-  // Lehi's last stop: the sea crossing continues on the Book of Mormon schematic.
+  // Last stop of a journey that crosses the sea (Lehi, …): it continues on the Book of Mormon schematic.
   const bridgeBtn = el('button', { class: 'now__bridge', type: 'button' }, [el('span', { text: '바다를 건너 약속의 땅으로 — 개략도에서 이어 보기 →' })]);
   const photoSlot = el('div', { class: 'now__photo' });
   const text = el('div', { class: 'now__text' }, [
@@ -77,7 +80,11 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   let lastTravelMs = 0;
   let onSchematic = false;
   // the open journey is drawn on the schematic, not the map
-  let bridgeTimer = 0; // pending switch to the schematic after the Lehi ship sails off
+  let bridgeTimer = 0; // pending switch to the schematic after the ship sails off
+  let bridgeSeq = IDLE; // core/bridge.js sequence: sail → zoom → arrive
+  let sailRaf = 0;
+  let crossingFor = null; // journey id whose crossing is drawn on the map
+  let legendNow = null; // route legend of the open journey (the crossing adds "경로 미상")
   const travel = createTravel(map, { reducedMotion });
 
   const lastStep = () => (journey ? journey.stops.length - 1 : 0);
@@ -131,28 +138,66 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   nextBtn.addEventListener('click', () => { pause(); goto(store.get().step + 1); });
   playBtn.addEventListener('click', togglePlay);
   closeBtn.addEventListener('click', () => store.set({ player: false }));
+  const SAIL_MS = 3400;
+  function stopSailing() {
+    clearTimeout(bridgeTimer);
+    bridgeTimer = 0;
+    if (sailRaf) cancelAnimationFrame(sailRaf);
+    sailRaf = 0;
+  }
+  function clearCrossing() {
+    if (!crossingFor) return;
+    crossingFor = null;
+    setCrossing(map, null);
+  }
+  /**
+   * The ship goes on from the last stop along the arrival's illustrative crossing (route unknown: faint
+   * dots, legend and note say so) while the camera follows. Returns the duration in ms.
+   */
+  function sail(a) {
+    const coords = smoothPath(a.crossing, 10);
+    const color = colorOf();
+    crossingFor = journey.id;
+    setJourneyTravel(map, undefined, null); // the ship leaves the port marker for the crossing
+    if (legendNow) setRouteLegend(map, { ...legendNow, unknown: true });
+    certEl.textContent = a.crossingNote;
+    certEl.hidden = false;
+    const end = coords[coords.length - 1];
+    map.easeTo({ center: end, zoom: Math.min(map.getZoom(), isMobile() ? 1.3 : 2.4), padding: mapPadding(), duration: SAIL_MS, easing: (x) => x, essential: true });
+    const t0 = performance.now();
+    const tick = (now) => {
+      const u = Math.min(1, (now - t0) / SAIL_MS);
+      const p = pointAlong(coords, 0.5 - Math.cos(Math.PI * u) / 2);
+      setCrossing(map, { coords, color, ship: { coord: p.coord, bearing: p.bearing } });
+      sailRaf = u < 1 ? requestAnimationFrame(tick) : 0;
+    };
+    setCrossing(map, { coords, color, ship: { coord: coords[0], bearing: 90 } });
+    sailRaf = requestAnimationFrame(tick);
+    return SAIL_MS;
+  }
   bridgeBtn.addEventListener('click', () => {
     if (!journey) return;
     pause();
-    const last = lastStep();
-    let ms = 0;
-    const openLegs = segs.filter(x => x.open);
-    if (openLegs.length && !reducedMotion()) {
-      // Sail the open sea leg once more (the arriving leg stays drawn), with the camera following.
-      const shown = segs.map(x => (x.toIndex === last && !x.open ? { ...x, toIndex: last - 0.5 } : x));
-      const end = openLegs[openLegs.length - 1].coords.slice(-1)[0];
-      map.easeTo({ center: end, duration: 1200, essential: true });
-      ms = Math.min(1400, travel.animate(shown, last));
-    }
+    stopSailing();
+    const a = arrivalOf(sch, journey.id);
+    if (!a) return;
     const id = journey.id;
-    clearTimeout(bridgeTimer);
-    bridgeTimer = setTimeout(() => {
-      bridgeTimer = 0;
+    bridgeSeq = bridgeNext(IDLE, { type: 'start', journeyId: id, phases: bridgePhases(a, { reduced: reducedMotion() }) });
+    // Zoom-through into the schematic (js/ui/surface.js), where the landfall plays.
+    const cross = () => {
       const st = store.get();
-      // Only continue if nothing else was chosen while the ship sailed off.
-      if (st.selectedJourneyId !== id || st.surface !== 'map') return;
+      // Only continue if nothing else was chosen while the ship sailed.
+      if (bridgeSeq.journeyId !== id || bridgeSeq.phase !== 'zoom' || st.selectedJourneyId !== id || st.surface !== 'map') return;
       store.set({ surface: 'schematic', bridge: id, selectedJourneyId: null, player: false, step: 0 });
-    }, ms);
+    };
+    if (bridgeSeq.phase === 'sail') {
+      const ms = sail(a);
+      bridgeTimer = setTimeout(() => {
+        bridgeTimer = 0;
+        bridgeSeq = bridgeNext(bridgeSeq, { type: 'done', phase: 'sail' });
+        cross();
+      }, ms);
+    } else cross();
   });
   cardBtn.addEventListener('click', () => {
     const stop = journey && journey.stops[store.get().step];
@@ -216,7 +261,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     warn.textContent = journey.certainty === 'probable' && journey.collection === 'bom' ? PROBABLE_JOURNEY_NOTE : '';
     quoteEl.replaceChildren(...(from && from.legQuote ? [el('span', { text: `“${from.legQuote}” ` }), el('span', { class: 'pc-ref', text: from.legRef || '' })] : []));
     quoteEl.hidden = !quoteEl.children.length;
-    bridgeBtn.hidden = !(sch && sch.arrival && sch.arrival.journeyId === journey.id && step === last && store.get().surface === 'map');
+    bridgeBtn.hidden = !(arrivalOf(sch, journey.id) && step === last && store.get().surface === 'map');
     warn.hidden = !warn.textContent;
     count.textContent = `${step + 1}/${journey.stops.length}`;
     stopName.textContent = place ? place.nameKo : stop.placeId;
@@ -389,7 +434,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const approx = j.stops.some(s => Array.isArray(s.via) && s.via.length);
     legend.replaceChildren(...(dashed ? [el('span', { class: 'dash', style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: '불확실 구간' })] : []));
     approxEl.hidden = !approx;
-    setRouteLegend(map, segs.length ? { color, land, sea, dashed, approx } : null);
+    legendNow = segs.length ? { color, land, sea, dashed, approx } : null;
+    setRouteLegend(map, legendNow);
     appliedPlayer = !!store.get().player;
     drawRoute(appliedPlayer);
     fitJourney();
@@ -414,6 +460,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     setJourneyBadges(map, null);
     setPlaceFocus(map, null);
     setRouteLegend(map, null);
+    legendNow = null;
   }
 
   // Numbered stop on the map (or the schematic): jump to that step (the next visit after the
@@ -457,12 +504,18 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     }
   }
   setPlayUi(false);
-  // Any new choice while the Lehi ship sails off cancels the pending switch to the schematic.
+  // Any new choice while the ship sails on cancels the pending switch to the schematic; the drawn
+  // crossing goes once that bridge is over (back on the map, or another choice).
   store.subscribe((state, patch) => {
-    if (!bridgeTimer) return;
-    if (['selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player'].some(k => k in patch)) {
-      clearTimeout(bridgeTimer);
-      bridgeTimer = 0;
+    if (cancelsSailing(bridgeSeq, patch)) {
+      stopSailing();
+      bridgeSeq = bridgeNext(bridgeSeq, { type: 'cancel' });
+      clearCrossing();
+      if (legendNow) setRouteLegend(map, legendNow);
+    }
+    if (crossingFor && bridgeSeq.phase !== 'sail' && state.bridge !== crossingFor) {
+      bridgeSeq = IDLE;
+      clearCrossing();
     }
   });
   store.subscribe(onState);

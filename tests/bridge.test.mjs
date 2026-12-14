@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   portalVisible, portalGeoJSON, nearestCopy, PORTAL_MAX_ZOOM, PORTAL_ANCHOR, AMERICAS,
-  zoomTimeline, FLY_MS,
+  zoomTimeline, FLY_MS, arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing,
 } from '../js/core/bridge.js';
 
 const view = (west, south, east, north) => ({ west, south, east, north });
@@ -85,4 +85,56 @@ test('zoom timeline: in = fly then unfold; out = fold then fly back; reduced = c
     assert.equal(r.fly, null, 'no camera move under reduced motion');
     assert.ok(r.total < 400);
   }
+});
+
+const sch = {
+  arrivals: [
+    { journeyId: 'bom-lehi-arabia', crossing: [[55, 15], [80, -3], [163, -13.8]] },
+    { journeyId: 'bom-mulek', area: [[10, 0], [90, 0], [50, 20]] },
+  ],
+};
+
+test('arrivalOf finds the schematic arrival for a world-map journey', () => {
+  assert.equal(arrivalOf(sch, 'bom-mulek').journeyId, 'bom-mulek');
+  assert.equal(arrivalOf(sch, 'paul-journey-1'), null);
+  assert.equal(arrivalOf(null, 'bom-mulek'), null);
+  assert.equal(arrivalOf(sch, null), null);
+});
+
+test('bridge phases: sail only with a crossing and full motion', () => {
+  assert.deepEqual(bridgePhases(arrivalOf(sch, 'bom-lehi-arabia')), ['sail', 'zoom', 'arrive']);
+  assert.deepEqual(bridgePhases(arrivalOf(sch, 'bom-lehi-arabia'), { reduced: true }), ['zoom', 'arrive']);
+  assert.deepEqual(bridgePhases(arrivalOf(sch, 'bom-mulek')), ['zoom', 'arrive']);
+  assert.deepEqual(bridgePhases(null), []);
+});
+
+test('bridge sequence runs its phases in order and ends on the landfall', () => {
+  let s = bridgeNext(IDLE, { type: 'start', journeyId: 'bom-lehi-arabia', phases: ['sail', 'zoom', 'arrive'] });
+  assert.equal(s.phase, 'sail');
+  s = bridgeNext(s, { type: 'done', phase: 'sail' });
+  assert.equal(s.phase, 'zoom');
+  s = bridgeNext(s, { type: 'done', phase: 'zoom' });
+  assert.equal(s.phase, 'arrive');
+  assert.equal(bridgeNext(s, { type: 'done', phase: 'arrive' }), s, 'the landfall stays');
+  assert.equal(bridgeNext(s, { type: 'cancel' }).phase, 'idle');
+});
+
+test('bridge sequence ignores stale or unknown events', () => {
+  const s = bridgeNext(IDLE, { type: 'start', journeyId: 'j', phases: ['sail', 'zoom', 'arrive'] });
+  assert.equal(bridgeNext(s, { type: 'done', phase: 'zoom' }), s, 'a late event from another phase');
+  assert.equal(bridgeNext(IDLE, { type: 'done', phase: 'sail' }), IDLE);
+  assert.equal(bridgeNext(s, { type: 'nope' }), s);
+  assert.equal(bridgeNext(undefined, { type: 'cancel' }), IDLE);
+  assert.equal(bridgeNext(IDLE, { type: 'start', journeyId: 'j', phases: [] }), IDLE);
+  assert.equal(bridgeNext(IDLE, { type: 'start', phases: ['zoom'] }), IDLE);
+});
+
+test('any new choice cancels a ship still sailing, nothing cancels other phases', () => {
+  const sailing = { phase: 'sail', journeyId: 'j', phases: ['sail', 'zoom', 'arrive'] };
+  for (const k of ['selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player']) {
+    assert.equal(cancelsSailing(sailing, { [k]: null }), true, k);
+  }
+  assert.equal(cancelsSailing(sailing, { query: 'x' }), false);
+  assert.equal(cancelsSailing({ ...sailing, phase: 'zoom' }, { surface: 'schematic' }), false);
+  assert.equal(cancelsSailing(IDLE, { step: 1 }), false);
 });
