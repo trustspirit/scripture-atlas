@@ -3,7 +3,8 @@
 /**
  * `map` = the map's rect, `overlays` = rects of visible panels ({left, top, right, bottom, width, height}).
  * Each overlay that intersects the map counts against the side it hugs (a wide one at the bottom: the
- * phone sheet or the ruler; tall ones at the sides: index and card). `extra` px are added on every side,
+ * phone sheet or the ruler; wide ones in the upper third: the phone top bar and route legend; tall ones at
+ * the sides: index and card). `extra` px are added on every side,
  * and at least `min` px of map stay free in each direction.
  */
 export function padFromRects(map, overlays, { extra = 32, min = 120 } = {}) {
@@ -13,7 +14,8 @@ export function padFromRects(map, overlays, { extra = 32, min = 120 } = {}) {
     const wide = r.width >= map.width * 0.6;
     const tall = r.height >= map.height * 0.6;
     if (wide && r.bottom >= map.bottom - 1) pad.bottom = Math.max(pad.bottom, map.bottom - r.top);
-    else if (wide && r.top <= map.top + 24) pad.top = Math.max(pad.top, r.bottom - map.top);
+    // wide things in the upper part (the phone top bar, the route legend under it) push the top down
+    else if (wide && r.bottom <= map.top + map.height * 0.35) pad.top = Math.max(pad.top, r.bottom - map.top);
     else if (tall && r.left <= map.left + 1) pad.left = Math.max(pad.left, r.right - map.left);
     else if (tall && r.right >= map.right - 1) pad.right = Math.max(pad.right, map.right - r.left);
   }

@@ -364,7 +364,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   function routePadding() {
     const pad = mapPadding(72);
     const legendEl = map.getContainer().querySelector('.atl-legend:not([hidden])');
-    if (legendEl && !isMobile()) {
+    if (legendEl) {
       const top = legendEl.getBoundingClientRect().bottom - map.getContainer().getBoundingClientRect().top;
       pad.top = Math.max(pad.top, Math.round(top + 16));
     }

@@ -67,3 +67,11 @@ test('map padding from the panels over the map', () => {
   const full = padFromRects(map, [{ ...sheet, top: 60, height: 784 }], { extra: 0, min: 120 });
   assert.equal(full.bottom, 844 - 120);
 });
+
+test('map padding: the phone route legend under the top bar counts at the top', () => {
+  const map = { left: 0, top: 0, right: 390, bottom: 844, width: 390, height: 844 };
+  const topbar = { left: 0, top: 0, right: 390, bottom: 50, width: 390, height: 50 };
+  const legend = { left: 77, top: 114, right: 380, bottom: 146, width: 303, height: 32 };
+  const sheet = { left: 0, top: 422, right: 390, bottom: 844, width: 390, height: 422 };
+  assert.deepEqual(padFromRects(map, [topbar, legend, sheet], { extra: 0 }), { top: 146, right: 0, bottom: 422, left: 0 });
+});
