@@ -1,0 +1,102 @@
+// Place symbols as SVG path data, centred on (0, 0) in CSS px. The same parts are painted on a canvas for
+// the map (Path2D, js/map/map.js) and as inline SVG for the legend (js/ui/layers.js), so both always match.
+// Colours are tokens: 'c' = the place's scripture colour, 'paper', 'ink', 'water'.
+//
+// The temple is drawn in-house: a plain building with a single spire. It deliberately copies no
+// Church logo or temple artwork, and has no figure on the spire.
+import { parseSymbolKey } from '../core/symbols.js';
+
+export const PAPER = '#FBFBF8';
+export const INK = '#1B1E23';
+export const WATER = '#3F6E8A';
+export const SPECK = '#A3A7A6';
+
+const circle = (r, cx = 0, cy = 0) => `M${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0Z`;
+const n = (v) => Math.round(v * 100) / 100;
+
+/** The temple silhouette (with its door cut out: fill with even-odd), scaled by k and moved to (dx, dy). */
+export function templePath(k = 1, dx = 0, dy = 0) {
+  const P = (x, y) => `${n(dx + x * k)} ${n(dy + y * k)}`;
+  return `M${P(-6.5, 6)}L${P(-6.5, 0)}L${P(-4.5, 0)}L${P(-4.5, -2.5)}L${P(-1.6, -2.5)}L${P(-1.6, -6)}L${P(0, -11.5)}L${P(1.6, -6)}`
+    + `L${P(1.6, -2.5)}L${P(4.5, -2.5)}L${P(4.5, 0)}L${P(6.5, 0)}L${P(6.5, 6)}Z`
+    + `M${P(-1.1, 6)}L${P(-1.1, 2.6)}L${P(1.1, 2.6)}L${P(1.1, 6)}Z`;
+}
+
+const wave = (y) => `M-9 ${y}q2.25 -3.4 4.5 0t4.5 0t4.5 0t4.5 0`;
+
+/**
+ * Parts for a symbol key ("city-3", "mountain-2-t", …) or 'speck' (a place outside the open journey)
+ * or 'focus' (the selected place). Each part: {d, fill?, stroke?, width?, dash?, rule?}.
+ */
+export function symbolParts(key) {
+  if (key === 'speck') return [{ d: circle(2.2), fill: PAPER, stroke: SPECK, width: 1.1 }];
+  if (key === 'focus') {
+    return [
+      { d: circle(13), stroke: PAPER, width: 4 },
+      { d: circle(13), stroke: INK, width: 1.6 },
+      { d: 'M0 -19V-14M0 14V19M-19 0H-14M14 0H19', stroke: INK, width: 1.6 },
+    ];
+  }
+  const s = parseSymbolKey(key);
+  if (!s) return [];
+  const k = [0.82, 1, 1.18][s.tier - 1];
+  const out = [];
+  switch (s.kind) {
+    case 'city':
+      if (s.tier === 3) out.push({ d: circle(7.4), fill: PAPER }, { d: circle(6), fill: PAPER, stroke: 'c', width: 1.7 }, { d: circle(2.5), fill: 'c' });
+      else if (s.tier === 2) out.push({ d: circle(5.4), fill: PAPER }, { d: circle(4.2), fill: PAPER, stroke: 'c', width: 1.7 });
+      else out.push({ d: circle(3.9), fill: PAPER }, { d: circle(2.9), fill: 'c' });
+      break;
+    case 'mountain': {
+      const tri = `M${n(-7 * k)} ${n(5 * k)}L0 ${n(-7 * k)}L${n(7 * k)} ${n(5 * k)}Z`;
+      out.push({ d: tri, stroke: PAPER, width: 3.6 }, { d: tri, fill: PAPER, stroke: 'c', width: 1.6 },
+        { d: `M${n(-2.2 * k)} ${n(-1.5 * k)}L${n(-4.2 * k)} ${n(3.6 * k)}M0 ${n(-3 * k)}L${n(-1.6 * k)} ${n(3.6 * k)}M${n(2.2 * k)} ${n(-1.5 * k)}L${n(1 * k)} ${n(3.6 * k)}`, stroke: 'c', width: 1 });
+      break;
+    }
+    case 'river':
+      out.push({ d: wave(1), stroke: PAPER, width: 3.4 }, { d: wave(1), stroke: WATER, width: 1.4 }, { d: circle(2.4 * k), fill: 'c', stroke: PAPER, width: 1 });
+      break;
+    case 'sea':
+      out.push({ d: `${wave(-2)}${wave(3.5)}`, stroke: PAPER, width: 3.4 }, { d: `${wave(-2)}${wave(3.5)}`, stroke: WATER, width: 1.3 },
+        { d: circle(2.3 * k, 0, 0.8), fill: 'c', stroke: PAPER, width: 1 });
+      break;
+    case 'region':
+      out.push({ d: circle(8 * k), stroke: PAPER, width: 2.6 }, { d: circle(8 * k), stroke: 'c', width: 1.1, dash: [2.2, 2] }, { d: circle(2), fill: 'c' });
+      break;
+    case 'temple': {
+      const kk = [0.9, 1, 1.12][s.tier - 1];
+      out.push({ d: templePath(kk, 0, 1.5), stroke: PAPER, width: 3, rule: 'evenodd' }, { d: templePath(kk, 0, 1.5), fill: 'c', rule: 'evenodd' });
+      break;
+    }
+    default:
+  }
+  if (s.temple) {
+    // Temple badge: a small ink temple at the top right of the symbol.
+    const b = templePath(0.62, 7.5, -6);
+    out.push({ d: b, stroke: PAPER, width: 2.6, rule: 'evenodd' }, { d: b, fill: INK, rule: 'evenodd' });
+  }
+  return out;
+}
+
+/** Size (CSS px) of the square a symbol is drawn in; its centre is the place. */
+export const SYMBOL_BOX = { default: 34, focus: 44 };
+
+/** Paints `parts` centred in a box of `size` px; `color` replaces the 'c' token. */
+export function paintParts(g, parts, color, size) {
+  g.save();
+  g.translate(size / 2, size / 2);
+  g.lineJoin = 'round';
+  g.lineCap = 'round';
+  for (const p of parts) {
+    const path = new Path2D(p.d);
+    const col = (t) => (t === 'c' ? color : t);
+    if (p.fill) { g.fillStyle = col(p.fill); g.fill(path, p.rule || 'nonzero'); }
+    if (p.stroke) {
+      g.setLineDash(p.dash || []);
+      g.lineWidth = p.width || 1;
+      g.strokeStyle = col(p.stroke);
+      g.stroke(path);
+    }
+  }
+  g.restore();
+}

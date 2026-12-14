@@ -3,13 +3,14 @@ import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
 import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
+import { symbolKey, labelClass } from '../core/symbols.js';
+import { symbolParts, paintParts, SYMBOL_BOX, PAPER, WATER, INK } from './glyphs.js';
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
 // as the map. No DOM overlays that track coordinates.
 const FONT = ['Noto Sans Regular'];
 const FONT_BOLD = ['Noto Sans Bold'];
 const LOCAL_FONT = "'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif";
-const INK = '#111111';
 const TODO_GREY = '#6E6E6E';
 
 // Esri credit lines, shortened from each MapServer's "Copyright Text" (World_Hillshade: "Sources: Esri, Vantor,
@@ -112,13 +113,13 @@ function stateOf(map) {
   return st;
 }
 
-/** Plain black box stretched behind the selected place's label (icon-text-fit). */
+/** Symbols that do not depend on a place's colour: the dimmed speck and the selection crosshair. */
 function addImages(map) {
-  if (map.hasImage('label-box')) return;
-  const n = 8;
-  const data = new Uint8Array(n * n * 4);
-  for (let i = 0; i < n * n; i++) data.set([17, 17, 17, 255], i * 4);
-  map.addImage('label-box', { width: n, height: n, data });
+  if (map.hasImage('atl:speck')) return;
+  for (const key of ['speck', 'focus']) {
+    const size = key === 'focus' ? SYMBOL_BOX.focus : 16;
+    map.addImage(`atl:${key}`, canvasImage(size, size, g => paintParts(g, symbolParts(key), INK, size)), { pixelRatio: PR });
+  }
 }
 
 function whenReady(map, fn) {
@@ -134,91 +135,96 @@ function upsertSource(map, id, data) {
 }
 
 const selectedFilter = (id) => ['==', ['get', 'id'], id || ''];
-// A stop name beside a journey badge is dropped while that place is selected: the selected-label box
+// A stop name beside a journey badge is dropped while that place is selected: the selected label
 // already names it, and the two would overlap.
 const badgeLabelFilter = (id) => (id ? ['!', ['in', `|${id}|`, ['get', 'members']]] : ['all']);
 
-export function setPlaces(map, places, colorFor, onClick) {
+/**
+ * Place symbols: `places` with a coordinate; `colorFor(id)` their scripture colour; `tierOf(id)` their
+ * importance tier 1–3 (core/symbols.js) — the symbol's shape follows the place's `kind`.
+ */
+export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1) {
   const data = {
     type: 'FeatureCollection',
-    features: places.filter(p => p.coord).map(p => ({
-      type: 'Feature',
-      geometry: { type: 'Point', coordinates: p.coord },
-      properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id) },
-    })),
+    features: places.filter(p => p.coord).map(p => {
+      const tier = tierOf(p.id);
+      return {
+        type: 'Feature',
+        geometry: { type: 'Point', coordinates: p.coord },
+        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind) },
+      };
+    }),
   };
   whenReady(map, () => {
     upsertSource(map, 'places', data);
-    if (!map.getLayer('places-circle')) { addPlaceLayers(map); applyFocus(map); }
+    if (!map.getLayer('places-symbol')) { addPlaceLayers(map); applyFocus(map); }
     const st = stateOf(map);
     st.onClick = onClick;
     if (!st.bound) { st.bound = true; bindPlaceInteraction(map, st); }
   });
 }
 
+const PLACE_ICON = ['concat', 'atl:sym:', ['get', 'sym'], ':', ['get', 'color']];
+const LABEL_COLOR = ['match', ['get', 'lab'], 'water', WATER, 'region', '#6B706F', INK];
+
 function addPlaceLayers(map) {
-  const sel = stateOf(map).selectedId;
-  const radius = ['interpolate', ['linear'], ['zoom'], 3, 4.5, 8, 6.5];
-  // Thin dark outline under the white stroke: the dot reads on pale terrain and on imagery alike.
+  const st = stateOf(map);
+  if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
+  const sel = st.selectedId;
   map.addLayer({
-    id: 'places-outline', type: 'circle', source: 'places',
-    paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 3, 6.75, 8, 8.75], 'circle-color': INK, 'circle-opacity': 0.55 },
-  });
-  map.addLayer({
-    id: 'places-circle', type: 'circle', source: 'places',
-    paint: {
-      'circle-radius': radius,
-      'circle-color': ['get', 'color'],
-      'circle-stroke-color': '#fff',
-      'circle-stroke-width': 1.75,
+    id: 'places-symbol', type: 'symbol', source: 'places',
+    layout: {
+      'icon-image': PLACE_ICON,
+      'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.86, 8, 1.08],
+      'icon-allow-overlap': true,
+      'icon-ignore-placement': true,
+      'symbol-sort-key': ['get', 'tier'],
     },
   });
+  // Selected place: a crosshair ring (d1), under its name.
   map.addLayer({
-    id: 'places-selected', type: 'circle', source: 'places',
+    id: 'places-selected', type: 'symbol', source: 'places',
     filter: selectedFilter(sel),
-    paint: {
-      'circle-radius': 13, 'circle-color': '#fff', 'circle-opacity': 0,
-      'circle-stroke-color': INK, 'circle-stroke-width': 2.5,
-    },
+    layout: { 'icon-image': 'atl:focus', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
   });
   map.addLayer({
     id: 'places-label', type: 'symbol', source: 'places',
     filter: ['!', selectedFilter(sel)],
     layout: {
       'text-field': ['get', 'nameKo'],
-      'text-font': FONT,
-      'text-size': ['interpolate', ['linear'], ['zoom'], 3, 12.5, 8, 14],
+      'text-font': ['case', ['==', ['get', 'tier'], 3], ['literal', FONT_BOLD], ['literal', FONT]],
+      'text-size': ['interpolate', ['linear'], ['zoom'],
+        3, ['match', ['get', 'tier'], 3, 14, 2, 12.5, 12],
+        8, ['match', ['get', 'tier'], 3, 16, 2, 14, 13]],
+      'text-letter-spacing': ['match', ['get', 'lab'], 'region', 0.3, 'water', 0.08, 0],
       'text-variable-anchor': ['left', 'right', 'top', 'bottom'],
-      'text-radial-offset': 0.85,
+      'text-radial-offset': ['match', ['get', 'tier'], 3, 0.95, 2, 0.8, 0.7],
       'text-justify': 'auto',
       'text-allow-overlap': false,
       'text-padding': 3,
+      // busier places claim their label spot first
+      'symbol-sort-key': ['-', 4, ['get', 'tier']],
     },
-    paint: { 'text-color': INK, 'text-halo-color': '#fff', 'text-halo-width': 2, 'text-halo-blur': 0.4 },
+    paint: { 'text-color': LABEL_COLOR, 'text-halo-color': PAPER, 'text-halo-width': 2, 'text-halo-blur': 0.3 },
   });
-  // Selected place: white bold name on a black box, always shown.
+  // Selected place: its name larger and bold beside the crosshair, always shown.
   map.addLayer({
     id: 'places-selected-label', type: 'symbol', source: 'places',
     filter: selectedFilter(sel),
     layout: {
       'text-field': ['get', 'nameKo'],
       'text-font': FONT_BOLD,
-      'text-size': 15,
+      'text-size': 17,
       'text-anchor': 'left',
-      'text-offset': [1.3, 0],
+      'text-offset': [1.35, 0],
       'text-allow-overlap': true,
       'text-ignore-placement': true,
-      'icon-image': 'label-box',
-      'icon-text-fit': 'both',
-      'icon-text-fit-padding': [3, 6, 3, 6],
-      'icon-allow-overlap': true,
-      'icon-ignore-placement': true,
     },
-    paint: { 'text-color': '#fff' },
+    paint: { 'text-color': INK, 'text-halo-color': PAPER, 'text-halo-width': 2.6, 'text-halo-blur': 0.2 },
   });
 }
 
-const PLACE_LAYERS = ['places-circle', 'places-label', 'places-selected-label'];
+const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
 const TOL_MOUSE = 12;
 const TOL_TOUCH = 22;
 const CLUSTER_ZOOM_STEP = 2;
@@ -320,7 +326,7 @@ export function setSelectedPlace(map, id) {
 //   journey-progress-casing, journey-progress-line(-dashed, -sea)            reached part (player)
 //   journey-foot                  footprints along reached land legs (player)
 //   journey-arrows                one direction chevron per leg (line-center)
-//   — places-outline / places-circle / places-selected / places-label —
+//   — places-symbol / places-selected / places-label —
 //   journey-traveler              ship/boat on sea/river legs
 //   journey-current               ring on the current stop
 //   journey-badge, journey-badge-label   numbered stops (1, 2, "1·5"), start/end square, names
@@ -356,12 +362,12 @@ function clearJourney(map) {
 }
 
 function addJourneyLayers(map, source, prefix, color, width) {
-  const before = map.getLayer('places-outline') ? 'places-outline' : undefined;
+  const before = map.getLayer('places-symbol') ? 'places-symbol' : undefined;
   // White casing keeps the line legible on relief and on satellite imagery (fainter under sea dots).
   map.addLayer({
     id: `${prefix}-casing`, type: 'line', source, filter: isLine,
     layout: { 'line-cap': 'round', 'line-join': 'round' },
-    paint: { 'line-color': '#fff', 'line-width': width + 3, 'line-opacity': ['case', isSea, 0.5, 0.9], 'line-offset': lineOffset },
+    paint: { 'line-color': PAPER, 'line-width': width + 3, 'line-opacity': ['case', isSea, 0.5, 0.9], 'line-offset': lineOffset },
   }, before);
   const line = { 'line-color': color, 'line-width': width, 'line-offset': lineOffset };
   // line-dasharray cannot be data-driven, so each line style gets its own layer.
@@ -419,6 +425,12 @@ function footShape(g, mirror) {
 
 function drawIcon(name) {
   const [, kind, color, arg] = name.split(':');
+  if (kind === 'sym') {
+    // atl:sym:<symbol key>:<colour> — a place symbol (js/map/glyphs.js)
+    const [, , key, col] = name.split(':');
+    const size = SYMBOL_BOX.default;
+    return canvasImage(size, size, g => paintParts(g, symbolParts(key), col, size));
+  }
   switch (kind) {
     case 'foot-L':
     case 'foot-R':
@@ -492,7 +504,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
     addJourneyLayers(map, 'journey', 'journey', playing ? TODO_GREY : color, playing ? 2.5 : 3.5);
     map.addSource('journey-progress', { type: 'geojson', data: progressFc || EMPTY });
     addJourneyLayers(map, 'journey-progress', 'journey-progress', color, 2.5);
-    const below = map.getLayer('places-outline') ? 'places-outline' : undefined;
+    const below = map.getLayer('places-symbol') ? 'places-symbol' : undefined;
     map.addSource('journey-foot', { type: 'geojson', data: EMPTY });
     map.addLayer({
       id: 'journey-foot', type: 'symbol', source: 'journey-foot',
@@ -584,7 +596,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
       },
       paint: {
         'text-color': ['case', ['==', ['get', 'state'], 'todo'], '#555555', INK],
-        'text-halo-color': '#fff', 'text-halo-width': 2.2, 'text-halo-blur': 0.3,
+        'text-halo-color': PAPER, 'text-halo-width': 2.2, 'text-halo-blur': 0.3,
       },
     });
   });
@@ -682,27 +694,26 @@ const DIM = 0.2;
 const FADE_MS = 300;
 const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/** Opacity expression for place dots: full / half (upcoming) / dimmed, the selected place always full. */
-function focusOpacity(st) {
+/** Ids drawn in full (visited/current stops, the selected place) and half (upcoming stops). */
+function focusSets(st) {
   const f = st.focus;
-  if (!f) return 1;
-  const full = [...f.full, ...(st.selectedId ? [st.selectedId] : [])];
-  return ['case',
-    ['in', ['get', 'id'], ['literal', full]], 1,
-    ['in', ['get', 'id'], ['literal', f.half]], 0.5,
-    DIM];
+  return { full: [...f.full, ...(st.selectedId ? [st.selectedId] : [])], half: f.half };
 }
 
 function applyFocus(map) {
   const st = stateOf(map);
-  if (!map.getLayer('places-circle')) return;
-  const op = focusOpacity(st);
+  if (!map.getLayer('places-symbol')) return;
   const t = { duration: reducedMotion() ? 0 : FADE_MS, delay: 0 };
-  for (const [layer, props] of [['places-circle', ['circle-opacity', 'circle-stroke-opacity']], ['places-outline', ['circle-opacity']]]) {
-    for (const prop of props) {
-      map.setPaintProperty(layer, `${prop}-transition`, t);
-      map.setPaintProperty(layer, prop, layer === 'places-outline' ? (st.focus ? ['*', 0.55, op] : 0.55) : op);
-    }
+  map.setPaintProperty('places-symbol', 'icon-opacity-transition', t);
+  if (!st.focus) {
+    map.setLayoutProperty('places-symbol', 'icon-image', PLACE_ICON);
+    map.setPaintProperty('places-symbol', 'icon-opacity', 1);
+  } else {
+    // Places outside the journey become small grey specks without names (d1); upcoming stops are half-tone.
+    const { full, half } = focusSets(st);
+    const inJourney = ['in', ['get', 'id'], ['literal', [...full, ...half]]];
+    map.setLayoutProperty('places-symbol', 'icon-image', ['case', inJourney, PLACE_ICON, 'atl:speck']);
+    map.setPaintProperty('places-symbol', 'icon-opacity', ['case', ['in', ['get', 'id'], ['literal', half]], 0.5, 1]);
   }
   // Names of places outside the journey are hidden; stop names come from journey-badge-label.
   map.setLayoutProperty('places-label', 'visibility', st.focus ? 'none' : 'visible');
@@ -845,7 +856,7 @@ export function setCrossing(map, crossing) {
         'text-max-width': 13, 'text-anchor': 'top', 'text-offset': [0, 0.9],
         'text-allow-overlap': true, 'text-ignore-placement': true,
       },
-      paint: { 'text-color': '#135A25', 'text-halo-color': '#fff', 'text-halo-width': 2.2, 'text-halo-blur': 0.3 },
+      paint: { 'text-color': '#135A25', 'text-halo-color': PAPER, 'text-halo-width': 2.2, 'text-halo-blur': 0.3 },
     });
     map.addLayer({
       id: 'crossing-ship', type: 'symbol', source: 'bridge-crossing', filter: ['==', ['get', 'part'], 'ship'],
@@ -898,7 +909,7 @@ function addPortalLayers(map) {
   if (map.getSource('bom-portal')) return;
   addPortalBox(map);
   map.addSource('bom-portal', { type: 'geojson', data: portalGeoJSON() });
-  const before = map.getLayer('places-outline') ? 'places-outline' : undefined;
+  const before = map.getLayer('places-symbol') ? 'places-symbol' : undefined;
   map.addLayer({
     id: 'portal-line', type: 'line', source: 'bom-portal', filter: ['==', ['get', 'part'], 'bracket'],
     layout: { 'line-cap': 'round', 'line-join': 'round' },

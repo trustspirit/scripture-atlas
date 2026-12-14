@@ -16,6 +16,7 @@ import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
 import { mountPortal } from './ui/portal.js';
 import { parseHash, placeCamera } from './core/hash.js';
+import { importanceScores, importanceTier } from './core/symbols.js';
 
 async function boot() {
   const ds = withContent(await loadAll(async p => {
@@ -49,6 +50,8 @@ async function boot() {
   const colorFor = (placeId, state) =>
     colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
   const $ = (id) => document.getElementById(id);
+  const scores = importanceScores(ds);
+  const tierOf = (id) => importanceTier(scores.get(id) || 0);
 
   // Layout attributes first, so every later subscriber sees the panels already in place.
   store.subscribe(applyLayout);
@@ -88,7 +91,7 @@ async function boot() {
     const filters = FILTER_KEYS.map(k => state[k]);
     if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
     lastFilters = filters;
-    setPlaces(map, visiblePlaces(index, ds, state).mapped, (id) => colorFor(id, state), onPlaceClick);
+    setPlaces(map, visiblePlaces(index, ds, state).mapped, (id) => colorFor(id, state), onPlaceClick, tierOf);
   }
   store.subscribe(renderMap);
   renderMap(store.get());
