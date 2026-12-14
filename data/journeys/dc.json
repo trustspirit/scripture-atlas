@@ -1494,5 +1494,673 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-orson-hyde-mission",
+    "collection": "dc",
+    "title": "올슨 하이드의 성지 헌납 여행 (나부에서 감람산으로)",
+    "year": [
+      1840,
+      1841
+    ],
+    "summary": "1840년 4월 나부를 떠난 올슨 하이드는 미국 동부를 거쳐 1841년 3월 리버풀에 도착했다. 런던에서 북해를 건너 로테르담과 독일을 지나 레겐스부르크에 머문 뒤, 도나우 강을 따라 흑해로 나가 콘스탄티노플, 스미르나, 베이루트를 거쳐 10월 자파(욥바)에 상륙했고, 10월 24일 감람산에서 성지를 헌납하는 기도를 드렸다. 그는 이집트와 트리에스테, 독일, 런던을 거쳐 1842년 12월 나부로 돌아왔다. 유럽과 지중해 구간은 조셉 스미스 문서의 지도를 따랐고, 미국과 영국 안의 선은 대략적이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "nauvoo-il",
+        "eventId": "dc-hyde-call",
+        "note": "1840년 4월 부름을 받고 9일 뒤 출발",
+        "via": [
+          [
+            -88.5,
+            40.0
+          ],
+          [
+            -86.16,
+            39.77
+          ],
+          [
+            -84.51,
+            39.1
+          ],
+          [
+            -81.0,
+            40.0
+          ],
+          [
+            -77.5,
+            40.3
+          ],
+          [
+            -74.8,
+            40.5
+          ]
+        ],
+        "legNote": "존 이 페이지와 신시내티까지 동행 · 미국 동부에서 몇 달 동안 전도와 모금 (선은 대략적)"
+      },
+      {
+        "placeId": "new-york-city",
+        "note": "페이지와 함께 유럽행 배를 타려고 향한 곳 (조셉 스미스 문서)",
+        "mode": "sea",
+        "via": [
+          [
+            -73.95,
+            40.47
+          ],
+          [
+            -70.0,
+            40.6
+          ],
+          [
+            -60.0,
+            42.2
+          ],
+          [
+            -45.0,
+            46.0
+          ],
+          [
+            -30.0,
+            49.5
+          ],
+          [
+            -15.0,
+            51.0
+          ],
+          [
+            -9.5,
+            51.2
+          ],
+          [
+            -5.8,
+            52.0
+          ],
+          [
+            -5.4,
+            53.0
+          ],
+          [
+            -5.0,
+            53.45
+          ],
+          [
+            -4.3,
+            53.56
+          ],
+          [
+            -3.3,
+            53.47
+          ]
+        ],
+        "legNote": "대서양 횡단 · 1841년 3월 3일 조지 제이 애덤스와 리버풀 도착 (출항 항구는 확인한 기록에 없음)"
+      },
+      {
+        "placeId": "liverpool",
+        "note": "1841년 3월 3일 도착 · 넉 달 동안 영국에서 십이사도를 도움",
+        "via": [
+          [
+            -2.6,
+            53.39
+          ],
+          [
+            -2.2,
+            52.9
+          ],
+          [
+            -1.6,
+            52.4
+          ],
+          [
+            -0.9,
+            51.9
+          ]
+        ]
+      },
+      {
+        "placeId": "london",
+        "eventId": "dc-hyde-london",
+        "note": "수석 랍비에게 편지 · 6월 20일 출발",
+        "modes": [
+          "river",
+          "river",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "river"
+        ],
+        "via": [
+          [
+            0.37,
+            51.45
+          ],
+          [
+            0.62,
+            51.5
+          ],
+          [
+            0.95,
+            51.5
+          ],
+          [
+            2.4,
+            51.7
+          ],
+          [
+            3.9,
+            52.02
+          ],
+          [
+            4.1,
+            51.985
+          ]
+        ],
+        "legNote": "템스 강을 내려가 북해를 건너 약 30시간"
+      },
+      {
+        "placeId": "rotterdam",
+        "note": "1841년 6월 상륙 · 네덜란드어 소책자를 펴냄",
+        "via": [
+          [
+            4.49,
+            52.16
+          ],
+          [
+            4.65,
+            52.3
+          ],
+          [
+            4.9,
+            52.37
+          ],
+          [
+            4.95,
+            52.25
+          ],
+          [
+            5.12,
+            52.09
+          ],
+          [
+            5.6,
+            52.0
+          ],
+          [
+            5.91,
+            51.98
+          ],
+          [
+            6.9,
+            51.2
+          ],
+          [
+            7.6,
+            50.4
+          ],
+          [
+            8.27,
+            50.0
+          ],
+          [
+            8.68,
+            50.11
+          ],
+          [
+            9.9,
+            49.8
+          ],
+          [
+            11.08,
+            49.45
+          ]
+        ],
+        "legNote": "암스테르담 · 아른험 · 마인츠 · 프랑크푸르트 (조셉 스미스 문서 지도)"
+      },
+      {
+        "placeId": "regensburg",
+        "eventId": "dc-hyde-regensburg",
+        "note": "두 달 가까이 머묾 · 1841년 8월 출발",
+        "via": [
+          [
+            13.46,
+            48.57
+          ],
+          [
+            14.29,
+            48.31
+          ],
+          [
+            16.37,
+            48.21
+          ],
+          [
+            17.11,
+            48.15
+          ],
+          [
+            18.9,
+            47.8
+          ],
+          [
+            19.04,
+            47.5
+          ],
+          [
+            18.9,
+            46.0
+          ],
+          [
+            20.46,
+            44.82
+          ],
+          [
+            22.4,
+            44.7
+          ],
+          [
+            22.88,
+            43.99
+          ],
+          [
+            24.0,
+            43.72
+          ],
+          [
+            25.95,
+            43.85
+          ],
+          [
+            27.26,
+            44.12
+          ],
+          [
+            27.97,
+            45.27
+          ]
+        ],
+        "legNote": "도나우 강을 따라 흑해 어귀로 (조셉 스미스 문서 지도)"
+      },
+      {
+        "placeId": "galati",
+        "note": "도나우 강 어귀 근처, 오스트리아 영사를 만남",
+        "modes": [
+          "river",
+          "river",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea"
+        ],
+        "via": [
+          [
+            28.75,
+            45.2
+          ],
+          [
+            29.65,
+            45.15
+          ],
+          [
+            29.95,
+            44.6
+          ],
+          [
+            29.6,
+            43.2
+          ],
+          [
+            29.2,
+            41.3
+          ],
+          [
+            29.13,
+            41.235
+          ],
+          [
+            29.115,
+            41.21
+          ],
+          [
+            29.1,
+            41.19
+          ],
+          [
+            29.075,
+            41.17
+          ],
+          [
+            29.06,
+            41.15
+          ],
+          [
+            29.08,
+            41.13
+          ],
+          [
+            29.075,
+            41.11
+          ],
+          [
+            29.06,
+            41.09
+          ],
+          [
+            29.05,
+            41.07
+          ],
+          [
+            29.045,
+            41.055
+          ],
+          [
+            29.02,
+            41.04
+          ]
+        ],
+        "legNote": "흑해를 건너 보스포루스 해협으로"
+      },
+      {
+        "placeId": "constantinople",
+        "note": "유대인들에게 글을 보냄 · 배로 팔레스타인을 향함",
+        "mode": "sea",
+        "via": [
+          [
+            28.9,
+            40.96
+          ],
+          [
+            28.6,
+            40.88
+          ],
+          [
+            27.9,
+            40.78
+          ],
+          [
+            27.2,
+            40.62
+          ],
+          [
+            26.85,
+            40.5
+          ],
+          [
+            26.74,
+            40.45
+          ],
+          [
+            26.69,
+            40.4
+          ],
+          [
+            26.64,
+            40.35
+          ],
+          [
+            26.59,
+            40.3
+          ],
+          [
+            26.5,
+            40.25
+          ],
+          [
+            26.41,
+            40.2
+          ],
+          [
+            26.4,
+            40.15
+          ],
+          [
+            26.36,
+            40.115
+          ],
+          [
+            26.31,
+            40.075
+          ],
+          [
+            26.22,
+            40.03
+          ],
+          [
+            26.08,
+            39.97
+          ],
+          [
+            25.75,
+            39.6
+          ],
+          [
+            25.65,
+            39.2
+          ],
+          [
+            26.1,
+            38.95
+          ],
+          [
+            26.55,
+            38.8
+          ],
+          [
+            26.65,
+            38.65
+          ],
+          [
+            26.72,
+            38.55
+          ],
+          [
+            26.8,
+            38.47
+          ],
+          [
+            26.9,
+            38.42
+          ],
+          [
+            27.05,
+            38.45
+          ],
+          [
+            26.88,
+            38.43
+          ],
+          [
+            26.75,
+            38.55
+          ],
+          [
+            26.6,
+            38.72
+          ],
+          [
+            26.35,
+            38.7
+          ],
+          [
+            26.28,
+            38.5
+          ],
+          [
+            26.22,
+            38.3
+          ],
+          [
+            26.3,
+            38.12
+          ],
+          [
+            26.45,
+            37.85
+          ],
+          [
+            26.45,
+            37.55
+          ],
+          [
+            26.5,
+            37.0
+          ],
+          [
+            26.8,
+            36.5
+          ],
+          [
+            27.6,
+            36.5
+          ],
+          [
+            28.4,
+            36.5
+          ],
+          [
+            29.5,
+            36.0
+          ],
+          [
+            31.0,
+            35.8
+          ],
+          [
+            32.2,
+            34.5
+          ],
+          [
+            33.2,
+            34.35
+          ],
+          [
+            34.6,
+            34.15
+          ]
+        ],
+        "legNote": "다르다넬스 · 스미르나(이즈미르)를 거쳐 · 스미르나에서 베이루트까지 19일 항해"
+      },
+      {
+        "placeId": "beirut",
+        "note": "1841년 10월 머묾 · 레바논 산지의 전투 소식",
+        "mode": "sea",
+        "via": [
+          [
+            35.505,
+            33.915
+          ],
+          [
+            35.4,
+            33.9
+          ],
+          [
+            35.3,
+            33.7
+          ],
+          [
+            35.15,
+            33.45
+          ],
+          [
+            35.0,
+            33.0
+          ],
+          [
+            34.75,
+            32.5
+          ],
+          [
+            34.68,
+            32.15
+          ]
+        ],
+        "legNote": "해안을 따라 자파까지"
+      },
+      {
+        "placeId": "joppa",
+        "eventId": "dc-hyde-jaffa",
+        "note": "10월 19일 자파(욥바) 도착 · 20일 편지",
+        "via": [
+          [
+            34.87,
+            31.93
+          ],
+          [
+            35.03,
+            31.83
+          ],
+          [
+            35.15,
+            31.8
+          ]
+        ],
+        "legNote": "무장한 하인을 거느린 영국 신사 일행과 함께"
+      },
+      {
+        "placeId": "jerusalem",
+        "note": "1841년 10월 21일 도착 · 서쪽 문에서 처음 도시를 바라봄",
+        "mode": "land",
+        "legNote": "해 뜨기 전 키드론 골짜기를 건너"
+      },
+      {
+        "placeId": "mount-of-olives",
+        "eventId": "dc-hyde-dedication",
+        "note": "1841년 10월 24일 헌납 기도 · 돌 제단"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 이스라엘의 집합",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/gathering-of-israel?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 성지 헌납",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/dedication-of-the-holy-land?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 36장 “그들이 집합하게 하소서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1991년 10월: Galbraith, “Orson Hyde’s 1841 Mission to the Holy Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1991/10/orson-hydes-1841-mission-to-the-holy-land?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Whitchurch, “Orson Hyde: Nauvoo to Jerusalem and Back Again” (영문)",
+        "url": "https://rsc.byu.edu/fall-2017/orson-hyde-nauvoo-jerusalem-back-again"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: 지도 “Orson Hyde’s mission travels, June–December 1841” (경로 근거, PDF, 영문)",
+        "url": "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 April 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17april-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 15 June 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-15june-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 July 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17july-1841/1"
+      },
+      {
+        "label": "기타 · Orson Hyde, A Voice from Jerusalem (1842; Project Gutenberg, 영문)",
+        "url": "https://www.gutenberg.org/ebooks/46208"
+      }
+    ]
   }
 ]

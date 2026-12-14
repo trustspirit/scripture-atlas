@@ -198,5 +198,161 @@
       "country": "영국",
       "note": "잉글랜드 그레이터맨체스터."
     }
+  },
+  {
+    "id": "london",
+    "nameKo": "런던",
+    "nameEn": "London",
+    "coord": [
+      -0.1275,
+      51.50722
+    ],
+    "certainty": "known",
+    "summary": "올슨 하이드가 1841년 유대인 지도자들을 찾아 편지를 쓰고 유럽 대륙으로 떠난 영국의 수도.",
+    "background": "성지 헌납 주제에 따르면 올슨 하이드는 1840년 꿈에서 런던, 암스테르담, 콘스탄티노플을 거쳐 예루살렘에 이르는 선교 여정을 보았다. 조셉 스미스 문서에 따르면 그는 1841년 런던에서 영국의 수석 랍비 솔로몬 허셸을 찾아가 편지를 보냈고, 6월 20일 런던을 떠나 로테르담으로 갔다. 「성도들」 1권 36장은 같은 무렵 런던에서 로렌조 스노우가 40명가량의 지부를 이끌었다고 전한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 성지 헌납",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/dedication-of-the-holy-land?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 15 June 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-15june-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 July 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17july-1841/1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 36장 “그들이 집합하게 하소서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1991년 10월: Galbraith, “Orson Hyde’s 1841 Mission to the Holy Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1991/10/orson-hydes-1841-mission-to-the-holy-land?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: London (영문)",
+        "url": "https://en.wikipedia.org/wiki/London"
+      }
+    ],
+    "modern": {
+      "nameKo": "런던",
+      "nameEn": "London",
+      "country": "영국",
+      "note": "잉글랜드. 좌표는 도심."
+    }
+  },
+  {
+    "id": "rotterdam",
+    "nameKo": "로테르담",
+    "nameEn": "Rotterdam",
+    "coord": [
+      4.48,
+      51.92
+    ],
+    "certainty": "known",
+    "summary": "올슨 하이드가 1841년 6월 북해를 건너 유럽 대륙에 처음 발을 디딘 네덜란드의 항구.",
+    "background": "조셉 스미스 문서에 실린 1841년 7월 17일 편지에서 올슨 하이드는 6월 20일 런던을 떠나 약 30시간의 거친 항해 끝에 로테르담에 내렸다고 적었다. 그는 이곳의 유대인에게 보내는 소책자를 네덜란드어로 펴냈는데, 문서 편집자들은 이것이 영어가 아닌 언어로 나온 첫 교회 출판물이라고 설명한다. 그 뒤 그는 암스테르담과 아른험, 마인츠, 프랑크푸르트를 거쳐 레겐스부르크로 갔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 July 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17july-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 15 June 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-15june-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: 지도 “Orson Hyde’s mission travels, June–December 1841” (경로 근거, PDF, 영문)",
+        "url": "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf"
+      },
+      {
+        "label": "좌표 · Wikipedia: Rotterdam (영문)",
+        "url": "https://en.wikipedia.org/wiki/Rotterdam"
+      }
+    ],
+    "modern": {
+      "nameKo": "로테르담",
+      "nameEn": "Rotterdam",
+      "country": "네덜란드",
+      "note": "좌표는 시가지."
+    }
+  },
+  {
+    "id": "regensburg",
+    "nameKo": "레겐스부르크",
+    "nameEn": "Regensburg",
+    "coord": [
+      12.08333,
+      49.01667
+    ],
+    "certainty": "known",
+    "summary": "올슨 하이드가 1841년 여름 두 달 가까이 머물며 독일어 책을 준비한 도나우 강가의 도시.",
+    "background": "조셉 스미스 문서에 따르면 올슨 하이드는 마인츠와 프랑크푸르트를 거쳐 당시 라티스본이라 불리던 바이에른의 레겐스부르크에 이르렀고, 친절한 독일 가정에 두 달 가까이 묵으며 독일어를 배웠다. 그는 교회의 교리를 설명하는 책을 독일어로 펴낼 계획이었고, 이 책은 1842년 프랑크푸르트에서 『Ein Ruf aus der Wüste』로 출간되었다. 1841년 8월 그는 이곳을 떠나 도나우 강을 따라 동쪽으로 갔고, 예루살렘에서 돌아오는 길에 다시 들러 여러 달 머물렀다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 July 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17july-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 15 June 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-15june-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: 지도 “Orson Hyde’s mission travels, June–December 1841” (경로 근거, PDF, 영문)",
+        "url": "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf"
+      },
+      {
+        "label": "BYU · RSC: Whitchurch, “Orson Hyde: Nauvoo to Jerusalem and Back Again” (영문)",
+        "url": "https://rsc.byu.edu/fall-2017/orson-hyde-nauvoo-jerusalem-back-again"
+      },
+      {
+        "label": "좌표 · Wikipedia: Regensburg (영문)",
+        "url": "https://en.wikipedia.org/wiki/Regensburg"
+      }
+    ],
+    "modern": {
+      "nameKo": "레겐스부르크",
+      "nameEn": "Regensburg",
+      "country": "독일",
+      "note": "바이에른주. 19세기에는 라티스본이라 불렸다."
+    }
+  },
+  {
+    "id": "galati",
+    "nameKo": "갈라치",
+    "nameEn": "Galați",
+    "coord": [
+      28.05528,
+      45.43361
+    ],
+    "certainty": "known",
+    "summary": "올슨 하이드가 1841년 흑해로 나가기 전 오스트리아 영사를 만난 도나우 강 어귀 근처의 항구.",
+    "background": "올슨 하이드는 1842년에 펴낸 『예루살렘에서 온 음성(A Voice from Jerusalem)』에서 도나우 강 어귀 근처 갈라츠에 주재하던 오스트리아 제국 영사를 만났다고 적었다. 영사는 시리아와 팔레스타인으로 옮겨 가려는 유대인이 많아져 오스트리아가 베이루트에 총영사관을 세웠다고 말해 주었다. 조셉 스미스 문서의 지도는 하이드가 레겐스부르크에서 도나우 강을 따라 흑해로 나가 콘스탄티노플로 간 경로를 보여 준다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "기타 · Orson Hyde, A Voice from Jerusalem (1842; Project Gutenberg, 영문)",
+        "url": "https://www.gutenberg.org/ebooks/46208"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: 지도 “Orson Hyde’s mission travels, June–December 1841” (경로 근거, PDF, 영문)",
+        "url": "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf"
+      },
+      {
+        "label": "좌표 · Wikipedia: Galați (영문)",
+        "url": "https://en.wikipedia.org/wiki/Gala%C8%9Bi"
+      }
+    ],
+    "modern": {
+      "nameKo": "갈라치",
+      "nameEn": "Galați",
+      "country": "루마니아",
+      "note": "도나우 강 하류의 항구 도시."
+    }
   }
 ]

@@ -1610,5 +1610,83 @@
       "country": "미국",
       "note": "와이오밍주 프리몬트 군, 랜더 남쪽."
     }
+  },
+  {
+    "id": "lebanon-nh",
+    "nameKo": "레바논",
+    "nameEn": "Lebanon, New Hampshire",
+    "coord": [
+      -72.25306,
+      43.63528
+    ],
+    "certainty": "known",
+    "summary": "스미스 가족이 1811~1813년에 살았고 어린 조셉 스미스가 다리 수술을 받은 뉴햄프셔의 마을.",
+    "background": "교회 역사 지도 1은 스미스 가족이 1811년부터 1813년까지 레바논 군구에 살았으며 이 기간에 조셉 스미스 이세가 다리 수술을 받았다고 설명한다. BYU의 Holzapfel은 이 이사가 스미스 가족이 처음으로 버몬트를 떠나 코네티컷 강을 건넌 일이었다고 적는다. 교회 역사 주제에 따르면 장티푸스가 뉴잉글랜드에 퍼졌을 때 가족의 일곱 자녀가 모두 감염되었고, 인근 다트머스 의과 대학의 네이선 스미스 박사가 1813년 조셉의 다리를 수술했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스의 다리 수술",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smiths-leg-surgery?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      },
+      {
+        "label": "좌표 · Wikipedia: Lebanon, New Hampshire (영문)",
+        "url": "https://en.wikipedia.org/wiki/Lebanon,_New_Hampshire"
+      }
+    ],
+    "modern": {
+      "nameKo": "레바논",
+      "nameEn": "Lebanon, New Hampshire",
+      "country": "미국",
+      "note": "뉴햄프셔주 그래프턴 군. 좌표는 시가지."
+    }
+  },
+  {
+    "id": "norwich-vt",
+    "nameKo": "놀위치",
+    "nameEn": "Norwich, Vermont",
+    "coord": [
+      -72.31889,
+      43.74667
+    ],
+    "certainty": "known",
+    "summary": "스미스 가족이 1814~1816년에 살다가 흉작 끝에 뉴욕주로 떠난 버몬트의 마을.",
+    "background": "교회 역사 지도 1은 스미스 가족이 팔마이라로 이사하기 전 1814년부터 1816년까지 놀위치에 살았다고 설명한다. BYU의 Holzapfel에 따르면 가족은 다시 코네티컷 강을 건너 이곳 농장을 빌렸고, 1816년 이곳에서 돈 칼로스 스미스가 태어났다. 「성도들」 1권 1장은 1816년 여름이 없던 해에 서리로 밭이 시들자 가족이 더 좋은 땅을 찾아 버몬트를 떠나기로 했다고 전한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 1장 “믿음으로 구하고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 일세와 루시 맥 스미스 가족",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-sr-and-lucy-mack-smith-family?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Norwich, Vermont (영문)",
+        "url": "https://en.wikipedia.org/wiki/Norwich,_Vermont"
+      }
+    ],
+    "modern": {
+      "nameKo": "노리치",
+      "nameEn": "Norwich, Vermont",
+      "country": "미국",
+      "note": "버몬트주 윈저 군. 교회 역사 지도 1의 표기는 “놀위치”."
+    }
   }
 ]

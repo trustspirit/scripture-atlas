@@ -1122,5 +1122,143 @@
         "url": "https://www.churchofjesuschrist.org/study/history/topics/handcart-companies?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-hyde-call",
+    "placeId": "nauvoo-il",
+    "collection": "dc",
+    "year": [
+      1840,
+      1840
+    ],
+    "title": "올슨 하이드, 예루살렘으로 부름받다",
+    "text": "올슨 하이드는 1840년 런던, 암스테르담, 콘스탄티노플을 거쳐 예루살렘에 이르는 선교 여행을 꿈에서 보았고, 그다음 대회에서 유대인에게 선교하겠다고 제안했다. 1840년 4월 대회에서 조셉 스미스는 그에게 팔레스타인에 가서 그 땅을 헌납하도록 맡겼다. 하이드는 9일 후 나부를 떠났고, 존 이 페이지가 오하이오주 신시내티까지 동행했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 성지 헌납",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/dedication-of-the-holy-land?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1991년 10월: Galbraith, “Orson Hyde’s 1841 Mission to the Holy Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1991/10/orson-hydes-1841-mission-to-the-holy-land?lang=eng"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 April 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17april-1841/1"
+      }
+    ]
+  },
+  {
+    "id": "dc-hyde-london",
+    "placeId": "london",
+    "collection": "dc",
+    "year": [
+      1841,
+      1841
+    ],
+    "title": "런던의 올슨 하이드",
+    "text": "1841년 3월 3일 리버풀에 도착한 올슨 하이드는 넉 달 동안 영국에서 십이사도를 도왔다. 런던에서 그는 영국의 수석 랍비 솔로몬 허셸을 찾아가 편지를 보냈고, 독일어로 펴낼 책의 원고를 썼다. 6월 20일 그는 런던을 떠나 로테르담으로 갔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 성지 헌납",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/dedication-of-the-holy-land?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 April 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17april-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 15 June 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-15june-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 July 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17july-1841/1"
+      }
+    ]
+  },
+  {
+    "id": "dc-hyde-regensburg",
+    "placeId": "regensburg",
+    "collection": "dc",
+    "year": [
+      1841,
+      1841
+    ],
+    "title": "레겐스부르크에서 독일어 책을 준비하다",
+    "text": "올슨 하이드는 1841년 여름 레겐스부르크의 한 독일 가정에 두 달 가까이 묵으며 독일어를 익혔고, 7월 17일 이곳에서 조셉 스미스에게 편지를 보냈다. 그가 준비한 책은 1842년 프랑크푸르트에서 『Ein Ruf aus der Wüste』로 출간되었다. 그는 8월에 이곳을 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 July 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17july-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 15 June 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-15june-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: 지도 “Orson Hyde’s mission travels, June–December 1841” (경로 근거, PDF, 영문)",
+        "url": "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf"
+      }
+    ]
+  },
+  {
+    "id": "dc-hyde-jaffa",
+    "placeId": "joppa",
+    "collection": "dc",
+    "year": [
+      1841,
+      1841
+    ],
+    "title": "올슨 하이드, 자파에 상륙하다",
+    "text": "올슨 하이드는 1841년 10월 19일 베이루트에서 배로 자파(욥바)에 도착했다. 이튿날 그는 이곳에서 팔리 피 프랫에게 편지를 써, 예루살렘에서 막 내려온 영국 신사 일행이 무장한 하인들과 함께 돌아가는 길에 동행하게 되었다고 알렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "기타 · Orson Hyde, A Voice from Jerusalem (1842; Project Gutenberg, 영문)",
+        "url": "https://www.gutenberg.org/ebooks/46208"
+      },
+      {
+        "label": "BYU · RSC: Whitchurch, “Orson Hyde: Nauvoo to Jerusalem and Back Again” (영문)",
+        "url": "https://rsc.byu.edu/fall-2017/orson-hyde-nauvoo-jerusalem-back-again"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 36장 “그들이 집합하게 하소서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-hyde-dedication",
+    "placeId": "mount-of-olives",
+    "collection": "dc",
+    "year": [
+      1841,
+      1841
+    ],
+    "title": "감람산에서 드린 성지 헌납 기도",
+    "text": "1841년 10월 24일 일요일 해 뜨기 전, 올슨 하이드는 예루살렘 성 밖으로 나와 키드론 골짜기를 건너 감람산에 올랐다. 그는 그곳에서 유다의 흩어진 잔류민을 모으고 아브라함의 흩어진 후손에게 약속의 땅이 되도록 그 땅을 헌납하는 기도를 적어 드렸고, 기념으로 돌 제단을 쌓았다. 그는 이집트와 트리에스테, 독일, 런던을 거쳐 1842년 12월 나부로 돌아왔다. 1970~1980년대에 교회는 감람산에 올슨 하이드 기념 공원을 헌납했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 성지 헌납",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/dedication-of-the-holy-land?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 36장 “그들이 집합하게 하소서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1991년 10월: Galbraith, “Orson Hyde’s 1841 Mission to the Holy Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1991/10/orson-hydes-1841-mission-to-the-holy-land?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Whitchurch, “Orson Hyde: Nauvoo to Jerusalem and Back Again” (영문)",
+        "url": "https://rsc.byu.edu/fall-2017/orson-hyde-nauvoo-jerusalem-back-again"
+      }
+    ]
   }
 ]

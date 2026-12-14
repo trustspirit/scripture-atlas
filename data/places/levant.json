@@ -2760,5 +2760,42 @@
         "channel": "Beit Lehi Foundation"
       }
     ]
+  },
+  {
+    "id": "beirut",
+    "nameKo": "베이루트",
+    "nameEn": "Beirut",
+    "coord": [
+      35.50583,
+      33.89806
+    ],
+    "certainty": "known",
+    "summary": "올슨 하이드가 1841년 10월 자파로 가기 전 머문 레바논 해안의 항구.",
+    "background": "올슨 하이드는 1841년 10월 20일 자파에서 쓴 편지에서 스미르나를 떠나 베이루트까지 보통 나흘이면 가는 뱃길이 19일이나 걸려 식량이 떨어졌다고 적었다. 그가 베이루트에 머무는 동안 레바논 산지에서 큰 전투가 벌어졌다. 조셉 스미스 문서의 지도는 하이드가 스미르나와 베이루트를 거쳐 자파로 간 바닷길을 보여 준다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "기타 · Orson Hyde, A Voice from Jerusalem (1842; Project Gutenberg, 영문)",
+        "url": "https://www.gutenberg.org/ebooks/46208"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: 지도 “Orson Hyde’s mission travels, June–December 1841” (경로 근거, PDF, 영문)",
+        "url": "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf"
+      },
+      {
+        "label": "BYU · RSC: Whitchurch, “Orson Hyde: Nauvoo to Jerusalem and Back Again” (영문)",
+        "url": "https://rsc.byu.edu/fall-2017/orson-hyde-nauvoo-jerusalem-back-again"
+      },
+      {
+        "label": "좌표 · Wikipedia: Beirut (영문)",
+        "url": "https://en.wikipedia.org/wiki/Beirut"
+      }
+    ],
+    "modern": {
+      "nameKo": "베이루트",
+      "nameEn": "Beirut",
+      "country": "레바논",
+      "note": "좌표는 도심."
+    }
   }
 ]

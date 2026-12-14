@@ -932,5 +932,50 @@
       "nameEn": "Rome",
       "country": "이탈리아"
     }
+  },
+  {
+    "id": "constantinople",
+    "nameKo": "콘스탄티노플",
+    "nameEn": "Constantinople",
+    "coord": [
+      28.98,
+      41.0125
+    ],
+    "certainty": "known",
+    "summary": "올슨 하이드가 1840년의 꿈에서 본 도시 가운데 하나로, 1841년 이곳에서 배를 타고 팔레스타인으로 향했다.",
+    "background": "성지 헌납 주제에 따르면 올슨 하이드는 1840년 꿈에서 런던, 암스테르담, 콘스탄티노플을 거쳐 예루살렘에 이르는 여정을 보았다. 「성도들」 1권 36장은 그가 유럽을 지나 유럽 남동부의 콘스탄티노플로 간 뒤 증기선을 타고 해안 도시 자파에 이르렀다고 전한다. 하이드의 편지에 따르면 그는 콘스탄티노플의 유대인들에게도 긴 글을 보냈다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 성지 헌납",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/dedication-of-the-holy-land?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 36장 “그들이 집합하게 하소서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1991년 10월: Galbraith, “Orson Hyde’s 1841 Mission to the Holy Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1991/10/orson-hydes-1841-mission-to-the-holy-land?lang=eng"
+      },
+      {
+        "label": "기타 · Orson Hyde, A Voice from Jerusalem (1842; Project Gutenberg, 영문)",
+        "url": "https://www.gutenberg.org/ebooks/46208"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: 지도 “Orson Hyde’s mission travels, June–December 1841” (경로 근거, PDF, 영문)",
+        "url": "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf"
+      },
+      {
+        "label": "좌표 · Wikipedia: Constantinople (영문)",
+        "url": "https://en.wikipedia.org/wiki/Constantinople"
+      }
+    ],
+    "modern": {
+      "nameKo": "이스탄불",
+      "nameEn": "Istanbul",
+      "country": "튀르키예",
+      "note": "좌표는 옛 도심."
+    }
   }
 ]

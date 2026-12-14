@@ -282,5 +282,61 @@
         "url": "https://rsc.byu.edu/raising-standard-truth/restoration-priesthoods"
       }
     ]
+  },
+  {
+    "id": "js-lebanon-surgery",
+    "placeId": "lebanon-nh",
+    "collection": "pgp",
+    "year": [
+      1813,
+      1813
+    ],
+    "title": "조셉 스미스의 다리 수술",
+    "text": "장티푸스를 앓고 난 일곱 살 조셉 스미스 이세의 왼쪽 다리뼈에 심한 염증이 생겼다. 인근 다트머스 의과 대학의 네이선 스미스 박사가 다리를 절단하지 않고 감염된 뼈를 도려내는 수술을 했고, 조셉은 술을 마시거나 몸을 묶는 대신 아버지에게 안아 달라고 했다. 회복에는 수년이 걸려, 가족이 뉴욕주로 이주할 때에도 그는 목발을 짚었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스의 다리 수술",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smiths-leg-surgery?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 1장 “믿음으로 구하고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      }
+    ]
+  },
+  {
+    "id": "js-norwich-crop-failure",
+    "placeId": "norwich-vt",
+    "collection": "pgp",
+    "year": [
+      1814,
+      1816
+    ],
+    "title": "놀위치에서 겪은 흉작",
+    "text": "스미스 가족은 1814년부터 1816년까지 놀위치에 살았다. 루시 맥 스미스의 회고에 따르면 농사가 거듭 실패했고, 1816년 여름이 없던 해에 서리로 밭이 시들자 가족은 버몬트를 떠나 뉴욕주로 가기로 했다. 조셉 스미스 일세가 그해 여름 먼저 떠났고 가족은 겨울에 뒤따랐다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 1장 “믿음으로 구하고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      }
+    ]
   }
 ]
