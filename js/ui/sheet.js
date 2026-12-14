@@ -43,12 +43,24 @@ export function mountSheet({ sheet, grab, topbar }) {
   let ctx = contextOf();
   let settleTimer = 0;
 
+  /** Scrolling boxes between `n` and the sheet (the card, the journey detail, the player). */
+  function scrollersOf(n) {
+    const out = [];
+    for (let p = n.parentElement; p && p !== sheet; p = p.parentElement) if (p.scrollHeight > p.clientHeight + 1 && /(auto|scroll)/.test(getComputedStyle(p).overflowY)) out.push(p);
+    return out;
+  }
+  /** Peek = down to the end of the head (`.peek-end`), measured as laid out — not as currently scrolled. */
   function measurePeek() {
     const top = sheet.getBoundingClientRect().top;
-    const ends = [...sheet.querySelectorAll('.peek-end')].filter(n => n.offsetParent !== null && n.getClientRects().length);
-    if (!ends.length) return 96;
-    const end = ends[0].getBoundingClientRect().bottom - top;
-    return Math.round(end + 10);
+    const end = [...sheet.querySelectorAll('.peek-end')].find(n => n.offsetParent !== null && n.getClientRects().length);
+    if (!end) return 96;
+    const scrolled = scrollersOf(end).reduce((a, p) => a + p.scrollTop, 0);
+    return Math.round(end.getBoundingClientRect().bottom + scrolled - top + 10);
+  }
+  /** Folding to peek brings the head back into view: its scrolling boxes go back to the top. */
+  function headToTop() {
+    const end = [...sheet.querySelectorAll('.peek-end')].find(n => n.offsetParent !== null && n.getClientRects().length);
+    if (end) for (const p of scrollersOf(end)) p.scrollTop = 0;
   }
   function measure() {
     const topH = topbar.getBoundingClientRect().bottom;
@@ -69,6 +81,7 @@ export function mountSheet({ sheet, grab, topbar }) {
     html.dataset.sheet = level;
     label();
     if (!isMobile()) return;
+    if (level === 'peek') headToTop();
     measure();
     apply(heights[level], animate);
     if (remember) { memo[ctx] = level; saveMemo(); }
