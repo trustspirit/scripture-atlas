@@ -17,7 +17,7 @@ const TODO_GREY = '#6E6E6E';
 // Airbus DS, USGS, NGA, NASA, CGIAR, ..."; World_Imagery: the string below, verbatim). Checked 2026-12.
 const ESRI_HILLSHADE = 'Esri, Vantor, USGS';
 const ESRI_IMAGERY = 'Source: Esri, Vantor, Earthstar Geographics, and the GIS User Community';
-const MOBILE_MQ = '(max-width: 899px)'; // same breakpoint as ui/sheet.js
+const MOBILE_MQ = '(max-width: 600px)'; // same breakpoint as ui/sheet.js
 
 const CREDITS = [
   ['© OpenFreeMap', 'https://openfreemap.org'],
@@ -28,8 +28,13 @@ const CREDITS = [
 
 const attribs = new WeakMap();
 
-/** Credits start open (the licences require them to be visible). On narrow screens they fold away once the
- *  user first moves the map; the "i" button re-opens them. */
+/**
+ * Credits (d1: one slim line). All of them show at load; they fold behind the "i" button on the first
+ * interaction with the map (pan, zoom, click) and, on phones, after FOLD_MS as well — whichever comes
+ * first — leaving "i" + "© OpenStreetMap" in view. "i" always reopens the full list. (The OSMF attribution
+ * guidelines allow credits to collapse or fade after they have been shown at load; see the Task 24 report.)
+ */
+const FOLD_MS = 5000;
 class AttributionToggle {
   onAdd(map) {
     const box = document.createElement('div');
@@ -38,8 +43,12 @@ class AttributionToggle {
     btn.type = 'button';
     btn.className = 'atl-attrib__btn';
     btn.setAttribute('aria-expanded', 'true');
-    btn.setAttribute('aria-label', '지도 출처 보기');
+    btn.setAttribute('aria-label', '지도 출처 모두 보기');
     btn.textContent = 'i';
+    const short = document.createElement('a');
+    short.className = 'atl-attrib__short';
+    short.href = 'https://www.openstreetmap.org/copyright'; short.target = '_blank'; short.rel = 'noopener';
+    short.textContent = '© OpenStreetMap';
     const panel = document.createElement('p');
     panel.className = 'atl-attrib__text';
     panel.id = 'map-credits';
@@ -56,6 +65,7 @@ class AttributionToggle {
     panel.append(' · ', esri);
     const show = (open) => {
       panel.hidden = !open;
+      short.hidden = open;
       btn.setAttribute('aria-expanded', String(open));
       box.classList.toggle('is-open', open);
     };
@@ -64,12 +74,28 @@ class AttributionToggle {
     const fold = () => {
       if (folded) return;
       folded = true;
-      if (window.matchMedia(MOBILE_MQ).matches) show(false);
+      clearTimeout(timer);
+      // keep it open while the reader is in it (keyboard focus on a credit link)
+      if (!box.contains(document.activeElement) || document.activeElement === btn) show(false);
     };
+    const timer = window.matchMedia(MOBILE_MQ).matches ? setTimeout(fold, FOLD_MS) : 0;
     map.on('movestart', (e) => { if (e.originalEvent) fold(); });
     map.on('click', fold);
-    attribs.set(map, { setSatellite: (on) => { esri.textContent = on ? ESRI_IMAGERY : ESRI_HILLSHADE; } });
-    box.append(panel, btn);
+    // the first interaction anywhere in the app counts too (a list click, a key)
+    const first = (e) => {
+      if (box.contains(e.target)) return;
+      document.removeEventListener('pointerdown', first, true);
+      document.removeEventListener('keydown', first, true);
+      fold();
+    };
+    document.addEventListener('pointerdown', first, true);
+    document.addEventListener('keydown', first, true);
+    attribs.set(map, { setSatellite: (on) => {
+      esri.textContent = on ? ESRI_IMAGERY : ESRI_HILLSHADE;
+      short.textContent = on ? '© OpenStreetMap · Esri' : '© OpenStreetMap'; // the imagery is credited folded too
+    } });
+    short.hidden = true;
+    box.append(btn, short, panel);
     this.box = box;
     return box;
   }
