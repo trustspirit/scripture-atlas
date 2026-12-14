@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import {
   portalVisible, portalGeoJSON, nearestCopy, PORTAL_MAX_ZOOM, PORTAL_ANCHOR, AMERICAS,
   zoomTimeline, FLY_MS, arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing,
-  crossingFade, fadeAt,
+  crossingFade, fadeAt, portalCue, CUE_MAX_ZOOM, PORTAL_ANCHOR_LOW, PORTAL_LOW_ZOOM,
 } from '../js/core/bridge.js';
 
 const view = (west, south, east, north) => ({ west, south, east, north });
@@ -166,4 +166,29 @@ test("Lehi's world-map crossing only leaves Arabia: it stays in the Arabian Sea 
     assert.ok(lat >= 0 && lat <= 20, `lat ${lat} inside the Arabian Sea band`);
   }
   assert.match(a.crossingLabel, /경로와 상륙지는 알 수 없음/);
+});
+
+test('edge cue points to the Americas while they are off screen', () => {
+  // the default view: the Bible lands at about zoom 4.7
+  assert.equal(portalCue(view(14, 22, 46, 43), 4.7), 'west');
+  // East Asia: the Americas are nearer eastward, across the Pacific
+  assert.equal(portalCue(view(100, 10, 150, 50), 3), 'east');
+  // once the Americas are in view the portal takes over
+  assert.equal(portalCue(view(-140, -50, -20, 60), 2.5), null);
+  assert.equal(portalCue(view(-90, 10, -70, 25), 5), null, 'zoomed into the Americas: no cue either');
+  // zoomed in to a city: no cue
+  assert.equal(portalCue(view(35.1, 31.7, 35.3, 31.9), CUE_MAX_ZOOM + 1), null);
+  // same journey rule as the portal
+  assert.equal(portalCue(view(14, 22, 46, 43), 4.7, { journeyCollection: 'nt' }), null);
+  assert.equal(portalCue(view(14, 22, 46, 43), 4.7, { journeyCollection: 'bom' }), 'west');
+  assert.equal(portalCue(null, 3), null);
+});
+
+test('low-zoom portal label hangs off the bracket in the open South Atlantic', () => {
+  const low = portalGeoJSON().features.find(f => f.properties.part === 'label-low');
+  assert.deepEqual(low.geometry.coordinates, PORTAL_ANCHOR_LOW);
+  const [lng, lat] = PORTAL_ANCHOR_LOW;
+  assert.ok(lat < -20 && lat > -35, 'south of the West African bulge, north of the Cape');
+  assert.ok(lng > -35 && lng < -25, 'off Brazil, beside the bracket');
+  assert.ok(PORTAL_LOW_ZOOM > 1 && PORTAL_LOW_ZOOM < 2);
 });

@@ -27,6 +27,12 @@ const HOOK_TOP = [-46, 58.2];
 const HOOK_BOTTOM = [-62, -57.5];
 /** Where the label hangs off the bracket (its outermost point, at sea). */
 export const PORTAL_ANCHOR = [-24.5, -3];
+/**
+ * Below this zoom the label at PORTAL_ANCHOR would run onto West Africa (the bulge reaches −17°), so
+ * a smaller label hangs off the bracket further south instead, in the wide South Atlantic.
+ */
+export const PORTAL_LOW_ZOOM = 1.5;
+export const PORTAL_ANCHOR_LOW = [-30.5, -27];
 
 /** GeoJSON for the portal: the bracket line and the label point. */
 export function portalGeoJSON() {
@@ -35,6 +41,7 @@ export function portalGeoJSON() {
     features: [
       { type: 'Feature', properties: { part: 'bracket' }, geometry: { type: 'LineString', coordinates: [HOOK_TOP, ...smoothPath(BRACKET, 10), HOOK_BOTTOM] } },
       { type: 'Feature', properties: { part: 'label', text: PORTAL_LINES.join('\n') }, geometry: { type: 'Point', coordinates: PORTAL_ANCHOR } },
+      { type: 'Feature', properties: { part: 'label-low', text: PORTAL_LINES.join('\n') }, geometry: { type: 'Point', coordinates: PORTAL_ANCHOR_LOW } },
     ],
   };
 }
@@ -70,6 +77,24 @@ export function portalVisible(view, zoom, { journeyCollection = null } = {}) {
   const width = view.east - view.west;
   const over = lngOverlap(view.west, view.east, AMERICAS.west, AMERICAS.east);
   return over >= Math.min((AMERICAS.east - AMERICAS.west) * 0.25, width * 0.25);
+}
+
+/** The edge cue shows up to this zoom (the default Bible-lands view is about 4.7 on a desktop). */
+export const CUE_MAX_ZOOM = 6;
+const AMERICAS_MID = (AMERICAS.west + AMERICAS.east) / 2;
+
+/**
+ * Edge cue for when the Americas are off screen: 'west' or 'east' (the side they lie on, the nearer
+ * way round the globe) or null. Shown while zoomed out to regional views (zoom ≤ CUE_MAX_ZOOM) when
+ * the portal would not show even zoomed out — i.e. the Americas are not fairly on screen — and, like
+ * the portal, never while a journey from another collection is open.
+ */
+export function portalCue(view, zoom, { journeyCollection = null } = {}) {
+  if (!view || !Number.isFinite(zoom) || zoom > CUE_MAX_ZOOM) return null;
+  if (journeyCollection && journeyCollection !== 'bom') return null;
+  if (portalVisible(view, Math.min(zoom, PORTAL_MAX_ZOOM), { journeyCollection })) return null;
+  const mid = (view.west + view.east) / 2;
+  return nearestCopy(AMERICAS_MID, mid) < mid ? 'west' : 'east';
 }
 
 // ---------- zoom-through timing ----------

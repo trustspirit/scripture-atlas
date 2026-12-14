@@ -123,6 +123,12 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 .sch-banner--intro { border-left-width: 1px; }
 .sch-banner__close { flex: none; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; }
 .sch-banner__close:hover, .sch-bridge__back:hover { background: var(--tint); }
+/* edge cue to the Americas (map chrome, js/ui/portal.js) */
+#map .portal-cue { position: absolute; z-index: 3; display: flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 12px; background: #fff; border: 1.5px solid #23803A; color: #135A25; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+#map .portal-cue:hover { background: var(--tint); }
+#map .portal-cue:focus-visible { outline: 2px solid var(--ink, #111); outline-offset: 2px; }
+#map .portal-cue[hidden] { display: none; }
+#map .portal-cue__arrow { font-size: 11px; }
 .sch-origin { position: absolute; z-index: 5; min-height: 36px; padding: 0 12px; background: #fff; border: 1px solid #23803A; color: #135A25; font-size: 13.5px; font-weight: 700; white-space: nowrap; }
 .sch-origin:hover { background: var(--tint); }
 .sch-origin[hidden] { display: none; }
@@ -481,6 +487,7 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .sch-banner { font-size: 13px; padding: 6px 6px 6px 10px; }
   .sch-bridge__back { min-height: 44px; }
   .sch-origin { min-height: 44px; font-size: 13px; }
+  #map .portal-cue { min-height: 44px; }
   .sch-banner__close { width: 44px; height: 44px; }
   #map-tools { display: block; position: absolute; top: 66px; left: 10px; z-index: 9; }
   #map-tools .basemap { border: 1px solid var(--rule); }

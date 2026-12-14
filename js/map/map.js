@@ -2,7 +2,7 @@ import { badgeWidth } from '../core/journey.js';
 import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
-import { portalGeoJSON, crossingFade } from '../core/bridge.js';
+import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
 // as the map. No DOM overlays that track coordinates.
@@ -867,7 +867,7 @@ export function setCrossing(map, crossing) {
 // points at a region (the Church takes no position on Book of Mormon geography). Shown only while
 // zoomed out with the Americas in view (core/bridge.js portalVisible); clicking it enters the schematic.
 const BOM_GREEN = '#23803A';
-const PORTAL_LAYERS = ['portal-line', 'portal-label'];
+const PORTAL_LAYERS = ['portal-line', 'portal-label', 'portal-label-low'];
 const portals = new WeakMap();
 const portalState = (map) => {
   if (!portals.has(map)) portals.set(map, { on: false, onClick: null });
@@ -904,12 +904,12 @@ function addPortalLayers(map) {
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: { 'line-color': BOM_GREEN, 'line-width': 1.6, 'line-dasharray': [3, 2.5], 'line-opacity': 0 },
   }, before);
-  map.addLayer({
-    id: 'portal-label', type: 'symbol', source: 'bom-portal', filter: ['==', ['get', 'part'], 'label'],
+  const label = (id, part, size, zoom) => ({
+    id, type: 'symbol', source: 'bom-portal', filter: ['==', ['get', 'part'], part], ...zoom,
     layout: {
       'text-field': ['get', 'text'],
       'text-font': FONT_BOLD,
-      'text-size': 13,
+      'text-size': size,
       'text-line-height': 1.3,
       'text-justify': 'left',
       'text-max-width': 30,
@@ -925,6 +925,9 @@ function addPortalLayers(map) {
     },
     paint: { 'text-color': '#135A25', 'text-opacity': 0, 'icon-opacity': 0 },
   });
+  // Zoomed far out the label moves south (and shrinks) so it stays off West Africa (core/bridge.js).
+  map.addLayer(label('portal-label', 'label', 13, { minzoom: PORTAL_LOW_ZOOM }));
+  map.addLayer(label('portal-label-low', 'label-low', ['interpolate', ['linear'], ['zoom'], 0.5, 10.5, PORTAL_LOW_ZOOM, 12], { maxzoom: PORTAL_LOW_ZOOM }));
 }
 
 /**
@@ -939,7 +942,7 @@ export function setPortal(map, { visible, onClick } = {}) {
     addPortalLayers(map);
     const t = { duration: reducedMotion() ? 0 : 240, delay: 0 };
     const op = ps.on ? 1 : 0;
-    for (const [layer, props] of [['portal-line', ['line-opacity']], ['portal-label', ['text-opacity', 'icon-opacity']]]) {
+    for (const [layer, props] of [['portal-line', ['line-opacity']], ['portal-label', ['text-opacity', 'icon-opacity']], ['portal-label-low', ['text-opacity', 'icon-opacity']]]) {
       for (const prop of props) {
         map.setPaintProperty(layer, `${prop}-transition`, t);
         map.setPaintProperty(layer, prop, layer === 'portal-line' ? op * 0.85 : op);
