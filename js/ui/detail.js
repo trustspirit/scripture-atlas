@@ -10,6 +10,7 @@ import { relationsOf, nodeOf, unplacedOf, refUrl } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 
+const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
 
 /** "개략도에서의 위치 근거": the text relations that place this node on the schematic, numbered as drawn. */
@@ -181,12 +182,15 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   if (items.hymns.length) {
     parts.push(section('찬송가', el('ul', { class: 'pc-list' }, items.hymns.map(h => {
       const no = h.numbers && (h.numbers.ko ? `${h.numbers.ko}장` : h.numbers.hfhc ? `Hymn ${h.numbers.hfhc}` : '');
-      const kind = h.places.find(p => p.placeId === placeId);
+      const title = `${no ? no + ' ' : ''}${h.titleKo}`;
+      const here = h.places.find(p => p.placeId === placeId);
+      const kind = here && HYMN_KIND_KO[here.kind];
       return el('li', {}, [
-        el('span', { class: 'pc-list__t', text: `${no ? no + ' ' : ''}${h.titleKo}` }),
-        kind && kind.note ? el('span', { class: 'pc-list__m', text: kind.note }) : null,
+        h.url ? link(title, h.url) : el('span', { class: 'pc-list__t', text: title }),
+        here && (kind || here.note) ? el('span', { class: 'pc-list__m', text: [kind, here.note].filter(Boolean).join(' · ') }) : null,
+        h.story ? el('span', { class: 'pc-list__m', text: h.story }) : null,
       ]);
-    }))));
+    })), items.hymns.length));
   }
 
   // Further study (not sources): 교회 / BYU / 독립 연구 단체, then the map links.
@@ -198,10 +202,10 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   if (related) parts.push(section('관련 자료', [related, mapLinks], relatedCount(place.links)));
   else if (mapLinks) parts.push(el('div', { class: 'pc-sec' }, [mapLinks]));
 
-  // Place sources + sources of the events shown above + the selected journey (when it passes here).
+  // Place sources + sources of the events and hymns shown above + the selected journey (when it passes here).
   const journey = state.selectedJourneyId ? index.journeyById.get(state.selectedJourneyId) : null;
   const shownJourney = journey && items.journeys.includes(journey) ? journey : null;
-  const sourcesEl = sourceGroupsEl(collectSources(place, items.events, shownJourney));
+  const sourcesEl = sourceGroupsEl(collectSources(place, [...items.events, ...items.hymns], shownJourney));
   if (sourcesEl) parts.push(section('출처', sourcesEl));
 
   const card = el('div', { class: 'drawer__card' }, [...top.filter(Boolean)]);

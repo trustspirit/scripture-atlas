@@ -67,7 +67,9 @@ function matchesQuery(place, items, query) {
   const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, m.note,
     ...items.events.flatMap(e => [e.title, ...(e.refs || [])]),
     // 「성도들」 chapters set here: "1권 14장 시현과 악몽들" matches by title or by volume/chapter.
-    ...items.saints.map(c => `${c.volume}권 ${c.chapter}장 ${c.titleKo}`)];
+    ...items.saints.map(c => `${c.volume}권 ${c.chapter}장 ${c.titleKo}`),
+    // Hymns linked here: Korean or English title, or the Korean hymnbook number ("16장").
+    ...items.hymns.flatMap(h => [h.titleKo, h.titleEn, h.numbers && h.numbers.ko ? `${h.numbers.ko}장 ${h.titleKo}` : null])];
   return hay.some(s => typeof s === 'string' && s.toLowerCase().includes(q));
 }
 

@@ -159,3 +159,14 @@ test('search matches 「성도들」 chapter titles and volume/chapter of chapte
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '악몽', yearRange: [1900, 1950] })).mapped), []);
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '악몽', collections: new Set(['ot']) })).mapped), []);
 });
+
+test('search matches hymn titles (Korean, English) and Korean hymn numbers of hymns linked to a place', () => {
+  const d = { ...ds, hymns: [{ id: 'h2', titleKo: '성도들아 두려울 것 없다', titleEn: 'Come, Come, Ye Saints', numbers: { ko: 16 }, places: [{ placeId: 'sinai', kind: 'written' }] }] };
+  const idx = buildIndex(d);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것' })).mapped), ['sinai']);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: 'come, come' })).mapped), ['sinai']);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '16장' })).mapped), ['sinai']);
+  // Hymns ignore the era, but the 찬송가 chip turned off hides the match.
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', yearRange: [-1000, -900] })).mapped), ['sinai']);
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', collections: new Set(['ot']) })).mapped), []);
+});
