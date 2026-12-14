@@ -8,6 +8,7 @@ import { ALIASES, normalizeQuery } from '../js/core/aliases.js';
 
 // Known wrong forms of the Church's official Korean terms (see the 공식 표기 rules); they must not return.
 const WRONG = [
+  [/첫 번째 시현/, '첫번째 시현'],
   [/모르몬/, '몰몬'],
   [/제니프/, '지니프'],
   [/솔트레이크 ?계곡/, '솔트레이크밸리'],
@@ -22,6 +23,12 @@ const WRONG = [
   [/[가-힣] F\. 스미스/, '조셉 에프 스미스'],
 ];
 
+// Exact strings allowed to contain a flagged form. Each needs a source comment; keep it tiny.
+const ALLOWED = [
+  // Official title of a gospel-topics essay (churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts)
+  '첫 번째 시현 기록',
+];
+
 function* files(dir) {
   for (const n of readdirSync(dir)) {
     const p = join(dir, n);
@@ -34,7 +41,8 @@ test('no known wrong Korean term forms in data, UI copy or index.html', () => {
   const targets = [...files('data'), ...files('js/ui'), 'index.html'];
   const hits = [];
   for (const f of targets) {
-    const text = readFileSync(f, 'utf8');
+    let text = readFileSync(f, 'utf8');
+    for (const a of ALLOWED) text = text.split(a).join('');
     for (const [re, official] of WRONG) {
       const m = text.match(re);
       if (m) hits.push(`${f}: "${m[0]}" → ${official}`);
@@ -69,4 +77,14 @@ test('search still finds places, journeys and events by an old spelling', () => 
   assert.deepEqual(visibleJourneys(idx, ds, state('모르몬 트레일')).map(j => j.id), ['j1']);
   const r = searchResults(idx, ds, state('솔트레이크 계곡'));
   assert.deepEqual(r.map(x => `${x.type}:${x.id}`), ['place:sl', 'event:e1']);
+});
+
+test('every alias is normalised, and a place named by its official form is found by it', () => {
+  for (const [from, to] of ALIASES) {
+    assert.equal(normalizeQuery(from), normalizeQuery(to), from);
+    const d = { ...ds, places: [{ id: 'x', nameKo: `가${to}나`, nameEn: 'x', coord: [1, 1] }], events: [{ id: 'ex', placeId: 'x', collection: 'dc', year: [1850, 1850], title: 't' }], journeys: [] };
+    const q = state(from);
+    assert.deepEqual(visiblePlaces(buildIndex(d), d, q).mapped.map(p => p.id), ['x'], from);
+    assert.deepEqual(searchResults(buildIndex(d), d, q).map(r => r.id), ['x'], from);
+  }
 });
