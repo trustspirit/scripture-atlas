@@ -8,7 +8,7 @@ import { arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing, fadeAt } fro
 import { smoothPath, pointAlong } from '../core/path.js';
 import { createTravel } from './travel.js';
 import { isSchematicJourney } from '../core/schematic.js';
-import { el } from './dom.js';
+import { el, refEl } from './dom.js';
 import { icon } from './icons.js';
 import { photoFigure } from './photo.js';
 import { mapPadding } from './layout.js';
@@ -261,7 +261,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const legNote = from ? [from.duration, from.legNote].filter(Boolean).join(' · ') : '';
     kicker.textContent = step === 0 ? '출발' : `${prev ? prev.nameKo : ''}에서${how} 이동${legNote ? ` · ${legNote}` : ''}${step === last ? ' · 도착' : ''}`;
     warn.textContent = journey.certainty === 'probable' && journey.collection === 'bom' ? PROBABLE_JOURNEY_NOTE : '';
-    quoteEl.replaceChildren(...(from && from.legQuote ? [el('span', { text: `“${from.legQuote}” ` }), el('span', { class: 'pc-ref', text: from.legRef || '' })] : []));
+    quoteEl.replaceChildren(...(from && from.legQuote ? [el('span', { text: `“${from.legQuote}” ` }), from.legRef ? refEl(from.legRef) : null].filter(Boolean) : []));
     quoteEl.hidden = !quoteEl.children.length;
     bridgeBtn.hidden = !(arrivalOf(sch, journey.id) && step === last && store.get().surface === 'map');
     warn.hidden = !warn.textContent;
@@ -271,7 +271,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     evTitle.hidden = !ev;
     noteEl.textContent = stop.note || (ev && ev.text) || '';
     noteEl.hidden = !noteEl.textContent;
-    refsEl.replaceChildren(...((ev && ev.refs) || stop.refs || []).map(r => el('span', { class: 'pc-ref', text: r })));
+    refsEl.replaceChildren(...((ev && ev.refs) || stop.refs || []).map(r => refEl(r)));
     refsEl.hidden = !refsEl.children.length;
     let cert = '';
     if (onSchematic) {

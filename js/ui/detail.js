@@ -1,12 +1,12 @@
 import { placeItems, placeCollection } from '../core/query.js';
 import { googleMapsUrl, googleSatelliteUrl, formatYear } from '../core/commons.js';
 import { collectSources } from '../core/sources.js';
-import { el } from './dom.js';
+import { el, refEl } from './dom.js';
 import { sourceGroupsEl } from './sources.js';
 import { photoFigure } from './photo.js';
 import { icon } from './icons.js';
 import { isMobile } from './sheet.js';
-import { relationsOf, nodeOf, unplacedOf, refUrl } from '../core/schematic.js';
+import { relationsOf, nodeOf, unplacedOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 
@@ -16,23 +16,15 @@ const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance
 /** "개략도에서의 위치 근거": the text relations that place this node on the schematic, numbered as drawn. */
 function schematicSection(sch, place, store) {
   const node = nodeOf(sch, place.id);
-  const refLink0 = (r) => {
-    const url = refUrl(r);
-    return url ? el('a', { class: 'pc-ref pc-ref--link', href: url, target: '_blank', rel: 'noopener', text: r }) : el('span', { class: 'pc-ref', text: r });
-  };
   const left = !node && unplacedOf(sch, place.id);
   if (left) {
     return section('개략도에서의 위치 근거', [el('p', { class: 'pc-schnote' }, [
       el('span', { text: `개략도에 그리지 않음 · ${left.note} ` }),
-      ...left.refs.flatMap((r, i) => [i ? el('span', { text: ' ' }) : null, refLink0(r)]),
+      ...left.refs.flatMap((r, i) => [i ? el('span', { text: ' ' }) : null, refEl(r)]),
     ])], 0, '개략도');
   }
   if (!node) return null;
   const rels = relationsOf(sch, place.id);
-  const refLink = (r) => {
-    const url = refUrl(r);
-    return url ? el('a', { class: 'pc-ref pc-ref--link', href: url, target: '_blank', rel: 'noopener', text: r }) : el('span', { class: 'pc-ref', text: r });
-  };
   const kids = [];
   if (store.get().surface !== 'schematic') {
     const btn = el('button', { class: 'pc-schbtn', type: 'button', text: '개략도에서 보기 →' });
@@ -41,7 +33,7 @@ function schematicSection(sch, place, store) {
   }
   kids.push(el('p', { class: 'pc-schnote' }, [
     el('span', { text: `개략도 자리: ${node.note} · ` }),
-    ...node.refs.flatMap((r, i) => [i ? el('span', { text: ' ' }) : null, refLink(r)]),
+    ...node.refs.flatMap((r, i) => [i ? el('span', { text: ' ' }) : null, refEl(r)]),
     node.disputed ? el('span', { class: 'disp', text: '위치 추정' }) : null,
   ]));
   if (rels.length) {
@@ -50,7 +42,7 @@ function schematicSection(sch, place, store) {
       el('div', { class: 'rel__b' }, [
         el('p', { class: 'rel__t' }, [el('span', { class: 'rel__k', text: RELATION_KIND_KO[r.kind] || '' }), el('span', { text: r.text })]),
         r.quote ? el('p', { class: 'rel__q', text: r.quote }) : null,
-        el('div', { class: 'rel__r' }, [...r.refs.map(refLink), r.disputed ? el('span', { class: 'disp', text: '해석에 따라 다름' }) : null]),
+        el('div', { class: 'rel__r' }, [...r.refs.map(r2 => refEl(r2)), r.disputed ? el('span', { class: 'disp', text: '해석에 따라 다름' }) : null]),
       ]),
     ]))));
   }
@@ -141,7 +133,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
     parts.push(section('경전 사건', items.events.map(e => {
       const col = colorOf.get(e.collection);
       const vids = videoList(e.videos);
-      return el('article', { class: 'pc-ev' }, [
+      return el('article', { class: 'pc-ev', style: `--c:${col ? col.color : '#1B1E23'}` }, [
         el('div', { class: 'pc-ev__meta' }, [
           el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
           el('span', { text: col ? col.nameKo : e.collection }),
@@ -149,7 +141,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
         ]),
         el('h4', { class: 'pc-ev__title', text: e.title }),
         e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
-        e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => el('span', { class: 'pc-ref', text: r }))) : null,
+        e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
         vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
       ]);
     }), items.events.length, '사건'));

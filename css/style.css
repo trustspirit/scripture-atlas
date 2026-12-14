@@ -304,9 +304,9 @@ html[data-place] #drawer { display: flex; }
 .pc-ev__year { margin-left: auto; color: var(--grey); font-weight: 500; }
 .pc-ev__title { margin: 6px 0 4px; font-size: 17px; font-weight: 800; line-height: 1.4; }
 .pc-refs { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 8px; }
-.pc-ref { font-size: 14px; font-weight: 700; border-bottom: 2px solid var(--ink); line-height: 1.5; }
-.pc-ref--link { color: var(--ink); text-decoration: none; border-bottom-color: #23803A; white-space: nowrap; }
-.pc-ref--link:hover { background: var(--tint); }
+.pc-ref { font-size: 14px; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+.pc-ref--link { color: var(--ink); text-decoration: none; border-bottom: 1.5px solid var(--c, #23803A); }
+.pc-ref--link:hover { background: var(--tint); border-bottom-width: 2.5px; }
 .pc-schbtn { display: flex; align-items: center; min-height: 44px; margin: 0 0 8px; padding: 0 14px; border: 1px solid var(--ink); font-size: 15px; font-weight: 700; }
 .pc-schbtn:hover { background: var(--tint); }
 .pc-schnote { font-size: 14px; color: #333; line-height: 1.6; margin-bottom: 4px; }
