@@ -2188,7 +2188,6 @@
         "placeId": "fayette-ny",
         "eventId": "dc-lamanite-mission-call",
         "note": "1830년 9–10월 부름 (교성 28, 30, 32)",
-        "mode": "land",
         "via": [
           [
             -77.3,
@@ -2212,7 +2211,6 @@
         "placeId": "cattaraugus-ny",
         "eventId": "dc-lamanite-cattaraugus",
         "note": "버펄로 근처 캐터로거스 부족에게 몰몬경을 남김",
-        "mode": "land",
         "via": [
           [
             -79.33,
@@ -2262,8 +2260,7 @@
       },
       {
         "placeId": "independence-mo",
-        "note": "1830년 12월 도착 · 두 사람은 일하며 경비를 마련",
-        "mode": "land"
+        "note": "1830년 12월 도착 · 두 사람은 일하며 경비를 마련"
       },
       {
         "placeId": "delaware-lands-ks",
@@ -2585,7 +2582,6 @@
         "placeId": "valparaiso",
         "eventId": "dc-pratt-chile",
         "note": "1851년 11월 8일 상륙",
-        "mode": "land",
         "via": [
           [
             -71.45,
@@ -2601,7 +2597,7 @@
       {
         "placeId": "quillota",
         "note": "다섯 주 동안 머물며 스페인어를 익힘",
-        "mode": "land"
+        "legNote": "1852년 2–3월 발파라이소로 돌아감"
       },
       {
         "placeId": "valparaiso",
