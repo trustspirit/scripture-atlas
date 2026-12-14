@@ -751,8 +751,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     originBtn.hidden = !place;
     if (!place) return;
     originBtn.dataset.place = place.id;
+    // (the visible text is the accessible name: no aria-label that would differ from it)
     originBtn.textContent = `← 세계 지도의 ${place.nameKo}에서`;
-    originBtn.setAttribute('aria-label', `세계 지도로 돌아가 ${place.nameKo} 보기`);
+    originBtn.title = `세계 지도로 돌아가 ${place.nameKo} 보기`;
     const A = area;
     const w = originBtn.offsetWidth, h = originBtn.offsetHeight;
     if (A.m) {
