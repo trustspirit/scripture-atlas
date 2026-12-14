@@ -363,5 +363,47 @@
       "country": "루마니아",
       "note": "도나우 강 하류의 항구 도시."
     }
+  },
+  {
+    "id": "copenhagen",
+    "nameKo": "코펜하겐",
+    "nameEn": "Copenhagen",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      12.56833,
+      55.67611
+    ],
+    "certainty": "known",
+    "summary": "1850년 피터 한센과 에라스터스 스노우가 와서 스칸디나비아 선교를 시작한 덴마크의 수도.",
+    "background": "「성도들」 2권 9장에 따르면 1849년 가을 대회 뒤 에라스터스 스노우와 덴마크 출신 성도 피터 한센이 덴마크로 부름받았다. 한센은 선교부 회장이 합류하기 전에는 덴마크로 가지 말라고 했는데도 1850년 5월 11일 먼저 코펜하겐에 와서 몰몬경 번역을 계속했고, 6월 14일 도착한 스노우는 그가 사업의 기초를 놓은 것을 보고 흡족해했다. 「성도들」 2권 11장은 덴마크 개종자들이 시온으로 떠나는 이야기를 전한다. 덴마크 코펜하겐 성전은 2004년 5월 23일 헌납되었다(교회 성전 안내).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 11장 “영광스러운 특권”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/11-a-glorious-privilege?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 덴마크",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/denmark?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 덴마크 코펜하겐 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/copenhagen-denmark-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Copenhagen (영문)",
+        "url": "https://en.wikipedia.org/wiki/Copenhagen"
+      }
+    ],
+    "modern": {
+      "nameKo": "코펜하겐",
+      "nameEn": "Copenhagen",
+      "country": "덴마크"
+    }
   }
 ]

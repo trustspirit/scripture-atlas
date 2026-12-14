@@ -122,5 +122,149 @@
       "country": "미국",
       "note": "하와이주 오아후섬"
     }
+  },
+  {
+    "id": "tubuai",
+    "nameKo": "투부아이섬",
+    "nameEn": "Tubuai",
+    "kind": "region",
+    "coord": [
+      -149.48,
+      -23.37
+    ],
+    "certainty": "known",
+    "summary": "1844년 4월 애디슨 프랫이 상륙해 태평양에서 처음으로 후기 성도 선교를 한 남태평양의 섬.",
+    "background": "「엔사인」 1976년 2월호에 따르면 하와이로 가던 선교사들은 긴 항해 끝에 1844년 4월 30일 타히티에서 남쪽으로 약 640km 떨어진 투부아이를 보았고, 주민들이 목회자를 원하자 프랫이 섬에 남았다. 「성도들」 1권 46장은 그가 약 2백 명이 사는 섬에서 언어를 배우고 일 년 동안 60명에게 침례를 주었다고 전한다. 아내 루이자 반스 프랫과 딸들도 1850년에 와서 2년 동안 머물렀다(교회 역사 주제).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1976년 2월: “The Church in the South Pacific” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1976/02/the-church-in-the-south-pacific?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 루이자 반스 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/louisa-barnes-pratt?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Tubuai (Q514626)",
+        "url": "https://www.wikidata.org/wiki/Q514626"
+      }
+    ],
+    "modern": {
+      "nameKo": "투부아이섬",
+      "nameEn": "Tubuai",
+      "country": "프랑스령 폴리네시아",
+      "note": "타히티 남쪽 약 640km"
+    }
+  },
+  {
+    "id": "honolulu-hi",
+    "nameKo": "호놀룰루 (하와이 오아후섬)",
+    "nameEn": "Honolulu, Hawaii",
+    "kind": "city",
+    "coord": [
+      -157.85,
+      21.3
+    ],
+    "certainty": "known",
+    "summary": "1850년 12월 캘리포니아에서 온 선교사들이 도착해 내려다보이는 산기슭에서 하와이제도를 헌납한 곳.",
+    "background": "「성도들」 2권 9장에 따르면 캘리포니아 금광 지대에서 일하던 선교사들은 생활비가 드는 캘리포니아 대신 하와이제도에서 선교를 하라는 제안을 받았다. 그들은 호놀룰루가 내려다보이는 오아후섬의 산기슭에 올라 선교 사업을 위해 제도를 헌납했고, 다음 날 조지 큐 캐넌 등은 마우이섬으로 임지를 받았다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조지 큐 캐넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/george-q-cannon?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Honolulu (영문)",
+        "url": "https://en.wikipedia.org/wiki/Honolulu"
+      }
+    ],
+    "modern": {
+      "nameKo": "호놀룰루",
+      "nameEn": "Honolulu",
+      "country": "미국",
+      "note": "하와이주 오아후섬"
+    }
+  },
+  {
+    "id": "lahaina-hi",
+    "nameKo": "라하이나 (하와이 마우이섬)",
+    "nameEn": "Lahaina, Maui, Hawaii",
+    "kind": "city",
+    "coord": [
+      -156.6775,
+      20.87389
+    ],
+    "certainty": "known",
+    "summary": "1850년 말 조지 큐 캐넌과 동료 선교사들이 마우이섬에서 머물며 하와이어를 배운 마을.",
+    "background": "「성도들」 2권 9장은 라하이나를 넓고 평평한 해변을 따라 길게 자리 잡은 마우이섬에서 가장 큰 마을로 묘사한다. 선교사들은 섬에 백인 정착민이 기대보다 적다는 것을 알고 하와이 사람들에게 복음을 전하려고 하와이어를 배우기 시작했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 10장 “진리와 의”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/10-truth-and-righteousness?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Lahaina, Hawaii (영문)",
+        "url": "https://en.wikipedia.org/wiki/Lahaina,_Hawaii"
+      }
+    ],
+    "modern": {
+      "nameKo": "라하이나",
+      "nameEn": "Lahaina",
+      "country": "미국",
+      "note": "하와이주 마우이섬"
+    }
+  },
+  {
+    "id": "wailuku-hi",
+    "nameKo": "와일루쿠 (하와이 마우이섬)",
+    "nameEn": "Wailuku, Maui, Hawaii",
+    "kind": "city",
+    "coord": [
+      -156.50222,
+      20.89194
+    ],
+    "certainty": "known",
+    "summary": "1851년 3월 조지 큐 캐넌이 조너선 나펠라를 만난 마우이섬의 마을.",
+    "background": "「성도들」 2권 10장에 따르면 캐넌은 1851년 3월 라하이나에서 해안을 따라 북쪽으로 걸어 이아오밸리의 계곡물을 건넌 뒤 와일루쿠에 이르렀다. 그곳에서 판사이자 귀족(알리이)인 조너선 나펠라가 그를 집에 묵게 했다. 나펠라는 1852년 1월 5일 침례를 받았고, 캐넌과 함께 몰몬경을 하와이어로 번역했다. 교회 역사 주제는 이것이 몰몬경이 비유럽어로 번역된 첫 사례라고 설명한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 10장 “진리와 의”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/10-truth-and-righteousness?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조너선 나펠라",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jonathan-napela?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Wailuku, Hawaii (영문)",
+        "url": "https://en.wikipedia.org/wiki/Wailuku,_Hawaii"
+      }
+    ],
+    "modern": {
+      "nameKo": "와일루쿠",
+      "nameEn": "Wailuku",
+      "country": "미국",
+      "note": "하와이주 마우이섬, 이아오밸리 어귀"
+    }
   }
 ]

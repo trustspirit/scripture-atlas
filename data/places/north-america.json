@@ -1902,5 +1902,73 @@
       "country": "미국",
       "note": "추정 위치. 캔자스강이 미주리강과 만나는 어귀 북쪽."
     }
+  },
+  {
+    "id": "new-bedford-ma",
+    "nameKo": "뉴베드퍼드",
+    "nameEn": "New Bedford, Massachusetts",
+    "kind": "city",
+    "coord": [
+      -70.93472,
+      41.63611
+    ],
+    "certainty": "known",
+    "summary": "1843년 10월 애디슨 프랫 일행이 포경선 티몰리언호를 타고 태평양 선교를 떠난 매사추세츠주의 항구.",
+    "background": "「엔사인」 1976년 2월호에 따르면 애디슨 프랫, 벤저민 그라우어드, 놀턴 핸크스, 노아 로저스는 1843년 6월 1일 나부를 떠나 뉴베드퍼드로 갔고, 10월 9일 티몰리언호를 타고 출항했다. 프랫은 젊은 시절 포경선을 타고 태평양을 다닌 경험이 있었다(「성도들」 1권 41장).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1976년 2월: “The Church in the South Pacific” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1976/02/the-church-in-the-south-pacific?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: New Bedford, Massachusetts (영문)",
+        "url": "https://en.wikipedia.org/wiki/New_Bedford,_Massachusetts"
+      }
+    ],
+    "modern": {
+      "nameKo": "뉴베드퍼드",
+      "nameEn": "New Bedford",
+      "country": "미국",
+      "note": "매사추세츠주"
+    }
+  },
+  {
+    "id": "san-francisco-ca",
+    "nameKo": "샌프란시스코",
+    "nameEn": "San Francisco, California",
+    "kind": "city",
+    "coord": [
+      -122.41639,
+      37.7775
+    ],
+    "certainty": "known",
+    "summary": "1851년 9월 팔리 피 프랫 일행이 칠레로 출항한 캘리포니아의 항구.",
+    "background": "BYU 스터디즈에 실린 팔머와 그로버의 글에 따르면 팔리 피 프랫은 1851년 6월 로스앤젤레스를 거쳐 샌프란시스코에 이르렀고, 그곳 성도들과 일하며 여비를 모았다. 9월 5일 그는 아내 피비, 동반자 루퍼스 앨런과 함께 화물선 헨리 켈시호를 타고 칠레로 떠났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Palmer and Grover, “Hoping to Establish a Presence: Parley P. Pratt’s 1851 Mission to Chile” (영문)",
+        "url": "https://byustudies.byu.edu/article/hoping-to-establish-a-presence-parley-p-pratts-1851-mission-to-chile"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: San Francisco (영문)",
+        "url": "https://en.wikipedia.org/wiki/San_Francisco"
+      }
+    ],
+    "modern": {
+      "nameKo": "샌프란시스코",
+      "nameEn": "San Francisco",
+      "country": "미국",
+      "note": "캘리포니아주"
+    }
   }
 ]

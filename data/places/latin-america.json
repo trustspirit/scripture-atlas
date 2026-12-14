@@ -1,0 +1,69 @@
+[
+  {
+    "id": "valparaiso",
+    "nameKo": "발파라이소",
+    "nameEn": "Valparaíso",
+    "kind": "city",
+    "coord": [
+      -71.61972,
+      -33.04611
+    ],
+    "certainty": "known",
+    "summary": "1851년 11월 팔리 피 프랫 일행이 상륙한 칠레의 항구. 남미에 온 첫 후기 성도 선교사들이었다.",
+    "background": "교회 역사 주제 「팔리 피 프랫」은 프랫이 아내 피비, 동반자 루퍼스 앨런과 함께 남미의 첫 선교사가 되었다고 설명한다. BYU 스터디즈의 팔머와 그로버의 글에 따르면 그들은 1851년 11월 8일 발파라이소에 내렸다. 11월 30일 태어난 아들 옴너는 이듬해 1월 7일 세상을 떠나 도시 위 언덕의 묘지에 묻혔다. 프랫은 칠레의 정치·종교 상황 때문에 전도가 어렵다고 판단해 1852년 3월 2일 이곳에서 샌프란시스코로 돌아갔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "BYU · BYU Studies: Palmer and Grover, “Hoping to Establish a Presence: Parley P. Pratt’s 1851 Mission to Chile” (영문)",
+        "url": "https://byustudies.byu.edu/article/hoping-to-establish-a-presence-parley-p-pratts-1851-mission-to-chile"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 16장 “하늘에도 기록되어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Valparaíso (영문)",
+        "url": "https://en.wikipedia.org/wiki/Valparaíso"
+      }
+    ],
+    "modern": {
+      "nameKo": "발파라이소",
+      "nameEn": "Valparaíso",
+      "country": "칠레"
+    }
+  },
+  {
+    "id": "quillota",
+    "nameKo": "키요타",
+    "nameEn": "Quillota",
+    "kind": "city",
+    "coord": [
+      -71.2474,
+      -32.8799
+    ],
+    "certainty": "known",
+    "summary": "1852년 1–2월 팔리 피 프랫 일행이 생활비를 줄이려고 다섯 주 동안 머문 칠레의 작은 마을.",
+    "background": "BYU 스터디즈의 팔머와 그로버의 글에 따르면 선교사들은 1852년 1월 24일 소달구지를 타고 발파라이소 북동쪽 약 32km의 키요타로 옮겼다. 키요타는 산티아고와 발파라이소 사이 길의 쉼터로 자란 마을이었다. 그들은 과부의 집에 방을 얻어 스페인어를 익혔고, 다섯 주 뒤 발파라이소로 돌아갔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Palmer and Grover, “Hoping to Establish a Presence: Parley P. Pratt’s 1851 Mission to Chile” (영문)",
+        "url": "https://byustudies.byu.edu/article/hoping-to-establish-a-presence-parley-p-pratts-1851-mission-to-chile"
+      },
+      {
+        "label": "좌표 · Wikidata: Quillota (Q56108)",
+        "url": "https://www.wikidata.org/wiki/Q56108"
+      }
+    ],
+    "modern": {
+      "nameKo": "키요타",
+      "nameEn": "Quillota",
+      "country": "칠레",
+      "note": "발파라이소주"
+    }
+  }
+]

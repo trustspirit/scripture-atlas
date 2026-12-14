@@ -989,7 +989,8 @@
       1846
     ],
     "placeIds": [
-      "nauvoo-il"
+      "nauvoo-il",
+      "tubuai"
     ],
     "summary": "나부 성전에서 엔다우먼트가 베풀어지고, 1846년 2월 성도들이 나부를 떠나기 시작한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor",
@@ -1124,6 +1125,76 @@
       {
         "label": "교회 · 「성도들」 2권 7장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/07-keep-up-good-courage?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-09",
+    "volume": 2,
+    "chapter": 9,
+    "titleKo": "영이 지시하는 대로",
+    "year": [
+      1849,
+      1850
+    ],
+    "placeIds": [
+      "honolulu-hi",
+      "lahaina-hi",
+      "copenhagen",
+      "tubuai",
+      "salt-lake-valley"
+    ],
+    "summary": "사도들이 세계 각지로 파송되고, 덴마크 선교가 시작되며, 금 선교사들이 하와이에서 제도를 헌납한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 9장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-10",
+    "volume": 2,
+    "chapter": 10,
+    "titleKo": "진리와 의",
+    "year": [
+      1851,
+      1852
+    ],
+    "placeIds": [
+      "wailuku-hi",
+      "lahaina-hi",
+      "salt-lake-valley"
+    ],
+    "summary": "조지 큐 캐넌이 마우이섬 와일루쿠에서 조너선 나펠라를 만나고, 하와이 성도들이 늘어난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/10-truth-and-righteousness?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 10장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/10-truth-and-righteousness?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-11",
+    "volume": 2,
+    "chapter": 11,
+    "titleKo": "영광스러운 특권",
+    "year": [
+      1851,
+      1852
+    ],
+    "placeIds": [
+      "copenhagen",
+      "salt-lake-valley"
+    ],
+    "summary": "덴마크의 개종자들이 선교사로 봉사하고, 스칸디나비아의 첫 이주 무리가 시온으로 떠난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/11-a-glorious-privilege?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 11장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/11-a-glorious-privilege?lang=kor"
       }
     ]
   },

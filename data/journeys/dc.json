@@ -2305,5 +2305,322 @@
         "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-hyrum-smith-3-4-march-1831/2"
       }
     ]
+  },
+  {
+    "id": "dc-pacific-mission-1843",
+    "collection": "dc",
+    "title": "태평양 선교 (나부에서 투부아이까지)",
+    "year": [
+      1843,
+      1844
+    ],
+    "summary": "1843년 애디슨 프랫, 벤저민 그라우어드, 놀턴 핸크스, 노아 로저스는 하와이 선교 부름을 받고 6월 1일 나부를 떠났다. 그들은 매사추세츠주 뉴베드퍼드에서 10월 9일 포경선 티몰리언호를 타고 대서양을 남쪽으로 내려가 희망봉을 돌았다. 핸크스는 항해 중에 세상을 떠났다. 1844년 4월 30일 배는 투부아이에 닿았고, 주민들의 요청으로 프랫이 섬에 남았다. 해상 경로는 「성도들」이 적은 희망봉 경유를 바탕으로 한 대략적인 선이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 루이자 반스 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/louisa-barnes-pratt?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "nauvoo-il",
+        "note": "1843년 6월 1일 나부의 선착장에서 출발",
+        "via": [
+          [
+            -87.6,
+            41.6
+          ],
+          [
+            -83,
+            42
+          ],
+          [
+            -79,
+            42.9
+          ],
+          [
+            -76,
+            43
+          ],
+          [
+            -73.8,
+            42.65
+          ],
+          [
+            -72.5,
+            42.1
+          ]
+        ],
+        "legNote": "나부에서 뉴베드퍼드까지 (경로는 확인한 기록에 없어 선은 대략적)"
+      },
+      {
+        "placeId": "new-bedford-ma",
+        "note": "1843년 10월 9일 티몰리언호로 출항",
+        "mode": "sea",
+        "via": [
+          [
+            -70,
+            40.5
+          ],
+          [
+            -55,
+            30
+          ],
+          [
+            -35,
+            10
+          ],
+          [
+            -28,
+            -8
+          ],
+          [
+            -20,
+            -25
+          ],
+          [
+            0,
+            -36
+          ],
+          [
+            18.5,
+            -36.5
+          ],
+          [
+            40,
+            -40
+          ],
+          [
+            75,
+            -42
+          ],
+          [
+            110,
+            -42
+          ],
+          [
+            140,
+            -45
+          ],
+          [
+            165,
+            -44
+          ],
+          [
+            179.5,
+            -38
+          ]
+        ],
+        "legNote": "대서양을 남쪽으로 내려가 희망봉을 돎 · 핸크스가 항해 중에 숨짐 · 날짜변경선 너머로 이어짐"
+      },
+      {
+        "placeId": "tubuai",
+        "eventId": "dc-tubuai-mission",
+        "note": "1844년 4월 30일 투부아이 도착 · 프랫이 섬에 남음"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 42장 “어깨를 맞대고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1976년 2월: “The Church in the South Pacific” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1976/02/the-church-in-the-south-pacific?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-hawaii-mission-1850",
+    "collection": "dc",
+    "title": "하와이 선교 (호놀룰루에서 마우이섬 와일루쿠까지)",
+    "year": [
+      1850,
+      1851
+    ],
+    "summary": "1850년 캘리포니아 금광 지대의 선교사들은 하와이제도로 가서 12월 호놀룰루가 내려다보이는 산기슭에서 제도를 헌납했다. 조지 큐 캐넌은 제임스 킬러, 헨리 비글러와 함께 마우이섬 라하이나로 가서 하와이어를 배웠다. 1851년 3월 그는 해안을 따라 북쪽으로 걸어 이아오밸리를 지나 와일루쿠에 이르렀고, 그곳에서 조너선 나펠라를 만났다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 조지 큐 캐넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/george-q-cannon?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "honolulu-hi",
+        "eventId": "dc-hawaii-dedication",
+        "note": "1850년 12월 하와이제도 헌납",
+        "mode": "sea",
+        "via": [
+          [
+            -157.75,
+            21.1
+          ],
+          [
+            -157.3,
+            21.03
+          ],
+          [
+            -157,
+            20.99
+          ],
+          [
+            -156.8,
+            20.97
+          ],
+          [
+            -156.72,
+            20.92
+          ]
+        ],
+        "legNote": "오아후섬에서 남동쪽의 마우이섬으로"
+      },
+      {
+        "placeId": "lahaina-hi",
+        "note": "마우이섬에서 하와이어를 배움",
+        "mode": "land",
+        "via": [
+          [
+            -156.69,
+            20.93
+          ],
+          [
+            -156.64,
+            21
+          ],
+          [
+            -156.55,
+            20.99
+          ],
+          [
+            -156.51,
+            20.95
+          ]
+        ],
+        "legNote": "1851년 3월 4일 라하이나를 나서 해안을 따라 북쪽으로 · 3월 8일 이아오밸리의 계곡물을 건넘 (해안길은 대략적)"
+      },
+      {
+        "placeId": "wailuku-hi",
+        "eventId": "dc-napela-wailuku",
+        "note": "1851년 3월 8일 조너선 나펠라를 만남"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 10장 “진리와 의”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/10-truth-and-righteousness?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조너선 나펠라",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jonathan-napela?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-chile-mission-1851",
+    "collection": "dc",
+    "title": "팔리 피 프랫의 칠레 선교 (샌프란시스코에서 발파라이소까지)",
+    "year": [
+      1851,
+      1852
+    ],
+    "summary": "팔리 피 프랫은 아내 피비, 동반자 루퍼스 앨런과 함께 1851년 9월 5일 샌프란시스코에서 화물선 헨리 켈시호를 타고 칠레로 떠나 11월 8일 발파라이소에 내렸다. 생활비를 줄이려고 1852년 1월 24일 소달구지로 키요타에 옮겨 다섯 주를 지낸 뒤 발파라이소로 돌아가 3월 2일 샌프란시스코로 출항했다. 남미에 온 첫 후기 성도 선교사들이었다. 해상 경로는 대략적이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "san-francisco-ca",
+        "note": "1851년 9월 5일 헨리 켈시호로 출항",
+        "mode": "sea",
+        "via": [
+          [
+            -123.5,
+            36.5
+          ],
+          [
+            -120,
+            30
+          ],
+          [
+            -113,
+            20
+          ],
+          [
+            -103,
+            8
+          ],
+          [
+            -92,
+            -3
+          ],
+          [
+            -84,
+            -15
+          ],
+          [
+            -77,
+            -26
+          ],
+          [
+            -72.5,
+            -32
+          ]
+        ],
+        "legNote": "태평양을 남쪽으로 두 달 넘게 항해"
+      },
+      {
+        "placeId": "valparaiso",
+        "eventId": "dc-pratt-chile",
+        "note": "1851년 11월 8일 상륙",
+        "mode": "land",
+        "via": [
+          [
+            -71.45,
+            -33
+          ],
+          [
+            -71.33,
+            -32.93
+          ]
+        ],
+        "legNote": "1852년 1월 24일 소달구지로 북동쪽 약 32km"
+      },
+      {
+        "placeId": "quillota",
+        "note": "다섯 주 동안 머물며 스페인어를 익힘",
+        "mode": "land"
+      },
+      {
+        "placeId": "valparaiso",
+        "note": "1852년 3월 2일 샌프란시스코로 출항"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Palmer and Grover, “Hoping to Establish a Presence: Parley P. Pratt’s 1851 Mission to Chile” (영문)",
+        "url": "https://byustudies.byu.edu/article/hoping-to-establish-a-presence-parley-p-pratts-1851-mission-to-chile"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 16장 “하늘에도 기록되어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      }
+    ]
   }
 ]

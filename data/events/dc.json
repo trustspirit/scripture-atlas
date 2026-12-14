@@ -1542,5 +1542,135 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
       }
     ]
+  },
+  {
+    "id": "dc-tubuai-mission",
+    "placeId": "tubuai",
+    "collection": "dc",
+    "year": [
+      1844,
+      1852
+    ],
+    "title": "투부아이의 애디슨 프랫",
+    "text": "애디슨 프랫 일행은 1843년 하와이 선교 부름을 받고 떠났으나, 1844년 4월 30일 투부아이에 닿았고 프랫이 섬에 남았다(「엔사인」 1976년 2월). 그는 섬의 언어를 배우고 일 년 동안 부족장의 맏딸 레파 등 60명에게 침례를 주었다(「성도들」 1권 46장). 1845년 7월에야 동료 노아 로저스의 편지로 조셉과 하이럼의 죽음을 알았다. 1850년 아내 루이자와 딸들도 와서 2년 동안 머물며 섬 여성들을 가르쳤다(교회 역사 주제 「루이자 반스 프랫」).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1976년 2월: “The Church in the South Pacific” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1976/02/the-church-in-the-south-pacific?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 루이자 반스 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/louisa-barnes-pratt?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-hawaii-dedication",
+    "placeId": "honolulu-hi",
+    "collection": "dc",
+    "year": [
+      1850,
+      1850
+    ],
+    "title": "하와이제도의 헌납",
+    "text": "캘리포니아 금광 지대에서 일하던 선교사들은 사도 찰스 리치의 제안으로 하와이제도로 갔다. 「성도들」 2권 9장에 따르면 그들은 1850년 12월 호놀룰루가 내려다보이는 오아후섬의 산기슭에 올라 선교 사업을 위해 제도를 헌납했다. 다음 날 선교부 회장은 조지 큐 캐넌에게 제임스 킬러, 헨리 비글러와 함께 마우이섬에서 봉사하라는 임무를 주었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조지 큐 캐넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/george-q-cannon?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-napela-wailuku",
+    "placeId": "wailuku-hi",
+    "collection": "dc",
+    "year": [
+      1851,
+      1852
+    ],
+    "title": "조지 큐 캐넌과 조너선 나펠라",
+    "text": "1851년 3월 8일 조지 큐 캐넌은 라하이나에서 해안을 따라 걸어 이아오밸리를 지나 와일루쿠에 이르렀다. 판사이자 섬의 귀족인 조너선 나펠라가 그를 집에 묵게 했고, 열 달 동안 선교사들에게 음식과 잠자리를 내주다가 1852년 1월 5일 침례를 받았다. 나펠라는 캐넌이 하와이어를 배우도록 돕고 함께 몰몬경을 하와이어로 번역했다(교회 역사 주제 「조너선 나펠라」).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 10장 “진리와 의”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/10-truth-and-righteousness?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조너선 나펠라",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jonathan-napela?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조지 큐 캐넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/george-q-cannon?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-pratt-chile",
+    "placeId": "valparaiso",
+    "collection": "dc",
+    "year": [
+      1851,
+      1852
+    ],
+    "title": "팔리 피 프랫의 칠레 선교",
+    "text": "팔리 피 프랫은 아내 피비, 동반자 루퍼스 앨런과 함께 남미의 첫 후기 성도 선교사가 되었다(교회 역사 주제 「팔리 피 프랫」). 그들은 1851년 11월 8일 발파라이소에 내려 스페인어를 공부했다. 아들 옴너가 태어난 지 38일 만에 세상을 떠났고, 프랫은 칠레의 상황에서 전도가 어렵다고 보고 1852년 3월 2일 샌프란시스코로 떠났다(BYU 스터디즈). 「성도들」 3권 16장은 이 선교 뒤 오랫동안 교회가 남미에 공식적으로 들어가지 않았다고 적는다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "BYU · BYU Studies: Palmer and Grover, “Hoping to Establish a Presence: Parley P. Pratt’s 1851 Mission to Chile” (영문)",
+        "url": "https://byustudies.byu.edu/article/hoping-to-establish-a-presence-parley-p-pratts-1851-mission-to-chile"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 16장 “하늘에도 기록되어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-scandinavian-mission",
+    "placeId": "copenhagen",
+    "collection": "dc",
+    "year": [
+      1850,
+      1852
+    ],
+    "title": "스칸디나비아 선교의 시작",
+    "text": "1849년 가을 에라스터스 스노우와 덴마크 출신 성도 피터 한센이 덴마크로 부름받았다. 한센은 1850년 5월 11일 코펜하겐에 먼저 와서 몰몬경 번역을 계속하고 소책자와 찬송가를 덴마크어로 냈다. 스노우는 6월 14일 도착했다(「성도들」 2권 9장). 1852년 스칸디나비아의 첫 이주 무리가 시온으로 떠났다(「성도들」 2권 11장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 11장 “영광스러운 특권”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/11-a-glorious-privilege?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 덴마크",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/denmark?lang=kor"
+      }
+    ]
   }
 ]
