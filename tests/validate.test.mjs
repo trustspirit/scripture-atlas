@@ -104,6 +104,17 @@ test('invalid certainty enums', () => {
   assert.ok(has(errs, 'invalid certainty: maybe in stop 0 of journey j1'));
 });
 
+test('hymn url must be https on churchofjesuschrist.org', () => {
+  const h = (url) => ({ id: 'h1', titleKo: '', titleEn: '', numbers: {}, author: '', url, places: [], story: '', sources: src });
+  const bad = (url) => has(validate(ds({ hymns: [h(url)] })), 'invalid url in hymn h1');
+  assert.ok(!bad('https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=kor'));
+  assert.ok(!bad(undefined));
+  assert.ok(bad('http://www.churchofjesuschrist.org/study/manual/hymns/x'));
+  assert.ok(bad('https://churchofjesuschrist.org.evil.example/x'));
+  assert.ok(bad('https://en.wikipedia.org/wiki/Hymn'));
+  assert.ok(bad('not a url'));
+});
+
 test('invalid hymn kind', () => {
   const h = { id: 'h1', titleKo: '', titleEn: '', numbers: {}, author: '', places: [{ placeId: 'p1', kind: 'sung', note: '' }], story: '', sources: src };
   assert.ok(has(validate(ds({ hymns: [h] })), 'invalid kind: sung in hymn h1'));

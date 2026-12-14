@@ -17,7 +17,8 @@ const hostIs = (host, domain) => host === domain || host.endsWith('.' + domain);
 export function sourceGroup(url, label = '') {
   let host = '';
   try { host = new URL(url).hostname.toLowerCase(); } catch { /* fall through to labels */ }
-  if (hostIs(host, 'churchofjesuschrist.org')) return 'church';
+  // The Church Historian's Press is the Church History Department's imprint.
+  if (hostIs(host, 'churchofjesuschrist.org') || hostIs(host, 'churchhistorianspress.org')) return 'church';
   if (hostIs(host, 'byu.edu')) return 'byu';
   if (hostIs(host, 'openbible.info') || hostIs(host, 'commons.wikimedia.org')) return 'coord-photo';
   if (typeof label === 'string' && /^(좌표|사진) · /.test(label)) return 'coord-photo';

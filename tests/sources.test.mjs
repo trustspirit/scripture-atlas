@@ -5,6 +5,8 @@ import { sourceGroup, groupSources, collectSources } from '../js/core/sources.js
 test('sourceGroup classifies by URL host', () => {
   assert.equal(sourceGroup('https://www.churchofjesuschrist.org/study/scriptures/gs/jerusalem?lang=kor'), 'church');
   assert.equal(sourceGroup('https://history.churchofjesuschrist.org/chapter/x'), 'church');
+  assert.equal(sourceGroup('https://www.churchhistorianspress.org/the-first-fifty-years-of-relief-society/part-1/1-14?lang=eng'), 'church');
+  assert.equal(sourceGroup('https://www.thechurchnews.com/living-faith/2023/3/18/x/'), 'other');
   assert.equal(sourceGroup('https://rsc.byu.edu/vol-4-no-1-2003/revisiting-golgotha-garden-tomb'), 'byu');
   assert.equal(sourceGroup('https://byustudies.byu.edu/article/a-history-of-nahom'), 'byu');
   assert.equal(sourceGroup('https://scholarsarchive.byu.edu/jbms/vol15/iss2/4'), 'byu');

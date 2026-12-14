@@ -10,6 +10,13 @@ const VIEWS = ['map', 'schematic'];
 const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const arr = v => (Array.isArray(v) ? v : []);
 const isStr = v => typeof v === 'string' && v.trim() !== '';
+/** An https URL on churchofjesuschrist.org or one of its subdomains (the hymn page a card links to). */
+function isChurchUrl(u) {
+  try {
+    const { protocol, hostname } = new URL(u);
+    return protocol === 'https:' && (hostname === 'churchofjesuschrist.org' || hostname.endsWith('.churchofjesuschrist.org'));
+  } catch { return false; }
+}
 const isCoord = c => Array.isArray(c) && c.length === 2 && c.every(Number.isFinite)
   && Math.abs(c[0]) <= 180 && Math.abs(c[1]) <= 90;
 const YOUTUBE_ID = /^[A-Za-z0-9_-]{11}$/;
@@ -154,6 +161,7 @@ export function validate(ds) {
   for (const h of hymns) {
     checkId(h.id);
     checkSources(h.id, h.sources);
+    if (h.url !== undefined && !isChurchUrl(h.url)) errs.push(`invalid url in hymn ${h.id}`);
     if (!Array.isArray(h.places)) errs.push(`invalid places in hymn ${h.id}`);
     arr(h.places).forEach((hp, i) => {
       if (!isObj(hp)) { errs.push(`invalid place entry ${i} in hymn ${h.id}`); return; }
