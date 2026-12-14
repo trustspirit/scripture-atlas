@@ -3,6 +3,8 @@
     "id": "jerusalem",
     "nameKo": "예루살렘",
     "nameEn": "Jerusalem",
+    "kind": "city",
+    "temple": true,
     "coord": [
       35.2163,
       31.7784
@@ -58,6 +60,7 @@
     "id": "bethlehem",
     "nameKo": "베들레헴",
     "nameEn": "Bethlehem",
+    "kind": "city",
     "coord": [
       35.2025,
       31.7054
@@ -131,6 +134,7 @@
     "id": "nazareth",
     "nameKo": "나사렛",
     "nameEn": "Nazareth",
+    "kind": "city",
     "coord": [
       35.29769,
       32.70214
@@ -185,6 +189,7 @@
     "id": "cana",
     "nameKo": "가나",
     "nameEn": "Cana",
+    "kind": "city",
     "coord": [
       35.30269,
       32.8222
@@ -241,6 +246,7 @@
     "id": "capernaum",
     "nameKo": "가버나움",
     "nameEn": "Capernaum",
+    "kind": "city",
     "coord": [
       35.575,
       32.881111
@@ -298,6 +304,7 @@
     "id": "bethsaida",
     "nameKo": "벳새다",
     "nameEn": "Bethsaida",
+    "kind": "city",
     "coord": [
       35.63096,
       32.91038
@@ -350,6 +357,7 @@
     "id": "sea-of-galilee",
     "nameKo": "갈릴리 바다",
     "nameEn": "Sea of Galilee",
+    "kind": "sea",
     "coord": [
       35.590033,
       32.818906
@@ -427,6 +435,7 @@
     "id": "nain",
     "nameKo": "나인",
     "nameEn": "Nain",
+    "kind": "city",
     "coord": [
       35.350139,
       32.630694
@@ -469,6 +478,7 @@
     "id": "caesarea-philippi",
     "nameKo": "빌립보 가이사랴",
     "nameEn": "Caesarea Philippi",
+    "kind": "city",
     "coord": [
       35.693333,
       33.246111
@@ -531,6 +541,7 @@
     "id": "mount-of-transfiguration",
     "nameKo": "변형의 산",
     "nameEn": "Mount of Transfiguration",
+    "kind": "mountain",
     "coord": [
       35.85,
       33.4
@@ -587,6 +598,7 @@
     "id": "sychar",
     "nameKo": "수가",
     "nameEn": "Sychar",
+    "kind": "city",
     "coord": [
       35.28897,
       32.21776
@@ -631,6 +643,7 @@
     "id": "bethany-beyond-jordan",
     "nameKo": "요단 강 건너편 베다니",
     "nameEn": "Bethany beyond the Jordan (Bethabara)",
+    "kind": "city",
     "coord": [
       35.550301,
       31.837109
@@ -683,6 +696,7 @@
     "id": "tyre",
     "nameKo": "두로",
     "nameEn": "Tyre",
+    "kind": "city",
     "coord": [
       35.196111,
       33.270833
@@ -728,6 +742,7 @@
     "id": "sidon",
     "nameKo": "시돈",
     "nameEn": "Sidon",
+    "kind": "city",
     "coord": [
       35.371944,
       33.560985
@@ -769,6 +784,7 @@
     "id": "jericho",
     "nameKo": "여리고",
     "nameEn": "Jericho",
+    "kind": "city",
     "coord": [
       35.436238,
       31.851872
@@ -832,6 +848,7 @@
     "id": "bethany",
     "nameKo": "베다니",
     "nameEn": "Bethany",
+    "kind": "city",
     "coord": [
       35.255903,
       31.771661
@@ -897,6 +914,7 @@
     "id": "mount-of-olives",
     "nameKo": "감람 산",
     "nameEn": "Mount of Olives",
+    "kind": "mountain",
     "coord": [
       35.245686,
       31.777946
@@ -959,6 +977,7 @@
     "id": "gethsemane",
     "nameKo": "겟세마네",
     "nameEn": "Gethsemane",
+    "kind": "city",
     "coord": [
       35.239425,
       31.779419
@@ -1030,6 +1049,7 @@
     "id": "golgotha",
     "nameKo": "골고다",
     "nameEn": "Golgotha",
+    "kind": "city",
     "coord": [
       35.22975,
       31.778444
@@ -1117,6 +1137,7 @@
     "id": "damascus",
     "nameKo": "다메섹",
     "nameEn": "Damascus",
+    "kind": "city",
     "coord": [
       36.30639,
       33.511112
@@ -1178,6 +1199,7 @@
     "id": "lydda",
     "nameKo": "룻다",
     "nameEn": "Lydda",
+    "kind": "city",
     "coord": [
       34.9,
       31.95
@@ -1211,6 +1233,7 @@
     "id": "joppa",
     "nameKo": "욥바",
     "nameEn": "Joppa",
+    "kind": "city",
     "coord": [
       34.753039,
       32.054481
@@ -1276,6 +1299,7 @@
     "id": "caesarea",
     "nameKo": "가이사랴",
     "nameEn": "Caesarea",
+    "kind": "city",
     "coord": [
       34.891667,
       32.5
@@ -1330,6 +1354,7 @@
     "id": "samaria",
     "nameKo": "사마리아",
     "nameEn": "Samaria",
+    "kind": "city",
     "coord": [
       35.195,
       32.276111
@@ -1384,6 +1409,7 @@
     "id": "gaza",
     "nameKo": "가사",
     "nameEn": "Gaza",
+    "kind": "city",
     "coord": [
       34.4644,
       31.504
@@ -1431,6 +1457,7 @@
     "id": "ashdod",
     "nameKo": "아소도(아스돗)",
     "nameEn": "Azotus (Ashdod)",
+    "kind": "city",
     "coord": [
       34.6578,
       31.7572
@@ -1468,6 +1495,7 @@
     "id": "antioch-syria",
     "nameKo": "안디옥(수리아)",
     "nameEn": "Antioch of Syria",
+    "kind": "city",
     "coord": [
       36.171743,
       36.226691
@@ -1505,6 +1533,7 @@
     "id": "seleucia",
     "nameKo": "실루기아",
     "nameEn": "Seleucia Pieria",
+    "kind": "city",
     "coord": [
       35.922,
       36.124
@@ -1539,6 +1568,7 @@
     "id": "shechem",
     "nameKo": "세겜",
     "nameEn": "Shechem",
+    "kind": "city",
     "coord": [
       35.281944,
       32.213611
@@ -1593,6 +1623,7 @@
     "id": "bethel",
     "nameKo": "벧엘",
     "nameEn": "Bethel",
+    "kind": "city",
     "coord": [
       35.241389,
       31.922778
@@ -1648,6 +1679,7 @@
     "id": "ai",
     "nameKo": "아이",
     "nameEn": "Ai",
+    "kind": "city",
     "coord": [
       35.261111,
       31.916944
@@ -1699,6 +1731,7 @@
     "id": "hebron",
     "nameKo": "헤브론",
     "nameEn": "Hebron",
+    "kind": "city",
     "coord": [
       35.10222,
       31.525087
@@ -1772,6 +1805,7 @@
     "id": "beersheba",
     "nameKo": "브엘세바",
     "nameEn": "Beersheba",
+    "kind": "city",
     "coord": [
       34.840833,
       31.244722
@@ -1829,6 +1863,8 @@
     "id": "mount-moriah",
     "nameKo": "모리아 산",
     "nameEn": "Mount Moriah",
+    "kind": "mountain",
+    "temple": true,
     "coord": [
       35.235556,
       31.777778
@@ -1884,6 +1920,7 @@
     "id": "dothan",
     "nameKo": "도단",
     "nameEn": "Dothan",
+    "kind": "city",
     "coord": [
       35.239861,
       32.413528
@@ -1933,6 +1970,7 @@
     "id": "penuel",
     "nameKo": "브니엘",
     "nameEn": "Penuel",
+    "kind": "city",
     "coord": [
       35.69211,
       32.187016
@@ -1980,6 +2018,7 @@
     "id": "edom",
     "nameKo": "에돔",
     "nameEn": "Edom",
+    "kind": "region",
     "coord": [
       35.603919,
       30.745843
@@ -2023,6 +2062,7 @@
     "id": "heshbon",
     "nameKo": "헤스본",
     "nameEn": "Heshbon",
+    "kind": "city",
     "coord": [
       35.809062,
       31.800811
@@ -2062,6 +2102,7 @@
     "id": "mount-nebo",
     "nameKo": "느보 산",
     "nameEn": "Mount Nebo",
+    "kind": "mountain",
     "coord": [
       35.725556,
       31.767778
@@ -2109,6 +2150,7 @@
     "id": "shittim",
     "nameKo": "싯딤",
     "nameEn": "Shittim",
+    "kind": "region",
     "coord": [
       35.67368,
       31.84018
@@ -2152,6 +2194,7 @@
     "id": "gilgal",
     "nameKo": "길갈",
     "nameEn": "Gilgal",
+    "kind": "city",
     "coord": [
       35.459969,
       31.881883
@@ -2195,6 +2238,7 @@
     "id": "jericho-ot",
     "nameKo": "여리고 (구약)",
     "nameEn": "Jericho (Tell es-Sultan)",
+    "kind": "city",
     "coord": [
       35.444564,
       31.871719
@@ -2257,6 +2301,7 @@
     "id": "gibeon",
     "nameKo": "기브온",
     "nameEn": "Gibeon",
+    "kind": "city",
     "coord": [
       35.183351,
       31.847451
@@ -2299,6 +2344,7 @@
     "id": "hazor",
     "nameKo": "하솔",
     "nameEn": "Hazor",
+    "kind": "city",
     "coord": [
       35.569167,
       33.018333
@@ -2340,6 +2386,7 @@
     "id": "shiloh",
     "nameKo": "실로",
     "nameEn": "Shiloh",
+    "kind": "city",
     "coord": [
       35.289536,
       32.055703
@@ -2389,6 +2436,7 @@
     "id": "mount-ebal",
     "nameKo": "에발 산",
     "nameEn": "Mount Ebal",
+    "kind": "mountain",
     "coord": [
       35.2733,
       32.234
@@ -2427,6 +2475,7 @@
     "id": "cherith",
     "nameKo": "그릿 시내",
     "nameEn": "Cherith",
+    "kind": "river",
     "coord": [
       35.591389,
       32.394722
@@ -2462,6 +2511,7 @@
     "id": "zarephath",
     "nameKo": "사르밧",
     "nameEn": "Zarephath",
+    "kind": "city",
     "coord": [
       35.295136,
       33.464227
@@ -2501,6 +2551,7 @@
     "id": "mount-carmel",
     "nameKo": "갈멜 산",
     "nameEn": "Mount Carmel",
+    "kind": "mountain",
     "coord": [
       35.023333,
       32.6725
@@ -2544,6 +2595,7 @@
     "id": "jezreel",
     "nameKo": "이스르엘",
     "nameEn": "Jezreel",
+    "kind": "city",
     "coord": [
       35.327953,
       32.557853
@@ -2593,6 +2645,7 @@
     "id": "gath-hepher",
     "nameKo": "가드헤벨",
     "nameEn": "Gath-hepher",
+    "kind": "city",
     "coord": [
       35.319722,
       32.738056
@@ -2632,6 +2685,7 @@
     "id": "azekah",
     "nameKo": "아세가",
     "nameEn": "Azekah",
+    "kind": "city",
     "coord": [
       34.935696,
       31.700226
@@ -2675,6 +2729,7 @@
     "id": "mount-gilboa",
     "nameKo": "길보아 산",
     "nameEn": "Mount Gilboa",
+    "kind": "mountain",
     "coord": [
       35.414444,
       32.433889
@@ -2709,6 +2764,7 @@
     "id": "beit-lehi",
     "nameKo": "베이트 레이 (베이트 리하이 후보지)",
     "nameEn": "Khirbet Beit Lei (Beit Lehi)",
+    "kind": "city",
     "coord": [
       34.92833,
       31.56361
@@ -2765,6 +2821,7 @@
     "id": "beirut",
     "nameKo": "베이루트",
     "nameEn": "Beirut",
+    "kind": "city",
     "coord": [
       35.50583,
       33.89806

@@ -3,6 +3,7 @@
     "id": "sharon-vt",
     "nameKo": "샤론 (조셉 스미스 생가)",
     "nameEn": "Sharon, Vermont",
+    "kind": "city",
     "coord": [
       -72.47252,
       43.823783
@@ -53,6 +54,7 @@
     "id": "palmyra-ny",
     "nameKo": "팔마이라",
     "nameEn": "Palmyra, New York",
+    "kind": "city",
     "coord": [
       -77.23333333,
       43.06388889
@@ -115,6 +117,7 @@
     "id": "sacred-grove",
     "nameKo": "성스러운 숲",
     "nameEn": "Sacred Grove",
+    "kind": "city",
     "coord": [
       -77.240893,
       43.038234
@@ -174,6 +177,7 @@
     "id": "hill-cumorah-ny",
     "nameKo": "쿠모라 산 (뉴욕)",
     "nameEn": "Hill Cumorah",
+    "kind": "mountain",
     "coord": [
       -77.2241,
       43.0065
@@ -229,6 +233,7 @@
     "id": "harmony-pa",
     "nameKo": "하모니 (신권 회복 유적지)",
     "nameEn": "Harmony, Pennsylvania",
+    "kind": "city",
     "coord": [
       -75.6387,
       41.9512
@@ -284,6 +289,7 @@
     "id": "fayette-ny",
     "nameKo": "페이에트 (피터 휘트머 일세 농장)",
     "nameEn": "Fayette, New York",
+    "kind": "city",
     "coord": [
       -76.86978,
       42.86597
@@ -354,6 +360,8 @@
     "id": "kirtland-oh",
     "nameKo": "커틀랜드",
     "nameEn": "Kirtland, Ohio",
+    "kind": "city",
+    "temple": true,
     "coord": [
       -81.36222,
       41.62528
@@ -440,6 +448,7 @@
     "id": "independence-mo",
     "nameKo": "인디펜던스 (잭슨 군)",
     "nameEn": "Independence, Missouri",
+    "kind": "city",
     "coord": [
       -94.42797,
       39.09068
@@ -511,6 +520,7 @@
     "id": "fishing-river-mo",
     "nameKo": "피싱 강",
     "nameEn": "Fishing River, Missouri",
+    "kind": "river",
     "coord": [
       -94.14078,
       39.17528
@@ -567,6 +577,7 @@
     "id": "liberty-mo",
     "nameKo": "리버티 (리버티 감옥)",
     "nameEn": "Liberty, Missouri",
+    "kind": "city",
     "coord": [
       -94.42075,
       39.24852
@@ -644,6 +655,7 @@
     "id": "far-west-mo",
     "nameKo": "파웨스트",
     "nameEn": "Far West, Missouri",
+    "kind": "city",
     "coord": [
       -94.1317,
       39.6711
@@ -707,6 +719,7 @@
     "id": "adam-ondi-ahman",
     "nameKo": "아담-온다이-아만",
     "nameEn": "Adam-ondi-Ahman",
+    "kind": "city",
     "coord": [
       -93.97672,
       39.9839
@@ -773,6 +786,8 @@
     "id": "nauvoo-il",
     "nameKo": "나부",
     "nameEn": "Nauvoo, Illinois",
+    "kind": "city",
+    "temple": true,
     "coord": [
       -91.375,
       40.54444
@@ -855,6 +870,7 @@
     "id": "carthage-il",
     "nameKo": "카테지 (카테지 감옥)",
     "nameEn": "Carthage Jail, Illinois",
+    "kind": "city",
     "coord": [
       -91.13884,
       40.41572
@@ -921,6 +937,7 @@
     "id": "winter-quarters-ne",
     "nameKo": "윈터쿼터스",
     "nameEn": "Winter Quarters",
+    "kind": "city",
     "coord": [
       -95.96103,
       41.33808
@@ -976,6 +993,8 @@
     "id": "salt-lake-valley",
     "nameKo": "솔트레이크 계곡",
     "nameEn": "Salt Lake Valley",
+    "kind": "city",
+    "temple": true,
     "coord": [
       -111.8925,
       40.77056
@@ -1049,6 +1068,7 @@
     "id": "new-york-city",
     "nameKo": "뉴욕시",
     "nameEn": "New York City",
+    "kind": "city",
     "coord": [
       -74.0061,
       40.7128
@@ -1086,6 +1106,7 @@
     "id": "ithaca-ny",
     "nameKo": "이타카 (코넬 대학교)",
     "nameEn": "Ithaca, New York",
+    "kind": "city",
     "coord": [
       -76.4839,
       42.4492
@@ -1123,6 +1144,7 @@
     "id": "hiram-oh",
     "nameKo": "하이럼 (존 존슨 농장)",
     "nameEn": "Hiram, Ohio (John Johnson Farm)",
+    "kind": "city",
     "coord": [
       -81.16806,
       41.29667
@@ -1156,6 +1178,7 @@
     "id": "hauns-mill-mo",
     "nameKo": "혼즈밀",
     "nameEn": "Haun's Mill, Missouri",
+    "kind": "city",
     "coord": [
       -93.839035,
       39.670241
@@ -1193,6 +1216,7 @@
     "id": "st-george-ut",
     "nameKo": "세인트조지 (유타 세인트조지 성전)",
     "nameEn": "St. George, Utah",
+    "kind": "temple",
     "coord": [
       -113.57806,
       37.10056
@@ -1230,6 +1254,7 @@
     "id": "locust-creek-ia",
     "nameKo": "로커스트크리크 야영지",
     "nameEn": "Locust Creek camp, Iowa",
+    "kind": "city",
     "coord": [
       -93.1574,
       40.64685
@@ -1264,6 +1289,7 @@
     "id": "council-bluffs-ia",
     "nameKo": "카운슬블러프스",
     "nameEn": "Council Bluffs, Iowa",
+    "kind": "city",
     "coord": [
       -95.85194,
       41.23667
@@ -1313,6 +1339,7 @@
     "id": "fort-leavenworth-ks",
     "nameKo": "포트 레번워스",
     "nameEn": "Fort Leavenworth",
+    "kind": "city",
     "coord": [
       -94.92111,
       39.355
@@ -1346,6 +1373,7 @@
     "id": "santa-fe-nm",
     "nameKo": "산타페",
     "nameEn": "Santa Fe, New Mexico",
+    "kind": "city",
     "coord": [
       -105.93861,
       35.6875
@@ -1379,6 +1407,7 @@
     "id": "tucson-az",
     "nameKo": "투손",
     "nameEn": "Tucson, Arizona",
+    "kind": "city",
     "coord": [
       -110.97139,
       32.22194
@@ -1412,6 +1441,7 @@
     "id": "san-diego-ca",
     "nameKo": "샌디에이고 (몰몬 대대 유적지)",
     "nameEn": "San Diego, California",
+    "kind": "city",
     "coord": [
       -117.19407,
       32.75427
@@ -1453,6 +1483,7 @@
     "id": "iowa-city-ia",
     "nameKo": "아이오와시티",
     "nameEn": "Iowa City, Iowa",
+    "kind": "city",
     "coord": [
       -91.49472,
       41.62083
@@ -1486,6 +1517,7 @@
     "id": "fort-laramie-wy",
     "nameKo": "포트래러미 (래러미 요새)",
     "nameEn": "Fort Laramie",
+    "kind": "city",
     "coord": [
       -104.53586,
       42.20917
@@ -1530,6 +1562,7 @@
     "id": "martins-cove-wy",
     "nameKo": "마틴스코브",
     "nameEn": "Martin’s Cove",
+    "kind": "region",
     "coord": [
       -107.23833,
       42.45417
@@ -1582,6 +1615,7 @@
     "id": "sixth-crossing-wy",
     "nameKo": "식스 크로싱",
     "nameEn": "Sixth Crossing",
+    "kind": "river",
     "coord": [
       -108.17844,
       42.53942
@@ -1619,6 +1653,7 @@
     "id": "rock-creek-hollow-wy",
     "nameKo": "록 크리크 할로",
     "nameEn": "Rock Creek Hollow",
+    "kind": "city",
     "coord": [
       -108.62385,
       42.44028
@@ -1652,6 +1687,7 @@
     "id": "lebanon-nh",
     "nameKo": "레바논",
     "nameEn": "Lebanon, New Hampshire",
+    "kind": "city",
     "coord": [
       -72.25306,
       43.63528
@@ -1689,6 +1725,7 @@
     "id": "norwich-vt",
     "nameKo": "놀위치",
     "nameEn": "Norwich, Vermont",
+    "kind": "city",
     "coord": [
       -72.31889,
       43.74667
@@ -1730,6 +1767,7 @@
     "id": "colesville-ny",
     "nameKo": "콜스빌",
     "nameEn": "Colesville, New York",
+    "kind": "city",
     "coord": [
       -75.66583,
       42.17056
@@ -1763,6 +1801,7 @@
     "id": "chimney-rock-ne",
     "nameKo": "침니 록",
     "nameEn": "Chimney Rock",
+    "kind": "mountain",
     "coord": [
       -103.34833,
       41.70361

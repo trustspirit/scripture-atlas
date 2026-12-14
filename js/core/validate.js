@@ -6,6 +6,8 @@ const CERTAINTIES = ['known', 'probable', 'unknown'];
 const HYMN_KINDS = ['written', 'setting', 'history'];
 const MODES = ['land', 'sea', 'river'];
 const VIEWS = ['map', 'schematic'];
+// What a place is on the map (its symbol); `temple: true` adds a temple badge to a city/mountain that has one.
+export const PLACE_KINDS = ['city', 'mountain', 'river', 'sea', 'region', 'temple'];
 
 const isObj = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const arr = v => (Array.isArray(v) ? v : []);
@@ -104,6 +106,9 @@ export function validate(ds) {
     checkMedia(errs, p);
     checkSources(p.id, p.sources);
     checkEnum(p.certainty, CERTAINTIES, 'certainty', `place ${p.id}`);
+    checkEnum(p.kind, PLACE_KINDS, 'kind', `place ${p.id}`);
+    if (p.temple !== undefined && p.temple !== true) errs.push(`invalid temple: ${p.id}`);
+    if (p.temple === true && p.kind === 'temple') errs.push(`temple badge on a temple: ${p.id}`);
     if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);
     if (p.certainty !== 'unknown' && p.coord === null) errs.push(`null coord requires unknown certainty: ${p.id}`);

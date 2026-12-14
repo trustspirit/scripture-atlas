@@ -3,6 +3,7 @@
     "id": "liverpool",
     "nameKo": "리버풀",
     "nameEn": "Liverpool",
+    "kind": "city",
     "coord": [
       -2.9917,
       53.4072
@@ -48,6 +49,7 @@
     "id": "preston",
     "nameKo": "프레스턴",
     "nameEn": "Preston, Lancashire",
+    "kind": "city",
     "coord": [
       -2.699,
       53.759
@@ -89,6 +91,7 @@
     "id": "benbow-farm",
     "nameKo": "벤보우 농장 (힐 팜)",
     "nameEn": "Benbow Farm (Hill Farm), Castle Frome",
+    "kind": "city",
     "coord": [
       -2.47792,
       52.10584
@@ -137,6 +140,7 @@
     "id": "bern-ch",
     "nameKo": "스위스 베른 성전",
     "nameEn": "Bern Switzerland Temple",
+    "kind": "temple",
     "coord": [
       7.458244,
       47.002192
@@ -170,6 +174,7 @@
     "id": "manchester",
     "nameKo": "맨체스터",
     "nameEn": "Manchester, England",
+    "kind": "city",
     "coord": [
       -2.24528,
       53.47944
@@ -203,6 +208,7 @@
     "id": "london",
     "nameKo": "런던",
     "nameEn": "London",
+    "kind": "city",
     "coord": [
       -0.1275,
       51.50722
@@ -248,6 +254,7 @@
     "id": "rotterdam",
     "nameKo": "로테르담",
     "nameEn": "Rotterdam",
+    "kind": "city",
     "coord": [
       4.48,
       51.92
@@ -285,6 +292,7 @@
     "id": "regensburg",
     "nameKo": "레겐스부르크",
     "nameEn": "Regensburg",
+    "kind": "city",
     "coord": [
       12.08333,
       49.01667
@@ -326,6 +334,7 @@
     "id": "galati",
     "nameKo": "갈라치",
     "nameEn": "Galați",
+    "kind": "city",
     "coord": [
       28.05528,
       45.43361

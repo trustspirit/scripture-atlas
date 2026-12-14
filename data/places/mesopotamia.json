@@ -3,6 +3,7 @@
     "id": "ur",
     "nameKo": "우르",
     "nameEn": "Ur",
+    "kind": "city",
     "coord": [
       46.104444,
       30.962222
@@ -73,6 +74,7 @@
     "id": "haran",
     "nameKo": "하란",
     "nameEn": "Haran",
+    "kind": "city",
     "coord": [
       39.032778,
       36.864444
@@ -132,6 +134,7 @@
     "id": "babylon",
     "nameKo": "바벨론",
     "nameEn": "Babylon",
+    "kind": "city",
     "coord": [
       44.422222,
       32.543333
@@ -189,6 +192,7 @@
     "id": "nineveh",
     "nameKo": "니느웨",
     "nameEn": "Nineveh",
+    "kind": "city",
     "coord": [
       43.1528,
       36.3594
@@ -244,6 +248,7 @@
     "id": "chebar",
     "nameKo": "그발 강",
     "nameEn": "Chebar",
+    "kind": "river",
     "coord": [
       45.230833,
       32.126944
@@ -292,6 +297,7 @@
     "id": "susa",
     "nameKo": "수산",
     "nameEn": "Susa",
+    "kind": "city",
     "coord": [
       48.25778,
       32.18922
@@ -339,6 +345,7 @@
     "id": "babel",
     "nameKo": "바벨",
     "nameEn": "Babel",
+    "kind": "city",
     "coord": [
       44.422222,
       32.543333

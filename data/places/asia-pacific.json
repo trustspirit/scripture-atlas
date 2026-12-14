@@ -3,6 +3,7 @@
     "id": "busan-songdo",
     "nameKo": "부산 (송도)",
     "nameEn": "Songdo, Busan",
+    "kind": "sea",
     "coord": [
       129.01803,
       35.07619
@@ -48,6 +49,8 @@
     "id": "seoul",
     "nameKo": "서울",
     "nameEn": "Seoul",
+    "kind": "city",
+    "temple": true,
     "coord": [
       126.99,
       37.56
@@ -89,6 +92,8 @@
     "id": "laie-hi",
     "nameKo": "라이에 (하와이 오아후섬)",
     "nameEn": "Laie, Hawaii",
+    "kind": "city",
+    "temple": true,
     "coord": [
       -157.93058,
       21.64711

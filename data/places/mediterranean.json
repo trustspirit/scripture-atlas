@@ -3,6 +3,7 @@
     "id": "tarsus",
     "nameKo": "다소",
     "nameEn": "Tarsus",
+    "kind": "city",
     "coord": [
       34.892056,
       36.913028
@@ -51,6 +52,7 @@
     "id": "salamis",
     "nameKo": "살라미",
     "nameEn": "Salamis",
+    "kind": "city",
     "coord": [
       33.901944,
       35.184944
@@ -89,6 +91,7 @@
     "id": "paphos",
     "nameKo": "바보",
     "nameEn": "Paphos",
+    "kind": "city",
     "coord": [
       32.404167,
       34.755667
@@ -126,6 +129,7 @@
     "id": "perga",
     "nameKo": "버가",
     "nameEn": "Perga",
+    "kind": "city",
     "coord": [
       30.853686,
       36.960353
@@ -167,6 +171,7 @@
     "id": "antioch-pisidia",
     "nameKo": "비시디아 안디옥",
     "nameEn": "Antioch of Pisidia",
+    "kind": "city",
     "coord": [
       31.189167,
       38.306111
@@ -205,6 +210,7 @@
     "id": "iconium",
     "nameKo": "이고니온",
     "nameEn": "Iconium",
+    "kind": "city",
     "coord": [
       32.492331,
       37.872202
@@ -246,6 +252,7 @@
     "id": "lystra",
     "nameKo": "루스드라",
     "nameEn": "Lystra",
+    "kind": "city",
     "coord": [
       32.3384,
       37.6017
@@ -288,6 +295,7 @@
     "id": "derbe",
     "nameKo": "더베",
     "nameEn": "Derbe",
+    "kind": "city",
     "coord": [
       33.361453,
       37.348569
@@ -327,6 +335,7 @@
     "id": "attalia",
     "nameKo": "앗달리아",
     "nameEn": "Attalia",
+    "kind": "city",
     "coord": [
       30.703614,
       36.881272
@@ -356,6 +365,7 @@
     "id": "troas",
     "nameKo": "드로아",
     "nameEn": "Troas",
+    "kind": "city",
     "coord": [
       26.158611,
       39.751944
@@ -397,6 +407,7 @@
     "id": "philippi",
     "nameKo": "빌립보",
     "nameEn": "Philippi",
+    "kind": "city",
     "coord": [
       24.284576,
       41.012072
@@ -450,6 +461,7 @@
     "id": "thessalonica",
     "nameKo": "데살로니가",
     "nameEn": "Thessalonica",
+    "kind": "city",
     "coord": [
       22.945767,
       40.637771
@@ -491,6 +503,7 @@
     "id": "berea",
     "nameKo": "베뢰아",
     "nameEn": "Berea",
+    "kind": "city",
     "coord": [
       22.2,
       40.518333
@@ -524,6 +537,7 @@
     "id": "athens",
     "nameKo": "아덴",
     "nameEn": "Athens",
+    "kind": "city",
     "coord": [
       23.726738,
       37.971851
@@ -581,6 +595,7 @@
     "id": "corinth",
     "nameKo": "고린도",
     "nameEn": "Corinth",
+    "kind": "city",
     "coord": [
       22.878741,
       37.905785
@@ -633,6 +648,7 @@
     "id": "ephesus",
     "nameKo": "에베소",
     "nameEn": "Ephesus",
+    "kind": "city",
     "coord": [
       27.3407,
       37.939125
@@ -691,6 +707,7 @@
     "id": "miletus",
     "nameKo": "밀레도",
     "nameEn": "Miletus",
+    "kind": "city",
     "coord": [
       27.275556,
       37.531111
@@ -728,6 +745,7 @@
     "id": "fair-havens",
     "nameKo": "미항",
     "nameEn": "Fair Havens",
+    "kind": "city",
     "coord": [
       24.800306,
       34.929694
@@ -762,6 +780,7 @@
     "id": "malta",
     "nameKo": "멜리데(몰타)",
     "nameEn": "Malta (Melita)",
+    "kind": "region",
     "coord": [
       14.411732,
       35.933464
@@ -807,6 +826,7 @@
     "id": "syracuse",
     "nameKo": "수라구사",
     "nameEn": "Syracuse",
+    "kind": "city",
     "coord": [
       15.293056,
       37.063889
@@ -840,6 +860,7 @@
     "id": "puteoli",
     "nameKo": "보디올",
     "nameEn": "Puteoli",
+    "kind": "city",
     "coord": [
       14.120556,
       40.826111
@@ -880,6 +901,7 @@
     "id": "rome",
     "nameKo": "로마",
     "nameEn": "Rome",
+    "kind": "city",
     "coord": [
       12.4852,
       41.8922
@@ -937,6 +959,7 @@
     "id": "constantinople",
     "nameKo": "콘스탄티노플",
     "nameEn": "Constantinople",
+    "kind": "city",
     "coord": [
       28.98,
       41.0125

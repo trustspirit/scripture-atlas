@@ -4,7 +4,7 @@ import { validate } from '../js/core/validate.js';
 
 const src = [{ label: 's', url: 'https://example.com' }];
 const place = (o = {}) => ({
-  id: 'p1', nameKo: '가', nameEn: 'A', coord: [35, 31], certainty: 'known',
+  id: 'p1', nameKo: '가', nameEn: 'A', kind: 'city', coord: [35, 31], certainty: 'known',
   summary: '', background: '', photos: [], links: [], sources: src, ...o,
 });
 const event = (o = {}) => ({
@@ -239,4 +239,14 @@ test('related links need "<publisher> · <title>" labels matching their host', (
 test('source urls must be https', () => {
   const errs = validate(ds({ places: [place({ sources: [{ label: 's', url: 'http://example.com' }] })] }));
   assert.ok(has(errs, 'source url must be https: p1'));
+});
+
+test('place kind and temple badge', () => {
+  assert.ok(has(validate(ds({ places: [place({ kind: undefined })] })), 'invalid kind: undefined in place p1'));
+  assert.ok(has(validate(ds({ places: [place({ kind: 'castle' })] })), 'invalid kind: castle in place p1'));
+  for (const kind of ['city', 'mountain', 'river', 'sea', 'region', 'temple']) assert.deepEqual(validate(ds({ places: [place({ kind })] })), []);
+  assert.deepEqual(validate(ds({ places: [place({ temple: true })] })), []);
+  assert.ok(has(validate(ds({ places: [place({ temple: 'yes' })] })), 'invalid temple: p1'));
+  assert.ok(has(validate(ds({ places: [place({ temple: false })] })), 'invalid temple: p1'));
+  assert.ok(has(validate(ds({ places: [place({ kind: 'temple', temple: true })] })), 'temple badge on a temple: p1'));
 });

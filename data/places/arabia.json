@@ -3,6 +3,7 @@
     "id": "valley-of-lemuel",
     "nameKo": "레뮤엘의 골짜기",
     "nameEn": "Valley of Lemuel",
+    "kind": "region",
     "coord": [
       34.8155516,
       28.5967914
@@ -59,6 +60,7 @@
     "id": "shazer",
     "nameKo": "세이저",
     "nameEn": "Shazer",
+    "kind": "city",
     "coord": [
       35.242029,
       28.0306558
@@ -107,6 +109,7 @@
     "id": "nahom",
     "nameKo": "네이홈",
     "nameEn": "Nahom",
+    "kind": "city",
     "coord": [
       44.5,
       15.75
@@ -171,6 +174,7 @@
     "id": "bountiful-arabia",
     "nameKo": "풍요 (아라비아의 바닷가)",
     "nameEn": "Bountiful (Arabia)",
+    "kind": "region",
     "coord": [
       53.336553,
       16.730079
