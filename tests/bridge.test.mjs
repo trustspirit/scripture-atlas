@@ -1,0 +1,69 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import {
+  portalVisible, portalGeoJSON, nearestCopy, PORTAL_MAX_ZOOM, PORTAL_ANCHOR, AMERICAS,
+} from '../js/core/bridge.js';
+
+const view = (west, south, east, north) => ({ west, south, east, north });
+
+test('portal shows when the Americas are on a zoomed-out map', () => {
+  assert.equal(portalVisible(view(-180, -60, 0, 75), 1.8), true);
+  assert.equal(portalVisible(view(-140, -50, -20, 60), 2.5), true);
+});
+
+test('portal hides when zoomed in, even over the Americas', () => {
+  assert.equal(portalVisible(view(-100, 20, -80, 35), 5.5), false);
+  assert.equal(portalVisible(view(-140, -50, -20, 60), PORTAL_MAX_ZOOM + 0.01), false);
+  assert.equal(portalVisible(view(-140, -50, -20, 60), PORTAL_MAX_ZOOM), true);
+});
+
+test('portal hides when the Americas are off screen (Bible lands)', () => {
+  assert.equal(portalVisible(view(10, 20, 60, 45), 3.5), false);
+  // only a sliver of Brazil at the left edge
+  assert.equal(portalVisible(view(-40, -30, 60, 45), 2.5), false);
+});
+
+test('portal follows the wrapped world copies', () => {
+  // the map scrolled one turn east: the Americas sit at 190°–326°
+  assert.equal(portalVisible(view(170, -60, 340, 70), 1.6), true);
+  // and one turn west
+  assert.equal(portalVisible(view(-520, -60, -370, 70), 1.6), true);
+  // a whole-world view always includes them
+  assert.equal(portalVisible(view(-400, -80, 400, 80), 0.5), true);
+});
+
+test('portal needs some latitude overlap', () => {
+  assert.equal(portalVisible(view(-140, 75, -20, 85), 2), false);
+});
+
+test('portal hides while a journey from another collection is open', () => {
+  const v = view(-180, -60, 0, 75);
+  assert.equal(portalVisible(v, 2, { journeyCollection: 'nt' }), false);
+  assert.equal(portalVisible(v, 2, { journeyCollection: 'saints' }), false);
+  assert.equal(portalVisible(v, 2, { journeyCollection: 'bom' }), true);
+  assert.equal(portalVisible(v, 2, { journeyCollection: null }), true);
+  assert.equal(portalVisible(null, 2), false);
+  assert.equal(portalVisible(v, NaN), false);
+});
+
+test('portal geometry stays at sea in the Atlantic, east of both continents', () => {
+  const fc = portalGeoJSON();
+  const line = fc.features.find(f => f.properties.part === 'bracket').geometry.coordinates;
+  const label = fc.features.find(f => f.properties.part === 'label');
+  assert.ok(line.length > 20);
+  // Atlantic band: never west of the coasts it runs beside, never as far as Africa.
+  for (const [lng, lat] of line) {
+    assert.ok(lng >= -62 && lng < -20, `bracket point ${lng},${lat}`);
+    assert.ok(lat >= -57.5 && lat <= 58.2);
+  }
+  assert.deepEqual(label.geometry.coordinates, PORTAL_ANCHOR);
+  assert.match(label.properties.text, /몰몬경 미 대륙/);
+  assert.ok(PORTAL_ANCHOR[0] > AMERICAS.east);
+});
+
+test('nearestCopy moves a longitude to the world copy nearest the centre', () => {
+  assert.equal(nearestCopy(-24.5, -60), -24.5);
+  assert.equal(nearestCopy(-24.5, 300), 335.5);
+  assert.equal(nearestCopy(-24.5, -400), -384.5);
+  assert.equal(nearestCopy(150, -170), -210);
+});

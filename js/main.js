@@ -14,6 +14,7 @@ import { surfacePatch, settleInitial } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
+import { mountPortal } from './ui/portal.js';
 import { parseHash, placeCamera } from './core/hash.js';
 
 async function boot() {
@@ -160,6 +161,8 @@ async function boot() {
     new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-sheet', 'data-place', 'data-player', 'data-journey'] });
     if (document.fonts) document.fonts.ready.then(schedule);
     mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
+    // Zoomed out over the Americas, a portal on the world map leads into the schematic.
+    mountPortal({ store, index, map, enter: () => store.set({ surface: 'schematic' }) });
   }
 
   // Esc closes the innermost layer: place card, then player, then journey.

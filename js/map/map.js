@@ -2,6 +2,7 @@ import { badgeWidth } from '../core/journey.js';
 import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
+import { portalGeoJSON } from '../core/bridge.js';
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
 // as the map. No DOM overlays that track coordinates.
@@ -248,7 +249,7 @@ function bindPlaceInteraction(map, st) {
     raf = requestAnimationFrame(() => {
       raf = 0;
       if (!pending || map.isMoving()) return;
-      const hit = badgeAt(map, pending, TOL_MOUSE) || candidatesAt(map, pending, TOL_MOUSE).some(c => !isDimmed(st, c.id));
+      const hit = badgeAt(map, pending, TOL_MOUSE) || candidatesAt(map, pending, TOL_MOUSE).some(c => !isDimmed(st, c.id)) || portalAt(map, pending, 4);
       map.getCanvas().style.cursor = hit ? 'pointer' : '';
     });
   });
@@ -259,7 +260,10 @@ function bindPlaceInteraction(map, st) {
     const badge = badgeAt(map, e.point, Math.min(tol, 14));
     if (badge && st.onStopClick) { st.onStopClick(JSON.parse(badge.properties.steps)); return; }
     const cands = candidatesAt(map, e.point, tol);
-    if (!cands.length) return;
+    if (!cands.length) {
+      if (portalAt(map, e.point, isTouch(e) ? 10 : 4)) portalState(map).onClick?.(e);
+      return;
+    }
     const labelIds = labelsAt(map, e.point);
     // A label hit exactly means that place, even inside a dense cluster.
     if (!labelIds.length && shouldZoomIn(e.point, cands, tol, map.getZoom())) {
@@ -789,6 +793,92 @@ export function fitTo(map, coords, options = {}) {
   for (const c of coords) b.extend(c);
   const opts = { padding: 60, maxZoom: 9, duration: 600, ...options };
   map.fitBounds(b, { ...opts, padding: relativePadding(map, opts.padding) });
+}
+
+// ---------- Book of Mormon portal ----------
+// A bracket at sea beside the Americas as a whole, labelled "몰몬경 미 대륙 · 개략도로 보기". It never
+// points at a region (the Church takes no position on Book of Mormon geography). Shown only while
+// zoomed out with the Americas in view (core/bridge.js portalVisible); clicking it enters the schematic.
+const BOM_GREEN = '#23803A';
+const PORTAL_LAYERS = ['portal-line', 'portal-label'];
+const portals = new WeakMap();
+const portalState = (map) => {
+  if (!portals.has(map)) portals.set(map, { on: false, onClick: null });
+  return portals.get(map);
+};
+
+/** Topmost visible portal feature within `tol` px of `point`, or null. */
+function portalAt(map, point, tol) {
+  if (!portalState(map).on) return null;
+  const layers = PORTAL_LAYERS.filter(id => map.getLayer(id));
+  if (!layers.length) return null;
+  const box = [[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]];
+  return map.queryRenderedFeatures(box, { layers })[0] || null;
+}
+
+/** White box with a green rule, stretched behind the portal label (nine-slice: the rule stays 1.5 px). */
+function addPortalBox(map) {
+  if (map.hasImage('portal-box')) return;
+  const n = 24;
+  const img = canvasImage(n, n, g => {
+    g.fillStyle = '#fff'; g.fillRect(0, 0, n, n);
+    g.lineWidth = 1.5; g.strokeStyle = BOM_GREEN; g.strokeRect(0.75, 0.75, n - 1.5, n - 1.5);
+  });
+  map.addImage('portal-box', img, { pixelRatio: PR, stretchX: [[4 * PR, 20 * PR]], stretchY: [[4 * PR, 20 * PR]] });
+}
+
+function addPortalLayers(map) {
+  if (map.getSource('bom-portal')) return;
+  addPortalBox(map);
+  map.addSource('bom-portal', { type: 'geojson', data: portalGeoJSON() });
+  const before = map.getLayer('places-outline') ? 'places-outline' : undefined;
+  map.addLayer({
+    id: 'portal-line', type: 'line', source: 'bom-portal', filter: ['==', ['get', 'part'], 'bracket'],
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: { 'line-color': BOM_GREEN, 'line-width': 1.6, 'line-dasharray': [3, 2.5], 'line-opacity': 0 },
+  }, before);
+  map.addLayer({
+    id: 'portal-label', type: 'symbol', source: 'bom-portal', filter: ['==', ['get', 'part'], 'label'],
+    layout: {
+      'text-field': ['get', 'text'],
+      'text-font': FONT_BOLD,
+      'text-size': 13,
+      'text-line-height': 1.3,
+      'text-justify': 'left',
+      'text-max-width': 30,
+      'text-anchor': 'left',
+      'text-offset': [1.1, 0],
+      'text-allow-overlap': true,
+      'text-ignore-placement': true,
+      'icon-image': 'portal-box',
+      'icon-text-fit': 'both',
+      'icon-text-fit-padding': [5, 9, 5, 9],
+      'icon-allow-overlap': true,
+      'icon-ignore-placement': true,
+    },
+    paint: { 'text-color': '#135A25', 'text-opacity': 0, 'icon-opacity': 0 },
+  });
+}
+
+/**
+ * Shows or hides the portal (fades; instant under reduced motion). `onClick(e)` is called with the
+ * map click event. Safe before the style is ready.
+ */
+export function setPortal(map, { visible, onClick } = {}) {
+  const ps = portalState(map);
+  if (onClick) ps.onClick = onClick;
+  ps.on = !!visible;
+  whenReady(map, () => {
+    addPortalLayers(map);
+    const t = { duration: reducedMotion() ? 0 : 240, delay: 0 };
+    const op = ps.on ? 1 : 0;
+    for (const [layer, props] of [['portal-line', ['line-opacity']], ['portal-label', ['text-opacity', 'icon-opacity']]]) {
+      for (const prop of props) {
+        map.setPaintProperty(layer, `${prop}-transition`, t);
+        map.setPaintProperty(layer, prop, layer === 'portal-line' ? op * 0.85 : op);
+      }
+    }
+  });
 }
 
 export function setSatellite(map, on) {
