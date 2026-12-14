@@ -33,3 +33,12 @@ test('index.html modulepreloads exactly the static module graph of js/main.js', 
   // the entry itself still loads through <script type="module">
   assert.match(html, /<script type="module" src="js\/main.js"><\/script>/);
 });
+
+test('index.html preloads exactly the data files boot() fetches', async () => {
+  const { DATA_FILES } = await import('../js/core/load.js');
+  const html = read('index.html');
+  // as="fetch" + crossorigin (anonymous) matches fetch()'s same-origin request, so the preload is reused
+  const listed = [...html.matchAll(/<link rel="preload" href="([^"]+)" as="fetch" crossorigin>/g)].map(m => m[1]);
+  assert.equal(new Set(listed).size, listed.length, 'no duplicates');
+  assert.deepEqual([...listed].sort(), Object.values(DATA_FILES).flat().sort());
+});
