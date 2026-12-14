@@ -11,7 +11,7 @@ import {
   schematicLegs, relationsOf, refUrl, planarPointAt, planarUpTo, planarFootprints, planarLength,
 } from '../core/schematic.js';
 import { smoothPath } from '../core/path.js';
-import { IDENTITY, zoomAbout, panBy, clampView, fitView, lerpView, exitPull } from '../core/zoom.js';
+import { IDENTITY, zoomAbout, panBy, clampView, fitView, lerpView, exitPull, pinchExit, wheelGesture, PINCH_EXIT } from '../core/zoom.js';
 import { el } from './dom.js';
 import { VESSELS, vesselSvgParts } from '../map/vessel.js';
 import { templePath } from '../map/glyphs.js';
@@ -935,6 +935,12 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // Zooming out past the fit folds back to the map (not with reduced motion: the button is the way out).
   let pull = 0;
   let pullTimer = 0;
+  let wheelTrack = null;
+  function showPinch(state, scale) {
+    if (reducedMotion()) return;
+    exitHint.hidden = state === 'none';
+    exitHint.style.setProperty('--p', String(Math.min(1, Math.max(0, (1 - scale) / (1 - PINCH_EXIT)))));
+  }
   function pullOut(f) {
     if (reducedMotion()) return;
     const r = exitPull(pull, view, f);
@@ -955,7 +961,10 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const f = Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.0022));
     if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(view, -e.deltaX, 0), area.base, area.free)); return; }
     cancelAnimationFrame(viewRaf); viewRaf = 0;
-    if (f < 1) pullOut(f); else { pull = 0; exitHint.hidden = true; }
+    // only a wheel gesture that began at 1× pulls (momentum after zooming out does not)
+    const wg = wheelGesture(wheelTrack, performance.now(), view.k);
+    wheelTrack = wg.tracker;
+    if (f < 1 && wg.counts) pullOut(f); else if (f >= 1) { pull = 0; exitHint.hidden = true; }
     if (html.dataset.surface !== 'schematic') return;
     setView(zoomAbout(view, f, local(e)));
   }, { passive: false });
@@ -980,8 +989,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const [x, y, d] = mid();
       const f = gesture.d ? d / gesture.d : 1;
       const z = zoomAbout(gesture.view, f, [gesture.x, gesture.y]);
-      if (f < 1 && gesture.view.k <= 1.001) pullOut(Math.max(0.9, f));
-      if (html.dataset.surface !== 'schematic') return;
+      gesture.scale = f;
+      showPinch(pinchExit(gesture.view.k, f), f);
       setView(clampView(panBy(z, x - gesture.x, y - gesture.y), area.base, area.free));
       dragged = true;
       autoFit = false;
@@ -997,6 +1006,12 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const pointerEnd = (e) => {
     if (!pts.has(e.pointerId)) return;
     const wasTap = gesture && !gesture.moved && pts.size === 1;
+    // a pinch begun at 1× and released well closed leaves the plate
+    if (gesture && pts.size === 2 && gesture.d) {
+      const out = pinchExit(gesture.view.k, gesture.scale ?? 1, true);
+      exitHint.hidden = true;
+      if (out === 'exit' && !reducedMotion()) { pts.clear(); gesture = null; store.set({ surface: 'map' }); return; }
+    }
     pts.delete(e.pointerId);
     if (pts.size === 1) { const [p] = [...pts.values()]; gesture = { x: p[0], y: p[1], view: { ...view }, moved: true, d: 0 }; return; }
     if (pts.size === 0) gesture = null;

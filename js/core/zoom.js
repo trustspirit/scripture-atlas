@@ -66,3 +66,27 @@ export function exitPull(pull, view, factor) {
   const p = pull - Math.log(factor);
   return { pull: p, state: p >= EXIT_AT ? 'exit' : p >= EXIT_HINT ? 'hint' : 'none' };
 }
+
+/**
+ * Pinching out of the plate: only a pinch that STARTED at the fit (`startK` at 1×) counts, and only by
+ * its cumulative scale since it started (not summed per event). 'hint' below PINCH_HINT; leaving needs
+ * the fingers to come apart again at a scale under PINCH_EXIT when the pinch ends (a held, real pinch).
+ */
+export const PINCH_HINT = 0.92;
+export const PINCH_EXIT = 0.78;
+export function pinchExit(startK, scale, ended = false) {
+  if (startK > MIN_K + 1e-6 || !(scale < PINCH_HINT)) return 'none';
+  if (scale < PINCH_EXIT) return ended ? 'exit' : 'armed';
+  return 'hint';
+}
+
+/**
+ * Wheel/trackpad zoom-outs count towards leaving only in a gesture that began at the fit: momentum that
+ * runs on after zooming out to 1× does not. A gesture is a run of wheel events less than `gap` ms apart.
+ * Returns the new tracker {t, startK}; `counts` says whether this event may pull.
+ */
+export function wheelGesture(tracker, now, k, gap = 220) {
+  const fresh = !tracker || now - tracker.t > gap;
+  const startK = fresh ? k : tracker.startK;
+  return { tracker: { t: now, startK }, counts: startK <= MIN_K + 1e-6 };
+}

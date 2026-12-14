@@ -58,3 +58,27 @@ test('zooming out past the fit: hint, then exit; any zoom-in resets', () => {
   assert.ok(p >= EXIT_AT);
   assert.deepEqual(exitPull(0.4, IDENTITY, 1.1), { pull: 0, state: 'none' });
 });
+
+test('pinch out of the plate: cumulative scale, started at 1×, held past the threshold', async () => {
+  const { pinchExit } = await import('../js/core/zoom.js');
+  assert.equal(pinchExit(1, 0.97), 'none'); // a 3 % squeeze is nothing
+  // the same cumulative scale passed on every move never adds up
+  for (let i = 0; i < 50; i++) assert.equal(pinchExit(1, 0.97), 'none');
+  assert.equal(pinchExit(1, 0.9), 'hint');
+  assert.equal(pinchExit(1, 0.7), 'armed');
+  assert.equal(pinchExit(1, 0.7, true), 'exit');
+  assert.equal(pinchExit(1, 0.9, true), 'hint'); // released early: no exit
+  assert.equal(pinchExit(1.5, 0.5, true), 'none'); // began zoomed in: an ordinary zoom-out
+});
+
+test('wheel momentum that reaches 1× does not pull out', async () => {
+  const { wheelGesture } = await import('../js/core/zoom.js');
+  let g = wheelGesture(null, 0, 2);
+  assert.equal(g.counts, false);
+  g = wheelGesture(g.tracker, 100, 1); // same flick, now at 1×
+  assert.equal(g.counts, false);
+  g = wheelGesture(g.tracker, 200, 1);
+  assert.equal(g.counts, false);
+  g = wheelGesture(g.tracker, 800, 1); // a new gesture, begun at 1×
+  assert.equal(g.counts, true);
+});
