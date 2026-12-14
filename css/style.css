@@ -80,13 +80,23 @@ a { color: inherit; }
 #stage { position: relative; overflow: hidden; min-height: 0; }
 #map { position: absolute; inset: 0; }
 
-/* ---------- map ⇄ schematic cross-fade (380ms; instant under reduced motion) ---------- */
+/* ---------- map ⇄ schematic ----------
+   Full motion: zoom-through (js/ui/surface.js) — the map flies toward the Americas and the plate unfolds
+   from the portal (Web Animations on #schematic); the surface-zoom-* classes hold both views visible
+   meanwhile. Reduced motion: a plain 220ms cross-fade, no camera move, no scaling. */
 #map, #schematic { transition: opacity 0.38s ease, visibility 0s linear 0s; }
 #schematic { position: absolute; inset: 0; background: #DCE6EC; opacity: 0; visibility: hidden; transition: opacity 0.38s ease, visibility 0s linear 0.38s; }
 html[data-surface="schematic"] #schematic { opacity: 1; visibility: visible; transition: opacity 0.38s ease, visibility 0s linear 0s; }
 html[data-surface="schematic"] #map { opacity: 0; visibility: hidden; transition: opacity 0.38s ease, visibility 0s linear 0.38s; }
 html.surface-instant #map, html.surface-instant #schematic { transition: none !important; }
-@media (prefers-reduced-motion: reduce) { #map, #schematic { transition: none !important; } }
+html.surface-zoom-in #map, html.surface-zoom-out #map { opacity: 1; visibility: visible; transition: none !important; }
+html.surface-zoom-in #schematic { opacity: 0; visibility: visible; transition: none !important; }
+html.surface-zoom-out #schematic { opacity: 1; visibility: visible; transition: none !important; }
+html.surface-zoom-out #schematic { pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  #map, html[data-surface="schematic"] #map, #schematic, html[data-surface="schematic"] #schematic { transition: opacity 0.22s linear, visibility 0s linear 0s; }
+  html[data-surface="schematic"] #map, #schematic { transition: opacity 0.22s linear, visibility 0s linear 0.22s; }
+}
 html[data-surface="schematic"] #map-tools { display: none !important; }
 
 /* ---------- schematic overlays ---------- */

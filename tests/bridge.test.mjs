@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   portalVisible, portalGeoJSON, nearestCopy, PORTAL_MAX_ZOOM, PORTAL_ANCHOR, AMERICAS,
+  zoomTimeline, FLY_MS,
 } from '../js/core/bridge.js';
 
 const view = (west, south, east, north) => ({ west, south, east, north });
@@ -66,4 +67,22 @@ test('nearestCopy moves a longitude to the world copy nearest the centre', () =>
   assert.equal(nearestCopy(-24.5, 300), 335.5);
   assert.equal(nearestCopy(-24.5, -400), -384.5);
   assert.equal(nearestCopy(150, -170), -210);
+});
+
+test('zoom timeline: in = fly then unfold; out = fold then fly back; reduced = cross-fade', () => {
+  const zin = zoomTimeline('in');
+  assert.equal(zin.kind, 'zoom');
+  assert.deepEqual(zin.fly, [0, FLY_MS]);
+  assert.ok(zin.plate[0] > 0 && zin.plate[0] < FLY_MS, 'unfold starts as the flight settles');
+  assert.equal(zin.total, zin.plate[0] + zin.plate[1]);
+  const zout = zoomTimeline('out');
+  assert.equal(zout.plate[0], 0, 'the plate folds first');
+  assert.ok(zout.fly[0] > 0 && zout.fly[0] < zout.plate[1], 'the map starts zooming out during the fold');
+  assert.equal(zout.total, zout.fly[0] + zout.fly[1]);
+  for (const dir of ['in', 'out']) {
+    const r = zoomTimeline(dir, { reduced: true });
+    assert.equal(r.kind, 'fade');
+    assert.equal(r.fly, null, 'no camera move under reduced motion');
+    assert.ok(r.total < 400);
+  }
 });

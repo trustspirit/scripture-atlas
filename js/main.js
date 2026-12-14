@@ -160,9 +160,9 @@ async function boot() {
     new ResizeObserver(schedule).observe($('stage'));
     new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-sheet', 'data-place', 'data-player', 'data-journey'] });
     if (document.fonts) document.fonts.ready.then(schedule);
-    mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
+    const surface = mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
     // Zoomed out over the Americas, a portal on the world map leads into the schematic.
-    mountPortal({ store, index, map, enter: () => store.set({ surface: 'schematic' }) });
+    mountPortal({ store, index, map, enter: surface.enter });
   }
 
   // Esc closes the innermost layer: place card, then player, then journey.

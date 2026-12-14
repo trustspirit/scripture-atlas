@@ -14,7 +14,8 @@ export function mountPortal({ store, index, map, enter }) {
     const s = store.get();
     const j = s.selectedJourneyId && index.journeyById.get(s.selectedJourneyId);
     const b = map.getBounds();
-    const on = s.surface === 'map' && portalVisible(
+    // (kept on while the schematic is up: the plate unfolds from and folds back into it)
+    const on = portalVisible(
       { west: b.getWest(), south: b.getSouth(), east: b.getEast(), north: b.getNorth() },
       map.getZoom(),
       { journeyCollection: j ? j.collection : null },
@@ -32,7 +33,7 @@ export function mountPortal({ store, index, map, enter }) {
   map.on('resize', schedule);
   let last = null;
   store.subscribe((s) => {
-    const key = `${s.surface}|${s.selectedJourneyId}`;
+    const key = `${s.selectedJourneyId}`;
     if (key !== last) { last = key; schedule(); }
   });
   schedule();

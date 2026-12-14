@@ -71,3 +71,24 @@ export function portalVisible(view, zoom, { journeyCollection = null } = {}) {
   const over = lngOverlap(view.west, view.east, AMERICAS.west, AMERICAS.east);
   return over >= Math.min((AMERICAS.east - AMERICAS.west) * 0.25, width * 0.25);
 }
+
+// ---------- zoom-through timing ----------
+export const FLY_MS = 800;
+export const UNFOLD_MS = 460;
+const FOLD_LEAD_MS = 260; // the map starts zooming back out this long into the fold
+export const FADE_MS = 220;
+
+/**
+ * Timeline (ms) of a view switch. 'in' = map → schematic: the map flies toward the Americas, then the
+ * plate unfolds from the portal; 'out' = schematic → map: the plate folds back toward the portal while
+ * the map zooms out to where it was. Reduced motion: a plain cross-fade, no camera move.
+ * Returns {kind, fly: [start, ms] | null, plate: [start, ms], total}.
+ */
+export function zoomTimeline(direction, { reduced = false } = {}) {
+  if (reduced) return { kind: 'fade', fly: null, plate: [0, FADE_MS], total: FADE_MS };
+  if (direction === 'in') {
+    const plateStart = FLY_MS - 120; // the plate starts opening as the flight settles
+    return { kind: 'zoom', fly: [0, FLY_MS], plate: [plateStart, UNFOLD_MS], total: plateStart + UNFOLD_MS };
+  }
+  return { kind: 'zoom', fly: [FOLD_LEAD_MS, FLY_MS], plate: [0, UNFOLD_MS], total: FOLD_LEAD_MS + FLY_MS };
+}
