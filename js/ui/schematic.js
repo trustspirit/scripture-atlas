@@ -375,12 +375,12 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const g = s('g', { class: `sch-landing${arrival.t < 1 ? ' is-new' : ''}` });
     g.append(
       s('path', { d: dOf(pts, true), fill: BOM, 'fill-opacity': 0.13, stroke: BOM, 'stroke-width': 2, 'stroke-dasharray': '7 5', 'clip-path': 'url(#sch-landclip)' }),
-      s('text', { x: cx, y: top + 22, 'text-anchor': 'middle', class: 'sch-lbl', 'font-size': area.m ? 13 : 15, 'font-weight': 800, fill: '#135A25' }, [
+      s('text', { x: cx, y: top + 22, 'text-anchor': 'middle', class: 'sch-lbl sch-landing__lbl', 'font-size': area.m ? 13 : 15, 'font-weight': 800, fill: '#135A25' }, [
         // phones: the banner above already gives the note and references
         t(a.label), ...(area.m ? [] : [tspan(` (${a.note}, ${a.refs.join('; ')})`, { 'font-weight': 600, fill: '#444', 'font-size': 12.5 })]),
       ]),
     );
-    if (!area.m) g.append(s('text', { x: cx, y: top + 40, 'text-anchor': 'middle', class: 'sch-lbl', 'font-size': 12, fill: '#444' }, [t(a.hint)]));
+    if (!area.m) g.append(s('text', { x: cx, y: top + 40, 'text-anchor': 'middle', class: 'sch-lbl sch-landing__lbl', 'font-size': 12, fill: '#444' }, [t(a.hint)]));
     return g;
   }
 
@@ -724,6 +724,27 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     }
   }
 
+  // Boxes (px, relative to the schematic root) of rendered nodes.
+  function boxOf(node) {
+    const r = node.getBoundingClientRect(), o = root.getBoundingClientRect();
+    return { l: r.left - o.left, t: r.top - o.top, r: r.right - o.left, b: r.bottom - o.top };
+  }
+  const hits = (a, b, gap = 4) => a.l < b.r + gap && b.l < a.r + gap && a.t < b.b + gap && b.t < a.b + gap;
+
+  /** Moves the landing label down past any plate lettering it lands on (e.g. the region name on phones). */
+  function settleLanding() {
+    const lbls = layers.landing ? [...layers.landing.querySelectorAll('.sch-landing__lbl')] : [];
+    if (!lbls.length) return;
+    const others = [...svg.querySelectorAll('text')].filter(n => !layers.landing.contains(n)).map(boxOf);
+    for (let k = 0; k < 4; k++) {
+      const mine = lbls.map(boxOf);
+      const clash = others.filter(o => mine.some(m => hits(m, o, 2)));
+      if (!clash.length) return;
+      const dy = Math.max(...clash.map(o => o.b)) - Math.min(...mine.map(m => m.t)) + 4;
+      for (const n of lbls) n.setAttribute('y', String(+n.getAttribute('y') + dy));
+    }
+  }
+
   function placeOrigin() {
     const a = arrival && arrival.a;
     const place = a && index.placeById.get(a.origin);
@@ -734,33 +755,37 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     originBtn.setAttribute('aria-label', `세계 지도로 돌아가 ${place.nameKo} 보기`);
     const A = area;
     const w = originBtn.offsetWidth, h = originBtn.offsetHeight;
-    // At the plate edge on the side the crossing comes from: the open sea for a landfall point, the top
-    // (the land's far north) for a whole land.
-    let x, y;
     if (A.m) {
       // phones: a row of its own under the banners (computeArea leaves room for it)
       const r = banners.getBoundingClientRect();
-      x = 10; y = r.bottom - root.getBoundingClientRect().top + 8;
-      Object.assign(originBtn.style, { left: `${x}px`, top: `${Math.round(y)}px` });
+      const y = r.bottom - root.getBoundingClientRect().top + 8;
+      Object.assign(originBtn.style, { left: '10px', top: `${Math.round(y)}px` });
       return;
     }
-    if (a.area) {
-      // on the sea beside the shaded land (its east side), level with its label
-      const east = Math.max(...a.area.map(p => p[0]));
-      x = X(Math.min(100, east + 5)) + 8; y = Y(LANDING_LABEL_Y + 3) - h / 2;
-      if (x + w > A.W - 8) { x = X(50) - w / 2; y = Y(LANDING_LABEL_Y) + 30; } // phones: under the label
-    } else {
+    // Never over the landfall's own words: the chip goes beside the label and hint, else below them.
+    const words = [...svg.querySelectorAll(a.area ? '.sch-landing__lbl' : '.sch-arrival text')].map(boxOf);
+    const keepOff = [...svg.querySelectorAll('.sch-landing__lbl, .sch-arrival text')].map(boxOf).concat([...banners.children, heading].map(boxOf));
+    const minY = Math.max(8, banners.childElementCount ? boxOf(banners).b + 8 : 0);
+    const maxY = A.H - A.pad.bottom - h - 8;
+    const fits = (x, y) => x >= 8 && x + w <= A.W - 8 && y >= minY && y <= maxY
+      && !keepOff.some(b => hits({ l: x, t: y, r: x + w, b: y + h }, b));
+    const cands = [];
+    if (a.area && words.length) {
+      const l = Math.min(...words.map(b => b.l)), r = Math.max(...words.map(b => b.r));
+      const t0 = Math.min(...words.map(b => b.t)), b0 = Math.max(...words.map(b => b.b));
+      const mid = (t0 + b0) / 2 - h / 2;
+      cands.push([r + 12, mid], [(l + r) / 2 - w / 2, b0 + 10], [l - w - 12, mid]);
+    } else if (!a.area) {
       // on the open sea west of the plate, just above where the ship comes in
-      x = Math.max(A.pad.left + 8, A.L - w - 6);
-      y = Y(a.y) - h - 16;
+      cands.push([Math.max(A.pad.left + 8, A.L - w - 6), Y(a.y) - h - 16], [Math.max(A.pad.left + 8, A.L - w - 6), Y(a.y) + 24]);
     }
-    const minY = Math.max(8, banners.childElementCount ? banners.getBoundingClientRect().bottom - root.getBoundingClientRect().top + 8 : 0);
-    x = Math.min(Math.max(8, x), A.W - w - 8);
-    y = Math.min(Math.max(minY, y), A.H - A.pad.bottom - h - 8);
-    Object.assign(originBtn.style, { left: `${Math.round(x)}px`, top: `${Math.round(y)}px` });
+    cands.push([A.W - w - 12, minY]); // last resort: the top-right corner of the plate area
+    const [x, y] = cands.find(([x, y]) => fits(x, y)) || cands.at(-1);
+    Object.assign(originBtn.style, { left: `${Math.round(x)}px`, top: `${Math.round(Math.min(Math.max(minY, y), maxY))}px` });
   }
 
   function placeOverlays(ctx) {
+    settleLanding();
     placeOrigin();
     const A = area;
     // With the card open the free area is too narrow for the side panels: they would cover the plate.
