@@ -3,7 +3,7 @@
 // Lehi bridge panel.
 import { parseHash, hashFor, placeCamera } from '../core/hash.js';
 import { settleInitial } from '../core/surface.js';
-import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf } from '../core/bridge.js';
+import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf, bridgeFromHistory } from '../core/bridge.js';
 import { relativePadding } from '../map/map.js';
 import { mapPadding } from './layout.js';
 import { el } from './dom.js';
@@ -215,17 +215,19 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     const cur = location.hash === '#' ? '' : location.hash;
     if (h === cur) return;
     const url = h || `${location.pathname}${location.search}`;
-    if (surfaceChanged && !fromHistory) history.pushState({ surface: s.surface }, '', url);
-    else history.replaceState({ surface: s.surface }, '', url);
+    // the entry remembers a landfall on show, so Back/Forward bring it back (bridgeFromHistory)
+    const st = { surface: s.surface, bridge: s.bridge || null };
+    if (surfaceChanged && !fromHistory) history.pushState(st, '', url);
+    else history.replaceState(st, '', url);
   }
-  addEventListener('popstate', () => {
+  addEventListener('popstate', (e) => {
     const h = parseHash(location.hash);
     fromHistory = true;
     store.set({
       surface: h.surface,
       selectedPlaceId: h.placeId && index.placeById.has(h.placeId) ? h.placeId : null,
       selectedJourneyId: h.journeyId && index.journeyById.has(h.journeyId) ? h.journeyId : null,
-      player: false, step: 0, bridge: null,
+      player: false, step: 0, bridge: bridgeFromHistory(e.state, h.surface, sch),
     });
     const fix = settleInitial(store.get(), ctx);
     if (fix) store.set(fix);

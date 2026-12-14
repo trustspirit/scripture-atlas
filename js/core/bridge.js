@@ -137,6 +137,17 @@ export function bridgePhases(arrival, { reduced = false } = {}) {
   return [...(sail ? ['sail'] : []), 'zoom', 'arrive'];
 }
 
+/**
+ * The landfall to restore when the browser goes back/forward to a history entry: entries made while a
+ * landfall was showing keep its journey id (`state.bridge`), so Back from the world map (e.g. after
+ * the origin chip) returns to the landfall, banner and chip included. Only on the schematic, and only
+ * for a journey that still has an arrival.
+ */
+export function bridgeFromHistory(state, surface, sch) {
+  const id = state && typeof state.bridge === 'string' ? state.bridge : null;
+  return surface === 'schematic' && id && arrivalOf(sch, id) ? id : null;
+}
+
 export const IDLE = Object.freeze({ phase: 'idle', journeyId: null, phases: [] });
 
 /**

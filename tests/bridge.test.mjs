@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import {
   portalVisible, portalGeoJSON, nearestCopy, PORTAL_MAX_ZOOM, PORTAL_ANCHOR, AMERICAS,
-  zoomTimeline, FLY_MS, arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing,
+  zoomTimeline, FLY_MS, arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing, bridgeFromHistory,
   crossingFade, fadeAt, portalCue, CUE_MAX_ZOOM, PORTAL_ANCHOR_LOW, PORTAL_LOW_ZOOM,
 } from '../js/core/bridge.js';
 
@@ -191,4 +191,12 @@ test('low-zoom portal label hangs off the bracket in the open South Atlantic', (
   assert.ok(lat < -20 && lat > -35, 'south of the West African bulge, north of the Cape');
   assert.ok(lng > -35 && lng < -25, 'off Brazil, beside the bracket');
   assert.ok(PORTAL_LOW_ZOOM > 1 && PORTAL_LOW_ZOOM < 2);
+});
+
+test('history entries bring the landfall back on the schematic only', () => {
+  assert.equal(bridgeFromHistory({ surface: 'schematic', bridge: 'bom-mulek' }, 'schematic', sch), 'bom-mulek');
+  assert.equal(bridgeFromHistory({ surface: 'map', bridge: 'bom-mulek' }, 'map', sch), null);
+  assert.equal(bridgeFromHistory({ surface: 'schematic', bridge: 'paul-journey-1' }, 'schematic', sch), null, 'no arrival');
+  assert.equal(bridgeFromHistory({ surface: 'schematic' }, 'schematic', sch), null);
+  assert.equal(bridgeFromHistory(null, 'schematic', sch), null);
 });
