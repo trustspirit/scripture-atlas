@@ -14,6 +14,54 @@
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
   <link rel="stylesheet" href="css/style.css">
   <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <!-- Every module js/main.js imports, fetched in parallel rather than one import level at a time
+       (kept in step with the imports by tests/preload.test.mjs). -->
+  <link rel="modulepreload" href="js/core/load.js">
+  <link rel="modulepreload" href="js/core/query.js">
+  <link rel="modulepreload" href="js/core/aliases.js">
+  <link rel="modulepreload" href="js/map/map.js">
+  <link rel="modulepreload" href="js/core/journey.js">
+  <link rel="modulepreload" href="js/core/path.js">
+  <link rel="modulepreload" href="js/core/pick.js">
+  <link rel="modulepreload" href="js/map/style.js">
+  <link rel="modulepreload" href="js/map/vessel.js">
+  <link rel="modulepreload" href="js/core/bridge.js">
+  <link rel="modulepreload" href="js/core/symbols.js">
+  <link rel="modulepreload" href="js/map/glyphs.js">
+  <link rel="modulepreload" href="js/ui/state.js">
+  <link rel="modulepreload" href="js/ui/topbar.js">
+  <link rel="modulepreload" href="js/ui/dom.js">
+  <link rel="modulepreload" href="js/core/refs.js">
+  <link rel="modulepreload" href="js/ui/browse.js">
+  <link rel="modulepreload" href="js/core/commons.js">
+  <link rel="modulepreload" href="js/ui/sources.js">
+  <link rel="modulepreload" href="js/core/sources.js">
+  <link rel="modulepreload" href="js/ui/icons.js">
+  <link rel="modulepreload" href="js/ui/layout.js">
+  <link rel="modulepreload" href="js/ui/sheet.js">
+  <link rel="modulepreload" href="js/core/sheet.js">
+  <link rel="modulepreload" href="js/core/padding.js">
+  <link rel="modulepreload" href="js/core/schematic.js">
+  <link rel="modulepreload" href="js/ui/media.js">
+  <link rel="modulepreload" href="js/core/related.js">
+  <link rel="modulepreload" href="js/ui/sectionnav.js">
+  <link rel="modulepreload" href="js/core/search.js">
+  <link rel="modulepreload" href="js/ui/ruler.js">
+  <link rel="modulepreload" href="js/core/era.js">
+  <link rel="modulepreload" href="js/ui/detail.js">
+  <link rel="modulepreload" href="js/core/placefacts.js">
+  <link rel="modulepreload" href="js/ui/photo.js">
+  <link rel="modulepreload" href="js/ui/player.js">
+  <link rel="modulepreload" href="js/ui/travel.js">
+  <link rel="modulepreload" href="js/ui/layers.js">
+  <link rel="modulepreload" href="js/map/chrome.js">
+  <link rel="modulepreload" href="js/core/graticule.js">
+  <link rel="modulepreload" href="js/core/surface.js">
+  <link rel="modulepreload" href="js/ui/schematic.js">
+  <link rel="modulepreload" href="js/core/zoom.js">
+  <link rel="modulepreload" href="js/ui/surface.js">
+  <link rel="modulepreload" href="js/core/hash.js">
+  <link rel="modulepreload" href="js/ui/portal.js">
 </head>
 <body>
   <div id="app">
