@@ -348,10 +348,12 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   addEventListener('sheet:snap', () => { if (journey && !onSchematic && !playing && isMobile()) fitJourney(); });
 
   function fitJourney() {
+    // the route in order (fitTo unwraps it across the antimeridian), then any stop no leg reaches
     const coords = segs.flatMap(s => s.coords);
+    const onRoute = new Set(segs.flatMap(s => [s.from, s.to]));
     for (const s of journey.stops) {
       const p = index.placeById.get(s.placeId);
-      if (p && p.coord) coords.push(p.coord);
+      if (p && p.coord && !onRoute.has(p)) coords.push(p.coord);
     }
     // Let the layout (panels, sheet) settle before measuring the free map area.
     requestAnimationFrame(() => requestAnimationFrame(() => {

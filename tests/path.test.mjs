@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { smoothPath, smoothPathKnots, pathLength, pointAlong, footprintsAlong, pathUpTo } from '../js/core/path.js';
+import { smoothPath, smoothPathKnots, pathLength, pointAlong, footprintsAlong, pathUpTo, unwrapLngs } from '../js/core/path.js';
 
 const close = (a, b, eps = 1e-9) => Math.abs(a - b) <= eps;
 
@@ -113,4 +113,11 @@ test('shipRestT keeps a ship clear of the numbered badge at both ends of a sea l
   assert.equal(shipRestT(0, 10, 10, { leaving: true }), 0.5);
   assert.equal(shipRestT(0.3, 0, 10, { leaving: true }), 0.3);
   assert.equal(shipRestT(0.3, 100, 10, {}), 0.3);
+});
+
+test('unwrapLngs keeps a line across the antimeridian continuous', () => {
+  assert.deepEqual(unwrapLngs([[170, -40], [179.5, -38], [-149.5, -23.4]]), [[170, -40], [179.5, -38], [210.5, -23.4]]);
+  assert.deepEqual(unwrapLngs([[-170, 10], [175, 12]]), [[-170, 10], [-185, 12]]);
+  assert.deepEqual(unwrapLngs([[10, 0], [20, 0]]), [[10, 0], [20, 0]]);
+  assert.deepEqual(unwrapLngs([]), []);
 });

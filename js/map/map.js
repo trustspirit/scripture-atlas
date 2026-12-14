@@ -1,4 +1,5 @@
 import { badgeWidth } from '../core/journey.js';
+import { unwrapLngs } from '../core/path.js';
 import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS, COLORS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
@@ -835,6 +836,7 @@ export function relativePadding(map, pad) {
 
 export function fitTo(map, coords, options = {}) {
   if (!coords || !coords.length) return;
+  coords = unwrapLngs(coords); // a route in order across the antimeridian frames the short way round
   const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
   for (const c of coords) b.extend(c);
   const opts = { padding: 60, maxZoom: 9, duration: 600, ...options };

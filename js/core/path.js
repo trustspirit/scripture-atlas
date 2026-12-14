@@ -14,6 +14,20 @@ function dedupe(coords) {
   return out;
 }
 
+/**
+ * Shifts each longitude by whole turns so it lies within 180° of the one before it. A line that
+ * crosses the antimeridian (e.g. 179.5° → -149.5°) then runs the short way across it (to 210.5°);
+ * the map draws longitudes past ±180 on the neighbouring world copy.
+ */
+export function unwrapLngs(coords) {
+  const out = [];
+  for (const c of coords || []) {
+    const prev = out.length ? out[out.length - 1][0] : c[0];
+    out.push([c[0] + 360 * Math.round((prev - c[0]) / 360), c[1]]);
+  }
+  return out;
+}
+
 const lerp = (a, b, wa, wb) => [a[0] * wa + b[0] * wb, a[1] * wa + b[1] * wb];
 
 /** One centripetal Catmull–Rom point on P1→P2 at knot time t (Barry–Goldman pyramid). */

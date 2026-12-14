@@ -175,3 +175,14 @@ test('legHowKo words a leg in travel order', () => {
   assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['sea', 'river', 'land'] }), '배로·걸어서');
   assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['land', 'sea', 'land'] }), '걸어서·배로·걸어서');
 });
+
+test('a leg across the antimeridian is drawn the short way (no jump of 180° or more)', () => {
+  const places = new Map([
+    ['a', { id: 'a', coord: [150, -40], certainty: 'known' }],
+    ['b', { id: 'b', coord: [-149.5, -23.4], certainty: 'known' }],
+  ]);
+  const j = { stops: [{ placeId: 'a', mode: 'sea', via: [[179.5, -38]] }, { placeId: 'b' }] };
+  const [seg] = journeySegments(j, places);
+  for (let i = 1; i < seg.coords.length; i++) assert.ok(Math.abs(seg.coords[i][0] - seg.coords[i - 1][0]) < 180);
+  assert.equal(seg.coords.at(-1)[0], 210.5);
+});
