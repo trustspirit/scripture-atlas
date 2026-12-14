@@ -70,7 +70,16 @@ function matchesQuery(place, items, query) {
     ...items.saints.map(c => `${c.volume}권 ${c.chapter}장 ${c.titleKo}`),
     // Hymns linked here: Korean or English title, or the Korean hymnbook number ("16장").
     ...items.hymns.flatMap(h => [h.titleKo, h.titleEn, h.numbers && h.numbers.ko ? `${h.numbers.ko}장 ${h.titleKo}` : null])];
-  return hay.some(s => typeof s === 'string' && s.toLowerCase().includes(q));
+  return hay.some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q));
+}
+
+/** `s` contains `q`; a query that starts with a digit must not start mid-number ("16장" is not in "116장"). */
+function includesAtBoundary(s, q) {
+  if (!/^\d/.test(q)) return s.includes(q);
+  for (let i = s.indexOf(q); i !== -1; i = s.indexOf(q, i + 1)) {
+    if (i === 0 || !/\d/.test(s[i - 1])) return true;
+  }
+  return false;
 }
 
 export function visiblePlaces(index, ds, state) {

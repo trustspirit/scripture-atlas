@@ -166,6 +166,11 @@ test('search matches hymn titles (Korean, English) and Korean hymn numbers of hy
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것' })).mapped), ['sinai']);
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: 'come, come' })).mapped), ['sinai']);
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '16장' })).mapped), ['sinai']);
+  // A hymn number matches only as a whole number: "16장" is not found in "116장".
+  const d116 = { ...ds, hymns: [{ id: 'h3', titleKo: '갈보리 십자가 위에', titleEn: 'Upon the Cross of Calvary', numbers: { ko: 116 }, places: [{ placeId: 'sinai', kind: 'setting' }] }] };
+  const idx116 = buildIndex(d116);
+  assert.deepEqual(ids(visiblePlaces(idx116, d116, st({ query: '16장' })).mapped), []);
+  assert.deepEqual(ids(visiblePlaces(idx116, d116, st({ query: '116장' })).mapped), ['sinai']);
   // Hymns ignore the era, but the 찬송가 chip turned off hides the match.
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', yearRange: [-1000, -900] })).mapped), ['sinai']);
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', collections: new Set(['ot']) })).mapped), []);
