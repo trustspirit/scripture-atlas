@@ -1,0 +1,77 @@
+// Search results across kinds (장소, 여정, 사건, 「성도들」, 찬송가) for the search box: one ordered list with a
+// type badge per row, opened with ↑↓ and Enter. Pure, no DOM. Respects the scripture and era filters.
+import { placeItems, includesAtBoundary } from './query.js';
+import { formatYear } from './commons.js';
+
+export const RESULT_TYPES = ['place', 'journey', 'event', 'saints', 'hymn'];
+export const TYPE_KO = { place: '장소', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가' };
+
+const inRange = (year, range) => !range || !year || (year[0] <= range[1] && year[1] >= range[0]);
+const has = (s, q) => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q);
+/** 0 when the title starts with the query (or a word in it does), 1 otherwise: prefix matches first. */
+const rank = (title, q) => (String(title).toLowerCase().startsWith(q) || String(title).toLowerCase().includes(` ${q}`) ? 0 : 1);
+
+/**
+ * Results for `state.query`: [{type, id, title, meta, collection, placeId?, journeyId?}], places first,
+ * then journeys, events, 「성도들」 chapters and hymns; within a type, titles that start with the query first.
+ */
+export function searchResults(index, ds, state, { limit = 40 } = {}) {
+  const q = String(state.query || '').trim().toLowerCase();
+  if (!q) return [];
+  const on = (c) => state.collections.has(c);
+  const out = { place: [], journey: [], event: [], saints: [], hymn: [] };
+
+  for (const p of ds.places) {
+    const m = p.modern || {};
+    if (![p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q))) continue;
+    const items = placeItems(index, p.id, state);
+    if (!(items.events.length + items.journeys.length + items.hymns.length + items.saints.length)) continue;
+    const first = items.events[0] || items.journeys[0];
+    out.place.push({
+      type: 'place', id: p.id, placeId: p.id, title: p.nameKo,
+      meta: [p.nameEn, m.nameKo ? `오늘날 ${m.nameKo}` : null].filter(Boolean).join(' · '),
+      collection: first ? first.collection : items.hymns.length ? 'hymns' : 'saints',
+    });
+  }
+  for (const j of ds.journeys) {
+    if (!on(j.collection) || !inRange(j.year, state.yearRange) || !has(j.title, q)) continue;
+    out.journey.push({ type: 'journey', id: j.id, journeyId: j.id, title: j.title, meta: [formatYear(j.year, j.circa), `${j.stops.length}곳`].filter(Boolean).join(' · '), collection: j.collection });
+  }
+  for (const e of ds.events) {
+    if (!on(e.collection) || !inRange(e.year, state.yearRange)) continue;
+    if (!has(e.title, q) && !(e.refs || []).some(r => has(r, q))) continue;
+    const place = index.placeById.get(e.placeId);
+    out.event.push({
+      type: 'event', id: e.id, placeId: e.placeId, title: e.title,
+      meta: [(e.refs || []).join('; '), place ? place.nameKo : null].filter(Boolean).join(' · '), collection: e.collection,
+    });
+  }
+  if (on('saints')) {
+    for (const c of ds.saints) {
+      const label = `${c.volume}권 ${c.chapter}장`;
+      if (!inRange(c.year, state.yearRange) || !(has(c.titleKo, q) || has(`${label} ${c.titleKo}`, q))) continue;
+      out.saints.push({ type: 'saints', id: c.id, placeId: (c.placeIds || [])[0] || null, title: c.titleKo, meta: label, collection: 'saints' });
+    }
+  }
+  if (on('hymns')) {
+    for (const h of ds.hymns) {
+      const no = h.numbers && h.numbers.ko ? `${h.numbers.ko}장` : '';
+      if (![h.titleKo, h.titleEn, no ? `${no} ${h.titleKo}` : null].some(s => has(s, q))) continue;
+      out.hymn.push({ type: 'hymn', id: h.id, placeId: ((h.places || [])[0] || {}).placeId || null, title: h.titleKo, meta: [no, h.titleEn].filter(Boolean).join(' · '), collection: 'hymns' });
+    }
+  }
+  const list = [];
+  for (const t of RESULT_TYPES) {
+    const xs = out[t].map((r, i) => ({ r, k: rank(r.title, q), i }));
+    xs.sort((a, b) => a.k - b.k || a.i - b.i);
+    list.push(...xs.map(x => x.r));
+  }
+  return list.slice(0, limit);
+}
+
+/** Next highlighted row for ↑/↓ from `cur` (-1 = none) in a list of `n`, wrapping around. */
+export function stepActive(cur, delta, n) {
+  if (!n) return -1;
+  if (cur < 0) return delta > 0 ? 0 : n - 1;
+  return (cur + delta + n) % n;
+}

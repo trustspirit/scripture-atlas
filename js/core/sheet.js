@@ -1,0 +1,63 @@
+// Phone bottom sheet: snap heights, where a drag ends, and who owns a drag (the sheet or the scrolling
+// content inside it). Pure, no DOM — js/ui/sheet.js measures and moves.
+
+export const SNAPS = ['peek', 'half', 'full'];
+export const SNAP_KO = { peek: '최소', half: '절반', full: '전체' };
+
+/**
+ * Heights (px) for each snap: full reaches the bottom of the top bar, half is half the screen, peek shows
+ * only the sheet's head (`peek` = measured head height). Kept in order with room between them.
+ */
+export function snapHeights({ viewport, top = 0, peek = 96 }) {
+  const full = Math.max(160, Math.round(viewport - top));
+  const half = Math.round(Math.min(full - 48, Math.max(viewport * 0.5, Math.min(peek + 120, full - 48))));
+  const p = Math.round(Math.max(56, Math.min(peek, half - 48)));
+  return { peek: p, half, full };
+}
+
+/** Height during a drag: free between peek and full, with a little resistance past either end. */
+export function dragHeight(h, heights) {
+  const over = (d) => Math.round(d / 3);
+  if (h > heights.full) return heights.full + over(h - heights.full);
+  if (h < heights.peek) return heights.peek - over(heights.peek - h);
+  return Math.round(h);
+}
+
+/**
+ * Snap where a drag ends. `velocity` in px/ms, positive while the sheet grows. A fling (|v| ≥ 0.45)
+ * goes to the next snap in its direction; otherwise the nearest snap wins.
+ */
+export function resolveSnap(height, velocity, heights) {
+  const order = SNAPS.map(name => [name, heights[name]]);
+  if (Math.abs(velocity) >= 0.45) {
+    if (velocity > 0) return (order.find(([, h]) => h > height + 4) || order[order.length - 1])[0];
+    return ([...order].reverse().find(([, h]) => h < height - 4) || order[0])[0];
+  }
+  let best = order[0];
+  for (const o of order) if (Math.abs(o[1] - height) < Math.abs(best[1] - height)) best = o;
+  return best[0];
+}
+
+/** The handle button cycles peek → half → full → peek. */
+export function nextSnap(name) {
+  const i = SNAPS.indexOf(name);
+  return SNAPS[(i + 1) % SNAPS.length];
+}
+
+/**
+ * Who takes a vertical drag that starts on the sheet's content: 'sheet' (resize) or 'scroll' (the
+ * content scrolls), or null while it is still too short to tell. `dy` > 0 is a finger moving down.
+ * At peek the content does not scroll; dragging down at the top of the content shrinks the sheet.
+ */
+export function dragOwner({ dy, dx = 0, scrollTop, snap }) {
+  if (Math.abs(dy) < 6 || Math.abs(dx) > Math.abs(dy)) return null;
+  if (snap === 'peek') return 'sheet';
+  if (dy > 0 && scrollTop <= 0) return 'sheet';
+  return 'scroll';
+}
+
+/** Snap a context opens in: the one last used there this session, else its default. */
+export function snapFor(context, remembered) {
+  if (remembered && SNAPS.includes(remembered[context])) return remembered[context];
+  return context === 'player' ? 'peek' : 'half';
+}

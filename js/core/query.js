@@ -74,7 +74,7 @@ function matchesQuery(place, items, query) {
 }
 
 /** `s` contains `q`; a query that starts with a digit must not start mid-number ("16장" is not in "116장"). */
-function includesAtBoundary(s, q) {
+export function includesAtBoundary(s, q) {
   if (!/^\d/.test(q)) return s.includes(q);
   for (let i = s.indexOf(q); i !== -1; i = s.indexOf(q, i + 1)) {
     if (i === 0 || !/\d/.test(s[i - 1])) return true;
