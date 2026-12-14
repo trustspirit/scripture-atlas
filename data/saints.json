@@ -163,7 +163,8 @@
     ],
     "placeIds": [
       "palmyra-ny",
-      "fayette-ny"
+      "fayette-ny",
+      "grandin-building-ny"
     ],
     "summary": "팔마이라에서 몰몬경이 출판되고, 1830년 4월 6일 페이에트의 휘트머 집에서 교회가 조직된다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor",
@@ -186,7 +187,8 @@
     "placeIds": [
       "fayette-ny",
       "harmony-pa",
-      "kirtland-oh"
+      "kirtland-oh",
+      "colesville-ny"
     ],
     "summary": "조직 직후 페이에트와 콜스빌에서 침례가 이어지지만 반대가 거세지고, 서부로 떠난 선교사들이 커틀랜드에서 시드니 리그돈을 만난다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor",
@@ -986,7 +988,8 @@
       1846
     ],
     "placeIds": [
-      "nauvoo-il"
+      "nauvoo-il",
+      "nauvoo-temple-il"
     ],
     "summary": "나부 성전에서 엔다우먼트가 베풀어지고, 1846년 2월 성도들이 나부를 떠나기 시작한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor",
@@ -1286,7 +1289,8 @@
       1893
     ],
     "placeIds": [
-      "salt-lake-valley"
+      "salt-lake-valley",
+      "salt-lake-temple-ut"
     ],
     "summary": "1853년에 초석을 놓은 솔트레이크 성전이 1893년 4월 6일 헌납된다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/44-blessed-peace?lang=kor",

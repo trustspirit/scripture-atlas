@@ -1688,5 +1688,211 @@
       "country": "미국",
       "note": "버몬트주 윈저 군. 교회 역사 지도 1의 표기는 “놀위치”."
     }
+  },
+  {
+    "id": "nauvoo-temple-il",
+    "nameKo": "나부 성전",
+    "nameEn": "Nauvoo Temple",
+    "coord": [
+      -91.38456,
+      40.55042
+    ],
+    "certainty": "known",
+    "summary": "성도들이 나부를 떠나기 직전 완공한 성전, 2002년 옛 터에 다시 지어 헌납되었다.",
+    "background": "교회 역사 주제에 따르면 나부의 성전 부지는 1840년에 확보되었고, 회원들의 십일조와 노동 기부로 5년 넘게 지어졌다. 성전 공사 중에 조셉 스미스는 죽은 자를 위한 침례, 영원한 결혼, 엔다우먼트를 소개했고, 성전은 이 의식들을 행할 수 있도록 설계되었다. 노동력을 나누기 위해 처음으로 와드가 조직되었고 상호부조회도 이 무렵 시작되었다. 성도들이 떠난 뒤 1848년 방화로 불탔으며, 1850년 토네이도로 석조 벽 대부분이 무너졌다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "교회 · 교회 사적지 사진 15. 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-15?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Nauvoo Illinois Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/Nauvoo_Illinois_Temple"
+      }
+    ],
+    "modern": {
+      "nameKo": "일리노이 나부 성전",
+      "nameEn": "Nauvoo Illinois Temple",
+      "country": "미국",
+      "note": "일리노이주 나부, 옛 성전 터에 2002년 재건."
+    }
+  },
+  {
+    "id": "salt-lake-temple-ut",
+    "nameKo": "솔트레이크 성전",
+    "nameEn": "Salt Lake Temple",
+    "coord": [
+      -111.89194,
+      40.77056
+    ],
+    "certainty": "known",
+    "summary": "1853년에 기공해 40년 만인 1893년 4월 6일 헌납된 템플 스퀘어의 화강암 성전.",
+    "background": "교회 역사 주제에 따르면 1847년 7월 솔트레이크 계곡에 도착한 직후 브리검 영은 성전이 세워질 장소를 시현으로 보았다. 1853년 2월 14일 기공식을 하고 4월 6일 초석을 헌납했으며, 트루먼 오 에인절이 브리검 영과 함께 설계했다. 성도들은 지역의 화강암으로 성전을 지었고, 1892년 4월 6일 동쪽 중앙 첨탑에 모로나이 천사상을 올리는 관석 의식을 거행했다.",
+    "photos": [
+      {
+        "file": "Salt Lake Temple, Utah - Sept 2004-2.jpg",
+        "author": "Diliff (원본), Entheta (파생 작업)",
+        "license": "CC BY 2.5",
+        "caption": "솔트레이크 성전 (2004년)"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 교회 사적지 사진 18. 솔트레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-18?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 솔트레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=kor"
+      },
+      {
+        "label": "교회 · Church History Topics: Salt Lake Temple (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 44장 “복된 평화”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/44-blessed-peace?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Salt Lake Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/Salt_Lake_Temple"
+      }
+    ],
+    "modern": {
+      "nameKo": "솔트레이크 성전",
+      "nameEn": "Salt Lake Temple",
+      "country": "미국",
+      "note": "유타주 솔트레이크시티 템플 스퀘어."
+    }
+  },
+  {
+    "id": "grandin-building-ny",
+    "nameKo": "이 비 그랜딘 인쇄소",
+    "nameEn": "E. B. Grandin Building",
+    "coord": [
+      -77.23064,
+      43.06379
+    ],
+    "certainty": "known",
+    "summary": "1829~1830년 몰몬경 초판 5,000부가 인쇄된 팔마이라의 인쇄소.",
+    "background": "교회 역사 지도 2는 이 비 그랜딘 인쇄소에서 1829~1830년 몰몬경 5,000부가 인쇄되었다고 설명한다. 교회 역사 주제에 따르면 그랜딘은 처음에 인쇄를 거절했지만, 마틴 해리스가 농장 일부를 담보로 잡고 1829년 8월 계약을 맺었다. 올리버 카우드리가 인쇄용 사본을 만들었고, 하이럼 스미스는 원고를 조금씩 식자공 존 길버트에게 전했다.",
+    "photos": [
+      {
+        "file": "Grandin Building May 2010.jpg",
+        "author": "JonRidinger (원본), Mangoman88 (파생 작업)",
+        "license": "CC BY 3.0",
+        "caption": "팔마이라의 그랜딘 빌딩 (2010년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 2. 팔마이라-맨체스터, 1820~1831",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 인쇄와 출판",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/printing-and-publishing-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Book of Mormon Historic Publication Site (영문)",
+        "url": "https://en.wikipedia.org/wiki/Book_of_Mormon_Historic_Publication_Site"
+      }
+    ],
+    "modern": {
+      "nameKo": "몰몬경 출판 유적지 (그랜딘 빌딩)",
+      "nameEn": "Book of Mormon Historic Publication Site",
+      "country": "미국",
+      "note": "뉴욕주 팔마이라 시내."
+    }
+  },
+  {
+    "id": "colesville-ny",
+    "nameKo": "콜스빌",
+    "nameEn": "Colesville, New York",
+    "coord": [
+      -75.66583,
+      42.17056
+    ],
+    "certainty": "known",
+    "summary": "조셉 나이트 일세 가족이 살던 뉴욕주의 마을로, 1830년 교회의 첫 지부가 조직된 곳.",
+    "background": "교회 역사 지도 3은 1830년 콜스빌 군구에 있는 조셉 나이트 일세의 집에서 교회의 첫 지부가 조직되었다고 설명한다. 「성도들」 1권 9장에 따르면 나이트 가족은 오랫동안 조셉 스미스를 후원했고, 1830년 6월 말 조셉과 에머, 올리버가 이곳에 와 침례식을 준비했으나 누군가 밤새 둑을 무너뜨렸다. 조셉은 체포되어 두 차례 재판을 받았지만 모두 풀려났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Colesville, New York (영문)",
+        "url": "https://en.wikipedia.org/wiki/Colesville,_New_York"
+      }
+    ],
+    "modern": {
+      "nameKo": "콜스빌",
+      "nameEn": "Colesville, New York",
+      "country": "미국",
+      "note": "뉴욕주 브룸 군. 좌표는 군구(타운) 중심."
+    }
+  },
+  {
+    "id": "chimney-rock-ne",
+    "nameKo": "침니 록",
+    "nameEn": "Chimney Rock",
+    "coord": [
+      -103.34833,
+      41.70361
+    ],
+    "certainty": "known",
+    "summary": "1847년 개척자들이 노스플랫강 북쪽 기슭에서 바라본, 오리건 트레일에서 가장 유명한 이정표.",
+    "background": "「엔사인」 1979년 기사는 후기 성도 개척자들이 거의 언제나 플랫강 북쪽 기슭으로 갔으며, 5월 20일 강 남쪽의 애시 할로를 지난 뒤 곧 코트하우스 록과 침니 록을 보았다고 설명한다. 침니 록은 오리건 트레일 전체에서 가장 유명한 이정표였고, 개척자들은 그 근처에서 처음으로 대평원 원주민인 수족 무리를 만났다.",
+    "photos": [
+      {
+        "file": "Chimney Rock NE.jpg",
+        "author": "Mike Tigas",
+        "license": "CC BY 2.0",
+        "caption": "네브래스카의 침니 록"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1979년 9월: “The Mormon Pioneer Trail, 1846–47” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/09/the-mormon-pioneer-trail-1846-47?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: Chimney Rock National Historic Site (영문)",
+        "url": "https://en.wikipedia.org/wiki/Chimney_Rock_National_Historic_Site"
+      }
+    ],
+    "modern": {
+      "nameKo": "침니 록 국립 사적지",
+      "nameEn": "Chimney Rock National Historic Site",
+      "country": "미국",
+      "note": "네브래스카주 모릴 군."
+    }
   }
 ]

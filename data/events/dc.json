@@ -1260,5 +1260,173 @@
         "url": "https://rsc.byu.edu/fall-2017/orson-hyde-nauvoo-jerusalem-back-again"
       }
     ]
+  },
+  {
+    "id": "dc-nauvoo-temple-dedication",
+    "placeId": "nauvoo-temple-il",
+    "collection": "dc",
+    "year": [
+      1845,
+      1846
+    ],
+    "title": "나부 성전의 의식과 헌납",
+    "text": "1845년 12월 결혼 인봉과 엔다우먼트를 위해 성전 다락방이 헌납되었고, 1846년 2월 초까지 6,000여 명의 성도가 엔다우먼트를 받았다. 성도들이 서쪽으로 떠나는 가운데 성전 전체는 1846년 5월 1일 헌납되었다. 교회는 성전을 팔아 이주 자금을 마련하려 했으나 뜻을 이루지 못했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-nauvoo-temple-rebuilt",
+    "placeId": "nauvoo-temple-il",
+    "collection": "dc",
+    "year": [
+      2002,
+      2002
+    ],
+    "title": "일리노이 나부 성전 재건",
+    "text": "1999년 고든 비 힝클리 회장은 원래의 나부 성전 자리에 성전을 다시 짓겠다고 발표했다. 교회는 옛 도면과 사진을 조사해 외관을 맞추었고, 새 성전은 2002년 7월에 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-slc-temple-cornerstones",
+    "placeId": "salt-lake-temple-ut",
+    "collection": "dc",
+    "year": [
+      1853,
+      1853
+    ],
+    "title": "솔트레이크 성전 기공과 초석",
+    "text": "1853년 2월 14일 솔트레이크 성전 기공식이 열렸고, 4월 6일 초석을 놓고 헌납했다. 성도들은 지역의 화강암으로 40년 동안 성전을 지었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 솔트레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-slc-temple-dedication",
+    "placeId": "salt-lake-temple-ut",
+    "collection": "dc",
+    "year": [
+      1893,
+      1893
+    ],
+    "title": "솔트레이크 성전 헌납",
+    "text": "1893년 4월 6일 윌포드 우드럽 회장이 첫 헌납식에서 헌납 기도를 했다. 교회 지도자들은 원하는 모든 회원이 참석할 수 있도록 20일 가까이 하루 두 차례 헌납식을 열었고, 어린이를 위한 모임도 열었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Church History Topics: Salt Lake Temple (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 솔트레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 44장 “복된 평화”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/44-blessed-peace?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-book-of-mormon-printed",
+    "placeId": "grandin-building-ny",
+    "collection": "dc",
+    "year": [
+      1829,
+      1830
+    ],
+    "title": "몰몬경 인쇄와 판매 시작",
+    "text": "1829년 8월 마틴 해리스가 농장을 담보로 잡으면서 그랜딘 인쇄소에서 몰몬경 5,000부 인쇄가 시작되었다. 인쇄가 진행되는 동안 애브너 콜이 교정지의 구절을 베껴 자기 신문에 실어 조셉 스미스가 판권을 행사해야 했다. 1830년 3월 26일 제본을 마친 몰몬경 초판이 인쇄소 1층에서 판매되기 시작했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 인쇄와 출판",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/printing-and-publishing-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 2. 팔마이라-맨체스터, 1820~1831",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-colesville-branch",
+    "placeId": "colesville-ny",
+    "collection": "dc",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "콜스빌의 침례와 첫 지부",
+    "text": "1830년 6월 말 콜스빌에서 침례식을 준비했으나 밤사이 누군가 둑을 무너뜨렸다. 조셉 스미스는 체포되어 두 번 재판을 받고 풀려났으며, 그해 여름 에머와 함께 다시 와서 성도들에게 확인 의식을 베풀었다. 교회 역사 지도 3에 따르면 1830년 조셉 나이트 일세의 집에서 교회의 첫 지부가 조직되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-pioneers-fort-laramie",
+    "placeId": "fort-laramie-wy",
+    "collection": "dc",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "선발대, 포트래러미에 이르다",
+    "text": "1847년 6월 초 브리검 영의 선발대는 포트래러미에 이르러 플랫강을 남쪽으로 건너 오리건 트레일을 따라갔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1979년 9월: “The Mormon Pioneer Trail, 1846–47” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/09/the-mormon-pioneer-trail-1846-47?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-pioneers-chimney-rock",
+    "placeId": "chimney-rock-ne",
+    "collection": "dc",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "개척자들이 본 침니 록",
+    "text": "1847년 5월 20일 애시 할로를 지난 선발대는 곧 코트하우스 록과 침니 록을 보았다. 그 근처에서 그들은 처음으로 대평원 원주민인 수족 무리를 만났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1979년 9월: “The Mormon Pioneer Trail, 1846–47” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/09/the-mormon-pioneer-trail-1846-47?lang=eng"
+      }
+    ]
   }
 ]
