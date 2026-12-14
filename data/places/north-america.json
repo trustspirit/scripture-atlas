@@ -58,9 +58,16 @@
       43.06388889
     ],
     "certainty": "known",
-    "summary": "스미스 가족이 버몬트를 떠나 정착한 뉴욕주의 마을.",
-    "background": "조셉 스미스—역사는 조셉이 아홉 살 무렵 부친이 가족과 함께 버몬트를 떠나 뉴욕주 팔마이라로 이사했고, 약 사 년 뒤 팔마이라 남쪽의 맨체스터로 옮겼다고 기록한다. 「성도들」 1권 1장은 1816년의 흉작이 이 이주의 배경이었다고 설명한다. BYU의 Holzapfel은 부친이 1816년 여름에 먼저 팔마이라 일대로 갔고 가족이 같은 해 뒤따랐다고 정리하며, 1816년을 '여름 없는 해'로 소개한다.",
-    "photos": [],
+    "summary": "스미스 가족이 버몬트를 떠나 정착한 뉴욕주의 마을, 1829~1830년 이곳의 이 비 그랜딘 인쇄소에서 몰몬경 초판이 인쇄되었다.",
+    "background": "조셉 스미스—역사는 조셉이 아홉 살 무렵 부친이 가족과 함께 버몬트를 떠나 뉴욕주 팔마이라로 이사했고, 약 사 년 뒤 팔마이라 남쪽의 맨체스터로 옮겼다고 기록한다. 「성도들」 1권 1장은 1816년의 흉작이 이 이주의 배경이었다고 설명한다. BYU의 Holzapfel은 부친이 1816년 여름에 먼저 팔마이라 일대로 갔고 가족이 같은 해 뒤따랐다고 정리하며, 1816년을 '여름 없는 해'로 소개한다. 교회 역사 지도 2는 팔마이라의 이 비 그랜딘 인쇄소에서 1829~1830년 몰몬경 5,000부가 인쇄되었다고 설명한다. 교회 역사 주제에 따르면 그랜딘은 처음에 인쇄를 거절했지만, 마틴 해리스가 농장 일부를 담보로 잡고 1829년 8월 계약을 맺었다. 올리버 카우드리가 인쇄용 사본을 만들었고, 하이럼 스미스는 원고를 조금씩 식자공 존 길버트에게 전했다.",
+    "photos": [
+      {
+        "file": "Grandin Building May 2010.jpg",
+        "author": "JonRidinger (원본), Mangoman88 (파생 작업)",
+        "license": "CC BY 3.0",
+        "caption": "팔마이라의 그랜딘 빌딩 (2010년)"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 조셉 스미스—역사 1:1~26",
@@ -83,6 +90,18 @@
       {
         "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
         "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 2. 팔마이라-맨체스터, 1820~1831",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 인쇄와 출판",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/printing-and-publishing-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
       }
     ],
     "modern": {
@@ -760,7 +779,7 @@
     ],
     "certainty": "known",
     "summary": "1839년부터 1846년까지 성도들이 모여 성전을 지은 미시시피 강가의 도시, 옛 이름은 커머스.",
-    "background": "미주리에서 쫓겨난 성도들은 퀸시 일대에 피난처를 마련한 뒤 미시시피 강가의 커머스와 주변 땅을 사들였고, 조셉 스미스는 이곳을 나부로 개칭했다. 교리와 성약 124편은 1841년 1월 19일 나부에서 받은 계시로, 성전을 다시 지으라는 명령을 담고 있다. 교회 역사 주제에 따르면 전성기의 인구는 1만 명에 가까웠고, 1842년 3월 17일 상호부조회가 조직되었으며 죽은 자를 위한 침례가 처음 집행되었다. 1846년 2월부터 성도들은 집과 성전을 뒤로하고 서쪽으로 떠났다.",
+    "background": "미주리에서 쫓겨난 성도들은 퀸시 일대에 피난처를 마련한 뒤 미시시피 강가의 커머스와 주변 땅을 사들였고, 조셉 스미스는 이곳을 나부로 개칭했다. 교리와 성약 124편은 1841년 1월 19일 나부에서 받은 계시로, 성전을 다시 지으라는 명령을 담고 있다. 교회 역사 주제에 따르면 전성기의 인구는 1만 명에 가까웠고, 1842년 3월 17일 상호부조회가 조직되었으며 죽은 자를 위한 침례가 처음 집행되었다. 1846년 2월부터 성도들은 집과 성전을 뒤로하고 서쪽으로 떠났다. 교회 역사 주제에 따르면 나부 성전 부지는 1840년에 확보되었고, 성전은 회원들의 십일조와 노동 기부로 5년 넘게 지어졌다. 성전 공사 중에 조셉 스미스는 죽은 자를 위한 침례, 영원한 결혼, 엔다우먼트를 소개했고, 노동력을 나누기 위해 처음으로 와드가 조직되었다. 성도들이 떠난 뒤 성전은 1848년 방화로 불탔고 1850년 토네이도로 석조 벽 대부분이 무너졌으며, 2002년 옛 터에 다시 지어 헌납되었다.",
     "photos": [
       {
         "file": "Nauvoo Temple01.jpg",
@@ -777,10 +796,6 @@
       {
         "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 125~128편",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/45-doctrine-and-covenants-125-128?lang=kor"
-      },
-      {
-        "label": "교회 · 교회 역사 주제: 나부 성전",
-        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-temple?lang=kor"
       },
       {
         "label": "교회 · 교회 사적지 사진 15. 나부 성전",
@@ -819,6 +834,14 @@
       {
         "label": "좌표 · Wikipedia: Nauvoo, Illinois (영문)",
         "url": "https://en.wikipedia.org/wiki/Nauvoo,_Illinois"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
       }
     ],
     "modern": {
@@ -959,24 +982,26 @@
     ],
     "certainty": "known",
     "certaintyNote": "지도의 점은 성전 부지(템플 스퀘어)이다.",
-    "summary": "1847년 7월 24일 브리검 영이 이끈 선발 부대가 도착해 성도들의 새 집합지가 된 계곡.",
-    "background": "교회 역사 주제는 1845년 가을 교회 지도자들이 그레이트솔트레이크 지역에 관심을 두었고, 브리검 영이 인솔한 선발 부대가 1847년 7월 24일 솔트레이크 계곡에 도착했다고 설명한다. 브리검 영은 조셉 스미스의 시온의 도시 도면에서 영감을 받아 바둑판 모양의 도시를 계획하고 중앙에 성전 부지를 남겨 두게 했다. 교회 사적지 사진 설명은 첫 개척 부대가 들어오고 며칠 뒤 브리검 영이 성전 부지를 정했다고 전한다. 이후 솔트레이크시티는 전 세계 교회 본부의 본거지가 되었다.",
+    "summary": "1847년 7월 24일 브리검 영이 이끈 선발 부대가 도착해 성도들의 새 집합지가 된 계곡, 중앙의 템플 스퀘어에 솔트레이크 성전이 1893년 헌납되었다.",
+    "background": "교회 역사 주제는 1845년 가을 교회 지도자들이 그레이트솔트레이크 지역에 관심을 두었고, 브리검 영이 인솔한 선발 부대가 1847년 7월 24일 솔트레이크 계곡에 도착했다고 설명한다. 브리검 영은 조셉 스미스의 시온의 도시 도면에서 영감을 받아 바둑판 모양의 도시를 계획하고 중앙에 성전 부지를 남겨 두게 했다. 교회 사적지 사진 설명은 첫 개척 부대가 들어오고 며칠 뒤 브리검 영이 성전 부지를 정했다고 전한다. 이후 솔트레이크시티는 전 세계 교회 본부의 본거지가 되었다. 솔트레이크 성전은 1853년 2월 14일 기공식을 하고 4월 6일 초석을 헌납하며 시작되었다. 트루먼 오 에인절이 브리검 영과 함께 설계했고, 성도들은 지역의 화강암으로 40년 동안 성전을 지어 1892년 4월 6일 동쪽 중앙 첨탑에 모로나이 천사상을 올리는 관석 의식을 거행한 뒤 1893년 4월 6일 헌납했다.",
     "photos": [
       {
         "file": "Temple Square, Salt Lake City, 1899 retouched.jpg",
         "author": "William Henry Jackson",
         "license": "Public domain",
         "caption": "1899년의 템플 스퀘어"
+      },
+      {
+        "file": "Salt Lake Temple, Utah - Sept 2004-2.jpg",
+        "author": "Diliff (원본), Entheta (파생 작업)",
+        "license": "CC BY 2.5",
+        "caption": "솔트레이크 성전 (2004년)"
       }
     ],
     "links": [
       {
         "label": "교회 · 교회 역사 주제: 개척자의 집단 이주",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/pioneer-trek?lang=kor"
-      },
-      {
-        "label": "교회 · 교회 역사 주제: 솔트레이크 성전",
-        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=kor"
       },
       {
         "label": "교회 · 경전 안내서: 영, 브리검",
@@ -999,6 +1024,18 @@
       {
         "label": "좌표 · Wikipedia: Temple Square (영문)",
         "url": "https://en.wikipedia.org/wiki/Temple_Square"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 솔트레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=kor"
+      },
+      {
+        "label": "교회 · Church History Topics: Salt Lake Temple (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 44장 “복된 평화”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/44-blessed-peace?lang=kor"
       }
     ],
     "modern": {
@@ -1687,143 +1724,6 @@
       "nameEn": "Norwich, Vermont",
       "country": "미국",
       "note": "버몬트주 윈저 군. 교회 역사 지도 1의 표기는 “놀위치”."
-    }
-  },
-  {
-    "id": "nauvoo-temple-il",
-    "nameKo": "나부 성전",
-    "nameEn": "Nauvoo Temple",
-    "coord": [
-      -91.38456,
-      40.55042
-    ],
-    "certainty": "known",
-    "summary": "성도들이 나부를 떠나기 직전 완공한 성전, 2002년 옛 터에 다시 지어 헌납되었다.",
-    "background": "교회 역사 주제에 따르면 나부의 성전 부지는 1840년에 확보되었고, 회원들의 십일조와 노동 기부로 5년 넘게 지어졌다. 성전 공사 중에 조셉 스미스는 죽은 자를 위한 침례, 영원한 결혼, 엔다우먼트를 소개했고, 성전은 이 의식들을 행할 수 있도록 설계되었다. 노동력을 나누기 위해 처음으로 와드가 조직되었고 상호부조회도 이 무렵 시작되었다. 성도들이 떠난 뒤 1848년 방화로 불탔으며, 1850년 토네이도로 석조 벽 대부분이 무너졌다.",
-    "photos": [],
-    "links": [
-      {
-        "label": "교회 · 교회 사적지 사진 15. 나부 성전",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-15?lang=kor"
-      }
-    ],
-    "sources": [
-      {
-        "label": "교회 · 교회 역사 주제: 나부 성전",
-        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-temple?lang=kor"
-      },
-      {
-        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
-        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
-      },
-      {
-        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
-      },
-      {
-        "label": "좌표 · Wikipedia: Nauvoo Illinois Temple (영문)",
-        "url": "https://en.wikipedia.org/wiki/Nauvoo_Illinois_Temple"
-      }
-    ],
-    "modern": {
-      "nameKo": "일리노이 나부 성전",
-      "nameEn": "Nauvoo Illinois Temple",
-      "country": "미국",
-      "note": "일리노이주 나부, 옛 성전 터에 2002년 재건."
-    }
-  },
-  {
-    "id": "salt-lake-temple-ut",
-    "nameKo": "솔트레이크 성전",
-    "nameEn": "Salt Lake Temple",
-    "coord": [
-      -111.89194,
-      40.77056
-    ],
-    "certainty": "known",
-    "summary": "1853년에 기공해 40년 만인 1893년 4월 6일 헌납된 템플 스퀘어의 화강암 성전.",
-    "background": "교회 역사 주제에 따르면 1847년 7월 솔트레이크 계곡에 도착한 직후 브리검 영은 성전이 세워질 장소를 시현으로 보았다. 1853년 2월 14일 기공식을 하고 4월 6일 초석을 헌납했으며, 트루먼 오 에인절이 브리검 영과 함께 설계했다. 성도들은 지역의 화강암으로 성전을 지었고, 1892년 4월 6일 동쪽 중앙 첨탑에 모로나이 천사상을 올리는 관석 의식을 거행했다.",
-    "photos": [
-      {
-        "file": "Salt Lake Temple, Utah - Sept 2004-2.jpg",
-        "author": "Diliff (원본), Entheta (파생 작업)",
-        "license": "CC BY 2.5",
-        "caption": "솔트레이크 성전 (2004년)"
-      }
-    ],
-    "links": [
-      {
-        "label": "교회 · 교회 사적지 사진 18. 솔트레이크 성전",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-18?lang=kor"
-      }
-    ],
-    "sources": [
-      {
-        "label": "교회 · 교회 역사 주제: 솔트레이크 성전",
-        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=kor"
-      },
-      {
-        "label": "교회 · Church History Topics: Salt Lake Temple (영문)",
-        "url": "https://www.churchofjesuschrist.org/study/history/topics/salt-lake-temple?lang=eng"
-      },
-      {
-        "label": "교회 · 복음 자료실: 「성도들」 2권 44장 “복된 평화”",
-        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/44-blessed-peace?lang=kor"
-      },
-      {
-        "label": "좌표 · Wikipedia: Salt Lake Temple (영문)",
-        "url": "https://en.wikipedia.org/wiki/Salt_Lake_Temple"
-      }
-    ],
-    "modern": {
-      "nameKo": "솔트레이크 성전",
-      "nameEn": "Salt Lake Temple",
-      "country": "미국",
-      "note": "유타주 솔트레이크시티 템플 스퀘어."
-    }
-  },
-  {
-    "id": "grandin-building-ny",
-    "nameKo": "이 비 그랜딘 인쇄소",
-    "nameEn": "E. B. Grandin Building",
-    "coord": [
-      -77.23064,
-      43.06379
-    ],
-    "certainty": "known",
-    "summary": "1829~1830년 몰몬경 초판 5,000부가 인쇄된 팔마이라의 인쇄소.",
-    "background": "교회 역사 지도 2는 이 비 그랜딘 인쇄소에서 1829~1830년 몰몬경 5,000부가 인쇄되었다고 설명한다. 교회 역사 주제에 따르면 그랜딘은 처음에 인쇄를 거절했지만, 마틴 해리스가 농장 일부를 담보로 잡고 1829년 8월 계약을 맺었다. 올리버 카우드리가 인쇄용 사본을 만들었고, 하이럼 스미스는 원고를 조금씩 식자공 존 길버트에게 전했다.",
-    "photos": [
-      {
-        "file": "Grandin Building May 2010.jpg",
-        "author": "JonRidinger (원본), Mangoman88 (파생 작업)",
-        "license": "CC BY 3.0",
-        "caption": "팔마이라의 그랜딘 빌딩 (2010년)"
-      }
-    ],
-    "sources": [
-      {
-        "label": "교회 · 교회 역사 지도 2. 팔마이라-맨체스터, 1820~1831",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-2?lang=kor"
-      },
-      {
-        "label": "교회 · 교회 역사 주제: 몰몬경의 인쇄와 출판",
-        "url": "https://www.churchofjesuschrist.org/study/history/topics/printing-and-publishing-the-book-of-mormon?lang=kor"
-      },
-      {
-        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
-        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
-      },
-      {
-        "label": "좌표 · Wikipedia: Book of Mormon Historic Publication Site (영문)",
-        "url": "https://en.wikipedia.org/wiki/Book_of_Mormon_Historic_Publication_Site"
-      }
-    ],
-    "modern": {
-      "nameKo": "몰몬경 출판 유적지 (그랜딘 빌딩)",
-      "nameEn": "Book of Mormon Historic Publication Site",
-      "country": "미국",
-      "note": "뉴욕주 팔마이라 시내."
     }
   },
   {
