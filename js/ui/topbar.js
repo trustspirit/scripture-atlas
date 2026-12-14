@@ -41,7 +41,7 @@ export function modesEl(ds, index, store, cls) {
 export function renderTopbar(root, ds, index, store, map) {
   const search = el('input', {
     class: 'search__input', type: 'search', autocomplete: 'off',
-    placeholder: '여정, 장소, 오늘날 지명, 성구 검색 (예: 행 17)', 'aria-label': '여정, 장소, 오늘날 지명, 성구, 「성도들」 장 제목 검색',
+    placeholder: '여정, 장소, 오늘날 지명, 성구 검색 (예: 행 17)', 'aria-label': '여정, 장소, 오늘날 지명, 성구, 「성도들」 장 제목, 찬송가 제목 검색',
   });
   search.addEventListener('input', () => store.set({ query: search.value }));
 
