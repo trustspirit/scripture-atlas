@@ -1188,5 +1188,39 @@
       "country": "미국",
       "note": "유타주 세인트조지"
     }
+  },
+  {
+    "id": "locust-creek-ia",
+    "nameKo": "로커스트크리크 야영지",
+    "nameEn": "Locust Creek camp, Iowa",
+    "coord": [
+      -93.1574,
+      40.64685
+    ],
+    "certainty": "known",
+    "certaintyNote": "지도의 점은 두 번째 야영지 맞은편의 타프 묘지(안내판이 있는 곳)이며, 실제 야영지는 길 건너 사유지에 있다.",
+    "summary": "1846년 4월 이스라엘 진영이 비를 피해 머문 아이오와 남부의 개울가 야영지. 윌리엄 클레이튼이 이곳에서 찬송가를 지었다.",
+    "background": "「성도들」 2권 2장에 따르면 1846년 3월 1일 슈거 크리크를 떠난 성도들은 그칠 줄 모르는 비와 진흙탕 때문에 계획보다 크게 늦어졌고, 4월 6일 브리검 영은 진흙탕 속에서 성도들이 로커스트크리크로 가도록 도왔다. 미국 국립공원관리청에 따르면 이스라엘 진영은 4월 6~12일과 13~15일 두 차례 이 개울가에 진을 쳤으며, 두 번째 야영지는 지금의 타프 묘지 맞은편 능선이다. 진영의 서기 윌리엄 클레이튼은 4월 15일 이곳에서 찬송가 ‘성도들아 두려울 것 없다’의 가사를 썼다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 2장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/02-glory-enough?lang=kor"
+      },
+      {
+        "label": "기타 · 미국 국립공원관리청: Locust Creek Campsite (영문)",
+        "url": "https://www.nps.gov/places/locust-creek-campsite.htm"
+      },
+      {
+        "label": "좌표 · OpenStreetMap: Tharp Cemetery",
+        "url": "https://www.openstreetmap.org/way/863222819"
+      }
+    ],
+    "modern": {
+      "nameKo": "타프 묘지 맞은편 (시모어 남서쪽)",
+      "nameEn": "Locust Creek campsite near Tharp Cemetery",
+      "country": "미국",
+      "note": "아이오와주 웨인군. 야영지는 사유지라 공개되지 않는다."
+    }
   }
 ]

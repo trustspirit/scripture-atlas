@@ -165,5 +165,38 @@
       "country": "스위스",
       "note": "베른 근교 Zollikofen"
     }
+  },
+  {
+    "id": "manchester",
+    "nameKo": "맨체스터",
+    "nameEn": "Manchester, England",
+    "coord": [
+      -2.24528,
+      53.47944
+    ],
+    "certainty": "known",
+    "summary": "1840년 교회의 영국 정기 간행물 「밀레니얼 스타」와 맨체스터 찬송가집이 처음 나온 잉글랜드 북서부의 도시.",
+    "background": "교회의 잉글랜드 연대기에 따르면 1840년 5월 27일 맨체스터에서 「밀레니얼 스타」 첫 호가 발행되었다. 교회 역사 주제 ‘찬송가’는 같은 해 브리검 영, 팔리 피 프랫, 존 테일러의 지도 아래 맨체스터에서 찬송가집이 발행되었고, 이 찬송가집이 1890년까지 영국에서 계속 발행되었으며 유타로 이민 온 성도들이 이를 가지고 왔다고 설명한다. 1960년에는 유럽 최초의 스테이크인 맨체스터 잉글랜드 스테이크가 조직되었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · Global Histories: England Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 찬송가",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hymns?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Manchester (영문)",
+        "url": "https://en.wikipedia.org/wiki/Manchester"
+      }
+    ],
+    "modern": {
+      "nameKo": "맨체스터",
+      "nameEn": "Manchester",
+      "country": "영국",
+      "note": "잉글랜드 그레이터맨체스터."
+    }
   }
 ]

@@ -17,6 +17,7 @@ test('buildReview covers real data and tolerates empty collections', () => {
   const md = buildReview(ds, ds.collections);
   assert.match(md, /## 검증 체크리스트/);
   assert.match(md, /## 직접 인용/);
-  assert.match(md, /v1에 데이터 없음/);
   assert.ok(!md.includes('undefined'));
+  // Every collection has data now; an emptied one must still render a placeholder.
+  assert.match(buildReview({ ...ds, hymns: [] }, ds.collections), /v1에 데이터 없음/);
 });

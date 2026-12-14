@@ -107,6 +107,8 @@ test('invalid certainty enums', () => {
 test('invalid hymn kind', () => {
   const h = { id: 'h1', titleKo: '', titleEn: '', numbers: {}, author: '', places: [{ placeId: 'p1', kind: 'sung', note: '' }], story: '', sources: src };
   assert.ok(has(validate(ds({ hymns: [h] })), 'invalid kind: sung in hymn h1'));
+  const ok = { ...h, places: ['written', 'setting', 'history'].map(kind => ({ placeId: 'p1', kind, note: '' })) };
+  assert.ok(!validate(ds({ hymns: [ok] })).some(e => e.includes('hymn h1')));
 });
 
 test('journey stop eventId must exist', () => {

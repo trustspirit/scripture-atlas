@@ -1,7 +1,9 @@
 import { videoKind, relatedGroup } from './related.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
-const HYMN_KINDS = ['written', 'setting'];
+// written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
+// happened here (first sung, first published, sung at an event).
+const HYMN_KINDS = ['written', 'setting', 'history'];
 const MODES = ['land', 'sea', 'river'];
 const VIEWS = ['map', 'schematic'];
 

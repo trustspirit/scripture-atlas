@@ -1,1 +1,619 @@
-[]
+[
+  {
+    "id": "come-come-ye-saints",
+    "titleKo": "성도들아 두려울 것 없다",
+    "titleEn": "Come, Come, Ye Saints",
+    "numbers": {
+      "ko": 16
+    },
+    "author": "William Clayton",
+    "composer": "영국 민속 음악",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=kor",
+    "places": [
+      {
+        "placeId": "locust-creek-ia",
+        "kind": "written",
+        "note": "1846년 4월 15일 아침, 이스라엘 진영의 야영지에서 가사를 씀"
+      }
+    ],
+    "story": "나부를 떠나 아이오와를 건너던 이스라엘 진영의 서기 윌리엄 클레이튼이 1846년 4월 15일 아침 로커스트크리크 야영지에서 이 찬송가를 지었다. 나부에 남아 있던 아내 디앤타가 아들을 낳았다는 소식이 진영에 전해진 직후였다. 이 노래는 서부로 향하는 성도들이 행진하며 즐겨 부르는 노래가 되었다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 16장 “성도들아 두려울 것 없다”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/come-come-ye-saints?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 2장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/02-glory-enough?lang=kor"
+      },
+      {
+        "label": "기타 · 미국 국립공원관리청: Locust Creek Campsite (영문)",
+        "url": "https://www.nps.gov/places/locust-creek-campsite.htm"
+      }
+    ]
+  },
+  {
+    "id": "o-my-father",
+    "titleKo": "오 높은 영광 보좌에",
+    "titleEn": "O My Father",
+    "numbers": {
+      "ko": 139
+    },
+    "author": "Eliza R. Snow",
+    "composer": "James McGranahan",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/o-my-father?lang=kor",
+    "places": [
+      {
+        "placeId": "nauvoo-il",
+        "kind": "written",
+        "note": "1845년 10월 나부에서 씀. 그녀가 나부에서 쓴 마지막 시"
+      }
+    ],
+    "story": "엘리자 알 스노우가 1845년 10월 나부에서 쓴 시로, ‘조셉의 도시, 1845년 10월’이라는 서명과 함께 그해 11월 15일 「타임스 앤드 시즌스」에 실렸다. 1851년 처음 찬송가로 출판되었고, 1887년 그녀의 장례식에서도 합창단이 이 찬송가를 불렀다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 139장 “오 높은 영광 보좌에”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/o-my-father?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사가 출판부: “Eliza R. Snow, ‘My Father in Heaven,’ October 1845” (영문)",
+        "url": "https://www.churchhistorianspress.org/the-first-fifty-years-of-relief-society/part-1/1-14?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 엘리자 알 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "the-spirit-of-god",
+    "titleKo": "타는 듯한 하나님의 영",
+    "titleEn": "The Spirit of God",
+    "numbers": {
+      "ko": 31
+    },
+    "author": "William W. Phelps",
+    "composer": "미상(1844년경)",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/the-spirit-of-god?lang=kor",
+    "places": [
+      {
+        "placeId": "kirtland-oh",
+        "kind": "history",
+        "note": "1836년 3월 27일 커틀랜드 성전 헌납식에서 합창단이 부름"
+      }
+    ],
+    "story": "윌리엄 더블유 펠프스의 시로, 1836년 1월 커틀랜드에서 발행되던 「메신저 앤드 애드버킷」에 실렸고 에머 스미스가 선정한 교회의 첫 찬송가집 마지막 곡(90번)이 되었다. 1836년 3월 27일 커틀랜드 성전 헌납식에서 조셉 스미스의 헌납 기도가 끝나자 합창단이 이 찬송가를 불렀다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 31장 “타는 듯한 하나님의 영”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/the-spirit-of-god?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 1권 20장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/20-do-not-cast-me-off?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 1권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/21-the-spirit-of-god?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Van Orden, “Prolific Hymnist” (We’ll Sing and We’ll Shout, 영문)",
+        "url": "https://rsc.byu.edu/well-sing-well-shout/prolific-hymnist"
+      }
+    ]
+  },
+  {
+    "id": "praise-to-the-man",
+    "titleKo": "찬양해 여호와와 대화한 사람",
+    "titleEn": "Praise to the Man",
+    "numbers": {
+      "ko": 18
+    },
+    "author": "William W. Phelps",
+    "composer": "스코틀랜드 민속 음악",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/praise-to-the-man?lang=kor",
+    "places": [
+      {
+        "placeId": "carthage-il",
+        "kind": "setting",
+        "note": "1844년 카테지 감옥에서 순교한 조셉 스미스를 기리는 노래(교리와 성약 135편)"
+      }
+    ],
+    "story": "윌리엄 더블유 펠프스가 1844년 조셉 스미스의 순교 뒤에 지은 시로, 그해 8월 1일 「타임스 앤드 시즌스」에 ‘조셉 스미스’라는 제목으로 처음 실렸다. 1845년 처음 찬송가집에 실린 뒤 거의 모든 후기 성도 찬송가집에 수록되었다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 18장 “찬양해 여호와와 대화한 사람”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/praise-to-the-man?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Van Orden, “Prolific Hymnist” (We’ll Sing and We’ll Shout, 영문)",
+        "url": "https://rsc.byu.edu/well-sing-well-shout/prolific-hymnist"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉과 하이럼 스미스의 죽음",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/deaths-of-joseph-and-hyrum-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "a-poor-wayfaring-man-of-grief",
+    "titleKo": "슬픔에 잠긴 나그네",
+    "titleEn": "A Poor Wayfaring Man of Grief",
+    "numbers": {
+      "ko": 30
+    },
+    "author": "James Montgomery",
+    "composer": "George Coles",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/a-poor-wayfaring-man-of-grief?lang=kor",
+    "places": [
+      {
+        "placeId": "carthage-il",
+        "kind": "history",
+        "note": "1844년 6월 27일 카테지 감옥에서 존 테일러가 부름"
+      }
+    ],
+    "story": "제임스 몽고메리가 쓴 영국 찬송가로, 당시 성도들 사이에서 널리 불렸다. 1844년 6월 27일 카테지 감옥에서 존 테일러가 분위기를 누그러뜨리려 이 노래를 불렀고, 하이럼 스미스의 청으로 한 번 더 불렀다. 그날 오후 조셉과 하이럼은 폭도에게 목숨을 잃었다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 30장 “슬픔에 잠긴 나그네”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/a-poor-wayfaring-man-of-grief?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 1권 44장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/44-a-lamb-to-the-slaughter?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "how-firm-a-foundation",
+    "titleKo": "굳도다 그 기초",
+    "titleEn": "How Firm a Foundation",
+    "numbers": {
+      "ko": 35
+    },
+    "author": "Robert Keen(추정)",
+    "composer": "J. Ellis(추정)",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/how-firm-a-foundation?lang=kor",
+    "places": [
+      {
+        "placeId": "hauns-mill-mo",
+        "kind": "history",
+        "note": "1838년 학살 뒤 아만다 스미스가 기도 끝에 이 찬송가의 가사를 들음"
+      }
+    ],
+    "story": "1838년 혼즈밀 학살로 남편과 아들을 잃은 아만다 스미스는 다친 아들 앨마 때문에 정착촌을 떠나지 못했다. 「성도들」은 그녀가 숨어서 기도를 마치자 이 찬송가 가사를 되풀이하는 음성이 들려 힘을 얻었다고 전한다. 얼마 뒤 앨마는 걸을 수 있게 되었고 가족은 일리노이로 떠났다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 35장 “굳도다 그 기초”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/how-firm-a-foundation?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 1권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-smiths-first-prayer",
+    "titleKo": "조셉 스미스의 첫 번째 기도",
+    "titleEn": "Joseph Smith’s First Prayer",
+    "numbers": {
+      "ko": 24
+    },
+    "author": "George Manwaring",
+    "composer": "Sylvanus Billings Pond, A. C. Smyth 개작",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/joseph-smiths-first-prayer?lang=kor",
+    "places": [
+      {
+        "placeId": "sacred-grove",
+        "kind": "setting",
+        "note": "1820년 이른 봄 숲에서 있었던 첫번째 시현(조셉 스미스—역사 1:14–20)"
+      }
+    ],
+    "story": "조지 맨워링이 가사를 쓴 찬송가로, 소년 조셉 스미스가 숲에 들어가 기도하고 시현을 받은 일을 노래한다. 찬송가에 실린 성구 참조는 조셉 스미스—역사 1:14–20, 25과 야고보서 1:5이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 24장 “조셉 스미스의 첫 번째 기도”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/joseph-smiths-first-prayer?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "an-angel-from-on-high",
+    "titleKo": "하늘에서 온 천사",
+    "titleEn": "An Angel from on High",
+    "numbers": {
+      "ko": 28
+    },
+    "author": "Parley P. Pratt",
+    "composer": "John E. Tullidge",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/an-angel-from-on-high?lang=kor",
+    "places": [
+      {
+        "placeId": "hill-cumorah-ny",
+        "kind": "setting",
+        "note": "가사에 나오는, 거룩한 기록이 감추어져 있던 쿠모라 산(조셉 스미스—역사 1:30–34, 교리와 성약 128:20)"
+      }
+    ],
+    "story": "팔리 피 프랫이 쓴 찬송가로, 천사가 하늘에서 내려와 쿠모라 산에 감추어진 거룩한 기록을 알려 준 회복의 사건을 노래한다. 찬송가에 실린 성구 참조는 모로나이가 조셉 스미스에게 금판에 관해 알려 준 조셉 스미스—역사 1:30–34과 교리와 성약 128:20이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 28장 “하늘에서 온 천사”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/an-angel-from-on-high?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "the-morning-breaks",
+    "titleKo": "동트니 날이 밝는다",
+    "titleEn": "The Morning Breaks",
+    "numbers": {
+      "ko": 4
+    },
+    "author": "Parley P. Pratt",
+    "composer": "George Careless",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/the-morning-breaks?lang=kor",
+    "places": [
+      {
+        "placeId": "manchester",
+        "kind": "history",
+        "note": "1840년 5월 맨체스터에서 나온 「밀레니얼 스타」 창간호에 처음 실림"
+      }
+    ],
+    "story": "팔리 피 프랫의 시로, 1840년 5월 영국에서 교회가 펴낸 「밀레니얼 스타」 창간호 표지에 처음 실렸다. 같은 해 프랫이 준비한 맨체스터 찬송가집에서도 첫 곡이 되었고, 1985년 영어 찬송가에서도 1장이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 4장 “동트니 날이 밝는다”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/the-morning-breaks?lang=kor"
+      },
+      {
+        "label": "교회 · Church News: Weaver, “Elder Parley P. Pratt and ‘The Morning Breaks’” (2023, 영문)",
+        "url": "https://www.thechurchnews.com/living-faith/2023/3/18/23642792/sarah-jane-weaver-urgency-early-latter-day-saint-missionaries-parley-p-pratt-morning-breaks/"
+      },
+      {
+        "label": "교회 · Global Histories: England Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 찬송가",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hymns?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "redeemer-of-israel",
+    "titleKo": "이스라엘 구속주",
+    "titleEn": "Redeemer of Israel",
+    "numbers": {
+      "ko": 27
+    },
+    "author": "William W. Phelps, Joseph Swain 원작",
+    "composer": "Freeman Lewis",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/redeemer-of-israel?lang=kor",
+    "places": [
+      {
+        "placeId": "independence-mo",
+        "kind": "history",
+        "note": "1832년 6월 펠프스가 인디펜던스에서 펴낸 「이브닝 앤드 모닝 스타」 창간호에 실림"
+      }
+    ],
+    "story": "윌리엄 더블유 펠프스가 영국 찬송가 작가 조셉 스웨인의 1791년 찬송가를 바탕으로 크게 고쳐 쓴 찬송가다. 1832년 6월 펠프스가 미주리주 인디펜던스에서 펴낸 교회 신문 「이브닝 앤드 모닝 스타」 창간호에 실렸고, 교회의 첫 찬송가집에 6번으로 수록되었다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 27장 “이스라엘 구속주”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/redeemer-of-israel?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Van Orden, “Prolific Hymnist” (We’ll Sing and We’ll Shout, 영문)",
+        "url": "https://rsc.byu.edu/well-sing-well-shout/prolific-hymnist"
+      },
+      {
+        "label": "교회 · 「성도들」 1권 14장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 찬송가",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hymns?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "now-let-us-rejoice",
+    "titleKo": "우리 구원의 날을 함께 다 즐기세",
+    "titleEn": "Now Let Us Rejoice",
+    "numbers": {
+      "ko": 32
+    },
+    "author": "William W. Phelps",
+    "composer": "Henry Tucker",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/now-let-us-rejoice?lang=kor",
+    "places": [
+      {
+        "placeId": "independence-mo",
+        "kind": "history",
+        "note": "1833년 3월 인디펜던스의 「이브닝 앤드 모닝 스타」에 ‘Home’이라는 제목으로 실림"
+      }
+    ],
+    "story": "윌리엄 더블유 펠프스의 찬송가로, 1833년 3월 인디펜던스에서 발행되던 「이브닝 앤드 모닝 스타」에 ‘Home’이라는 제목으로 처음 실렸다. 교회의 첫 찬송가집에 18번으로 수록되었으며, 지금도 연차 대회에서 자주 불리는 펠프스 찬송가 가운데 하나다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 32장 “우리 구원의 날을 함께 다 즐기세”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/now-let-us-rejoice?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Van Orden, “Prolific Hymnist” (We’ll Sing and We’ll Shout, 영문)",
+        "url": "https://rsc.byu.edu/well-sing-well-shout/prolific-hymnist"
+      },
+      {
+        "label": "교회 · 「성도들」 1권 14장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "high-on-the-mountain-top",
+    "titleKo": "높은 산 언덕 위",
+    "titleEn": "High on the Mountain Top",
+    "numbers": {
+      "ko": 2
+    },
+    "author": "Joel H. Johnson",
+    "composer": "Ebenezer Beesley",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/high-on-the-mountain-top?lang=kor",
+    "places": [
+      {
+        "placeId": "salt-lake-valley",
+        "kind": "setting",
+        "note": "원래 제목은 ‘Deseret’. 개척자들이 계곡에 도착한 뒤인 1853년에 씀"
+      }
+    ],
+    "story": "조엘 에이치 존슨이 1853년에 쓴 시로, 원래 제목은 ‘Deseret’이었다. 개척자들이 1847년 솔트레이크 계곡에 도착한 뒤에 쓰였고, 1854년 에버니저 비즐리가 곡을 붙였다. 찬송가에 실린 성구 참조는 마지막 날에 주의 집의 산이 산들의 꼭대기에 굳게 서리라는 이사야 2:2–3이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 2장 “높은 산 언덕 위”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/high-on-the-mountain-top?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: High on the Mountain Top (영문)",
+        "url": "https://en.wikipedia.org/wiki/High_on_the_Mountain_Top"
+      }
+    ]
+  },
+  {
+    "id": "far-far-away-on-judeas-plains",
+    "titleKo": "저 멀리 유대의 넓은 들에",
+    "titleEn": "Far, Far Away on Judea’s Plains",
+    "numbers": {
+      "ko": 128
+    },
+    "author": "John Menzies Macfarlane",
+    "composer": "John Menzies Macfarlane",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/far-far-away-on-judeas-plains?lang=kor",
+    "places": [
+      {
+        "placeId": "st-george-ut",
+        "kind": "written",
+        "note": "1869년 겨울 세인트조지 합창단의 성탄 노래로 지음"
+      },
+      {
+        "placeId": "bethlehem",
+        "kind": "setting",
+        "note": "목자들이 천사의 소식을 듣고 아기 예수를 찾아간 일(누가복음 2:8–20)"
+      }
+    ],
+    "story": "세인트조지 정착에 함께한 합창단 지휘자 존 맥팔레인이 1869년 겨울, 자신의 합창단이 부를 성탄 노래를 원해 가사와 곡을 모두 지었다. 1889년 12월 15일 「주버나일 인스트럭터」에 처음 실렸고, 찬송가의 성구 참조는 누가복음 2:8–20이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 128장 “저 멀리 유대의 넓은 들에”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/far-far-away-on-judeas-plains?lang=kor"
+      },
+      {
+        "label": "교회 · 캐나다 교회 웹사이트: “Far Far Away on Judea’s Plains” (영문)",
+        "url": "https://ca.churchofjesuschrist.org/far-far-away-on-judeas-plains"
+      },
+      {
+        "label": "기타 · Wikipedia: Far, Far Away on Judea’s Plains (영문)",
+        "url": "https://en.wikipedia.org/wiki/Far,_Far_Away_on_Judea%27s_Plains"
+      }
+    ]
+  },
+  {
+    "id": "o-little-town-of-bethlehem",
+    "titleKo": "오 베들레헴 작은 골",
+    "titleEn": "O Little Town of Bethlehem",
+    "numbers": {
+      "ko": 136
+    },
+    "author": "Phillips Brooks",
+    "composer": "Lewis H. Redner",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/o-little-town-of-bethlehem?lang=kor",
+    "places": [
+      {
+        "placeId": "bethlehem",
+        "kind": "setting",
+        "note": "그리스도께서 나신 베들레헴(미가 5:2, 누가복음 2:4–16). 작사자가 1865년 방문함"
+      }
+    ],
+    "story": "필라델피아의 목사 필립스 브룩스가 1865년 베들레헴을 찾아간 경험에서 영감을 받아, 3년 뒤인 1868년 자기 교회의 성탄 주일학교 예배를 위해 쓴 시다. 교회 오르간 연주자 루이스 레드너가 곡을 붙였다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 136장 “오 베들레헴 작은 골”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/o-little-town-of-bethlehem?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: O Little Town of Bethlehem (영문)",
+        "url": "https://en.wikipedia.org/wiki/O_Little_Town_of_Bethlehem"
+      }
+    ]
+  },
+  {
+    "id": "silent-night",
+    "titleKo": "고요한 밤",
+    "titleEn": "Silent Night",
+    "numbers": {
+      "ko": 134
+    },
+    "author": "Joseph Mohr",
+    "composer": "Franz Gruber",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/silent-night?lang=kor",
+    "places": [
+      {
+        "placeId": "bethlehem",
+        "kind": "setting",
+        "note": "예수 그리스도께서 탄생하신 밤(누가복음 2:7–14)"
+      }
+    ],
+    "story": "오스트리아의 젊은 사제 요제프 모어가 1816년에 쓴 시에, 1818년 성탄 전야 오베른도르프 성 니콜라우스 교회 미사를 위해 프란츠 그루버가 곡을 붙였다. 이 노래는 그날 밤 그 교회에서 처음 불렸다. 찬송가에 실린 성구 참조는 누가복음 2:7–14과 앨마서 7:10–12이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 134장 “고요한 밤”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/silent-night?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Silent Night (영문)",
+        "url": "https://en.wikipedia.org/wiki/Silent_Night"
+      }
+    ]
+  },
+  {
+    "id": "while-shepherds-watched-their-flocks",
+    "titleKo": "목자가 밤에 양 지킬 때",
+    "titleEn": "While Shepherds Watched Their Flocks",
+    "numbers": {
+      "ko": 129
+    },
+    "author": "Nahum Tate",
+    "composer": "요크셔 캐럴(1800년경)",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/while-shepherds-watched-their-flocks?lang=kor",
+    "places": [
+      {
+        "placeId": "bethlehem",
+        "kind": "setting",
+        "note": "베들레헴 들판에서 양을 지키던 목자들(누가복음 2:8–14)"
+      }
+    ],
+    "story": "나훔 테이트가 누가복음 2:8–14을 바탕으로 쓴 가사에 1800년경의 요크셔 캐럴 곡조를 붙인 찬송가다. 밤에 양 떼를 지키던 목자들에게 천사가 구주의 탄생을 알린 장면을 노래한다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 129장 “목자가 밤에 양 지킬 때”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/while-shepherds-watched-their-flocks?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "master-the-tempest-is-raging",
+    "titleKo": "주여 큰 폭풍우 일고",
+    "titleEn": "Master, the Tempest Is Raging",
+    "numbers": {
+      "ko": 59
+    },
+    "author": "Mary Ann Baker",
+    "composer": "H. R. Palmer",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/master-the-tempest-is-raging?lang=kor",
+    "places": [
+      {
+        "placeId": "sea-of-galilee",
+        "kind": "setting",
+        "note": "예수께서 배에서 광풍을 잔잔하게 하신 일(마가복음 4:36–41)"
+      }
+    ],
+    "story": "메리 앤 베이커가 가사를, 에이치 아르 파머가 곡을 쓴 찬송가다. 찬송가에 실린 성구 참조는 예수께서 제자들과 배를 타고 가실 때 일어난 큰 광풍을 잔잔하게 하신 마태복음 8:23–27과 마가복음 4:36–41이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 59장 “주여 큰 폭풍우 일고”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/master-the-tempest-is-raging?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "there-is-a-green-hill-far-away",
+    "titleKo": "저 멀리 예루살렘 성",
+    "titleEn": "There Is a Green Hill Far Away",
+    "numbers": {
+      "ko": 112
+    },
+    "author": "Cecil Frances Alexander",
+    "composer": "John H. Gower",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/there-is-a-green-hill-far-away?lang=kor",
+    "places": [
+      {
+        "placeId": "golgotha",
+        "kind": "setting",
+        "note": "예수께서 성 가까운 곳에서 십자가에 못 박히신 일(요한복음 19:16–20)"
+      }
+    ],
+    "story": "세실 프랜시스 알렉산더가 어린이를 위해 쓴 찬송가로, 1848년 「Hymns for Little Children」에 처음 실렸다. 찬송가에 실린 성구 참조는 예수께서 골고다에서 십자가에 못 박히신 요한복음 19:16–20과 히브리서 13:12이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 112장 “저 멀리 예루살렘 성”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/there-is-a-green-hill-far-away?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: There Is a Green Hill Far Away (영문)",
+        "url": "https://en.wikipedia.org/wiki/There_Is_a_Green_Hill_Far_Away"
+      }
+    ]
+  },
+  {
+    "id": "upon-the-cross-of-calvary",
+    "titleKo": "갈보리 십자가 위에",
+    "titleEn": "Upon the Cross of Calvary",
+    "numbers": {
+      "ko": 116
+    },
+    "author": "Vilate Raile",
+    "composer": "Leroy J. Robertson",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/upon-the-cross-of-calvary?lang=kor",
+    "places": [
+      {
+        "placeId": "golgotha",
+        "kind": "setting",
+        "note": "갈보리에서 십자가에 못 박히신 일(누가복음 23:33, 46)"
+      }
+    ],
+    "story": "빌레이트 레일이 가사를, 르로이 제이 로버트슨이 곡을 쓴 후기 성도 찬송가로, 1948년 저작권(IRI)이 표기되어 있다. 찬송가에 실린 성구 참조는 누가복음 23:33, 46과 레이맨인 사무엘이 그리스도의 죽음을 예언한 힐라맨서 14:14–19이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 116장 “갈보리 십자가 위에”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/upon-the-cross-of-calvary?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nearer-my-god-to-thee",
+    "titleKo": "내 주를 가까이",
+    "titleEn": "Nearer, My God, to Thee",
+    "numbers": {
+      "ko": 96
+    },
+    "author": "Sarah F. Adams",
+    "composer": "Lowell Mason",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/nearer-my-god-to-thee?lang=kor",
+    "places": [
+      {
+        "placeId": "bethel",
+        "kind": "setting",
+        "note": "야곱이 돌을 베개 삼아 자다가 하늘에 닿은 사다리를 꿈에 본 곳(창세기 28:10–22)"
+      }
+    ],
+    "story": "사라 플라워 애덤스가 쓴 19세기 찬송가로, 야곱이 벧엘에서 하늘에 닿은 사다리를 꿈에 본 창세기 28장의 이야기를 다시 들려준다. 찬송가에 실린 성구 참조도 창세기 28:10–22과 교리와 성약 88:63이다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 96장 “내 주를 가까이”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/nearer-my-god-to-thee?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Nearer, My God, to Thee (영문)",
+        "url": "https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee"
+      }
+    ]
+  }
+]
