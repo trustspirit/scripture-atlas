@@ -1046,6 +1046,43 @@
     }
   },
   {
+    "id": "ithaca-ny",
+    "nameKo": "이타카 (코넬 대학교)",
+    "nameEn": "Ithaca, New York",
+    "coord": [
+      -76.4839,
+      42.4492
+    ],
+    "certainty": "known",
+    "summary": "한국 첫 지방부 회장이 된 김호직이 유학하며 복음을 받아들인 코넬 대학교가 있는 곳.",
+    "background": "교회의 『세계사: 대한민국』은 1949년 한국 정부가 김호직을 코넬 대학교로 파견했고, 연구실 동료였던 후기 성도 올리버 웨이맨이 그에게 몰몬경을 전했다고 기록한다. 김호직은 1951년 7월 29일 침례를 받았고 그해 가을 한국으로 돌아왔다. BYU의 『Encyclopedia of Mormonism』은 그가 1951년 뉴욕에서 교회에 들어왔다고 정리한다. 침례를 받은 정확한 장소는 이 자료들에 나오지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 개요",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-overview?lang=kor"
+      },
+      {
+        "label": "BYU · Encyclopedia of Mormonism: “Asia, the Church in” (영문)",
+        "url": "https://eom.byu.edu/index.php/Asia,_the_Church_in"
+      },
+      {
+        "label": "좌표 · Wikipedia: Cornell University (영문)",
+        "url": "https://en.wikipedia.org/wiki/Cornell_University"
+      }
+    ],
+    "modern": {
+      "nameKo": "이타카 (코넬 대학교)",
+      "nameEn": "Cornell University, Ithaca",
+      "country": "미국",
+      "note": "뉴욕주. 좌표는 코넬 대학교."
+    }
+  },
+  {
     "id": "hiram-oh",
     "nameKo": "하이럼 (존 존슨 농장)",
     "nameEn": "Hiram, Ohio (John Johnson Farm)",

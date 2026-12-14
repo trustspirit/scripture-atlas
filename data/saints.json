@@ -1493,14 +1493,36 @@
       1968
     ],
     "placeIds": [
-      "new-york-city"
+      "new-york-city",
+      "seoul"
     ],
-    "summary": "뉴욕 메트로폴리탄 미술관에서 조셉 스미스의 파피루스 조각이 확인된다.",
+    "summary": "뉴욕 메트로폴리탄 미술관에서 조셉 스미스의 파피루스 조각이 확인되고, 서울에서는 황근옥이 고아 소녀들을 돌본다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/10-time-is-crucial?lang=kor",
     "sources": [
       {
         "label": "교회 · 「성도들」 4권 10장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/10-time-is-crucial?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-11",
+    "volume": 4,
+    "chapter": 11,
+    "titleKo": "다른 나라에서",
+    "year": [
+      1968,
+      1969
+    ],
+    "placeIds": [
+      "seoul"
+    ],
+    "summary": "황근옥과 송죽원 소녀들의 노래 그룹이 한국과 미국에서 사랑받고, 소녀들을 돕는 텐더 애플즈 재단이 세워진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 11장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor"
       }
     ]
   },
@@ -1522,6 +1544,27 @@
       {
         "label": "교회 · 「성도들」 4권 15장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/15-the-joy-of-an-eternal-covenant?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-16",
+    "volume": 4,
+    "chapter": 16,
+    "titleKo": "오늘 하루만",
+    "year": [
+      1974,
+      1975
+    ],
+    "placeIds": [
+      "seoul"
+    ],
+    "summary": "1974년 황근옥이 서울에 새 보육원을 열고, 지방부 상호부조회 회장으로 여성들에게 성역을 베푼다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/16-just-this-day?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 16장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/16-just-this-day?lang=kor"
       }
     ]
   },
