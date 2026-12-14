@@ -2162,5 +2162,148 @@
         "url": "https://www.gutenberg.org/ebooks/46208"
       }
     ]
+  },
+  {
+    "id": "dc-lamanite-mission",
+    "collection": "dc",
+    "title": "레이맨인 선교 (페이에트에서 델라웨어 정착지까지)",
+    "year": [
+      1830,
+      1831
+    ],
+    "summary": "1830년 가을 올리버 카우드리, 피터 휘트머 이세, 팔리 피 프랫, 지바 피터슨이 레이맨인에게 복음을 전하라는 부름을 받고 페이에트를 떠났다(교성 28, 30, 32편). 그들은 버펄로 근처 캐터로거스 부족을 찾아가고, 커틀랜드에서 시드니 리그돈 등 많은 개종자를 얻은 뒤, 1830년 12월 미주리주 인디펜던스에 이르렀다. 1831년 1월 미주리 경계 너머 델라웨어 정착지를 찾아갔으나 정부 관계자의 경고로 선교는 중단되었다. 기록된 지점 사이의 선은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 레이맨인의 뿌리",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lamanite-identity?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "fayette-ny",
+        "eventId": "dc-lamanite-mission-call",
+        "note": "1830년 9–10월 부름 (교성 28, 30, 32)",
+        "mode": "land",
+        "via": [
+          [
+            -77.3,
+            42.95
+          ],
+          [
+            -77.95,
+            43
+          ],
+          [
+            -78.6,
+            42.95
+          ],
+          [
+            -78.88,
+            42.85
+          ]
+        ]
+      },
+      {
+        "placeId": "cattaraugus-ny",
+        "eventId": "dc-lamanite-cattaraugus",
+        "note": "버펄로 근처 캐터로거스 부족에게 몰몬경을 남김",
+        "mode": "land",
+        "via": [
+          [
+            -79.33,
+            42.48
+          ],
+          [
+            -80.08,
+            42.13
+          ],
+          [
+            -80.79,
+            41.87
+          ]
+        ]
+      },
+      {
+        "placeId": "kirtland-oh",
+        "eventId": "dc-lamanite-kirtland",
+        "note": "시드니 리그돈 등 개종 · 프레드릭 지 윌리엄스 합류",
+        "via": [
+          [
+            -82.6,
+            41
+          ],
+          [
+            -83.4,
+            40.6
+          ],
+          [
+            -86,
+            39.7
+          ],
+          [
+            -89,
+            39
+          ],
+          [
+            -91.8,
+            38.95
+          ],
+          [
+            -93.6,
+            39
+          ]
+        ],
+        "legNote": "오하이오주 중부에서 와이언도트 인디언에게 전도 · 미주리로 가는 증기선을 탐 (경유 항구와 증기선 구간은 확인한 기록에 없어 선은 대략적) · 1830년 12월 13일 인디펜던스 도착"
+      },
+      {
+        "placeId": "independence-mo",
+        "note": "1830년 12월 도착 · 두 사람은 일하며 경비를 마련",
+        "mode": "land"
+      },
+      {
+        "placeId": "delaware-lands-ks",
+        "eventId": "dc-lamanite-delaware",
+        "note": "1831년 1월 킥타위넌드 추장과 부족 위원회를 만남"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 28편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/28?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 30편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/30?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 10장 “모이다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 11장 “나의 율법을 받으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      },
+      {
+        "label": "교회 · 교리와 성약 학생 교재: 제32편 “The First Mission among the Lamanites” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Hyrum Smith, 3–4 March 1831 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-hyrum-smith-3-4-march-1831/2"
+      }
+    ]
   }
 ]

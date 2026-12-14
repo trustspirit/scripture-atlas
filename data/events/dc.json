@@ -1432,5 +1432,115 @@
         "url": "https://www.churchofjesuschrist.org/study/ensign/1979/09/the-mormon-pioneer-trail-1846-47?lang=eng"
       }
     ]
+  },
+  {
+    "id": "dc-lamanite-mission-call",
+    "placeId": "fayette-ny",
+    "collection": "dc",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "레이맨인에게 가는 선교사들의 부름",
+    "text": "1830년 9–10월 페이에트에서 받은 계시들에서 올리버 카우드리, 피터 휘트머 이세, 팔리 피 프랫, 지바 피터슨이 레이맨인에게 복음을 전하도록 부름받았다(교성 28, 30, 32편 머리말). 「성도들」 1권 9장은 이 선교가 미국 서부 국경 지역의 아메리칸 인디언에게 회복된 복음을 전하는 일이었으며, 시온 성이 그 주민들 가까이에 세워질 것이라는 약속과 함께였다고 전한다. 에머와 여성들은 선교사들의 옷을 지었다.",
+    "refs": [
+      "교성 28:8–10",
+      "교성 30:5–8",
+      "교성 32:1–3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 28편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/28?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 30편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/30?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-lamanite-cattaraugus",
+    "placeId": "cattaraugus-ny",
+    "collection": "dc",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "캐터로거스 부족에게 몰몬경을 전하다",
+    "text": "레이맨인 선교사들은 1830년 가을 뉴욕주 버펄로 근처의 캐터로거스 부족에게서 선교를 시작했다. 교리와 성약 학생 교재에 따르면 그들은 비교적 호의적으로 받아들여졌고, 몰몬경 몇 권을 남기고 서쪽으로 떠났다.",
+    "refs": [
+      "교성 32"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교리와 성약 학생 교재: 제32편 “The First Mission among the Lamanites” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-lamanite-kirtland",
+    "placeId": "kirtland-oh",
+    "collection": "dc",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "레이맨인 선교사들과 커틀랜드의 개종자들",
+    "text": "1830년 가을 서쪽으로 가던 선교사들은 팔리 피 프랫의 전 목사 시드니 리그돈을 만나려고 커틀랜드 근처에 머물렀다. 교회 역사 주제 「팔리 피 프랫」에 따르면 시드니와 피비 리그돈을 포함해 커틀랜드 주변의 100여 명이 교회에 들어왔다. 개종자 프레드릭 지 윌리엄스가 일행에 합류했고, 선교사들은 다시 서쪽으로 떠났다(「성도들」 1권 10장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 10장 “모이다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "교회 · 교리와 성약 학생 교재: 제32편 “The First Mission among the Lamanites” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-lamanite-delaware",
+    "placeId": "delaware-lands-ks",
+    "collection": "dc",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "델라웨어 추장 킥타위넌드를 찾아가다",
+    "text": "1831년 1월 올리버 카우드리와 팔리 피 프랫은 미주리 서쪽 경계 너머의 델라웨어 정착지에서 추장 킥타위넌드와 부족 위원회에 몰몬경을 소개했다. 추장은 선교사들에게 감사를 전했다. 그러나 허가 없이 인디언에게 전도하면 체포하겠다는 정부 관계자의 경고로 선교는 중단되었다. 올리버는 다른 선교사들과 인디펜던스에 남았고, 팔리는 허가를 얻고 보고하려고 동부로 돌아갔다(「성도들」 1권 11장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 11장 “나의 율법을 받으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Hyrum Smith, 3–4 March 1831 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-hyrum-smith-3-4-march-1831/2"
+      },
+      {
+        "label": "교회 · 교리와 성약 학생 교재: 제32편 “The First Mission among the Lamanites” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
+      }
+    ]
   }
 ]

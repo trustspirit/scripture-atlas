@@ -1833,5 +1833,74 @@
       "country": "미국",
       "note": "네브래스카주 모릴 군."
     }
+  },
+  {
+    "id": "cattaraugus-ny",
+    "nameKo": "캐터로거스 (세니카족 보호 구역)",
+    "nameEn": "Cattaraugus Reservation, New York",
+    "kind": "region",
+    "coord": [
+      -79.01944,
+      42.53806
+    ],
+    "certainty": "known",
+    "summary": "1830년 가을 레이맨인 선교사들이 처음 복음을 전한 뉴욕주 버펄로 근처의 인디언 보호 구역.",
+    "background": "교리와 성약 학생 교재(제32편)에 따르면 올리버 카우드리 일행은 버펄로 근처의 캐터로거스 부족에게서 선교를 시작했다. 그들은 비교적 호의적으로 받아들여졌고, 몰몬경 몇 권을 남긴 뒤 서쪽으로 길을 계속했다. 오늘날 이곳은 세니카족의 보호 구역이다(위키백과).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 교리와 성약 학생 교재: 제32편 “The First Mission among the Lamanites” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Cattaraugus Reservation (Q5054056)",
+        "url": "https://www.wikidata.org/wiki/Q5054056"
+      }
+    ],
+    "modern": {
+      "nameKo": "캐터로거스 보호 구역",
+      "nameEn": "Cattaraugus Reservation",
+      "country": "미국",
+      "note": "뉴욕주 서부, 버펄로 남서쪽"
+    }
+  },
+  {
+    "id": "delaware-lands-ks",
+    "nameKo": "델라웨어 인디언 정착지 (캔자스강 북쪽)",
+    "nameEn": "Delaware lands north of the Kansas River",
+    "kind": "region",
+    "coord": [
+      -94.64,
+      39.14
+    ],
+    "certainty": "probable",
+    "certaintyNote": "1831년 올리버 카우드리의 편지는 쇼니족이 캔자스강 어귀 남쪽에, 델라웨어족이 북쪽에 산다고만 적는다. 킥타위넌드 추장의 마을 자리는 알 수 없어 강 어귀 북쪽에 대략 표시했다.",
+    "summary": "1831년 1월 레이맨인 선교사들이 델라웨어 인디언 추장 킥타위넌드와 부족 위원회에 몰몬경을 소개한 곳.",
+    "background": "미 정부의 인디언 이주 정책으로 동부에서 쫓겨난 델라웨어족은 얼마 전에 미주리주 서쪽 경계 너머, 오늘날의 캔자스로 옮겨 와 있었다(「성도들」 1권 11장; 조셉 스미스 문서). 올리버 카우드리와 팔리 피 프랫은 추장 킥타위넌드를 만나 몰몬경을 건넸다. 그러나 허가 없이 인디언에게 전도하면 체포하겠다는 정부 관계자의 경고로 선교는 중단되었고, 선교사들은 인디펜던스로 돌아갔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 11장 “나의 율법을 받으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Hyrum Smith, 3–4 March 1831 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-hyrum-smith-3-4-march-1831/2"
+      },
+      {
+        "label": "교회 · 교리와 성약 학생 교재: 제32편 “The First Mission among the Lamanites” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: Kansas River (영문)",
+        "url": "https://en.wikipedia.org/wiki/Kansas_River"
+      }
+    ],
+    "modern": {
+      "nameKo": "캔자스시티 (캔자스주) 일대",
+      "nameEn": "Kansas City, Kansas area",
+      "country": "미국",
+      "note": "추정 위치. 캔자스강이 미주리강과 만나는 어귀 북쪽."
+    }
   }
 ]
