@@ -33,6 +33,8 @@ export function initialState(ds) {
     view: 'journeys', // index panel tab: 'journeys' | 'places'
     player: false, // journey player open (index collapses to a rail, ruler becomes the player)
     satellite: false,
+    eras: false, // era overlay (ancient boundaries) on the map (Task 32)
+    eraChoice: 'auto', // 'auto' (follow the journey / ruler) or an era id from data/overlays/eras.json
     surface: 'map', // 'map' | 'schematic' (Book of Mormon text-derived schematic)
     bridge: null, // journey id while the Lehi sea crossing continues on the schematic
     playerHold: false, // open the player paused (returning over the bridge)
