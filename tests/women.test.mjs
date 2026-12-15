@@ -4,6 +4,7 @@ import { womenRows, womenErrors, lifeLabel } from '../js/core/women.js';
 import { buildIndex } from '../js/core/query.js';
 import { validate } from '../js/core/validate.js';
 import { legModeRuns as legModes } from '../js/core/journey.js';
+import { prophetKey, isProphetCurrent, prophetRows } from '../js/core/prophets.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
 const place = (id, coord = [0, 0]) => ({ id, nameKo: id, coord });
@@ -100,4 +101,38 @@ test('on disk: Rachel joins Jacob’s journey between Bethel and Hebron', () => 
   const i = j.stops.findIndex(s => s.eventId === 'rachel-bethlehem');
   assert.equal(j.stops[i - 1].eventId, 'jacob-bethel-return');
   assert.equal(j.stops[i + 1].placeId, 'hebron');
+});
+
+// Every head and chip in 후기의 선지자 and 여성들의 이야기 that sits on `placeId`, as {key, placeId} (keys as browse.js builds them).
+function targetsOn(ds, placeId) {
+  const index = buildIndex(ds);
+  const state = { collections: new Set(ds.collections.map(c => c.id)), yearRange: null };
+  const out = [];
+  for (const { prophet: p, birthPlace, stops } of prophetRows(ds, index, state)) {
+    if (birthPlace) out.push({ key: prophetKey(p.id), placeId: birthPlace.id });
+    for (const { event, place } of stops) out.push({ key: prophetKey(p.id, event.id), placeId: place.id });
+  }
+  for (const { woman: w, stops } of womenRows(ds, index, state)) {
+    if (stops[0]) out.push({ key: prophetKey(`woman:${w.id}`), placeId: stops[0].place.id });
+    for (const { event, place } of stops) out.push({ key: prophetKey(`woman:${w.id}`, event.id), placeId: place.id });
+  }
+  return out.filter(t => t.placeId === placeId);
+}
+
+test('on disk: a click in 여성들의 이야기 marks only that row — Mary Fielding at Kirtland, Rachel at Bethlehem', () => {
+  const ds = loadAllFromDisk('.');
+  for (const [placeId, key] of [
+    ['kirtland-oh', prophetKey('woman:woman-mary-fielding-smith', 'mfs-kirtland-marriage')],
+    ['bethlehem', prophetKey('woman:woman-rachel', 'rachel-bethlehem')],
+    ['haran', prophetKey('woman:woman-rachel')],
+  ]) {
+    const targets = targetsOn(ds, placeId);
+    assert.ok(targets.length > 2, `${placeId} is shared by several rows`);
+    const pick = { key, placeId };
+    const current = targets.filter(t => isProphetCurrent(pick, t.key, t.placeId, placeId));
+    assert.deepEqual(current.map(t => t.key), [key], placeId);
+  }
+  // no two women share a row key
+  const keys = ds.women.flatMap(w => [prophetKey(`woman:${w.id}`), ...w.eventIds.map(e => prophetKey(`woman:${w.id}`, e))]);
+  assert.equal(new Set(keys).size, keys.length);
 });
