@@ -919,10 +919,11 @@ function addPortalLayers(map) {
 }
 
 // Phones: a one-line pill with small type and a thinner bracket, so the portal does not take over a
-// narrow map. Wide screens keep the two-line box.
+// narrow map; it hangs on the west side of the bracket (toward the map's middle), so it is never cut
+// off by the right edge at 320px. Wide screens keep the two-line box east of the bracket.
 const PORTAL_SIZE = {
-  wide: { field: ['get', 'text'], size: 13, low: ['interpolate', ['linear'], ['zoom'], 0.5, 10.5, PORTAL_LOW_ZOOM, 12], pad: [5, 9, 5, 9], line: 1.6 },
-  compact: { field: ['get', 'short'], size: 12, low: 11, pad: [3, 7, 3, 7], line: 1.1 },
+  wide: { field: ['get', 'text'], size: 13, low: ['interpolate', ['linear'], ['zoom'], 0.5, 10.5, PORTAL_LOW_ZOOM, 12], pad: [5, 9, 5, 9], line: 1.6, anchor: 'left', offset: [1.1, 0] },
+  compact: { field: ['get', 'short'], size: 12, low: 11, pad: [3, 7, 3, 7], line: 1.1, anchor: 'right', offset: [-1.1, 0] },
 };
 function applyPortalSize(map, compact) {
   const ps = portalState(map);
@@ -934,6 +935,8 @@ function applyPortalSize(map, compact) {
     map.setLayoutProperty(layer, 'text-field', z.field);
     map.setLayoutProperty(layer, 'text-size', layer === 'portal-label' ? z.size : z.low);
     map.setLayoutProperty(layer, 'icon-text-fit-padding', z.pad);
+    map.setLayoutProperty(layer, 'text-anchor', z.anchor);
+    map.setLayoutProperty(layer, 'text-offset', z.offset);
   }
   map.setPaintProperty('portal-line', 'line-width', z.line);
 }
