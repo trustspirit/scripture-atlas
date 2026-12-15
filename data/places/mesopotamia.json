@@ -424,7 +424,7 @@
     "id": "habor",
     "nameKo": "하볼",
     "nameEn": "Habor (Khabur River)",
-    "kind": "river",
+    "kind": "region",
     "coord": [
       40.427284,
       35.130298
@@ -464,10 +464,10 @@
       }
     ],
     "modern": {
-      "nameKo": "하부르 강",
-      "nameEn": "Khabur River",
+      "nameKo": "하부르 강 유역",
+      "nameEn": "Khabur River valley",
       "country": "시리아",
-      "note": "강의 대표점."
+      "note": "한국어 본문(왕하 17:6)은 하볼을 고산 강 가의 고을로 읽는다. OpenBible은 하볼을 하부르 강으로 보며, 표시한 지점은 그 유역의 대표점이다."
     }
   },
   {

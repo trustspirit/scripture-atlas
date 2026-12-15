@@ -241,7 +241,7 @@
         "file": "Djebel Umm ad Dami.jpg",
         "author": "Roupicou",
         "license": "CC BY-SA 4.0",
-        "caption": "미디안 지역 북쪽 끝 움 앗다미 산에서 본 풍경"
+        "caption": "아카바 만 북동쪽 산지(요르단 움 앗다미 산)에서 본 풍경"
       }
     ],
     "links": [
@@ -297,7 +297,7 @@
       30.07
     ],
     "certainty": "probable",
-    "certaintyNote": "바울은 어느 곳인지 밝히지 않는다. BYU의 Frederick은 다메섹에서 히자즈까지 이어진 나바테아 왕국을 가리킬 것이라고 본다. 표시한 지점은 나바테아의 중심지 페트라 일대다.",
+    "certaintyNote": "바울은 어느 곳인지 밝히지 않는다. BYU의 Frederick은 다메섹에서 히자즈까지 이어진 나바테아 왕국을 가리킬 것이라고 본다. 표시한 지점은 OpenBible이 정한 아라비아(나바테아 지역)의 대표점으로, 나바테아의 중심지 페트라에서 남남서쪽으로 약 30 km 떨어져 있다.",
     "summary": "회심한 사울이 다메섹에서 물러갔다가 돌아온 땅.",
     "background": "갈라디아서에서 바울은 회심한 뒤 곧 예루살렘으로 가지 않고 아라비아로 갔다가 다시 다메섹으로 돌아갔다고 말한다(갈 1:17). 성경 사전은 바울이 아라비아로 물러갔다가 다메섹으로 돌아와 전도했다고 정리한다. BYU의 Frederick은 이 아라비아가 아레다 4세가 다스리던 나바테아 왕국일 것이라고 설명한다(고후 11:32).",
     "photos": [
@@ -341,10 +341,10 @@
       }
     ],
     "modern": {
-      "nameKo": "페트라·와디 무사 일대",
-      "nameEn": "Petra / Wadi Musa area",
+      "nameKo": "요르단 남부 나바테아 지역",
+      "nameEn": "Nabataean region, southern Jordan",
       "country": "요르단",
-      "note": "지역의 대표점이며 특정 유적이 아니다."
+      "note": "지역의 대표점이며 특정 유적이 아니다. 페트라에서 남남서쪽으로 약 30 km."
     }
   }
 ]
