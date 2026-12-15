@@ -1,1 +1,103 @@
-[]
+[
+  {
+    "id": "pgp-abraham",
+    "collection": "pgp",
+    "title": "아브라함의 여정 (아브라함서)",
+    "year": [
+      -1992,
+      -1915
+    ],
+    "circa": true,
+    "summary": "아브라함서가 기록한 아브라함의 여정. 갈대아인의 우르에서 하란과 옐손을 지나 세겜, 벧엘 동편의 산을 거쳐 애굽으로 내려갔다. 옐손은 위치를 알 수 없어 그 앞뒤 구간은 그리지 않는다. 연대는 구약 쪽 아브라함 연대에 맞춘 대략값이다.",
+    "certainty": "probable",
+    "related": [
+      "ot-abraham"
+    ],
+    "stops": [
+      {
+        "placeId": "ur",
+        "eventId": "abraham-elkenah-altar",
+        "note": "갈대아인의 우르를 떠나 가나안으로 (아브 1:1; 2:4). 위치에는 이견이 있다.",
+        "certainty": "probable",
+        "legOf": {
+          "journey": "ot-abraham",
+          "stop": 0
+        }
+      },
+      {
+        "placeId": "haran",
+        "eventId": "abraham-haran-pgp",
+        "note": "하란이라 이름한 땅에 머묾. 아브라함은 육십이 세에 하란을 떠났다 (아브 2:4–5, 14).",
+        "mode": "land"
+      },
+      {
+        "placeId": "jershon-abraham",
+        "eventId": "abraham-jershon-altar",
+        "note": "옐손 땅에서 제단을 쌓음 (아브 2:16–17). 위치 미상.",
+        "certainty": "unknown",
+        "mode": "land"
+      },
+      {
+        "placeId": "shechem",
+        "eventId": "abraham-shechem-pgp",
+        "note": "모레 평지의 세겜 지방 (아브 2:18–19)",
+        "legOf": {
+          "journey": "ot-abraham",
+          "stop": 2
+        }
+      },
+      {
+        "placeId": "bethel",
+        "eventId": "abraham-bethel-pgp",
+        "note": "벧엘 동편의 산에 천막을 침 (아브 2:20)",
+        "legOf": {
+          "journey": "ot-abraham",
+          "stop": 3
+        }
+      },
+      {
+        "placeId": "egypt",
+        "eventId": "abraham-egypt-pgp",
+        "note": "기근을 피해 애굽으로 내려감 (아브 2:21–25)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서에서 옮겨온 사본 3",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/fac-3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 값진 진주 소개",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/introduction?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Gee, \"The Wanderings of Abraham\" (영문)",
+        "url": "https://rsc.byu.edu/creation-sinai/wanderings-abraham"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "juOavkIqNng",
+        "title": "The Book of Abraham | Now You Know",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  }
+]

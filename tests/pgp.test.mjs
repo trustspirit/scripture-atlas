@@ -6,6 +6,7 @@ import { legOfError, resolveSharedLegs } from '../js/core/journey.js';
 import { buildIndex, unplacedEvents, relatedJourneys, visiblePlaces } from '../js/core/query.js';
 import { searchResults } from '../js/core/search.js';
 import { importanceScores } from '../js/core/symbols.js';
+import { loadAllFromDisk } from './helpers.mjs';
 
 const src = [{ label: 's', url: 'https://example.com' }];
 const place = (id, coord = [35, 31]) => ({
@@ -71,4 +72,32 @@ test('an event with no recorded place needs refs, is listed apart, and opens its
   assert.equal(r.placeId, null);
   assert.equal(r.meta, '아브 3:1–4 · 장소 기록 없음');
   assert.equal(r.url, 'https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=kor&id=p1#p1');
+});
+
+test('on disk: the 아브라함서 journey shares the 창세기 legs and leaves 옐손 unplaced', () => {
+  const d = loadAllFromDisk('.');
+  const j = d.journeys.find(x => x.id === 'pgp-abraham');
+  const o = d.journeys.find(x => x.id === 'ot-abraham');
+  assert.equal(j.collection, 'pgp');
+  assert.deepEqual(j.related, ['ot-abraham']);
+  assert.deepEqual(j.stops.map(s => s.placeId), ['ur', 'haran', 'jershon-abraham', 'shechem', 'bethel', 'egypt']);
+  assert.equal(j.stops[0].via, o.stops[0].via);
+  assert.equal(j.stops[3].via, o.stops[2].via);
+  assert.equal(j.stops[4].via, o.stops[3].via);
+  const placeById = new Map(d.places.map(p => [p.id, p]));
+  for (const id of ['jershon-abraham', 'moses-high-mountain', 'land-of-cainan', 'mount-simeon', 'zion-city-of-enoch']) {
+    assert.equal(placeById.get(id).coord, null, id);
+  }
+});
+
+test('on disk: Moses and Enoch places are in 위치 미상, the Abraham 3 vision has no place', () => {
+  const d = loadAllFromDisk('.');
+  const state = { collections: new Set(['pgp']), yearRange: null, query: '' };
+  const { unmapped } = visiblePlaces(buildIndex(d), d, state);
+  const ids = unmapped.map(p => p.id);
+  for (const id of ['moses-high-mountain', 'land-of-cainan', 'mount-simeon', 'zion-city-of-enoch', 'jershon-abraham']) assert.ok(ids.includes(id), id);
+  assert.deepEqual(unplacedEvents(d, state).map(e => e.id), ['abraham-urim-stars']);
+  const ev = d.events.find(e => e.id === 'js-matthew-olivet');
+  assert.equal(ev.placeId, 'mount-of-olives');
+  assert.equal(ev.collection, 'pgp');
 });

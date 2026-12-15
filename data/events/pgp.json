@@ -316,5 +316,295 @@
         "channel": "The Church of Jesus Christ of Latter-day Saints"
       }
     ]
+  },
+  {
+    "id": "abraham-elkenah-altar",
+    "placeId": "ur",
+    "collection": "pgp",
+    "year": [
+      -1992,
+      -1920
+    ],
+    "circa": true,
+    "title": "우르의 제사장들과 엘케나의 제단",
+    "text": "아브라함서는 아브라함의 조상들이 이방 신들을 섬기게 되었고, 엘케나의 제사장이 갈대아 땅의 제단에서 사람을 제물로 바쳤다고 기록한다. 제단은 올리셈 평원 어귀의 보디발의 산 곁에 있었고, 본문은 이 산이 갈대아 우르 땅에 있었다고 밝힌다. 제사장들이 아브라함마저 바치려 하자 그가 주께 부르짖었고, 주의 천사가 그의 결박을 풀었다. 주께서 엘케나의 제단을 허시고 그 제사장을 치셨다. 연대는 구약 쪽 아브라함 연대에 맞춘 대략값이다.",
+    "refs": [
+      "아브 1:5–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-jershon-altar",
+    "placeId": "jershon-abraham",
+    "collection": "pgp",
+    "year": [
+      -1920,
+      -1917
+    ],
+    "circa": true,
+    "title": "옐손 땅의 제단",
+    "text": "하란을 떠난 아브라함 일행은 가나안 땅에 이르려고 옐손의 길로 여행하며 천막에 거했다. 아브라함은 옐손 땅에서 제단을 쌓고 주께 제물을 드렸으며, 아버지의 집이 멸망하지 않도록 기근이 그들에게서 물러가기를 빌었다. 옐손의 위치는 알려져 있지 않다.",
+    "refs": [
+      "아브 2:15–17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-shechem-pgp",
+    "placeId": "shechem",
+    "collection": "pgp",
+    "year": [
+      -1920,
+      -1917
+    ],
+    "circa": true,
+    "title": "모레 평지에서 받은 약속",
+    "text": "아브라함 일행은 옐손을 떠나 모레 평지에 있는 세겜 지방에 이르렀고, 이미 가나안인의 땅 경계 안에 들어와 있었다. 아브라함이 그곳에서 희생을 드리고 주의 이름을 부르자 주께서 나타나 “네 자손에게 내가 이 땅을 주리라” 하셨다.",
+    "refs": [
+      "아브 2:18–19"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-bethel-pgp",
+    "placeId": "bethel",
+    "collection": "pgp",
+    "year": [
+      -1920,
+      -1917
+    ],
+    "circa": true,
+    "title": "벧엘 동편 산의 제단",
+    "text": "아브라함은 세겜에서 벧엘 동편의 산으로 옮겨 천막을 쳤다. 서쪽은 벧엘, 동쪽은 하이였다. 그는 그곳에 또 다른 제단을 쌓고 다시 주의 이름을 불렀다.",
+    "refs": [
+      "아브 2:20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-urim-stars",
+    "placeId": null,
+    "collection": "pgp",
+    "year": null,
+    "title": "우림과 둠밈으로 본 해와 별",
+    "text": "아브라함은 갈대아인의 우르에서 주께 받은 우림과 둠밈을 가지고 있었고, 그것으로 별들을 보았다. 주께서는 하나님의 보좌에 가장 가까운 큰 별 콜롭과 그 시간의 계산에 관해 가르치셨다. 본문은 주께서 이것들을 아브라함이 애굽에 들어가기 전에 보여 주셨다고 기록하지만, 시현을 본 장소는 밝히지 않는다(아브 3:15). 그래서 지도에 표시하지 않는다.",
+    "refs": [
+      "아브 3:1–4",
+      "아브 3:15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 우림과 둠밈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/urim-and-thummim?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-egypt-teaching",
+    "placeId": "egypt",
+    "collection": "pgp",
+    "year": [
+      -1917,
+      -1915
+    ],
+    "circa": true,
+    "title": "애굽에서의 가르침",
+    "text": "아브라함서에서 옮겨온 사본 3의 설명은 아브라함이 왕의 호의로 바로의 보좌에 앉아 왕의 궁정에서 천문의 원리를 강론하는 모습이라고 밝힌다. 아브라함서 3장에서 주께서는 이 일들을 애굽에 들어가기 전에 보여 주어 그가 선포할 수 있게 하셨다고 기록한다. 연대는 애굽 체류의 대략값이다.",
+    "refs": [
+      "아브 3:15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서에서 옮겨온 사본 3",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/fac-3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "moses-vision-mountain",
+    "placeId": "moses-high-mountain",
+    "collection": "pgp",
+    "year": null,
+    "title": "심히 높은 산에서 하나님을 뵘",
+    "text": "모세가 심히 높은 산에 이끌려 올라가 얼굴을 마주하여 하나님을 보고 그와 대화했다. 하나님의 임재가 물러가자 사탄이 와서 자신을 경배하라고 했으나, 모세는 독생자의 이름으로 하나님을 불러 그를 물리쳤다. 그 뒤 모세는 다시 하나님의 영광을 보았고 땅과 그 주민을 보았다. 본문은 그 산의 이름이 알려지지 않으리라고 기록한다(모세 1:42). 이 장은 1830년 6월 조셉 스미스에게 계시되었다.",
+    "refs": [
+      "모세 1:1–2",
+      "모세 1:12–28",
+      "모세 1:42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모세 (모세서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moses?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 값진 진주 소개",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/introduction?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "enoch-called",
+    "placeId": "land-of-cainan",
+    "collection": "pgp",
+    "year": null,
+    "title": "에녹이 부름을 받음",
+    "text": "에녹이 백성 가운데를 여행할 때 하나님의 영이 그에게 머물렀고, 그는 백성에게 회개를 외치라는 부르심을 받았다. 에녹은 자신이 말이 더딘 젊은이라고 아뢰었으나 부름을 받아들였다. 그는 작은 산과 높은 곳에 서서 백성에게 증언하며, 자신이 조상의 땅인 게난 땅에서 나왔고 그곳을 떠나 동쪽 바다 가까이를 지날 때 시현을 보았다고 말했다.",
+    "refs": [
+      "모세 6:26–42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: \"Enoch in the Old Testament and Beyond\" (영문)",
+        "url": "https://rsc.byu.edu/creation-sinai/enoch-old-testament-beyond"
+      }
+    ]
+  },
+  {
+    "id": "enoch-mount-simeon",
+    "placeId": "mount-simeon",
+    "collection": "pgp",
+    "year": null,
+    "title": "시므온 산의 시현",
+    "text": "에녹이 마후야라 하는 곳에 서서 주께 부르짖자 하늘에서 한 소리가 “너는 돌이켜 시므온 산에 오르라” 하였다. 에녹이 그 산에 오르자 하늘들이 열렸고, 그는 영광으로 옷 입고 주와 얼굴을 마주하여 말씀했다.",
+    "refs": [
+      "모세 7:2–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "enoch-zion",
+    "placeId": "zion-city-of-enoch",
+    "collection": "pgp",
+    "year": null,
+    "title": "에녹이 시온 성을 세움",
+    "text": "백성이 한 마음 한 뜻이 되어 의롭게 살고 그들 가운데 가난한 자가 없었으므로 주께서 그 백성을 시온이라 부르셨다. 에녹은 시온이라 일컬어지는 거룩한 성을 세웠다. 에녹의 시대에 시온의 모든 날은 삼백육십오 년이었고, 하나님이 시온을 자기 품 안으로 받아들이셨다.",
+    "refs": [
+      "모세 7:18–21",
+      "모세 7:68–69"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시온",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zion?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: \"Moses 7: Enoch's Zion\" (영문)",
+        "url": "https://rsc.byu.edu/book-moses/moses-7-enochs-zion"
+      }
+    ]
+  },
+  {
+    "id": "js-matthew-olivet",
+    "placeId": "mount-of-olives",
+    "collection": "pgp",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "감람 산의 가르침 (조셉 스미스—마태)",
+    "text": "조셉 스미스—마태는 1831년 조셉 스미스에게 계시된 성경 번역 가운데 마태복음 23:39과 24장을 발췌한 것이다. 예수께서 성전을 떠나 감람 산에 앉으셨을 때 제자들이 조용히 와서 성전과 유대인의 멸망이 언제 있을지, 그리고 그분이 오실 때와 악인이 멸망할 때의 징조가 무엇인지 여쭈었다. 이에 예수께서 예루살렘의 멸망과 재림에 관해 가르치셨다.",
+    "refs": [
+      "조마 1:1–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—마태 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-m/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 값진 진주 소개",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/introduction?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "e2FL9wd1sKI",
+        "title": "제 4 6 장: 재림",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
   }
 ]

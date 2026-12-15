@@ -1130,5 +1130,137 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
       }
     ]
+  },
+  {
+    "id": "jershon-abraham",
+    "nameKo": "옐손",
+    "nameEn": "Jershon",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "아브라함서는 하란을 떠나 가나안 땅으로 가는 길에 옐손을 지났다고만 기록한다. 교회 자료에 위치가 나와 있지 않아 지도에 표시하지 않는다.",
+    "summary": "아브라함이 하란을 떠나 가나안으로 가는 길에 제단을 쌓고 기도한 땅.",
+    "background": "아브라함서는 아브라함 일행이 하란을 떠나 가나안 땅에 이르려고 옐손의 길로 여행했고, 아브라함이 옐손 땅에서 제단을 쌓고 제물을 드렸다고 기록한다(아브 2:16–17). 그 뒤 일행은 옐손을 떠나 그 땅을 지나 세겜 지방으로 갔다(아브 2:18). 몰몬경의 여어숀 땅과는 다른 곳이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "moses-high-mountain",
+    "nameKo": "심히 높은 산 (모세서 1장)",
+    "nameEn": "Exceedingly high mountain (Moses 1)",
+    "kind": "mountain",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "모세서 1장은 이 산의 이름을 밝히지 않으며, “그 산 이름은 사람의 자녀들 가운데 알려지지 아니하리라”라고 기록한다(모세 1:42). 시내 산으로 단정하지 않으며 지도에 표시하지 않는다.",
+    "summary": "모세가 이끌려 올라가 하나님을 얼굴을 마주하여 뵌 산.",
+    "background": "모세서는 조셉 스미스가 1830년 6월부터 번역한 성경(창세기)에서 발췌한 것이다. 1장은 모세가 심히 높은 산에 이끌려 올라가 하나님을 뵌 시현을 기록하며, 본문에서 모세는 이 일이 불붙은 떨기나무에서 부르심을 받은 뒤의 일임을 말한다(모세 1:1–2, 17). 경전 안내서는 이 시현에서 하나님이 구원의 계획 전체를 밝히셨다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모세 (모세서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moses?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 값진 진주 소개",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/introduction?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-cainan",
+    "nameKo": "게난 땅",
+    "nameEn": "Land of Cainan",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "모세서는 홍수 이전 시대의 땅으로만 기록한다. 교회 자료에 위치가 나와 있지 않아 지도에 표시하지 않는다.",
+    "summary": "에녹이 자기 조상의 땅이자 의의 땅이라고 말한 곳.",
+    "background": "모세서는 이노스와 하나님의 백성이 슐론이라 하는 땅에서 나와, 이노스의 아들 게난의 이름으로 일컬은 약속의 땅에 살았다고 기록한다(모세 6:17). 에녹은 자신이 조상의 땅인 게난 땅에서 나왔고, 게난 땅에서 출발해 동쪽 바다 가까이를 지날 때 시현을 보았다고 증언했다(모세 6:41–42).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mount-simeon",
+    "nameKo": "시므온 산",
+    "nameEn": "Mount Simeon",
+    "kind": "mountain",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "모세서는 에녹이 마후야라 하는 곳에서 이 산으로 올라갔다고만 기록한다. 교회 자료에 위치가 나와 있지 않아 지도에 표시하지 않는다.",
+    "summary": "에녹이 올라가 하늘이 열리는 것을 보고 주를 뵌 산.",
+    "background": "모세서는 에녹이 여행하던 중 마후야라 하는 곳에서 주께 부르짖었고, 하늘의 음성에 따라 시므온 산에 올랐다고 기록한다(모세 7:2–3). 그는 그 산 위에서 하늘들이 열리는 것을 보고 영광으로 옷 입었으며 주와 얼굴을 마주하여 말씀했다(모세 7:3–4).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zion-city-of-enoch",
+    "nameKo": "시온 (에녹의 성)",
+    "nameEn": "Zion, the City of Enoch",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "경전은 시온이 하늘로 들리워 갔다고 기록한다(모세 7:21, 69). 교회 자료에 위치가 나와 있지 않아 지도에 표시하지 않는다.",
+    "summary": "에녹이 세운 거룩한 성으로, 백성의 의로움 때문에 하늘로 들리워 간 곳.",
+    "background": "모세서는 백성이 한 마음 한 뜻이 되어 의롭게 살고 그들 가운데 가난한 자가 없었으므로 주께서 그들을 시온이라 부르셨고, 에녹이 시온이라 일컬어지는 거룩한 성을 세웠다고 기록한다(모세 7:18–19). 에녹의 시대에 시온의 모든 날은 삼백육십오 년이었다(모세 7:68). 경전 안내서는 이 도시가 의로움 때문에 마침내 하늘로 들려 올려갔다고 설명하고, 후일에 미주리 주 잭슨 군 근처에 시온이라는 도시가 세워질 것이라고 덧붙인다.",
+    "photos": [],
+    "links": [
+      {
+        "label": "교회 · 동영상: 선지자 에녹",
+        "url": "https://www.churchofjesuschrist.org/media/video/2021-11-1050-enoch-the-prophet?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시온",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zion?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: \"Moses 7: Enoch's Zion\" (영문)",
+        "url": "https://rsc.byu.edu/book-moses/moses-7-enochs-zion"
+      }
+    ]
   }
 ]
