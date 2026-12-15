@@ -63,7 +63,8 @@ function eraSection({ store, map, index }) {
   const pick = el('select', { class: 'layers__sel', 'aria-label': '시대 경계의 시대' }, [el('option', { value: AUTO, text: '연대에 맞춤 (여정·눈금자)' })]);
   const key = el('p', { class: 'legend__r era-key' }, [ERA_SWATCH(), el('span', { class: 'era-key__t' })]);
   const note = el('p', { class: 'legend__note era-note' });
-  box.addEventListener('change', () => store.set({ eras: box.checked }));
+  // a failed load stays on screen (switch off, notice kept) until the reader toggles the overlay again
+  box.addEventListener('change', () => { failed = false; store.set({ eras: box.checked }); });
   pick.addEventListener('change', () => store.set({ eraChoice: pick.value }));
 
   let doc = null; // the loaded overlay file
@@ -78,7 +79,13 @@ function eraSection({ store, map, index }) {
           pick.append(...d.eras.map(e => el('option', { value: e.id, text: `${e.title} (${formatYear(e.year, e.circa)})` })));
           render(store.get());
         })
-        .catch((err) => { console.error('era overlay failed to load', err); failed = true; loading = null; render(store.get()); });
+        .catch((err) => {
+          console.error('era overlay failed to load', err);
+          failed = true;
+          loading = null;
+          // switch off outside any store notification in progress; render keeps the notice while `failed`
+          queueMicrotask(() => { if (store.get().eras) store.set({ eras: false }); else render(store.get()); });
+        });
     }
     return loading;
   };
@@ -89,12 +96,13 @@ function eraSection({ store, map, index }) {
     box.checked = !!s.eras;
     pick.hidden = !s.eras || !doc;
     key.hidden = true;
-    if (!s.eras) {
+    if (!s.eras && failed) {
+      note.textContent = '시대 경계를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 켜 주세요.';
+    } else if (!s.eras) {
       note.textContent = '고른 여정이나 눈금자의 연대에 맞는 옛 나라와 지파·속주의 경계를 지도에 엷게 겹쳐 봅니다. 경계는 모두 대략적입니다.';
     } else if (!doc) {
-      if (failed) { failed = false; note.textContent = '시대 경계를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 켜 주세요.'; store.set({ eras: false }); return; }
       note.textContent = '시대 경계를 불러오는 중…';
-      load();
+      if (!failed) load(); // after a failure, only the reader's next toggle tries again
     }
     let era = null;
     if (s.eras && doc) {
