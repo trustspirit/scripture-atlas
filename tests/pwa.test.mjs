@@ -142,3 +142,24 @@ test('sw.js routes: shell and data in scope, fonts and photos cached, map tiles 
   assert.equal(shellKey(nav(scope + '?utm_source=x'), scope), scope);
   assert.equal(shellKey({ url: scope + 'data/hymns.json', mode: 'cors' }, scope), scope + 'data/hymns.json');
 });
+
+// ---------- link previews ----------
+
+test('index.html has Open Graph and Twitter card tags pointing at a 1200×630 og.png', () => {
+  const html = read('index.html');
+  const meta = (attr, key) => {
+    const m = html.match(new RegExp(`<meta ${attr}="${key}" content="([^"]+)">`));
+    assert.ok(m, `${key} present`);
+    return m[1];
+  };
+  const SITE = 'https://trustspirit.github.io/scripture-atlas/';
+  assert.equal(meta('property', 'og:url'), SITE);
+  assert.equal(meta('property', 'og:type'), 'website');
+  assert.equal(meta('property', 'og:locale'), 'ko_KR');
+  assert.ok(meta('property', 'og:title') && meta('property', 'og:description'));
+  assert.equal(meta('property', 'og:image'), `${SITE}og.png`);
+  assert.equal(meta('name', 'twitter:card'), 'summary_large_image');
+  assert.equal(meta('name', 'twitter:image'), `${SITE}og.png`);
+  assert.deepEqual(pngSize('og.png'), [1200, 630]);
+  assert.equal(`${meta('property', 'og:image:width')}x${meta('property', 'og:image:height')}`, '1200x630');
+});
