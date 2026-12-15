@@ -1,0 +1,3065 @@
+[
+  {
+    "id": "dc-british-mission-1837",
+    "videos": [
+      {"youtubeId": "xyVzj8Kbr18", "title": "Chapter 49: Missionaries in Other Lands (June 1837–October 1841)", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+    ],
+    "collection": "history",
+    "title": "영국 첫 선교 (1837)",
+    "year": [
+      1837,
+      1837
+    ],
+    "summary": "히버 시 킴볼과 올슨 하이드가 이끈 선교사들이 1837년 6월 커틀랜드를 떠나 뉴욕에서 개릭호를 타고 대서양을 건넜다. 7월 20일 리버풀에 내려 22일 프레스턴에 도착했고, 7월 30일 리블강에서 영국 첫 침례를 베풀었다. 커틀랜드에서 뉴욕까지의 선은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 초기 선교사들",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/early-missionaries?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 십이사도 정원회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/quorum-of-the-twelve?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "kirtland-oh",
+        "note": "6월 13일 커틀랜드에서 출발",
+        "via": [
+          [
+            -80.6,
+            41.75
+          ],
+          [
+            -79.95,
+            42.05
+          ],
+          [
+            -79.6,
+            42.25
+          ],
+          [
+            -79.0,
+            42.55
+          ],
+          [
+            -78.75,
+            42.75
+          ],
+          [
+            -78.7,
+            42.95
+          ],
+          [
+            -76.15,
+            43.05
+          ],
+          [
+            -73.75,
+            42.65
+          ],
+          [
+            -73.85,
+            41.5
+          ],
+          [
+            -73.85,
+            41.0
+          ]
+        ],
+        "legNote": "이동 수단 미상, 대략적인 선"
+      },
+      {
+        "placeId": "new-york-city",
+        "eventId": "dc-british-mission-new-york",
+        "note": "6월 22일 캐나다 개종자들과 합류, 7월 1일 출항",
+        "mode": "sea",
+        "via": [
+          [
+            -73.95,
+            40.47
+          ],
+          [
+            -70.0,
+            40.6
+          ],
+          [
+            -60.0,
+            42.2
+          ],
+          [
+            -45.0,
+            46.0
+          ],
+          [
+            -30.0,
+            49.5
+          ],
+          [
+            -15.0,
+            51.0
+          ],
+          [
+            -9.5,
+            51.2
+          ],
+          [
+            -5.8,
+            52.0
+          ],
+          [
+            -5.4,
+            53.0
+          ],
+          [
+            -5.0,
+            53.45
+          ],
+          [
+            -4.3,
+            53.56
+          ],
+          [
+            -3.3,
+            53.47
+          ]
+        ],
+        "legNote": "개릭호로 18일 만에 대서양 횡단"
+      },
+      {
+        "placeId": "liverpool",
+        "eventId": "dc-liverpool-arrivals",
+        "note": "7월 20일 리버풀 도착",
+        "via": [
+          [
+            -2.95,
+            53.55
+          ],
+          [
+            -2.8,
+            53.68
+          ]
+        ],
+        "legNote": "역마차로 북쪽 프레스턴으로"
+      },
+      {
+        "placeId": "preston",
+        "eventId": "dc-preston-first-converts",
+        "note": "7월 30일 리블강에서 첫 침례"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1987년 7월: “A Great Work Done in That Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1987/07/a-great-work-done-in-that-land?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Wilkinson & Green, “The Church in Britain before 1840” (영문)",
+        "url": "https://rsc.byu.edu/field-white/church-britain-before-1840"
+      },
+      {
+        "label": "교회 · 세계사: England Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/xe-chronology?lang=eng"
+      },
+      {
+        "label": "교회 · 세계사: “Opening the British Isles” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-01-opening-the-british-isles?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 24장 “진리는 이기리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-mormon-battalion",
+    "videos": [
+      {"youtubeId": "znKjml29Kio", "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+    ],
+    "collection": "history",
+    "title": "몰몬 대대의 행군 (카운슬블러프스에서 샌디에이고로)",
+    "year": [
+      1846,
+      1847
+    ],
+    "summary": "1846년 7월 카운슬블러프스 지역에서 소집된 몰몬 대대는 포트 레번워스와 산타페를 거쳐, 리오그란데 강을 따라 내려간 뒤 쿡 중령의 지휘 아래 마차 길을 닦으며 투손과 힐라 강을 지나 1847년 1월 29일 샌디에이고에 이르렀다. 약 3,200km의 행군 동안 대대는 한 번도 전투를 치르지 않았고, 병자와 대부분의 여성·어린이는 세 분견대로 나뉘어 콜로라도 푸에블로에서 겨울을 났다. 선은 기록된 경유지를 잇는 대략적인 도식이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "council-bluffs-ia",
+        "eventId": "dc-battalion-muster",
+        "note": "1846년 7월 소집, 7월 20~21일 출발",
+        "modes": [
+          "land",
+          "land",
+          "land",
+          "land",
+          "land",
+          "land",
+          "river"
+        ],
+        "via": [
+          [
+            -95.8,
+            41.13
+          ],
+          [
+            -95.7,
+            40.85
+          ],
+          [
+            -95.55,
+            40.5
+          ],
+          [
+            -95.1,
+            40.1
+          ],
+          [
+            -94.8,
+            39.78
+          ],
+          [
+            -94.86,
+            39.42
+          ]
+        ],
+        "legNote": "트레이더스 포인트에서 미주리 강 동쪽 기슭을 따라 약 260km · 8월 1일 강을 건너 요새로"
+      },
+      {
+        "placeId": "fort-leavenworth-ks",
+        "eventId": "dc-battalion-leavenworth",
+        "note": "8월 1일 도착, 장비를 받음 · 8월 13일부터 출발",
+        "mode": "land",
+        "via": [
+          [
+            -95.6,
+            38.95
+          ],
+          [
+            -96.49,
+            38.66
+          ],
+          [
+            -97.9,
+            38.35
+          ],
+          [
+            -98.76,
+            38.36
+          ],
+          [
+            -99.6,
+            37.95
+          ],
+          [
+            -100.35,
+            37.83
+          ],
+          [
+            -101.3,
+            37.45
+          ],
+          [
+            -102.0,
+            37.0
+          ],
+          [
+            -102.9,
+            36.9
+          ],
+          [
+            -103.8,
+            36.45
+          ],
+          [
+            -104.71,
+            36.01
+          ],
+          [
+            -105.22,
+            35.59
+          ],
+          [
+            -105.77,
+            35.55
+          ]
+        ],
+        "legNote": "카운슬그로브 · 아칸소 강 (9월 11일 도착, 며칠 뒤 첫 분견대를 푸에블로로) · 콜로라도 남동쪽 모퉁이와 오클라호마 팬핸들 북서쪽 끝을 지나"
+      },
+      {
+        "placeId": "santa-fe-nm",
+        "eventId": "dc-battalion-santa-fe",
+        "note": "10월 9일 선발대 도착 · 쿡 중령이 지휘",
+        "mode": "land",
+        "via": [
+          [
+            -106.25,
+            35.45
+          ],
+          [
+            -106.65,
+            35.08
+          ],
+          [
+            -106.89,
+            34.06
+          ],
+          [
+            -107.26,
+            33.13
+          ],
+          [
+            -107.15,
+            32.66
+          ],
+          [
+            -107.75,
+            32.3
+          ],
+          [
+            -108.6,
+            31.8
+          ],
+          [
+            -109.05,
+            31.4
+          ],
+          [
+            -109.27,
+            31.33
+          ],
+          [
+            -109.75,
+            31.22
+          ],
+          [
+            -110.15,
+            31.38
+          ],
+          [
+            -110.18,
+            31.63
+          ],
+          [
+            -110.6,
+            31.95
+          ]
+        ],
+        "legNote": "리오그란데 강을 따라 내려가다 해치 부근에서 서쪽으로 · 쿡의 마차 길 · 산베르나르디노 목장 (12월 2일) · 산페드로강 (들소 떼) · 11월 10일 셋째 분견대가 산타페를 거쳐 푸에블로로"
+      },
+      {
+        "placeId": "tucson-az",
+        "eventId": "dc-battalion-tucson",
+        "note": "1846년 12월 16일 전투 없이 입성",
+        "mode": "land",
+        "via": [
+          [
+            -111.3,
+            32.6
+          ],
+          [
+            -111.74,
+            33.08
+          ],
+          [
+            -112.05,
+            33.05
+          ],
+          [
+            -112.72,
+            32.95
+          ],
+          [
+            -113.6,
+            32.75
+          ],
+          [
+            -114.3,
+            32.72
+          ],
+          [
+            -114.62,
+            32.73
+          ],
+          [
+            -115.1,
+            32.55
+          ],
+          [
+            -115.7,
+            32.68
+          ],
+          [
+            -116.17,
+            32.87
+          ],
+          [
+            -116.42,
+            33.0
+          ],
+          [
+            -116.66,
+            33.26
+          ],
+          [
+            -117.15,
+            33.49
+          ],
+          [
+            -117.32,
+            33.23
+          ],
+          [
+            -117.2,
+            32.95
+          ]
+        ],
+        "legNote": "힐라 강 (피마족·마리코파족 마을) · 유마 부근에서 콜로라도강을 건넘 · 박스캐니언 · 워너스랜치 · 터메큘라 (1월 25일) · 샌루이스레이 선교원 (1월 27일)"
+      },
+      {
+        "placeId": "san-diego-ca",
+        "eventId": "dc-battalion-san-diego",
+        "note": "1847년 1월 29일 샌디에이고 선교원 도착"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 교회 사적지: Mormon Battalion Historic Site at San Diego (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/california/mormon-battalion-historic-site?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 2장 “충분한 영광”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/02-glory-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 3장 “주의 말씀과 뜻”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/03-word-and-will-of-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코-미국 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mexican-american-war?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-handcart-1856",
+    "collection": "history",
+    "title": "윌리·마틴 손수레 부대와 구조 (1856)",
+    "year": [
+      1856,
+      1856
+    ],
+    "summary": "1856년 7월 말과 8월 초 아이오와시티를 떠난 윌리와 마틴 손수레 부대는 늦게 출발한 탓에 10월 와이오밍 평원에서 겨울 폭풍에 갇혔다. 브리검 영의 부름으로 유타에서 구조대가 나섰고, 1,200명이 넘는 사람이 구조되었지만 두 부대와 우마차 부대에서 약 250명이 목숨을 잃었다. 정거장은 길을 따라 놓았으며, 윌리 부대는 마틴 부대보다 약 2주 앞서 있었다(식스 크로싱·록 크리크 할로는 윌리 부대, 래러미 요새·마틴스코브는 마틴 부대의 사건). 선은 개척자 길을 따른 대략적인 도식이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "iowa-city-ia",
+        "eventId": "dc-handcart-iowa-city",
+        "note": "7월 말~8월 초 출발",
+        "mode": "land",
+        "via": [
+          [
+            -92.4,
+            41.68
+          ],
+          [
+            -93.6,
+            41.6
+          ],
+          [
+            -94.5,
+            41.48
+          ],
+          [
+            -95.4,
+            41.3
+          ],
+          [
+            -95.85,
+            41.26
+          ]
+        ],
+        "legNote": "아이오와를 가로질러 8월 말 플로렌스에 도착 (선은 대략적)"
+      },
+      {
+        "placeId": "winter-quarters-ne",
+        "eventId": "dc-handcart-florence",
+        "note": "플로렌스 (옛 윈터쿼터스 부근) · 늦은 출발을 두고 의논",
+        "mode": "land",
+        "via": [
+          [
+            -96.3,
+            41.3
+          ],
+          [
+            -97.37,
+            41.45
+          ],
+          [
+            -98.34,
+            40.95
+          ],
+          [
+            -99.08,
+            40.72
+          ],
+          [
+            -100.77,
+            41.16
+          ],
+          [
+            -101.7,
+            41.36
+          ],
+          [
+            -102.1,
+            41.3
+          ],
+          [
+            -103.35,
+            41.76
+          ],
+          [
+            -103.66,
+            41.9
+          ]
+        ],
+        "legNote": "플랫 강 북쪽 기슭을 따라"
+      },
+      {
+        "placeId": "fort-laramie-wy",
+        "eventId": "dc-martin-fort-laramie",
+        "note": "마틴 부대 야영 · 식량 부족",
+        "mode": "land",
+        "via": [
+          [
+            -105.4,
+            42.45
+          ],
+          [
+            -106.32,
+            42.85
+          ],
+          [
+            -106.6,
+            42.72
+          ],
+          [
+            -107.133,
+            42.494
+          ]
+        ],
+        "legNote": "10월 19일 노스플랫강을 건넘 · 눈보라 · 레드뷰츠에서 머묾 (10월 23일) · 10월 31일 그랜트 구조대와 만남"
+      },
+      {
+        "placeId": "martins-cove-wy",
+        "eventId": "dc-martins-cove",
+        "note": "마틴 부대, 11월 4~9일 골짜기에 머묾",
+        "mode": "land",
+        "via": [
+          [
+            -107.55,
+            42.45
+          ],
+          [
+            -107.9,
+            42.47
+          ]
+        ],
+        "legNote": "스위트워터 계곡을 따라 서쪽으로"
+      },
+      {
+        "placeId": "sixth-crossing-wy",
+        "eventId": "dc-willie-sixth-crossing",
+        "note": "윌리 부대, 10월 21일 첫 구조 우마차를 만남",
+        "mode": "land",
+        "via": [
+          [
+            -108.33,
+            42.5
+          ],
+          [
+            -108.5,
+            42.46
+          ]
+        ],
+        "legNote": "10월 23일 눈보라 속 로키리지를 넘어"
+      },
+      {
+        "placeId": "rock-creek-hollow-wy",
+        "eventId": "dc-willie-rock-creek",
+        "note": "윌리 부대 야영, 10월 25일까지 15명을 묻음",
+        "mode": "land",
+        "via": [
+          [
+            -108.974,
+            42.33
+          ],
+          [
+            -109.75,
+            41.95
+          ],
+          [
+            -110.392,
+            41.318
+          ],
+          [
+            -111.44,
+            40.97
+          ],
+          [
+            -111.75,
+            40.77
+          ]
+        ],
+        "legNote": "사우스패스 · 포트브리저 · 에코 캐니언 · 윌리 부대 11월 9일, 마틴 부대 11월 30일 도착"
+      },
+      {
+        "placeId": "salt-lake-valley",
+        "eventId": "dc-handcart-rescue-call",
+        "note": "10월 5일 브리검 영의 구조 요청 · 11월 30일 마틴 부대 도착"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 손수레 부대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/handcart-companies?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 15장 “평안할 때도 폭풍이 몰아칠 때도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/15-in-storms-and-in-calms?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 16장 “의심하거나 절망하지 않고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/16-not-doubting-nor-despairing?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Remembering Handcart Pioneers in the Sweetwater Valley” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/wyoming/discover/remembering-handcart-pioneers-in-the-sweetwater-valley?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: Martin’s Cove: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/martins-cove?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: Sixth Crossing: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/sixth-crossing?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 사적지: Rock Creek Hollow: Mormon Trail Site (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/rock-creek-hollow-mormon-trail-site?lang=eng"
+      },
+      {
+        "label": "BYU · BYU Studies: Orton, “The Martin Handcart Company at the Sweetwater: Another Look” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-martin-handcart-company-at-the-sweetwater-another-look/"
+      },
+      {
+        "label": "교회 · 「엔사인」 1979년 9월: “The Mormon Pioneer Trail, 1846–47” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/09/the-mormon-pioneer-trail-1846-47?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-orson-hyde-mission",
+    "videos": [
+      {"youtubeId": "LHrdJ08YBqs", "title": "Y Religion Episode 68 – Orson Hyde and the Church in Jerusalem (David Whitchurch)", "channel": "BYU Religious Education"}
+    ],
+    "collection": "history",
+    "title": "올슨 하이드의 성지 헌납 여행 (나부에서 감람 산으로)",
+    "year": [
+      1840,
+      1841
+    ],
+    "summary": "1840년 4월 나부를 떠난 올슨 하이드는 미국 동부를 거쳐 1841년 3월 리버풀에 도착했다. 런던에서 북해를 건너 로테르담과 독일을 지나 레겐스부르크에 머문 뒤, 도나우 강을 따라 흑해로 나가 콘스탄티노플, 스미르나(서머나, 오늘날 이즈미르), 베이루트를 거쳐 10월 자파(욥바)에 상륙했고, 10월 24일 감람 산에서 성지를 헌납하는 기도를 드렸다. 그는 이집트와 트리에스테, 독일, 런던을 거쳐 1842년 12월 나부로 돌아왔다. 유럽과 지중해 구간은 조셉 스미스 문서의 지도를 따랐고, 미국과 영국 안의 선은 대략적이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "nauvoo-il",
+        "eventId": "dc-hyde-call",
+        "note": "1840년 4월 부름을 받고 9일 뒤 출발",
+        "via": [
+          [
+            -88.5,
+            40.0
+          ],
+          [
+            -86.16,
+            39.77
+          ],
+          [
+            -84.51,
+            39.1
+          ],
+          [
+            -81.0,
+            40.0
+          ],
+          [
+            -77.5,
+            40.3
+          ],
+          [
+            -74.8,
+            40.5
+          ]
+        ],
+        "legNote": "존 이 페이지와 신시내티까지 동행 · 미국 동부에서 몇 달 동안 전도와 모금 (선은 대략적)"
+      },
+      {
+        "placeId": "new-york-city",
+        "note": "페이지와 함께 유럽행 배를 타려고 향한 곳 (조셉 스미스 문서)",
+        "mode": "sea",
+        "via": [
+          [
+            -73.95,
+            40.47
+          ],
+          [
+            -70.0,
+            40.6
+          ],
+          [
+            -60.0,
+            42.2
+          ],
+          [
+            -45.0,
+            46.0
+          ],
+          [
+            -30.0,
+            49.5
+          ],
+          [
+            -15.0,
+            51.0
+          ],
+          [
+            -9.5,
+            51.2
+          ],
+          [
+            -5.8,
+            52.0
+          ],
+          [
+            -5.4,
+            53.0
+          ],
+          [
+            -5.0,
+            53.45
+          ],
+          [
+            -4.3,
+            53.56
+          ],
+          [
+            -3.3,
+            53.47
+          ]
+        ],
+        "legNote": "대서양 횡단 · 1841년 3월 3일 조지 제이 애덤스와 리버풀 도착 (출항 항구는 확인한 기록에 없음)"
+      },
+      {
+        "placeId": "liverpool",
+        "note": "1841년 3월 3일 도착 · 넉 달 동안 영국에서 십이사도를 도움",
+        "via": [
+          [
+            -2.6,
+            53.39
+          ],
+          [
+            -2.2,
+            52.9
+          ],
+          [
+            -1.6,
+            52.4
+          ],
+          [
+            -0.9,
+            51.9
+          ]
+        ]
+      },
+      {
+        "placeId": "london",
+        "eventId": "dc-hyde-london",
+        "note": "수석 랍비에게 편지 · 6월 20일 출발",
+        "modes": [
+          "river",
+          "river",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "river"
+        ],
+        "via": [
+          [
+            0.37,
+            51.45
+          ],
+          [
+            0.62,
+            51.5
+          ],
+          [
+            0.95,
+            51.5
+          ],
+          [
+            2.4,
+            51.7
+          ],
+          [
+            3.9,
+            52.02
+          ],
+          [
+            4.1,
+            51.985
+          ]
+        ],
+        "legNote": "템스 강을 내려가 북해를 건너 약 30시간"
+      },
+      {
+        "placeId": "rotterdam",
+        "note": "1841년 6월 상륙 · 네덜란드어 소책자를 펴냄",
+        "via": [
+          [
+            4.49,
+            52.16
+          ],
+          [
+            4.65,
+            52.3
+          ],
+          [
+            4.9,
+            52.37
+          ],
+          [
+            4.95,
+            52.25
+          ],
+          [
+            5.12,
+            52.09
+          ],
+          [
+            5.6,
+            52.0
+          ],
+          [
+            5.91,
+            51.98
+          ],
+          [
+            6.9,
+            51.2
+          ],
+          [
+            7.6,
+            50.4
+          ],
+          [
+            8.27,
+            50.0
+          ],
+          [
+            8.68,
+            50.11
+          ],
+          [
+            9.9,
+            49.8
+          ],
+          [
+            11.08,
+            49.45
+          ]
+        ],
+        "legNote": "암스테르담 · 아른험 · 마인츠 · 프랑크푸르트 (조셉 스미스 문서 지도)"
+      },
+      {
+        "placeId": "regensburg",
+        "eventId": "dc-hyde-regensburg",
+        "note": "두 달 가까이 머묾 · 1841년 8월 출발",
+        "via": [
+          [
+            13.46,
+            48.57
+          ],
+          [
+            14.29,
+            48.31
+          ],
+          [
+            16.37,
+            48.21
+          ],
+          [
+            17.11,
+            48.15
+          ],
+          [
+            18.9,
+            47.8
+          ],
+          [
+            19.04,
+            47.5
+          ],
+          [
+            18.9,
+            46.0
+          ],
+          [
+            20.46,
+            44.82
+          ],
+          [
+            22.4,
+            44.7
+          ],
+          [
+            22.88,
+            43.99
+          ],
+          [
+            24.0,
+            43.72
+          ],
+          [
+            25.95,
+            43.85
+          ],
+          [
+            27.26,
+            44.12
+          ],
+          [
+            27.97,
+            45.27
+          ]
+        ],
+        "legNote": "도나우 강을 따라 흑해 어귀로 (조셉 스미스 문서 지도)"
+      },
+      {
+        "placeId": "galati",
+        "note": "도나우 강 어귀 근처, 오스트리아 영사를 만남",
+        "modes": [
+          "river",
+          "river",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea"
+        ],
+        "via": [
+          [
+            28.75,
+            45.2
+          ],
+          [
+            29.65,
+            45.15
+          ],
+          [
+            29.95,
+            44.6
+          ],
+          [
+            29.6,
+            43.2
+          ],
+          [
+            29.2,
+            41.3
+          ],
+          [
+            29.13,
+            41.235
+          ],
+          [
+            29.115,
+            41.21
+          ],
+          [
+            29.1,
+            41.19
+          ],
+          [
+            29.075,
+            41.17
+          ],
+          [
+            29.06,
+            41.15
+          ],
+          [
+            29.08,
+            41.13
+          ],
+          [
+            29.075,
+            41.11
+          ],
+          [
+            29.06,
+            41.09
+          ],
+          [
+            29.05,
+            41.07
+          ],
+          [
+            29.045,
+            41.055
+          ],
+          [
+            29.02,
+            41.04
+          ]
+        ],
+        "legNote": "흑해를 건너 보스포루스 해협으로"
+      },
+      {
+        "placeId": "constantinople",
+        "note": "유대인들에게 글을 보냄 · 배로 팔레스타인을 향함",
+        "mode": "sea",
+        "via": [
+          [
+            28.9,
+            40.96
+          ],
+          [
+            28.6,
+            40.88
+          ],
+          [
+            27.9,
+            40.78
+          ],
+          [
+            27.2,
+            40.62
+          ],
+          [
+            26.85,
+            40.5
+          ],
+          [
+            26.74,
+            40.45
+          ],
+          [
+            26.69,
+            40.4
+          ],
+          [
+            26.64,
+            40.35
+          ],
+          [
+            26.59,
+            40.3
+          ],
+          [
+            26.5,
+            40.25
+          ],
+          [
+            26.41,
+            40.2
+          ],
+          [
+            26.4,
+            40.15
+          ],
+          [
+            26.36,
+            40.115
+          ],
+          [
+            26.31,
+            40.075
+          ],
+          [
+            26.22,
+            40.03
+          ],
+          [
+            26.08,
+            39.97
+          ],
+          [
+            25.75,
+            39.6
+          ],
+          [
+            25.65,
+            39.2
+          ],
+          [
+            26.1,
+            38.95
+          ],
+          [
+            26.55,
+            38.8
+          ],
+          [
+            26.65,
+            38.65
+          ],
+          [
+            26.72,
+            38.55
+          ],
+          [
+            26.8,
+            38.47
+          ],
+          [
+            26.9,
+            38.42
+          ],
+          [
+            27.05,
+            38.45
+          ],
+          [
+            26.88,
+            38.43
+          ],
+          [
+            26.75,
+            38.55
+          ],
+          [
+            26.6,
+            38.72
+          ],
+          [
+            26.35,
+            38.7
+          ],
+          [
+            26.28,
+            38.5
+          ],
+          [
+            26.22,
+            38.3
+          ],
+          [
+            26.3,
+            38.12
+          ],
+          [
+            26.45,
+            37.85
+          ],
+          [
+            26.45,
+            37.55
+          ],
+          [
+            26.5,
+            37.0
+          ],
+          [
+            26.8,
+            36.5
+          ],
+          [
+            27.6,
+            36.5
+          ],
+          [
+            28.4,
+            36.5
+          ],
+          [
+            29.5,
+            36.0
+          ],
+          [
+            31.0,
+            35.8
+          ],
+          [
+            32.2,
+            34.5
+          ],
+          [
+            33.2,
+            34.35
+          ],
+          [
+            34.6,
+            34.15
+          ]
+        ],
+        "legNote": "다르다넬스 · 스미르나(서머나, 오늘날 이즈미르)를 거쳐 · 스미르나에서 베이루트까지 19일 항해"
+      },
+      {
+        "placeId": "beirut",
+        "note": "1841년 10월 머묾 · 레바논 산지의 전투 소식",
+        "mode": "sea",
+        "via": [
+          [
+            35.505,
+            33.915
+          ],
+          [
+            35.4,
+            33.9
+          ],
+          [
+            35.3,
+            33.7
+          ],
+          [
+            35.15,
+            33.45
+          ],
+          [
+            35.0,
+            33.0
+          ],
+          [
+            34.75,
+            32.5
+          ],
+          [
+            34.68,
+            32.15
+          ]
+        ],
+        "legNote": "해안을 따라 자파까지"
+      },
+      {
+        "placeId": "joppa",
+        "eventId": "dc-hyde-jaffa",
+        "note": "10월 19일 자파(욥바) 도착 · 20일 편지",
+        "via": [
+          [
+            34.87,
+            31.93
+          ],
+          [
+            35.03,
+            31.83
+          ],
+          [
+            35.15,
+            31.8
+          ]
+        ],
+        "legNote": "무장한 하인을 거느린 영국 신사 일행과 함께"
+      },
+      {
+        "placeId": "jerusalem",
+        "note": "1841년 10월 21일 도착 · 서쪽 문에서 처음 도시를 바라봄",
+        "mode": "land",
+        "legNote": "해 뜨기 전 키드론 골짜기를 건너"
+      },
+      {
+        "placeId": "mount-of-olives",
+        "eventId": "dc-hyde-dedication",
+        "note": "1841년 10월 24일 헌납 기도 · 돌 제단"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 이스라엘의 집합",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/gathering-of-israel?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 성지 헌납",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/dedication-of-the-holy-land?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 36장 “그들이 집합하게 하소서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1991년 10월: Galbraith, “Orson Hyde’s 1841 Mission to the Holy Land” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1991/10/orson-hydes-1841-mission-to-the-holy-land?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Whitchurch, “Orson Hyde: Nauvoo to Jerusalem and Back Again” (영문)",
+        "url": "https://rsc.byu.edu/fall-2017/orson-hyde-nauvoo-jerusalem-back-again"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: 지도 “Orson Hyde’s mission travels, June–December 1841” (경로 근거, PDF, 영문)",
+        "url": "https://josephsmithpapers.org/bc-jsp/content/jsp/images/content/library/pdf/D8_Map_Orson-Hyde-travels-1841.pdf"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 April 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17april-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 15 June 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-15june-1841/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter from Orson Hyde, 17 July 1841 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-from-orson-hyde-17july-1841/1"
+      },
+      {
+        "label": "기타 · Orson Hyde, A Voice from Jerusalem (1842; Project Gutenberg, 영문)",
+        "url": "https://www.gutenberg.org/ebooks/46208"
+      }
+    ]
+  },
+  {
+    "id": "dc-pacific-mission-1843",
+    "collection": "history",
+    "title": "태평양 선교 (나부에서 투부아이까지)",
+    "year": [
+      1843,
+      1844
+    ],
+    "summary": "1843년 애디슨 프랫, 벤저민 그라우어드, 놀턴 핸크스, 노아 로저스는 하와이 선교 부름을 받고 6월 1일 나부를 떠났다. 그들은 매사추세츠주 뉴베드퍼드에서 10월 9일 포경선 티몰리언호를 타고 대서양을 남쪽으로 내려가 희망봉을 돌았다. 핸크스는 항해 중에 세상을 떠났다. 1844년 4월 30일 투부아이섬이 보였고, 주민들의 요청으로 프랫이 섬에 남았다. 해상 경로는 「성도들」이 적은 희망봉 경유를 바탕으로 한 대략적인 선이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 루이자 반스 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/louisa-barnes-pratt?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "nauvoo-il",
+        "note": "1843년 6월 1일 나부의 선착장에서 출발",
+        "via": [
+          [
+            -87.6,
+            41.6
+          ],
+          [
+            -83,
+            42
+          ],
+          [
+            -79,
+            42.9
+          ],
+          [
+            -76,
+            43
+          ],
+          [
+            -73.8,
+            42.65
+          ],
+          [
+            -72.5,
+            42.1
+          ]
+        ],
+        "legNote": "나부에서 뉴베드퍼드까지 (경로는 확인한 기록에 없어 선은 대략적)"
+      },
+      {
+        "placeId": "new-bedford-ma",
+        "note": "1843년 10월 9일 티몰리언호로 출항",
+        "mode": "sea",
+        "via": [
+          [
+            -70,
+            40.5
+          ],
+          [
+            -55,
+            30
+          ],
+          [
+            -35,
+            10
+          ],
+          [
+            -28,
+            -8
+          ],
+          [
+            -20,
+            -25
+          ],
+          [
+            0,
+            -36
+          ],
+          [
+            18.5,
+            -36.5
+          ],
+          [
+            40,
+            -40
+          ],
+          [
+            75,
+            -42
+          ],
+          [
+            110,
+            -42
+          ],
+          [
+            140,
+            -45
+          ],
+          [
+            165,
+            -44
+          ],
+          [
+            179.5,
+            -38
+          ]
+        ],
+        "legNote": "대서양을 남쪽으로 내려가 희망봉을 돎 · 핸크스가 항해 중에 숨짐 · 날짜변경선 너머로 이어짐"
+      },
+      {
+        "placeId": "tubuai",
+        "eventId": "dc-tubuai-mission",
+        "note": "1844년 4월 30일 투부아이섬이 보임 · 프랫이 섬에 남음"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 42장 “어깨를 맞대고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1976년 2월: “The Church in the South Pacific” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1976/02/the-church-in-the-south-pacific?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-hawaii-mission-1850",
+    "collection": "history",
+    "title": "하와이 선교 (호놀룰루에서 마우이섬 와일루쿠까지)",
+    "year": [
+      1850,
+      1851
+    ],
+    "summary": "1850년 캘리포니아 금광 지대의 선교사들은 하와이제도로 가서 12월 호놀룰루가 내려다보이는 산기슭에서 제도를 헌납했다. 조지 큐 캐넌은 제임스 킬러, 헨리 비글러와 함께 마우이섬 라하이나로 가서 하와이어를 배웠다. 1851년 3월 그는 해안을 따라 북쪽으로 걸어 이아오밸리를 지나 와일루쿠에 이르렀고, 그곳에서 조너선 나펠라를 만났다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 조지 큐 캐넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/george-q-cannon?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "honolulu-hi",
+        "eventId": "dc-hawaii-dedication",
+        "note": "1850년 12월 하와이제도 헌납",
+        "mode": "sea",
+        "via": [
+          [
+            -157.75,
+            21.1
+          ],
+          [
+            -157.3,
+            21.03
+          ],
+          [
+            -157,
+            20.99
+          ],
+          [
+            -156.8,
+            20.97
+          ],
+          [
+            -156.72,
+            20.92
+          ]
+        ],
+        "legNote": "오아후섬에서 남동쪽의 마우이섬으로"
+      },
+      {
+        "placeId": "lahaina-hi",
+        "note": "마우이섬에서 하와이어를 배움",
+        "mode": "land",
+        "via": [
+          [
+            -156.69,
+            20.93
+          ],
+          [
+            -156.64,
+            21
+          ],
+          [
+            -156.55,
+            20.99
+          ],
+          [
+            -156.51,
+            20.95
+          ]
+        ],
+        "legNote": "1851년 3월 4일 라하이나를 나서 해안을 따라 북쪽으로 · 3월 8일 이아오밸리의 계곡물을 건넘 (해안길은 대략적)"
+      },
+      {
+        "placeId": "wailuku-hi",
+        "eventId": "dc-napela-wailuku",
+        "note": "1851년 3월 8일 조너선 나펠라를 만남"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 10장 “진리와 의”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/10-truth-and-righteousness?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조너선 나펠라",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jonathan-napela?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-chile-mission-1851",
+    "collection": "history",
+    "title": "팔리 피 프랫의 칠레 선교 (샌프란시스코에서 발파라이소까지)",
+    "year": [
+      1851,
+      1852
+    ],
+    "summary": "팔리 피 프랫은 아내 피비, 동반자 루퍼스 앨런과 함께 1851년 9월 5일 샌프란시스코에서 화물선 헨리 켈시호를 타고 칠레로 떠나 11월 8일 발파라이소에 내렸다. 생활비를 줄이려고 1852년 1월 24일 소달구지로 키요타에 옮겨 다섯 주를 지낸 뒤 발파라이소로 돌아가 3월 2일 샌프란시스코로 출항했다. 남미에 온 첫 후기 성도 선교사들이었다. 해상 경로는 대략적이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "san-francisco-ca",
+        "note": "1851년 9월 5일 헨리 켈시호로 출항",
+        "mode": "sea",
+        "via": [
+          [
+            -123.5,
+            36.5
+          ],
+          [
+            -120,
+            30
+          ],
+          [
+            -113,
+            20
+          ],
+          [
+            -103,
+            8
+          ],
+          [
+            -92,
+            -3
+          ],
+          [
+            -84,
+            -15
+          ],
+          [
+            -77,
+            -26
+          ],
+          [
+            -72.5,
+            -32
+          ]
+        ],
+        "legNote": "태평양을 남쪽으로 두 달 넘게 항해"
+      },
+      {
+        "placeId": "valparaiso",
+        "eventId": "dc-pratt-chile",
+        "note": "1851년 11월 8일 상륙",
+        "via": [
+          [
+            -71.45,
+            -33
+          ],
+          [
+            -71.33,
+            -32.93
+          ]
+        ],
+        "legNote": "1852년 1월 24일 소달구지로 북동쪽 약 32km"
+      },
+      {
+        "placeId": "quillota",
+        "note": "다섯 주 동안 머물며 스페인어를 익힘",
+        "legNote": "1852년 2–3월 발파라이소로 돌아감"
+      },
+      {
+        "placeId": "valparaiso",
+        "note": "1852년 3월 2일 샌프란시스코로 출항"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Palmer and Grover, “Hoping to Establish a Presence: Parley P. Pratt’s 1851 Mission to Chile” (영문)",
+        "url": "https://byustudies.byu.edu/article/hoping-to-establish-a-presence-parley-p-pratts-1851-mission-to-chile"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 16장 “하늘에도 기록되어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-mexico-mission-1879",
+    "collection": "history",
+    "title": "멕시코시티 선교 (뉴올리언스에서 멕시코시티까지)",
+    "year": [
+      1879,
+      1879
+    ],
+    "summary": "1879년 존 테일러 회장의 부름을 받은 멜리톤 트레호와 제임스 스튜어트, 사도 모지스 대처는 11월 뉴올리언스에서 만나 증기선으로 베라크루스에 갔고, 그곳에서 열차를 타고 멕시코시티로 갔다. 도착한 이튿날 플로티노 로다카나티가 복음을 받아들인 스무 명가량의 사람들과 함께 그들을 맞았다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "new-orleans-la",
+        "note": "1879년 11월 세 선교사가 만나 증기선을 탐",
+        "via": [
+          [
+            -89.7,
+            29.55
+          ],
+          [
+            -89.25,
+            29.1
+          ],
+          [
+            -90.5,
+            27
+          ],
+          [
+            -93.5,
+            23.5
+          ],
+          [
+            -95.6,
+            20.3
+          ]
+        ],
+        "mode": "sea",
+        "legNote": "증기선으로 베라크루스까지 (선은 대략적)"
+      },
+      {
+        "placeId": "veracruz",
+        "note": "열차로 갈아탐",
+        "via": [
+          [
+            -96.9,
+            18.9
+          ],
+          [
+            -97.6,
+            18.95
+          ],
+          [
+            -98.3,
+            19.3
+          ]
+        ],
+        "legNote": "열차로 멕시코시티까지 (철도 노선은 대략적)"
+      },
+      {
+        "placeId": "mexico-city",
+        "eventId": "dc-mexico-city-mission",
+        "note": "플로티노 로다카나티와 신자들을 만남"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 28장 “인자가 오실 때까지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/28-until-the-coming-of-the-son-of-man?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-mexico-exodus-1912",
+    "collection": "history",
+    "title": "1912년 멕시코 정착지 철수 (콜로니아 후아레스에서 엘패소까지)",
+    "year": [
+      1912,
+      1912
+    ],
+    "summary": "1912년 7월 멕시코 혁명군이 더는 성도들을 보호하지 않겠다고 하자, 교회 지도자들은 여성과 어린이, 노인을 먼저 대피시켰다. 7월 28일 콜로니아 후아레스의 가족들은 16km 떨어진 기차역에서 열차를 탔고, 열차는 콜로니아 두블란에서 더 많은 성도를 태워 약 천 명을 싣고 북동쪽으로 밤새 달려 새벽에 텍사스주 엘패소에 닿았다. 철도 노선은 대략적이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "colonia-juarez",
+        "eventId": "dc-colonia-juarez",
+        "note": "7월 28일 아침 가장 가까운 기차역으로",
+        "via": [
+          [
+            -108,
+            30.38
+          ]
+        ],
+        "legNote": "마차로 16km 떨어진 기차역까지 간 뒤 열차로 북쪽 두블란에 (역 이름과 노선은 대략적)"
+      },
+      {
+        "placeId": "colonia-dublan",
+        "note": "두블란 성도들이 타며 승객이 약 천 명이 됨",
+        "via": [
+          [
+            -107.75,
+            30.7
+          ],
+          [
+            -107.3,
+            31.1
+          ],
+          [
+            -106.8,
+            31.5
+          ]
+        ],
+        "legNote": "낮과 밤을 꼬박 달려 북동쪽으로 · 혁명으로 부서진 철로는 천천히 지남"
+      },
+      {
+        "placeId": "el-paso-tx",
+        "eventId": "dc-el-paso-refugees",
+        "note": "새벽에 도착 · 빈 목재 저장소에 머묾"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 멕시코의 정착지",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-pratt-canada-mission-1836",
+    "collection": "history",
+    "title": "팔리 피 프랫의 캐나다 선교 (1836)",
+    "year": [
+      1836,
+      1836
+    ],
+    "summary": "히버 시 킴볼은 팔리 프랫에게 토론토로 가면 복음을 받아들일 사람들을 찾을 것이라고 축복했다. 1836년 팔리는 커틀랜드에서 역마차로 북동쪽으로 가서 나이아가라 폭포에서 캐나다로 들어갔고, 걸어서 해밀턴에 이른 뒤 증기선으로 토론토에 갔다. 그는 존과 레오노라 테일러, 필딩 가족에게 복음을 전해 지부를 세울 만큼 많은 사람에게 침례를 주고 커틀랜드로 돌아갔다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 존 테일러",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/john-taylor?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 캐나다",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/canada?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "kirtland-oh",
+        "note": "아내 생크풀을 두고 선교를 떠남",
+        "via": [
+          [
+            -80.6,
+            41.95
+          ],
+          [
+            -80.08,
+            42.13
+          ],
+          [
+            -79.3,
+            42.5
+          ],
+          [
+            -78.88,
+            42.9
+          ]
+        ],
+        "legNote": "역마차로 진창길을 달려 북동쪽으로 (길은 대략적)"
+      },
+      {
+        "placeId": "niagara-falls",
+        "note": "캐나다로 들어감",
+        "mode": "land",
+        "via": [
+          [
+            -79.25,
+            43.15
+          ],
+          [
+            -79.6,
+            43.2
+          ]
+        ],
+        "legNote": "걸어서 해밀턴까지"
+      },
+      {
+        "placeId": "hamilton-on",
+        "note": "10달러와 존 테일러에게 가는 소개장을 받음",
+        "mode": "sea",
+        "via": [
+          [
+            -79.75,
+            43.32
+          ],
+          [
+            -79.55,
+            43.55
+          ]
+        ],
+        "legNote": "증기선으로 토론토까지 (온타리오호)"
+      },
+      {
+        "placeId": "toronto",
+        "note": "존과 레오노라 테일러를 만남 · 필딩 가족에게도 복음을 전하고 지부를 세움",
+        "legNote": "친구들이 쥐어 준 돈으로 빚을 갚으려 돌아감 (돌아간 길은 본문에 없음)"
+      },
+      {
+        "placeId": "kirtland-oh",
+        "note": "건강해진 생크풀을 만남 · 뒤에 함께 캐나다로 돌아감"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-woodruff-fox-islands-1837",
+    "collection": "history",
+    "title": "윌포드 우드럽의 폭스 제도 선교와 시온 이주 (1837~1839)",
+    "year": [
+      1837,
+      1839
+    ],
+    "summary": "1837년 윌포드 우드럽은 조너선 헤일과 함께 커틀랜드를 떠나 코네티컷의 가족을 찾고, 해안을 따라 메인주로 간 뒤 8월 마지막 주 폭스 제도에 도착해 지부를 세웠다. 1838년 그는 동부 해안 도시들에서 설교하고 7월 1일 코네티컷에서 가족에게 침례를 주었으며, 딸이 태어난 뒤 다시 폭스 제도를 찾았다. 가을에 그는 약 50명의 폭스 제도 성도와 함께 서쪽으로 떠났고, 피비가 오하이오 서부의 여관에서 앓다 회복한 뒤 일행은 일리노이에 이르렀다. 본문은 대부분 주 이름만 적으므로 그런 정거장은 주의 대표점이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 윌포드 우드럽",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/wilford-woodruff?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "kirtland-oh",
+        "note": "1837년 조너선 헤일과 함께 떠남"
+      },
+      {
+        "placeId": "connecticut",
+        "note": "윌포드의 가족에게 복음을 전함 · 삼촌, 숙모, 사촌이 침례를 받음 · 본문은 주 이름만 언급",
+        "certainty": "probable",
+        "via": [
+          [
+            -71.4,
+            41.9
+          ],
+          [
+            -70.9,
+            42.6
+          ],
+          [
+            -70.6,
+            43.3
+          ],
+          [
+            -70,
+            43.9
+          ]
+        ],
+        "legNote": "피비와 함께 해안을 따라 메인주로"
+      },
+      {
+        "placeId": "maine",
+        "note": "피비가 친정에 머묾 · 본문은 주 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "fox-islands-me",
+        "note": "1837년 8월 마지막 주 도착 · 저스터스와 벳시 에임스가 첫 침례",
+        "legNote": "지부를 조직한 뒤 본토로 · 보스턴과 뉴욕을 비롯한 동부 해안 도시들에서 설교함 (거친 도시와 순서는 본문에 없음)"
+      },
+      {
+        "placeId": "connecticut",
+        "note": "1838년 7월 1일 집 근처 운하에서 아버지와 새어머니, 누이 등에게 침례 · 본문은 주 이름만 언급",
+        "certainty": "probable",
+        "legNote": "이틀 후 서둘러 메인주로"
+      },
+      {
+        "placeId": "maine",
+        "note": "딸 세라 에머가 태어남 · 본문은 주 이름만 언급",
+        "certainty": "probable",
+        "legNote": "딸이 태어난 지 2주 만에 일주일 남짓 걸려 폭스 제도로"
+      },
+      {
+        "placeId": "fox-islands-me",
+        "note": "토머스 마쉬의 편지로 십이사도 부름을 알게 됨 · 성도들에게 함께 시온으로 가자고 권함",
+        "legNote": "실망한 채 본토로 돌아옴"
+      },
+      {
+        "placeId": "maine",
+        "note": "1838년 가을 약 50명의 폭스 제도 성도가 찾아옴 · 본문은 주 이름만 언급",
+        "certainty": "probable",
+        "legNote": "짐마차로 눈과 비를 뚫고 두 달 동안 서쪽으로 (길은 본문에 없음)"
+      },
+      {
+        "placeId": "ohio",
+        "note": "피비가 오하이오 서부의 노변 여관에서 앓다 다시 살아남 · 본문은 \"오하이오 서부\"라고만 언급",
+        "certainty": "probable",
+        "legNote": "일리노이주에 이름"
+      },
+      {
+        "placeId": "quincy-il",
+        "note": "1839년 3월 중순 성도들과 합류"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 23장 “어떠한 덫이 놓일지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 27장 “우리에게 자유가 있음을 선포합니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 28장 “할 만큼 했기에”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-danish-emigration-1855",
+    "videos": [
+      {"youtubeId": "aNY9sp8859Q", "title": "Y Religion Episode 123: The Sail before the Trail", "channel": "BYU Religious Education", "start": 428}
+    ],
+    "collection": "history",
+    "title": "덴마크 성도들의 이주 (코펜하겐에서 솔트레이크밸리까지, 1855)",
+    "year": [
+      1854,
+      1855
+    ],
+    "summary": "덴마크 개종자 니콜라이 도리우스는 몰몬그로브를 떠나기 6개월 전 세 딸과 함께 코펜하겐을 떠났다. 피터 한센이 이끄는 부대는 약 6주 동안 바다를 건너 뉴올리언스에 닿았고, 증기선으로 미시시피강을 거슬러 올라갔다. 도중에 두 딸이 세상을 떠났다. 1855년 6월 13일 제이컵 시크리스트가 이끄는 우마차 부대가 몰몬그로브를 출발해 9월 초 솔트레이크밸리에 들어갔다. 바닷길과 강길, 평원의 선은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 덴마크",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/denmark?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 이주",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emigration?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "copenhagen",
+        "note": "니콜라이 도리우스가 세 딸과 함께 떠남 (몰몬그로브 출발 6개월 전)",
+        "mode": "sea",
+        "via": [
+          [
+            12.72,
+            55.85
+          ],
+          [
+            12.68,
+            56.05
+          ],
+          [
+            12.4,
+            56.3
+          ],
+          [
+            11.6,
+            56.8
+          ],
+          [
+            10.9,
+            57.4
+          ],
+          [
+            10.6,
+            57.85
+          ],
+          [
+            8.5,
+            57.7
+          ],
+          [
+            4,
+            55.5
+          ],
+          [
+            1.6,
+            51.2
+          ],
+          [
+            -6,
+            49
+          ],
+          [
+            -30,
+            38
+          ],
+          [
+            -66,
+            26.5
+          ],
+          [
+            -81,
+            24
+          ],
+          [
+            -88,
+            28.4
+          ],
+          [
+            -89.3,
+            29
+          ],
+          [
+            -89.7,
+            29.5
+          ]
+        ],
+        "legNote": "피터 한센이 이끄는 부대로 바다를 건너는 데 약 6주 · 거쳐 간 항구는 본문에 없음 (선은 대략적)"
+      },
+      {
+        "placeId": "new-orleans-la",
+        "note": "배가 닻을 내림 · 증기선으로 갈아탐",
+        "mode": "river",
+        "via": [
+          [
+            -91.18,
+            30.45
+          ],
+          [
+            -91.4,
+            31.55
+          ],
+          [
+            -90.9,
+            32.35
+          ],
+          [
+            -91.1,
+            33.9
+          ],
+          [
+            -90.05,
+            35.15
+          ],
+          [
+            -89.55,
+            36.5
+          ],
+          [
+            -89.18,
+            37
+          ],
+          [
+            -89.5,
+            37.3
+          ],
+          [
+            -90.18,
+            38.63
+          ],
+          [
+            -90.12,
+            38.82
+          ],
+          [
+            -90.6,
+            38.75
+          ],
+          [
+            -91.4,
+            38.7
+          ],
+          [
+            -92.2,
+            38.58
+          ],
+          [
+            -92.8,
+            39.05
+          ],
+          [
+            -93.6,
+            39.2
+          ],
+          [
+            -94.6,
+            39.12
+          ],
+          [
+            -94.9,
+            39.35
+          ]
+        ],
+        "legNote": "증기선으로 얼어붙을 듯 차가운 미시시피강을 거슬러 올라감 · 도중에 니콜레나와 카롤리네가 세상을 떠남 · 몰몬그로브까지의 물길은 본문에 없음 (선은 대략적)"
+      },
+      {
+        "placeId": "mormon-grove-ks",
+        "note": "1855년 6월 13일 제이컵 시크리스트의 우마차 부대가 출발",
+        "via": [
+          [
+            -96,
+            40
+          ],
+          [
+            -97.2,
+            40.4
+          ],
+          [
+            -98.4,
+            40.65
+          ],
+          [
+            -100,
+            41
+          ],
+          [
+            -101.7,
+            41.15
+          ],
+          [
+            -103.3,
+            41.7
+          ],
+          [
+            -104.55,
+            42.21
+          ],
+          [
+            -106.3,
+            42.85
+          ],
+          [
+            -107.2,
+            42.45
+          ],
+          [
+            -108.8,
+            42.35
+          ],
+          [
+            -109.6,
+            41.8
+          ],
+          [
+            -110.6,
+            41.3
+          ],
+          [
+            -111.3,
+            41
+          ]
+        ],
+        "legNote": "우마차로 평원을 건넘 · 첫날부터 콜레라로 사망자가 나옴 · 9월 6일 마지막 산을 넘음 (선은 대략적)"
+      },
+      {
+        "placeId": "salt-lake-valley",
+        "note": "1855년 9월 초 도착 · 니콜라이가 딸 아우구스타와 재회할 곳"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 14장 “이별의 고통”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/14-hard-to-be-separated?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-jfs-hawaii-mission-1854",
+    "collection": "history",
+    "title": "조셉 에프 스미스의 첫 하와이 선교 (1854)",
+    "year": [
+      1854,
+      1854
+    ],
+    "summary": "하이럼 스미스의 막내아들 조셉 에프 스미스는 열다섯 살에 하와이 선교사로 부름받았다. 그는 브리검 영과 함께 남쪽 정착촌들을 거쳐 1854년 5월 20일 시더시티에 이르렀고, 그곳에서 캘리포니아 해안을 향해 계속 갔다. 9월 27일 호놀룰루에 도착한 그는 마우이섬의 프랜시스와 메리 제인 해먼드의 집으로 보내졌다. 캘리포니아에서 배를 탄 항구는 본문에 없다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 에프 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-f-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 하와이",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hawaii?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "salt-lake-valley",
+        "note": "하와이로 가는 스무 명의 선교사 중 가장 어렸음",
+        "via": [
+          [
+            -111.66,
+            40.23
+          ],
+          [
+            -111.83,
+            39.7
+          ],
+          [
+            -112.1,
+            39
+          ],
+          [
+            -112.37,
+            38.97
+          ],
+          [
+            -112.64,
+            38.28
+          ],
+          [
+            -112.85,
+            37.84
+          ]
+        ],
+        "legNote": "브리검 영 일행과 함께 남쪽 정착촌들을 차례로 들름 (길은 대략적)"
+      },
+      {
+        "placeId": "cedar-city-ut",
+        "note": "1854년 5월 20일 브리검 영과 헤어짐",
+        "legNote": "캘리포니아 해안을 향해 감 · 배를 탄 항구와 날짜는 본문에 없어 바로 잇는 선으로 그림"
+      },
+      {
+        "placeId": "honolulu-hi",
+        "note": "1854년 9월 27일 도착",
+        "via": [
+          [
+            -157.75,
+            21.1
+          ],
+          [
+            -157.3,
+            21.03
+          ],
+          [
+            -157,
+            20.99
+          ],
+          [
+            -156.8,
+            20.97
+          ]
+        ],
+        "legNote": "마우이섬으로 보내짐"
+      },
+      {
+        "placeId": "maui",
+        "note": "프랜시스와 메리 제인 해먼드의 집 · 10월 8일 첫 안식일 모임"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 13장 “가능한 모든 방법을 동원하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/13-by-every-possible-means?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-samoa-mission-1888",
+    "collection": "history",
+    "title": "조셉 딘의 사모아 선교 (1888~1889)",
+    "year": [
+      1888,
+      1889
+    ],
+    "summary": "1888년 여름 조셉과 플로렌스 딘은 갓 태어난 아들을 데리고 하와이를 떠나 사모아로 갔다. 증기선은 투투일라 근처에 그들을 내려 주었고, 사무엘라 마노아가 보낸 배가 그들을 아우누우섬으로 데려갔다. 1888년 말 근거지를 투투일라로 옮긴 조셉은 1889년 3월 작은 배로 우폴루섬의 아피아까지 항해하다 배가 뒤집혔으나 살아남았다. 폭풍이 지나간 뒤 그는 살레아아우무아에서 이포포에게 다시 침례를 주고 투투일라로 돌아왔다. 바닷길은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 하와이",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hawaii?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "hawaiian-islands",
+        "note": "1888년 여름 딘 가족이 떠남 · 본문은 \"하와이\"라고만 언급",
+        "certainty": "probable",
+        "mode": "sea",
+        "via": [
+          [
+            -158.5,
+            18
+          ],
+          [
+            -162,
+            8
+          ],
+          [
+            -166.5,
+            -4
+          ],
+          [
+            -169.6,
+            -12
+          ],
+          [
+            -170.45,
+            -14.15
+          ]
+        ],
+        "legNote": "증기선으로 처음 3,200킬로미터가량은 순조로움 (선은 대략적)"
+      },
+      {
+        "placeId": "tutuila",
+        "note": "증기선이 섬 근처를 경유 · 타니힐리가 딘 가족을 맞음",
+        "mode": "sea",
+        "via": [
+          [
+            -170.62,
+            -14.32
+          ]
+        ],
+        "legNote": "사모아인 선원 열두 명이 탄 작은 배로 (열 명이 노를 저음)"
+      },
+      {
+        "placeId": "aunuu",
+        "note": "사무엘라 마노아와 파소포가 해변에서 맞음 · 이튿날 사무엘라에게 재침례",
+        "mode": "sea",
+        "via": [
+          [
+            -170.62,
+            -14.31
+          ]
+        ],
+        "legNote": "1888년 말 근거지를 옮김"
+      },
+      {
+        "placeId": "tutuila",
+        "note": "1888년 말부터 근거지 · 복음에 관심을 보이는 사람이 거의 없었음",
+        "mode": "sea",
+        "via": [
+          [
+            -170.95,
+            -14.15
+          ],
+          [
+            -171.35,
+            -13.85
+          ],
+          [
+            -171.65,
+            -13.78
+          ]
+        ],
+        "legNote": "1889년 3월 11일 밤 작은 배로 약 112킬로미터 항해 · 우폴루 해변 가까이에서 배가 뒤집힘 (선은 대략적)"
+      },
+      {
+        "placeId": "apia",
+        "note": "미국 부영사를 만남 · 군함 일곱 척이 정박한 항구에 폭풍이 덮침",
+        "mode": "sea",
+        "via": [
+          [
+            -171.6,
+            -13.78
+          ],
+          [
+            -171.45,
+            -13.88
+          ],
+          [
+            -171.38,
+            -13.98
+          ]
+        ],
+        "legNote": "폭풍이 지나간 뒤 배로 이포포의 마을까지 (선은 대략적)"
+      },
+      {
+        "placeId": "saleaaumua",
+        "note": "이포포를 만나 개울에서 다시 침례를 줌",
+        "mode": "sea",
+        "via": [
+          [
+            -171.2,
+            -14.1
+          ],
+          [
+            -170.85,
+            -14.25
+          ]
+        ],
+        "legNote": "며칠 뒤 바람이 바뀌어 투투일라로 돌아가는 항해를 시작함 (선은 대략적)"
+      },
+      {
+        "placeId": "tutuila",
+        "note": "투투일라로 돌아옴"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-mckay-world-tour-1920",
+    "collection": "history",
+    "title": "데이비드 오 맥케이 장로의 세계 선교부 순방 (1920~1921)",
+    "year": [
+      1920,
+      1921
+    ],
+    "summary": "1920년 12월 4일 데이비드 오 맥케이 장로와 휴 캐넌은 솔트레이크시티를 떠나 아시아와 태평양의 선교부를 둘러보았다. 일본과 한반도를 거쳐 중국을 미래의 선교 사업을 위해 헌납했고, 하와이 라이에와 뉴질랜드 헌틀리의 마오리족 대회를 찾았다. 1921년에는 사모아, 피지, 오스트레일리아, 동남아시아, 인도를 거쳐 이집트, 팔레스타인, 시리아, 터키를 방문했다. 본문은 대부분 나라 이름만 적으므로 그런 정거장은 나라의 대표점이며, 구간 선은 방문 순서를 잇는 대략적인 선이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 데이비드 오 맥케이",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/david-o-mckay?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "salt-lake-valley",
+        "note": "1920년 12월 4일 솔트레이크시티를 떠남"
+      },
+      {
+        "placeId": "japan",
+        "note": "약 130명의 성도가 있던 일본을 먼저 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "korea-peninsula",
+        "note": "한반도를 둘러봄 · 본문은 \"한반도\"라고만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "china",
+        "note": "미래의 선교 사업을 위해 중국 땅을 헌납 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "laie-hi",
+        "note": "라이에 미션 스쿨의 국기 게양식을 봄"
+      },
+      {
+        "placeId": "tahiti",
+        "note": "하와이에서 타히티로 · 본문은 섬 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "huntly-nz",
+        "note": "북섬 테 이카-아-마우이에서 기차로 헌틀리에 감 · 마오리족 성도 대회에서 말씀을 전함"
+      },
+      {
+        "placeId": "samoa",
+        "note": "1921년 5월 사모아의 성도들을 만남 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "fiji",
+        "note": "피지를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "new-zealand",
+        "note": "다시 뉴질랜드를 거침 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "australia",
+        "note": "오스트레일리아를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "southeast-asia",
+        "note": "동남아시아에 들름 · 본문은 \"동남아시아\"라고만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "india",
+        "note": "인도를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "egypt",
+        "note": "이집트를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "palestine",
+        "note": "팔레스타인을 방문 · 본문은 지역 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "syria",
+        "note": "시리아를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "aintab",
+        "note": "피난을 준비하던 아르메니아 후기 성도 약 30명을 만남 · 이후 미국으로 돌아와 제일회장단에 보고함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-seibold-evacuation-1939",
+    "collection": "history",
+    "title": "노먼 세이볼드의 선교사 대피 (프랑크푸르트에서 코펜하겐까지, 1939)",
+    "year": [
+      1939,
+      1939
+    ],
+    "summary": "1939년 8월 24일 제일회장단은 유럽의 북미 출신 선교사들에게 중립국으로 대피하라고 지시했다. 네덜란드가 입국을 막자, 서독 선교부의 노먼 세이볼드는 프랑크푸르트에서 덴마크행 기차표와 돈을 받아 라인강을 따라 북쪽으로 가며 연락이 끊긴 선교사들을 찾았다. 쾰른역에서는 휘파람으로 선교사들을 불러 모았고, 에머리히와 이름 없는 외딴 마을에서도 선교사들을 찾았다. 그는 폴란드 침공 다음 날 코펜하겐에 도착했다. 철도 노선은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 제2차 세계 대전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/world-war-ii?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 독일",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/germany?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "frankfurt",
+        "note": "선교부 회장 사택에서 선교사 31명을 찾는 임무를 받음",
+        "via": [
+          [
+            8.27,
+            50
+          ],
+          [
+            7.9,
+            50.08
+          ],
+          [
+            7.6,
+            50.36
+          ],
+          [
+            7.1,
+            50.73
+          ]
+        ],
+        "legNote": "그날 밤 라인강을 따라 북쪽으로 가는 만원 열차를 탐 (노선은 대략적)"
+      },
+      {
+        "placeId": "cologne",
+        "note": "역에서 \"의의 일하세\"를 휘파람으로 불어 선교사들을 찾음",
+        "via": [
+          [
+            6.78,
+            51.23
+          ],
+          [
+            6.76,
+            51.43
+          ],
+          [
+            6.62,
+            51.66
+          ]
+        ],
+        "legNote": "다른 도시로 가는 기차를 탐 (노선은 대략적)"
+      },
+      {
+        "placeId": "emmerich",
+        "note": "선교사들에게 돈을 건네다 경찰에게 붙잡힐 뻔함",
+        "via": [
+          [
+            7,
+            52
+          ],
+          [
+            8.05,
+            52.28
+          ],
+          [
+            8.8,
+            53.08
+          ],
+          [
+            10,
+            53.55
+          ],
+          [
+            9.44,
+            54.78
+          ],
+          [
+            9.75,
+            55.56
+          ],
+          [
+            10.4,
+            55.4
+          ],
+          [
+            11.1,
+            55.33
+          ],
+          [
+            11.8,
+            55.5
+          ]
+        ],
+        "legNote": "영의 지시대로 내리며 선교사들을 찾음 · 한 외딴 마을에서 두 장로를 찾음 · 징발된 병력 수송 열차로 덴마크까지 (마을 이름과 노선은 본문에 없음, 선은 대략적)"
+      },
+      {
+        "placeId": "copenhagen",
+        "note": "폴란드 침공 다음 날 도착 · 조셉 필딩 스미스가 이곳에서 대피를 조율함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 26장 “전쟁의 폐해”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-pivaral-mesa-temple-1951",
+    "collection": "history",
+    "title": "클레멘시아 피바랄의 메사 성전 여행 (1951)",
+    "year": [
+      1951,
+      1951
+    ],
+    "summary": "1951년 10월 10일 아침 8시, 과테말라 성도 클레멘시아 피바랄은 아들 로드리고와 다른 과테말라 성도 두 명과 함께 과테말라시티 중앙역에서 열차를 타고 3천 킬로미터 떨어진 애리조나주 메사 성전으로 떠났다. 멕시코시티에서 멕시코 성도들과 합류해 승합차로 사흘 동안 북쪽으로 가서 10월 20일 메사에 도착했고, 10월 23일 엔다우먼트를 받았다. 대회 뒤에는 솔트레이크시티의 템플스퀘어를 찾았다. 노선은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 성전: 애리조나 메사 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/mesa-arizona-temple?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "guatemala-city",
+        "note": "1951년 10월 10일 아침 8시 중앙역에서 출발",
+        "via": [
+          [
+            -90.79,
+            14.3
+          ],
+          [
+            -91.5,
+            14.53
+          ],
+          [
+            -92.26,
+            14.9
+          ],
+          [
+            -93.4,
+            15.7
+          ],
+          [
+            -94.6,
+            16.45
+          ],
+          [
+            -95.2,
+            17.3
+          ],
+          [
+            -96.4,
+            18.4
+          ],
+          [
+            -97.4,
+            18.9
+          ],
+          [
+            -98.2,
+            19.05
+          ]
+        ],
+        "legNote": "열차로 · 창밖으로 과테말라 해안이 보임 (노선은 대략적)"
+      },
+      {
+        "placeId": "mexico-city",
+        "note": "멕시코 교회 회원들과 합류",
+        "legNote": "승합차로 사흘 동안 북쪽으로 (길은 본문에 없어 바로 잇는 선으로 그림)"
+      },
+      {
+        "placeId": "mesa-az",
+        "note": "10월 20일 도착 · 10월 23일 성전에서 엔다우먼트를 받음",
+        "legNote": "대회가 끝난 뒤 오도날 부부와 함께 (교통수단은 본문에 없음)"
+      },
+      {
+        "placeId": "salt-lake-valley",
+        "note": "솔트레이크시티의 템플스퀘어를 방문함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 36장 “기도하는 마음으로 신중하게”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-jfs-europe-1906",
+    "collection": "history",
+    "title": "조셉 에프 스미스 회장의 유럽 순방 (1906)",
+    "year": [
+      1906,
+      1906
+    ],
+    "summary": "1906년 여름 조셉 에프 스미스 회장은 유럽 대륙을 짧게 순회했다. 8월 9일 네덜란드 로테르담의 특별 모임에서 약 400명의 성도에게 말씀을 전했고, 동쪽으로 가서 베를린에서 성도와 선교사들을 만났다. 남쪽으로 스위스에 간 그는 베른 대회에서 하나님의 성전이 지상의 여러 나라에 세워질 때가 오리라고 예언했다. 구간 선은 방문 순서를 잇는 대략적인 선이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 에프 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-f-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 독일",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/germany?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "rotterdam",
+        "note": "1906년 8월 9일 특별 모임 · 시력을 잃은 얀 루토프가 참석함",
+        "legNote": "동쪽으로 이동해 약 3천 명의 성도가 사는 독일로"
+      },
+      {
+        "placeId": "berlin",
+        "note": "현지 회원과 선교사, 음악을 공부하던 미국 후기 성도들을 만남",
+        "legNote": "남쪽으로 여행해 스위스로"
+      },
+      {
+        "placeId": "bern",
+        "note": "대회에서 여러 나라에 성전이 세워질 때가 오리라고 예언함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 8장 “계시의 반석”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kimball-south-america-1959",
+    "collection": "history",
+    "title": "스펜서 더블류 킴볼 장로의 남미 순방 (1959)",
+    "year": [
+      1959,
+      1959
+    ],
+    "summary": "1959년 십이사도 정원회의 스펜서 더블류 킴볼 장로와 아내 커밀라는 두 달 동안 교회의 남미 선교부들을 둘러보았다. 원양 여객선으로 리우데자네이루에 도착한 뒤 아르헨티나와 칠레, 우루과이 몬테비데오를 방문했고, 브라질로 돌아와 조인빌리와 상파울루를 찾았다. 상파울루에서는 카마르고 부부의 아들 밀톤을 축복했다. 순방 뒤 킴볼 장로는 남미에 스테이크를 세울 준비가 곧 될 것이라고 보았다. 구간 선은 방문 순서를 잇는 대략적인 선이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 스펜서 더블류 킴볼",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/spencer-w-kimball?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "rio-de-janeiro",
+        "note": "원양 여객선으로 도착 · 순방의 첫 방문지",
+        "legNote": "브라질에 잠시 머문 뒤"
+      },
+      {
+        "placeId": "argentina",
+        "note": "25개 지부, 약 2,700명의 회원 · 본문은 나라 이름만 언급",
+        "certainty": "probable",
+        "legNote": "며칠 뒤 서쪽의 칠레로"
+      },
+      {
+        "placeId": "chile",
+        "note": "7개 지부, 약 300명의 회원 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
+      },
+      {
+        "placeId": "montevideo",
+        "note": "우루과이의 여러 도시와 마을에서 성도들을 만남",
+        "legNote": "브라질로 돌아와 남부를 두루 다님"
+      },
+      {
+        "placeId": "joinville",
+        "note": "교회가 브라질에서 처음 뿌리내린 도시 · 신권을 가질 수 없는 회원을 위로함"
+      },
+      {
+        "placeId": "sao-paulo",
+        "note": "카마르고 부부의 한 살배기 아들 밀톤을 축복함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 4장 “교회의 사명”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-binene-tithing-1995",
+    "collection": "history",
+    "title": "윌리 비넨의 십일조 여정 (루푸타에서 콜웨지까지, 1995)",
+    "year": [
+      1995,
+      1995
+    ],
+    "summary": "콜웨지에서 피난해 루푸타에 정착한 성도들은 선교 본부와 연락이 닿지 않는 동안에도 십일조를 떼어 두었다. 1995년 가족의 옛집을 팔러 콜웨지로 가게 된 윌리 비넨은 다른 회원 한 명과 함께 십일조 봉투를 옷 속에 숨기고 기차로 나흘을 여행했다. 콜웨지에서 그는 자이르 킨샤사 선교부의 로베르토와 지니 타벨라 회장 부부를 만나 십일조를 전했다. 철도 노선은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 십일조",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/tithing?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "luputa",
+        "note": "루푸타 성도들이 십일조 봉투를 맡김",
+        "legNote": "기차로 나흘 · 기차에서 잠을 자고 음식을 살 때만 역에서 내림 (노선은 본문에 없어 바로 잇는 선으로 그림)"
+      },
+      {
+        "placeId": "kolwezi",
+        "note": "지방부 회장의 집에서 타벨라 회장을 만나 십일조를 전함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-binene-temple-2008",
+    "collection": "history",
+    "title": "비넨 가족의 요하네스버그 성전 여행 (2008)",
+    "year": [
+      2008,
+      2008
+    ],
+    "summary": "2008년 6월 루푸타의 윌리와 릴리 비넨은 세 자녀와 함께 영원히 인봉되기 위해 요하네스버그 성전으로 떠났다. 버스로 북쪽 약 160킬로미터의 음부지마이 공항에 가서 킨샤사로 날아가 하룻밤을 보냈고, 다시 비행기로 남아프리카 공화국에 갔다. 성전에서 가족은 인봉실에서 흰옷을 입은 자녀들과 다시 만났다. 비행 구간은 바로 잇는 선으로 그렸다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 성전: 남아프리카공화국 요하네스버그 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/johannesburg-south-africa-temple?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "luputa",
+        "note": "윌리는 루푸타 지방부 회장",
+        "legNote": "버스로 북쪽으로 약 160킬로미터"
+      },
+      {
+        "placeId": "mbuji-mayi",
+        "note": "공항에서 비행기를 탐",
+        "legNote": "비행기로"
+      },
+      {
+        "placeId": "kinshasa",
+        "note": "하룻밤을 보냄",
+        "legNote": "비행기로 남아프리카 공화국에"
+      },
+      {
+        "placeId": "johannesburg",
+        "note": "요하네스버그 성전에서 가족이 인봉됨"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장 “밀고 나갑시다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "pgp-smith-family-move",
+    "videos": [
+      {"youtubeId": "GS86DE-PUGw", "title": "Chapter 1: Joseph Smith and His Family: 1805-1820", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+    ],
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2025 교리와 성약: 조셉 스미스—역사 1:1~26", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/03-joseph-smith-history-01?lang=kor"}
+    ],
+    "collection": "history",
+    "title": "스미스 가족의 이주 (샤론에서 팔마이라로)",
+    "year": [
+      1807,
+      1817
+    ],
+    "circa": true,
+    "summary": "조셉 스미스가 태어난 뒤 스미스 가족은 버몬트의 턴브리지와 로열턴, 뉴햄프셔의 레바논, 다시 버몬트의 놀위치로 거처를 옮겼다. 레바논에서 어린 조셉은 다리 수술을 받았고, 놀위치에서 흉작이 거듭되자 가족은 더 좋은 땅을 찾아 뉴욕주 팔마이라로 갔다. BYU의 Holzapfel은 부친이 1816년 여름에 먼저 떠나고 가족이 같은 해 뒤따랐다고 정리한다. 이주 사실은 기록에 근거하나 선은 대략적인 도식이며 기록된 경로가 아니다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "sharon-vt",
+        "eventId": "js-birth-sharon",
+        "note": "조셉 스미스가 태어난 샤론 (1805년; 조역 1:3)",
+        "via": [
+          [-72.51, 43.885],
+          [-72.564, 43.816],
+          [-72.42, 43.7]
+        ],
+        "legNote": "턴브리지 (1807년) · 로열턴 (1808년 무렵) · 1811년 코네티컷 강을 건너 뉴햄프셔로"
+      },
+      {
+        "placeId": "lebanon-nh",
+        "eventId": "js-lebanon-surgery",
+        "note": "1811~1813년 거주 · 다리 수술 (1813년)",
+        "legNote": "다시 코네티컷 강을 건너 버몬트로"
+      },
+      {
+        "placeId": "norwich-vt",
+        "eventId": "js-norwich-crop-failure",
+        "note": "1814~1816년 거주 · 흉작",
+        "via": [
+          [-72.97, 43.61],
+          [-73.45, 43.2],
+          [-73.75, 42.65],
+          [-74.5, 42.85],
+          [-75.23, 43.1],
+          [-76.15, 43.05],
+          [-76.57, 42.97],
+          [-76.8, 42.97],
+          [-77.0, 42.95]
+        ],
+        "legNote": "1816년 여름 아버지가 먼저 떠나고 그해 겨울 가족이 뒤따름 · 다리를 저는 조셉도 눈길을 걸음"
+      },
+      {
+        "placeId": "palmyra-ny",
+        "eventId": "js-palmyra-move",
+        "note": "팔마이라에 정착 (1816년; 조역 1:3)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 1장 “믿음으로 구하고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 조셉 스미스 생가",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/joseph-smith-birthplace?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스의 다리 수술",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smiths-leg-surgery?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 일세와 루시 맥 스미스 가족",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-sr-and-lucy-mack-smith-family?lang=kor"
+      }
+    ]
+  }
+]

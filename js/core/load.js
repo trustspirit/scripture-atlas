@@ -1,12 +1,13 @@
 const REGIONS = ['levant', 'egypt-sinai', 'mesopotamia', 'arabia', 'mediterranean', 'north-america', 'latin-america', 'europe', 'africa', 'asia-pacific', 'unknown'];
-const SCRIPTURES = ['ot', 'nt', 'bom', 'dc', 'pgp'];
+// Collections with their own events/journeys files (saints and hymns have their own data files).
+const ITEM_COLLECTIONS = ['ot', 'nt', 'bom', 'dc', 'pgp', 'history'];
 
 // Every data file the app reads, grouped by Dataset key.
 export const DATA_FILES = {
   collections: ['data/collections.json'],
   places: REGIONS.map(r => `data/places/${r}.json`),
-  events: SCRIPTURES.map(c => `data/events/${c}.json`),
-  journeys: SCRIPTURES.map(c => `data/journeys/${c}.json`),
+  events: ITEM_COLLECTIONS.map(c => `data/events/${c}.json`),
+  journeys: ITEM_COLLECTIONS.map(c => `data/journeys/${c}.json`),
   hymns: ['data/hymns.json'],
   saints: ['data/saints.json'],
   // Text-derived schematics for places with no map position (one object per file).

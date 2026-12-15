@@ -9,7 +9,7 @@ test('on-disk dataset passes validation', () => {
 
 test('on-disk dataset has sample content', () => {
   const ds = loadAllFromDisk('.');
-  assert.equal(ds.collections.length, 7);
+  assert.equal(ds.collections.length, 8);
   assert.ok(ds.places.some(p => p.id === 'jerusalem'));
   assert.ok(ds.events.some(e => e.placeId === 'bethlehem'));
 });
