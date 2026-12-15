@@ -3192,5 +3192,42 @@
       "nameEn": "Gaziantep",
       "country": "튀르키예"
     }
+  },
+  {
+    "id": "haifa",
+    "nameKo": "하이파",
+    "nameEn": "Haifa",
+    "kind": "city",
+    "coord": [
+      34.99917,
+      32.81917
+    ],
+    "certainty": "known",
+    "summary": "지중해 동부 해안의 도시. 1933년 존 윗소가 팔레스타인-시리아 선교부 회장 부부를 성별한 곳.",
+    "background": "「성도들」 3권 22장에 따르면 1933년 5월 존과 리아 윗소는 팔레스타인-시리아 선교부를 이끌 바드와간 피라니안과 아내 베르타를 성별하기 위해 지중해 동부 해안의 도시 하이파로 갔다. 이 선교부는 그 지역의 네 지부를 감독할, 교회에서 가장 작은 선교부 가운데 하나였다. 윗소 부부는 하이파에서 텔아비브를 거쳐 예루살렘으로 향했다.",
+    "photos": [
+      {
+        "file": "Haifa Shrine and Port.jpg",
+        "author": "Michael Paul Gollmer",
+        "license": "CC BY-SA 3.0",
+        "caption": "갈멜 산 기슭에서 본 하이파 시내와 항구"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/22-eternal-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Haifa (Q41621)",
+        "url": "https://www.wikidata.org/wiki/Q41621"
+      }
+    ],
+    "modern": {
+      "nameKo": "하이파",
+      "nameEn": "Haifa",
+      "country": "이스라엘",
+      "note": "하이파 지구. 갈멜 산 북쪽 기슭의 항구 도시."
+    }
   }
 ]

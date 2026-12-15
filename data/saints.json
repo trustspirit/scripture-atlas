@@ -9,6 +9,7 @@
       1819
     ],
     "placeIds": [
+      "tambora",
       "palmyra-ny"
     ],
     "summary": "탐보라 화산 이후 흉작 속에 스미스 가족이 버몬트를 떠나 뉴욕주 팔마이라에 정착하고, 소년 조셉은 어느 교회가 옳은지 고민한다.",
@@ -97,9 +98,10 @@
     ],
     "placeIds": [
       "harmony-pa",
-      "palmyra-ny"
+      "palmyra-ny",
+      "new-york-city"
     ],
-    "summary": "하모니에서 번역이 시작되지만, 마틴 해리스에게 맡긴 번역 원고를 잃어버린다.",
+    "summary": "하모니에서 번역이 시작되고 마틴 해리스는 뉴욕시의 학자를 찾아가지만, 그에게 맡긴 번역 원고를 잃어버린다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor",
     "sources": [
       {
@@ -318,9 +320,10 @@
     ],
     "placeIds": [
       "independence-mo",
-      "kirtland-oh"
+      "kirtland-oh",
+      "new-york-city"
     ],
-    "summary": "시온에서 첫 세대 어린이들이 침례받고, 커틀랜드에서는 선지자 학교가 열리며 시온의 도시 계획이 보내진다.",
+    "summary": "시온에서 어린이들이 침례받고, 조셉은 뉴욕시를 다녀오며, 커틀랜드에서는 선지자 학교가 열리고 시온의 도시 계획이 보내진다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor",
     "sources": [
       {
@@ -517,9 +520,10 @@
     ],
     "placeIds": [
       "kirtland-oh",
+      "far-west-mo",
       "preston"
     ],
-    "summary": "커틀랜드의 배도 속에서 히버 시 킴볼 등이 영국으로 부름받아 프레스턴에서 복음을 전한다.",
+    "summary": "커틀랜드의 배도 속에 파웨스트의 사도들이 동쪽으로 오고, 히버 시 킴볼 등은 영국 프레스턴에서 복음을 전한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor",
     "sources": [
       {
@@ -724,9 +728,10 @@
     ],
     "placeIds": [
       "liberty-mo",
-      "far-west-mo"
+      "far-west-mo",
+      "quincy-il"
     ],
-    "summary": "리버티 감옥의 조셉이 편지로 성도들을 격려하고, 1839년 4월 사도들이 파웨스트 성전 부지에 모인다.",
+    "summary": "리버티 감옥의 조셉이 편지로 성도들을 격려하고, 퀸시의 사도들은 파웨스트 성전 부지에 모이며, 탈출한 조셉이 퀸시에 도착한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/33-o-god-where-art-thou?lang=kor",
     "sources": [
       {
@@ -746,6 +751,7 @@
     ],
     "placeIds": [
       "nauvoo-il",
+      "washington-dc",
       "liverpool"
     ],
     "summary": "성도들이 커머스에 정착하고 조셉은 워싱턴에 청원하며, 1840년 1월 사도들이 리버풀에 도착한다.",
@@ -897,9 +903,10 @@
       1843
     ],
     "placeIds": [
-      "nauvoo-il"
+      "nauvoo-il",
+      "dixon-il"
     ],
-    "summary": "애디슨 프랫 등이 태평양 선교를 떠나고, 나부에서 결혼에 관한 계시가 기록된다.",
+    "summary": "애디슨 프랫 등이 태평양 선교를 떠나고, 조셉은 딕슨에서 체포되었다가 풀려나며, 나부에서 결혼에 관한 계시가 기록된다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor",
     "sources": [
       {
@@ -2522,12 +2529,13 @@
       1934
     ],
     "placeIds": [
+      "haifa",
       "jerusalem",
       "berlin",
       "cape-town",
       "cincinnati"
     ],
-    "summary": "존과 리아 윗소가 성지와 나치 집권 뒤의 베를린을 찾고, 케이프타운의 대니얼스는 지부를 이끌며, 신시내티의 호프 가족은 교회 안의 편견을 겪는다.",
+    "summary": "윗소 부부가 하이파와 예루살렘을 찾고 나치 집권 뒤의 베를린을 살피며, 케이프타운의 대니얼스는 지부를 이끌고, 신시내티의 호프 가족은 편견을 겪는다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/22-eternal-reward?lang=kor",
     "sources": [
       {
@@ -2825,11 +2833,11 @@
     ],
     "placeIds": [
       "prostejov",
-      "prague",
+      "brno",
       "nagoya",
       "valence"
     ],
-    "summary": "체코슬로바키아에서 선교사들이 투옥된 뒤 추방되고, 나고야에서는 교회 모임이 자라며, 프랑스 발랑스 근처의 잔 샤리이는 복음을 받아들인다.",
+    "summary": "체코슬로바키아에서 선교사들이 추방되고 브르노의 성도들이 궁핍을 견디며, 나고야의 교회가 자라고, 잔 샤리이가 복음을 받아들인다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/35-we-cannot-fail?lang=kor",
     "sources": [
       {

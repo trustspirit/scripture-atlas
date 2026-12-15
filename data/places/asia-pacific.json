@@ -1897,5 +1897,42 @@
       "country": "뉴질랜드",
       "note": "베이오브플렌티 지방."
     }
+  },
+  {
+    "id": "tambora",
+    "nameKo": "탐보라 화산",
+    "nameEn": "Mount Tambora",
+    "kind": "mountain",
+    "coord": [
+      117.99278,
+      -8.24528
+    ],
+    "certainty": "known",
+    "summary": "인도네시아 숨바와 섬의 화산. 1815년의 대폭발이 이듬해 북미에 “여름이 없던 해”를 가져왔다.",
+    "background": "「성도들」 1권 1장에 따르면 1815년 4월 인도네시아 숨바와 섬의 탐보라 화산이 수십 년의 잠에서 깨어나 폭발했다. 그 영향으로 1816년 북미에는 강설과 된서리가 이어져 “여름이 없던 해”로 기억되었고, 버몬트에서 농사를 짓던 조셉 스미스 일세의 가족은 더 좋은 땅을 찾아 뉴욕주 팔마이라로 떠났다.",
+    "photos": [
+      {
+        "file": "Caldera Mt Tambora Sumbawa Indonesia.jpg",
+        "author": "Jialiang Gao",
+        "license": "CC BY-SA 3.0",
+        "caption": "하늘에서 본 탐보라 화산의 칼데라"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Mount Tambora (Q168714)",
+        "url": "https://www.wikidata.org/wiki/Q168714"
+      }
+    ],
+    "modern": {
+      "nameKo": "탐보라산",
+      "nameEn": "Mount Tambora",
+      "country": "인도네시아",
+      "note": "서누사틍가라주 숨바와섬."
+    }
   }
 ]

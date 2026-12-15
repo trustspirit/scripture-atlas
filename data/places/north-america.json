@@ -2977,7 +2977,7 @@
     ],
     "certainty": "known",
     "summary": "미국의 수도. 교회 지도자와 여성 지도자들이 주 승격과 중혼 금지법을 두고 의회와 대통령을 만난 곳.",
-    "background": "「성도들」 2권 21장에서 조지 큐 캐넌은 1862년 워싱턴에서 유타의 주 승격 청원을 도왔고, 2권 27장에서 1873년 하원의 유타준주 대표로 취임했다. 2권 35장에서 에멀라인 웰스는 백악관에서 클리블랜드 대통령을 만났고, 3권 31장에서 조지 앨버트 스미스 회장은 트루먼 대통령을 만나 유럽 구호를 의논했다.",
+    "background": "「성도들」 1권 34장에서 1839–40년 조셉 스미스는 워싱턴에서 미주리 박해에 대한 보상을 청원했다. 2권 21장에서 조지 큐 캐넌은 1862년 워싱턴에서 유타의 주 승격 청원을 도왔고, 2권 27장에서 1873년 하원의 유타준주 대표로 취임했다. 2권 35장에서 에멀라인 웰스는 백악관에서 클리블랜드 대통령을 만났고, 3권 31장에서 조지 앨버트 스미스 회장은 트루먼 대통령을 만나 유럽 구호를 의논했다.",
     "photos": [
       {
         "file": "Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg",
@@ -2987,6 +2987,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
       {
         "label": "교회 · 「성도들」 2권 21장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/21-the-same-great-work?lang=kor"
@@ -3130,20 +3134,19 @@
     "nameKo": "스노플레이크",
     "nameEn": "Snowflake",
     "kind": "city",
-    "temple": true,
     "coord": [
       -110.08306,
       34.51111
     ],
     "certainty": "known",
     "summary": "애리조나 동부의 후기 성도 정착촌. 1882년 아이다 헌트가 세인트조지 성전으로 떠난 곳.",
-    "background": "「성도들」 2권 32장에 따르면 아이다 헌트는 1882년 5월 6일 데이비드와 엘라 우달 부부와 함께 스노플레이크를 떠나 18일 걸려 세인트조지 성전으로 갔다. 3권 19장에서 히버 제이 그랜트는 스노플레이크의 고등학생들에게 말씀했다. 오늘날 이곳에는 애리조나 스노플레이크 성전이 있다.",
+    "background": "「성도들」 2권 32장에 따르면 아이다 헌트는 1882년 5월 6일 데이비드와 엘라 우달 부부와 함께 스노플레이크를 떠나 18일 걸려 세인트조지 성전으로 갔다. 3권 19장에서 히버 제이 그랜트는 스노플레이크의 고등학생들에게 말씀했다.",
     "photos": [
       {
-        "file": "SnowflakeTemple.jpg",
-        "author": "Mikejames",
-        "license": "CC BY-SA 3.0",
-        "caption": "애리조나 스노플레이크 성전"
+        "file": "Snowflake-Townsite Historic District.jpg",
+        "author": "Marine 69-71",
+        "license": "CC BY-SA 4.0",
+        "caption": "스노플레이크 타운사이트 역사 지구"
       }
     ],
     "sources": [
@@ -3154,10 +3157,6 @@
       {
         "label": "교회 · 「성도들」 3권 19장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/19-the-gospel-of-the-master?lang=kor"
-      },
-      {
-        "label": "교회 · 성전: 애리조나 스노플레이크 성전",
-        "url": "https://www.churchofjesuschrist.org/temples/details/snowflake-arizona-temple?lang=kor"
       },
       {
         "label": "좌표 · Wikidata: Snowflake (Q1012644)",
@@ -3810,6 +3809,43 @@
       "nameEn": "Denton",
       "country": "미국",
       "note": "텍사스주."
+    }
+  },
+  {
+    "id": "dixon-il",
+    "nameKo": "딕슨",
+    "nameEn": "Dixon, Illinois",
+    "kind": "city",
+    "coord": [
+      -89.485,
+      41.8461
+    ],
+    "certainty": "known",
+    "summary": "일리노이주 북부의 마을. 1843년 6월 조셉 스미스가 에머의 언니를 방문했다가 체포된 곳.",
+    "background": "「성도들」 1권 41장에 따르면 1843년 6월 조셉의 가족은 나부에서 북쪽으로 며칠 거리인 일리노이주 딕슨에 있는 에머의 언니 집을 찾았다. 6월 21일 윌리엄 클레이튼과 스티븐 마크햄이 위급한 소식을 가지고 왔고, 곧 일리노이주와 미주리주에서 온 경관들이 조셉을 체포했다. 조셉은 인신보호영장을 요구했고, 뒤에 나부 법원은 그 체포를 불법으로 판결했다.",
+    "photos": [
+      {
+        "file": "Dixon Panorama-2.jpg",
+        "author": "Stevedrone91",
+        "license": "CC BY-SA 4.0",
+        "caption": "하늘에서 본 딕슨과 록강"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 1권 41장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Dixon, Illinois (Q113602)",
+        "url": "https://www.wikidata.org/wiki/Q113602"
+      }
+    ],
+    "modern": {
+      "nameKo": "딕슨",
+      "nameEn": "Dixon, Illinois",
+      "country": "미국",
+      "note": "일리노이주 리군."
     }
   }
 ]

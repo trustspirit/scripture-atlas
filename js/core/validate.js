@@ -1,4 +1,5 @@
 import { videoKind, relatedGroup } from './related.js';
+import { legOfError } from './journey.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
@@ -93,6 +94,8 @@ export function validate(ds) {
   const collectionIds = new Set(collections.map(c => c.id));
   const placeIds = new Set(places.map(p => p.id));
   const eventIds = new Set(events.map(e => e.id));
+  const journeyIds = new Set(journeys.map(j => j.id));
+  const journeyById = new Map(journeys.map(j => [j.id, j]));
   const seen = new Set();
 
   const checkId = id => {
@@ -142,7 +145,11 @@ export function validate(ds) {
     checkId(e.id);
     checkMedia(errs, e);
     checkSources(e.id, e.sources);
-    checkPlace(e.placeId, 'event', e.id);
+    // placeId null: the text records the event but names no place (e.g. 아브 3) — listed under 위치 미상, never
+    // on the map. Such an event must carry the refs that say so.
+    if (e.placeId === null) {
+      if (!(Array.isArray(e.refs) && e.refs.length && e.refs.every(isStr))) errs.push(`unplaced event needs refs: ${e.id}`);
+    } else checkPlace(e.placeId, 'event', e.id);
     checkCollection(e.collection, 'event', e.id);
     if (e.year !== null) checkYears(errs, `event ${e.id}`, e.year); // null = undated event
   }
@@ -157,6 +164,10 @@ export function validate(ds) {
     if (j.view !== undefined) checkEnum(j.view, VIEWS, 'view', `journey ${j.id}`);
     // Journey-level refs: the scripture that occasioned the whole trip (e.g. D&C 118 for the Twelve's mission).
     if (j.refs !== undefined && !(Array.isArray(j.refs) && j.refs.every(isStr))) errs.push(`invalid refs: journey ${j.id}`);
+    // related: other journeys over the same ground (e.g. 아브라함서 and 창세기 tellings of Abraham's journey).
+    if (j.related !== undefined && !(Array.isArray(j.related) && j.related.every(id => journeyIds.has(id) && id !== j.id))) {
+      errs.push(`invalid related: journey ${j.id}`);
+    }
     if (!Array.isArray(j.stops)) errs.push(`invalid stops in journey ${j.id}`);
     arr(j.stops).forEach((s, i) => {
       if (!isObj(s)) { errs.push(`invalid stop ${i} in journey ${j.id}`); return; }
@@ -165,6 +176,10 @@ export function validate(ds) {
       if (s.certainty !== undefined) checkEnum(s.certainty, CERTAINTIES, 'certainty', `stop ${i} of journey ${j.id}`);
       if (s.via !== undefined && !(Array.isArray(s.via) && s.via.every(isCoord))) errs.push(`invalid via: ${j.id}#${i}`);
       if (s.mode !== undefined && !MODES.includes(s.mode)) errs.push(`invalid mode: ${j.id}#${i}`);
+      if (s.legOf !== undefined) {
+        const err = legOfError(j, i, journeyById);
+        if (err) errs.push(`invalid legOf: ${j.id}#${i} (${err})`);
+      }
       if (s.legNote !== undefined && typeof s.legNote !== 'string') errs.push(`invalid legNote: ${j.id}#${i}`);
       // Schematic legs: text-given duration ("8일"), a short verbatim quote and its reference.
       for (const k of ['duration', 'legQuote', 'legRef']) {
