@@ -1,7 +1,13 @@
 // Map symbols for places: what a place is (`kind`) decides the shape, how much happens there decides the
 // size. Pure, no DOM — the map draws the images (js/map/map.js) from the keys made here.
 
-export const KINDS = ['city', 'mountain', 'river', 'sea', 'region', 'temple'];
+export const KINDS = ['city', 'mountain', 'river', 'sea', 'region', 'temple', 'site'];
+
+/** Zoom from which a place is drawn on the map (its `minzoom`; 0 = always). */
+export function minZoomOf(place) {
+  const z = place && place.minzoom;
+  return Number.isFinite(z) && z > 0 ? z : 0;
+}
 
 /**
  * How much the scriptures do at each place: its events plus every journey stop there (a place a journey
@@ -53,7 +59,7 @@ export function legendRows(places) {
     kinds.add(KINDS.includes(p.kind) ? p.kind : 'city');
     if (p.temple === true && p.kind !== 'temple') badge = true;
   }
-  const LABEL = { city: '도시·마을', mountain: '산', river: '강·시내', sea: '바다·호수', region: '땅·지역', temple: '성전' };
+  const LABEL = { city: '도시·마을', mountain: '산', river: '강·시내', sea: '바다·호수', region: '땅·지역', temple: '성전', site: '건물·유적' };
   const rows = KINDS.filter(k => kinds.has(k)).map(k => ({ key: `${k}-2`, label: LABEL[k] }));
   if (badge) rows.push({ key: 'city-2-t', label: '성전이 있는 곳' });
   return rows;

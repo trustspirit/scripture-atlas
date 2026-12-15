@@ -1,5 +1,6 @@
 // Pure journey geometry helpers (no DOM).
 import { smoothPathKnots, pathLength, unwrapLngs } from './path.js';
+import { minZoomOf } from './symbols.js';
 
 const MODES = ['land', 'sea', 'river'];
 
@@ -297,4 +298,15 @@ export function resolveSharedLegs(journeys) {
     });
     return { ...j, stops };
   });
+}
+
+/**
+ * Zoom a played leg must reach so the detail places it joins (a `minzoom`, e.g. the sites inside Jerusalem)
+ * stand apart on screen: the highest minzoom among `places`, or null when `current` is already there (or
+ * none of them is a detail place). Legs between ordinary places never force a zoom-in.
+ */
+export function legDetailZoom(places, current) {
+  let z = 0;
+  for (const p of places || []) z = Math.max(z, minZoomOf(p));
+  return z > 0 && z > current ? z : null;
 }

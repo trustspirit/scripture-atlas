@@ -201,6 +201,14 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
     // the note (e.g. "학자들의 제안 위치이며 교회 공식 위치가 아닙니다.") stays visible, never collapsed
     place.certaintyNote ? el('span', { class: 'pc-note', text: place.certaintyNote }) : null,
   ]));
+  // 함께 보기: other candidate sites of the same event (골고다 ↔ 동산 묘지), opened like a #place link
+  const also = (place.seeAlso || []).map(id => index.placeById.get(id)).filter(Boolean);
+  if (also.length) {
+    rows.push(...row('함께 보기', also.flatMap((p, i) => [
+      i ? el('span', { text: ' · ' }) : null,
+      el('a', { class: 'link', href: `#place=${encodeURIComponent(p.id)}`, text: p.nameKo }),
+    ])));
+  }
   intro.push(el('dl', { class: 'pc-facts' }, rows));
   if (mobile && photo) intro.push(photo); // phones: the table first, so it shows at the half snap
 

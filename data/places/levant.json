@@ -6,12 +6,12 @@
     "kind": "city",
     "temple": true,
     "coord": [
-      35.2163,
-      31.7784
+      35.2317,
+      31.777
     ],
     "certainty": "known",
     "summary": "유다 왕국의 수도이자 성전이 있던 도시.",
-    "background": "경전 안내서와 성경 사전에 따르면 본래 살렘으로 알려졌고, 다윗이 함락하기 전에는 여부스 족의 성이었다. 해발 약 800미터의 산지에 있어 북쪽을 뺀 삼면이 깊은 골짜기로 둘러싸였고, 동쪽 기드론 골짜기 건너편에 감람 산이 있다. 솔로몬이 성전을 지었고, 헤롯이 성벽과 성전을 재건했으나 서기 70년 로마인에게 완전히 파괴되었다. 구약 시대부터 신약 시대에 이르기까지 이스라엘 신앙의 중심지였다.",
+    "background": "경전 안내서와 성경 사전에 따르면 본래 살렘으로 알려졌고, 다윗이 함락하기 전에는 여부스 족의 성이었다. 해발 약 800미터의 산지에 있어 북쪽을 뺀 삼면이 깊은 골짜기로 둘러싸였고, 동쪽 기드론 시내 건너편에 감람 산이 있다. 솔로몬이 성전을 지었고, 헤롯이 성벽과 성전을 재건했으나 서기 70년 로마인에게 완전히 파괴되었다. 구약 시대부터 신약 시대에 이르기까지 이스라엘 신앙의 중심지였다.",
     "photos": [
       {
         "file": "Temple Mount (Aerial view, 2007) 07.jpg",
@@ -32,8 +32,8 @@
     ],
     "sources": [
       {
-        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
-        "url": "https://www.openbible.info/geo/"
+        "label": "좌표 · Wikidata: Old City of Jerusalem (Q213274)",
+        "url": "https://www.wikidata.org/wiki/Q213274"
       },
       {
         "label": "교회 · 경전 안내서: 예루살렘",
@@ -64,7 +64,7 @@
       "nameKo": "예루살렘 (구시가)",
       "nameEn": "Jerusalem (Old City)",
       "country": "이스라엘",
-      "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+      "note": "지도의 점은 구시가 안, 성전산 바로 서쪽에 두었다. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
     }
   },
   {
@@ -1002,7 +1002,7 @@
     ],
     "certainty": "known",
     "summary": "예루살렘 동쪽의 산등성이. 겟세마네와 베다니가 이 산자락에 있다.",
-    "background": "성경 사전은 기드론 골짜기를 사이에 두고 예루살렘 동쪽에 있는 석회암 언덕이라고 설명한다. 서쪽 비탈에는 겟세마네 동산이, 동쪽에는 벳바게와 베다니가 있었다. 경전 안내서는 이 산이 성경의 많은 사건의 무대이며(마 24:3) 후일의 사건에서도 중요한 곳이 될 것이라고 한다(슥 14:3–5; 교성 45:48–54). BYU의 Griffin은 예수께서 자주 가신 곳이라고 소개한다.",
+    "background": "성경 사전은 기드론 시내를 사이에 두고 예루살렘 동쪽에 있는 석회암 언덕이라고 설명한다. 서쪽 비탈에는 겟세마네 동산이, 동쪽에는 벳바게와 베다니가 있었다. 경전 안내서는 이 산이 성경의 많은 사건의 무대이며(마 24:3) 후일의 사건에서도 중요한 곳이 될 것이라고 한다(슥 14:3–5; 교성 45:48–54). BYU의 Griffin은 예수께서 자주 가신 곳이라고 소개한다.",
     "photos": [
       {
         "file": "Sunset over Jerusalem from the Mount of Olives 01.jpg",
@@ -1058,7 +1058,7 @@
     "id": "gethsemane",
     "nameKo": "겟세마네",
     "nameEn": "Gethsemane",
-    "kind": "city",
+    "kind": "site",
     "coord": [
       35.239425,
       31.779419
@@ -1124,19 +1124,20 @@
       "nameEn": "Gethsemane",
       "country": "이스라엘",
       "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
-    }
+    },
+    "minzoom": 13
   },
   {
     "id": "golgotha",
     "nameKo": "골고다",
     "nameEn": "Golgotha",
-    "kind": "city",
+    "kind": "site",
     "coord": [
       35.22975,
       31.778444
     ],
     "certainty": "probable",
-    "certaintyNote": "성묘 교회 자리가 전통적이고 가장 널리 받아들여지는 후보이다. 19세기에 성 북쪽의 해골 모양 언덕(고든의 갈보리)과 동산 무덤이 대안으로 제안되었으며, BYU RSC 글은 해골 모양 지형 자체는 골고다였을 가능성이 높다고 긍정적으로 보지만, 동산 무덤은 고고학적 기준에 맞지 않는다고 본다. OpenBible도 고든의 갈보리를 낮은 점수의 후보로 둔다.",
+    "certaintyNote": "이 장소는 성묘 교회 전통의 위치다. 교회 성경 지도 12는 골고다를 성 북쪽 동산 묘지 곁에 표시하고, 성경 사진 13은 다메섹 문 밖 해골 모양 바위를 \"예수 그리스도께서 십자가에 못 박히신 곳이라고 전해 내려오는 곳\"으로 소개한다(동산 묘지 참조). 성묘 교회 자리가 전통적이고 가장 널리 받아들여지는 후보이다. 19세기에 성 북쪽의 해골 모양 언덕(고든의 갈보리)과 동산 묘지가 대안으로 제안되었으며, BYU RSC 글은 해골 모양 지형 자체는 골고다였을 가능성이 높다고 긍정적으로 보지만, 동산 묘지는 고고학적 기준에 맞지 않는다고 본다. OpenBible도 고든의 갈보리를 낮은 점수의 후보로 둔다.",
     "summary": "예수 그리스도께서 십자가에 못 박히신 곳. '해골의 곳'이라는 뜻.",
     "background": "성경 사전은 골고다를 '해골'이라는 뜻의 아람어 이름으로, 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다. 이름의 유래는 분명하지 않다. 십자가 연도는 학자마다 달라, BYU Studies는 AD 30년을 다수 견해로 소개하고 교회 Ensign 연표는 33년으로 표시한다. 이 지도는 마지막 주를 33년경으로 표시했다. 경전 안내서는 라틴어 이름이 갈보리라고 하고(눅 23:33), 성경 사전은 조셉 스미스 역 마 27:35가 이곳을 '매장하는 곳'으로 정의한다고 한다. BYU의 Griffin은 위치에 논란이 있어 성묘 교회와 동산 무덤(고든 갈보리) 두 전승이 있다고 소개한다.",
     "photos": [
@@ -1211,7 +1212,443 @@
       "nameKo": "성묘 교회",
       "nameEn": "Church of the Holy Sepulchre",
       "country": "이스라엘",
-      "note": "전통적 위치. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+      "note": "성묘 교회 전통의 위치. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    },
+    "minzoom": 13,
+    "seeAlso": [
+      "garden-tomb"
+    ]
+  },
+  {
+    "id": "upper-room",
+    "nameKo": "다락방",
+    "nameEn": "Upper Room (Cenacle)",
+    "kind": "site",
+    "minzoom": 13,
+    "coord": [
+      35.229167,
+      31.771764
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경은 성 안 한 집의 큰 다락방이라고만 한다(막 14:13–15; 눅 22:10–12). 교회 성경 지도는 시온 산의 이 자리를 \"유월절 식사를 하시고 성찬 의식을 제정하셨다고 전해져 오는 곳\"으로 표시한다. BYU의 Griffin은 지금 건물(세나클)이 12세기에 지어졌고 옛 자리 위에 세워졌을 수 있으나, 윗도시의 다른 곳이나 아랫도시와 윗도시 사이 비탈의 건물일 가능성도 있다고 본다.",
+    "summary": "예수 그리스도께서 열두 제자와 유월절 음식을 잡수시고 성찬을 제정하신 큰 다락방의 전통적 위치.",
+    "background": "마가복음과 누가복음은 예수께서 제자 둘을 성내로 보내 물 한 동이를 가지고 가는 사람을 따라가게 하셨고, 그 집 주인이 자리를 펴고 준비한 큰 다락방을 보였다고 기록한다(막 14:13–16; 눅 22:10–13). 교회 성경 지도는 이곳에서 예수께서 열두 제자의 발을 씻기시고(요 13:4–17) 그들을 가르치셨다고(요 13:18–17:26) 설명한다. 만찬 후 일행은 찬미하고 감람 산으로 나아갔다(마 26:30).",
+    "photos": [
+      {
+        "file": "Cenacle on Mount Zion.jpg",
+        "author": "See The Holy Land",
+        "license": "CC BY-SA 2.0",
+        "caption": "시온 산의 세나클 — 다락방의 전통적 위치"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 26장; 마가복음 14장; 요한복음 13장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/22?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Cenacle (Q318972)",
+        "url": "https://www.wikidata.org/wiki/Q318972"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/13?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "modern": {
+      "nameKo": "세나클 (시온 산)",
+      "nameEn": "Cenacle, Mount Zion",
+      "country": "이스라엘",
+      "note": "전통적 위치."
+    }
+  },
+  {
+    "id": "caiaphas-house",
+    "nameKo": "가야바의 집",
+    "nameEn": "House of Caiaphas",
+    "kind": "site",
+    "minzoom": 13,
+    "coord": [
+      35.232112,
+      31.77132
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경은 대제사장 가야바의 집 뜰이라고만 하고 위치는 밝히지 않는다(마 26:57–58). BYU의 Griffin은 갈리칸투(\"닭 울음\") 베드로 교회 자리를 가야바 궁의 전통적 위치로 소개하며, 윗도시와 아랫도시를 가르는 가파른 언덕의 남쪽 끝 가까이에 있었을 것이라고 한다.",
+    "summary": "예수 그리스도께서 잡히신 뒤 끌려가 대제사장 가야바 앞에서 심문받으신 집의 전통적 위치.",
+    "background": "경전 안내서는 가야바를 안나스의 사위이며 예수와 제자들을 반대하는 일에 적극적이었던 대제사장이라고 설명하고, 성경 사전은 그가 주후 18–36년에 대제사장이었다고 한다. 요한복음은 예수께서 먼저 안나스에게 끌려가셨다가 가야바에게 보내지셨다고 기록한다(요 18:13, 24). 베드로는 대제사장의 집 뜰에서 예수를 세 번 부인했다(마 26:69–75).",
+    "photos": [
+      {
+        "file": "Church of Saint Peter in Gallicantu.jpg",
+        "author": "Victor Rivera Melendez",
+        "license": "CC BY-SA 3.0",
+        "caption": "가야바의 집 전통적 위치에 세워진 갈리칸투 베드로 교회"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 누가복음 22장; 요한복음 18장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/24?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Church of St. Peter in Gallicantu (Q1861408)",
+        "url": "https://www.wikidata.org/wiki/Q1861408"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 가야바",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/caiaphas?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Caiaphas",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caiaphas?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/18?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "modern": {
+      "nameKo": "갈리칸투 베드로 교회",
+      "nameEn": "Church of St. Peter in Gallicantu",
+      "country": "이스라엘",
+      "note": "전통적 위치."
+    }
+  },
+  {
+    "id": "antonia-fortress",
+    "nameKo": "안토니아 요새",
+    "nameEn": "Antonia Fortress",
+    "kind": "site",
+    "minzoom": 13,
+    "coord": [
+      35.234303,
+      31.780094
+    ],
+    "certainty": "known",
+    "summary": "성전산 북서쪽 모퉁이에 붙어 있던 로마 수비대의 요새. 바울이 이곳 층대에서 백성에게 말했다.",
+    "background": "BYU의 Griffin은 안토니아 요새가 성전산 북서쪽 모퉁이에 지어져 성과 성전산의 북쪽을 지켰고, 성전의 질서를 지키는 로마 수비대가 머물렀다고 설명한다. 사도행전은 성전에서 소동이 일어나자 천부장이 바울을 영내로 데려가게 했고, 바울이 층대 위에 서서 히브리 말로 백성에게 말했다고 기록한다(행 21:31–40). 교회 성경 지도는 예수께서 고소당하시고 정죄받으시고 채찍질당하신 곳이 \"이 곳일 것이다\"라고 표시하지만(요 18:28–19:16), Griffin은 빌라도가 헤롯 궁전에 머물렀을 가능성이 더 크다고 본다.",
+    "photos": [
+      {
+        "file": "The Antonia Fortress.jpg",
+        "author": "Ariely",
+        "license": "CC BY 3.0",
+        "caption": "이스라엘 박물관의 제2 성전 시대 예루살렘 모형에 재현된 안토니아 요새"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 27장; 마가복음 15장; 누가복음 23장; 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/25?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Antonia Fortress (Q570515)",
+        "url": "https://www.wikidata.org/wiki/Q570515"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Praetorium",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/praetorium?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 빌라도, 본디오",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pilate-pontius?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "modern": {
+      "nameKo": "안토니아 요새 터",
+      "nameEn": "Antonia Fortress site",
+      "country": "이스라엘",
+      "note": "성전산 북서쪽 모퉁이. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
+  },
+  {
+    "id": "garden-tomb",
+    "nameKo": "동산 묘지",
+    "nameEn": "Garden Tomb",
+    "kind": "site",
+    "minzoom": 13,
+    "coord": [
+      35.230147,
+      31.783957
+    ],
+    "certainty": "probable",
+    "certaintyNote": "교회 성경 사진 설명: \"이 곳은 구주께서 장사되셨다고 전해져 내려오는 곳이다. 현대의 선지자 몇 분은 구주의 몸이 이 동산 묘지에 뉘어졌다는 느낌을 받았다.\" 교회 성경 지도 12는 골고다도 이 동산 묘지 곁에 표시한다. 성묘 교회 자리도 오래된 전통적 후보다(골고다 참조). BYU의 Griffin은 이 무덤이 양식으로 보아 예수 시대보다 수백 년 앞서 파였을 것으로 보이나 근처에 아리마대 요셉이 새로 판 다른 무덤이 있었을 수 있다고 하며, 중요한 것은 정확한 자리보다 이 일대에서 일어난 십자가와 장사와 부활이라고 말한다.",
+    "summary": "예수 그리스도의 몸이 뉘어졌다가 부활하신 무덤의 전통적 위치 중 하나. 다메섹 문 밖 동산에 있다.",
+    "background": "요한복음은 예수께서 십자가에 못 박히신 곳에 동산이 있고 그 안에 아직 사람을 장사한 일이 없는 새 무덤이 있어 예수를 거기 두었다고 기록한다(요 19:41–42). 마태복음은 아리마대의 부자 요셉이 바위 속에 판 자기 새 무덤에 시체를 넣고 큰 돌을 굴려 문에 놓았다고 한다(마 27:57–60). 교회 성경 지도는 이 동산에서 부활하신 예수께서 막달라 마리아에게 나타나셨다고 표시한다(요 20:1–17). 1867년 이후 많은 개신교인이 이곳(고든의 갈보리)을 골고다와 무덤의 자리로 여겨 왔다.",
+    "photos": [
+      {
+        "file": "Jerusalem Garden Tomb (43300924231).jpg",
+        "author": "Gary Todd",
+        "license": "CC0",
+        "caption": "예루살렘 동산 묘지 — 전통적 위치 중 하나"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 28장; 마가복음 16장; 누가복음 24장; 요한복음 20~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/26?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Garden Tomb (Q1494672)",
+        "url": "https://www.wikidata.org/wiki/Q1494672"
+      },
+      {
+        "label": "교회 · 성경 사진 14. 동산 묘지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "BYU · RSC: Revisiting Golgotha and the Garden Tomb (영문)",
+        "url": "https://rsc.byu.edu/vol-4-no-1-2003/revisiting-golgotha-garden-tomb"
+      },
+      {
+        "label": "교회 · 성경 사진 13. 골고다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "동산 묘지 (가든 툼)",
+      "nameEn": "Garden Tomb",
+      "country": "이스라엘",
+      "note": "다메섹 문 밖. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    },
+    "seeAlso": [
+      "golgotha"
+    ]
+  },
+  {
+    "id": "kidron",
+    "nameKo": "기드론 시내",
+    "nameEn": "Brook Kidron (Kidron Valley)",
+    "kind": "river",
+    "minzoom": 13,
+    "coord": [
+      35.238972,
+      31.776972
+    ],
+    "certainty": "known",
+    "summary": "예루살렘과 감람 산 사이의 시내 골짜기. 다윗과 예수 그리스도께서 이 시내를 건너셨다.",
+    "background": "성경 사전은 기드론을 예루살렘과 감람 산 사이의 시내 바닥이라고 설명한다(삼하 15:23; 요 18:1). 다윗은 압살롬을 피해 기드론 시내를 건너 감람 산 길로 올라갔고(삼하 15:23, 30), 예수께서는 마지막 밤 제자들과 함께 기드론 시내 건너편 동산으로 나가셨다(요 18:1). BYU의 Griffin은 가파른 이 골짜기가 서쪽의 힌놈 골짜기와 함께 성의 자연 방어선이었고, 북쪽 끝 감람 산 기슭에 겟세마네가 있었다고 설명한다.",
+    "photos": [
+      {
+        "file": "KidronValleyFromOldCity.JPG",
+        "author": "Wilson44691",
+        "license": "Public domain",
+        "caption": "구시가에서 내려다본 기드론 골짜기와 감람 산 비탈"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Kidron Valley (Q860532)",
+        "url": "https://www.wikidata.org/wiki/Q860532"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Kidron",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/kidron?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/18?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "modern": {
+      "nameKo": "키드론 골짜기",
+      "nameEn": "Kidron Valley",
+      "country": "이스라엘",
+      "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
+  },
+  {
+    "id": "city-of-david",
+    "nameKo": "다윗 성",
+    "nameEn": "City of David",
+    "kind": "site",
+    "minzoom": 13,
+    "coord": [
+      35.234811,
+      31.773037
+    ],
+    "certainty": "known",
+    "summary": "다윗이 여부스 족에게서 빼앗은 시온 산성. 성전산 남쪽 능선에 있던 예루살렘의 가장 오래된 부분.",
+    "background": "사무엘하는 다윗이 시온 산성을 빼앗아 그곳에 살면서 다윗 성이라 이름하였다고 기록한다(삼하 5:7, 9). 교회 성경 지도는 이 일을 예루살렘의 사건으로 들고, 성경 사전은 솔로몬이 시온 산에 성전을 지었다고 설명한다(왕상 8:1; 삼하 5:6–7). BYU의 Griffin은 구약 초기의 예루살렘이 아랫도시(다윗 성)에 한정되었고, 후대 왕들이 북쪽과 서쪽으로 성을 넓혔다고 설명한다.",
+    "photos": [
+      {
+        "file": "City of David, Jerusalem P1110594 (5921766547).jpg",
+        "author": "Ricardo Tulio Gandelman",
+        "license": "CC BY 2.0",
+        "caption": "다윗 성 유적"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: City of David (Q1177750)",
+        "url": "https://www.wikidata.org/wiki/Q1177750"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 다윗",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/david?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Zion",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/zion?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "modern": {
+      "nameKo": "다윗 성 유적 (실완)",
+      "nameEn": "City of David archaeological site",
+      "country": "이스라엘",
+      "note": "구시가 남쪽. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
+  },
+  {
+    "id": "hezekiahs-tunnel",
+    "nameKo": "히스기야의 터널",
+    "nameEn": "Hezekiah's Tunnel (Siloam Tunnel)",
+    "kind": "site",
+    "minzoom": 13,
+    "coord": [
+      35.235673,
+      31.772358
+    ],
+    "certainty": "known",
+    "summary": "히스기야 왕이 기혼 샘의 물을 성 안 실로암 못으로 끌어들인 바위 수로.",
+    "background": "역대하는 히스기야가 앗수르 왕 산헤립의 침입을 앞두고 성 밖의 물 근원을 막고, 기혼의 윗샘물을 막아 그 아래로부터 다윗 성 서쪽으로 곧게 끌어들였다고 기록한다(대하 32:2–4, 30). 경전 안내서는 히스기야가 이사야의 시대에 이십구 년을 다스린 의로운 왕이라고 설명한다. BYU의 Griffin은 기혼 샘이 성경 시대 성의 유일한 샘이었고, 히스기야가 단단한 바위를 뚫어 이 물을 도시 가장 낮은 곳의 실로암 못과 이었다고 설명한다.",
+    "photos": [
+      {
+        "file": "Siloam22.jpg",
+        "author": "Tamar Hayardeni תמר הירדני",
+        "license": "CC BY 3.0",
+        "caption": "히스기야의 터널 내부"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Hezekiah's Tunnel (Q1620682)",
+        "url": "https://www.wikidata.org/wiki/Q1620682"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/20?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 히스기야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hezekiah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hezekiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hezekiah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "modern": {
+      "nameKo": "히스기야 터널 (실로암 터널)",
+      "nameEn": "Hezekiah's Tunnel",
+      "country": "이스라엘",
+      "note": "다윗 성 유적 안, 기혼 샘에서 실로암 못까지. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
     }
   },
   {
@@ -2065,7 +2502,8 @@
       "nameEn": "Temple Mount (Haram esh-Sharif)",
       "country": "이스라엘",
       "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
-    }
+    },
+    "minzoom": 13
   },
   {
     "id": "dothan",
@@ -4804,7 +5242,8 @@
       "nameEn": "Pool of Bethesda (St. Anne's Church)",
       "country": "예루살렘",
       "note": "구시가 무슬림 구역, 사자문 부근."
-    }
+    },
+    "minzoom": 13
   },
   {
     "id": "pool-of-siloam",
@@ -4859,7 +5298,8 @@
       "nameEn": "Pool of Siloam (City of David)",
       "country": "예루살렘",
       "note": "구시가 남쪽 실완."
-    }
+    },
+    "minzoom": 13
   },
   {
     "certainty": "known",

@@ -22,9 +22,13 @@ export function selectionPatch(prev, next) {
  * Whether the selected place needs its always-on fallback name: when its regular label is hidden
  * (a journey is open and place names are off) or lost the collision (not placed) while on screen.
  * An off-screen place keeps whatever it has, so panning it back in does not show both names.
+ * `belowMinzoom`: the map is below the place's minzoom, so its label is filtered out, not collided.
  */
-export function fallbackFor({ selected, namesHidden = false, placed = false, onScreen = true, current = false }) {
+export function fallbackFor({ selected, namesHidden = false, placed = false, onScreen = true, current = false, belowMinzoom = false }) {
   if (!selected) return false;
+  // A detail place (minzoom) below its zoom is not drawn at all: its name did not lose a collision, and a
+  // bold name there would cover the city it lies in (Task 33: 「안토니아 요새」 over 「예루살렘」).
+  if (belowMinzoom && !namesHidden) return false;
   if (namesHidden) return true;
   if (!onScreen) return current;
   return !placed;

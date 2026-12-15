@@ -251,11 +251,27 @@ test('source urls must be https', () => {
 test('place kind and temple badge', () => {
   assert.ok(has(validate(ds({ places: [place({ kind: undefined })] })), 'invalid kind: undefined in place p1'));
   assert.ok(has(validate(ds({ places: [place({ kind: 'castle' })] })), 'invalid kind: castle in place p1'));
-  for (const kind of ['city', 'mountain', 'river', 'sea', 'region', 'temple']) assert.deepEqual(validate(ds({ places: [place({ kind })] })), []);
+  for (const kind of ['city', 'mountain', 'river', 'sea', 'region', 'temple', 'site']) assert.deepEqual(validate(ds({ places: [place({ kind })] })), []);
   assert.deepEqual(validate(ds({ places: [place({ temple: true })] })), []);
   assert.ok(has(validate(ds({ places: [place({ temple: 'yes' })] })), 'invalid temple: p1'));
   assert.ok(has(validate(ds({ places: [place({ temple: false })] })), 'invalid temple: p1'));
   assert.ok(has(validate(ds({ places: [place({ kind: 'temple', temple: true })] })), 'temple badge on a temple: p1'));
+});
+
+test('place minzoom: a positive zoom, only on mapped places', () => {
+  for (const minzoom of [13, 12.5]) assert.deepEqual(validate(ds({ places: [place({ minzoom })] })), []);
+  for (const minzoom of [0, -1, 23, '13', null]) assert.ok(has(validate(ds({ places: [place({ minzoom })] })), 'invalid minzoom: p1'), String(minzoom));
+  const unmapped = place({ coord: null, certainty: 'unknown', minzoom: 13 });
+  delete unmapped.modern;
+  assert.ok(has(validate(ds({ places: [unmapped] })), 'minzoom on unmapped place: p1'));
+});
+
+test('place seeAlso: other known places, never itself', () => {
+  const p2 = place({ id: 'p2', seeAlso: ['p1'] });
+  assert.deepEqual(validate(ds({ places: [place({ seeAlso: ['p2'] }), p2] })), []);
+  assert.ok(has(validate(ds({ places: [place({ seeAlso: ['nope'] })] })), 'unknown place: nope in seeAlso of p1'));
+  assert.ok(has(validate(ds({ places: [place({ seeAlso: ['p1'] })] })), 'invalid seeAlso: p1'));
+  assert.ok(has(validate(ds({ places: [place({ seeAlso: 'p2' })] })), 'invalid seeAlso: p1'));
 });
 
 test('place photos: Commons file, author, free license, caption; none on unmapped places', () => {

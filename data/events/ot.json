@@ -1425,7 +1425,7 @@
   },
   {
     "id": "david-jerusalem",
-    "placeId": "jerusalem",
+    "placeId": "city-of-david",
     "collection": "ot",
     "year": [
       -1047,
@@ -1441,6 +1441,43 @@
       {
         "label": "교회 · 복음 자료실: 사무엘하 5장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ]
+  },
+  {
+    "id": "david-crosses-kidron",
+    "placeId": "kidron",
+    "collection": "ot",
+    "year": [
+      -1047,
+      -1015
+    ],
+    "circa": true,
+    "title": "압살롬을 피해 기드론 시내를 건넌 다윗",
+    "text": "압살롬이 반역하자 다윗 왕은 예루살렘을 떠났다. 모든 백성이 울며 앞서 건너가고 왕도 기드론 시내를 건넜으며, 다윗은 머리를 가리고 맨발로 울며 감람 산 길로 올라갔다(삼하 15:23, 30). 연대는 성경 연대표의 다윗 예루살렘 통치 기간(주전 1047–1015년)이다.",
+    "refs": [
+      "삼하 15:23–30"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/15?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Kidron",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/kidron?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
       }
     ]
   },
@@ -2603,6 +2640,49 @@
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "hezekiah-tunnel",
+    "placeId": "hezekiahs-tunnel",
+    "collection": "ot",
+    "year": [
+      -726,
+      -697
+    ],
+    "circa": true,
+    "title": "히스기야가 기혼의 물을 성 안으로 끌어들임",
+    "text": "앗수르 왕 산헤립이 예루살렘을 치러 오자 히스기야는 성 밖의 물 근원을 막고, 기혼의 윗샘물을 막아 그 아래로부터 다윗 성 서쪽으로 곧게 끌어들였다(대하 32:2–4, 30). 열왕기하도 그가 저수지와 수도를 만들어 물을 성 안으로 끌어들였다고 기록한다(왕하 20:20). 연대는 성경 연대표의 히스기야 통치 기간이다.",
+    "refs": [
+      "대하 32:2–4",
+      "대하 32:30",
+      "왕하 20:20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 역대하 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/20?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 히스기야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hezekiah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hezekiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hezekiah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ]
   },

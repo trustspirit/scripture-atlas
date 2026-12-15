@@ -8,6 +8,7 @@ import { routeKeyEl } from './routekey.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
+import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
@@ -103,7 +104,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     b.addEventListener('click', () => {
       store.set({ selectedPlaceId: p.id });
       // Centre in the area the panels leave free (the drawer has just opened).
-      if (p.coord) map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600, padding: mapPadding() });
+      if (p.coord) map.easeTo({ ...placeCamera(p, map.getZoom()), duration: 600, padding: mapPadding() });
     });
     return b;
   }
@@ -379,7 +380,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
     store.set({ selectedPlaceId: r.placeId });
     const p = index.placeById.get(r.placeId);
-    if (p && p.coord && store.get().surface === 'map') map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600, padding: mapPadding() });
+    if (p && p.coord && store.get().surface === 'map') map.easeTo({ ...placeCamera(p, map.getZoom()), duration: 600, padding: mapPadding() });
   }
   function paintActive() {
     const rows = list.querySelectorAll('.sr__r');

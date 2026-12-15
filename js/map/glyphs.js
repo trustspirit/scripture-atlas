@@ -63,6 +63,12 @@ export function symbolParts(key) {
     case 'region':
       out.push({ d: circle(8 * k), stroke: PAPER, width: 2.6 }, { d: circle(8 * k), stroke: 'c', width: 1.1, dash: [2.2, 2] }, { d: circle(2), fill: 'c' });
       break;
+    case 'site': {
+      // A building or spot inside a city: a small square with a centre dot (a city is round).
+      const sq = (h) => `M${n(-h)} ${n(-h)}H${n(h)}V${n(h)}H${n(-h)}Z`;
+      out.push({ d: sq(5.2 * k), fill: PAPER }, { d: sq(4 * k), fill: PAPER, stroke: 'c', width: 1.6 }, { d: circle(1.5 * k), fill: 'c' });
+      break;
+    }
     case 'temple': {
       const kk = [0.9, 1, 1.12][s.tier - 1];
       out.push({ d: templePath(kk, 0, 1.5), stroke: PAPER, width: 3, rule: 'evenodd' }, { d: templePath(kk, 0, 1.5), fill: 'c', rule: 'evenodd' });

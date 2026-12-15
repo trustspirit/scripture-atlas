@@ -1,4 +1,5 @@
-import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey, legDetailZoom } from '../core/journey.js';
+import { placeCamera } from '../core/hash.js';
 import { formatYear } from '../core/commons.js';
 import {
   setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, onJourneyStopClick, fitTo, relativePadding,
@@ -370,7 +371,13 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   /** Free map area for a whole route: clear of the panels (the route legend is in the panel, not on the map). */
   const routePadding = () => mapPadding(72);
 
-  /** Keeps the animated leg in view: moves the camera only if the leg is not already inside the free area. */
+  // How far past a detail site's minzoom a leg between such sites may zoom in to fit.
+  const DETAIL_ZOOM_ROOM = 2.5;
+
+  /**
+   * Keeps the animated leg in view: moves the camera only if the leg is not already inside the free area,
+   * or if it joins detail sites (minzoom) the current zoom does not draw yet.
+   */
   function frameLeg(legs) {
     const coords = legs.flatMap(s => s.coords);
     if (!coords.length) return map.getZoom();
@@ -380,12 +387,15 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       const p = map.project([lng, lat]);
       return p.x >= pad.left && p.x <= c.clientWidth - pad.right && p.y >= pad.top && p.y <= c.clientHeight - pad.bottom;
     });
-    if (inside) return map.getZoom();
+    // A leg to or from a detail site (inside Jerusalem) zooms in until those sites are drawn apart.
+    const detail = legDetailZoom(legs.flatMap(s => [s.from, s.to]), map.getZoom());
+    if (inside && detail === null) return map.getZoom();
     const b = new maplibregl.LngLatBounds(coords[0], coords[0]);
     for (const x of coords) b.extend(x);
-    const maxZoom = Math.max(map.getZoom(), 6);
+    const maxZoom = detail === null ? Math.max(map.getZoom(), 6) : detail + DETAIL_ZOOM_ROOM;
     const cam = map.cameraForBounds(b, { padding: relativePadding(map, pad), maxZoom });
     if (!cam) return map.getZoom();
+    if (detail !== null) cam.zoom = Math.max(cam.zoom, detail);
     map.easeTo({ ...cam, duration: reducedMotion() ? 0 : 700, essential: true });
     return cam.zoom;
   }
@@ -419,7 +429,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const place = index.placeById.get(journey.stops[step].placeId);
     setJourneyCurrent(map, player && place && place.coord ? place.coord : null);
     if (fly && place && place.coord) {
-      map.flyTo({ center: place.coord, zoom: Math.max(map.getZoom(), 6), padding: mapPadding(), essential: true });
+      map.flyTo({ ...placeCamera(place, map.getZoom()), padding: mapPadding(), essential: true });
     }
   }
 

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { journeySegments, journeyToGeoJSON, legModeRuns, legHowKo, formatSteps, mergeBadges, routeKey, ROUTE_NOTE } from '../js/core/journey.js';
+import { journeySegments, journeyToGeoJSON, legModeRuns, legHowKo, formatSteps, mergeBadges, routeKey, ROUTE_NOTE, legDetailZoom } from '../js/core/journey.js';
 
 const P = (id, coord, certainty = 'known') => ({ id, coord, certainty });
 const placeById = new Map([
@@ -218,4 +218,15 @@ test('routeKey: the legend rows and note shown with a route (journey panel and p
     rows: [{ kind: 'trail', label: '여정 경로 (개략도)' }, { kind: 'dashed', label: '방향은 해석에 따라 다름' }],
     note: '개략도 · 본문 해석',
   });
+});
+
+test('legDetailZoom: a leg joining detail sites zooms in to their minzoom, other legs never', () => {
+  const city = { id: 'jerusalem', coord: [35.2, 31.8] };
+  const site = { id: 'upper-room', coord: [35.23, 31.77], minzoom: 13 };
+  assert.equal(legDetailZoom([city, site], 9), 13);
+  assert.equal(legDetailZoom([site, { ...site, minzoom: 14 }], 9), 14);
+  assert.equal(legDetailZoom([city, site], 13), null); // already drawn
+  assert.equal(legDetailZoom([city, site], 15.2), null); // never zooms out
+  assert.equal(legDetailZoom([city, { id: 'bethany', coord: [35.26, 31.77] }], 5), null);
+  assert.equal(legDetailZoom([], 5), null);
 });
