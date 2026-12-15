@@ -2873,7 +2873,7 @@
       },
       {
         "placeId": "connecticut",
-        "note": "윌포드의 가족에게 복음을 전함 · 삼촌, 숙모, 사촌이 침례를 받음",
+        "note": "윌포드의 가족에게 복음을 전함 · 삼촌, 숙모, 사촌이 침례를 받음 · 본문은 주 이름만 언급",
         "certainty": "probable",
         "via": [
           [
@@ -2893,13 +2893,12 @@
             43.9
           ]
         ],
-        "legNote": "본문은 주 이름만 언급 · 피비와 함께 해안을 따라 메인주로"
+        "legNote": "피비와 함께 해안을 따라 메인주로"
       },
       {
         "placeId": "maine",
-        "note": "피비가 친정에 머묾",
-        "certainty": "probable",
-        "legNote": "본문은 주 이름만 언급"
+        "note": "피비가 친정에 머묾 · 본문은 주 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "fox-islands-me",
@@ -2908,15 +2907,15 @@
       },
       {
         "placeId": "connecticut",
-        "note": "1838년 7월 1일 집 근처 운하에서 아버지와 새어머니, 누이 등에게 침례",
+        "note": "1838년 7월 1일 집 근처 운하에서 아버지와 새어머니, 누이 등에게 침례 · 본문은 주 이름만 언급",
         "certainty": "probable",
-        "legNote": "본문은 주 이름만 언급 · 이틀 후 서둘러 메인주로"
+        "legNote": "이틀 후 서둘러 메인주로"
       },
       {
         "placeId": "maine",
-        "note": "딸 세라 에머가 태어남",
+        "note": "딸 세라 에머가 태어남 · 본문은 주 이름만 언급",
         "certainty": "probable",
-        "legNote": "본문은 주 이름만 언급 · 딸이 태어난 지 2주 만에 일주일 남짓 걸려 폭스 제도로"
+        "legNote": "딸이 태어난 지 2주 만에 일주일 남짓 걸려 폭스 제도로"
       },
       {
         "placeId": "fox-islands-me",
@@ -2925,15 +2924,15 @@
       },
       {
         "placeId": "maine",
-        "note": "1838년 가을 약 50명의 폭스 제도 성도가 찾아옴",
+        "note": "1838년 가을 약 50명의 폭스 제도 성도가 찾아옴 · 본문은 주 이름만 언급",
         "certainty": "probable",
-        "legNote": "본문은 주 이름만 언급 · 짐마차로 눈과 비를 뚫고 두 달 동안 서쪽으로 (길은 본문에 없음)"
+        "legNote": "짐마차로 눈과 비를 뚫고 두 달 동안 서쪽으로 (길은 본문에 없음)"
       },
       {
         "placeId": "ohio",
-        "note": "피비가 오하이오 서부의 노변 여관에서 앓다 다시 살아남",
+        "note": "피비가 오하이오 서부의 노변 여관에서 앓다 다시 살아남 · 본문은 \"오하이오 서부\"라고만 언급",
         "certainty": "probable",
-        "legNote": "본문은 \"오하이오 서부\"라고만 언급 · 일리노이주에 이름"
+        "legNote": "일리노이주에 이름"
       },
       {
         "placeId": "quincy-il",
@@ -2990,12 +2989,24 @@
         "mode": "sea",
         "via": [
           [
-            12,
-            56.2
+            12.72,
+            55.85
+          ],
+          [
+            12.68,
+            56.05
+          ],
+          [
+            12.4,
+            56.3
+          ],
+          [
+            11.6,
+            56.8
           ],
           [
             10.9,
-            57
+            57.4
           ],
           [
             10.6,
@@ -3003,51 +3014,31 @@
           ],
           [
             8.5,
-            57.6
+            57.7
           ],
           [
-            5,
-            56
-          ],
-          [
-            2.8,
-            53.5
+            4,
+            55.5
           ],
           [
             1.6,
             51.2
           ],
           [
-            -1.5,
-            50.3
-          ],
-          [
             -6,
             49
           ],
           [
-            -20,
-            42
-          ],
-          [
-            -45,
-            32
+            -30,
+            38
           ],
           [
             -66,
             26.5
           ],
           [
-            -77.5,
-            25.3
-          ],
-          [
             -81,
             24
-          ],
-          [
-            -84,
-            25
           ],
           [
             -88,
@@ -3322,7 +3313,7 @@
     "stops": [
       {
         "placeId": "hawaiian-islands",
-        "note": "1888년 여름 딘 가족이 떠남",
+        "note": "1888년 여름 딘 가족이 떠남 · 본문은 \"하와이\"라고만 언급",
         "certainty": "probable",
         "mode": "sea",
         "via": [
@@ -3347,7 +3338,7 @@
             -14.15
           ]
         ],
-        "legNote": "증기선으로 처음 3,200킬로미터가량은 순조로움 · 출항지는 본문에 \"하와이\"로만 나옴 (선은 대략적)"
+        "legNote": "증기선으로 처음 3,200킬로미터가량은 순조로움 (선은 대략적)"
       },
       {
         "placeId": "tutuila",
@@ -3359,7 +3350,7 @@
             -14.32
           ]
         ],
-        "legNote": "사모아인 선원 열두 명이 노를 젓는 작은 배로"
+        "legNote": "사모아인 선원 열두 명이 탄 작은 배로 (열 명이 노를 저음)"
       },
       {
         "placeId": "aunuu",
@@ -3468,21 +3459,18 @@
       },
       {
         "placeId": "japan",
-        "note": "약 130명의 성도가 있던 일본을 먼저 방문",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "약 130명의 성도가 있던 일본을 먼저 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "korea-peninsula",
-        "note": "한반도를 둘러봄",
-        "certainty": "probable",
-        "legNote": "본문은 \"한반도\"라고만 언급"
+        "note": "한반도를 둘러봄 · 본문은 \"한반도\"라고만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "china",
-        "note": "미래의 선교 사업을 위해 중국 땅을 헌납",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "미래의 선교 사업을 위해 중국 땅을 헌납 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "laie-hi",
@@ -3490,9 +3478,8 @@
       },
       {
         "placeId": "tahiti",
-        "note": "하와이에서 타히티로",
-        "certainty": "probable",
-        "legNote": "본문은 섬 이름만 언급"
+        "note": "하와이에서 타히티로 · 본문은 섬 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "huntly-nz",
@@ -3500,62 +3487,52 @@
       },
       {
         "placeId": "samoa",
-        "note": "1921년 5월 사모아의 성도들을 만남",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "1921년 5월 사모아의 성도들을 만남 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "fiji",
-        "note": "피지를 방문",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "피지를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "new-zealand",
-        "note": "다시 뉴질랜드를 거침",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "다시 뉴질랜드를 거침 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "australia",
-        "note": "오스트레일리아를 방문",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "오스트레일리아를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "southeast-asia",
-        "note": "동남아시아에 들름",
-        "certainty": "probable",
-        "legNote": "본문은 \"동남아시아\"라고만 언급"
+        "note": "동남아시아에 들름 · 본문은 \"동남아시아\"라고만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "india",
-        "note": "인도를 방문",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "인도를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "egypt",
-        "note": "이집트를 방문",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "이집트를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "palestine",
-        "note": "팔레스타인을 방문",
-        "certainty": "probable",
-        "legNote": "본문은 지역 이름만 언급"
+        "note": "팔레스타인을 방문 · 본문은 지역 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "syria",
-        "note": "시리아를 방문",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "시리아를 방문 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "aintab",
-        "note": "피난을 준비하던 아르메니아 후기 성도 약 30명을 만남",
-        "legNote": "이후 미국으로 돌아와 제일회장단에 보고함"
+        "note": "피난을 준비하던 아르메니아 후기 성도 약 30명을 만남 · 이후 미국으로 돌아와 제일회장단에 보고함"
       }
     ],
     "sources": [
@@ -3697,6 +3674,12 @@
     ],
     "summary": "1951년 10월 10일 아침 8시, 과테말라 성도 클레멘시아 피바랄은 아들 로드리고와 다른 과테말라 성도 두 명과 함께 과테말라시티 중앙역에서 열차를 타고 3천 킬로미터 떨어진 애리조나주 메사 성전으로 떠났다. 멕시코시티에서 멕시코 성도들과 합류해 승합차로 사흘 동안 북쪽으로 가서 10월 20일 메사에 도착했고, 10월 23일 엔다우먼트를 받았다. 대회 뒤에는 솔트레이크시티의 템플스퀘어를 찾았다. 노선은 대략적이다.",
     "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 성전: 애리조나 메사 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/mesa-arizona-temple?lang=kor"
+      }
+    ],
     "stops": [
       {
         "placeId": "guatemala-city",
@@ -3830,15 +3813,14 @@
       },
       {
         "placeId": "argentina",
-        "note": "25개 지부, 약 2,700명의 회원",
+        "note": "25개 지부, 약 2,700명의 회원 · 본문은 나라 이름만 언급",
         "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급 · 며칠 뒤 서쪽의 칠레로"
+        "legNote": "며칠 뒤 서쪽의 칠레로"
       },
       {
         "placeId": "chile",
-        "note": "7개 지부, 약 300명의 회원",
-        "certainty": "probable",
-        "legNote": "본문은 나라 이름만 언급"
+        "note": "7개 지부, 약 300명의 회원 · 본문은 나라 이름만 언급",
+        "certainty": "probable"
       },
       {
         "placeId": "montevideo",
@@ -3905,6 +3887,12 @@
     ],
     "summary": "2008년 6월 루푸타의 윌리와 릴리 비넨은 세 자녀와 함께 영원히 인봉되기 위해 요하네스버그 성전으로 떠났다. 버스로 북쪽 약 160킬로미터의 음부지마이 공항에 가서 킨샤사로 날아가 하룻밤을 보냈고, 다시 비행기로 남아프리카 공화국에 갔다. 성전에서 가족은 인봉실에서 흰옷을 입은 자녀들과 다시 만났다. 비행 구간은 바로 잇는 선으로 그렸다.",
     "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 성전: 남아프리카공화국 요하네스버그 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/johannesburg-south-africa-temple?lang=kor"
+      }
+    ],
     "stops": [
       {
         "placeId": "luputa",

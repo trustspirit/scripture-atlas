@@ -337,8 +337,8 @@
     "nameEn": "Hawaiian Islands",
     "kind": "region",
     "coord": [
-      -156.6,
-      20.9
+      -157.5,
+      21
     ],
     "certainty": "known",
     "summary": "1888년 조셉과 플로렌스 딘이 사모아로 떠난 태평양의 섬들.",
@@ -358,7 +358,7 @@
       "nameKo": "하와이제도",
       "nameEn": "Hawaiian Islands",
       "country": "미국",
-      "note": "하와이주. 제도를 나타내는 대표점 (위키백과 좌표)"
+      "note": "하와이주. 제도를 나타내는 대표점. 다른 섬의 장소와 겹치지 않게 오아후섬과 몰로카이섬 사이 카이위 해협에 둠"
     }
   },
   {
