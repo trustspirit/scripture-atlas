@@ -7,15 +7,15 @@ test('collections in display order and the event year span', () => {
     events: [{ collection: 'nt', year: [30, 33] }, { collection: 'ot', year: [-1047, -1047], circa: true }, { collection: 'nt', year: [70, 70] }],
     journeys: [{ collection: 'bom' }], saints: [{}], hymns: [],
   };
-  const f = placeFacts(items, ['ot', 'nt', 'bom', 'dc', 'saints', 'hymns']);
+  const f = placeFacts(items, ['ot', 'nt', 'bom', 'history', 'saints', 'hymns']);
   assert.deepEqual(f.collections, ['ot', 'nt', 'bom', 'saints']);
   assert.deepEqual(f.year, [-1047, 70]);
   assert.equal(f.circa, true);
 });
 
 test('no dated events: no span', () => {
-  assert.deepEqual(placeFacts({ events: [{ collection: 'dc', year: null }], journeys: [], saints: [], hymns: [{}] }, ['dc', 'hymns']),
-    { collections: ['dc', 'hymns'], year: null, circa: false });
+  assert.deepEqual(placeFacts({ events: [{ collection: 'history', year: null }], journeys: [], saints: [], hymns: [{}] }, ['history', 'hymns']),
+    { collections: ['history', 'hymns'], year: null, circa: false });
 });
 
 test('modern name: no nested brackets', () => {

@@ -141,7 +141,7 @@ test('groupByCollection keeps order, drops empty groups, collects the rest', () 
 test('withContent hides collections that have nothing yet', async () => {
   const { withContent } = await import('../js/core/query.js');
   const ds = {
-    collections: ['ot', 'nt', 'dc', 'saints', 'hymns'].map(id => ({ id })),
+    collections: ['ot', 'nt', 'history', 'saints', 'hymns'].map(id => ({ id })),
     events: [{ collection: 'ot' }], journeys: [{ collection: 'nt' }], hymns: [], saints: [],
   };
   assert.deepEqual(withContent(ds).collections.map(c => c.id), ['ot', 'nt']);
