@@ -5441,5 +5441,618 @@
         "channel": "The Church of Jesus Christ of Latter-day Saints"
       }
     ]
+  },
+  {
+    "id": "dc-bom-translation-1827",
+    "collection": "history",
+    "title": "몰몬경 번역과 출판 (맨체스터에서 하모니, 페이에트, 팔마이라로, 1827~1830)",
+    "year": [
+      1827,
+      1830
+    ],
+    "certainty": "known",
+    "summary": "1827년 12월 조셉 스미스는 핍박을 피해 에머와 함께 맨체스터를 떠나 펜실베이니아 주 하모니로 갔고, 그곳에서 몰몬경 대부분을 번역했다. 1829년 데이비드 휘트머가 마차로 조셉과 에머, 올리버를 뉴욕 주 페이에트로 데려갔고, 6월 그곳에서 번역을 마쳤다. 7월부터 팔마이라의 그랜딘 인쇄소에서 5,000부를 인쇄해 1830년 3월 26일 판매를 시작했다. 이동 경로는 기록되지 않았다.",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 12~17편; 조셉 스미스—역사 1:66~75",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/08-doctrine-and-covenants-12-17?lang=kor"
+      }
+    ],
+    "related": [
+      "js-life",
+      "dc-harris-scholars-1828"
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "0d2EX0POX-g",
+        "title": "Chapter 7: Witnesses See the Gold Plates: 1829-1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "manchester-ny",
+        "note": "1827년 12월 핍박을 피해 에머와 함께 떠남. 마틴 해리스가 여비 50달러를 보탬 (조역 1:61)",
+        "via": [
+          [
+            -76.9,
+            42.75
+          ],
+          [
+            -76.5,
+            42.45
+          ],
+          [
+            -76,
+            42.1
+          ]
+        ],
+        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "harmony-pa",
+        "eventId": "dc-harmony-revelations",
+        "note": "판의 문자를 필사하고 번역함. 1829년 4월 올리버 카우드리가 서기가 되고 5월 아론 신권이 회복됨 (조역 1:62, 66–72)",
+        "via": [
+          [
+            -76,
+            42.15
+          ],
+          [
+            -76.5,
+            42.5
+          ]
+        ],
+        "legNote": "데이비드 휘트머가 마차로 데려감 (「성도들」 1권 7장) · 경로는 대략적"
+      },
+      {
+        "placeId": "fayette-ny",
+        "eventId": "dc-fayette-translation",
+        "note": "1829년 6월 휘트머 집에서 번역을 마침. 세 증인이 금판을 봄",
+        "via": [
+          [
+            -77.05,
+            42.97
+          ]
+        ],
+        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "palmyra-ny",
+        "eventId": "dc-book-of-mormon-printed",
+        "note": "그랜딘 인쇄소에서 5,000부 인쇄, 1830년 3월 26일 판매 시작"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 2. 팔마이라-맨체스터, 1820~1831",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 7장 “동역자 된 종들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-missouri-1831",
+    "collection": "history",
+    "title": "조셉 스미스의 첫 미주리 여행 (1831)",
+    "year": [
+      1831,
+      1831
+    ],
+    "certainty": "known",
+    "summary": "1831년 6월 7일 커틀랜드에서 받은 계시(교성 52)에 따라 조셉 스미스와 여러 장로가 미주리로 갔다. 7월 20일 인디펜던스가 시온 성과 성전의 장소로 밝혀졌고(교성 57), 8월 3일 성전 부지가 헌납되었다. 돌아오는 길에는 미주리 강에 카누를 띄워 내려가다 8월 12일 매킬웨인스 벤드(교성 61), 13일 채리턴(교성 62)에서 계시를 받았고, 8월 27일 커틀랜드에 도착했다(교성 63). 가는 길과 돌아오는 길의 나머지는 기록되지 않아 대략적으로 그렸다.",
+    "links": [],
+    "related": [
+      "dc-lamanite-mission"
+    ],
+    "videos": [
+      {
+        "youtubeId": "RZFVKrOHF5A",
+        "title": "Chapter 21: A Revelation to Settle in Missouri: May-June 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "g_FXYFLrdB4",
+        "title": "Chapter 22: Saints Begin to Settle in Missouri: July-August 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "kirtland-oh",
+        "eventId": "dc-section-52",
+        "note": "1831년 6월 7일 미주리로 여행하라는 계시 (교성 52)",
+        "refs": [
+          "교성 52:3"
+        ],
+        "via": [
+          [
+            -82.5,
+            40.6
+          ],
+          [
+            -84.5,
+            39.15
+          ],
+          [
+            -87.5,
+            38.3
+          ],
+          [
+            -90.2,
+            38.65
+          ],
+          [
+            -92.2,
+            38.9
+          ],
+          [
+            -93.5,
+            39
+          ]
+        ],
+        "legNote": "일부는 배로 가고, 미주리에 들어와서는 걸어서 감 (교리와 성약 이야기 22장) · 경로는 대략적"
+      },
+      {
+        "placeId": "independence-mo",
+        "eventId": "dc-zion-independence",
+        "note": "7월 20일 시온의 중심지가 밝혀짐. 8월 3일 성전 부지 헌납 (교성 57; 교회 역사 지도 5)",
+        "mode": "river",
+        "via": [
+          [
+            -94.42,
+            39.13
+          ],
+          [
+            -94.2,
+            39.18
+          ],
+          [
+            -93.88,
+            39.2
+          ],
+          [
+            -93.6,
+            39.22
+          ],
+          [
+            -93.45,
+            39.27
+          ]
+        ],
+        "legNote": "미주리 강에 카누를 띄워 하류로 내려감 (「성도들」 1권 12장)"
+      },
+      {
+        "placeId": "mcilwaines-bend-mo",
+        "eventId": "dc-section-61",
+        "note": "8월 12일 사흘째 위험을 겪은 뒤 강둑에서 계시를 받음 (교성 61)",
+        "via": [
+          [
+            -93.2,
+            39.33
+          ],
+          [
+            -93.05,
+            39.3
+          ]
+        ],
+        "legNote": "이동 방법은 기록되지 않음"
+      },
+      {
+        "placeId": "chariton-mo",
+        "eventId": "dc-section-62",
+        "note": "8월 13일 시온으로 가던 장로들을 만남 (교성 62)",
+        "via": [
+          [
+            -92,
+            38.95
+          ],
+          [
+            -90.2,
+            38.65
+          ],
+          [
+            -87.5,
+            38.4
+          ],
+          [
+            -84.5,
+            39.15
+          ],
+          [
+            -82.8,
+            40.2
+          ]
+        ],
+        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "kirtland-oh",
+        "eventId": "dc-section-63",
+        "note": "8월 27일 커틀랜드에 도착 (교성 63 머리말)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 52편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/52?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 57편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/57?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 61편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/61?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 62편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/62?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 63편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/63?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 12장 “많은 환난 후에”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/12-after-much-tribulation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-brooklyn-1846",
+    "collection": "history",
+    "title": "브루클린호의 항해 (뉴욕에서 여바부에나까지, 1846)",
+    "year": [
+      1846,
+      1846
+    ],
+    "certainty": "known",
+    "summary": "1846년 2월 4일 새뮤얼 브래넌이 이끄는 동부의 성도 238명이 브루클린호를 타고 뉴욕을 떠났다. 배는 남아메리카의 케이프혼을 돌았고, 폭풍에 밀려 후안페르난데스 제도에 들렀다가 하와이 오아후의 호놀룰루를 거쳐, 7월 31일 여바부에나(샌프란시스코)에 도착했다. 교회 역사 지도 6이 이 항로를 그린다. 바다 위의 선은 대략적이다.",
+    "links": [],
+    "related": [
+      "dc-pioneer-trek"
+    ],
+    "stops": [
+      {
+        "placeId": "new-york-city",
+        "eventId": "dc-brooklyn-departs",
+        "note": "1846년 2월 4일 출항",
+        "mode": "sea",
+        "via": [
+          [
+            -73.5,
+            40.2
+          ],
+          [
+            -70,
+            37
+          ],
+          [
+            -62,
+            28
+          ],
+          [
+            -48,
+            14
+          ],
+          [
+            -36,
+            1
+          ],
+          [
+            -33,
+            -7
+          ],
+          [
+            -37,
+            -15
+          ],
+          [
+            -41,
+            -23
+          ],
+          [
+            -48,
+            -29
+          ],
+          [
+            -55,
+            -37
+          ],
+          [
+            -62,
+            -46
+          ],
+          [
+            -63.5,
+            -55.5
+          ],
+          [
+            -66,
+            -56.3
+          ]
+        ],
+        "legNote": "대서양을 남쪽으로 내려감"
+      },
+      {
+        "placeId": "cape-horn",
+        "note": "케이프혼을 무사히 지남. 칠레로 가다 폭풍에 밀려 케이프 근처까지 돌아옴",
+        "mode": "sea",
+        "via": [
+          [
+            -70,
+            -57
+          ],
+          [
+            -76,
+            -54
+          ],
+          [
+            -78,
+            -48
+          ],
+          [
+            -79,
+            -40
+          ]
+        ]
+      },
+      {
+        "placeId": "juan-fernandez",
+        "eventId": "dc-brooklyn-juan-fernandez",
+        "note": "후안페르난데스 제도에 들름. 로라 굿윈을 섬에 묻음",
+        "mode": "sea",
+        "via": [
+          [
+            -95,
+            -25
+          ],
+          [
+            -115,
+            -12
+          ],
+          [
+            -135,
+            2
+          ],
+          [
+            -150,
+            15
+          ]
+        ]
+      },
+      {
+        "placeId": "honolulu-hi",
+        "note": "오아후의 호놀룰루에 들름. 오렌과 앤 스미스 가족은 병든 아기와 함께 남음 (「엔사인」 1997)",
+        "mode": "sea",
+        "via": [
+          [
+            -148,
+            26
+          ],
+          [
+            -135,
+            33
+          ],
+          [
+            -125,
+            37.5
+          ],
+          [
+            -122.65,
+            37.8
+          ],
+          [
+            -122.48,
+            37.81
+          ]
+        ]
+      },
+      {
+        "placeId": "san-francisco-ca",
+        "eventId": "dc-brooklyn-arrives",
+        "note": "1846년 7월 31일 여바부에나(샌프란시스코)에 도착 (교회 역사 지도 6)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 새뮤얼 브래넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/samuel-brannan?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1997년 7월: “Voyage of the Brooklyn” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1997/07/voyage-of-the-brooklyn?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 1장 “부대를 모으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/01-gather-up-a-company?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-missouri-exodus-1839",
+    "collection": "history",
+    "title": "미주리에서 일리노이로의 피난 (파웨스트에서 퀸시까지, 1839)",
+    "year": [
+      1839,
+      1839
+    ],
+    "certainty": "known",
+    "summary": "조셉 스미스가 리버티 감옥에 갇힌 겨울, 브리검 영과 파웨스트의 지도자들은 1839년 1월 29일 모든 성도가 미주리를 벗어나도록 서로 돕기로 서약하고 위원회를 세웠다. 2월 초 에머 스미스는 네 아이를 데리고 얼어붙은 미주리 땅을 일주일 넘게 달려 미시시피 강 얼음 위를 걸어서 건너 퀸시에 이르렀다. 교회 역사 지도 6은 성도들이 1838–1839년에 일리노이로 피난했다고 설명한다. 길은 대략적으로 그렸다.",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 121~123편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/43-doctrine-and-covenants-121-123?lang=kor"
+      }
+    ],
+    "related": [
+      "dc-westward-gathering",
+      "dc-liberty-escape-1839"
+    ],
+    "videos": [
+      {
+        "youtubeId": "UTLeFBUdFX4",
+        "title": "Chapter 47: The Saints Leave Missouri (Winter 1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "far-west-mo",
+        "eventId": "dc-far-west-removal-covenant",
+        "note": "1월 29일 서로 돕겠다는 서약과 이주 위원회. 2월 초 에머가 네 아이와 조셉의 서류를 가지고 떠남",
+        "via": [
+          [
+            -93.5,
+            39.75
+          ],
+          [
+            -92.6,
+            39.82
+          ],
+          [
+            -91.7,
+            39.9
+          ]
+        ],
+        "legNote": "얼어붙은 미주리 땅을 일주일 넘게 달려 미시시피 강 얼음 위를 걸어서 건넘 · 경로는 대략적"
+      },
+      {
+        "placeId": "quincy-il",
+        "eventId": "dc-quincy-refuge",
+        "note": "퀸시 주민들이 식량과 옷, 피난처와 일자리를 마련해 줌"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-liberty-escape-1839",
+    "collection": "history",
+    "title": "리버티 감옥에서 퀸시로 (1839)",
+    "year": [
+      1839,
+      1839
+    ],
+    "certainty": "known",
+    "summary": "1839년 4월 6일 조셉 스미스와 동료 포로들은 리버티 감옥을 나와 갤러틴의 대배심에 섰다. 재판지가 바뀌어 분 군의 법정으로 가던 도중 보초들이 도망하도록 내버려 두었고, 그들은 뒷길로 미시시피 강에 이르러 나룻배로 퀸시에 닿았다. 조셉은 클리블랜드의 집에서 에머와 다시 만났다. 탈출한 곳과 길은 기록에 자세하지 않아 대략적으로 그렸다.",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 121~123편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/43-doctrine-and-covenants-121-123?lang=kor"
+      }
+    ],
+    "related": [
+      "dc-missouri-exodus-1839"
+    ],
+    "videos": [
+      {
+        "youtubeId": "IvzMlLNDOJo",
+        "title": "Chapter 46: Joseph Smith in Liberty Jail (November 1838-April 1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "liberty-mo",
+        "eventId": "dc-liberty-jail",
+        "note": "1839년 4월 6일 감옥을 나섬 (교회 역사 주제)",
+        "via": [
+          [
+            -94.3,
+            39.5
+          ],
+          [
+            -94.1,
+            39.75
+          ]
+        ],
+        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "gallatin-mo",
+        "eventId": "dc-gallatin-hearing",
+        "note": "대배심 앞에 섬. 재판지 변경이 받아들여짐",
+        "via": [
+          [
+            -93.5,
+            39.6
+          ],
+          [
+            -92.7,
+            39.45
+          ],
+          [
+            -91.9,
+            39.6
+          ],
+          [
+            -91.5,
+            39.85
+          ]
+        ],
+        "legNote": "분 군으로 가던 중 탈출해 뒷길로 미시시피 강에 이름 · 경로는 대략적"
+      },
+      {
+        "placeId": "quincy-il",
+        "eventId": "dc-joseph-reaches-quincy",
+        "note": "나룻배로 퀸시에 닿아 에머와 다시 만남 (「성도들」 1권 33장)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 33장 “오 하나님이시여, 당신은 어디 계시나이까?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/33-o-god-where-art-thou?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/liberty-jail?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ]
   }
 ]

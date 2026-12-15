@@ -1116,5 +1116,82 @@
       "country": "엘살바도르",
       "note": "엘살바도르의 수도."
     }
+  },
+  {
+    "id": "cape-horn",
+    "nameKo": "케이프혼",
+    "nameEn": "Cape Horn",
+    "kind": "region",
+    "coord": [
+      -67.28916667,
+      -55.98
+    ],
+    "certainty": "known",
+    "summary": "남아메리카 최남단의 곶. 1846년 브루클린호가 이곳을 돌아 태평양으로 들어갔다.",
+    "background": "교회 역사 주제 「새뮤얼 브래넌」은 1846년 브래넌이 238명의 성도들을 이끌고 뉴욕에서 출발해 남아메리카의 케이프혼을 돌아 캘리포니아 예르바 부에나로 항해했다고 설명한다. 「엔사인」의 기사에 따르면 브루클린호는 두려워하던 케이프혼을 무사히 지났으나, 칠레로 향하던 중 폭풍을 만나 케이프 근처까지 다시 밀려났다.",
+    "photos": [
+      {
+        "file": "00 2477 Cape Horn - Chile.jpg",
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "caption": "칠레 오르노스섬의 케이프혼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 새뮤얼 브래넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/samuel-brannan?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1997년 7월: “Voyage of the Brooklyn” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1997/07/voyage-of-the-brooklyn?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: Cape Horn (영문)",
+        "url": "https://en.wikipedia.org/wiki/Cape_Horn"
+      }
+    ],
+    "modern": {
+      "nameKo": "오르노스곶 (케이프혼)",
+      "nameEn": "Cabo de Hornos",
+      "country": "칠레"
+    }
+  },
+  {
+    "id": "juan-fernandez",
+    "nameKo": "후안페르난데스 제도",
+    "nameEn": "Juan Fernández Islands",
+    "kind": "region",
+    "coord": [
+      -78.84111111,
+      -33.64138889
+    ],
+    "certainty": "known",
+    "summary": "칠레 앞바다의 섬들. 1846년 폭풍에 밀린 브루클린호가 들른 곳.",
+    "background": "「엔사인」의 기사에 따르면 브루클린호는 물자를 보충하려 칠레 발파라이소로 향하다가 폭풍을 만나 케이프혼 근처까지 밀려났고, 선장은 칠레 해안에서 360마일 떨어진 후안페르난데스 제도로 뱃머리를 돌렸다. 폭풍 중에 넘어져 숨진 로라 굿윈은 이 섬의 동굴에 묻혔다. 항해 중 숨진 승객 열한 명과 선원 한 명 가운데 바다에 수장되지 않은 사람은 그녀뿐이었다. 지도의 점은 로빈슨크루소섬이다.",
+    "photos": [
+      {
+        "file": "Bahia-cumberland.jpg",
+        "author": "Profe Lester",
+        "license": "CC BY-SA 4.0",
+        "caption": "로빈슨크루소섬의 컴벌랜드 만"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1997년 7월: “Voyage of the Brooklyn” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1997/07/voyage-of-the-brooklyn?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikipedia: Robinson Crusoe Island (영문)",
+        "url": "https://en.wikipedia.org/wiki/Robinson_Crusoe_Island"
+      }
+    ],
+    "modern": {
+      "nameKo": "로빈슨크루소섬",
+      "nameEn": "Robinson Crusoe Island",
+      "country": "칠레",
+      "note": "후안페르난데스 제도의 중심 섬"
+    }
   }
 ]

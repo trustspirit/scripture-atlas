@@ -7693,5 +7693,177 @@
         "url": "https://www.churchofjesuschrist.org/learn/people/dallin-h-oaks/life-leadership?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-brooklyn-departs",
+    "placeId": "new-york-city",
+    "collection": "history",
+    "year": [
+      1846,
+      1846
+    ],
+    "title": "브루클린호의 출항",
+    "text": "1846년 2월 4일, 브리검 영이 나부를 떠나던 바로 그날, 새뮤얼 브래넌이 이끄는 이백 명이 넘는 성도들이 브루클린호를 타고 뉴욕항을 떠났다. 대부분 너무 가난해서 육로로 서부에 갈 수 없는 사람들이었고, 배의 목적지는 캘리포니아 해안의 샌프란시스코베이였다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 1장 “부대를 모으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/01-gather-up-a-company?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 새뮤얼 브래넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/samuel-brannan?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-brooklyn-juan-fernandez",
+    "placeId": "juan-fernandez",
+    "collection": "history",
+    "year": [
+      1846,
+      1846
+    ],
+    "title": "폭풍과 후안페르난데스 제도",
+    "text": "케이프혼을 지난 브루클린호는 폭풍에 밀려 칠레 대신 후안페르난데스 제도에 들렀다. 폭풍 중에 숨진 로라 굿윈은 섬의 동굴에 묻혔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 1997년 7월: “Voyage of the Brooklyn” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1997/07/voyage-of-the-brooklyn?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-brooklyn-arrives",
+    "placeId": "san-francisco-ca",
+    "collection": "history",
+    "year": [
+      1846,
+      1846
+    ],
+    "title": "브루클린호가 여바부에나에 도착함",
+    "text": "1846년 7월 31일 브루클린호가 여바부에나(뒤의 샌프란시스코)에 도착했다. 미국이 멕시코와의 전쟁으로 캘리포니아를 차지한 지 3주 뒤였다. 브리검 영은 솔트레이크밸리에 정착하기로 했고, 브래넌을 캘리포니아 교회 지부들의 회장으로 임명했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 새뮤얼 브래넌",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/samuel-brannan?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 1997년 7월: “Voyage of the Brooklyn” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1997/07/voyage-of-the-brooklyn?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-far-west-removal-covenant",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1839,
+      1839
+    ],
+    "title": "미주리를 떠나는 성도들의 서약",
+    "text": "1839년 1월 29일 브리검 영은 파웨스트의 성도들에게 모두가 미주리를 벗어날 수 있도록 서로 돕겠다는 성약을 맺으라고 촉구했다. 일곱 명으로 된 위원회가 기부금과 물자를 모으고 미시시피 강까지 가는 길을 조사했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "UTLeFBUdFX4",
+        "title": "Chapter 47: The Saints Leave Missouri (Winter 1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-quincy-refuge",
+    "placeId": "quincy-il",
+    "collection": "history",
+    "year": [
+      1839,
+      1839
+    ],
+    "title": "퀸시의 피난처",
+    "text": "1839년 2월 에머 스미스는 네 아이를 데리고 얼어붙은 미시시피 강을 걸어서 건너 일리노이주에 이르렀고, 퀸시 주민들은 강을 건너온 성도들에게 식량과 옷과 피난처와 일자리를 마련해 주었다. 교회 역사 지도 6은 성도들이 1838–1839년에 일리노이로 피난했다고 설명한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-gallatin-hearing",
+    "placeId": "gallatin-mo",
+    "collection": "history",
+    "year": [
+      1839,
+      1839
+    ],
+    "title": "갤러틴 대배심과 재판지 변경",
+    "text": "1839년 4월 조셉 스미스와 동료 포로들은 리버티 감옥을 나와 갤러틴의 대배심에 섰다. 공정한 심리를 기대할 수 없어 재판지 변경을 요청했고, 받아들여지자 보안관과 새 보초들과 함께 다른 군의 법정으로 출발했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 33장 “오 하나님이시여, 당신은 어디 계시나이까?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/33-o-god-where-art-thou?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/liberty-jail?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-joseph-reaches-quincy",
+    "placeId": "quincy-il",
+    "collection": "history",
+    "year": [
+      1839,
+      1839
+    ],
+    "title": "조셉 스미스가 퀸시에서 에머와 다시 만남",
+    "text": "분 군으로 가던 도중 보초들이 도망하도록 내버려 두자, 조셉과 동료들은 뒷길로 미시시피 강까지 가서 나룻배로 퀸시에 닿았다. 디믹 헌팅턴의 안내로 클리블랜드의 집에 이른 조셉을 문간의 에머가 단번에 알아보았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 33장 “오 하나님이시여, 당신은 어디 계시나이까?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/33-o-god-where-art-thou?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/liberty-jail?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "IvzMlLNDOJo",
+        "title": "Chapter 46: Joseph Smith in Liberty Jail (November 1838-April 1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
   }
 ]
