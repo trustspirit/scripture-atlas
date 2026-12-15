@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import vm from 'node:vm';
-import { precacheList, precacheVersion } from '../scripts/lib/precache.mjs';
+import { precacheList, precacheVersion, pageUrls } from '../scripts/lib/precache.mjs';
 
 // Installable PWA: manifest.webmanifest, its icons and screenshots, and the head tags that point at them.
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -74,7 +74,7 @@ function loadSw() {
   const listeners = {};
   const self = { addEventListener: (t, fn) => { listeners[t] = fn; }, registration: { scope: 'https://example.org/scripture-atlas/' } };
   const ctx = vm.createContext({ self, URL, Request: class {}, caches: {}, fetch() {} });
-  const sw = vm.runInContext(`${read('sw.js')}\n;({ VERSION, PRECACHE, PRECACHE_REMOTE, route, shellKey })`, ctx);
+  const sw = vm.runInContext(`${read('sw.js')}\n;({ VERSION, PRECACHE, PRECACHE_REMOTE, route, shellKey, precached })`, ctx);
   return { ...sw, listeners };
 }
 
@@ -84,47 +84,64 @@ test('sw.js parses and handles install, activate, fetch and the update message',
   assert.deepEqual(Object.keys(listeners).sort(), ['activate', 'fetch', 'install', 'message']);
 });
 
-test('sw.js precache list is current with index.html (run node scripts/build-sw.mjs)', () => {
+test('sw.js precache list is current with index.html (run npm run sw)', () => {
   const sw = loadSw();
   const list = precacheList(root);
-  assert.deepEqual([...sw.PRECACHE], list.local, 'precache list is stale: run node scripts/build-sw.mjs');
+  assert.deepEqual([...sw.PRECACHE], list.local, 'precache list is stale: run npm run sw');
   assert.deepEqual([...sw.PRECACHE_REMOTE], list.remote);
   // the cache name changes whenever any precached file does, so a release always installs fresh
-  assert.equal(sw.VERSION, precacheVersion(root, list), 'cache version is stale: run node scripts/build-sw.mjs');
+  assert.equal(sw.VERSION, precacheVersion(root, list), 'cache version is stale: run npm run sw');
 });
 
-test('sw.js precaches the page, its modulepreload and data preload lists, icons and manifest, all existing', () => {
+test('every local file index.html names in a <link> or <script> is precached, whatever the attribute order', () => {
   const { PRECACHE, PRECACHE_REMOTE } = loadSw();
   const html = read('index.html');
-  const listed = (re) => [...html.matchAll(re)].map(m => m[1]);
-  const must = [
-    './', 'js/main.js', 'css/style.css', 'manifest.webmanifest',
-    ...listed(/<link rel="modulepreload" href="([^"]+)">/g),
-    ...listed(/<link rel="preload" href="([^"]+)" as="fetch" crossorigin>/g),
-    ...JSON.parse(read('manifest.webmanifest')).icons.map(i => i.src),
-    ...listed(/<link rel="(?:icon|apple-touch-icon)" href="([^"]+)"/g),
-  ];
-  for (const f of must) assert.ok(PRECACHE.includes(f), `${f} precached`);
+  // independent of scripts/lib/precache.mjs: any tag, any attribute order
+  const named = [...html.replace(/<!--[\s\S]*?-->/g, '').matchAll(/<(?:link|script)\b[^>]*?\b(?:href|src)="([^"]+)"/g)].map(m => m[1]);
+  const local = named.filter(u => !/^https?:/.test(u));
+  assert.ok(local.length >= 80);
+  for (const f of local) assert.ok(PRECACHE.includes(f), `${f} precached`);
+  for (const f of ['./', 'js/main.js', 'js/pwa.js', 'css/style.css', 'manifest.webmanifest',
+    ...JSON.parse(read('manifest.webmanifest')).icons.map(i => i.src)]) assert.ok(PRECACHE.includes(f), `${f} precached`);
+  // the modulepreload and data preload lists (tests/preload.test.mjs keeps them equal to the code)
+  const preloads = [...html.matchAll(/<link rel="(?:modulepreload|preload)" href="([^"]+)"/g)].map(m => m[1]);
+  assert.ok(preloads.length > 70 && preloads.every(f => PRECACHE.includes(f)));
   assert.equal(new Set(PRECACHE).size, PRECACHE.length, 'no duplicates');
   for (const f of PRECACHE) assert.ok(f === './' || existsSync(root + f), `${f} exists`);
-  // the app cannot open without MapLibre: its pinned script and stylesheet are precached too
-  const maplibre = listed(/"(https:\/\/unpkg\.com\/maplibre-gl@[^"]+)"/g);
-  assert.equal(maplibre.length, 2);
-  assert.deepEqual([...PRECACHE_REMOTE].sort(), maplibre.sort());
+  // the pinned CDN files the page needs to open (MapLibre) and to look right (Pretendard CSS)
+  const pinned = named.filter(u => /^https:/.test(u));
+  assert.deepEqual([...PRECACHE_REMOTE].sort(), pinned.sort());
+  assert.equal(pinned.length, 3);
 });
 
-test('sw.js routes: shell and data in scope, fonts and photos cached, map tiles and YouTube left alone', () => {
-  const { route, shellKey } = loadSw();
+test('precache extraction reads tags in any attribute order and skips comments', () => {
+  const html = `<!-- <link rel="modulepreload" href="js/gone.js"> -->
+    <link href='js/a.js' rel=modulepreload>
+    <link crossorigin as="fetch" href="data/x.json" rel="preload">
+    <script defer src="js/pwa.js"></script>`;
+  assert.deepEqual(pageUrls(html), ['js/a.js', 'data/x.json', 'js/pwa.js']);
+});
+
+test('sw.js routes: precached files from the release cache, fonts and photos cached, tiles and YouTube left alone', () => {
+  const { route, shellKey, precached } = loadSw();
   const scope = 'https://example.org/scripture-atlas/';
-  assert.equal(route(scope, scope), 'shell');
-  assert.equal(route(scope + 'data/places/levant.json', scope), 'shell');
-  assert.equal(route('https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js', scope), 'lib');
-  assert.equal(route('https://unpkg.com/maplibre-gl@9.9.9/dist/maplibre-gl.js', scope), null, 'only the pinned build');
-  assert.equal(route('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css', scope), 'font');
-  assert.equal(route('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Bold.subset.12.woff2', scope), 'font');
-  assert.equal(route('https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem.jpg?width=880', scope), 'photo');
-  assert.equal(route('https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/x.jpg/330px-x.jpg', scope), 'photo');
+  const list = precached(scope);
+  const get = (url, mode = 'cors') => ({ url, mode });
+  assert.equal(route(get(scope, 'navigate'), scope, list), 'shell');
+  assert.equal(route(get(scope + 'data/places/levant.json'), scope, list), 'shell');
+  assert.equal(route(get(scope + 'js/main.js'), scope, list), 'shell');
+  assert.equal(route(get('https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js', 'no-cors'), scope, list), 'shell');
+  assert.equal(route(get('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css', 'no-cors'), scope, list), 'shell');
+  assert.equal(route(get('https://unpkg.com/maplibre-gl@9.9.9/dist/maplibre-gl.js'), scope, list), null, 'only the pinned build');
+  // same origin but not precached (another project under a root scope, screenshots, og.png): not touched
+  assert.equal(route(get(scope + 'og.png'), scope, list), null);
+  assert.equal(route(get('https://example.org/other-project/app.js'), scope, list), null);
+  assert.equal(route(get('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Bold.subset.12.woff2'), scope, list), 'font');
+  assert.equal(route(get('https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/x.jpg/800px-x.jpg'), scope, list), 'photo');
+  assert.equal(route(get('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/x.jpg/800px-x.jpg'), scope, list), 'photo');
+  assert.equal(route(get('https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&titles=File%3AX.jpg&origin=*'), scope, list), 'photo-meta');
   for (const u of [
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem.jpg?width=800',
     'https://tiles.openfreemap.org/planet',
     'https://tiles.openfreemap.org/planet/20251210_001001_pt/5/18/12.pbf',
     'https://tiles.openfreemap.org/fonts/Noto%20Sans%20Regular/0-255.pbf',
@@ -132,15 +149,13 @@ test('sw.js routes: shell and data in scope, fonts and photos cached, map tiles 
     'https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/5/12/18',
     'https://www.youtube-nocookie.com/embed/abc',
     'https://i.ytimg.com/vi/abc/hqdefault.jpg',
-    'https://example.org/other-site/',
-  ]) assert.equal(route(u, scope), null, u);
+  ]) assert.equal(route(get(u), scope, list), null, u);
   // deep links (#place=, #journey=, #view=schematic) never reach the worker: every navigation to the
-  // page, with or without a query, is answered with the cached page
-  const nav = (url) => ({ url, mode: 'navigate' });
-  assert.equal(shellKey(nav(scope), scope), scope);
-  assert.equal(shellKey(nav(scope + 'index.html'), scope), scope);
-  assert.equal(shellKey(nav(scope + '?utm_source=x'), scope), scope);
-  assert.equal(shellKey({ url: scope + 'data/hymns.json', mode: 'cors' }, scope), scope + 'data/hymns.json');
+  // page, with or without a query, is answered with this release's page
+  assert.equal(shellKey(get(scope, 'navigate'), scope, list), scope);
+  assert.equal(shellKey(get(scope + 'index.html', 'navigate'), scope, list), scope);
+  assert.equal(shellKey(get(scope + '?sw&utm_source=x', 'navigate'), scope, list), scope);
+  assert.equal(shellKey(get(scope + 'data/hymns.json'), scope, list), scope + 'data/hymns.json');
 });
 
 // ---------- link previews ----------

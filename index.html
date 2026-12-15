@@ -83,7 +83,6 @@
   <link rel="modulepreload" href="js/ui/surface.js">
   <link rel="modulepreload" href="js/core/hash.js">
   <link rel="modulepreload" href="js/ui/portal.js">
-  <link rel="modulepreload" href="js/ui/pwa.js">
   <link rel="modulepreload" href="js/ui/offline.js">
   <!-- The data boot() fetches (js/core/load.js DATA_FILES), requested alongside the modules instead of after them. -->
   <link rel="preload" href="data/collections.json" as="fetch" crossorigin>
@@ -127,5 +126,7 @@
     </main>
   </div>
   <script type="module" src="js/main.js"></script>
+  <!-- service worker + update bar: outside the module graph, so it works even if the app fails to load -->
+  <script src="js/pwa.js" defer></script>
 </body>
 </html>

@@ -19,7 +19,6 @@ import { mountSurface, stateFromHash } from './ui/surface.js';
 import { mountPortal } from './ui/portal.js';
 import { parseHash, placeCamera, linkedView } from './core/hash.js';
 import { importanceScores, importanceTier } from './core/symbols.js';
-import { registerServiceWorker } from './ui/pwa.js';
 import { mountOfflineNote } from './ui/offline.js';
 
 async function boot() {
@@ -268,5 +267,3 @@ try {
   console.error(err);
   showFailure('데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.');
 }
-// After boot, so registering (and precaching) never competes with the first paint for bandwidth.
-registerServiceWorker();

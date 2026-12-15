@@ -1,29 +1,42 @@
 // The service worker's precache list and version, derived from index.html so the two cannot drift:
-// the page's modulepreload and data preload lists (kept in step with the code by tests/preload.test.mjs),
-// its entry module, stylesheet, icons and manifest, and the pinned MapLibre build it loads from unpkg.
+// every local file the page names in a <link> or <script> (stylesheet, entry module, the modulepreload
+// and data preload lists kept in step with the code by tests/preload.test.mjs, icons, manifest, the
+// service-worker bootstrap), the manifest's icons, and the version-pinned CDN files the page loads
+// (MapLibre from unpkg, the Pretendard stylesheet from jsDelivr).
 // Used by scripts/build-sw.mjs (writes them into sw.js) and tests/pwa.test.mjs (checks sw.js is current).
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 
-const attrs = (html, re) => [...html.matchAll(re)].map(m => m[1]);
+/** Every <link> and <script> tag in `html` as {tag, attrs}, attributes in any order and quoting. */
+export function headTags(html) {
+  const out = [];
+  for (const m of html.replace(/<!--[\s\S]*?-->/g, '').matchAll(/<(link|script)\b([^>]*)>/gi)) {
+    const attrs = {};
+    for (const a of m[2].matchAll(/([^\s=/]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'>]+)))?/g)) {
+      attrs[a[1].toLowerCase()] = a[2] ?? a[3] ?? a[4] ?? '';
+    }
+    out.push({ tag: m[1].toLowerCase(), attrs });
+  }
+  return out;
+}
+
+/** The URLs the page's <link href> and <script src> tags name, in document order. */
+export function pageUrls(html) {
+  return headTags(html).map(t => (t.tag === 'link' ? t.attrs.href : t.attrs.src)).filter(Boolean);
+}
+
+const isRemote = (u) => /^[a-z]+:/i.test(u);
+// a CDN URL that pins an exact release (…@5.24.1/…, …@v1.3.9/…): safe to keep until the next release
+const isPinned = (u) => /^https:\/\/[^/]+\/.*@v?\d+\.\d+\.\d+\//.test(u);
 
 /** {local, remote}: site-relative paths ('./' is the page itself) and absolute CDN URLs. */
 export function precacheList(root) {
   const html = readFileSync(join(root, 'index.html'), 'utf8');
   const manifest = JSON.parse(readFileSync(join(root, 'manifest.webmanifest'), 'utf8'));
-  const hrefs = [
-    ...attrs(html, /<link rel="stylesheet" href="([^"]+)">/g),
-    ...attrs(html, /<script(?: type="module")? src="([^"]+)"><\/script>/g),
-    ...attrs(html, /<link rel="modulepreload" href="([^"]+)">/g),
-    ...attrs(html, /<link rel="preload" href="([^"]+)" as="fetch" crossorigin>/g),
-    ...attrs(html, /<link rel="(?:icon|apple-touch-icon|manifest)" href="([^"]+)"/g),
-    ...manifest.icons.map(i => i.src),
-  ];
-  const local = ['./', ...new Set(hrefs.filter(h => !/^https?:/.test(h)))];
-  // Pretendard (jsDelivr) is cached at runtime as it is used (its dynamic subsets are ~100 font files);
-  // the pinned MapLibre script and stylesheet are needed to open the app at all, so they are precached.
-  const remote = [...new Set(hrefs.filter(h => /^https:\/\/unpkg\.com\/maplibre-gl@[\d.]+\//.test(h)))];
+  const urls = [...pageUrls(html), ...manifest.icons.map(i => i.src)];
+  const local = ['./', ...new Set(urls.filter(u => !isRemote(u)))];
+  const remote = [...new Set(urls.filter(u => isRemote(u) && isPinned(u)))];
   return { local, remote };
 }
 
@@ -32,7 +45,7 @@ export function precacheVersion(root, { local, remote }) {
   const h = createHash('sha256');
   for (const f of [...local, ...remote]) {
     h.update(f + '\n');
-    if (!/^https?:/.test(f)) h.update(readFileSync(join(root, f === './' ? 'index.html' : f)));
+    if (!isRemote(f)) h.update(readFileSync(join(root, f === './' ? 'index.html' : f)));
   }
   return h.digest('hex').slice(0, 12);
 }
