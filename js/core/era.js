@@ -29,7 +29,25 @@ export const ERAS = [
   { name: '회복', a: 1800, b: 2026 },
 ];
 
-export const TICKS = [-2000, -1500, -1000, -500, 1, 30, 50, 1830, 1900, 2000];
+/**
+ * World-history background bands (Task 32), drawn faintly behind the journey lanes. Dates follow the
+ * Church's Bible Dictionary where it gives them: Egypt "New Empire" from Ahmes about 1700 BC (Egypt);
+ * Assyria from Assurnazirpal (884) to the fall of Nineveh about 607 BC, Babylon from then to its fall to
+ * Cyrus in 538 BC (Assyria and Babylonia); Judea under Persia until Alexander, 334 BC (Persia); Rome from
+ * Pompey's taking of Jerusalem, 63 BC (Roman Empire). The two ends the Dictionary does not give are the
+ * usual ones: the New Kingdom's end about 1070 BC and the fall of the Western Empire, AD 476.
+ * `short` is used when the name does not fit the band; '' hides the label.
+ */
+export const WORLD_BANDS = [
+  { name: '애굽 신왕국', short: '애굽', a: -1700, b: -1070 },
+  { name: '앗수르', short: '', a: -884, b: -607 },
+  { name: '바벨론', short: '', a: -607, b: -538 },
+  { name: '바사', short: '', a: -538, b: -334 },
+  { name: '헬라', short: '', a: -334, b: -63 },
+  { name: '로마', short: '', a: -63, b: 476 },
+];
+
+export const TICKS =[-2000, -1500, -1000, -500, 1, 30, 50, 1830, 1900, 2000];
 
 const TOTAL_W = SEGMENTS.reduce((s, x) => s + x.w, 0);
 

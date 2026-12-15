@@ -192,6 +192,14 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 .legend__r { display: flex; align-items: center; gap: 6px; font-size: 13px; line-height: 1.3; }
 .legend__r .sym { flex: none; }
 .legend__note { margin-top: 8px; font-size: 12px; line-height: 1.45; color: var(--grey); }
+/* era overlay (Task 32): switch, era picker, key line with the boundary swatch, note */
+.layers__chk { display: flex; align-items: center; gap: 8px; min-height: 36px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.layers__cb { width: 16px; height: 16px; margin: 0; accent-color: var(--ink); }
+.layers__sel { display: block; width: 100%; min-height: 36px; margin: 2px 0 6px; padding: 0 8px; border: 1px solid var(--ink); border-radius: 0; background: var(--paper); font: inherit; font-size: 13.5px; color: var(--ink); }
+.layers__sel:focus-visible, .layers__cb:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.era-key { margin: 4px 0 0; font-weight: 700; }
+.era-sw { flex: none; }
+.era-note { margin: 4px 0 14px; }
 .layers__google { display: flex; align-items: center; min-height: 36px; margin-top: 8px; padding-top: 6px; border-top: 1px solid var(--hair); font-size: 13.5px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
 /* search results (combobox list in the index) */
@@ -470,6 +478,14 @@ html[data-player] #ruler { display: none; }
   scrollbar-width: thin; scrollbar-color: var(--rule) transparent; }
 .r-lanes:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .r-bars { position: relative; height: calc(var(--lanes, 1) * var(--lane-h)); }
+/* world-history bands (Task 32): faint flat tints fixed behind the lanes; their names ride in a row at the
+   top of the lane content (ruler.js), so a bar never covers a name */
+.r-world { position: absolute; left: 0; right: 0; top: calc(var(--bars-top) - 3px); bottom: 26px; z-index: 0; pointer-events: none; }
+.r-wband { position: absolute; top: 0; bottom: 0; border-left: 1px dotted var(--hair); border-right: 1px dotted var(--hair); }
+.r-wband--a { background: rgba(27, 30, 35, 0.055); }
+.r-wband--b { background: rgba(27, 30, 35, 0.03); }
+.r-wnames { position: relative; height: 12px; }
+.r-wname { position: absolute; top: 0; font-size: 10.5px; font-weight: 500; line-height: 12px; letter-spacing: 0.02em; color: var(--grey-2); white-space: nowrap; }
 .r-fade { position: absolute; left: 0; right: 0; bottom: 26px; height: 12px; z-index: 1; pointer-events: none; visibility: hidden;
   background: linear-gradient(to bottom, rgba(251, 251, 248, 0), var(--paper)); }
 .r-body.has-more-below .r-fade { visibility: visible; }
@@ -728,6 +744,7 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .r-lanes { --axis-h: 20px; right: 0; scrollbar-width: none; }
   .r-lanes::-webkit-scrollbar { display: none; }
   .r-fade { bottom: 20px; }
+  .r-world { bottom: 20px; }
   .r-handle { width: 44px; margin-left: -22px; }
   .r-handle::before { left: 21px; bottom: 20px; }
   .r-shade { bottom: 20px; }

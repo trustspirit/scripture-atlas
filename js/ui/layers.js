@@ -1,9 +1,11 @@
-// Layers button (d1): the basemap choice (지형 / 위성) and the symbol legend behind one small button —
-// in the top bar on wide screens, floating over the map (44px) on phones. A disclosure: the button
-// toggles the panel; Escape or a click outside closes it.
-import { googleSatelliteUrl } from '../core/commons.js';
+// Layers button (d1): the basemap choice (지형 / 위성), the era overlay (시대 경계, Task 32) and the symbol
+// legend behind one small button — in the top bar on wide screens, floating over the map (44px) on phones.
+// A disclosure: the button toggles the panel; Escape or a click outside closes it.
+import { googleSatelliteUrl, formatYear } from '../core/commons.js';
 import { legendRows } from '../core/symbols.js';
+import { ERA_OVERLAY_URL, AUTO, activeEra } from '../core/overlays.js';
 import { symbolParts, SYMBOL_BOX } from '../map/glyphs.js';
+import { setEraOverlay } from '../map/map.js';
 import { el } from './dom.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -38,7 +40,87 @@ export function symbolSvg(key, color = '#1B1E23') {
   return s;
 }
 
-export function createLayers({ store, map, places }) {
+// The legend swatch for era boundaries: a wash with the dash-dot engraved border (as js/map/map.js draws it).
+const ERA_SWATCH = () => {
+  const s = document.createElementNS(NS, 'svg');
+  for (const [k, v] of Object.entries({ width: 26, height: 14, viewBox: '0 0 26 14', 'aria-hidden': 'true', class: 'era-sw' })) s.setAttribute(k, v);
+  const wash = document.createElementNS(NS, 'rect');
+  for (const [k, v] of Object.entries({ x: 1, y: 4, width: 24, height: 9, fill: '#B08A3E', 'fill-opacity': 0.22 })) wash.setAttribute(k, v);
+  const line = document.createElementNS(NS, 'path');
+  for (const [k, v] of Object.entries({ d: 'M1 4H25', stroke: '#5B4A33', 'stroke-width': 1.2, 'stroke-dasharray': '6 2.4 0.6 2.4', fill: 'none' })) line.setAttribute(k, v);
+  s.append(wash, line);
+  return s;
+};
+
+/**
+ * The era overlay section: a switch, the era (follow the journey / ruler, or one picked), and a legend line
+ * that names what is drawn and says the boundaries are approximate. The overlay's data is fetched the
+ * first time it is switched on.
+ */
+function eraSection({ store, map, index }) {
+  const box = el('input', { type: 'checkbox', class: 'layers__cb', id: 'era-toggle' });
+  const toggle = el('label', { class: 'layers__chk', for: 'era-toggle' }, [box, el('span', { text: '옛 경계 겹쳐 보기' })]);
+  const pick = el('select', { class: 'layers__sel', 'aria-label': '시대 경계의 시대' }, [el('option', { value: AUTO, text: '연대에 맞춤 (여정·눈금자)' })]);
+  const key = el('p', { class: 'legend__r era-key' }, [ERA_SWATCH(), el('span', { class: 'era-key__t' })]);
+  const note = el('p', { class: 'legend__note era-note' });
+  box.addEventListener('change', () => store.set({ eras: box.checked }));
+  pick.addEventListener('change', () => store.set({ eraChoice: pick.value }));
+
+  let doc = null; // the loaded overlay file
+  let loading = null;
+  let failed = false;
+  const load = () => {
+    if (!loading) {
+      loading = fetch(ERA_OVERLAY_URL)
+        .then((r) => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
+        .then((d) => {
+          doc = d;
+          pick.append(...d.eras.map(e => el('option', { value: e.id, text: `${e.title} (${formatYear(e.year, e.circa)})` })));
+          render(store.get());
+        })
+        .catch((err) => { console.error('era overlay failed to load', err); failed = true; loading = null; render(store.get()); });
+    }
+    return loading;
+  };
+
+  const keyText = key.querySelector('.era-key__t');
+  let lastDrawn;
+  function render(s) {
+    box.checked = !!s.eras;
+    pick.hidden = !s.eras || !doc;
+    key.hidden = true;
+    if (!s.eras) {
+      note.textContent = '고른 여정이나 눈금자의 연대에 맞는 옛 나라와 지파·속주의 경계를 지도에 엷게 겹쳐 봅니다. 경계는 모두 대략적입니다.';
+    } else if (!doc) {
+      if (failed) { failed = false; note.textContent = '시대 경계를 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 켜 주세요.'; store.set({ eras: false }); return; }
+      note.textContent = '시대 경계를 불러오는 중…';
+      load();
+    }
+    let era = null;
+    if (s.eras && doc) {
+      pick.value = doc.eras.some(e => e.id === s.eraChoice) ? s.eraChoice : AUTO;
+      era = activeEra(doc.eras, s.eraChoice, s, index.journeyById);
+      const e = era && doc.eras.find(x => x.id === era);
+      if (e) {
+        key.hidden = false;
+        keyText.textContent = `${e.title} · ${formatYear(e.year, e.circa)} · 대략적 경계`;
+        note.textContent = `근거: ${e.sources.filter(x => x.label.startsWith('교회')).map(x => x.label.replace(/^교회 · /, '')).join(', ')}. 경계선은 옛 지도책을 따라 단순하게 그린 대략적인 것입니다.`;
+      } else {
+        note.textContent = '지금 연대에는 맞는 경계가 없습니다. 여정을 고르거나 눈금자 양끝을 끌어 시대를 좁히거나, 위에서 시대를 고르세요.';
+      }
+    }
+    const drawn = `${era}|${s.satellite}`;
+    if (drawn !== lastDrawn && (doc || !era)) {
+      lastDrawn = drawn;
+      setEraOverlay(map, { data: doc, era, satellite: !!s.satellite });
+    }
+  }
+  store.subscribe(render);
+  render(store.get());
+  return [el('p', { class: 'layers__h', text: '시대 경계' }), toggle, pick, key, note];
+}
+
+export function createLayers({ store, map, places, index }) {
   const label = el('span', { class: 'layers__t' });
   const btn = el('button', { class: 'layers__btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'layers-panel' }, [LAYERS_ICON(), label]);
   const terrainBtn = el('button', { class: 'layers__opt', type: 'button', 'data-sat': 'false', text: '지형' });
@@ -50,9 +132,10 @@ export function createLayers({ store, map, places }) {
   for (const ev of ['click', 'focus', 'pointerenter']) google.addEventListener(ev, refresh);
 
   const legend = el('ul', { class: 'legend', 'aria-label': '기호' }, legendRows(places).map(r => el('li', { class: 'legend__r' }, [symbolSvg(r.key), el('span', { text: r.label })])));
-  const panel = el('div', { class: 'layers__pop', id: 'layers-panel', role: 'group', 'aria-label': '바탕 지도와 기호', hidden: true }, [
+  const panel = el('div', { class: 'layers__pop', id: 'layers-panel', role: 'group', 'aria-label': '바탕 지도, 시대 경계와 기호', hidden: true }, [
     el('p', { class: 'layers__h', text: '바탕 지도' }),
     el('div', { class: 'layers__seg', role: 'group', 'aria-label': '바탕 지도' }, [terrainBtn, satBtn]),
+    ...eraSection({ store, map, index }),
     el('p', { class: 'layers__h', text: '기호' }),
     legend,
     el('p', { class: 'legend__note', text: '기호 크기는 사건과 정거장 수에 따릅니다. 선 색은 경전·교회 역사 구분이며, 교리와 성약은 교회 역사에 들어 있습니다.' }),
