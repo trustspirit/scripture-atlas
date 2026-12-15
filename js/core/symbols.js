@@ -10,7 +10,7 @@ export const KINDS = ['city', 'mountain', 'river', 'sea', 'region', 'temple'];
 export function importanceScores(ds) {
   const out = new Map();
   const add = (id) => out.set(id, (out.get(id) || 0) + 1);
-  for (const e of ds.events || []) add(e.placeId);
+  for (const e of ds.events || []) if (e.placeId) add(e.placeId);
   for (const j of ds.journeys || []) for (const s of j.stops || []) add(s.placeId);
   return out;
 }

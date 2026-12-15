@@ -290,6 +290,8 @@ html:not([data-journey]) .jd { display: none; }
 .item__c { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-size: 14px; color: var(--grey); }
 .item[aria-current="true"] { background: var(--tint); box-shadow: inset 3px 0 0 var(--ink); }
 .empty { padding: 16px 20px; color: var(--grey); font-size: 15px; }
+.uev { padding: 10px 24px 12px; border-bottom: 1px solid var(--hair); }
+.uev + .uev { margin-top: 0; padding-top: 10px; border-top: 0; }
 
 /* journey detail */
 .jd { overflow-y: auto; overscroll-behavior: contain; }

@@ -1,9 +1,9 @@
 // Left index panel: collection chips + journey/place lists, or the selected journey's detail with
 // its ordered stop list. While the player is open (desktop) it collapses to a narrow rail.
-import { visibleJourneys, visiblePlaces, groupByCollection, placeCollection } from '../core/query.js';
+import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection, relatedJourneys } from '../core/query.js';
 import { formatYear } from '../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../core/journey.js';
-import { el } from './dom.js';
+import { el, refEl } from './dom.js';
 import { routeKeyEl } from './routekey.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
@@ -158,22 +158,39 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       box.addEventListener('toggle', () => { lastSchOpen = box.open; });
       if (state.surface === 'schematic') out.unshift(box); else out.push(box);
     }
-    if (rest.length) {
+    // events the text records without naming a place (e.g. 아브 3): shown whole here, under the places
+    const uevs = unplacedEvents(ds, state);
+    if (rest.length || uevs.length) {
       const box = el('details', { class: 'grp-sec unmapped' }, [
         el('summary', { class: 'grp grp--toggle' }, [
           el('span', { class: 'grp__bar grp__bar--hollow', 'aria-hidden': 'true' }),
           el('span', { text: '위치 미상' }),
-          el('span', { class: 'grp__num num', text: String(rest.length) }),
+          el('span', { class: 'grp__num num', text: String(rest.length + uevs.length) }),
         ]),
         el('p', { class: 'unmapped__note', text: '지도에 점을 찍지 않은 곳입니다.' }),
         ...rest.slice().sort(byName).map(p => placeItem(p, state)),
+        ...(uevs.length ? [el('h3', { class: 'subgrp', text: '장소가 기록되지 않은 사건' }), ...uevs.map(unplacedEventEl)] : []),
       ]);
-      if (rest.some(p => p.id === state.selectedPlaceId) || lastUnmappedOpen) box.open = true;
+      if (rest.some(p => p.id === state.selectedPlaceId) || lastUnmappedOpen || (uevs.length && (state.query || '').trim())) box.open = true;
       box.addEventListener('toggle', () => { lastUnmappedOpen = box.open; });
       out.push(box);
     }
     if (!out.length) out.push(el('p', { class: 'empty', text: '조건에 맞는 장소가 없습니다' }));
     return out;
+  }
+  /** An event with no recorded place, shown whole (there is no place card to open). */
+  function unplacedEventEl(e) {
+    const col = colById.get(e.collection);
+    return el('article', { class: 'pc-ev uev', 'data-event': e.id, style: `--c:${col ? col.color : '#1B1E23'}` }, [
+      el('div', { class: 'pc-ev__meta' }, [
+        el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
+        el('span', { text: col ? col.nameKo : e.collection }),
+        el('span', { class: 'pc-ev__year num', text: formatYear(e.year, e.circa) }),
+      ]),
+      el('h4', { class: 'pc-ev__title', text: e.title }),
+      e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
+      e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
+    ]);
   }
   let lastUnmappedOpen = false;
   let lastSchOpen = false;
@@ -318,12 +335,24 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     const srcEl = sourceGroupsEl(j.sources, 'd-sources');
     const vids = videoList(j.videos);
     const related = relatedEl(j.links);
+    // the same journey told by another book (아브라함서 ↔ 창세기), either way round
+    const alsoTold = relatedJourneys(j, ds.journeys).map(o => {
+      const oc = colById.get(o.collection);
+      const b = el('button', { class: 'pc-journey', type: 'button', 'data-journey': o.id }, [
+        el('span', { class: 'sw', style: `--c:${oc ? oc.color : '#111'}`, 'aria-hidden': 'true' }),
+        el('span', { class: 'pc-journey__t', text: `${o.title} · ${oc ? oc.nameKo : o.collection}` }),
+        el('span', { class: 'pc-journey__y num', text: formatYear(o.year, o.circa) }),
+      ]);
+      b.addEventListener('click', () => store.set({ selectedJourneyId: o.id, step: 0, player: false }));
+      return b;
+    });
     const jsec = (title, nav, count, kids) => el('section', { class: 'jd__sec', 'data-nav': nav, ...(count ? { 'data-count': String(count) } : {}) }, [
       el('h3', { class: 'sec-label' }, [el('span', { text: title }), count ? el('span', { class: 'sec-label__num num', text: String(count) }) : null]),
       ...kids,
     ]);
     const body = [
       el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color))),
+      alsoTold.length ? jsec('함께 보기', '함께 보기', alsoTold.length, alsoTold) : null,
       vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
       related ? jsec('관련 자료', '관련 자료', relatedCount(j.links), [related]) : null,
       srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '여정 출처' }), srcEl]) : null,
