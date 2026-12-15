@@ -21,7 +21,7 @@
         "certainty": "probable",
         "legOf": {
           "journey": "ot-abraham",
-          "stop": 0
+          "from": "ur"
         }
       },
       {
@@ -43,7 +43,7 @@
         "note": "모레 평지의 세겜 지방 (아브 2:18–19)",
         "legOf": {
           "journey": "ot-abraham",
-          "stop": 2
+          "from": "shechem"
         }
       },
       {
@@ -52,7 +52,7 @@
         "note": "벧엘 동편의 산에 천막을 침 (아브 2:20)",
         "legOf": {
           "journey": "ot-abraham",
-          "stop": 3
+          "from": "bethel"
         }
       },
       {

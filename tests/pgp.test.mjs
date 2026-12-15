@@ -18,7 +18,7 @@ const ot = {
 };
 const pgp = (stop0 = {}) => ({
   id: 'pgp-a', collection: 'pgp', title: 'a', year: [-10, -9], certainty: 'known', sources: src, related: ['ot-a'],
-  stops: [{ placeId: 'a', legOf: { journey: 'ot-a', stop: 0 }, ...stop0 }, { placeId: 'b' }],
+  stops: [{ placeId: 'a', legOf: { journey: 'ot-a', from: 'a' }, ...stop0 }, { placeId: 'b' }],
 });
 const ds = (o = {}) => ({
   collections: [{ id: 'ot', nameKo: '구약', color: '#000' }, { id: 'pgp', nameKo: '값진 진주', color: '#111' }],
@@ -40,10 +40,16 @@ test('validator accepts a shared leg (raw or resolved) and rejects a mismatched 
   assert.deepEqual(validate(ds({ journeys: resolveSharedLegs([ot, pgp()]) })), []);
   const byId = new Map([[ot.id, ot]]);
   const other = (stops) => ({ ...pgp(), stops });
-  assert.equal(legOfError(other([{ placeId: 'b', legOf: { journey: 'ot-a', stop: 0 } }, { placeId: 'b' }]), 0, byId), 'different leg');
-  assert.equal(legOfError(other([{ placeId: 'a', legOf: { journey: 'ot-a', stop: 0 } }, { placeId: 'u' }]), 0, byId), 'different leg');
-  assert.equal(legOfError(other([{ placeId: 'a', legOf: { journey: 'x', stop: 0 } }, { placeId: 'b' }]), 0, byId), 'unknown journey');
-  assert.equal(legOfError(other([{ placeId: 'a', legOf: { journey: 'ot-a', stop: 5 } }, { placeId: 'b' }]), 0, byId), 'unknown stop');
+  const lo = (journey, from) => ({ journey, from });
+  assert.equal(legOfError(other([{ placeId: 'b', legOf: lo('ot-a', 'b') }, { placeId: 'b' }]), 0, byId), 'different leg');
+  assert.equal(legOfError(other([{ placeId: 'a', legOf: lo('ot-a', 'a') }, { placeId: 'u' }]), 0, byId), 'different leg');
+  assert.equal(legOfError(other([{ placeId: 'a', legOf: lo('ot-a', 'b') }, { placeId: 'b' }]), 0, byId), 'from is not this stop');
+  assert.equal(legOfError(other([{ placeId: 'a', legOf: lo('x', 'a') }, { placeId: 'b' }]), 0, byId), 'unknown journey');
+  assert.equal(legOfError(other([{ placeId: 'a', legOf: { journey: 'ot-a', stop: 0 } }, { placeId: 'b' }]), 0, byId), 'malformed');
+  // found by places, not position: a stop inserted before the leg in the other journey does not break it
+  const moved = { ...ot, stops: [{ placeId: 'u' }, ...ot.stops] };
+  assert.equal(legOfError(other([{ placeId: 'a', legOf: lo('ot-a', 'a') }, { placeId: 'b' }]), 0, new Map([[ot.id, moved]])), null);
+  assert.deepEqual(resolveSharedLegs([moved, pgp()])[1].stops[0].via, ot.stops[0].via);
   assert.ok(has(validate(ds({ journeys: [ot, pgp({ via: [[1, 1]] })] })), 'invalid legOf: pgp-a#0 (own route too)'));
 });
 

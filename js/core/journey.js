@@ -252,27 +252,34 @@ export function routeKey(journey, segs, { crossing = false } = {}) {
 }
 
 /*
- * Shared legs: a stop with `legOf: {journey, stop}` travels the same leg as that stop of another journey
- * (e.g. the 아브라함서 journey and the 창세기 one from 우르 to 하란). The route (`via`, `mode`, `modes`) is
- * kept once, in the other journey, and copied in at load time.
+ * Shared legs: a stop with `legOf: {journey, from}` travels the same leg as another journey does, from the
+ * place `from` (this stop's own place) to the same next place — e.g. the 아브라함서 journey and the 창세기 one
+ * from 우르 to 하란. The leg is found by its places, not by position, so stops added to the other journey
+ * do not shift it. The route (`via`, `mode`, `modes`) is kept once, in the other journey, and copied in at
+ * load time.
  */
 const ROUTE_KEYS = ['via', 'mode', 'modes'];
+
+/** The stop of `other` that starts the leg placeId → nextPlaceId (null next: a journey's last stop). */
+function legStop(other, placeId, nextPlaceId) {
+  const st = other.stops;
+  return st.find((s, k) => s && s.placeId === placeId && (st[k + 1] ? st[k + 1].placeId : null) === nextPlaceId) || null;
+}
 
 /** Why stop `i` of journey `j` cannot share its leg as `legOf` says, or null when it can. */
 export function legOfError(j, i, journeyById) {
   const stop = j.stops[i];
   const ref = stop && stop.legOf;
-  if (!ref || typeof ref !== 'object' || typeof ref.journey !== 'string' || !Number.isInteger(ref.stop)) return 'malformed';
+  if (!ref || typeof ref !== 'object' || typeof ref.journey !== 'string' || typeof ref.from !== 'string') return 'malformed';
+  if (ref.from !== stop.placeId) return 'from is not this stop';
   const other = journeyById.get(ref.journey);
   if (!other || other === j || !Array.isArray(other.stops)) return 'unknown journey';
-  const from = other.stops[ref.stop];
-  if (!from) return 'unknown stop';
+  const next = j.stops[i + 1];
+  const from = legStop(other, stop.placeId, next ? next.placeId : null);
+  if (!from) return 'different leg';
   if (from.legOf) return 'chained';
   // (after resolveSharedLegs the stop holds the very same route values: still valid)
   if (ROUTE_KEYS.some(k => stop[k] !== undefined && stop[k] !== from[k])) return 'own route too';
-  const next = j.stops[i + 1];
-  const otherNext = other.stops[ref.stop + 1];
-  if (from.placeId !== stop.placeId || (next ? next.placeId : null) !== (otherNext ? otherNext.placeId : null)) return 'different leg';
   return null;
 }
 
@@ -283,7 +290,8 @@ export function resolveSharedLegs(journeys) {
     if (!Array.isArray(j.stops) || !j.stops.some(s => s && s.legOf)) return j;
     const stops = j.stops.map((s, i) => {
       if (!s || !s.legOf || legOfError(j, i, byId)) return s;
-      const from = byId.get(s.legOf.journey).stops[s.legOf.stop];
+      const next = j.stops[i + 1];
+      const from = legStop(byId.get(s.legOf.journey), s.placeId, next ? next.placeId : null);
       const route = Object.fromEntries(ROUTE_KEYS.filter(k => from[k] !== undefined).map(k => [k, from[k]]));
       return { ...s, ...route };
     });
