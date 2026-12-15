@@ -4406,5 +4406,177 @@
       "country": "미국",
       "note": "네브래스카주"
     }
+  },
+  {
+    "id": "albany-ny",
+    "nameKo": "올버니",
+    "nameEn": "Albany, New York",
+    "kind": "city",
+    "coord": [
+      -73.75722,
+      42.6525
+    ],
+    "certainty": "known",
+    "summary": "교리와 성약 84편이 경고의 소리를 전하라고 명한 세 도시 가운데 하나인 뉴욕주의 주도.",
+    "background": "교리와 성약 84:114는 감독에게 뉴욕시와 올버니, 보스턴에 가서 복음을 전하라고 명한다. 조셉 스미스 페이퍼스는 1832년 조셉 스미스와 뉴얼 케이 휘트니가 이리 운하의 종점인 올버니를 거쳐 뉴욕시로 갔을 가능성이 크다고 본다. 1828년 마틴 해리스도 뉴욕시로 가는 길에 이곳에 들러 루서 브래디시를 만났다.",
+    "photos": [
+      {
+        "file": "Albany, New York.jpg",
+        "author": "Quintin Soloviev",
+        "license": "CC BY 4.0",
+        "caption": "올버니 시내 전경"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 13 October 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-13-october-1832/1"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 학자들을 찾아간 마틴 해리스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/martin-harriss-consultations-with-scholars?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Albany, New York (Q24861)",
+        "url": "https://www.wikidata.org/wiki/Q24861"
+      }
+    ],
+    "modern": {
+      "nameKo": "올버니",
+      "nameEn": "Albany",
+      "country": "미국",
+      "note": "뉴욕주의 주도"
+    }
+  },
+  {
+    "id": "boston-ma",
+    "nameKo": "보스턴",
+    "nameEn": "Boston, Massachusetts",
+    "kind": "city",
+    "coord": [
+      -71.05778,
+      42.36028
+    ],
+    "certainty": "known",
+    "summary": "1832년 조셉 스미스와 뉴얼 케이 휘트니가 교리와 성약 84편에 따라 찾아간 매사추세츠주의 항구 도시.",
+    "background": "조셉 스미스 페이퍼스에 따르면 조셉 스미스의 기록은 이 여행에서 올버니와 뉴욕시, 보스턴에 갔다고 적는다. 그해 11월 뉴잉글랜드에서 전도하던 새뮤얼 스미스는 한 회원에게서 조셉이 보스턴에 와서 그 도시에 예언했다는 말을 들었다.",
+    "photos": [
+      {
+        "file": "Boston from the Harbour, Massachusetts (493360) (10772382303).jpg",
+        "author": "Robert Linsdell",
+        "license": "CC BY 2.0",
+        "caption": "항구에서 본 보스턴"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 13 October 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-13-october-1832/1"
+      },
+      {
+        "label": "좌표 · Wikidata: Boston (Q100)",
+        "url": "https://www.wikidata.org/wiki/Q100"
+      }
+    ],
+    "modern": {
+      "nameKo": "보스턴",
+      "nameEn": "Boston",
+      "country": "미국",
+      "note": "매사추세츠주"
+    }
+  },
+  {
+    "id": "st-louis-mo",
+    "nameKo": "세인트루이스",
+    "nameEn": "St. Louis, Missouri",
+    "kind": "city",
+    "coord": [
+      -90.19778,
+      38.62722
+    ],
+    "certainty": "known",
+    "summary": "19세기 중반 서부로 가는 성도 이주민과 선교사들이 증기선을 갈아타고 물자를 갖추던 미시시피강 가의 도시.",
+    "background": "교회 역사 주제 「윈터쿼터스」는 1846~1847년 겨울 1,700명 정도의 성도가 미주리주에서, 대부분 세인트루이스에서 겨울을 났다고 전한다. BYU 종교 연구 센터에 따르면 1850년 초 이곳에는 4,000명 가까운 회원이 모인 지부와 넓은 집회소가 있었다.",
+    "photos": [
+      {
+        "file": "Gateway Arch - St. Louis - Missouri (17275578342).jpg",
+        "author": "Sam valadi",
+        "license": "CC BY 2.0",
+        "caption": "세인트루이스의 게이트웨이 아치와 미시시피강"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 윈터쿼터스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/winter-quarters?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Toronto 외, “Great Basin Kingdom, Kingdom of Sardinia, 1849–51” (영문)",
+        "url": "https://rsc.byu.edu/mormons-piazza/great-basin-kingdom-kingdom-sardinia-1849-51"
+      },
+      {
+        "label": "BYU · BYU Studies: Hartley, “The Closedown of LDS Iowa Settlements in 1852” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-closedown-of-lds-iowa-settlements-in-1852-that-completed-the-nauvoo-exodus-and-jampacked-the-mormon-trail"
+      },
+      {
+        "label": "좌표 · Wikidata: St. Louis (Q38022)",
+        "url": "https://www.wikidata.org/wiki/Q38022"
+      }
+    ],
+    "modern": {
+      "nameKo": "세인트루이스",
+      "nameEn": "St. Louis",
+      "country": "미국",
+      "note": "미주리주"
+    }
+  },
+  {
+    "id": "escalante-ut",
+    "nameKo": "에스칼란테",
+    "nameEn": "Escalante, Utah",
+    "kind": "city",
+    "coord": [
+      -111.60139,
+      37.76944
+    ],
+    "certainty": "known",
+    "summary": "1879~1880년 홀인더록 원정대가 샌환 지역으로 가는 길을 내기 시작한 유타 남부의 마을.",
+    "background": "「엔사인」 2011년 7월호는 홀인더록 길이 에스칼란테와 블러프 사이에 놓였다고 소개한다. 「프렌드」 2002년 11월호에 따르면 원정대는 4주를 이동한 끝에 포티마일 스프링에서 길이 끊겨 홀인더록에 길을 내기 시작했다.",
+    "photos": [
+      {
+        "file": "SR12inEscalante.jpg",
+        "author": "GerthMichael",
+        "license": "CC BY-SA 3.0",
+        "caption": "에스칼란테 시내를 지나는 유타 12번 도로"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 2011년 7월: “Sand and Stone” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2011/07/sand-and-stone?lang=eng"
+      },
+      {
+        "label": "교회 · 「프렌드」 2002년 11월: “About the Hole-in-the-Rock” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/2002/11/about-the-hole-in-the-rock?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Escalante, Utah (Q483705)",
+        "url": "https://www.wikidata.org/wiki/Q483705"
+      }
+    ],
+    "modern": {
+      "nameKo": "에스칼란테",
+      "nameEn": "Escalante",
+      "country": "미국",
+      "note": "유타주 가필드군"
+    }
   }
 ]

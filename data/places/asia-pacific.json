@@ -1967,5 +1967,42 @@
       "country": "프랑스령 폴리네시아",
       "note": "소시에테 제도 리워드 제도"
     }
+  },
+  {
+    "id": "huahine",
+    "nameKo": "후아히네",
+    "nameEn": "Huahine",
+    "kind": "region",
+    "coord": [
+      -151,
+      -16.73
+    ],
+    "certainty": "known",
+    "summary": "1855년 줄리아 앤호 생존자들이 구조된 뒤 처음 닿은 소시에테 제도의 섬.",
+    "background": "BYU Studies에 따르면 구조선 에마 패커호는 후아히네에서 오렌지를 싣기 위해 기다리던 범선이었다. 생존자들은 1855년 12월 11일 이 섬에 닿아 사흘을 머물렀고, 그곳에서 이전 항해 때 세상을 떠난 시스터 앨런의 무덤을 보았다.",
+    "photos": [
+      {
+        "file": "Approaching Huahine, atoll pass to Tahateao - panoramio.jpg",
+        "author": "David Broad",
+        "license": "CC BY 3.0",
+        "caption": "바다에서 본 후아히네"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Devitry-Smith, “The Wreck of the Julia Ann” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-wreck-of-the-julia-ann"
+      },
+      {
+        "label": "좌표 · Wikidata: Huahine (Q521020)",
+        "url": "https://www.wikidata.org/wiki/Q521020"
+      }
+    ],
+    "modern": {
+      "nameKo": "후아히네",
+      "nameEn": "Huahine",
+      "country": "프랑스령 폴리네시아",
+      "note": "소시에테 제도 리워드 제도"
+    }
   }
 ]
