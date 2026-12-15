@@ -2502,7 +2502,8 @@
       "nameEn": "Temple Mount (Haram esh-Sharif)",
       "country": "이스라엘",
       "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
-    }
+    },
+    "minzoom": 13
   },
   {
     "id": "dothan",
