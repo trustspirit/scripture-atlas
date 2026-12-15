@@ -1176,6 +1176,7 @@
   {
     "id": "dc-mormon-battalion",
     "dates": ["1846-07-20", "1847-01-29"],
+    "distanceKm": 3200,
     "videos": [
       {"youtubeId": "znKjml29Kio", "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
     ],
@@ -4469,6 +4470,7 @@
   {
     "id": "dc-armenian-refuge-1921",
     "duration": "나흘",
+    "distanceKm": 110,
     "collection": "history",
     "title": "아르메니아 성도들의 피난 (아인타브에서 알레포까지, 1921)",
     "year": [
