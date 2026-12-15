@@ -2199,5 +2199,620 @@
         "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
       }
     ]
+  },
+  {
+    "id": "dc-hiram-revelations",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1832
+    ],
+    "title": "하이럼에서 받은 계시와 시현",
+    "text": "1831년 11월 하이럼에서 열린 장로들의 특별 대회는 그때까지 받은 계시들을 책으로 펴내기로 했고, 이 대회 동안 교리와 성약 1편(주님의 서문)과 133편이 주어졌다. 조셉과 에머는 존 존슨 부부의 집에 살았고, 조셉은 위층 방에서 성경 번역에 힘썼다. 1832년 2월 16일 요한복음 5장 29절을 번역한 뒤 조셉 스미스와 시드니 리그돈은 부활과 영광의 왕국들에 관한 시현(교리와 성약 76편)을 보았다.",
+    "refs": [
+      "교성 1",
+      "교성 76",
+      "교성 133"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 1편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 133편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/133?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 76편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 시현(교리와 성약 76편)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/the-vision-dc-76?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 14장 “시현과 악몽들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "_iTrTlanQ9Q",
+        "title": "Chapter 23: The Doctrine and Covenants: August-November 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "M1ZPBny1PHM",
+        "title": "Chapter 26: The Three Kingdoms of Heaven (16 February 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-hiram-mob-attack",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "하이럼에서 당한 폭도의 습격",
+    "text": "1832년 3월 하순 밤, 얼굴을 검게 칠한 남자들이 존슨 농가에 들이닥쳐 조셉 스미스를 끌어내 폭행하고 몸에 타르를 바르고 깃털을 붙였다. 시드니 리그돈도 끌려 나가 크게 다쳤다. 이튿날 조셉은 존슨의 집 문간에서 설교했고, 홍역을 앓던 쌍둥이 아기 중 아들 조셉은 그 주에 세상을 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 14장 “시현과 악몽들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "bdDM3n7IM6k",
+        "title": "Chapter 27: The Prophet Continues His Work Despite Persecution (March 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 75
+      }
+    ]
+  },
+  {
+    "id": "dc-kanesville-first-presidency",
+    "placeId": "council-bluffs-ia",
+    "collection": "history",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "케인스빌 통나무 회당에서 제일회장단 재조직",
+    "text": "1847년 12월 27일 미주리강 유역 정착촌의 성도 천 명가량이 강 동편, 나중에 케인스빌이라 불린 곳에 지은 통나무 회당에 모였다. 성도들은 브리검 영을 교회 회장으로, 히버 시 킴볼과 윌라드 리차즈를 보좌로 지지했다. 조셉 스미스가 세상을 떠난 뒤 3년여 만에 제일회장단이 다시 조직된 것이다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 제일회장단",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 윈터쿼터스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/winter-quarters?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 6장 “일곱 우레가 울리듯”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/06-seven-thunders-rolling?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-cowdery-returns",
+    "placeId": "council-bluffs-ia",
+    "collection": "history",
+    "year": [
+      1848,
+      1848
+    ],
+    "title": "올리버 카우드리의 귀환",
+    "text": "교회를 떠난 지 10년 만에 올리버 카우드리가 1848년 케인스빌 근처에서 열린 대회에서 몰몬경이 참되다고 간증했다. 대회 2주 뒤 그는 케인스빌의 통나무 회당에서 교회 지도자들을 만나 다시 침례를 받기를 청했고, 일주일 뒤 올슨 하이드가 그에게 침례를 주었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 8장 “궁핍한 나날들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/08-this-time-of-scarcity?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 올리버 카우드리",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/oliver-cowdery?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-redemption-of-dead-vision",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1918,
+      1918
+    ],
+    "title": "죽은 자의 구속에 관한 시현",
+    "text": "1918년 10월 3일 조셉 에프 스미스 회장은 솔트레이크시티에서 구주께서 육신이 무덤에 있는 동안 죽은 자의 영들을 찾아가신 일에 관한 시현을 받았다. 그는 이튿날 대회 개회 말씀에서 이를 언급했고, 기록된 시현은 10월 31일 제일회장단 보좌들과 십이사도 평의회에서 만장일치로 받아들여졌다. 오늘날 교리와 성약 138편이다.",
+    "refs": [
+      "교성 138"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 138편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/138?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 죽은 자의 구속에 관한 시현(교리와 성약 138편)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/vision-of-the-redemption-of-the-dead?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 13장 “구원의 상속자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/13-heirs-of-salvation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-priesthood-revelation-1978",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1978,
+      1978
+    ],
+    "title": "신권에 관한 계시 (공식 선언 2)",
+    "text": "1978년 6월 초 제일회장단은 스펜서 더블류 킴볼 회장이 신권과 성전 축복을 교회의 합당한 모든 남성 회원에게 주라는 계시를 받았다고 발표했다. 킴볼 회장은 성전에서 오래 기도한 뒤 이 계시를 받았고, 보좌들과 십이사도 정원회가 만장일치로 승인했다. 1978년 9월 30일 반연차 대회에서 성도들은 이를 주님의 뜻으로 받아들였다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 공식 선언 2",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/2?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 신권 및 성전 제한",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/priesthood-and-temple-restriction?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 19장 “가족으로 하나가 될 거란다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/19-united-as-a-family?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "52-y98r2ZYs",
+        "title": "Be One - A Celebration of the Revelation on the Priesthood",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-manifesto-1890",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1890,
+      1890
+    ],
+    "title": "성명서 (공식 선언 1)",
+    "text": "윌포드 우드럽 회장은 1890년 9월 24일 자 성명서에서 교회가 새로 행하는 복수결혼을 허용하지 않는다고 발표했다. 1890년 10월 6일 솔트레이크시티의 반연차 대회에서 성도들은 이 선언을 권세 있는 것으로 받아들였다. 이로써 교회 내의 복수결혼은 종료되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 공식 선언 1",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/1?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 성명서",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/manifesto?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 40장 “옳은 일”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/40-the-right-thing?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-crickets-and-gulls",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1848,
+      1848
+    ],
+    "title": "메뚜기 떼와 갈매기",
+    "text": "1848년 5월 말 솔트레이크밸리의 첫 농작물에 메뚜기 떼가 덮쳤다. 개척자들은 한 달 넘게 빗자루와 막대기 등으로 맞서며 도움을 간구했다. 6월 초 캘리포니아 갈매기 떼가 날아와 메뚜기를 잡아먹어 피해가 줄었다. 교회 역사 주제는 그해 늦서리와 관개 부족도 큰 걱정거리였다고 덧붙인다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 메뚜기 떼와 갈매기",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/crickets-and-seagulls?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-tabernacle-dedication",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1867,
+      1867
+    ],
+    "title": "솔트레이크 태버내클 헌납",
+    "text": "브리검 영과 교회 지도자들은 1863년 무렵 더 나은 좌석과 음향, 큰 오르간을 갖춘 새 태버내클을 계획했다. 1867년 템플스퀘어의 새 솔트레이크 태버내클이 헌납될 때 150명의 합창단이 노래했고, 합창단은 곧 그 건물의 이름으로 불리게 되었다. 이곳에서 연차 대회와 연주회가 열렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 태버내클 합창단",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/tabernacle-choir?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-temple-vision-137",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "커틀랜드 성전에서 본 해의 왕국 시현",
+    "text": "1836년 1월 21일 커틀랜드 성전에서 당시까지 계시된 엔다우먼트 의식을 행하던 중 조셉 스미스는 해의 왕국을 보는 시현을 받았다(교리와 성약 137편). 그는 그곳에서 교회가 조직되기 몇 해 전에 세상을 떠난 형 앨빈을 보았다. 이 시현에서 복음을 알지 못하고 죽었으나 허락되었더라면 받아들였을 사람들도 해의 왕국의 상속자가 된다는 죽은 자를 위한 구원의 교리가 계시되었다.",
+    "refs": [
+      "교성 137"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 137편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/137?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 죽은 자를 위한 침례",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/baptism-for-the-dead?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-school-of-prophets",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "휘트니 상점의 선지자 학교와 지혜의 말씀",
+    "text": "1833년 1월 22일 커틀랜드의 뉴얼 케이 휘트니 상점 위층에서 선지자 학교의 첫 모임이 열렸다(교리와 성약 88편의 지시). 수업 중 담배 연기와 얼룩을 걱정한 에머 스미스의 말을 계기로 조셉이 주님께 여쭈었고, 1833년 2월 27일 지혜의 말씀(교리와 성약 89편)을 받았다.",
+    "refs": [
+      "교성 88:119",
+      "교성 89"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 선지자 학교",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/school-of-the-prophets?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 지혜의 말씀(교리와 성약 89편)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/word-of-wisdom-dc-89?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 88편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 89편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/89?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 15장 “거룩한 곳”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "6qASKslipXc",
+        "title": "Chapter 31: The Word of Wisdom (February 1833)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-safety-society",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1836,
+      1837
+    ],
+    "title": "커틀랜드 세이프티 소사이어티",
+    "text": "1836년 11월 2일 조셉 스미스와 시드니 리그돈을 임원으로 커틀랜드 세이프티 소사이어티가 설립되었다. 주 의회의 인가를 얻지 못한 채 1837년 1월 영업을 시작했으나 1837년 공황 속에 어려움을 겪다 8월에 운영을 멈추었다. 많은 성도가 재정난을 겪었고, 이 시련은 교회 안의 분쟁과 배도로 이어졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 세이프티 소사이어티",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-safety-society?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 23장 “어떠한 덫이 놓일지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "ITz2GGX9m-g",
+        "title": "Chapter 41: Trouble in Kirtland: 1837-1838",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 15
+      }
+    ]
+  },
+  {
+    "id": "dc-hauns-mill-massacre",
+    "placeId": "hauns-mill-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "혼즈밀 대학살",
+    "text": "1838년 10월 30일 무장한 미주리 민병대가 숄크리크 강변의 작은 정착촌 혼즈밀을 습격했다. 여자와 아이들 대부분은 숲으로 피했으나 대장간에 몸을 숨긴 남자와 소년들이 총격을 받아 후기 성도 17명이 죽고 12~15명이 다쳤다. 근절령이 내려진 지 사흘 뒤의 일이었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 혼즈밀 대학살",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hawns-mill-massacre?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 30장 “천사처럼 싸우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/30-fight-like-angels?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "trZd4tKfjcE",
+        "title": "Chapter 45: More Mobs in Missouri (1838–1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 57
+      }
+    ]
+  },
+  {
+    "id": "dc-relief-society-organized",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1842,
+      1842
+    ],
+    "title": "여성 상호부조회 조직",
+    "text": "1842년 3월 17일 여성 스무 명이 나부에 있는 조셉 스미스의 붉은 벽돌 상점 위층 회의실에 모였다. 에머 스미스가 만장일치로 회장에 선출되었고, 세라 엠 클리블랜드와 엘리자베스 앤 휘트니를 보좌로 택했다. 조셉은 이 조직을 신권의 방식에 따라 세웠다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부의 여성 상호부조회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/female-relief-society-of-nauvoo?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 37장 “우리는 그들을 시험하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/37-we-will-prove-them?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "iTjO5AHpMVY",
+        "title": "Chapter 52: The Relief Society: March 1842",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-king-follett-discourse",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "킹 폴레트 설교",
+    "text": "1844년 4월 7일 나부 대회에서 조셉 스미스는 사고로 세상을 떠난 회원 킹 폴레트의 가족과 친구들의 요청으로 죽은 자에 관해 말씀했다. 그의 생전 마지막 대회 설교였다. 그는 하나님의 성품과 인간의 영원한 진보에 관해 가르쳤고, 여러 사람이 남긴 기록으로 설교가 전해진다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 킹 폴레트 설교",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/king-follett-discourse?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-nauvoo-expositor",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "나부 익스포지터 사건",
+    "text": "1844년 6월 7일 교회를 떠난 사람들이 교회에 적대적인 신문 나부 익스포지터를 펴냈다. 6월 10일 나부 시의회는 이 신문을 사회적 해악으로 보고 폐간을 결정했고, 보안관이 이끄는 사람들이 인쇄기를 부수었다. 이 일로 토머스 포드 주지사는 조셉 스미스가 카테지에서 재판을 받아야 한다고 결정했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부 익스포지터",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-expositor?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "jLDHYxYE3h0",
+        "title": "Chapter 56: More Trouble for the Saints: 1843-1844",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 65
+      }
+    ]
+  },
+  {
+    "id": "dc-succession-meeting-1844",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "1844년 8월 8일 승계 모임",
+    "text": "조셉과 하이럼 스미스가 순교한 뒤 누가 교회를 이끌지 불확실했다. 1844년 8월 8일 오전 시드니 리그돈이 모임을 주재했고, 그날 오후 모임에서 브리검 영은 성도들에게 십이사도를 교회의 지도자로 지지해 달라고 요청했다. 성도들은 십이사도를 지지했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 교회 지도자 승계",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/succession-of-church-leadership?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "R0KfF0tm18w",
+        "title": "Chapter 58: A New Leader for the Church: July-August 1844",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-st-george-temple-dedication",
+    "placeId": "st-george-ut",
+    "collection": "history",
+    "year": [
+      1877,
+      1877
+    ],
+    "title": "세인트조지 성전 헌납과 죽은 자를 위한 첫 엔다우먼트",
+    "text": "1877년 1월 1일 1,200여 명이 모인 가운데 세인트조지 성전의 완공된 부분이 헌납되었다. 그전까지 성도들은 산 자를 위한 엔다우먼트만 행했으나, 1월 9일 이곳에서 첫 죽은 자를 위한 침례가, 이틀 뒤에는 죽은 자를 위한 첫 엔다우먼트가 행해졌다. 윌포드 우드럽은 이 성전의 첫 성전장으로 봉사했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 28장 “인자가 오실 때까지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/28-until-the-coming-of-the-son-of-man?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 윌포드 우드럽",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/wilford-woodruff?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-snow-tithing-st-george",
+    "placeId": "st-george-ut",
+    "collection": "history",
+    "year": [
+      1899,
+      1899
+    ],
+    "title": "로렌조 스노우의 십일조 설교",
+    "text": "1899년 5월 로렌조 스노우 회장은 영이 가라 했다며 483킬로미터 떨어진 세인트조지로 갔다. 5월 17일 세인트조지 태버내클에서 성도들에게 말씀을 전하며 십일조의 법을 다시 충실히 지키라고 권고했다. 이 권고는 교회의 재정 안정과 부채 청산으로 이어졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 5장 “필수적인 준비 사항”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 십일조",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/tithing?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-laie-temple",
+    "placeId": "laie-hi",
+    "collection": "history",
+    "year": [
+      1915,
+      1919
+    ],
+    "title": "라이에 성전 부지 헌납과 성전 헌납",
+    "text": "1915년 6월 1일 조셉 에프 스미스 회장은 라이에의 집회소 터를 태평양 제도 주민들이 성전 사업을 할 곳으로 즉석에서 헌납했다. 1919년 11월 히버 제이 그랜트 회장이 라이에 성전을 헌납했다. 유타 이오세파에 이주했던 하와이 성도들도 새 성전에서 봉사하려고 고향으로 돌아왔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 11장 “너무도 무거운”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/11-too-heavy?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-first-sister-missionaries",
+    "placeId": "liverpool",
+    "collection": "history",
+    "year": [
+      1898,
+      1898
+    ],
+    "title": "첫 독신 자매 선교사들의 도착",
+    "text": "1898년 4월 22일 이네즈 나이트와 제니 브림홀이 증기선으로 리버풀에 도착했다. 두 사람은 교회의 “여성 선교사”로 성별받은 최초의 독신 여성이었다. 그들은 올덤의 길거리 집회에서 설교한 뒤 첼트넘에서 봉사했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 5장 “필수적인 준비 사항”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-whitney-new-york-1832",
+    "placeId": "new-york-city",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "조셉 스미스와 뉴얼 케이 휘트니의 뉴욕 방문",
+    "text": "1832년 가을 조셉 스미스는 교리와 성약 84편의 지시에 따라 뉴얼 케이 휘트니와 함께 동부 도시들을 찾아 복음을 전하고 휘트니 상점의 물건을 샀다. 10월 13일 그는 뉴욕시 펄 스트리트의 호텔에서 에머에게 편지를 썼다. 이 편지는 이 여행에서 남아 있는 유일한 편지다.",
+    "refs": [
+      "교성 84:114"
+    ],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 13 October 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-13-october-1832/1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 15장 “거룩한 곳”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-turkish-mission",
+    "placeId": "constantinople",
+    "collection": "history",
+    "year": [
+      1884,
+      1889
+    ],
+    "title": "터키 선교부",
+    "text": "아르메니아 기독교인 하곱 바투기언의 요청으로 교회는 1884년 오스만 제국에 처음 진출했고, 스위스인 선교사 제이콥 스포리가 콘스탄티노플에서 일했다. 1887년 콘스탄티노플에서 페르디난드 힌츠의 간증을 들은 데크란 샤하비언이 침례를 받으며 아르메니아인들 사이에 복음이 퍼졌고, 아인타브와 알레포 등에 지부가 생겼다. 1889년 선교부 본부는 아인타브로 옮겨졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 터키 선교부",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/turkish-mission?lang=kor"
+      }
+    ]
   }
 ]
