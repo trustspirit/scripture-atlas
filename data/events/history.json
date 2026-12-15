@@ -2814,5 +2814,514 @@
         "url": "https://www.churchofjesuschrist.org/study/history/topics/turkish-mission?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-ensign-peak",
+    "placeId": "ensign-peak-ut",
+    "collection": "history",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "엔사인피크에 오르다",
+    "text": "1847년 7월 26일 오전 브리검 영은 성전 부지를 정한 뒤, 오후에 시현에서 본 곳이라며 분지 북쪽의 봉우리에 오르고자 했다. 윌포드 우드럽, 히버 킴볼, 윌라드 리차즈 등이 함께 올랐고, 일행은 이스라엘의 쫓겨난 자들이 하나의 기치 아래 모이리라는 이사야의 예언을 되새기며 그곳을 엔사인피크라 이름했다.",
+    "refs": [
+      "사 11:12"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 4장 “열방을 향해 기를 들어 올리고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/04-an-ensign-to-the-nations?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-crooked-river-battle",
+    "placeId": "crooked-river-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "크룩트 강 전투",
+    "text": "1838년 10월 24일 밤 남쪽 정착지가 습격당해 성도들이 포로로 잡혀 갔다는 소식에 찰스 리치와 사도 데이비드 더블류 패튼이 구조대를 꾸렸다. 75명으로 불어난 구조대는 25일 동트기 전 크룩트 강에 이르러 미주리 민병대와 충돌했다. 양측에서 사망자가 났고 패튼은 치명상을 입었다. 과장된 보고가 전해진 뒤 10월 27일 보그스 주지사는 근절령을 내렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 근절령",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/extermination-order?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-orange-conference",
+    "placeId": "orange-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "오렌지 대회와 교리와 성약 66편",
+    "text": "1831년 10월 25일 오하이오주 오렌지에서 중요한 대회가 시작되었다. 그 첫날 윌리엄 이 매클렐른의 요청으로 조셉 스미스가 주님께 여쭈어 교리와 성약 66편을 받았다.",
+    "refs": [
+      "교성 66"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 66편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/66?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-morley-burning",
+    "placeId": "morley-settlement-il",
+    "collection": "history",
+    "year": [
+      1845,
+      1845
+    ],
+    "title": "몰리 정착촌 방화",
+    "text": "1845년 9월 무장한 폭도들이 핸콕군 남서부의 몰리 정착촌에서 성도들의 집과 작업장에 불을 지르기 시작했다. 나부의 신문은 그린플레인스와 라이마 일대에서 가옥과 부속 건물 44채가 불탔다고 보도했다. 브리검 영은 나부 밖의 성도들에게 나부로 모이라고 했고, 이듬해 봄까지 일리노이를 떠나겠다고 포드 주지사에게 약속했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Nauvoo Neighbor, 1845년 9월 10일 (영문)",
+        "url": "https://byustudies.byu.edu/online-book/nauvoo-neighbor/2745"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Morley Settlement, Illinois (영문)",
+        "url": "https://www.josephsmithpapers.org/place/morley-settlement-illinois"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-iosepa-settlement",
+    "placeId": "iosepa-ut",
+    "collection": "history",
+    "year": [
+      1889,
+      1919
+    ],
+    "title": "이오세파 정착촌",
+    "text": "1889년 제일회장단은 하와이인 세 명이 포함된 위원회를 조직해 유타에 온 하와이 성도들이 살 곳을 찾게 했고, 솔트레이크시티 남서쪽 스컬밸리의 목장을 사들여 정착촌 이오세파를 세웠다. 1890년 8월 제일회장단이 1주년을 맞은 정착촌을 찾았다. 1919년 라이에 성전이 헌납되자 많은 이오세파 주민이 하와이로 돌아갔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 39장 “하나님의 손에 맡기고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/39-in-the-hands-of-god?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Iosepa (하와이, 영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/stories-of-faith/hi-03-iosepa?lang=eng"
+      },
+      {
+        "label": "BYU · BYU Studies: “Iosepa: A Utah Home for Polynesians” (영문)",
+        "url": "https://byustudies.byu.edu/online-book/voyages-of-faith/iosepa-a-utah-home-for-polynesians"
+      }
+    ]
+  },
+  {
+    "id": "dc-mountain-meadows-massacre",
+    "placeId": "mountain-meadows-ut",
+    "collection": "history",
+    "year": [
+      1857,
+      1857
+    ],
+    "title": "마운틴 메도스 대학살",
+    "text": "1857년 9월 유타 전쟁의 긴장 속에서, 후기 성도로 이루어진 유타 남부의 준주 민병대가 그들이 모은 파이우트족과 함께 아칸소에서 캘리포니아로 가던 이주민 마차 행렬을 포위하고 마운틴 메도스에서 120명을 살해했다. 어린아이 17명만 살아남았다. 이주민들을 건드리지 말라는 브리검 영의 서신은 학살 이틀 뒤에야 도착했다. 교회 역사 주제는 이 사건을 아마도 교회 역사상 가장 비극적인 사건이라고 부른다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 마운틴 메도스 대학살",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mountain-meadows-massacre?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 주제 에세이: 19세기 후기 성도들: 평화와 폭력",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/peace-and-violence-among-19th-century-latter-day-saints?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 18장 “늦었어, 너무 늦어 버렸어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/18-too-late-too-late?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-italy-dedicated",
+    "placeId": "torre-pellice",
+    "collection": "history",
+    "year": [
+      1850,
+      1850
+    ],
+    "title": "로렌조 스노우의 이탈리아 헌납",
+    "text": "1849년 이탈리아 선교 부름을 받은 사도 로렌조 스노우는 1850년 6월 제노바에 도착한 뒤 7월 토리노를 거쳐 왈도파 마을 토레 펠리체로 갔다. 1850년 9월 19일 그는 두 동료 선교사와 함께 토레 펠리체 위의 산에 올라 이탈리아를 복음 전파를 위해 헌납하고, 그 산을 “브리검 산”이라 불렀다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 2014년 6월: “Latter-day Saints in Italy: A Legacy of Faith” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2014/06/latter-day-saints-in-italy-a-legacy-of-faith?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Toronto 외, “Great Basin Kingdom, Kingdom of Sardinia, 1849–51” (영문)",
+        "url": "https://rsc.byu.edu/mormons-piazza/great-basin-kingdom-kingdom-sardinia-1849-51"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-aleppo-refuge",
+    "placeId": "aleppo",
+    "collection": "history",
+    "year": [
+      1921,
+      1921
+    ],
+    "title": "아르메니아 성도들의 알레포 피난",
+    "text": "1921년 선교부 회장 조셉 부스와 현지 지도자 모세스 힌도이안은 아인타브의 아르메니아 성도 53명의 여권을 마련했다. 성도들은 계속되는 비를 뚫고 나흘 동안 남쪽으로 110킬로미터 넘게 이동해 시리아 알레포에 무사히 도착했고, 그곳 지부와 합류했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 터키 선교부",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/turkish-mission?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-bear-river-massacre",
+    "placeId": "bear-river-id",
+    "collection": "history",
+    "year": [
+      1863,
+      1873
+    ],
+    "title": "베어리버강 학살과 새그위치",
+    "text": "1863년 1월 29일 패트릭 에드워드 코너 대령이 보낸 미국 군대가 베어리버강 근처에 있던 쇼숀족의 겨울 야영지를 기습해 남녀와 어린이 400명 가까이가 목숨을 잃었다. 쇼숀족 지도자 새그위치는 부상을 입고 살아남았으나 아내와 두 양아들을 잃었다. 군대를 안내한 사람 가운데 후기 성도도 있었다. 10년 뒤인 1873년 새그위치는 교회에 들어오기를 청했고, 선교사 조지 워싱턴 힐이 쇼숀족 101명에게 침례를 주었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 새그위치",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/sagwitch?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 27장 “마른 풀에 불붙듯이”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/27-fire-in-the-dry-grass?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "w4ueV4knWjY",
+        "title": "BYU Studies Podcast #25 - Voice from the Dust: A Shoshone Perspective on the Bear River Massacre",
+        "channel": "BYU Studies"
+      }
+    ]
+  },
+  {
+    "id": "dc-logan-temple-shoshone",
+    "placeId": "logan-ut",
+    "collection": "history",
+    "year": [
+      1884,
+      1885
+    ],
+    "title": "로건 성전과 쇼숀족 성도들",
+    "text": "새그위치와 쇼숀족 성도들은 로건 성전 건축을 도와 석재를 나르고 회반죽과 석회를 준비하며 수천 시간을 일했다. 1885년 봄 새그위치와 쇼숀족 성도 열여섯 명은 1년 전에 헌납된 로건 성전에서 나흘 동안 친척들을 위해 의식을 행했다. 교회 역사 주제는 그들이 베어리버강 학살에서 죽은 이들을 위해서도 의식을 행했다고 전한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 34장 “사악한 자들을 조금도 두려워할 것 없으니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/34-nothing-to-fear-from-the-wicked?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 새그위치",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/sagwitch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-manti-temple-dedication",
+    "placeId": "manti-ut",
+    "collection": "history",
+    "year": [
+      1888,
+      1888
+    ],
+    "title": "맨타이 성전 헌납",
+    "text": "1888년 5월 17일 윌포드 우드럽은 보안관들의 눈을 피해 밤에 도착한 맨타이 성전에서 해의 왕국실 제단에 무릎을 꿇고 성전을 헌납했다. 한 주 뒤 사도 로렌조 스노우가 공식 헌납식을 감리했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 37장 “은혜의 보좌를 향하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/37-to-the-throne-of-grace?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-hole-in-the-rock-descent",
+    "placeId": "hole-in-the-rock-ut",
+    "collection": "history",
+    "year": [
+      1879,
+      1880
+    ],
+    "title": "홀인더록 하강",
+    "text": "샌환 정착 선교 부름을 받은 개척자 약 250명은 1879~1880년 겨울 에스칼란테에서 출발했다. 포티마일 스프링에서 길이 끊기자 그들은 6주 동안 벼랑의 틈을 넓히고 절벽에 길을 덧대어 길이 550미터의 내리막길을 만들었다. 1880년 1월 26일 우마차들이 홀인더록을 내려갔고, 한 대도 잃지 않았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「프렌드」 2002년 11월: “About the Hole-in-the-Rock” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/2002/11/about-the-hole-in-the-rock?lang=eng"
+      },
+      {
+        "label": "교회 · 「엔사인」 2011년 7월: “Sand and Stone” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2011/07/sand-and-stone?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-bluff-founded",
+    "placeId": "bluff-ut",
+    "collection": "history",
+    "year": [
+      1880,
+      1880
+    ],
+    "title": "블러프 정착",
+    "text": "홀인더록에서 콜로라도강을 건넌 원정대는 사암 협곡과 절벽 사이로 193킬로미터의 길을 더 낸 끝에 1880년 4월 6일 샌환강 가에 도착했다. 6주로 잡았던 여정은 6개월이 걸렸다. 그들은 미루나무 통나무집을 짓고 정착촌을 블러프라 불렀다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 2011년 7월: “Sand and Stone” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2011/07/sand-and-stone?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-joseph-standing-killed",
+    "placeId": "varnell-ga",
+    "collection": "history",
+    "year": [
+      1879,
+      1879
+    ],
+    "title": "선교사 조셉 스탠딩의 순교",
+    "text": "1879년 7월 21일 오전 조지아주에서 선교하던 조셉 스탠딩과 동반자 러저 클로슨은 총과 몽둥이를 든 남자 여남은 명에게 붙잡혀 숲으로 끌려갔다. 스탠딩은 그곳에서 총에 맞아 숨졌고 클로슨은 살아남았다. BYU Studies는 이 일이 바넬스 스테이션에서 일어났으며 아무도 처벌받지 않았다고 적는다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "BYU · BYU Studies: “Chattanooga’s Southern Star: Mormon Window on the South, 1898–1900” (영문)",
+        "url": "https://byustudies.byu.edu/article/chattanoogas-southern-star-mormon-window-on-the-south-18981900"
+      },
+      {
+        "label": "교회 · 교회 역사 전기 데이터베이스: Joseph Standing (영문)",
+        "url": "https://history.churchofjesuschrist.org/chd/individual/joseph-standing-1854?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-chatburn-baptisms",
+    "placeId": "chatburn",
+    "collection": "history",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "채트번의 헛간 설교",
+    "text": "1837년 히버 시 킴볼은 채트번에서 초청을 받아 사람들이 모인 헛간의 큰 통 위에 서서 복음의 첫째 원리와 부활에 대해 설교했다. 설교가 끝나자 많은 사람이 침례를 청했고, 그는 그날 25명에게 침례를 주었다. 킴볼과 조셉 필딩은 이 지역에서 닷새 동안 약 110명에게 침례와 확인을 베풀었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: “Photo Essay: Church History Sites in Liverpool and the Ribble Valley” (영문)",
+        "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-british-isles/photo-essay-church-history-sites-liverpool-ribble-valley"
+      }
+    ]
+  },
+  {
+    "id": "dc-downham-baptisms",
+    "placeId": "downham",
+    "collection": "history",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "다운엄의 침례",
+    "text": "채트번에서 설교한 이튿날 아침 히버 시 킴볼은 이웃 마을 다운엄에서도 비슷한 환영을 받아 25~30명에게 침례를 주었다. 그날 저녁 채트번으로 돌아오자 모인 사람이 너무 많아 그는 돌담 위에 서서 야외에서 설교했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: “Photo Essay: Church History Sites in Liverpool and the Ribble Valley” (영문)",
+        "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-british-isles/photo-essay-church-history-sites-liverpool-ribble-valley"
+      }
+    ]
+  },
+  {
+    "id": "dc-saluda-explosion",
+    "placeId": "lexington-mo",
+    "collection": "history",
+    "year": [
+      1852,
+      1852
+    ],
+    "title": "증기선 설루다호 폭발",
+    "text": "1852년 4월 9일 성도 이주민 100명 가까이를 태우고 세인트루이스에서 카운슬블러프스로 가던 미주리강 증기선 설루다호가 렉싱턴에서 출항하려다 보일러가 폭발했다. 성도 사망자는 자료에 따라 20여 명에서 29명으로 다르다. 살아남은 많은 이주민은 케인스빌에 이르러 일라이 비 켈시 부대와 함께 서부로 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Hartley, “The Closedown of LDS Iowa Settlements in 1852” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-closedown-of-lds-iowa-settlements-in-1852-that-completed-the-nauvoo-exodus-and-jampacked-the-mormon-trail"
+      },
+      {
+        "label": "교회 · 「엔사인」 2001년 10월: “Sturdy Shoes and a Waterproof Tent” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2001/10/sturdy-shoes-and-a-waterproof-tent?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-las-vegas-mission",
+    "placeId": "las-vegas-nv",
+    "collection": "history",
+    "year": [
+      1855,
+      1857
+    ],
+    "title": "라스베이거스 선교부",
+    "text": "1855년 파이우트족에게 복음을 전하고 농사와 평화로운 생활 방식을 가르치기 위해 라스베이거스 선교부가 세워졌고, 윌리엄 브링허스트가 회장으로 봉사했다. 선교사들은 많은 파이우트족을 개종시키고 그들을 위한 농장을 일구었다. 1856년 납 채굴 선교가 더해졌으나 성과가 적었고, 1857년 대부분이 유타로 돌아갔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 전기 데이터베이스: Las Vegas Mission (영문)",
+        "url": "https://history.churchofjesuschrist.org/chd/organization/mission/las-vegas-1855"
+      },
+      {
+        "label": "BYU · Encyclopedia of Mormonism: “Nevada, Pioneer Settlements in” (영문)",
+        "url": "https://eom.byu.edu/index.php/Nevada,_Pioneer_Settlements_in"
+      }
+    ]
+  },
+  {
+    "id": "dc-julia-ann-wreck",
+    "placeId": "manuae-scilly",
+    "collection": "history",
+    "year": [
+      1855,
+      1855
+    ],
+    "title": "이주선 줄리아 앤호 난파",
+    "text": "1855년 9월 7일 시드니를 떠나 샌프란시스코로 가던 줄리아 앤호가 10월 3일 밤(국제 기준) 실리 환초의 산호초에 부서졌다. 후기 성도 이주민 가운데 여성 두 명과 어린이 세 명이 익사했다. 살아남은 사람들은 무인도에서 두 달 가까이 버틴 끝에 12월 초 범선 에마 패커호에 구조되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Devitry-Smith, “The Wreck of the Julia Ann” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-wreck-of-the-julia-ann"
+      },
+      {
+        "label": "교회 · 세계사: Australia Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-circleville-massacre",
+    "placeId": "circleville-ut",
+    "collection": "history",
+    "year": [
+      1866,
+      1866
+    ],
+    "title": "서클빌 학살",
+    "text": "블랙 호크 전쟁 중이던 1866년 봄, 서클빌의 교회 회원들이 평화롭게 살던 파이우트족 스무 명가량을 블랙 호크의 첩자로 의심해 붙잡아 가두었다. 몇 사람이 탈출하려 하자 정착민들은 그들을 쏘고 남은 포로들도 살해했으며, 여자와 어느 정도 자란 아이들도 예외가 아니었다. 교회는 19세기 일부 회원이 저지른 이러한 폭력을 개탄하며 규탄한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 23장 “조화로운 하나의 무리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 주제 에세이: 19세기 후기 성도들: 평화와 폭력",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/peace-and-violence-among-19th-century-latter-day-saints?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-pratt-columbia-escape",
+    "placeId": "columbia-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1839
+    ],
+    "title": "팔리 피 프랫의 컬럼비아 탈옥",
+    "text": "1838년 몰몬 미주리 전쟁 뒤 팔리 피 프랫은 미주리 주민들과 맞서 싸웠다는 이유로 체포되었다. 그는 리치몬드와 컬럼비아의 감옥에서 몇 달을 보낸 뒤 1839년 탈옥해 일리노이에 있던 성도들의 본대와 합류했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-harkers-island-1906",
+    "placeId": "harkers-island-nc",
+    "collection": "history",
+    "year": [
+      1906,
+      1906
+    ],
+    "title": "하커스섬 집회소 방화",
+    "text": "1894년 11월 이후 5년 동안 노스캐롤라이나에서는 700명 가까이 침례를 받고 집회소 일곱 채가 세워졌으나, 교회에 대한 반대는 사그라지지 않았다. 1906년 하커스섬에 새로 완공된 집회소가 폭도에게 불탔고 선교사들은 섬에서 쫓겨났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 뉴스룸: USA-North Carolina (영문)",
+        "url": "https://newsroom.churchofjesuschrist.org/country/usa-north-carolina"
+      }
+    ]
+  },
+  {
+    "id": "dc-pioneers-scotts-bluff",
+    "placeId": "scotts-bluff-ne",
+    "collection": "history",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "스코츠블러프 부근에서의 책망",
+    "text": "1847년 5월 27일 개척자 선발대는 스코츠블러프로 불리는 절벽 지대에 이르렀다. 5월 29일 브리검 영은 며칠 동안 카드놀이와 경박한 행동에 빠진 대원들을 꾸짖으며 이대로라면 더 가지 않겠다고 말했다. 이튿날 대원들은 금식하며 기도하고 잘못을 고백하는 모임을 가졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: Journey West, Journal 5 (윌리엄 클레이턴 일기, 영문)",
+        "url": "https://rsc.byu.edu/journey-west/journal-5"
+      }
+    ]
   }
 ]
