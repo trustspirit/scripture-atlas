@@ -2,6 +2,7 @@
 // "#journey=paul-journey-1" (map is the default view and is left out). Pure, no DOM.
 
 import { unwrapLngs } from './path.js';
+import { minZoomOf } from './symbols.js';
 
 const SURFACES = ['map', 'schematic'];
 
@@ -50,10 +51,13 @@ export function hashFor(state) {
 /** Zoom a place deep link opens at (or the current zoom, if already closer). */
 export const PLACE_LINK_ZOOM = 6;
 
-/** Camera {center, zoom} that shows a linked place; null when it has no map coordinate. */
-export function placeCamera(place, currentZoom = 0) {
+/**
+ * Camera {center, zoom} that shows a place (a deep link, a list or search pick); null when it has no map
+ * coordinate. Never zooms out; a detail place (`minzoom`) opens at least at the zoom it is drawn from.
+ */
+export function placeCamera(place, currentZoom = 0, floor = PLACE_LINK_ZOOM) {
   if (!place || !Array.isArray(place.coord)) return null;
-  return { center: place.coord, zoom: Math.max(currentZoom || 0, PLACE_LINK_ZOOM) };
+  return { center: place.coord, zoom: Math.max(currentZoom || 0, floor, minZoomOf(place)) };
 }
 
 /**

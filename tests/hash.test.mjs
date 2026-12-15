@@ -37,6 +37,9 @@ test('placeCamera centres a linked place at the link zoom, never zooming out', (
   assert.deepEqual(placeCamera({ coord: [126.99, 37.56] }, 9), { center: [126.99, 37.56], zoom: 9 });
   assert.equal(placeCamera({ coord: null }, 3), null);
   assert.equal(placeCamera(undefined), null);
+  // a detail site (minzoom) opens where it is drawn
+  assert.deepEqual(placeCamera({ coord: [35.23, 31.77], minzoom: 13 }, 7), { center: [35.23, 31.77], zoom: 13 });
+  assert.deepEqual(placeCamera({ coord: [35.23, 31.77], minzoom: 13 }, 15), { center: [35.23, 31.77], zoom: 15 });
 });
 
 test('linkedView: the startup view of a #place / #journey link, before the map has loaded', () => {

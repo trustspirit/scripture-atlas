@@ -4,7 +4,7 @@ import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { baseStyle, VECTOR_LAYER_IDS, COLORS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
 import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
-import { symbolKey, labelClass } from '../core/symbols.js';
+import { symbolKey, labelClass, minZoomOf } from '../core/symbols.js';
 import { selectionPatch, fallbackFor, badgeSelection } from '../core/selection.js';
 import { symbolParts, paintParts, SYMBOL_BOX, PAPER, WATER, INK } from './glyphs.js';
 const SEA_HALO = COLORS.water; // label halo: the sea colour
@@ -175,7 +175,7 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1) {
       return {
         type: 'Feature',
         geometry: { type: 'Point', coordinates: p.coord },
-        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind) },
+        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p) },
       };
     }),
   };
@@ -191,6 +191,10 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1) {
   });
 }
 
+// Detail places (a `minzoom`, e.g. the sites inside Jerusalem at 13) are left out of the dot and name layers
+// below their zoom, so they neither clutter nor take label room from the region view. A filter (evaluated per
+// tile zoom), not opacity: a transparent name would still win collisions. The selection layers stay unfiltered.
+const IN_ZOOM = ['>=', ['zoom'], ['get', 'mz']];
 const PLACE_ICON = ['concat', 'atl:sym:', ['get', 'sym'], ':', ['get', 'color']];
 const LABEL_COLOR = ['match', ['get', 'lab'], 'water', WATER, 'region', '#6B706F', INK];
 
@@ -211,7 +215,7 @@ function addPlaceLayers(map) {
   const st = stateOf(map);
   if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
   map.addLayer({
-    id: 'places-symbol', type: 'symbol', source: 'places',
+    id: 'places-symbol', type: 'symbol', source: 'places', filter: IN_ZOOM,
     layout: {
       'icon-image': PLACE_ICON,
       'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.86, 8, 1.08],
@@ -239,7 +243,7 @@ function addPlaceLayers(map) {
     paint: { 'icon-opacity': ['case', SELECTED, 1, 0] },
   });
   map.addLayer({
-    id: 'places-label', type: 'symbol', source: 'places',
+    id: 'places-label', type: 'symbol', source: 'places', filter: IN_ZOOM,
     layout: {
       'text-field': ['get', 'nameKo'],
       'text-font': ['case', ['==', ['get', 'tier'], 3], ['literal', FONT_BOLD], ['literal', FONT]],
@@ -830,11 +834,11 @@ function applyFocus(map) {
   const t = { duration: reducedMotion() ? 0 : FADE_MS, delay: 0 };
   map.setPaintProperty('places-symbol', 'icon-opacity-transition', t);
   if (!st.focus) {
-    map.setFilter('places-symbol', null);
+    map.setFilter('places-symbol', IN_ZOOM);
     map.setPaintProperty('places-symbol', 'icon-opacity', 1);
   } else {
     // While a journey is open, places outside it are hidden entirely (d2 「안내판」, a filter swap, not a data
-    // rewrite); upcoming stops are half-tone.
+    // rewrite); upcoming stops are half-tone. A journey's own stops show at every zoom (detail sites too).
     const { full, half } = focusSets(st);
     map.setFilter('places-symbol', ['in', ['get', 'id'], ['literal', [...full, ...half]]]);
     map.setPaintProperty('places-symbol', 'icon-opacity', ['case', ['in', ['get', 'id'], ['literal', half]], 0.5, 1]);

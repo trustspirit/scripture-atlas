@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { importanceScores, importanceTier, symbolKey, parseSymbolKey, labelClass, legendRows, KINDS } from '../js/core/symbols.js';
+import { importanceScores, importanceTier, symbolKey, parseSymbolKey, labelClass, legendRows, KINDS, minZoomOf } from '../js/core/symbols.js';
 import { PLACE_KINDS } from '../js/core/validate.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
@@ -68,4 +68,17 @@ test('on-disk places: the temples and the temple badges', () => {
   const sch = ds.schematics[0];
   const want = { hill: 'mountain', land: 'region', water: 'sea', river: 'river', temple: 'temple' };
   for (const n of sch.nodes) if (want[n.kind]) assert.equal(by.get(n.placeId).kind, want[n.kind], n.placeId);
+});
+
+test('minZoomOf: a place\'s minzoom, else 0 (always drawn)', () => {
+  assert.equal(minZoomOf({ minzoom: 13 }), 13);
+  assert.equal(minZoomOf({}), 0);
+  assert.equal(minZoomOf({ minzoom: '13' }), 0);
+  assert.equal(minZoomOf(null), 0);
+});
+
+test('a site symbol and its legend row', () => {
+  assert.equal(symbolKey({ kind: 'site' }, 1), 'site-1');
+  assert.deepEqual(parseSymbolKey('site-2'), { kind: 'site', tier: 2, temple: false });
+  assert.deepEqual(legendRows([{ kind: 'site', coord: [1, 1] }]), [{ key: 'site-2', label: '건물·유적' }]);
 });
