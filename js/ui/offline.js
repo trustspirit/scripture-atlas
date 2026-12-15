@@ -20,8 +20,20 @@ export function mountOfflineNote(map, stage) {
   };
   const show = () => { if (note.hidden) { note.hidden = false; place(); } };
   map.on('error', (e) => { if (isNetworkError(e && e.error)) show(); });
-  addEventListener('offline', () => { if (!note.hidden) place(); });
   addEventListener('online', () => { note.hidden = true; });
-  new ResizeObserver(() => { if (!note.hidden) place(); }).observe(stage);
+  // panels open and close after the note is shown (a deep-linked card, the phone sheet): follow them,
+  // so the note always sits in the free map area and never under a panel
+  let pending = 0;
+  const follow = () => {
+    if (note.hidden || pending) return;
+    pending = requestAnimationFrame(() => { pending = 0; place(); });
+  };
+  const ro = new ResizeObserver(follow);
+  for (const id of ['stage', 'index', 'drawer', 'sheet', 'player', 'ruler']) {
+    const n = document.getElementById(id);
+    if (n) ro.observe(n);
+  }
+  new MutationObserver(follow).observe(document.documentElement, { attributes: true });
+  addEventListener('sheet:snap', follow);
   return note;
 }
