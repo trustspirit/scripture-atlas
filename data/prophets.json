@@ -1,0 +1,609 @@
+[
+  {
+    "id": "prophet-joseph-smith",
+    "n": 1,
+    "nameKo": "조셉 스미스",
+    "nameEn": "Joseph Smith",
+    "life": [
+      1805,
+      1844
+    ],
+    "presidency": [
+      1830,
+      1844
+    ],
+    "birthPlaceId": "sharon-vt",
+    "summary": "첫번째 시현을 받고 몰몬경을 번역·출판했으며 1830년 교회를 조직한 회복의 선지자.",
+    "eventIds": [
+      "js-birth-sharon",
+      "js-first-vision",
+      "dc-church-organized",
+      "dc-kirtland-temple-dedication",
+      "dc-liberty-jail",
+      "dc-nauvoo",
+      "dc-carthage-martyrdom"
+    ],
+    "journeyIds": [
+      "js-life"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/joseph-smith-jr?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 조셉 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/joseph-smith-jr?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-brigham-young",
+    "n": 2,
+    "nameKo": "브리검 영",
+    "nameEn": "Brigham Young",
+    "life": [
+      1801,
+      1877
+    ],
+    "presidency": [
+      1847,
+      1877
+    ],
+    "birthPlaceId": "whitingham-vt",
+    "summary": "성도들을 이끌고 평원을 건너 솔트레이크시티를 세우고 서부 곳곳에 정착지를 일군 회장.",
+    "eventIds": [
+      "by-birth-whitingham",
+      "twelve-organized-1835",
+      "dc-succession-meeting-1844",
+      "dc-kanesville-first-presidency",
+      "dc-salt-lake-arrival"
+    ],
+    "journeyIds": [
+      "dc-pioneer-trek"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/brigham-young?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 브리검 영",
+        "url": "https://www.churchofjesuschrist.org/learn/people/brigham-young?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-john-taylor",
+    "n": 3,
+    "nameKo": "존 테일러",
+    "nameEn": "John Taylor",
+    "life": [
+      1808,
+      1887
+    ],
+    "presidency": [
+      1880,
+      1887
+    ],
+    "birthPlaceId": "milnthorpe",
+    "summary": "카테지 감옥에서 중상을 입고 살아남았고, 박해의 시기에 교회를 감리하며 종교의 자유를 지킨 회장.",
+    "eventIds": [
+      "jt-birth-milnthorpe",
+      "jt-toronto-conversion",
+      "dc-carthage-martyrdom"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/john-taylor?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 존 테일러",
+        "url": "https://www.churchofjesuschrist.org/learn/people/john-taylor?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-wilford-woodruff",
+    "n": 4,
+    "nameKo": "윌포드 우드럽",
+    "nameEn": "Wilford Woodruff",
+    "life": [
+      1807,
+      1898
+    ],
+    "presidency": [
+      1889,
+      1898
+    ],
+    "birthPlaceId": "farmington-ct",
+    "summary": "여러 차례 선교 사업을 하고 성전과 가족 역사 사업을 진척시켰으며 1890년 성명서를 발표한 회장.",
+    "eventIds": [
+      "ww-birth-farmington",
+      "dc-united-brethren",
+      "dc-st-george-temple-dedication",
+      "dc-manifesto-1890",
+      "dc-slc-temple-dedication"
+    ],
+    "journeyIds": [
+      "dc-woodruff-fox-islands-1837"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/wilford-woodruff?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 윌포드 우드럽",
+        "url": "https://www.churchofjesuschrist.org/learn/people/wilford-woodruff?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-lorenzo-snow",
+    "n": 5,
+    "nameKo": "로렌조 스노우",
+    "nameEn": "Lorenzo Snow",
+    "life": [
+      1814,
+      1901
+    ],
+    "presidency": [
+      1898,
+      1901
+    ],
+    "birthPlaceId": "mantua-oh",
+    "summary": "십일조를 강조해 교회 재정을 안정시키고 선교 사업을 넓힌 회장.",
+    "eventIds": [
+      "ls-birth-mantua",
+      "dc-italy-dedicated",
+      "dc-snow-tithing-st-george"
+    ],
+    "journeyIds": [
+      "dc-snow-italy-mission-1850"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/lorenzo-snow?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/learn/people/lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-joseph-f-smith",
+    "n": 6,
+    "nameKo": "조셉 에프 스미스",
+    "nameEn": "Joseph F. Smith",
+    "life": [
+      1838,
+      1918
+    ],
+    "presidency": [
+      1901,
+      1918
+    ],
+    "birthPlaceId": "far-west-mo",
+    "summary": "하이럼 스미스의 아들로, 교회를 20세기로 이끌고 1918년 죽은 자의 구속에 관한 시현을 기록한 회장.",
+    "eventIds": [
+      "jfs-birth-far-west",
+      "jfs-sharon-monument",
+      "dc-laie-temple",
+      "dc-redemption-of-dead-vision"
+    ],
+    "journeyIds": [
+      "dc-jfs-hawaii-mission-1854",
+      "dc-jfs-europe-1906"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/joseph-f-smith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 조셉 에프 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/joseph-f-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-heber-j-grant",
+    "n": 7,
+    "nameKo": "히버 제이 그랜트",
+    "nameEn": "Heber J. Grant",
+    "life": [
+      1856,
+      1945
+    ],
+    "presidency": [
+      1918,
+      1945
+    ],
+    "birthPlaceId": "salt-lake-valley",
+    "summary": "대공황과 제2차 세계 대전 시기에 교회를 이끌며 복지 프로그램을 키운 회장.",
+    "eventIds": [
+      "hjg-birth-slc",
+      "dc-japan-mission",
+      "hjg-cardston-temple"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/heber-j-grant?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 히버 제이 그랜트",
+        "url": "https://www.churchofjesuschrist.org/learn/people/heber-j-grant?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-george-albert-smith",
+    "n": 8,
+    "nameKo": "조지 앨버트 스미스",
+    "nameEn": "George Albert Smith",
+    "life": [
+      1870,
+      1951
+    ],
+    "presidency": [
+      1945,
+      1951
+    ],
+    "birthPlaceId": "salt-lake-valley",
+    "summary": "제2차 세계 대전 뒤 유럽 구호를 조직하고 국제적 친선을 넓힌 회장.",
+    "eventIds": [
+      "gas-birth-slc",
+      "gas-truman-europe-relief"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/george-albert-smith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 조지 앨버트 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/george-albert-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-david-o-mckay",
+    "n": 9,
+    "nameKo": "데이비드 오 맥케이",
+    "nameEn": "David O. McKay",
+    "life": [
+      1873,
+      1970
+    ],
+    "presidency": [
+      1951,
+      1970
+    ],
+    "birthPlaceId": "huntsville-ut",
+    "summary": "교육과 가족생활을 강조하고 교회를 세계로 넓혀 미국 밖에 첫 스테이크들이 세워지게 한 회장.",
+    "eventIds": [
+      "dom-birth-huntsville",
+      "dom-swiss-temple"
+    ],
+    "journeyIds": [
+      "dc-mckay-world-tour-1920"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/david-o-mckay?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 데이비드 오 맥케이",
+        "url": "https://www.churchofjesuschrist.org/learn/people/david-o-mckay?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-joseph-fielding-smith",
+    "n": 10,
+    "nameKo": "조셉 필딩 스미스",
+    "nameEn": "Joseph Fielding Smith",
+    "life": [
+      1876,
+      1972
+    ],
+    "presidency": [
+      1970,
+      1972
+    ],
+    "birthPlaceId": "salt-lake-valley",
+    "summary": "오랫동안 교회 역사가로 봉사하며 교리를 가르친 저술가로, 1955년 한국을 복음 전파를 위해 헌납한 회장.",
+    "eventIds": [
+      "jfds-birth-slc",
+      "dc-korea-dedication",
+      "jfds-manchester-conference"
+    ],
+    "journeyIds": [
+      "dc-seibold-evacuation-1939"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/joseph-fielding-smith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 조셉 필딩 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/joseph-fielding-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-harold-b-lee",
+    "n": 11,
+    "nameKo": "해롤드 비 리",
+    "nameEn": "Harold B. Lee",
+    "life": [
+      1899,
+      1973
+    ],
+    "presidency": [
+      1972,
+      1973
+    ],
+    "birthPlaceId": "clifton-id",
+    "summary": "대공황 때 스테이크 구제 프로그램을 세워 교회 복지 제도의 바탕을 놓고 신권 협의 체계를 설계한 회장.",
+    "eventIds": [
+      "hbl-birth-clifton",
+      "hbl-pioneer-stake-storehouse"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/harold-b-lee?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 해롤드 비 리",
+        "url": "https://www.churchofjesuschrist.org/learn/people/harold-b-lee?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-spencer-w-kimball",
+    "n": 12,
+    "nameKo": "스펜서 더블류 킴볼",
+    "nameEn": "Spencer W. Kimball",
+    "life": [
+      1895,
+      1985
+    ],
+    "presidency": [
+      1973,
+      1985
+    ],
+    "birthPlaceId": "salt-lake-valley",
+    "summary": "1978년 신권에 관한 계시를 받고 성전과 선교사 수를 크게 늘린 회장.",
+    "eventIds": [
+      "swk-birth-slc",
+      "swk-thatcher-youth",
+      "dc-priesthood-revelation-1978"
+    ],
+    "journeyIds": [
+      "dc-kimball-south-america-1959"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/spencer-w-kimball?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 스펜서 더블류 킴볼",
+        "url": "https://www.churchofjesuschrist.org/learn/people/spencer-w-kimball?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-ezra-taft-benson",
+    "n": 13,
+    "nameKo": "에즈라 태프트 벤슨",
+    "nameEn": "Ezra Taft Benson",
+    "life": [
+      1899,
+      1994
+    ],
+    "presidency": [
+      1985,
+      1994
+    ],
+    "birthPlaceId": "whitney-id",
+    "summary": "몰몬경을 날마다 공부하라고 강조했고, 사도로서 제2차 세계 대전 뒤 유럽 구호를 이끈 회장.",
+    "eventIds": [
+      "etb-birth-whitney",
+      "dc-benson-relief"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/ezra-taft-benson?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 에즈라 태프트 벤슨",
+        "url": "https://www.churchofjesuschrist.org/learn/people/ezra-taft-benson?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-howard-w-hunter",
+    "n": 14,
+    "nameKo": "하워드 더블류 헌터",
+    "nameEn": "Howard W. Hunter",
+    "life": [
+      1907,
+      1995
+    ],
+    "presidency": [
+      1994,
+      1995
+    ],
+    "birthPlaceId": "boise-id",
+    "summary": "성전을 회원의 상징으로 삼고 성전에 합당하게 되라고 권고한 회장.",
+    "eventIds": [
+      "hwh-birth-boise",
+      "hwh-carthage-150"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/howard-w-hunter?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 하워드 더블류 헌터",
+        "url": "https://www.churchofjesuschrist.org/learn/people/howard-w-hunter?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-gordon-b-hinckley",
+    "n": 15,
+    "nameKo": "고든 비 힝클리",
+    "nameEn": "Gordon B. Hinckley",
+    "life": [
+      1910,
+      2008
+    ],
+    "presidency": [
+      1995,
+      2008
+    ],
+    "birthPlaceId": "salt-lake-valley",
+    "summary": "전 세계를 다니며 성전 건축을 크게 넓히고 교회를 널리 알린 회장.",
+    "eventIds": [
+      "gbh-birth-slc",
+      "dc-seoul-temple",
+      "dc-nauvoo-temple-rebuilt"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/gordon-b-hinckley?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 고든 비 힝클리",
+        "url": "https://www.churchofjesuschrist.org/learn/people/gordon-b-hinckley?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-thomas-s-monson",
+    "n": 16,
+    "nameKo": "토마스 에스 몬슨",
+    "nameEn": "Thomas S. Monson",
+    "life": [
+      1927,
+      2018
+    ],
+    "presidency": [
+      2008,
+      2018
+    ],
+    "birthPlaceId": "salt-lake-valley",
+    "summary": "헌신적인 봉사와 다른 사람을 돌보는 일을 강조한 회장.",
+    "eventIds": [
+      "tsm-birth-slc",
+      "tsm-canada-mission"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/thomas-s-monson?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 토마스 에스 몬슨",
+        "url": "https://www.churchofjesuschrist.org/learn/people/thomas-s-monson?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-russell-m-nelson",
+    "n": 17,
+    "nameKo": "러셀 엠 넬슨",
+    "nameEn": "Russell M. Nelson",
+    "life": [
+      1924,
+      2025
+    ],
+    "presidency": [
+      2018,
+      2025
+    ],
+    "birthPlaceId": "salt-lake-valley",
+    "summary": "심장 외과 의사였으며, 교회의 정식 명칭 사용을 강조하고 많은 성전을 발표한 회장.",
+    "eventIds": [
+      "rmn-birth-slc",
+      "rmn-president-2018"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/russell-m-nelson?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 러셀 엠 넬슨",
+        "url": "https://www.churchofjesuschrist.org/learn/russell-m-nelson?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "prophet-dallin-h-oaks",
+    "n": 18,
+    "nameKo": "댈린 에이치 옥스",
+    "nameEn": "Dallin H. Oaks",
+    "life": [
+      1932,
+      null
+    ],
+    "presidency": [
+      2025,
+      null
+    ],
+    "birthPlaceId": "provo-ut",
+    "summary": "법조인과 교육자로 일했고, 2025년 10월 성별된 현재의 교회 회장.",
+    "eventIds": [
+      "dho-birth-provo",
+      "dho-byu-president",
+      "dho-philippines-area"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/dallin-h-oaks/life-leadership?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 댈린 에이치 옥스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/dallin-h-oaks/life-leadership?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  }
+]

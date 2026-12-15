@@ -1,6 +1,7 @@
 import { videoKind, relatedGroup } from './related.js';
 import { legOfError } from './journey.js';
 import { isReceivedRef } from './revelations.js';
+import { prophetErrors } from './prophets.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
@@ -233,6 +234,9 @@ export function validate(ds) {
     if (!Array.isArray(c.placeIds)) errs.push(`invalid placeIds in saints ${c.id}`);
     for (const pid of arr(c.placeIds)) checkPlace(pid, 'saints', c.id);
   }
+
+  // 후기의 선지자 (Task 34): optional list; every id it names must exist.
+  if (ds.prophets !== undefined) errs.push(...prophetErrors(ds.prophets, { placeIds, eventIds, journeyIds }));
 
   return errs;
 }

@@ -4955,5 +4955,325 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor"
       }
     ]
+  },
+  {
+    "id": "js-life",
+    "collection": "history",
+    "title": "조셉 스미스의 생애",
+    "year": [
+      1805,
+      1844
+    ],
+    "summary": "버몬트주 샤론에서 태어난 조셉 스미스가 뉴욕주 팔마이라, 펜실베이니아주 하모니, 뉴욕주 페이에트, 오하이오주 커틀랜드, 미주리주 파웨스트와 리버티 감옥을 거쳐 일리노이주 나부에 이르고 1844년 카테지에서 순교하기까지 머문 곳들이다. 어린 시절 샤론에서 팔마이라까지의 이주는 「스미스 가족의 이주」와 같은 구간을 함께 쓴다. 정거장은 기록에 근거하나 정거장 사이의 선은 대략적인 경로다.",
+    "certainty": "known",
+    "related": [
+      "pgp-smith-family-move"
+    ],
+    "stops": [
+      {
+        "placeId": "sharon-vt",
+        "eventId": "js-birth-sharon",
+        "note": "1805년 12월 23일 출생 (조역 1:3)",
+        "legOf": {
+          "journey": "pgp-smith-family-move",
+          "from": "sharon-vt"
+        }
+      },
+      {
+        "placeId": "lebanon-nh",
+        "eventId": "js-lebanon-surgery",
+        "note": "1811~1813년 거주 · 다리 수술",
+        "legOf": {
+          "journey": "pgp-smith-family-move",
+          "from": "lebanon-nh"
+        }
+      },
+      {
+        "placeId": "norwich-vt",
+        "eventId": "js-norwich-crop-failure",
+        "note": "1814~1816년 거주 · 흉작",
+        "legOf": {
+          "journey": "pgp-smith-family-move",
+          "from": "norwich-vt"
+        }
+      },
+      {
+        "placeId": "palmyra-ny",
+        "eventId": "js-palmyra-move",
+        "note": "1816년 정착 · 1820년 첫번째 시현 (성스러운 숲)",
+        "mode": "land",
+        "via": [
+          [
+            -77.1,
+            42.87
+          ],
+          [
+            -76.95,
+            42.55
+          ],
+          [
+            -76.75,
+            42.3
+          ],
+          [
+            -76.4,
+            42.1
+          ],
+          [
+            -76.0,
+            42.0
+          ],
+          [
+            -75.8,
+            41.97
+          ]
+        ],
+        "legNote": "금판을 콩 통에 넣어 마차에 싣고 에머와 함께 하모니로"
+      },
+      {
+        "placeId": "harmony-pa",
+        "eventId": "js-aaronic-priesthood",
+        "note": "몰몬경 번역 · 아론 신권의 회복 (1829년)",
+        "mode": "land",
+        "via": [
+          [
+            -75.9,
+            42.1
+          ],
+          [
+            -76.2,
+            42.3
+          ],
+          [
+            -76.5,
+            42.45
+          ],
+          [
+            -76.75,
+            42.7
+          ]
+        ],
+        "legNote": "1829년 6월 페이에트의 피터 휘트머 일세 집으로 (교성 14 머리말)"
+      },
+      {
+        "placeId": "fayette-ny",
+        "eventId": "dc-church-organized",
+        "note": "번역을 마침 (1829년) · 교회 조직 (1830년 4월 6일)",
+        "mode": "land",
+        "via": [
+          [
+            -77.3,
+            42.92
+          ],
+          [
+            -77.95,
+            42.97
+          ],
+          [
+            -78.85,
+            42.88
+          ],
+          [
+            -79.6,
+            42.4
+          ],
+          [
+            -80.1,
+            42.12
+          ],
+          [
+            -80.8,
+            41.87
+          ],
+          [
+            -81.2,
+            41.7
+          ]
+        ],
+        "legNote": "썰매로 커틀랜드에 도착 (1831년 2월 4일)"
+      },
+      {
+        "placeId": "kirtland-oh",
+        "eventId": "dc-kirtland-temple-dedication",
+        "note": "1831~1838년 교회 본부 · 성전 헌납 (1836년)",
+        "mode": "land",
+        "via": [
+          [
+            -82.7,
+            41.2
+          ],
+          [
+            -84.4,
+            40.4
+          ],
+          [
+            -86.2,
+            40.0
+          ],
+          [
+            -87.6,
+            39.9
+          ],
+          [
+            -89.6,
+            39.8
+          ],
+          [
+            -91.4,
+            39.75
+          ],
+          [
+            -92.5,
+            39.7
+          ],
+          [
+            -93.5,
+            39.7
+          ]
+        ],
+        "legNote": "가족과 두 달여의 여정 끝에 1838년 3월 14일 파웨스트 도착"
+      },
+      {
+        "placeId": "far-west-mo",
+        "eventId": "dc-far-west",
+        "note": "1838년 교회 본부 · 그해 가을 체포",
+        "mode": "land",
+        "via": [
+          [
+            -94.3,
+            39.4
+          ],
+          [
+            -94.43,
+            39.09
+          ],
+          [
+            -94.2,
+            39.2
+          ],
+          [
+            -93.98,
+            39.28
+          ]
+        ],
+        "legNote": "잭슨 군으로 호송된 뒤 리치먼드의 심리를 거쳐 리버티 감옥으로"
+      },
+      {
+        "placeId": "liberty-mo",
+        "eventId": "dc-liberty-jail",
+        "note": "1838년 12월~1839년 4월 수감 (교성 121–123)",
+        "mode": "land",
+        "via": [
+          [
+            -94.2,
+            39.6
+          ],
+          [
+            -93.96,
+            39.91
+          ],
+          [
+            -93.2,
+            39.85
+          ],
+          [
+            -92.4,
+            39.85
+          ],
+          [
+            -91.6,
+            39.9
+          ],
+          [
+            -91.41,
+            39.94
+          ],
+          [
+            -91.42,
+            40.25
+          ]
+        ],
+        "legNote": "1839년 4월 갤러틴 대배심 뒤 다른 군으로 옮겨지다 탈출 · 일리노이에서 성도들과 재회하고 커머스(나부) 땅을 살핌"
+      },
+      {
+        "placeId": "nauvoo-il",
+        "eventId": "dc-nauvoo",
+        "note": "1839~1844년 나부 건설 (교성 124)",
+        "mode": "land",
+        "via": [
+          [
+            -91.3,
+            40.49
+          ]
+        ],
+        "legNote": "1844년 6월 고발에 응하려고 군청 소재지 카테지로"
+      },
+      {
+        "placeId": "carthage-il",
+        "eventId": "dc-carthage-martyrdom",
+        "note": "1844년 6월 27일 순교 (교성 135)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 조셉 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/joseph-smith-jr?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 5장 “모든 것을 잃다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 14편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 10장 “모이다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 26장 “거룩하고 성별된 땅”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 31장 “어찌해야 이 상황이 끝이 날까요?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/31-how-will-this-end?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 33장 “오 하나님이시여, 당신은 어디 계시나이까?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/33-o-god-where-art-thou?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 43장 “사회적 골칫거리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/43-a-public-nuisance?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 44장 “도살장으로 끌려가는 어린 양”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/44-a-lamb-to-the-slaughter?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "1xVw6PsSinI",
+        "title": "Joseph Smith: The Prophet of the Restoration",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
   }
 ]
