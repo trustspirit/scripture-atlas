@@ -64,11 +64,16 @@ export function journeyDuration(journey) {
   return `약 ${y}년${r ? ` ${r}개월` : ''}`;
 }
 
-/** Header facts for a journey: ["약 1,200km", "약 6개월"] (each only when known). */
+/**
+ * Header facts for a journey: ["약 1,200km", "약 6개월"] (each only when known). A distance the sources
+ * state (`distanceKm`, e.g. 몰몬 대대 "약 3,200km") is shown instead of the drawn route's length, so the
+ * header never contradicts the summary.
+ */
 export function journeyTotals(journey, segs) {
-  const km = routeKm(journey, segs);
+  const stated = Number.isFinite(journey.distanceKm) && journey.distanceKm > 0 ? journey.distanceKm : null;
+  const km = stated !== null ? stated : routeKm(journey, segs);
   const out = [];
-  if (km !== null && km >= 1) out.push(`약 ${roundKm(km).toLocaleString('en-US')}km`);
+  if (km !== null && km >= 1) out.push(`약 ${(stated !== null ? stated : roundKm(km)).toLocaleString('en-US')}km`);
   const dur = journeyDuration(journey);
   if (dur) out.push(dur);
   return out;

@@ -60,6 +60,9 @@ test('journeyTotals formats the header facts', () => {
   const j = J([{ placeId: 'a' }, { placeId: 'c' }], { dates: ['1837-06-13', '1837-07-30'] });
   assert.deepEqual(journeyTotals(j, journeySegments(j, placeById)), ['약 220km', '47일']);
   assert.deepEqual(journeyTotals(J([{ placeId: 'a' }, { placeId: 'u' }]), []), []);
+  // a stated distance wins over the drawn length, even when part of the route is not drawn
+  assert.deepEqual(journeyTotals({ ...j, distanceKm: 3200 }, journeySegments(j, placeById)), ['약 3,200km', '47일']);
+  assert.deepEqual(journeyTotals(J([{ placeId: 'a' }, { placeId: 'u' }], { distanceKm: 110 }), []), ['약 110km']);
 });
 
 test('real data: every dated journey gives a duration, and 몰몬 대대 is near its stated 3,200 km', () => {

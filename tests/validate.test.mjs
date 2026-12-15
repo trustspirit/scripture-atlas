@@ -311,6 +311,11 @@ test('journey duration must be text', () => {
   assert.ok(has(jErrs({ duration: ' ' }), 'invalid duration'));
 });
 
+test('distanceKm is a positive number', () => {
+  assert.deepEqual(jErrs({ distanceKm: 3200 }), []);
+  for (const distanceKm of [0, -1, '3200']) assert.ok(has(jErrs({ distanceKm }), 'invalid distanceKm'), String(distanceKm));
+});
+
 test('orderApproximate is true or absent', () => {
   assert.deepEqual(jErrs({ orderApproximate: true }), []);
   assert.ok(has(jErrs({ orderApproximate: 'yes' }), 'invalid orderApproximate'));
