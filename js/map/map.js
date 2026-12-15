@@ -456,7 +456,7 @@ export function setSelectedPlace(map, id) {
 //   — places-symbol / places-selected / places-label —
 //   journey-traveler              ship/boat on sea/river legs
 //   journey-current               ring on the current stop
-//   journey-badge, journey-badge-label   numbered stops (1, 2, "1·5"), start/end square, names
+//   journey-badge-label, journey-badge   stop names, then numbered stops (1, 2, "1·5") and start/end square on top
 // Line styles: solid = land, dotted = sea/river, dashed = uncertain land leg.
 const JOURNEY_SOURCES = ['journey', 'journey-progress', 'journey-foot', 'journey-traveler', 'journey-current', 'journey-badges'];
 const JOURNEY_LAYERS = [
@@ -730,7 +730,11 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
         'text-opacity': ['case', ['==', ['get', 'state'], 'todo'], 0.75, 1],
       },
     });
-    // Stop names beside the badges; they avoid the badges and each other (collision on).
+    // Stop names beside the badges; they avoid the badges and each other (collision on). MapLibre places the
+    // top layer's symbols first, so the names sit just under the badge layer: every badge is placed (and
+    // claims its box) before any name. A name never lands on or beside another stop's badge — where its
+    // sides are taken it is hidden (the current stop's name goes first, then start/end, then in order) —
+    // so on phones a name never reads as another marker's (Task 17: 커틀랜드/뉴욕시).
     map.addLayer({
       id: 'journey-badge-label', type: 'symbol', source: 'journey-badges',
       layout: {
@@ -755,7 +759,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
         'text-halo-blur': 0,
         'text-opacity': ['case', ['boolean', ['feature-state', 'hide'], false], 0, 1],
       },
-    });
+    }, 'journey-badge');
     applyBadgeSelection(map);
     refreshFallback(map);
   });
