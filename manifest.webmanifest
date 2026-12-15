@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "경전 지도 · Scripture Atlas",
+  "short_name": "경전 지도",
+  "description": "성경과 몰몬경, 교리와 성약, 값진 진주, 교회 역사의 장소와 여정을 지도 위에서 따라가 보는 경전 지도입니다. 예수 그리스도 후기 성도 교회의 공식 사이트가 아닙니다.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBFBF8",
+  "theme_color": "#FBFBF8",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "screenshots/wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "바울의 1차 선교 여행을 지도 위에서 따라가는 화면" },
+    { "src": "screenshots/narrow.png", "sizes": "390x844", "type": "image/png", "form_factor": "narrow", "label": "휴대폰에서 예루살렘 장소 카드를 여는 화면" }
+  ]
+}
