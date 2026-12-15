@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildIndex } from '../js/core/query.js';
+import { buildIndex, hymnNumber } from '../js/core/query.js';
 import { searchResults, stepActive, TYPE_KO } from '../js/core/search.js';
 
 const place = (id, nameKo, extra = {}) => ({ id, nameKo, nameEn: id, coord: [1, 1], ...extra });
@@ -107,4 +107,18 @@ test('on disk: 교성 103 finds 시온 진영 and 교성 105 its Fishing River e
   const fr = q('교리와 성약 105편');
   assert.ok(fr.some(r => r.id === 'dc-fishing-river' && r.collection === 'history'));
   assert.ok(fr.some(r => r.id === 'dc-zions-camp'));
+});
+
+test('hymn numbers: 1985 Korean hymnbook "16장", Hymns—For Home and Church "1009번" (also found as "1009장")', () => {
+  assert.equal(hymnNumber({ numbers: { ko: 16 } }), '16장');
+  assert.equal(hymnNumber({ numbers: { hfhc: 1009 } }), '1009번');
+  assert.equal(hymnNumber({ numbers: {} }), '');
+  const d = { ...ds, hymns: [...ds.hymns, { id: 'h9', titleKo: '겟세마네', titleEn: 'Gethsemane', numbers: { hfhc: 1009 }, places: [{ placeId: 'jerusalem', kind: 'setting' }] }] };
+  const idx = buildIndex(d);
+  const find = (query) => searchResults(idx, d, st({ query })).filter(x => x.type === 'hymn').map(x => x.id);
+  assert.deepEqual(find('1009'), ['h9']);
+  assert.deepEqual(find('1009번'), ['h9']);
+  assert.deepEqual(find('1009장'), ['h9']);
+  assert.deepEqual(find('009'), []);
+  assert.equal(searchResults(idx, d, st({ query: '1009' })).find(x => x.id === 'h9').meta, '1009번 · Gethsemane');
 });

@@ -117,6 +117,13 @@ test('hymn url must be https on churchofjesuschrist.org', () => {
   assert.ok(bad('not a url'));
 });
 
+test('hymn videos: official channels only', () => {
+  const h = (videos) => ({ id: 'h1', titleKo: '', titleEn: '', numbers: {}, author: '', places: [], story: '', sources: src, videos });
+  const ok = [{ youtubeId: 'gxjQeqbzVq4', title: 'Gethsemane', channel: 'General Conference of The Church of Jesus Christ' }];
+  assert.ok(!has(validate(ds({ hymns: [h(ok)] })), 'invalid video: h1#0'));
+  assert.ok(has(validate(ds({ hymns: [h([{ ...ok[0], channel: 'Some Re-uploader' }])] })), 'invalid video: h1#0'));
+});
+
 test('invalid hymn kind', () => {
   const h = { id: 'h1', titleKo: '', titleEn: '', numbers: {}, author: '', places: [{ placeId: 'p1', kind: 'sung', note: '' }], story: '', sources: src };
   assert.ok(has(validate(ds({ hymns: [h] })), 'invalid kind: sung in hymn h1'));

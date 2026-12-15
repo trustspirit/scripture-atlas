@@ -1,6 +1,6 @@
 // Search results across kinds (장소, 여정, 사건, 「성도들」, 찬송가) for the search box: one ordered list with a
 // type badge per row, opened with ↑↓ and Enter. Pure, no DOM. Respects the scripture and era filters.
-import { placeItems, includesAtBoundary } from './query.js';
+import { placeItems, includesAtBoundary, hymnNumber, hymnNumberKeys } from './query.js';
 import { formatYear } from './commons.js';
 import { normalizeQuery, refMatches } from './aliases.js';
 import { scriptureUrl } from './refs.js';
@@ -63,8 +63,8 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
   }
   if (on('hymns')) {
     for (const h of ds.hymns) {
-      const no = h.numbers && h.numbers.ko ? `${h.numbers.ko}장` : '';
-      if (![h.titleKo, h.titleEn, no ? `${no} ${h.titleKo}` : null].some(s => has(s, q))) continue;
+      const no = hymnNumber(h);
+      if (![h.titleKo, h.titleEn, ...hymnNumberKeys(h)].some(s => has(s, q))) continue;
       out.hymn.push({ type: 'hymn', id: h.id, placeId: ((h.places || [])[0] || {}).placeId || null, url: h.url || null, title: h.titleKo, meta: [no, h.titleEn].filter(Boolean).join(' · '), collection: 'hymns' });
     }
   }

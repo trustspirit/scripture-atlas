@@ -6,6 +6,25 @@ function push(map, key, value) {
   map.get(key).push(value);
 }
 
+/**
+ * A hymn's number as shown: the 1985 Korean hymnbook "16장", else the Hymns—For Home and Church number "1009번"
+ * (the Korean HFHC pages print the bare number); '' when it has neither.
+ */
+export function hymnNumber(h) {
+  const n = h && h.numbers;
+  if (!n) return '';
+  return n.ko ? `${n.ko}장` : n.hfhc ? `${n.hfhc}번` : '';
+}
+
+/** Search strings for a hymn's number with its title; an HFHC number also answers to "1009장". */
+export function hymnNumberKeys(h) {
+  const no = hymnNumber(h);
+  if (!no) return [];
+  const keys = [`${no} ${h.titleKo}`];
+  if (!h.numbers.ko) keys.push(`${h.numbers.hfhc}장 ${h.titleKo}`);
+  return keys;
+}
+
 export function buildIndex(ds) {
   const placeById = new Map(ds.places.map(p => [p.id, p]));
   const eventsByPlace = new Map();
@@ -69,8 +88,8 @@ function matchesQuery(place, items, query) {
     ...items.events.flatMap(e => [e.title, ...(e.refs || [])]),
     // 「성도들」 chapters set here: "1권 14장 시현과 악몽들" matches by title or by volume/chapter.
     ...items.saints.map(c => `${c.volume}권 ${c.chapter}장 ${c.titleKo}`),
-    // Hymns linked here: Korean or English title, or the Korean hymnbook number ("16장").
-    ...items.hymns.flatMap(h => [h.titleKo, h.titleEn, h.numbers && h.numbers.ko ? `${h.numbers.ko}장 ${h.titleKo}` : null])];
+    // Hymns linked here: Korean or English title, or the hymn number ("16장", "1009번").
+    ...items.hymns.flatMap(h => [h.titleKo, h.titleEn, ...hymnNumberKeys(h)])];
   return hay.some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q));
 }
 

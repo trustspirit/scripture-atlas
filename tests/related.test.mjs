@@ -34,6 +34,8 @@ test('groupRelated: fixed group order, dedupe by url, Korean church pages first,
 test('videoKind: official Church/BYU channels vs listed independent research groups', () => {
   assert.equal(videoKind('The Church of Jesus Christ of Latter-day Saints'), 'church');
   assert.equal(videoKind('Book of Mormon Videos'), 'church');
+  assert.equal(videoKind('Church Newsroom'), 'church');
+  assert.equal(videoKind('General Conference of The Church of Jesus Christ'), 'church');
   assert.equal(videoKind('BYU Jerusalem Center'), 'byu');
   assert.equal(videoKind('Beit Lehi Foundation'), 'independent');
   assert.equal(videoKind('Some Re-uploader'), null);
