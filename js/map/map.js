@@ -5,7 +5,7 @@ import { baseStyle, VECTOR_LAYER_IDS, COLORS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
 import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
 import { symbolKey, labelClass } from '../core/symbols.js';
-import { selectionPatch, fallbackFor } from '../core/selection.js';
+import { selectionPatch, fallbackFor, badgeSelection } from '../core/selection.js';
 import { symbolParts, paintParts, SYMBOL_BOX, PAPER, WATER, INK } from './glyphs.js';
 const SEA_HALO = COLORS.water; // label halo: the sea colour
 
@@ -162,9 +162,6 @@ function whenReady(map, fn) {
   else st.queue.push(fn);
 }
 
-// A stop name beside a journey badge is dropped while that place is selected: the selected label
-// already names it, and the two would overlap.
-const badgeLabelFilter = (id) => (id ? ['!', ['in', `|${id}|`, ['get', 'members']]] : ['all']);
 
 /**
  * Place symbols: `places` with a coordinate; `colorFor(id)` their scripture colour; `tierOf(id)` their
@@ -223,6 +220,18 @@ function addPlaceLayers(map) {
       'symbol-sort-key': ['get', 'tier'],
     },
   });
+  // Selected place's own dot, so a place outside an open journey (whose dot places-symbol leaves out)
+  // still shows when selected, without changing that filter. Over its own dot elsewhere it is the same dot.
+  map.addLayer({
+    id: 'places-selected-dot', type: 'symbol', source: 'places',
+    layout: {
+      'icon-image': PLACE_ICON,
+      'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.86, 8, 1.08],
+      'icon-allow-overlap': true,
+      'icon-ignore-placement': true,
+    },
+    paint: { 'icon-opacity': ['case', SELECTED, 1, 0] },
+  });
   // Selected place: a crosshair ring (d1), under its name. Every place has one; only the selected is opaque.
   map.addLayer({
     id: 'places-selected', type: 'symbol', source: 'places',
@@ -249,8 +258,8 @@ function addPlaceLayers(map) {
     // a solid halo in the sea colour: water lines and coasts never cross the glyphs (and it is barely seen on land)
     paint: LABEL_PAINT,
   });
-  // The selected place's name when its own label is not drawn (lost the collision, or place names are
-  // off while a journey is open): larger and bold beside the crosshair, clear of a journey badge, always
+  // The selected place's name when its own label is not drawn (lost the collision, or, with a journey
+  // open, no stop name of that place alone is drawn): larger and bold beside the crosshair, clear of a journey badge, always
   // shown. No label of that place is on screen when it shows, so nothing jumps. Its layout never changes
   // and it takes no part in collision, so showing it never moves another name. Invisible for every other place.
   map.addLayer({
@@ -272,32 +281,57 @@ function addPlaceLayers(map) {
   map.on('idle', () => refreshFallback(map));
 }
 
-/** Writes the selection into feature-state (ring, label emphasis) and settles the fallback name. */
+/** Writes the selection into feature-state (ring, label emphasis, stop names) and settles the fallback name. */
 function applySelection(map) {
   const st = stateOf(map);
   if (!map.getSource('places')) return;
-  for (const [id, state] of selectionPatch(st.shownId, st.selectedId)) map.setFeatureState({ source: 'places', id }, state);
+  const patch = selectionPatch(st.shownId, st.selectedId);
+  for (const [id, state] of patch) map.setFeatureState({ source: 'places', id }, state);
+  if (patch.length) st.cover = undefined;
   st.shownId = st.selectedId;
+  applyBadgeSelection(map);
   refreshFallback(map);
 }
 
-/** Shows the selected place's fallback name only while its own label is not drawn. */
+/** Stop names: the stop name standing for the selected place emphasised, its other stop names hidden. */
+function applyBadgeSelection(map) {
+  const st = stateOf(map);
+  if (!map.getSource('journey-badges') || !st.badges) return;
+  const members = st.badges.features.map(f => f.properties.members.split('|').filter(Boolean));
+  badgeSelection(members, st.selectedId, st.cover).forEach((state, id) => map.setFeatureState({ source: 'journey-badges', id }, state));
+}
+
+const COVER_PX = 24; // a stop name stands for the selected place only beside its own dot
+
+/**
+ * Shows the selected place's fallback name only while no name of it is drawn: its place label, or with a
+ * journey open (place names off), a drawn stop name of that place alone beside its dot.
+ */
 function refreshFallback(map) {
   const st = stateOf(map);
   const id = st.shownId;
   if (!id || !map.getLayer('places-label')) return;
   const key = { source: 'places', id };
   const current = !!map.getFeatureState(key).fallback;
-  const namesHidden = map.getLayoutProperty('places-label', 'visibility') === 'none';
-  // rendered symbol features are the placed ones (collision losers are left out)
-  const feats = map.queryRenderedFeatures({ layers: ['places-label'], filter: ['==', ['get', 'id'], id] });
-  const placed = feats.length > 0;
-  const f = placed ? null : map.querySourceFeatures('places', { filter: ['==', ['get', 'id'], id] })[0];
-  let onScreen = placed;
-  if (f) {
-    const p = map.project(f.geometry.coordinates);
-    const c = map.getCanvas();
-    onScreen = p.x >= 0 && p.y >= 0 && p.x <= c.clientWidth && p.y <= c.clientHeight;
+  const f = map.querySourceFeatures('places', { filter: ['==', ['get', 'id'], id] })[0];
+  if (!f) return;
+  const p = map.project(f.geometry.coordinates);
+  const c = map.getCanvas();
+  const onScreen = p.x >= 0 && p.y >= 0 && p.x <= c.clientWidth && p.y <= c.clientHeight;
+  const journey = map.getLayoutProperty('places-label', 'visibility') === 'none';
+  let placed = false;
+  let namesHidden = false;
+  if (!journey) {
+    // rendered symbol features are the placed ones (collision losers are left out)
+    placed = map.queryRenderedFeatures({ layers: ['places-label'], filter: ['==', ['get', 'id'], id] }).length > 0;
+  } else if (!map.getLayer('journey-badge-label')) {
+    namesHidden = true;
+  } else if (onScreen) {
+    const near = (g) => { const q = map.project(g.geometry.coordinates); return Math.hypot(q.x - p.x, q.y - p.y) <= COVER_PX; };
+    const cover = map.queryRenderedFeatures({ layers: ['journey-badge-label'], filter: ['==', ['get', 'members'], `|${id}|`] }).find(near);
+    placed = !!cover;
+    const coverId = cover ? cover.id : null;
+    if (st.cover !== coverId) { st.cover = coverId; applyBadgeSelection(map); }
   }
   const fallback = fallbackFor({ selected: true, namesHidden, placed, onScreen, current });
   if (fallback !== current) map.setFeatureState(key, { fallback });
@@ -393,8 +427,6 @@ export function setSelectedPlace(map, id) {
   whenReady(map, () => {
     if (!map.getLayer('places-selected')) return;
     applySelection(map);
-    if (map.getLayer('journey-badge-label')) map.setFilter('journey-badge-label', badgeLabelFilter(st.selectedId));
-    if (st.focus) applyFocus(map);
   });
 }
 
@@ -659,7 +691,6 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
     // Stop names beside the badges; they avoid the badges and each other (collision on).
     map.addLayer({
       id: 'journey-badge-label', type: 'symbol', source: 'journey-badges',
-      filter: badgeLabelFilter(stateOf(map).selectedId),
       layout: {
         'symbol-sort-key': ['get', 'rank'],
         'text-field': ['case', ['!=', ['get', 'tag'], ''],
@@ -673,13 +704,21 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
         'text-allow-overlap': false,
         'text-padding': 2,
       },
+      // The selected place's stop name: emphasised in place, or hidden (still holding its spot) when the
+      // stop is merged and the selected name is drawn instead. Paint only: no stop name moves.
       paint: {
-        'text-color': ['case', ['==', ['get', 'state'], 'todo'], '#555555', INK],
-        'text-halo-color': SEA_HALO, 'text-halo-width': 2.4, 'text-halo-blur': 0,
+        'text-color': ['case', BADGE_SEL, INK, ['==', ['get', 'state'], 'todo'], '#555555', INK],
+        'text-halo-color': ['case', BADGE_SEL, PAPER, SEA_HALO],
+        'text-halo-width': ['case', BADGE_SEL, 3.2, 2.4],
+        'text-halo-blur': 0,
+        'text-opacity': ['case', ['boolean', ['feature-state', 'hide'], false], 0, 1],
       },
     });
+    applyBadgeSelection(map);
+    refreshFallback(map);
   });
 }
+const BADGE_SEL = ['boolean', ['feature-state', 'sel'], false];
 
 /**
  * Numbered stop markers. `badges`: [{coord, placeId, name, label, steps, role, state}] where role ∈
@@ -697,6 +736,7 @@ export function setJourneyBadges(map, badges) {
       const tag = b.role === 'startend' ? '출발·도착' : b.role === 'start' ? '출발' : b.role === 'end' ? '도착' : '';
       return {
         type: 'Feature',
+        id: i, // feature-state key (stop-name emphasis)
         geometry: { type: 'Point', coordinates: b.coord },
         properties: {
           placeId: b.placeId, members: `|${(b.members || [b.placeId]).join('|')}|`, name: b.name, label: b.label, steps: JSON.stringify(b.steps), state: b.state, tag, w,
@@ -710,7 +750,13 @@ export function setJourneyBadges(map, badges) {
   st.badges = fc;
   whenReady(map, () => {
     const src = map.getSource('journey-badges');
-    if (src) src.setData(fc);
+    if (!src) return;
+    src.setData(fc);
+    // ids are list positions, so a new list re-keys them
+    map.removeFeatureState({ source: 'journey-badges' });
+    st.cover = undefined;
+    applyBadgeSelection(map);
+    refreshFallback(map);
   });
 }
 
@@ -775,8 +821,7 @@ const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(pre
 
 /** Ids drawn in full (visited/current stops, the selected place) and half (upcoming stops). */
 function focusSets(st) {
-  const f = st.focus;
-  return { full: [...f.full, ...(st.selectedId ? [st.selectedId] : [])], half: f.half };
+  return { full: st.focus.full, half: st.focus.half };
 }
 
 function applyFocus(map) {

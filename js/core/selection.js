@@ -29,3 +29,19 @@ export function fallbackFor({ selected, namesHidden = false, placed = false, onS
   if (!onScreen) return current;
   return !placed;
 }
+
+/**
+ * Feature-state of each journey stop name (`members`: the place ids of each badge, in order) for the
+ * selected place `id`. `cover` is the index of the stop name that stands for the selected place (a stop
+ * of that place alone whose name is drawn beside it), or null when none does and the selected place's own
+ * name is drawn instead; undefined while that is not yet known (any stop of the place alone counts).
+ * The covering name is emphasised in place (`sel`); other stop names that include the place are hidden
+ * (`hide`) but keep their spot. Neither changes collision, so no other stop name moves.
+ */
+export function badgeSelection(members, id, cover) {
+  return members.map((m, i) => {
+    const has = !!id && m.includes(id);
+    const sel = has && (cover === undefined ? m.length === 1 : i === cover);
+    return { sel, hide: has && !sel };
+  });
+}

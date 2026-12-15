@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { selectionPatch, fallbackFor, UNSELECTED } from '../js/core/selection.js';
+import { selectionPatch, fallbackFor, badgeSelection, UNSELECTED } from '../js/core/selection.js';
 
 test('selectionPatch clears the old place and marks the new one', () => {
   assert.deepEqual(selectionPatch('ai', 'bethel'), [['ai', UNSELECTED], ['bethel', { selected: true, fallback: false }]]);
@@ -32,4 +32,24 @@ test('fallbackFor: hidden place names (journey open) always use the fallback', (
 test('fallbackFor: an off-screen place keeps its current fallback', () => {
   assert.equal(fallbackFor({ selected: true, onScreen: false, current: true }), true);
   assert.equal(fallbackFor({ selected: true, onScreen: false, current: false }), false);
+});
+
+test('fallbackFor: a fallback turns off once the label is placed on screen', () => {
+  assert.equal(fallbackFor({ selected: true, placed: true, onScreen: true, current: true }), false);
+});
+
+test('badgeSelection emphasises a sole stop and hides a merged one', () => {
+  const m = [['ai'], ['bethel', 'ai'], ['jericho']];
+  assert.deepEqual(badgeSelection(m, 'ai'), [{ sel: true, hide: false }, { sel: false, hide: true }, { sel: false, hide: false }]);
+});
+
+test('badgeSelection with no selection leaves every stop plain', () => {
+  assert.deepEqual(badgeSelection([['ai'], ['bethel', 'ai']], null), [{ sel: false, hide: false }, { sel: false, hide: false }]);
+});
+
+test('badgeSelection with a known cover emphasises only that stop and hides the rest of the place', () => {
+  const m = [['ai'], ['bethel', 'ai'], ['ai'], ['jericho']];
+  assert.deepEqual(badgeSelection(m, 'ai', 2), [{ sel: false, hide: true }, { sel: false, hide: true }, { sel: true, hide: false }, { sel: false, hide: false }]);
+  assert.deepEqual(badgeSelection(m, 'ai', null).map(s => s.sel), [false, false, false, false]);
+  assert.deepEqual(badgeSelection(m, 'ai', null).map(s => s.hide), [true, true, true, false]);
 });
