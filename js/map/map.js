@@ -283,6 +283,13 @@ function addPlaceLayers(map) {
     },
   });
   map.on('idle', () => refreshFallback(map));
+  // A selected detail place crossing its minzoom mid-zoom: settle its fallback name now, not at idle.
+  map.on('zoom', () => {
+    const st = stateOf(map);
+    if (!st.shownId || !st.shownMz) return;
+    const below = map.getZoom() < st.shownMz;
+    if (below !== st.shownBelow) { st.shownBelow = below; refreshFallback(map); }
+  });
 }
 
 /** Writes the selection into feature-state (ring, label emphasis, stop names) and settles the fallback name. */
@@ -319,6 +326,7 @@ function refreshFallback(map) {
   const current = !!map.getFeatureState(key).fallback;
   const f = map.querySourceFeatures('places', { filter: ['==', ['get', 'id'], id] })[0];
   if (!f) return;
+  st.shownMz = f.properties.mz || 0;
   const p = map.project(f.geometry.coordinates);
   const c = map.getCanvas();
   const onScreen = p.x >= 0 && p.y >= 0 && p.x <= c.clientWidth && p.y <= c.clientHeight;
@@ -337,7 +345,8 @@ function refreshFallback(map) {
     const coverId = cover ? cover.id : null;
     if (st.cover !== coverId) { st.cover = coverId; applyBadgeSelection(map); }
   }
-  const fallback = fallbackFor({ selected: true, namesHidden, placed, onScreen, current });
+  const belowMinzoom = !journey && map.getZoom() < (f.properties.mz || 0);
+  const fallback = fallbackFor({ selected: true, namesHidden, placed, onScreen, current, belowMinzoom });
   if (fallback !== current) map.setFeatureState(key, { fallback });
 }
 

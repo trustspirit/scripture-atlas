@@ -53,3 +53,11 @@ test('badgeSelection with a known cover emphasises only that stop and hides the 
   assert.deepEqual(badgeSelection(m, 'ai', null).map(s => s.sel), [false, false, false, false]);
   assert.deepEqual(badgeSelection(m, 'ai', null).map(s => s.hide), [true, true, true, false]);
 });
+
+test('fallbackFor: a detail place below its minzoom shows no fallback (its label is filtered, not collided)', () => {
+  assert.equal(fallbackFor({ selected: true, placed: false, belowMinzoom: true }), false);
+  assert.equal(fallbackFor({ selected: true, placed: false, belowMinzoom: true, current: true }), false);
+  assert.equal(fallbackFor({ selected: true, placed: false, belowMinzoom: false }), true);
+  // with a journey open (names hidden) the stop's fallback still applies
+  assert.equal(fallbackFor({ selected: true, namesHidden: true, belowMinzoom: true }), true);
+});

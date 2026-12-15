@@ -259,6 +259,14 @@ test('place minzoom: a positive zoom, only on mapped places', () => {
   assert.ok(has(validate(ds({ places: [unmapped] })), 'minzoom on unmapped place: p1'));
 });
 
+test('place seeAlso: other known places, never itself', () => {
+  const p2 = place({ id: 'p2', seeAlso: ['p1'] });
+  assert.deepEqual(validate(ds({ places: [place({ seeAlso: ['p2'] }), p2] })), []);
+  assert.ok(has(validate(ds({ places: [place({ seeAlso: ['nope'] })] })), 'unknown place: nope in seeAlso of p1'));
+  assert.ok(has(validate(ds({ places: [place({ seeAlso: ['p1'] })] })), 'invalid seeAlso: p1'));
+  assert.ok(has(validate(ds({ places: [place({ seeAlso: 'p2' })] })), 'invalid seeAlso: p1'));
+});
+
 test('place photos: Commons file, author, free license, caption; none on unmapped places', () => {
   const ph = (o = {}) => ({ file: 'Tyre ruins.jpg', author: 'A', license: 'CC BY-SA 4.0', caption: '두로', ...o });
   for (const file of ['Jerusalem: Old City.jpg', 'Tel Dan/Gate.JPG']) {

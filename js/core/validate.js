@@ -134,6 +134,8 @@ export function validate(ds) {
     if (p.temple !== undefined && p.temple !== true) errs.push(`invalid temple: ${p.id}`);
     if (p.minzoom !== undefined && !(Number.isFinite(p.minzoom) && p.minzoom > 0 && p.minzoom <= MAX_MINZOOM)) errs.push(`invalid minzoom: ${p.id}`);
     if (p.minzoom !== undefined && p.coord === null) errs.push(`minzoom on unmapped place: ${p.id}`);
+    // seeAlso: other places for the same thing (two traditional sites of one event), shown as 함께 보기
+    if (p.seeAlso !== undefined && !(Array.isArray(p.seeAlso) && p.seeAlso.every(id => typeof id === 'string' && id !== p.id))) errs.push(`invalid seeAlso: ${p.id}`);
     if (p.temple === true && p.kind === 'temple') errs.push(`temple badge on a temple: ${p.id}`);
     if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);
@@ -147,6 +149,8 @@ export function validate(ds) {
       if (p.coord === null) errs.push(`modern on unknown place: ${p.id}`);
     }
   }
+
+  for (const p of places) for (const id of arr(p.seeAlso)) if (!placeIds.has(id)) errs.push(`unknown place: ${id} in seeAlso of ${p.id}`);
 
   for (const e of events) {
     checkId(e.id);
