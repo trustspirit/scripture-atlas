@@ -26,6 +26,21 @@
     return live;
   }
 
+  /** Centre the bar over the free map area, clear of the side panels and the map's zoom buttons. */
+  function place(bar) {
+    if (innerWidth <= 600) { bar.style.left = ''; return; } // phones: CSS centres it under the top bar
+    const visible = (id) => {
+      const n = document.getElementById(id);
+      const r = n && n.getBoundingClientRect();
+      return r && r.width > 0 && getComputedStyle(n).display !== 'none' ? r : null;
+    };
+    const ix = visible('index');
+    const dr = visible('drawer');
+    const left = ix ? ix.right : 0;
+    const right = (dr ? dr.left : innerWidth) - 64; // the zoom buttons sit at the map's top right
+    bar.style.left = `${Math.round((left + right) / 2)}px`;
+  }
+
   function showUpdateBar(worker) {
     const host = region();
     if (host.firstChild) return;
@@ -55,6 +70,9 @@
     close.addEventListener('click', () => { host.replaceChildren(); });
     bar.append(text, go, close);
     host.append(bar);
+    place(bar);
+    addEventListener('resize', () => place(bar));
+    new MutationObserver(() => place(bar)).observe(document.documentElement, { attributes: true });
     // set after insertion: the change inside the live region is what gets announced
     requestAnimationFrame(() => { text.textContent = '새 버전이 있습니다'; });
   }
