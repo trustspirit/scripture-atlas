@@ -48,11 +48,14 @@ export function nextSnap(name) {
  * Who takes a vertical drag that starts on the sheet's content: 'sheet' (resize) or 'scroll' (the
  * content scrolls), or null while it is still too short to tell. `dy` > 0 is a finger moving down.
  * At peek the content does not scroll; dragging down at the top of the content shrinks the sheet.
+ * `atEnd` (only for scrollers that opt in, like the ruler's short lane box): dragging up when the
+ * content is already at its end grows the sheet instead of doing nothing.
  */
-export function dragOwner({ dy, dx = 0, scrollTop, snap }) {
+export function dragOwner({ dy, dx = 0, scrollTop, snap, atEnd = false }) {
   if (Math.abs(dy) < 6 || Math.abs(dx) > Math.abs(dy)) return null;
   if (snap === 'peek') return 'sheet';
   if (dy > 0 && scrollTop <= 0) return 'sheet';
+  if (dy < 0 && atEnd) return 'sheet';
   return 'scroll';
 }
 

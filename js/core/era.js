@@ -1,5 +1,5 @@
-// Pure helpers for the era ruler (no DOM): a piecewise-linear time scale, era bands, journey lanes
-// and year-range conversion. Years are integers, BC negative, there is no year 0.
+// Pure helpers for the era ruler (no DOM): a piecewise-linear time scale, era bands and year-range
+// conversion (journey lanes: lanes.js). Years are integers, BC negative, there is no year 0.
 
 /** Ruler segments: each spans years [a, b] and gets relative width w (dense periods get more room). */
 export const SEGMENTS = [
@@ -75,22 +75,6 @@ export function fractionsFromRange(range) {
   if (!range) return [0, 1];
   const [a, b] = range;
   return [Number.isFinite(a) ? yearToFraction(a) : 0, Number.isFinite(b) ? yearToFraction(b) : 1];
-}
-
-/**
- * Packs year spans into lanes so bars don't overlap. `items` need `year: [a, b]`; returns
- * [{item, a, b, lane}] with a/b as ruler fractions (bars get a minimum visible width).
- */
-export function packLanes(items, { minWidth = 0.012, gap = 0.004 } = {}) {
-  const sorted = items.filter(i => i.year).slice().sort((x, y) => x.year[0] - y.year[0]);
-  const ends = [];
-  return sorted.map(item => {
-    const a = yearToFraction(item.year[0]);
-    const b = Math.max(yearToFraction(item.year[1]), a + minWidth);
-    let lane = ends.findIndex(e => e + gap < a);
-    if (lane < 0) { lane = ends.length; ends.push(b); } else ends[lane] = b;
-    return { item, a, b, lane };
-  });
 }
 
 /** Year span covered by each collection's dated events/journeys/saints chapters: {id: [min, max]}. */

@@ -1,14 +1,19 @@
 // Bottom era ruler, drawn as a map scale bar (d1): era bands alternate ink and paper under their names,
-// journeys are thin survey lines with end ticks in lanes clear of the year labels, and a draggable,
-// keyboard-operable year range (replaces the numeric year inputs).
+// journeys are thin survey lines with end ticks in tightly packed lanes, and a draggable,
+// keyboard-operable year range (replaces the numeric year inputs). The lanes live in their own box
+// between the era bands and the year axis; when they need more height than the fixed ruler has, that
+// box scrolls vertically (the bands and the axis stay put, so bars never cover their labels).
+// The ruler has no wheel zoom, so the wheel over the lanes simply scrolls them.
 import {
-  ERAS, TICKS, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange, packLanes,
+  ERAS, TICKS, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange,
 } from '../core/era.js';
+import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
 import { formatSingleYear, formatYear } from '../core/commons.js';
 import { el } from './dom.js';
 
 const pct = (f) => `${(f * 100).toFixed(3)}%`;
 const KEY_STEP = 0.01;
+const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const measureCtx = document.createElement('canvas').getContext('2d');
 function eraLabel(era, px) {
@@ -38,6 +43,12 @@ export function renderRuler(root, ds, index, store) {
 
   const eras = el('div', { class: 'r-eras', 'aria-hidden': 'true' });
   const bars = el('div', { class: 'r-bars' });
+  // the vertical scroller; `data-handover` lets the phone sheet take a drag at either end (sheet.js)
+  const lanesBox = el('div', { class: 'r-lanes', 'data-handover': 'ends', role: 'group', 'aria-label': '여정 막대' }, [bars]);
+  const fade = el('div', { class: 'r-fade', 'aria-hidden': 'true' });
+  // phones: an on-screen scroll indicator for the lanes (their own scrollbar is off in the pannable strip)
+  const vthumb = el('div', { class: 'r-vbar__thumb' });
+  const vbar = el('div', { class: 'r-vbar', 'aria-hidden': 'true', hidden: true }, [vthumb]);
   const axis = el('div', { class: 'r-axis', 'aria-hidden': 'true' },
     TICKS.map(t => el('span', { class: 'r-tick num', style: `left:${pct(yearToFraction(t))}`, text: t < 0 ? `BC ${-t}` : t === 1 ? 'AD 1' : String(t) })));
   const shadeL = el('div', { class: 'r-shade', 'aria-hidden': 'true' });
@@ -48,39 +59,131 @@ export function renderRuler(root, ds, index, store) {
     'aria-valuemin': String(fractionToYear(0)), 'aria-valuemax': String(fractionToYear(1)),
   }, [el('span', { class: 'r-grip', 'aria-hidden': 'true' })]);
   const handles = [handle(0, '시작 연도'), handle(1, '끝 연도')];
-  const track = el('div', { class: 'r-body' }, [eras, shadeL, shadeR, bars, axis, callout, ...handles]);
+  const track = el('div', { class: 'r-body' }, [eras, shadeL, shadeR, lanesBox, fade, axis, callout, ...handles]);
   const scroller = el('div', { class: 'r-scroll' }, [track]);
-  root.append(label, scroller);
+  root.append(label, scroller, vbar);
 
-  // ---- static content (eras, journey bars, coverage) ----
-  const lanes = packLanes(ds.journeys);
-  const barEls = lanes.map(({ item: j, a, b, lane }) => {
+  // ---- journey bars: one per dated journey, packed into lanes for the collections shown ----
+  const barEls = ds.journeys.filter(j => j.year).map((j) => {
     const col = colById.get(j.collection);
-    const bar = el('button', {
+    return el('button', {
       class: 'r-bar', type: 'button', tabindex: '-1', title: `${j.title} · ${formatYear(j.year, j.circa)}`,
       'aria-label': `${j.title} ${formatYear(j.year, j.circa)}`, 'data-id': j.id, 'data-col': j.collection,
-      style: `left:${pct(a)};width:${pct(b - a)};top:calc(${lane} * var(--lane-h));--c:${col ? col.color : '#111'}`,
+      style: `--c:${col ? col.color : '#111'}`,
     });
-    return bar;
   });
-  // the bar area is exactly as tall as its lanes, so the year labels below are never covered
-  const laneCount = lanes.reduce((m, l) => Math.max(m, l.lane + 1), 0);
-  track.style.setProperty('--lanes', String(laneCount));
   bars.append(...barEls);
+  const barById = new Map(barEls.map(b => [b.dataset.id, b]));
+
+  // Packing in px keeps the minimum bar width and gap constant on screen, so it is redone on resize.
+  // Only the selected collections are packed: filtering down to one collection shortens the lanes.
+  function layoutBars() {
+    const w = track.clientWidth || 1000;
+    const on = store.get().collections;
+    const spans = [];
+    for (const bar of barEls) {
+      const j = index.journeyById.get(bar.dataset.id);
+      bar.hidden = !on.has(j.collection);
+      if (!bar.hidden) spans.push({ item: bar, a: yearToFraction(j.year[0]) * w, b: yearToFraction(j.year[1]) * w });
+    }
+    const { placed, lanes } = packSpans(spans, { minWidth: BAR_MIN_PX, gap: BAR_GAP_PX });
+    for (const { item, a, b, lane } of placed) {
+      item.style.left = `${a.toFixed(1)}px`;
+      item.style.width = `${(b - a).toFixed(1)}px`;
+      item.style.top = `calc(${lane} * var(--lane-h))`;
+    }
+    bars.style.width = `${w}px`; // not 100%: a classic scrollbar must not squeeze the bars off the axis
+    track.style.setProperty('--lanes', String(Math.max(1, lanes)));
+    paintEdges();
+  }
+
+  // Scroll affordance: a paper fade at the bottom edge while lanes are hidden below; a scrollable box
+  // becomes a keyboard stop (arrow keys scroll it) only while there is something to scroll.
+  function paintEdges() {
+    const e = scrollEdges(lanesBox);
+    track.classList.toggle('has-more-below', e.overflow && !e.atEnd);
+    vbar.hidden = !e.overflow;
+    if (e.overflow && getComputedStyle(vbar).display !== 'none') {
+      const box = lanesBox.getBoundingClientRect();
+      const top = box.top - root.getBoundingClientRect().top;
+      vbar.style.top = `${Math.round(top)}px`;
+      vbar.style.height = `${Math.round(box.height)}px`;
+      vthumb.style.top = `${((lanesBox.scrollTop / lanesBox.scrollHeight) * 100).toFixed(2)}%`;
+      vthumb.style.height = `${((lanesBox.clientHeight / lanesBox.scrollHeight) * 100).toFixed(2)}%`;
+    }
+    if (e.overflow) {
+      lanesBox.tabIndex = 0;
+      lanesBox.setAttribute('aria-label', '여정 막대 (위아래로 넘겨 더 보기)');
+    } else {
+      lanesBox.removeAttribute('tabindex');
+      lanesBox.setAttribute('aria-label', '여정 막대');
+    }
+  }
+
+  /** Scrolls the lanes so the selected journey's bar is in view (smoothly unless motion is reduced). */
+  function showSelected(smooth) {
+    const bar = barById.get(store.get().selectedJourneyId);
+    if (!bar || bar.hidden) return;
+    const top = scrollToShow({
+      top: bars.offsetTop + bar.offsetTop - 3, height: bar.offsetHeight + 6,
+      scrollTop: lanesBox.scrollTop, viewHeight: lanesBox.clientHeight, contentHeight: lanesBox.scrollHeight,
+    });
+    if (top !== null) lanesBox.scrollTo({ top, behavior: smooth && !reducedMotion() ? 'smooth' : 'auto' });
+  }
+
+  let scrollRaf = 0;
+  lanesBox.addEventListener('scroll', () => {
+    if (scrollRaf) return;
+    scrollRaf = requestAnimationFrame(() => { scrollRaf = 0; paintEdges(); placeCallout(); });
+  }, { passive: true });
+
+  // Phones: a vertical drag that starts on the era bands or the axis scrolls the lanes too (the lane box
+  // scrolls natively). When the lanes cannot move that way the drag is left alone, so the sheet takes it
+  // (sheet.js asks the same lane box for its ends).
+  let tv = null;
+  track.addEventListener('touchstart', (e) => {
+    tv = null;
+    if (e.touches.length !== 1 || e.target.closest('.r-lanes, .r-handle')) return;
+    tv = { x: e.touches[0].clientX, y: e.touches[0].clientY, top: 0, own: false };
+  }, { passive: true });
+  track.addEventListener('touchmove', (e) => {
+    if (!tv) return;
+    const t = e.touches[0];
+    if (!tv.own) {
+      const dx = t.clientX - tv.x;
+      const dy = t.clientY - tv.y;
+      if (Math.abs(dy) < 6 && Math.abs(dx) < 6) return;
+      const ed = scrollEdges(lanesBox);
+      if (Math.abs(dx) > Math.abs(dy) || !ed.overflow || (dy > 0 ? ed.atTop : ed.atEnd)) { tv = null; return; }
+      tv.own = true;
+      tv.y = t.clientY; // start from here: no jump
+      tv.top = lanesBox.scrollTop;
+      return;
+    }
+    e.preventDefault();
+    lanesBox.scrollTop = tv.top - (t.clientY - tv.y);
+  }, { passive: false });
+  track.addEventListener('touchend', () => { tv = null; });
+  track.addEventListener('touchcancel', () => { tv = null; });
 
   // Bars are drawn 7–9px tall; a tap near one picks the bar nearest to the pointer (within a
   // 44px-tall reach), so a tap on a bar's own centre always selects that bar, never a neighbour.
   const REACH_X = 8;
   const REACH_Y = 19;
+  const inView = (r, box) => r.bottom > box.top && r.top < box.bottom;
   const selectBar = (bar) => store.set({ selectedJourneyId: bar.dataset.id, step: 0, player: false, view: 'journeys' });
   track.addEventListener('click', (e) => {
     if (e.target.closest('.r-handle')) return;
+    if (e.target === lanesBox && e.offsetX >= lanesBox.clientWidth) return; // a click on its scrollbar
     const direct = e.target.closest('.r-bar');
     if (direct) { selectBar(direct); return; }
+    const box = lanesBox.getBoundingClientRect();
     let best = null;
     let bestD = Infinity;
     for (const bar of barEls) {
+      if (bar.hidden) continue;
       const r = bar.getBoundingClientRect();
+      if (!inView(r, box)) continue; // scrolled out of the lane box
       const dx = Math.max(r.left - e.clientX, 0, e.clientX - r.right);
       const dy = Math.max(r.top - e.clientY, 0, e.clientY - r.bottom);
       if (dx > REACH_X || dy > REACH_Y) continue;
@@ -98,7 +201,7 @@ export function renderRuler(root, ds, index, store) {
       return el('div', { class: `r-era r-era--${i % 2 ? 'b' : 'a'}${e.gap ? ' r-era--gap' : ''}`, style: `left:${pct(a)};width:${pct(b - a)}`, title: e.name }, [el('span', { class: 'r-era__n', text: eraLabel(e, (b - a) * w) })]);
     }));
   }
-  new ResizeObserver(layoutEras).observe(track);
+  new ResizeObserver(() => { layoutEras(); layoutBars(); placeCallout(); }).observe(track);
 
   // ---- range handles ----
   let frac = fractionsFromRange(store.get().yearRange);
@@ -158,33 +261,50 @@ export function renderRuler(root, ds, index, store) {
     });
   });
 
+  // The callout sits on the track (outside the scroller, so it is never clipped) beside the selected
+  // bar, following it as the lanes scroll and held inside the lane box.
+  function placeCallout() {
+    const id = store.get().selectedJourneyId;
+    const j = id && index.journeyById.get(id);
+    const bar = barById.get(id);
+    callout.hidden = !j || !bar || bar.hidden; // undated or filtered-out journeys have no bar
+    if (callout.hidden) return;
+    callout.textContent = `${j.title} · ${formatYear(j.year, j.circa)}`;
+    const b = yearToFraction(j.year[1]);
+    callout.classList.toggle('r-callout--left', b > 0.7);
+    callout.style.left = b > 0.7 ? '' : `calc(${pct(b)} + 10px)`;
+    callout.style.right = b > 0.7 ? `calc(${pct(1 - yearToFraction(j.year[0]))} + 10px)` : '';
+    const lo = lanesBox.offsetTop;
+    const hi = lo + lanesBox.clientHeight - callout.offsetHeight;
+    const y = lanesBox.offsetTop + bars.offsetTop + bar.offsetTop - lanesBox.scrollTop - 6;
+    callout.style.top = `${Math.round(Math.max(lo, Math.min(hi, y)))}px`;
+  }
+
   // ---- state ----
   let lastRange;
+  let lastCollections;
+  let lastSelected;
   function render(s) {
     if (s.yearRange !== lastRange) {
       lastRange = s.yearRange;
       frac = fractionsFromRange(s.yearRange);
       paintRange();
     }
+    const relaid = s.collections !== lastCollections;
+    if (relaid) { lastCollections = s.collections; layoutBars(); }
     const range = s.yearRange;
     for (const bar of barEls) {
       const j = index.journeyById.get(bar.dataset.id);
-      const off = !s.collections.has(j.collection) || (range && j.year && !(j.year[0] <= range[1] && j.year[1] >= range[0]));
+      const off = range && !(j.year[0] <= range[1] && j.year[1] >= range[0]);
       bar.classList.toggle('is-off', !!off);
       bar.classList.toggle('is-sel', s.selectedJourneyId === j.id);
       bar.classList.toggle('is-dim', !!s.selectedJourneyId && s.selectedJourneyId !== j.id);
     }
-    const j = s.selectedJourneyId && index.journeyById.get(s.selectedJourneyId);
-    callout.hidden = !j || !j.year; // undated journeys have no bar
-    if (j && j.year) {
-      callout.textContent = `${j.title} · ${formatYear(j.year, j.circa)}`;
-      const b = yearToFraction(j.year[1]);
-      callout.classList.toggle('r-callout--left', b > 0.7);
-      callout.style.left = b > 0.7 ? '' : `calc(${pct(b)} + 10px)`;
-      callout.style.right = b > 0.7 ? `calc(${pct(1 - yearToFraction(j.year[0]))} + 10px)` : '';
-      const bar = barEls.find(x => x.dataset.id === j.id);
-      callout.style.top = `calc(var(--bars-top) + ${bar ? bar.style.top : '0px'} - 5px)`;
+    if (relaid || s.selectedJourneyId !== lastSelected) {
+      lastSelected = s.selectedJourneyId;
+      showSelected(!relaid);
     }
+    placeCallout();
   }
   store.subscribe(render);
   render(store.get());
