@@ -17,7 +17,7 @@ import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
 import { mountPortal } from './ui/portal.js';
-import { parseHash, placeCamera } from './core/hash.js';
+import { parseHash, placeCamera, linkedView } from './core/hash.js';
 import { importanceScores, importanceTier } from './core/symbols.js';
 
 async function boot() {
@@ -71,6 +71,16 @@ async function boot() {
   applyLayout(store.get());
 
   const map = createMap('map');
+  {
+    // A #place / #journey link shows its view from the first frame, not only once the style and the
+    // first tiles have loaded (the load handler below then frames it again with the final layout).
+    const view = linkedView(store.get(), index);
+    if (view && view.camera) map.jumpTo(view.camera);
+    else if (view && view.bounds) {
+      const cam = map.cameraForBounds(view.bounds, { padding: mapPadding(), maxZoom: 11 });
+      if (cam) map.jumpTo(cam);
+    }
+  }
   // Graticule ticks and the scale cartouche (wide screens); the start view carries the plate title.
   const chrome = mountChrome(map, {
     free: () => mapPadding(0),

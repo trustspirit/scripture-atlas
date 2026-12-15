@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseHash, hashFor, placeCamera, PLACE_LINK_ZOOM } from '../js/core/hash.js';
+import { parseHash, hashFor, placeCamera, PLACE_LINK_ZOOM, linkedView } from '../js/core/hash.js';
 
 test('parseHash reads view, place and journey', () => {
   assert.deepEqual(parseHash('#view=schematic&place=zarahemla'), { surface: 'schematic', placeId: 'zarahemla', journeyId: null });
@@ -36,4 +36,24 @@ test('placeCamera centres a linked place at the link zoom, never zooming out', (
   assert.deepEqual(placeCamera({ coord: [126.99, 37.56] }, 9), { center: [126.99, 37.56], zoom: 9 });
   assert.equal(placeCamera({ coord: null }, 3), null);
   assert.equal(placeCamera(undefined), null);
+});
+
+test('linkedView: the startup view of a #place / #journey link, before the map has loaded', () => {
+  const placeById = new Map([
+    ['a', { id: 'a', coord: [170, -20] }],
+    ['b', { id: 'b', coord: [-150, -25] }],
+    ['u', { id: 'u', coord: null }],
+  ]);
+  const journeyById = new Map([
+    ['j', { id: 'j', stops: [{ placeId: 'a' }, { placeId: 'u' }, { placeId: 'b' }] }],
+    ['none', { id: 'none', stops: [{ placeId: 'u' }] }],
+  ]);
+  const ctx = { placeById, journeyById };
+  assert.deepEqual(linkedView({ surface: 'map', selectedPlaceId: 'a' }, ctx), { camera: { center: [170, -20], zoom: PLACE_LINK_ZOOM } });
+  // a journey wins over a place picked inside it; its bounds run the short way across the antimeridian
+  assert.deepEqual(linkedView({ surface: 'map', selectedJourneyId: 'j', selectedPlaceId: 'a' }, ctx), { bounds: [[170, -25], [210, -20]] });
+  assert.equal(linkedView({ surface: 'map', selectedJourneyId: 'none' }, ctx), null);
+  assert.equal(linkedView({ surface: 'map', selectedPlaceId: 'u' }, ctx), null);
+  assert.equal(linkedView({ surface: 'schematic', selectedPlaceId: 'a' }, ctx), null);
+  assert.equal(linkedView({ surface: 'map' }, ctx), null);
 });
