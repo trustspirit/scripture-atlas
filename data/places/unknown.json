@@ -71,8 +71,8 @@
         ]
       },
       {
-        "model": "반구 모델 (19세기)",
-        "by": "올슨 프랫을 따른 19세기 견해",
+        "model": "반구 모델",
+        "by": "올슨 프랫 이후 19~20세기 연구자들",
         "locationKo": "남아메리카 북부",
         "sources": [
           {
@@ -149,7 +149,7 @@
       {
         "model": "메소아메리카 제한 모델",
         "by": "재닛 에프 힐턴·존 엘 힐턴",
-        "locationKo": "멕시코–과테말라 국경에 걸친 그리할바강(산미겔강) 유역 남단. 만타이 땅, 시돈 강과 함께 이 일대로 본다.",
+        "locationKo": "멕시코–과테말라 국경에 걸친 그리할바강(산미겔강) 유역 남단을 만타이 땅, 시돈 강과 함께 가능한 후보로 제시한다.",
         "sources": [
           {
             "label": "BYU · Janet F. Hilton, John L. Hilton, \"A Correlation of the Sidon River and the Lands of Manti and Zarahemla with the Southern End of the Rio Grijalva (San Miguel)\", Journal of Book of Mormon Studies 1:1 (1992) (영문)",
@@ -158,8 +158,8 @@
         ]
       },
       {
-        "model": "반구 모델 (19세기)",
-        "by": "올슨 프랫을 따른 19세기 견해",
+        "model": "반구 모델",
+        "by": "올슨 프랫 이후 19~20세기 연구자들",
         "locationKo": "남아메리카 북부",
         "sources": [
           {
@@ -170,12 +170,12 @@
       },
       {
         "model": "하트랜드 모델",
-        "by": "로드 엘 멜드럼 등",
+        "by": "로드 엘 멜드럼",
         "locationKo": "일리노이주 나부 맞은편, 미시시피강 건너편 땅",
         "sources": [
           {
-            "label": "기타 · Joseph Smith Foundation, \"Mississippi and River Sidon Connection\" (로드 엘 멜드럼의 글 인용, 하트랜드 모델 지지 단체) (영문)",
-            "url": "https://josephsmithfoundation.org/mississippi-and-river-sidon-connection/"
+            "label": "기타 · Rod L. Meldrum, \"The Mississippi; Could it have been River Sidon?\", Book of Mormon Evidence (하트랜드 모델 지지 사이트) (영문)",
+            "url": "https://bookofmormonevidence.org/the-mississippi-could-it-have-been-river-sidon/"
           }
         ]
       }
@@ -297,7 +297,7 @@
       {
         "model": "메소아메리카 제한 모델",
         "by": "재닛 에프 힐턴·존 엘 힐턴",
-        "locationKo": "그리할바강(산미겔강) 상류 남단, 멕시코–과테말라 국경 일대",
+        "locationKo": "멕시코–과테말라 국경에 걸친 그리할바강(산미겔강) 유역 남단을 가능한 후보로 제시한다.",
         "sources": [
           {
             "label": "BYU · Janet F. Hilton, John L. Hilton, \"A Correlation of the Sidon River and the Lands of Manti and Zarahemla with the Southern End of the Rio Grijalva (San Miguel)\", Journal of Book of Mormon Studies 1:1 (1992) (영문)",
@@ -311,8 +311,8 @@
         "locationKo": "미시시피강 수계(지류 포함)",
         "sources": [
           {
-            "label": "기타 · Joseph Smith Foundation, \"Mississippi and River Sidon Connection\" (로드 엘 멜드럼의 글 인용, 하트랜드 모델 지지 단체) (영문)",
-            "url": "https://josephsmithfoundation.org/mississippi-and-river-sidon-connection/"
+            "label": "기타 · Rod L. Meldrum, \"The Mississippi; Could it have been River Sidon?\", Book of Mormon Evidence (하트랜드 모델 지지 사이트) (영문)",
+            "url": "https://bookofmormonevidence.org/the-mississippi-could-it-have-been-river-sidon/"
           }
         ]
       }
@@ -559,17 +559,6 @@
     "proposals": [
       {
         "model": "메소아메리카 제한 모델",
-        "by": "존 엘 소렌슨",
-        "locationKo": "작은 지협(테우안테펙 지협) 곁의 땅",
-        "sources": [
-          {
-            "label": "BYU · Andrew H. Hedges, \"Cumorah and the Limited Mesoamerican Theory\", Religious Educator 10:2 (2009) (영문)",
-            "url": "https://rsc.byu.edu/vol-10-no-2-2009/cumorah-limited-mesoamerican-theory"
-          }
-        ]
-      },
-      {
-        "model": "메소아메리카 제한 모델",
         "feature": "작은 지협",
         "by": "존 엘 소렌슨",
         "locationKo": "멕시코 남부의 테우안테펙 지협",
@@ -585,9 +574,9 @@
         ]
       },
       {
-        "model": "반구 모델 (19세기)",
+        "model": "반구 모델",
         "feature": "작은 지협",
-        "by": "올슨 프랫을 따른 19세기 견해",
+        "by": "올슨 프랫 이후 19~20세기 연구자들",
         "locationKo": "다리엔 지협(오늘날 파나마)",
         "sources": [
           {
@@ -599,12 +588,12 @@
       {
         "model": "하트랜드 모델",
         "feature": "작은 지협",
-        "by": "로드 엘 멜드럼 등",
-        "locationKo": "미시간호(본문의 서편 바다로 봄)와 그 동쪽의 멀지 않은 한 지점 사이의 짧은 땅",
+        "by": "하트랜드 모델 지지 사이트 Book of Mormon Evidence",
+        "locationKo": "미시간호 남동쪽, 미국 인디애나주 워소와 메리엄 사이 동서 약 30마일(약 48km)의 땅",
         "sources": [
           {
-            "label": "BYU · Andrew H. Hedges, \"Book of Mormon Geographies\", BYU Studies 60:3 (영문)",
-            "url": "https://byustudies.byu.edu/article/book-of-mormon-geographies"
+            "label": "기타 · \"The ONLY Narrow Neck of Land\", Book of Mormon Evidence (하트랜드 모델 지지 사이트) (영문)",
+            "url": "https://bookofmormonevidence.org/the-only-narrow-neck-of-land/"
           }
         ]
       },
@@ -621,7 +610,7 @@
         ]
       }
     ],
-    "proposalsNote": "작은 지협은 따로 카드가 없어, 본문이 풍요 땅과 황무 땅 사이에 있다고 한 작은 지협(앨 22:32)에 대한 제안을 이 카드에 함께 싣습니다."
+    "proposalsNote": "작은 지협은 따로 카드가 없어, 본문이 풍요 땅과 황무 땅 사이에 있다고 한 작은 지협(앨 22:32)에 대한 제안을 이 카드에 싣습니다. 풍요 땅 자체에 대해서는 두 모델 이상을 뒷받침하는 출처를 확인하지 못해 싣지 않았습니다."
   },
   {
     "id": "land-of-desolation",
@@ -761,8 +750,8 @@
         ]
       },
       {
-        "model": "반구 모델 (19세기)",
-        "by": "올슨 프랫을 따른 19세기 견해",
+        "model": "반구 모델",
+        "by": "올슨 프랫 이후 19~20세기 연구자들",
         "locationKo": "미국 뉴욕주의 쿠모라 산",
         "sources": [
           {
@@ -773,12 +762,12 @@
       },
       {
         "model": "하트랜드 모델",
-        "by": "델버트 더블류 커티스, 로드 엘 멜드럼 등",
-        "locationKo": "미국 뉴욕주의 쿠모라 산",
+        "by": "Rian Nelson (하트랜드 모델 지지 사이트 Book of Mormon Evidence)",
+        "locationKo": "미국 뉴욕주 팔마이라 부근의 쿠모라 산",
         "sources": [
           {
-            "label": "BYU · Andrew H. Hedges, \"Book of Mormon Geographies\", BYU Studies 60:3 (영문)",
-            "url": "https://byustudies.byu.edu/article/book-of-mormon-geographies"
+            "label": "기타 · Rian Nelson, \"Cumorah Land! Archaeological Proof of a Huge Battle and more!\", Book of Mormon Evidence (하트랜드 모델 지지 사이트) (영문)",
+            "url": "https://bookofmormonevidence.org/cumorah-land-archaeological-proof-of-a-huge-battle/"
           }
         ]
       },
