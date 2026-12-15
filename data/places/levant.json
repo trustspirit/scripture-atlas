@@ -4387,5 +4387,350 @@
       "country": "이스라엘",
       "note": "므깃도 국립공원."
     }
+  },
+  {
+    "id": "emmaus",
+    "nameKo": "엠마오",
+    "nameEn": "Emmaus",
+    "kind": "city",
+    "coord": [
+      35.16419,
+      31.79289
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 예루살렘에서 60스타디온(약 5마일) 떨어진 마을로, 욥바로 가는 길의 쿨로니에(칼로니야, 오늘날 모차)로 본다. 암와스(엠마오 니코폴리스)와 엘-쿠베이베 등 다른 후보도 있다.",
+    "summary": "부활하신 예수님이 두 제자와 함께 걸으신 길의 목적지인 마을.",
+    "background": "누가복음은 부활하신 날 두 제자가 예루살렘에서 이십오 리 되는 엠마오로 가다가 예수님과 동행했지만 알아보지 못했다고 기록한다(눅 24:13–16). 성경 사전은 이 엠마오를 예루살렘에서 약 5마일 떨어진, 욥바로 가는 길의 쿨로니에로 본다. 같은 이름의 다른 곳으로 해안 평야의 니코폴리스가 있다.",
+    "photos": [
+      {
+        "file": "PikiWiki Israel 7415 old citadel in motza.jpg",
+        "author": "אבישי טייכר",
+        "license": "CC BY 2.5",
+        "caption": "엠마오 추정지 모차(칼로니야)의 옛 요새"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 28장; 마가복음 16장; 누가복음 24장; 요한복음 20~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/26?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Emmaus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/emmaus?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "모차 (옛 칼로니야)",
+      "nameEn": "Motza (Qalunya)",
+      "country": "이스라엘",
+      "note": "추정 위치. 예루살렘 서쪽."
+    }
+  },
+  {
+    "id": "gerasenes",
+    "nameKo": "거라사인의 땅",
+    "nameEn": "Country of the Gerasenes (Gadarenes)",
+    "kind": "region",
+    "coord": [
+      35.650378,
+      32.826086
+    ],
+    "certainty": "probable",
+    "certaintyNote": "마가·누가복음은 \"거라사인의 땅\", 마태복음은 \"가다라 지방\"이라 한다. 성경 사전은 사본마다 이름이 다르며 기적은 갈릴리 바다 동쪽 기슭 가운데의 거르게사(오늘날 쿠르시) 부근에서 일어났을 것이라고 본다.",
+    "summary": "예수님이 무덤 사이에 살던 귀신 들린 사람을 고치신 갈릴리 바다 건너편 땅.",
+    "background": "예수님은 바다 건너편 거라사인의 지방에 이르러 더러운 귀신 들린 사람을 고치셨고, 귀신들이 돼지 떼에게 들어가자 떼가 비탈로 내리달아 바다에서 몰사했다(막 5:1–13). 고침을 받은 사람은 데가볼리에 가서 예수님이 행하신 일을 전파했다(막 5:20). 성경 사전은 이 기적이 동쪽 기슭의 거르게사 부근에서 일어났을 것이라고 설명한다.",
+    "photos": [
+      {
+        "file": "Kursi.JPG",
+        "author": "Goldstar",
+        "license": "CC BY-SA 3.0",
+        "caption": "쿠르시 국립공원의 비잔틴 교회 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 9~10장; 마가복음 5장; 누가복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/10?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gadara",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gadara?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gergesenes",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gergesenes?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "쿠르시 (유적)",
+      "nameEn": "Kursi",
+      "country": "이스라엘",
+      "note": "추정 위치. 갈릴리 바다 동쪽 기슭."
+    }
+  },
+  {
+    "id": "chorazin",
+    "nameKo": "고라신",
+    "nameEn": "Chorazin",
+    "kind": "city",
+    "coord": [
+      35.563889,
+      32.911389
+    ],
+    "certainty": "known",
+    "summary": "예수님이 많은 권능을 행하셨으나 회개하지 않아 책망을 받은 갈릴리 바다 북쪽의 고을.",
+    "background": "성경 사전은 고라신을 갈릴리 바다 북쪽의 고을로, 주님이 큰 일을 많이 행하셨으나(그 기록은 남아 있지 않다) 믿지 않아 책망을 받은 곳이라고 설명한다(마 11:21; 눅 10:13). 가버나움과 벳새다와 함께 예수님의 갈릴리 사역 중심지 가까이에 있었다.",
+    "photos": [
+      {
+        "file": "1בית מגורים.jpg",
+        "author": "Liorca",
+        "license": "CC BY-SA 4.0",
+        "caption": "고라신 유적(코라짐)의 현무암 집터"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 11~12장; 누가복음 11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/11?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Chorazin",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/chorazin?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "코라짐 (유적)",
+      "nameEn": "Korazim (Khirbet Karraza)",
+      "country": "이스라엘",
+      "note": "코라짐 국립공원."
+    }
+  },
+  {
+    "id": "magdala",
+    "nameKo": "막달라 (마가단)",
+    "nameEn": "Magdala (Magadan)",
+    "kind": "city",
+    "coord": [
+      35.513552,
+      32.827069
+    ],
+    "certainty": "probable",
+    "certaintyNote": "마태복음 15:39의 \"마가단\"(영어 킹제임스 성경은 Magdala)과 마가복음 8:10의 \"달마누다\"를 성경 사전은 막달라와 같거나 가까운 곳으로 본다. OpenBible은 갈릴리 바다 서쪽 기슭의 막달라 유적(미그달)에 둔다.",
+    "summary": "갈릴리 바다 서쪽 기슭의 고을. 막달라 마리아의 출신지.",
+    "background": "경전 안내서는 \"막달라\"가 마리아의 출신지 막달라를 가리키며, 갈릴리 바다 서쪽 해변에 있었다고 설명한다. 마태복음은 예수님이 사천 명을 먹이신 뒤 배를 타고 마가단 지경으로 가셨다고 기록하고(마 15:39), 성경 사전은 마가복음의 달마누다를 막달라와 같거나 가까운 곳으로 본다. 막달라 마리아에게서는 일곱 귀신이 나갔다(눅 8:2).",
+    "photos": [
+      {
+        "file": "MAGDALA AERIAL.JPG",
+        "author": "AVRAMGR",
+        "license": "CC BY-SA 4.0",
+        "caption": "막달라 유적 항공 사진"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 15~17장; 마가복음 7~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/15?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 경전 안내서: 마리아, 막달라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dalmanutha",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dalmanutha?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "막달라 유적 (미그달)",
+      "nameEn": "Magdala (Migdal)",
+      "country": "이스라엘",
+      "note": "추정 위치. 티베리아스 북쪽."
+    }
+  },
+  {
+    "id": "pool-of-bethesda",
+    "nameKo": "베데스다 못",
+    "nameEn": "Pool of Bethesda",
+    "kind": "river",
+    "coord": [
+      35.235833,
+      31.781389
+    ],
+    "certainty": "known",
+    "summary": "예수님이 서른여덟 해 된 병자를 안식일에 고치신 예루살렘 양문 곁의 못.",
+    "background": "요한복음은 예루살렘 양문 곁에 히브리 말로 베데스다라 하는 못이 있고 행각 다섯이 있었다고 기록한다(요 5:2). 성경 사전은 베데스다를 \"자비의 집\"이라는 뜻으로 설명하며, 간헐천이 흘러들어 물이 움직였을 수 있다고 본다. BYU의 Griffin은 성전 산 북쪽에서 커다란 못 두 개가 발굴되어 행각 다섯의 뜻이 풀렸다고 설명한다.",
+    "photos": [
+      {
+        "file": "Jerusalem Bethesda BW 1.JPG",
+        "author": "Berthold Werner",
+        "license": "Public domain",
+        "caption": "예루살렘 베데스다 못 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 14장; 마가복음 6장; 요한복음 5~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/13?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Bethesda",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethesda?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "modern": {
+      "nameKo": "베데스다 못 유적 (성 안나 교회)",
+      "nameEn": "Pool of Bethesda (St. Anne's Church)",
+      "country": "예루살렘",
+      "note": "구시가 무슬림 구역, 사자문 부근."
+    }
+  },
+  {
+    "id": "pool-of-siloam",
+    "nameKo": "실로암 못",
+    "nameEn": "Pool of Siloam",
+    "kind": "river",
+    "coord": [
+      35.235,
+      31.770556
+    ],
+    "certainty": "known",
+    "summary": "예수님이 날 때부터 맹인 된 사람을 보내어 씻게 하신 예루살렘의 못.",
+    "background": "요한복음은 예수님이 진흙을 이겨 맹인의 눈에 바르시고 실로암 못에 가서 씻으라 하셨으며, 실로암은 \"보냄을 받았다\"는 뜻이라고 기록한다(요 9:6–7). BYU의 Griffin은 히스기야가 바위를 뚫어 기혼 샘의 물을 실로암 못으로 끌어왔고, 이 못이 도시의 가장 낮은 곳 남쪽 입구 가까이에 있는 공중 정결 못이었다고 설명한다.",
+    "photos": [
+      {
+        "file": "Siloam75.jpg",
+        "author": "Tamar Hayardeni תמר הירדני",
+        "license": "CC BY 3.0",
+        "caption": "실로암 못의 비잔틴 시대 못"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한복음 7~10장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/17?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Siloam",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/siloam?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "modern": {
+      "nameKo": "실로암 못 (다윗 성)",
+      "nameEn": "Pool of Siloam (City of David)",
+      "country": "예루살렘",
+      "note": "구시가 남쪽 실완."
+    }
   }
 ]

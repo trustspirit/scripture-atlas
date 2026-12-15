@@ -663,13 +663,13 @@
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=kor"}
     ],
     "collection": "nt",
-    "title": "사울의 회심",
+    "title": "사울의 회심과 그 뒤",
     "year": [
       35,
-      38
+      44
     ],
     "circa": true,
-    "summary": "다메섹 도상에서 부활하신 주를 만난 사울이 다메섹에서 침례를 받고, 예루살렘을 거쳐 고향 다소로 가기까지.",
+    "summary": "다메섹 도상에서 부활하신 주를 만난 사울이 다메섹에서 침례를 받고 아라비아에 갔다가 다메섹으로 돌아와 전도하고, 예루살렘과 가이사랴를 거쳐 고향 다소로 간 뒤, 바나바의 부름으로 안디옥에 이르기까지(행 9; 11:25–26; 갈 1:15–24). 아라비아의 위치는 추정이다.",
     "certainty": "known",
     "stops": [
       {
@@ -693,6 +693,39 @@
         "placeId": "damascus",
         "eventId": "paul-conversion",
         "note": "길에서 주를 만나고 침례를 받음 (행 9:1–19)",
+        "mode": "land",
+        "via": [
+          [36.25, 33.25],
+          [36.2, 32.85],
+          [36.1, 32.55],
+          [35.93, 31.95],
+          [35.8, 31.55],
+          [35.72, 31.15],
+          [35.62, 30.8],
+          [35.45, 30.4]
+        ]
+      },
+      {
+        "placeId": "arabia",
+        "eventId": "paul-in-arabia",
+        "note": "아라비아로 갔다가 다메섹으로 돌아감 (갈 1:17)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.45, 30.4],
+          [35.62, 30.8],
+          [35.72, 31.15],
+          [35.8, 31.55],
+          [35.93, 31.95],
+          [36.1, 32.55],
+          [36.2, 32.85],
+          [36.25, 33.25]
+        ]
+      },
+      {
+        "placeId": "damascus",
+        "eventId": "paul-flees-damascus",
+        "note": "다메섹에서 전도하다가 광주리를 타고 성벽을 내려감 (행 9:19–25; 고후 11:32–33)",
         "mode": "land",
         "via": [
           [36.15, 33.25],
@@ -756,7 +789,21 @@
       },
       {
         "placeId": "tarsus",
-        "note": "다소로 보내짐 (행 9:30)"
+        "eventId": "paul-in-tarsus",
+        "note": "다소로 보내짐. 수리아와 길리기아 지방에 이름 (행 9:30; 갈 1:21)",
+        "mode": "land",
+        "via": [
+          [35.32, 36.99],
+          [35.9, 36.95],
+          [36.17, 36.8],
+          [36.17, 36.58],
+          [36.23, 36.48]
+        ]
+      },
+      {
+        "placeId": "antioch-syria",
+        "eventId": "barnabas-brings-saul",
+        "note": "바나바가 다소에서 안디옥으로 데려옴 (행 11:25–26)"
       }
     ],
     "sources": [
@@ -799,6 +846,18 @@
       {
         "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
         "url": "https://itiner-e.org/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 고린도후서 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arabia, Arabians",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arabia?lang=eng"
       }
     ]
   },
@@ -1927,6 +1986,267 @@
       {
         "label": "교회 · 성경 사전(영문): Crete",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/crete?lang=eng"
+      },
+      {
+        "label": "기타 · ORBIS: The Stanford Geospatial Network Model of the Roman World (경로 근거, 영문)",
+        "url": "https://orbis.stanford.edu/"
+      },
+      {
+        "label": "기타 · Itiner-e: 로마 시대 도로 지도 (경로 근거, 영문)",
+        "url": "https://itiner-e.org/"
+      }
+    ]
+  },
+  {
+    "id": "nt-jesus-age-twelve",
+    "videos": [
+      {"youtubeId": "QJB482R8oTk", "title": "[성경 이야기 비디오] 성전에서 가르치시는 어린 예수 | 신약전서", "channel": "예수 그리스도 교회"}
+    ],
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 2장; 누가복음 2장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/02?lang=kor"}
+    ],
+    "collection": "nt",
+    "title": "열두 살 예수님의 성전 방문",
+    "year": [
+      7,
+      8
+    ],
+    "circa": true,
+    "summary": "열두 살 되신 예수님이 부모와 함께 유월절을 지키러 나사렛에서 예루살렘에 올라가 성전에서 선생들과 이야기하시고, 다시 나사렛으로 내려가신 길(눅 2:41–51). 연대는 이 사이트의 탄생 연대(BC 5년)에서 센 대략값이다. 길은 기록되어 있지 않아 요단 골짜기로 내려가 여리고를 거쳐 오르는 길로 대략 그렸다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "nazareth",
+        "note": "해마다 유월절에 예루살렘으로 감 (눅 2:41–42)",
+        "mode": "land",
+        "via": [
+          [35.33, 32.6],
+          [35.42, 32.47],
+          [35.5, 32.3],
+          [35.53, 32.1],
+          [35.48, 31.92],
+          [35.45, 31.86],
+          [35.36, 31.81],
+          [35.28, 31.78]
+        ]
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "jesus-temple-age-twelve",
+        "note": "사흘 뒤 성전에서 찾음 (눅 2:43–50)",
+        "mode": "land",
+        "via": [
+          [35.28, 31.78],
+          [35.36, 31.81],
+          [35.45, 31.86],
+          [35.48, 31.92],
+          [35.53, 32.1],
+          [35.5, 32.3],
+          [35.42, 32.47],
+          [35.33, 32.6]
+        ]
+      },
+      {
+        "placeId": "nazareth",
+        "eventId": "jesus-returns-nazareth-twelve",
+        "note": "나사렛으로 내려가 순종하심 (눅 2:51–52)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nt-road-to-emmaus",
+    "videos": [
+      {"youtubeId": "rzp-CWrbqpU", "title": "[성경 이야기 비디오] 엠마오로 가는 길에 나타나신 그리스도 | 신약전서", "channel": "예수 그리스도 교회"}
+    ],
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 28장; 마가복음 16장; 누가복음 24장; 요한복음 20~21장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/26?lang=kor"}
+    ],
+    "collection": "nt",
+    "title": "엠마오로 가는 길",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "summary": "부활하신 날 두 제자가 예루살렘에서 이십오 리 되는 엠마오로 가는 길에 예수님이 동행하셨고, 그들이 그분을 알아본 뒤 곧 예루살렘으로 돌아간 길(눅 24:13–35). 엠마오의 위치는 추정이다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "note": "그 날 두 제자가 엠마오로 감 (눅 24:13)",
+        "mode": "land",
+        "via": [
+          [35.2, 31.785],
+          [35.18, 31.79]
+        ]
+      },
+      {
+        "placeId": "emmaus",
+        "eventId": "road-to-emmaus",
+        "note": "떡을 떼실 때 알아봄 (눅 24:15–31)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.18, 31.79],
+          [35.2, 31.785]
+        ]
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "emmaus-disciples-return",
+        "note": "곧 예루살렘으로 돌아가 전함 (눅 24:33–35)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Emmaus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/emmaus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nt-seven-churches",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2027 신약전서: 요한계시록 1~5장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=kor"}
+    ],
+    "collection": "nt",
+    "title": "요한계시록의 일곱 교회",
+    "year": null,
+    "summary": "밧모 섬에서 계시를 받은 요한이 두루마리를 보내도록 명을 받은 아시아의 일곱 교회(계 1:11). 이것은 기록된 여행이 아니라 편지의 순서(에베소, 서머나, 버가모, 두아디라, 사데, 빌라델비아, 라오디게아)를 지도에 이은 것이다. 선은 그 도시들을 잇는 로마 시대 길을 따라 대략 그렸다. 성경 사전은 계시록을 받은 정확한 연대가 알려져 있지 않다고 설명한다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "patmos",
+        "eventId": "john-on-patmos",
+        "note": "밧모 섬에서 계시를 받음 (계 1:9–11)",
+        "mode": "sea",
+        "via": [
+          [26.62, 37.45],
+          [26.85, 37.6],
+          [27, 37.62],
+          [27.03, 37.66],
+          [27.08, 37.72],
+          [27.18, 37.8],
+          [27.25, 37.88],
+          [27.27, 37.93]
+        ]
+      },
+      {
+        "placeId": "ephesus",
+        "eventId": "letter-to-ephesus",
+        "note": "첫째 편지 (계 2:1–7)",
+        "mode": "land",
+        "via": [
+          [27.3, 38.05],
+          [27.25, 38.2],
+          [27.2, 38.33]
+        ]
+      },
+      {
+        "placeId": "smyrna",
+        "eventId": "letter-to-smyrna",
+        "note": "둘째 편지 (계 2:8–11)",
+        "mode": "land",
+        "via": [
+          [27.07, 38.6],
+          [27.02, 38.78],
+          [27.08, 38.95],
+          [27.15, 39.07]
+        ]
+      },
+      {
+        "placeId": "pergamum",
+        "eventId": "letter-to-pergamos",
+        "note": "셋째 편지 (계 2:12–17)",
+        "mode": "land",
+        "via": [
+          [27.4, 39.05],
+          [27.62, 38.98]
+        ]
+      },
+      {
+        "placeId": "thyatira",
+        "eventId": "letter-to-thyatira",
+        "note": "넷째 편지 (계 2:18–29)",
+        "mode": "land",
+        "via": [
+          [27.9, 38.78],
+          [27.98, 38.62]
+        ]
+      },
+      {
+        "placeId": "sardis",
+        "eventId": "letter-to-sardis",
+        "note": "다섯째 편지 (계 3:1–6)",
+        "mode": "land",
+        "via": [
+          [28.2, 38.45],
+          [28.36, 38.39]
+        ]
+      },
+      {
+        "placeId": "philadelphia-asia",
+        "eventId": "letter-to-philadelphia",
+        "note": "여섯째 편지 (계 3:7–13)",
+        "mode": "land",
+        "via": [
+          [28.7, 38.2],
+          [28.88, 38.02],
+          [29, 37.9]
+        ]
+      },
+      {
+        "placeId": "laodicea",
+        "eventId": "letter-to-laodicea",
+        "note": "일곱째 편지 (계 3:14–22)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Revelation of John",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/revelation-of-john?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Patmos",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/patmos?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Asia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/asia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
       },
       {
         "label": "기타 · ORBIS: The Stanford Geospatial Network Model of the Roman World (경로 근거, 영문)",

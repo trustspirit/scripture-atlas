@@ -286,5 +286,65 @@
       "country": "사우디아라비아",
       "note": "지역의 대표점이며 특정 유적이 아니다."
     }
+  },
+  {
+    "id": "arabia",
+    "nameKo": "아라비아",
+    "nameEn": "Arabia (Nabataea)",
+    "kind": "region",
+    "coord": [
+      35.35,
+      30.07
+    ],
+    "certainty": "probable",
+    "certaintyNote": "바울은 어느 곳인지 밝히지 않는다. BYU의 Frederick은 다메섹에서 히자즈까지 이어진 나바테아 왕국을 가리킬 것이라고 본다. 표시한 지점은 나바테아의 중심지 페트라 일대다.",
+    "summary": "회심한 사울이 다메섹에서 물러갔다가 돌아온 땅.",
+    "background": "갈라디아서에서 바울은 회심한 뒤 곧 예루살렘으로 가지 않고 아라비아로 갔다가 다시 다메섹으로 돌아갔다고 말한다(갈 1:17). 성경 사전은 바울이 아라비아로 물러갔다가 다메섹으로 돌아와 전도했다고 정리한다. BYU의 Frederick은 이 아라비아가 아레다 4세가 다스리던 나바테아 왕국일 것이라고 설명한다(고후 11:32).",
+    "photos": [
+      {
+        "file": "View of Wadi Musa from Hight place of Sacrifice 01.jpg",
+        "author": "Davide Mauro",
+        "license": "CC BY-SA 4.0",
+        "caption": "나바테아의 중심지 페트라에서 본 와디 무사"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 갈라디아서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/39?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arabia, Arabians",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arabia?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 갈라디아서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 고린도후서 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/11?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      }
+    ],
+    "modern": {
+      "nameKo": "페트라·와디 무사 일대",
+      "nameEn": "Petra / Wadi Musa area",
+      "country": "요르단",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
   }
 ]
