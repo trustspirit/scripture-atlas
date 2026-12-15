@@ -3,7 +3,7 @@
 import { ROUTE_NOTE } from '../core/journey.js';
 import { el } from './dom.js';
 
-const SAMPLE = { land: 'land', sea: 'sea', dashed: 'dashed', trail: 'trail', unknown: 'sea ln--faint' };
+const SAMPLE = { land: 'land', sea: 'sea', dashed: 'dashed', trail: 'trail', unknown: 'sea ln--faint', loose: 'land ln--faint', alt: 'alt' };
 const SHORT_NOTE = { [ROUTE_NOTE]: '경로는 대략적' };
 
 /** `key` = core/journey.js routeKey() result (null → nothing). */

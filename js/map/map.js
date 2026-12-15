@@ -460,11 +460,14 @@ export function setSelectedPlace(map, id) {
 // Line styles: solid = land, dotted = sea/river, dashed = uncertain land leg.
 const JOURNEY_SOURCES = ['journey', 'journey-progress', 'journey-foot', 'journey-traveler', 'journey-current', 'journey-badges'];
 const JOURNEY_LAYERS = [
+  'journey-alt', 'journey-alt-label',
   'journey-casing', 'journey-line', 'journey-line-dashed', 'journey-line-sea',
   'journey-progress-casing', 'journey-progress-line', 'journey-progress-line-dashed', 'journey-progress-line-sea',
   'journey-foot', 'journey-arrows', 'journey-traveler', 'journey-current', 'journey-badge', 'journey-badge-label',
 ];
-const isLine = ['==', ['geometry-type'], 'LineString'];
+// Route lines; the faint alternate routes (Task 17, `alt`) have their own layers.
+const isAlt = ['==', ['get', 'alt'], true];
+const isLine = ['all', ['==', ['geometry-type'], 'LineString'], ['!', isAlt]];
 const isSea = ['in', ['get', 'mode'], ['literal', ['sea', 'river']]];
 // A leg retracing earlier ones is shifted to its right so every pass stays distinguishable: out and
 // back already fall on opposite sides, so passes 1–2 sit one step out, passes 3–4 two steps, …
@@ -496,7 +499,8 @@ function addJourneyLayers(map, source, prefix, color, width) {
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: { 'line-color': PAPER, 'line-width': width + 3, 'line-opacity': ['case', isSea, 0.5, 0.9], 'line-offset': lineOffset },
   }, before);
-  const line = { 'line-color': color, 'line-width': width, 'line-offset': lineOffset };
+  // a journey whose stop order is only approximate (orderApproximate) is drawn softer
+  const line = { 'line-color': color, 'line-width': width, 'line-offset': lineOffset, 'line-opacity': ['case', ['==', ['get', 'loose'], true], 0.55, 1] };
   // line-dasharray cannot be data-driven, so each line style gets its own layer.
   map.addLayer({
     id: `${prefix}-line`, type: 'line', source,
@@ -516,6 +520,27 @@ function addJourneyLayers(map, source, prefix, color, width) {
     filter: ['all', isLine, isSea],
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: { ...line, 'line-width': width + 0.5, 'line-dasharray': [0, 1.9] },
+  }, before);
+}
+
+/**
+ * Alternate routes other scholars propose (Task 17): a thin, faint dashed line under the route, named
+ * along the line. Never played, so it stays in the collection colour while the route turns grey.
+ */
+function addAltLayers(map, color) {
+  const before = map.getLayer('places-symbol') ? 'places-symbol' : undefined;
+  map.addLayer({
+    id: 'journey-alt', type: 'line', source: 'journey', filter: isAlt,
+    layout: { 'line-join': 'round' },
+    paint: { 'line-color': color, 'line-width': 2, 'line-opacity': 0.45, 'line-dasharray': [1, 2.2] },
+  }, before);
+  map.addLayer({
+    id: 'journey-alt-label', type: 'symbol', source: 'journey', filter: isAlt,
+    layout: {
+      'symbol-placement': 'line', 'text-field': ['get', 'name'], 'text-font': FONT_BOLD, 'text-size': 11.5,
+      'text-offset': [0, -0.9], 'symbol-spacing': 400, 'text-allow-overlap': false,
+    },
+    paint: { 'text-color': color, 'text-opacity': 0.8, 'text-halo-color': PAPER, 'text-halo-width': 2 },
   }, before);
 }
 
@@ -628,6 +653,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
     if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
     const playing = !!progressFc;
     map.addSource('journey', { type: 'geojson', data: fc });
+    addAltLayers(map, color);
     addJourneyLayers(map, 'journey', 'journey', playing ? TODO_GREY : color, playing ? 2.5 : 3.5);
     map.addSource('journey-progress', { type: 'geojson', data: progressFc || EMPTY });
     addJourneyLayers(map, 'journey-progress', 'journey-progress', color, 2.5);
