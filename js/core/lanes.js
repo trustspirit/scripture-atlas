@@ -1,6 +1,11 @@
 // Pure helpers for the era ruler's journey lanes (no DOM): tight greedy lane packing and the
 // bookkeeping for the lane area that scrolls vertically inside the fixed-height ruler.
 
+/** Ruler bars: the shortest bar on screen (a one-year journey stays visible and tappable) and the clear
+ *  space between bars sharing a lane, both in px. */
+export const BAR_MIN_PX = 10;
+export const BAR_GAP_PX = 3;
+
 /**
  * Packs spans into as few lanes as possible so no two overlap. `spans` are [{item, a, b}] in any
  * linear unit (the ruler uses px, so the minimum bar width and the gap are constant on screen).

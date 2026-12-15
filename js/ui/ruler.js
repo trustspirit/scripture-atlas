@@ -7,14 +7,12 @@
 import {
   ERAS, TICKS, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange,
 } from '../core/era.js';
-import { packSpans, scrollToShow, scrollEdges } from '../core/lanes.js';
+import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
 import { formatSingleYear, formatYear } from '../core/commons.js';
 import { el } from './dom.js';
 
 const pct = (f) => `${(f * 100).toFixed(3)}%`;
 const KEY_STEP = 0.01;
-const BAR_MIN_PX = 10; // shortest bar on screen (a one-year journey), so it stays tappable and visible
-const BAR_GAP_PX = 3; // clear space between bars that share a lane
 const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const measureCtx = document.createElement('canvas').getContext('2d');
@@ -48,6 +46,9 @@ export function renderRuler(root, ds, index, store) {
   // the vertical scroller; `data-handover` lets the phone sheet take a drag at either end (sheet.js)
   const lanesBox = el('div', { class: 'r-lanes', 'data-handover': 'ends', role: 'group', 'aria-label': '여정 막대' }, [bars]);
   const fade = el('div', { class: 'r-fade', 'aria-hidden': 'true' });
+  // phones: an on-screen scroll indicator for the lanes (their own scrollbar is off in the pannable strip)
+  const vthumb = el('div', { class: 'r-vbar__thumb' });
+  const vbar = el('div', { class: 'r-vbar', 'aria-hidden': 'true', hidden: true }, [vthumb]);
   const axis = el('div', { class: 'r-axis', 'aria-hidden': 'true' },
     TICKS.map(t => el('span', { class: 'r-tick num', style: `left:${pct(yearToFraction(t))}`, text: t < 0 ? `BC ${-t}` : t === 1 ? 'AD 1' : String(t) })));
   const shadeL = el('div', { class: 'r-shade', 'aria-hidden': 'true' });
@@ -60,7 +61,7 @@ export function renderRuler(root, ds, index, store) {
   const handles = [handle(0, '시작 연도'), handle(1, '끝 연도')];
   const track = el('div', { class: 'r-body' }, [eras, shadeL, shadeR, lanesBox, fade, axis, callout, ...handles]);
   const scroller = el('div', { class: 'r-scroll' }, [track]);
-  root.append(label, scroller);
+  root.append(label, scroller, vbar);
 
   // ---- journey bars: one per dated journey, packed into lanes for the collections shown ----
   const barEls = ds.journeys.filter(j => j.year).map((j) => {
@@ -101,6 +102,15 @@ export function renderRuler(root, ds, index, store) {
   function paintEdges() {
     const e = scrollEdges(lanesBox);
     track.classList.toggle('has-more-below', e.overflow && !e.atEnd);
+    vbar.hidden = !e.overflow;
+    if (e.overflow && getComputedStyle(vbar).display !== 'none') {
+      const box = lanesBox.getBoundingClientRect();
+      const top = box.top - root.getBoundingClientRect().top;
+      vbar.style.top = `${Math.round(top)}px`;
+      vbar.style.height = `${Math.round(box.height)}px`;
+      vthumb.style.top = `${((lanesBox.scrollTop / lanesBox.scrollHeight) * 100).toFixed(2)}%`;
+      vthumb.style.height = `${((lanesBox.clientHeight / lanesBox.scrollHeight) * 100).toFixed(2)}%`;
+    }
     if (e.overflow) {
       lanesBox.tabIndex = 0;
       lanesBox.setAttribute('aria-label', '여정 막대 (위아래로 넘겨 더 보기)');
@@ -126,6 +136,35 @@ export function renderRuler(root, ds, index, store) {
     if (scrollRaf) return;
     scrollRaf = requestAnimationFrame(() => { scrollRaf = 0; paintEdges(); placeCallout(); });
   }, { passive: true });
+
+  // Phones: a vertical drag that starts on the era bands or the axis scrolls the lanes too (the lane box
+  // scrolls natively). When the lanes cannot move that way the drag is left alone, so the sheet takes it
+  // (sheet.js asks the same lane box for its ends).
+  let tv = null;
+  track.addEventListener('touchstart', (e) => {
+    tv = null;
+    if (e.touches.length !== 1 || e.target.closest('.r-lanes, .r-handle')) return;
+    tv = { x: e.touches[0].clientX, y: e.touches[0].clientY, top: 0, own: false };
+  }, { passive: true });
+  track.addEventListener('touchmove', (e) => {
+    if (!tv) return;
+    const t = e.touches[0];
+    if (!tv.own) {
+      const dx = t.clientX - tv.x;
+      const dy = t.clientY - tv.y;
+      if (Math.abs(dy) < 6 && Math.abs(dx) < 6) return;
+      const ed = scrollEdges(lanesBox);
+      if (Math.abs(dx) > Math.abs(dy) || !ed.overflow || (dy > 0 ? ed.atTop : ed.atEnd)) { tv = null; return; }
+      tv.own = true;
+      tv.y = t.clientY; // start from here: no jump
+      tv.top = lanesBox.scrollTop;
+      return;
+    }
+    e.preventDefault();
+    lanesBox.scrollTop = tv.top - (t.clientY - tv.y);
+  }, { passive: false });
+  track.addEventListener('touchend', () => { tv = null; });
+  track.addEventListener('touchcancel', () => { tv = null; });
 
   // Bars are drawn 7–9px tall; a tap near one picks the bar nearest to the pointer (within a
   // 44px-tall reach), so a tap on a bar's own centre always selects that bar, never a neighbour.

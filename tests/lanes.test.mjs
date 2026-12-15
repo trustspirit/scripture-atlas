@@ -1,6 +1,21 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { packSpans, scrollToShow, scrollEdges } from '../js/core/lanes.js';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../js/core/lanes.js';
+import { yearToFraction } from '../js/core/era.js';
+import { loadAllFromDisk } from './helpers.mjs';
+
+/** Deepest overlap of the spans as the packer sees them: [a, max(b, a + min) + gap). */
+function depth(spans, min, gap) {
+  const ev = [];
+  for (const s of spans) { ev.push([s.a, 1]); ev.push([Math.max(s.b, s.a + min) + gap, -1]); }
+  ev.sort((x, y) => x[0] - y[0] || x[1] - y[1]); // an end at the same point frees the lane first
+  let cur = 0;
+  let max = 0;
+  for (const [, d] of ev) { cur += d; max = Math.max(max, cur); }
+  return max;
+}
 
 const lanesOf = (out) => Object.fromEntries(out.placed.map(p => [p.item, p.lane]));
 
@@ -49,4 +64,21 @@ test('scrollEdges reports overflow and the ends', () => {
   assert.deepEqual(scrollEdges({ scrollTop: 0, scrollHeight: 40, clientHeight: 42 }), { overflow: false, atTop: true, atEnd: true });
   assert.deepEqual(scrollEdges({ scrollTop: 0, scrollHeight: 90, clientHeight: 42 }), { overflow: true, atTop: true, atEnd: false });
   assert.deepEqual(scrollEdges({ scrollTop: 48, scrollHeight: 90, clientHeight: 42 }), { overflow: true, atTop: false, atEnd: true });
+});
+
+test('the ruler config (10px bars, 3px gap) packs the real journeys into the fewest lanes', () => {
+  assert.equal(BAR_MIN_PX, 10);
+  assert.equal(BAR_GAP_PX, 3);
+  const ds = loadAllFromDisk(join(dirname(fileURLToPath(import.meta.url)), '..'));
+  const dated = ds.journeys.filter(j => j.year);
+  const cols = [null, ...new Set(dated.map(j => j.collection))]; // null = every collection
+  for (const width of [1100, 716, 1238]) { // phone strip, tablet and desktop tracks (px)
+    for (const col of cols) {
+      const spans = dated.filter(j => !col || j.collection === col)
+        .map(j => ({ item: j.id, a: yearToFraction(j.year[0]) * width, b: yearToFraction(j.year[1]) * width }));
+      const out = packSpans(spans, { minWidth: BAR_MIN_PX, gap: BAR_GAP_PX });
+      assert.equal(out.lanes, depth(spans, BAR_MIN_PX, BAR_GAP_PX), `${width}px ${col || 'all'}`);
+      assert.equal(out.placed.length, spans.length);
+    }
+  }
 });
