@@ -582,7 +582,7 @@
   },
   {
     "id": "last-supper",
-    "placeId": "jerusalem",
+    "placeId": "upper-room",
     "collection": "nt",
     "year": [
       33,
@@ -590,10 +590,11 @@
     ],
     "circa": true,
     "title": "마지막 만찬",
-    "text": "예수 그리스도께서 유월절 식사를 제자들과 함께 하시며 성찬을 베푸셨다.",
+    "text": "예수 그리스도께서 성내 한 집의 큰 다락방에서 열두 제자와 함께 유월절 음식을 잡수시며 성찬을 베푸셨다(막 14:15–16; 눅 22:12–20). 교회 성경 지도는 시온 산의 다락방을 그 전통적 위치로 표시한다.",
     "refs": [
       "눅 22:7–20",
-      "마 26:17–30"
+      "마 26:17–30",
+      "막 14:12–16"
     ],
     "sources": [
       {
@@ -603,6 +604,14 @@
       {
         "label": "교회 · 복음 자료실: 마태복음 26장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
       }
     ],
     "videos": [
@@ -655,19 +664,19 @@
     ]
   },
   {
-    "id": "jesus-trial",
-    "placeId": "jerusalem",
+    "id": "jesus-before-caiaphas",
+    "placeId": "caiaphas-house",
     "collection": "nt",
     "year": [
       33,
       33
     ],
     "circa": true,
-    "title": "대제사장과 빌라도 앞에서",
-    "text": "예수 그리스도께서 대제사장 가야바 앞에서 심문을 받으시고, 총독 빌라도 앞으로 넘겨지셨다.",
+    "title": "가야바 앞에서 심문받으심",
+    "text": "예수 그리스도를 잡은 자들이 그를 대제사장 가야바에게로 끌고 갔고, 서기관과 장로들이 모여 있었다(마 26:57). 요한복음은 먼저 가야바의 장인 안나스에게 끌고 갔다고 기록한다(요 18:13, 24). 베드로는 대제사장의 집 뜰에서 예수를 세 번 부인했다(마 26:69–75).",
     "refs": [
-      "마 26:57–68",
-      "마 27:11–26"
+      "마 26:57–75",
+      "요 18:13–27"
     ],
     "sources": [
       {
@@ -675,8 +684,24 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/26?lang=kor"
       },
       {
-        "label": "교회 · 복음 자료실: 마태복음 27장",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
+        "label": "교회 · 복음 자료실: 요한복음 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/18?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 가야바",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/caiaphas?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Caiaphas",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caiaphas?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ],
     "videos": [
@@ -684,7 +709,55 @@
         "youtubeId": "WK_e8O1u3pM",
         "title": "[성경 이야기 비디오] 가야바에게 심문을 받는 예수님, 예수님을 모른다며 부인하는 베드로 | 신약전서",
         "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "jesus-trial",
+    "placeId": "antonia-fortress",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "빌라도 앞에서 정죄받으심",
+    "text": "대제사장들이 예수 그리스도를 결박하여 총독 빌라도에게 넘겼고, 빌라도는 바라바를 놓아 주고 예수를 채찍질하여 십자가에 못 박히게 넘겨 주었다(마 27:2, 11–26). 요한복음은 빌라도가 돌을 깐 뜰(가바다)의 재판석에 앉았다고 기록한다(요 19:13). 교회 성경 지도는 이 일이 안토니아 요새에서 있었을 것으로 표시하지만, 헤롯 궁전이었다고 보는 학자도 있다.",
+    "refs": [
+      "마 27:11–26",
+      "요 18:28–19:16"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
       },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 빌라도, 본디오",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pilate-pontius?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Praetorium",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/praetorium?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "videos": [
       {
         "youtubeId": "bE7EqchcNwM",
         "title": "[성경 이야기 비디오] 빌라도 앞에서 정죄받는 예수님 | 신약전서",
@@ -734,8 +807,49 @@
     ]
   },
   {
+    "id": "jesus-burial",
+    "placeId": "garden-tomb",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "무덤에 누이심",
+    "text": "아리마대 요셉이 빌라도에게 예수의 시체를 달라 하여, 니고데모와 함께 세마포로 싸서 십자가에 못 박히신 곳 가까운 동산의 새 무덤에 두었다(마 27:57–60; 요 19:38–42). 교회 성경 사진은 동산 묘지를 구주께서 장사되셨다고 전해져 내려오는 곳으로 소개한다.",
+    "refs": [
+      "마 27:57–61",
+      "요 19:38–42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/27?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 14. 동산 묘지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "UnK4z89a_Vk",
+        "title": "[성경 이야기 비디오] 무덤에 누이신 예수님 | 신약전서",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
     "id": "resurrection",
-    "placeId": "jerusalem",
+    "placeId": "garden-tomb",
     "collection": "nt",
     "year": [
       33,
@@ -743,7 +857,7 @@
     ],
     "circa": true,
     "title": "부활",
-    "text": "안식일 다음 날 이른 아침, 여인들이 무덤에 갔을 때 예수 그리스도께서 부활하셨음을 알게 되었다.",
+    "text": "안식일 다음 날 이른 아침, 여인들이 무덤에 갔을 때 예수 그리스도께서 부활하셨음을 알게 되었다. 교회 성경 지도는 부활하신 예수께서 동산 묘지가 있는 이 동산에서 막달라 마리아에게 나타나셨다고 표시한다(요 20:1–17). 무덤의 자리는 동산 묘지와 성묘 교회 두 전통이 있다.",
     "refs": [
       "마 28:1–10",
       "요 20:1–18"
@@ -756,6 +870,14 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 20장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 14. 동산 묘지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
       }
     ],
     "videos": [
@@ -1834,6 +1956,40 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-defense-antonia",
+    "placeId": "antonia-fortress",
+    "collection": "nt",
+    "year": [
+      57,
+      57
+    ],
+    "circa": true,
+    "title": "영내 층대에서 백성에게 말함",
+    "text": "천부장이 성전 밖에서 붙잡힌 바울을 영내로 데려가게 했고, 바울은 층대 위에 서서 히브리 말로 백성에게 자기의 개종 이야기를 말했다. 백성이 소리 지르자 천부장은 바울을 영내로 데려가 채찍질하며 심문하라 했다(행 21:31–22:24). 교회 성경 지도와 BYU의 Griffin은 이 영내를 안토니아 요새로 설명한다.",
+    "refs": [
+      "행 21:31–40",
+      "행 22:1–24"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/22?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
       }
     ]
   },
