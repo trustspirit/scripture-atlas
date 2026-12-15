@@ -1426,5 +1426,384 @@
         "url": "https://scholarsarchive.byu.edu/msr/vol23/iss1/4"
       }
     ]
+  },
+  {
+    "id": "bom-nephi-lehi-mission",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "니파이와 리하이의 선교",
+    "year": [
+      -30,
+      -30
+    ],
+    "circa": true,
+    "certainty": "unknown",
+    "summary": "힐라맨의 아들 니파이와 리하이가 풍요 성에서 시작해 기드 성과 뮬레크 성으로, 한 성읍에서 다른 성읍으로 남방 땅의 모든 니파이 백성 가운데 나아가며 가르쳤다. 거기서 제이라헤믈라 땅의 레이맨인들에게 가서 팔천 명에게 침례를 주고, 니파이 땅으로 갔다가 옥에 갇혔다(힐 5:14–52). 본문은 성읍 사이의 방향과 거리를 말하지 않는다.",
+    "links": [],
+    "related": [],
+    "videos": [
+      {
+        "youtubeId": "Y06o4mixn6g",
+        "title": "니파이와 리하이가 예수 그리스도에 대해 간증하다 | 힐라맨서 5~7장",
+        "channel": "예수 그리스도 교회"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "city-of-bountiful",
+        "note": "풍요 성에서 가르치기 시작함",
+        "refs": [
+          "힐 5:14"
+        ],
+        "legQuote": "거기에서 기드 성으로",
+        "legRef": "힐 5:15"
+      },
+      {
+        "placeId": "city-of-gid",
+        "note": "기드 성",
+        "refs": [
+          "힐 5:15"
+        ],
+        "legQuote": "기드 성에서 뮬레크 성으로",
+        "legRef": "힐 5:15"
+      },
+      {
+        "placeId": "city-of-mulek",
+        "note": "뮬레크 성. 이어 한 성읍에서 다른 성읍으로 남방 땅의 모든 니파이 백성 가운데 나아감",
+        "refs": [
+          "힐 5:15–16"
+        ],
+        "legNote": "한 성읍에서 다른 성읍으로 (힐 5:16)",
+        "legQuote": "거기서 제이라헤믈라 땅으로 들어가 레이맨인들 가운데 나아갔더라",
+        "legRef": "힐 5:16"
+      },
+      {
+        "placeId": "zarahemla",
+        "eventId": "bom-lamanites-baptized-zarahemla",
+        "note": "제이라헤믈라 땅과 주변의 레이맨인 팔천 명이 침례를 받음",
+        "refs": [
+          "힐 5:17–19"
+        ],
+        "legQuote": "니파이와 리하이가 거기서 나아가 니파이 땅으로 가니라",
+        "legRef": "힐 5:20"
+      },
+      {
+        "placeId": "land-of-nephi",
+        "eventId": "bom-nephi-lehi-prison",
+        "note": "암몬이 갇혔던 그 옥에 갇힘. 불에 둘러싸이고 삼백 명이 돌이킴",
+        "refs": [
+          "힐 5:21–52"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 힐라맨의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-helaman?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 52장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/52?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "bom-ammon-people-jershon",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "암몬 백성의 여어숀 이주",
+    "year": [
+      -90,
+      -77
+    ],
+    "circa": true,
+    "certainty": "unknown",
+    "summary": "아맬레카이인들의 충동으로 레이맨인들이 무기를 묻은 앤타이-니파이-리하이 백성을 죽이자, 암몬은 주께 여쭌 뒤 백성을 이끌고 니파이 땅을 떠났다. 백성은 제이라헤믈라 경계 가까운 광야에 머물렀고, 암몬은 제이라헤믈라로 가서 앨마를 만났다. 니파이인들이 여어숀 땅을 내어 주자 그들은 그리로 내려가 암몬 백성이라 일컬어졌다(앨 27장).",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 23~29장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/28?lang=kor"
+      }
+    ],
+    "related": [
+      "bom-sons-mission"
+    ],
+    "videos": [
+      {
+        "youtubeId": "2nGj0De-tvE",
+        "title": "주께서 암몬 백성을 구원하시다 | 앨마서 23~27장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "UiY7yZv5Qbo",
+        "title": "제 26 장: 암몬 백성",
+        "channel": "예수 그리스도 교회"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "land-of-nephi",
+        "note": "레이맨인들이 앤타이-니파이-리하이 백성을 죽이기 시작함. 암몬이 주께 여쭌 뒤 백성이 양 떼와 소 떼를 모아 떠남",
+        "refs": [
+          "앨 27:1–14"
+        ],
+        "legQuote": "니파이 땅과 제이라헤믈라 땅을 나누는 광야로 들어와서는, 그 땅의 경계 가까이에 이르렀더라",
+        "legRef": "앨 27:14"
+      },
+      {
+        "placeId": "wilderness-near-zarahemla",
+        "eventId": "bom-ammon-people-wait",
+        "note": "장막을 치고 머묾. 암몬과 형제들이 제이라헤믈라로 들어가다 앨마를 만남",
+        "refs": [
+          "앨 27:15–25"
+        ],
+        "legNote": "암몬이 제이라헤믈라에 다녀옴 (앨 27:15–25)",
+        "legQuote": "그들이 여어숀 땅으로 내려가, 여어숀 땅을 차지하고",
+        "legRef": "앨 27:26"
+      },
+      {
+        "placeId": "land-of-jershon",
+        "eventId": "bom-land-of-jershon",
+        "note": "여어숀 땅을 차지하고 암몬 백성이라 일컬어짐",
+        "refs": [
+          "앨 27:22–26"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/27?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앤타이-니파이-리하이인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/anti-nephi-lehies?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "bom-korihor",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "코리호어의 행로",
+    "year": [
+      -75,
+      -74
+    ],
+    "circa": true,
+    "certainty": "unknown",
+    "summary": "판사 치세 제십칠년 말 제이라헤믈라 땅에 들어온 적그리스도 코리호어는 여어숀 땅으로 건너갔다가 암몬 백성에게 쫓겨났고, 기드온 땅에서 잡혀 제이라헤믈라의 앨마와 대판사 앞에 보내졌다. 표적을 구하다 말 못하는 자가 된 그는 조램인 가운데로 갔다가 밟혀 죽었다(앨 30장). 본문은 그가 죽은 곳의 땅 이름을 밝히지 않으며, 조램인이 모인 앤티오눔(앨 31:3)으로 둔 것은 해석이다.",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 30~31장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/29?lang=kor"
+      }
+    ],
+    "related": [
+      "bom-alma-zoramites"
+    ],
+    "videos": [
+      {
+        "youtubeId": "FUSIaD52Ss0",
+        "title": "제 27 장: 코리호어",
+        "channel": "예수 그리스도 교회"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "zarahemla",
+        "note": "제이라헤믈라 땅에 들어와 그리스도가 없다고 전파함",
+        "refs": [
+          "앨 30:6",
+          "앨 30:12–18"
+        ],
+        "legQuote": "이 사람이 여어숀 땅에도 건너가서",
+        "legRef": "앨 30:19"
+      },
+      {
+        "placeId": "land-of-jershon",
+        "note": "암몬 백성이 그를 결박해 대제사 암몬 앞으로 끌고 감. 암몬이 그를 그 땅에서 끌어냄",
+        "refs": [
+          "앨 30:19–21"
+        ],
+        "legQuote": "그가 기드온 땅으로 건너와서",
+        "legRef": "앨 30:21"
+      },
+      {
+        "placeId": "valley-of-gideon",
+        "eventId": "bom-korihor-gideon",
+        "note": "기드온 땅에서 잡혀 대제사 긷도나와 대판사 앞에 끌려감",
+        "refs": [
+          "앨 30:21–29"
+        ],
+        "legQuote": "제이라헤믈라 땅으로 보내어, 앨마와 그 온 땅을 다스리는 대판사 앞으로 데려가게 하였더라",
+        "legRef": "앨 30:29"
+      },
+      {
+        "placeId": "zarahemla",
+        "eventId": "bom-korihor-struck",
+        "note": "표적을 구하다 말 못하는 자가 됨. 쫓겨나 구걸함",
+        "refs": [
+          "앨 30:30–58"
+        ],
+        "legQuote": "스스로 조램인이라 칭하는 백성 가운데 나아갔더니",
+        "legRef": "앨 30:59",
+        "legDisputed": true
+      },
+      {
+        "placeId": "antionum",
+        "note": "조램인 가운데서 밟혀 죽음 · 땅 이름은 본문에 없음 (앤티오눔은 앨 31:3에 기댄 해석)",
+        "refs": [
+          "앨 30:59",
+          "앨 31:3"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 30장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/30?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/31?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 코리호어",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/korihor?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "bom-alma-zoramites",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "앨마의 조램인 선교",
+    "year": [
+      -74,
+      -74
+    ],
+    "circa": true,
+    "certainty": "unknown",
+    "summary": "조램인들이 주의 길을 굽게 한다는 소식을 들은 앨마가 암몬, 아론, 옴너, 앰율레크, 지에즈롬, 두 아들 시블론과 코리앤톤을 데리고 앤티오눔으로 갔다. 그곳에서 래미움프톰의 기도를 보고 가난한 이들에게 말씀을 가르쳤다. 선교사들은 여어숀 땅으로 넘어왔고 쫓겨난 개종자들도 뒤따랐으며, 앨마 일행은 제이라헤믈라로 돌아왔다(앨 31–35장).",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 30~31장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/29?lang=kor"
+      }
+    ],
+    "related": [
+      "bom-alma-mission"
+    ],
+    "videos": [
+      {
+        "youtubeId": "kNAOeKWX2c4",
+        "title": "앨마와 그의 형제들이 조램인 가운데 하나님의 말씀을 전파하다 | 앨마서 31~32장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "E3co2VJhog0",
+        "title": "제 28 장: 조램인과 래미움프톰",
+        "channel": "예수 그리스도 교회"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "zarahemla",
+        "note": "힘나이와 힐라맨은 남고, 일곱 사람을 데리고 떠남",
+        "refs": [
+          "앨 31:1–7"
+        ],
+        "legQuote": "그와 함께 조램인들 가운데로 갔던 자들의 이름이니라",
+        "legRef": "앨 31:7"
+      },
+      {
+        "placeId": "antionum",
+        "eventId": "bom-antionum",
+        "note": "래미움프톰의 기도를 봄. 앨마가 믿음을 씨앗에 비유해 가르치고 앰율레크가 간증함",
+        "refs": [
+          "앨 31:8–38",
+          "앨 32:1–43",
+          "앨 34:1–41"
+        ],
+        "legQuote": "그들이 무리에게서 물러나 여어숀 땅으로 넘어 왔느니라",
+        "legRef": "앨 35:1"
+      },
+      {
+        "placeId": "land-of-jershon",
+        "eventId": "bom-zoramite-converts-jershon",
+        "note": "쫓겨난 조램인 개종자들도 넘어오고 암몬 백성이 받아들임",
+        "refs": [
+          "앨 35:1–9"
+        ],
+        "legQuote": "제이라헤믈라 땅으로 돌아왔으며",
+        "legRef": "앨 35:14"
+      },
+      {
+        "placeId": "zarahemla",
+        "note": "많은 조램인을 회개로 인도한 뒤 돌아옴",
+        "refs": [
+          "앨 35:14–16"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/31?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/34?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/35?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
   }
 ]
