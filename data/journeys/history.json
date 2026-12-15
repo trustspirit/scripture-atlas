@@ -2894,6 +2894,171 @@
     ]
   },
   {
+    "id": "jmj-journey-1843",
+    "collection": "history",
+    "title": "제인 매닝 제임스의 나부 여정 (1843)",
+    "year": [
+      1843,
+      1843
+    ],
+    "summary": "1843년 제인 매닝은 어머니와 형제자매 등 가족과 함께 코네티컷을 떠나 운하선으로 뉴욕주를 건넜다. 버펄로에서 운임을 먼저 내라는 요구를 받고 배에 오르지 못하자, 그녀는 작은 일행을 이끌고 1,300여 킬로미터를 걸어 그해 가을 무렵 나부의 조셉과 에머 스미스의 집에 이르렀다. 도중에 피오리아에서는 자유민 증명서를 요구받았다. 걸은 길은 기록되지 않아 선은 대략적인 도식이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교리와 성약 이야기: 제인 매닝이 나부로 여행하다 (영상 포함)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-stories-2025/41-jane-manning-travels-to-nauvoo?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "wilton-ct",
+        "eventId": "jmj-wilton-1843",
+        "note": "가족과 지부 회원들과 함께 출발 (「엔사인」 1979)",
+        "mode": "river",
+        "via": [
+          [
+            -73.62,
+            41.28
+          ],
+          [
+            -73.93,
+            41.29
+          ],
+          [
+            -73.95,
+            41.7
+          ],
+          [
+            -73.85,
+            42.25
+          ],
+          [
+            -73.75,
+            42.65
+          ],
+          [
+            -73.94,
+            42.81
+          ],
+          [
+            -75.23,
+            43.1
+          ],
+          [
+            -76.15,
+            43.05
+          ],
+          [
+            -77.61,
+            43.16
+          ],
+          [
+            -78.69,
+            43.17
+          ]
+        ],
+        "legNote": "배를 타고 출발해 운하로 뉴욕주를 건넘 (「성도들」 1권 41장, 교회 역사 주제) · 이리 운하를 따라 버펄로까지 (「프렌드」 2017) · 운하에 이르기까지의 뱃길은 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "buffalo-ny",
+        "eventId": "jmj-buffalo-1843",
+        "note": "운임을 먼저 내라는 요구로 배에 오르지 못함",
+        "mode": "land",
+        "via": [
+          [
+            -79.33,
+            42.48
+          ],
+          [
+            -80.08,
+            42.13
+          ],
+          [
+            -81,
+            41.75
+          ],
+          [
+            -81.69,
+            41.5
+          ],
+          [
+            -82.7,
+            41.3
+          ],
+          [
+            -83.55,
+            41.1
+          ],
+          [
+            -85.14,
+            41.08
+          ],
+          [
+            -86.6,
+            40.85
+          ],
+          [
+            -87.65,
+            40.7
+          ],
+          [
+            -88.9,
+            40.7
+          ]
+        ],
+        "legNote": "여기서부터 걸어서 · 「성도들」에 따르면 1,300여 킬로미터 · 걸은 길은 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "peoria-il",
+        "eventId": "jmj-peoria-1843",
+        "note": "자유민 증명서를 요구받고 감옥에 가두겠다는 위협을 받음",
+        "mode": "land",
+        "via": [
+          [
+            -90.1,
+            40.55
+          ],
+          [
+            -90.7,
+            40.45
+          ],
+          [
+            -91.1,
+            40.5
+          ]
+        ],
+        "legNote": "계속 걸어서 · 다리 없는 깊은 개울을 건넘 (「성도들」 1권 41장) · 길은 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "nauvoo-il",
+        "eventId": "jmj-nauvoo-1843",
+        "note": "조셉과 에머 스미스의 집에 도착 (가을 무렵)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 5장 “숨 막히게 무거운 마음”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」(영문) 1979년 8월: “Jane Manning James: Black Saint, 1847 Pioneer”",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/08/jane-manning-james-black-saint-1847-pioneer?lang=eng"
+      },
+      {
+        "label": "교회 · 「프렌드」(영문) 2017년 10월: “Jane’s Journey”",
+        "url": "https://www.churchofjesuschrist.org/study/friend/2017/10/janes-journey?lang=eng"
+      }
+    ]
+  },
+  {
     "id": "dc-woodruff-fox-islands-1837",
     "collection": "history",
     "title": "윌포드 우드럽의 폭스 제도 선교와 시온 이주 (1837~1839)",

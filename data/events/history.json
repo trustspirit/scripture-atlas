@@ -1828,6 +1828,343 @@
     ]
   },
   {
+    "collection": "history",
+    "refs": [],
+    "id": "emma-birth-harmony",
+    "placeId": "harmony-pa",
+    "year": [
+      1804,
+      1804
+    ],
+    "title": "에머 헤일의 출생",
+    "text": "에머 헤일은 1804년 7월 10일 펜실베이니아주 윌링스버러(훗날 하모니)에서 아이잭과 엘리자베스 루이스 헤일의 아홉 자녀 중 일곱째로 태어났다. 가족은 사스케하나강 유역에서 농장을 운영했고, 그녀는 어려서부터 어머니와 함께 감리교회에 다녔다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 에머 헤일 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [
+      "교성 25:11"
+    ],
+    "id": "emma-hymnbook-kirtland",
+    "placeId": "kirtland-oh",
+    "year": [
+      1835,
+      1835
+    ],
+    "title": "에머 스미스의 첫 찬송가집",
+    "text": "교리와 성약 25편은 에머에게 성스러운 음악을 골라 찬송가집을 내는 일을 맡겼다. 그녀는 찬송가를 골랐고, 그중 일부는 윌리엄 더블류 펠프스와 함께 1832년 교회 신문에 실렸다. 후기 성도의 첫 찬송가집은 1835년 커틀랜드에서 에머 스미스의 이름으로 발행되었다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 에머 헤일 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 25편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/25?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "emma-nauvoo-ordinances-1843",
+    "placeId": "nauvoo-il",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "여성들이 처음 집행한 성전 의식",
+    "text": "1843년 가을 조셉은 다시 엔다우먼트를 베풀기 시작했고 이번에는 여성들도 받았다. 9월 28일 나부 맨션 하우스에서 에머가 엔다우먼트를 받았고, 얼마 뒤 에머는 제인 로, 로잔나 마크스, 엘리자베스 더피, 메리 필딩 스미스에게 씻음과 기름 부음 의식을 집행했다. 「성도들」은 후기에 여성이 성전 의식을 집행한 것이 이때가 처음이었다고 기록한다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 42장 “어깨를 맞대고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 에머 헤일 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "lms-buffalo-1831",
+    "placeId": "buffalo-ny",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "버펄로 항구의 얼음과 루시 맥 스미스",
+    "text": "1831년 5월 루시 맥 스미스는 페이에트 일대의 성도 약 80명과 함께 운하로 서쪽으로 가 버펄로에 이르렀으나, 항구가 두꺼운 얼음에 막혀 있었다. 굶주리고 지친 일행이 다투자 루시는 하나님을 신뢰하고 기도하라고 권했고, 곧 얼음이 갈라져 배가 빠져나갔다. 일행은 5월 11일 무렵 오하이오에 도착했다. 교회 역사가 출판부의 At the Pulpit은 이때 버펄로에서 한 그녀의 말을 여성 설교집의 첫 장에 싣는다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사가 출판부: At the Pulpit 1장 “Where Is Your Confidence in God?” (영문)",
+        "url": "https://www.churchhistorianspress.org/at-the-pulpit/part-1/chapter-1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 11장 “나의 율법을 받으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 루시 맥 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "lms-history-nauvoo",
+    "placeId": "nauvoo-il",
+    "year": [
+      1844,
+      1845
+    ],
+    "title": "루시 맥 스미스가 남긴 가족의 역사",
+    "text": "1844년 조셉, 하이럼, 새뮤얼이 세상을 떠난 뒤 루시 맥 스미스는 마사와 하워드 코레이의 도움으로 자신의 이야기를 구술해 기록했다. 원고는 1845년 10월에 완성되었고 그녀는 그달 대회에서 말씀을 전했다. 교회 역사 주제는 이 기록이 다른 곳에서 찾을 수 없는 스미스 가족과 초기 교회의 일을 전하며, 「성도들」에도 주로 쓰였다고 설명한다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 루시 맥 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "eliza-kirtland",
+    "placeId": "kirtland-oh",
+    "year": [
+      1835,
+      1836
+    ],
+    "circa": true,
+    "title": "커틀랜드의 엘리자 알 스노우",
+    "text": "오하이오에서 자란 엘리자 알 스노우는 오랜 숙고 끝에 31세에 침례를 받고 커틀랜드로 이주했다. 그녀는 스미스 가의 가정 교사로 일했고, 후기 성도의 첫 찬송가집에 실릴 찬송가를 썼으며, 물려받은 유산의 상당 부분을 성전 건축에 바쳤다. 커틀랜드 성전 헌납 때 임한 영적인 나타내심도 직접 보았다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 엘리자 알 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "eliza-relief-society-utah",
+    "placeId": "salt-lake-valley",
+    "year": [
+      1867,
+      1868
+    ],
+    "title": "엘리자 알 스노우와 와드의 상호부조회",
+    "text": "브리검 영은 감독들이 각 와드에 상호부조회를 조직하도록 도와 달라고 엘리자 알 스노우에게 부탁했다. 나부 상호부조회의 서기로서 회의록과 조셉 스미스의 가르침을 보관해 온 그녀는 이듬해부터 준주의 정착촌을 다니며 여성들을 가르쳤고, 1868년 4월 30일 솔트레이크시티 제13와드 상호부조회를 방문했다. 교회 역사 주제는 그 회의록이 유타 곳곳의 상호부조회를 조직할 때 표본이 되었다고 설명한다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 23장 “조화로운 하나의 무리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 엘리자 알 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "mfs-canada-conversion",
+    "placeId": "toronto",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "메리 필딩이 복음을 받아들임",
+    "text": "1836년 팔리 피 프랫과 존 테일러는 토론토 인근 농장 마을에서 영국 출신인 조셉 필딩과 그의 누이 머시와 메리를 찾아갔다. 처음에는 만나기를 꺼렸던 세 남매는 그날 저녁 팔리의 설교를 듣고 마음이 움직였고, 곧 그 지역에 지부가 조직될 만큼 많은 사람이 침례를 받았다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "mfs-kirtland-marriage",
+    "placeId": "kirtland-oh",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "메리 필딩과 하이럼 스미스의 결혼",
+    "text": "커틀랜드로 온 메리 필딩은 1837년 교회의 혼란을 지켜보며 하이럼 스미스의 겸손함에 감탄했다. 그해 아내를 잃은 하이럼이 청혼하자, 서른여섯 살의 메리는 하루아침에 여섯 아이의 어머니가 되는 길을 깊이 생각한 끝에 받아들였고, 두 사람은 성탄절 전날 결혼했다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 24장 “진리는 이기리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "mfs-liberty-jail-1839",
+    "placeId": "liberty-mo",
+    "year": [
+      1839,
+      1839
+    ],
+    "title": "리버티 감옥을 찾아간 메리 필딩 스미스",
+    "text": "1839년 2월 메리 필딩 스미스는 출산과 혹한으로 몸이 쇠약했지만 여동생 머시와 함께 갓난아기 조셉 에프 스미스를 데리고 리버티 감옥을 찾아갔다. 두 사람은 지하 감옥에서 포로들과 함께 하룻밤을 보냈고, 하이럼은 처음 보는 아들을 품에 안았다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "jmj-wilton-1843",
+    "placeId": "wilton-ct",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "제인 매닝의 가족이 나부를 향해 떠남",
+    "text": "코네티컷주에서 자유민 흑인 부부의 자녀로 태어난 제인 매닝은 1842~1843년 겨울 가족 몇 명과 함께 침례를 받았다. 1843년 그녀는 어머니와 형제자매, 지부 회원들과 함께 지부 회장이던 선교사 찰스 완델의 인솔로 나부를 향해 떠났다. 「엔사인」(1979)은 일행이 윌턴에서 출발했다고 기록한다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」(영문) 1979년 8월: “Jane Manning James: Black Saint, 1847 Pioneer”",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/08/jane-manning-james-black-saint-1847-pioneer?lang=eng"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "jmj-buffalo-1843",
+    "placeId": "buffalo-ny",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "버펄로에서 배를 타지 못한 매닝 가족",
+    "text": "제인과 가족은 운하를 따라 뉴욕주를 무사히 건넜다. 그러나 다른 지부 회원들에게는 요구하지 않던 운임을 매닝 가족에게만 먼저 내라고 했고, 돈이 모자라 완델 장로에게 도움을 청했으나 거절당했다. 배가 떠나자 나부까지 1,300여 킬로미터가 남아 있었고, 제인은 작은 일행을 이끌고 걸어서 가기로 했다. 「성도들」 2권은 그들이 뉴욕주 서부에서부터 나부까지 걸었다고 하고, 「엔사인」과 「프렌드」는 배를 타지 못한 곳을 버펄로로 적는다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 5장 “숨 막히게 무거운 마음”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」(영문) 1979년 8월: “Jane Manning James: Black Saint, 1847 Pioneer”",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/08/jane-manning-james-black-saint-1847-pioneer?lang=eng"
+      },
+      {
+        "label": "교회 · 「프렌드」(영문) 2017년 10월: “Jane’s Journey”",
+        "url": "https://www.churchofjesuschrist.org/study/friend/2017/10/janes-journey?lang=eng"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "jmj-peoria-1843",
+    "placeId": "peoria-il",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "피오리아에서 요구받은 자유민 증명서",
+    "text": "걸어서 일리노이주 피오리아에 이른 매닝 가족에게 지방 당국은 도망한 노예가 아님을 증명하는 자유민 신분증을 보이라고 요구하며 감옥에 가두겠다고 위협했다. 그들은 노예였던 적이 없음을 설명한 뒤에야 길을 계속 갈 수 있었다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」(영문) 1979년 8월: “Jane Manning James: Black Saint, 1847 Pioneer”",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/08/jane-manning-james-black-saint-1847-pioneer?lang=eng"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "jmj-nauvoo-1843",
+    "placeId": "nauvoo-il",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "조셉과 에머의 집에 도착한 제인 매닝",
+    "text": "1843년 가을 무렵 지친 매닝 가족이 나부의 조셉과 에머 스미스의 집에 이르렀고, 에머가 그들을 맞아들였다. 제인은 신발이 닳고 발이 터져 피가 날 때까지 걸었으며, 별빛 아래나 헛간에서 자고 다리 없는 깊은 개울을 건넜다고 이야기했다. 가족이 일자리와 거처를 찾아 떠난 뒤에도 갈 곳이 없던 제인은 조셉과 에머의 권유로 그 집에서 함께 살게 되었다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 교리와 성약 이야기: 제인 매닝이 나부로 여행하다",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-stories-2025/41-jane-manning-travels-to-nauvoo?lang=kor"
+      }
+    ]
+  },
+  {
+    "collection": "history",
+    "refs": [],
+    "id": "jmj-salt-lake-1847",
+    "placeId": "salt-lake-valley",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "솔트레이크밸리에 도착한 제인 매닝 제임스",
+    "text": "제인은 뉴저지 출신의 흑인 개종자 아이잭 제임스와 결혼했고, 1846년 성도들과 함께 나부를 떠나 아이오와를 건너는 길에서 아들 사일러스를 낳았다. 1847년 6월 중순 그들은 팔리 프랫과 존 테일러가 인도한 큰 우마차 행렬에 섞여 윈터쿼터스를 떠났고, 그해 가을 솔트레이크밸리에 도착했다. 제인은 평생 인종 차별을 겪으면서도 신앙을 지켰고 1908년에 세상을 떠났다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 5장 “숨 막히게 무거운 마음”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-pioneers-fort-laramie",
     "placeId": "fort-laramie-wy",
     "collection": "history",

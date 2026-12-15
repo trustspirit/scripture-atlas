@@ -1,7 +1,7 @@
 // Left index panel: collection chips + journey/place lists, or the selected journey's detail with
 // its ordered stop list. While the player is open (desktop) it collapses to a narrow rail.
 import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection, relatedJourneys } from '../core/query.js';
-import { formatYear } from '../core/commons.js';
+import { formatYear, formatSingleYear } from '../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../core/journey.js';
 import { el, refEl } from './dom.js';
 import { routeKeyEl } from './routekey.js';
@@ -13,6 +13,7 @@ import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
 import { prophetRows, spanLabel } from '../core/prophets.js';
+import { womenRows, lifeLabel } from '../core/women.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
@@ -110,11 +111,12 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
   function renderJourneys(state) {
     const groups = groupByCollection(visibleJourneys(index, ds, state), order, j => j.collection);
     const prophets = prophetsBox(state);
-    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 여정이 없습니다' }), prophets].filter(Boolean);
+    const women = womenBox(state);
+    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 여정이 없습니다' }), prophets, women].filter(Boolean);
     return [...groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, colById.get(g.id).nameKo, g.items.length),
       ...g.items.map(j => journeyItem(j, state)),
-    ])), prophets].filter(Boolean);
+    ])), prophets, women].filter(Boolean);
   }
 
   // ---------- 후기의 선지자 (Task 34): the Presidents of the Church in order, from data/prophets.json ----------
@@ -171,6 +173,60 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     return box;
   }
 
+  // ---------- 여성들의 이야기 (Task 35): women of scripture and Church history, from data/women.json ----------
+  let lastWomenOpen = false;
+  function womenBox(state) {
+    const rows = womenRows(ds, index, state);
+    if (!rows.length) return null;
+    const items = rows.map(({ woman: w, stops }) => {
+      const col = colById.get(w.collection);
+      const first = stops[0] ? stops[0].place : null;
+      const head = el('button', {
+        class: 'item prophet__head woman__head', type: 'button', 'data-woman': w.id,
+        'aria-current': first && state.selectedPlaceId === first.id ? 'true' : 'false',
+      }, [
+        el('span', { class: 'item__t' }, [
+          el('span', { class: 'woman__bar', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
+          el('span', { text: w.nameKo }),
+        ]),
+        el('span', { class: 'item__m num', text: [col ? col.nameKo : '', lifeLabel(w)].filter(Boolean).join(' · ') }),
+      ]);
+      if (first) head.addEventListener('click', () => openPlace(first));
+      const chips = stops.map(({ event: e, place }) => {
+        const b = el('button', {
+          class: 'prophet__chip', type: 'button', title: e.title, 'data-place': place.id,
+          'aria-current': state.selectedPlaceId === place.id ? 'true' : 'false',
+        }, [el('span', { class: 'num', text: e.year ? formatSingleYear(e.year[0]) : '' }), el('span', { text: `${e.title} · ${place.nameKo}` })]);
+        b.addEventListener('click', () => openPlace(place));
+        return el('li', {}, [b]);
+      });
+      const journeys = (w.journeyIds || []).map(id => index.journeyById.get(id)).filter(Boolean).map(j => {
+        const b = el('button', { class: 'prophet__chip prophet__chip--journey', type: 'button', 'data-journey': j.id }, [
+          el('span', { text: '여정' }), el('span', { text: j.title }),
+        ]);
+        b.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false }));
+        return el('li', {}, [b]);
+      });
+      return el('div', { class: 'prophet woman' }, [
+        head,
+        el('p', { class: 'prophet__sum woman__sum', text: w.summary }),
+        el('ul', { class: 'prophet__stops woman__stops', 'aria-label': `${w.nameKo}의 장소` }, [...chips, ...journeys]),
+      ]);
+    });
+    const box = el('details', { class: 'grp-sec unmapped women' }, [
+      el('summary', { class: 'grp grp--toggle' }, [
+        el('span', { class: 'grp__bar', style: '--c:#111', 'aria-hidden': 'true' }),
+        el('span', { text: '여성들의 이야기' }),
+        el('span', { class: 'grp__num num', text: String(rows.length) }),
+      ]),
+      el('p', { class: 'unmapped__note', text: '경전과 교회 역사 속 여성들입니다. 이름을 누르면 첫 장소, 아래 항목을 누르면 그 장소나 여정이 열립니다.' }),
+      ...items,
+    ]);
+    if (lastWomenOpen) box.open = true;
+    box.addEventListener('toggle', () => { lastWomenOpen = box.open; });
+    return box;
+  }
+
   function renderPlaces(state) {
     const { mapped, unmapped } = visiblePlaces(index, ds, state);
     const byName = (a, b) => a.nameKo.localeCompare(b.nameKo, 'ko');
@@ -181,6 +237,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     ]));
     const prophets = prophetsBox(state);
     if (prophets) out.push(prophets);
+    const women = womenBox(state);
+    if (women) out.push(women);
     // Book of Mormon New-World places live on the schematic: their own group, first on the schematic.
     const onSch = unmapped.filter(p => nodeOf(sch, p.id));
     const rest = unmapped.filter(p => !nodeOf(sch, p.id));

@@ -300,6 +300,8 @@ html:not([data-journey]) .jd { display: none; }
 .prophet__chip > span:first-child { flex: none; min-width: 3em; color: var(--grey); }
 .prophet__chip:hover, .prophet__chip[aria-current="true"] { background: var(--tint); }
 .prophet__chip--journey > span:first-child { font-weight: 700; color: var(--ink); }
+/* 여성들의 이야기 (Task 35): same rows as 후기의 선지자, with a collection bar instead of the number */
+.woman__bar { display: inline-block; width: 4px; height: 1em; margin-right: calc(1.8em - 4px); vertical-align: -2px; background: var(--c); }
 .uev { padding: 10px 24px 12px; border-bottom: 1px solid var(--hair); }
 .uev + .uev { margin-top: 0; padding-top: 10px; border-top: 0; }
 

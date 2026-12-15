@@ -95,6 +95,67 @@
     ]
   },
   {
+    "id": "mary-annunciation",
+    "placeId": "nazareth",
+    "collection": "nt",
+    "year": [
+      -6,
+      -5
+    ],
+    "circa": true,
+    "title": "나사렛의 마리아에게 온 천사",
+    "text": "천사 가브리엘이 갈릴리 나사렛에 사는, 요셉과 약혼한 처녀 마리아에게 보내졌다. 천사는 그녀가 아들을 낳아 그 이름을 예수라 하리라고 알렸고, 마리아는 자신을 주의 여종이라 하며 그 말을 받아들였다. 경전 안내서는 마리아를 하나님 아버지께서 육신을 입은 그의 아들의 어머니가 되도록 택하신 처녀로 설명한다.",
+    "refs": [
+      "눅 1:26–38"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 마리아, 예수의 어머니",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-mother-of-jesus?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mary",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mary?lang=eng"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "nVnwVaFk9bg",
+        "title": "[성경 이야기 비디오] 마리아에게 그리스도의 탄생을 예견하는 천사 | 신약전서 누가복음 1:26~38",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "mary-magdalene-galilee",
+    "placeId": "magdala",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "막달라 마리아가 예수님을 따름",
+    "text": "예수께서 갈릴리의 여러 성과 마을을 다니며 복음을 전하실 때, 일곱 귀신이 나간 막달라 마리아는 요안나, 수산나 등 여러 여자와 함께 자기들의 소유로 예수님과 제자들을 섬겼다. 경전 안내서는 “막달라”가 갈릴리 바다 서쪽 해변에 있던 그녀의 출신지 막달라를 가리킨다고 설명한다. 이 일이 막달라에서 일어났다는 뜻은 아니다.",
+    "refs": [
+      "눅 8:1–3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 마리아, 막달라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "baptism-of-jesus",
     "placeId": "bethany-beyond-jordan",
     "collection": "nt",

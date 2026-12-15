@@ -2626,6 +2626,141 @@
     }
   },
   {
+    "id": "deborah-palm",
+    "nameKo": "드보라의 종려나무",
+    "nameEn": "Palm of Deborah",
+    "kind": "region",
+    "coord": [
+      35.2365,
+      31.8886
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 “에브라임 산지 라마와 벧엘 사이”라고만 한다(삿 4:5). 지도의 점은 라마와 벧엘의 좌표 사이에 편집상 찍은 대략적 위치이다.",
+    "summary": "여선지자 드보라가 살며 이스라엘을 재판하던 종려나무. 라마와 벧엘 사이에 있었다.",
+    "background": "사사기는 랍비돗의 아내 여선지자 드보라가 에브라임 산지 라마와 벧엘 사이의 종려나무 아래에 살았고, 이스라엘 자손이 그에게 와서 재판을 받았다고 기록한다. 경전 안내서는 드보라를 이스라엘을 다스리고 바락에게 가나안 족속을 대적할 용기를 준 여선지자로 소개한다. 성경 사전도 그녀가 이스라엘을 재판하고 바락을 격려해 시스라를 치게 했다고 설명한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 드보라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/deborah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Deborah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/deborah?lang=eng"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0): 라마·벧엘 좌표의 중간",
+        "url": "https://www.openbible.info/geo/"
+      }
+    ],
+    "modern": {
+      "nameKo": "알-람과 베이틴 사이",
+      "nameEn": "between al-Ram and Beitin",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "정확한 위치 미상. 대략적 위치."
+    }
+  },
+  {
+    "id": "mount-tabor",
+    "nameKo": "다볼 산",
+    "nameEn": "Mount Tabor",
+    "kind": "mountain",
+    "coord": [
+      35.392917,
+      32.68625
+    ],
+    "certainty": "known",
+    "summary": "이스르엘 골짜기 북동쪽에 우뚝 솟은 산. 바락이 납달리와 스불론 사람 만 명을 모은 곳.",
+    "background": "교회의 성경 사진 22는 다볼 산을 둘러싼 저지대가 이스르엘 골짜기, 곧 에스드랠론 평야이고 나사렛은 산 너머 언덕에 있다고 설명한다. 드보라의 말에 따라 바락은 이곳에 만 명을 모았다가 산에서 내려가 시스라의 군대를 쳤다(삿 4:6–14). 같은 사진 설명은 다볼 산을 구주께서 변형되셨다고 전해지는 곳 가운데 하나로, 또 하나를 헤르몬 산으로 든다.",
+    "photos": [
+      {
+        "file": "הר תבור במבט מדרום מערב.jpg",
+        "author": "Noamdahary",
+        "license": "CC BY-SA 4.0",
+        "caption": "남서쪽에서 본 다볼 산"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 22. 다볼 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-22?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Mount Tabor (Q193785)",
+        "url": "https://www.wikidata.org/wiki/Q193785"
+      }
+    ],
+    "modern": {
+      "nameKo": "다볼 산 (자발 엣-투르)",
+      "nameEn": "Mount Tabor (Jebel et-Tur)",
+      "country": "이스라엘"
+    }
+  },
+  {
+    "id": "kishon",
+    "nameKo": "기손 강",
+    "nameEn": "Kishon River",
+    "kind": "river",
+    "coord": [
+      35.033333,
+      32.816667
+    ],
+    "certainty": "known",
+    "summary": "에스드랠론(이스르엘) 평야의 물을 지중해로 흘려보내는 강. 시스라의 군대가 패한 곳.",
+    "background": "성경 사전은 기손을 에스드랠론 주변 언덕의 물을 지중해로 나르는 강으로 설명하고, 이 강이 두 큰 사건과 이어진다고 한다. 하나는 시스라의 패배(삿 4:7, 13; 5:21)이고, 다른 하나는 엘리야가 바알의 선지자들을 죽인 일(왕상 18:40)이다. 지도의 점은 OpenBible이 표시한 하류, 하이파 부근이다.",
+    "photos": [
+      {
+        "file": "Park Kishon, Haifa 023.JPG",
+        "author": "Hanay",
+        "license": "CC BY-SA 3.0",
+        "caption": "하이파 부근의 기손 강"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Kishon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/kishon?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/5?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Kishon River (Q1743701)",
+        "url": "https://www.wikidata.org/wiki/Q1743701"
+      }
+    ],
+    "modern": {
+      "nameKo": "키숀 강",
+      "nameEn": "Kishon River (Nahal Kishon)",
+      "country": "이스라엘",
+      "note": "지도의 점은 하이파 부근 하류."
+    }
+  },
+  {
     "id": "mount-ebal",
     "nameKo": "에발 산",
     "nameEn": "Mount Ebal",

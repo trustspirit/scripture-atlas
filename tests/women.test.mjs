@@ -1,0 +1,103 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { womenRows, womenErrors, lifeLabel } from '../js/core/women.js';
+import { buildIndex } from '../js/core/query.js';
+import { validate } from '../js/core/validate.js';
+import { legModeRuns as legModes } from '../js/core/journey.js';
+import { loadAllFromDisk } from './helpers.mjs';
+
+const place = (id, coord = [0, 0]) => ({ id, nameKo: id, coord });
+const ev = (id, placeId, year, collection = 'ot') => ({ id, placeId, collection, year });
+const mini = () => {
+  const ds = {
+    places: [place('a'), place('b'), place('lost', null)],
+    events: [ev('e1', 'a', [-1100, -1100]), ev('e2', 'b', null), ev('e3', null, [-1000, -1000]), ev('e4', 'lost', [-1200, -1200]),
+      ev('h1', 'a', [1843, 1843], 'history')],
+    journeys: [], hymns: [], saints: [],
+    women: [
+      { id: 'w1', nameKo: '가', nameEn: 'A', collection: 'ot', summary: 's', eventIds: ['e2', 'e1', 'e3', 'e4', 'gone'] },
+      { id: 'w2', nameKo: '나', nameEn: 'B', collection: 'history', life: [1822, 1908], lifeCirca: true, summary: 's', eventIds: ['h1'] },
+    ],
+  };
+  return { ds, index: buildIndex(ds) };
+};
+const state = (patch = {}) => ({ collections: new Set(['ot', 'history']), yearRange: null, ...patch });
+
+test('womenRows: file order, each with her placed events oldest first, undated last', () => {
+  const { ds, index } = mini();
+  const rows = womenRows(ds, index, state());
+  assert.deepEqual(rows.map(r => r.woman.id), ['w1', 'w2']);
+  // e3 (no place) and the unknown id drop out; e4 stays (its place exists, even off the map); undated e2 last
+  assert.deepEqual(rows[0].stops.map(s => s.event.id), ['e4', 'e1', 'e2']);
+});
+
+test('womenRows: her collection must be on; era range filters by life, else by her dated events', () => {
+  const { ds, index } = mini();
+  assert.deepEqual(womenRows(ds, index, state({ collections: new Set(['ot']) })).map(r => r.woman.id), ['w1']);
+  assert.deepEqual(womenRows(ds, index, state({ yearRange: [1900, 1950] })).map(r => r.woman.id), ['w2']);
+  assert.deepEqual(womenRows(ds, index, state({ yearRange: [-1150, -1050] })).map(r => r.woman.id), ['w1']);
+  assert.deepEqual(womenRows(ds, index, state({ yearRange: [-500, 0] })), []);
+  assert.deepEqual(womenRows({ ...ds, women: undefined }, index, state()), []);
+});
+
+test('lifeLabel: none, exact and approximate', () => {
+  assert.equal(lifeLabel({}), '');
+  assert.equal(lifeLabel({ life: [1804, 1879] }), '1804–1879');
+  assert.equal(lifeLabel({ life: [1822, 1908], lifeCirca: true }), '약 1822–1908');
+});
+
+test('womenErrors: names, collection, life and the ids it points at', () => {
+  const ok = {
+    id: 'w', nameKo: '가', nameEn: 'A', collection: 'ot', summary: 's', eventIds: ['e1'],
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/x?lang=kor', sources: [{ label: 'x', url: 'https://x' }],
+  };
+  const ids = { collectionIds: new Set(['ot']), eventIds: new Set(['e1']), journeyIds: new Set(['j']) };
+  assert.deepEqual(womenErrors([ok], ids), []);
+  assert.deepEqual(womenErrors([{ ...ok, journeyIds: ['j'], life: [1800, 1880], lifeCirca: true }], ids), []);
+  assert.deepEqual(womenErrors([{ ...ok, collection: 'zz' }], ids), ['unknown collection: zz in w']);
+  assert.deepEqual(womenErrors([{ ...ok, eventIds: ['nope'] }], ids), ['unknown event: nope in w']);
+  assert.deepEqual(womenErrors([{ ...ok, eventIds: [] }], ids), ['no eventIds: w']);
+  assert.deepEqual(womenErrors([{ ...ok, journeyIds: ['nope'] }], ids), ['unknown journey: nope in w']);
+  assert.deepEqual(womenErrors([{ ...ok, life: [1880, 1800] }], ids), ['invalid life: w']);
+  assert.deepEqual(womenErrors([{ ...ok, lifeCirca: true }], ids), ['invalid lifeCirca: w']);
+  assert.deepEqual(womenErrors([{ ...ok, url: 'https://example.com' }], ids), ['invalid url: w']);
+  assert.deepEqual(womenErrors([{ ...ok, sources: [] }], ids), ['no sources: w']);
+  assert.deepEqual(womenErrors([ok, ok], ids), ['duplicate woman: w']);
+  assert.deepEqual(womenErrors({}, ids), ['invalid women']);
+});
+
+test('on disk: the women of scripture and Church history, all valid, scripture first', () => {
+  const ds = loadAllFromDisk('.');
+  assert.deepEqual(validate(ds), []);
+  const names = ds.women.map(w => w.nameKo);
+  for (const n of ['드보라', '에스더', '한나', '마리아', '막달라 마리아', '리브가', '라헬',
+    '에머 스미스', '루시 맥 스미스', '엘리자 알 스노우', '메리 필딩 스미스', '제인 매닝 제임스']) assert.ok(names.includes(n), n);
+  const firstHistory = ds.women.findIndex(w => w.collection === 'history');
+  assert.ok(ds.women.slice(firstHistory).every(w => w.collection === 'history'));
+  // the Relief Society organization is reused, not duplicated
+  const rs = ds.events.filter(e => /상호부조회 조직/.test(e.title));
+  assert.deepEqual(rs.map(e => e.id), ['dc-relief-society-organized']);
+  for (const id of ['woman-emma-smith', 'woman-eliza-r-snow']) {
+    assert.ok(ds.women.find(w => w.id === id).eventIds.includes('dc-relief-society-organized'), id);
+  }
+});
+
+test('on disk: Jane Manning James 1843 — Wilton, canal to Buffalo, then on foot by Peoria to Nauvoo', () => {
+  const ds = loadAllFromDisk('.');
+  const j = ds.journeys.find(x => x.id === 'jmj-journey-1843');
+  assert.deepEqual(j.stops.map(s => s.placeId), ['wilton-ct', 'buffalo-ny', 'peoria-il', 'nauvoo-il']);
+  assert.ok(legModes(j.stops[0]).includes('river'), 'the canal leg is by boat');
+  assert.deepEqual(legModes(j.stops[1]), ['land']);
+  assert.deepEqual(legModes(j.stops[2]), ['land']);
+  for (const s of j.stops) assert.ok(ds.events.find(e => e.id === s.eventId), s.eventId);
+  // Buffalo carries both Lucy Mack Smith's 1831 ice and the Mannings' 1843 refusal
+  assert.deepEqual(ds.events.filter(e => e.placeId === 'buffalo-ny').map(e => e.id).sort(), ['jmj-buffalo-1843', 'lms-buffalo-1831']);
+});
+
+test('on disk: Rachel joins Jacob’s journey between Bethel and Hebron', () => {
+  const ds = loadAllFromDisk('.');
+  const j = ds.journeys.find(x => x.id === 'ot-jacob');
+  const i = j.stops.findIndex(s => s.eventId === 'rachel-bethlehem');
+  assert.equal(j.stops[i - 1].eventId, 'jacob-bethel-return');
+  assert.equal(j.stops[i + 1].placeId, 'hebron');
+});

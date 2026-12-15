@@ -4453,6 +4453,140 @@
     }
   },
   {
+    "id": "wilton-ct",
+    "nameKo": "윌턴",
+    "nameEn": "Wilton, Connecticut",
+    "kind": "city",
+    "coord": [
+      -73.43333,
+      41.2
+    ],
+    "certainty": "known",
+    "summary": "제인 매닝 제임스가 태어나 자란 코네티컷주의 마을. 1843년 그녀의 일행이 나부를 향해 떠난 곳.",
+    "background": "교회 역사 주제는 제인 엘리자베스 매닝이 코네티컷주에서 자유민인 아프리카계 미국인 부부의 자녀로 태어났다고 한다. 「엔사인」(1979)은 그녀가 윌턴에서 태어났고, 1843년 개종자들이 함께 윌턴을 떠나 뉴욕주 버펄로로 갔다고 기록한다. 그녀는 1842~1843년 겨울에 가족 몇 명과 함께 침례를 받았다.",
+    "photos": [
+      {
+        "file": "WiltonCTTownHallFront11112007.JPG",
+        "author": "Noroton",
+        "license": "Public domain",
+        "caption": "윌턴 타운 홀"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」(영문) 1979년 8월: “Jane Manning James: Black Saint, 1847 Pioneer”",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/08/jane-manning-james-black-saint-1847-pioneer?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Wilton, Connecticut (Q2396722)",
+        "url": "https://www.wikidata.org/wiki/Q2396722"
+      }
+    ],
+    "modern": {
+      "nameKo": "윌턴",
+      "nameEn": "Wilton",
+      "country": "미국",
+      "note": "코네티컷주"
+    }
+  },
+  {
+    "id": "buffalo-ny",
+    "nameKo": "버펄로",
+    "nameEn": "Buffalo, New York",
+    "kind": "city",
+    "coord": [
+      -78.87806,
+      42.88639
+    ],
+    "certainty": "known",
+    "summary": "이리 호에 면한 뉴욕주의 항구 도시. 1831년 루시 맥 스미스의 일행이 얼음이 풀리기를 기다렸고, 1843년 제인 매닝의 가족이 배에서 내려 걷기 시작한 곳.",
+    "background": "1831년 5월 페이에트를 떠난 성도 약 80명은 운하를 거쳐 버펄로에 이르렀으나 항구가 얼음에 막혀 있었다. 루시 맥 스미스는 불평하는 일행에게 하나님을 신뢰하라고 권했고, 얼음이 갈라지자 배는 오하이오의 페어포트로 건너갔다(「성도들」 1권 11장, 교회 역사가 출판부 At the Pulpit). 1843년에는 제인 매닝의 가족이 이곳에서 배 운임을 먼저 내라는 요구를 받고 배에 오르지 못해, 나부까지 걸어가기 시작했다(「엔사인」 1979, 「프렌드」 2017).",
+    "photos": [
+      {
+        "file": "Buffalo, NY skyline.jpg",
+        "author": "Quintin Soloviev",
+        "license": "CC BY 4.0",
+        "caption": "오늘날의 버펄로 시내"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사가 출판부: At the Pulpit 1장 “Where Is Your Confidence in God?” (영문)",
+        "url": "https://www.churchhistorianspress.org/at-the-pulpit/part-1/chapter-1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 11장 “나의 율법을 받으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」(영문) 1979년 8월: “Jane Manning James: Black Saint, 1847 Pioneer”",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/08/jane-manning-james-black-saint-1847-pioneer?lang=eng"
+      },
+      {
+        "label": "교회 · 「프렌드」(영문) 2017년 10월: “Jane’s Journey”",
+        "url": "https://www.churchofjesuschrist.org/study/friend/2017/10/janes-journey?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Buffalo, New York (Q40435)",
+        "url": "https://www.wikidata.org/wiki/Q40435"
+      }
+    ],
+    "modern": {
+      "nameKo": "버펄로",
+      "nameEn": "Buffalo",
+      "country": "미국",
+      "note": "뉴욕주"
+    }
+  },
+  {
+    "id": "peoria-il",
+    "nameKo": "피오리아",
+    "nameEn": "Peoria, Illinois",
+    "kind": "city",
+    "coord": [
+      -89.59056,
+      40.69278
+    ],
+    "certainty": "known",
+    "summary": "1843년 걸어서 나부로 가던 제인 매닝의 가족이 자유민 증명서를 요구받은 일리노이주의 도시.",
+    "background": "교회 역사 주제에 따르면 일리노이주 피오리아에서 지방 당국은 매닝 가족을 도망한 노예로 의심해 자유민 신분증을 보여 달라고 요구했다. 「엔사인」(1979)은 당국이 그들을 감옥에 가두겠다고 위협했으나, 그들이 노예였던 적이 없음을 설명한 뒤에야 길을 계속 갈 수 있었다고 기록한다.",
+    "photos": [
+      {
+        "file": "Peoria City Hall.JPG",
+        "author": "MagentaGreen",
+        "license": "CC BY-SA 2.5",
+        "caption": "피오리아 시청"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」(영문) 1979년 8월: “Jane Manning James: Black Saint, 1847 Pioneer”",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/08/jane-manning-james-black-saint-1847-pioneer?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Peoria, Illinois (Q233129)",
+        "url": "https://www.wikidata.org/wiki/Q233129"
+      }
+    ],
+    "modern": {
+      "nameKo": "피오리아",
+      "nameEn": "Peoria",
+      "country": "미국",
+      "note": "일리노이주"
+    }
+  },
+  {
     "id": "boston-ma",
     "nameKo": "보스턴",
     "nameEn": "Boston, Massachusetts",

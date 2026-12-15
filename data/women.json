@@ -1,0 +1,358 @@
+[
+  {
+    "id": "woman-sarah",
+    "nameKo": "사라",
+    "nameEn": "Sarah",
+    "collection": "ot",
+    "summary": "아브라함의 첫째 아내. 노년에 이삭의 어머니가 되었고 헤브론 막벨라 굴에 묻혔다.",
+    "eventIds": [
+      "sarah-machpelah"
+    ],
+    "journeyIds": [
+      "ot-abraham"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sarah?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 사라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sarah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-rebekah",
+    "nameKo": "리브가",
+    "nameEn": "Rebekah",
+    "collection": "ot",
+    "summary": "이삭의 아내이자 에서와 야곱의 어머니. 우물가에서 아브라함의 종을 만나 스스로 가겠다고 대답했다.",
+    "eventIds": [
+      "rebekah-haran-well",
+      "jacob-leaves-beersheba"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rebekah?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 리브가",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rebekah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Rebekah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rebekah?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "woman-rachel",
+    "nameKo": "라헬",
+    "nameEn": "Rachel",
+    "collection": "ot",
+    "summary": "야곱이 사랑한 아내이자 요셉과 베냐민의 어머니. 베들레헴 길에 묻혔다.",
+    "eventIds": [
+      "jacob-haran",
+      "rachel-bethlehem"
+    ],
+    "journeyIds": [
+      "ot-jacob"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rachel?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 라헬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rachel?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Rachel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rachel?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "woman-deborah",
+    "nameKo": "드보라",
+    "nameEn": "Deborah",
+    "collection": "ot",
+    "summary": "이스라엘을 재판한 여선지자. 바락에게 용기를 주어 시스라의 군대를 물리쳤다.",
+    "eventIds": [
+      "deborah-judges",
+      "barak-tabor",
+      "sisera-kishon"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/deborah?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 드보라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/deborah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Deborah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/deborah?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "woman-ruth",
+    "nameKo": "룻",
+    "nameEn": "Ruth",
+    "collection": "ot",
+    "summary": "시어머니 나오미를 따라 베들레헴으로 온 모압 여인. 보아스와 결혼해 낳은 오벳을 통해 다윗과 그리스도의 조상이 되었다.",
+    "eventIds": [
+      "elimelech-to-moab",
+      "ruth-in-moab",
+      "ruth-in-bethlehem"
+    ],
+    "journeyIds": [
+      "ot-ruth"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ruth?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 룻",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ruth?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-hannah",
+    "nameKo": "한나",
+    "nameEn": "Hannah",
+    "collection": "ot",
+    "summary": "실로에서 기도하여 사무엘을 얻고, 그를 평생 여호와께 드린 어머니.",
+    "eventIds": [
+      "hannah-prays-shiloh",
+      "samuel-born-ramah",
+      "hannah-brings-samuel"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hannah?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 한나",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hannah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hannah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hannah?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "woman-esther",
+    "nameKo": "에스더",
+    "nameEn": "Esther",
+    "collection": "ot",
+    "summary": "수산 궁의 왕후로서 목숨을 걸고 왕 앞에 나아가 자기 민족을 구한 신앙의 여인.",
+    "eventIds": [
+      "esther-queen-susa",
+      "esther-before-king"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esther?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 에스더",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esther?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-mary",
+    "nameKo": "마리아",
+    "nameEn": "Mary, mother of Jesus",
+    "collection": "nt",
+    "summary": "예수 그리스도의 어머니. 나사렛에서 천사의 말을 받아들였고 십자가 곁에도 서 있었다.",
+    "eventIds": [
+      "mary-annunciation",
+      "jesus-birth",
+      "flight-to-egypt",
+      "return-to-nazareth",
+      "jesus-temple-age-twelve",
+      "water-into-wine",
+      "crucifixion"
+    ],
+    "journeyIds": [
+      "jesus-childhood",
+      "nt-jesus-age-twelve"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-mother-of-jesus?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 마리아, 예수의 어머니",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-mother-of-jesus?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mary",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mary?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "woman-mary-magdalene",
+    "nameKo": "막달라 마리아",
+    "nameEn": "Mary Magdalene",
+    "collection": "nt",
+    "summary": "갈릴리에서 예수님을 섬긴 제자. 부활하신 주님을 처음 뵈었다.",
+    "eventIds": [
+      "mary-magdalene-galilee",
+      "crucifixion",
+      "resurrection"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 마리아, 막달라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-lucy-mack-smith",
+    "nameKo": "루시 맥 스미스",
+    "nameEn": "Lucy Mack Smith",
+    "collection": "history",
+    "life": [
+      1775,
+      1856
+    ],
+    "summary": "선지자 조셉 스미스의 어머니. 뉴욕의 성도들을 이끌고 오하이오로 갔고, 가족의 역사를 기록했다.",
+    "eventIds": [
+      "js-birth-sharon",
+      "lms-buffalo-1831",
+      "lms-history-nauvoo"
+    ],
+    "journeyIds": [
+      "pgp-smith-family-move",
+      "dc-westward-gathering"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 루시 맥 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사가 출판부: At the Pulpit 1장 “Where Is Your Confidence in God?” (영문)",
+        "url": "https://www.churchhistorianspress.org/at-the-pulpit/part-1/chapter-1"
+      }
+    ]
+  },
+  {
+    "id": "woman-emma-smith",
+    "nameKo": "에머 스미스",
+    "nameEn": "Emma Smith",
+    "collection": "history",
+    "life": [
+      1804,
+      1879
+    ],
+    "summary": "조셉 스미스의 아내. 교리와 성약 25편에서 “택함을 받은 여인”으로 불렸고(교성 25:3), 첫 찬송가집을 펴냈으며 나부 상호부조회의 첫 회장이었다.",
+    "eventIds": [
+      "emma-birth-harmony",
+      "js-harmony-hale",
+      "dc-sections-24-26",
+      "emma-hymnbook-kirtland",
+      "dc-relief-society-organized",
+      "emma-nauvoo-ordinances-1843"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 에머 헤일 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-eliza-r-snow",
+    "nameKo": "엘리자 알 스노우",
+    "nameEn": "Eliza R. Snow",
+    "collection": "history",
+    "life": [
+      1804,
+      1887
+    ],
+    "summary": "“시온의 시인”. 나부 상호부조회의 서기였고, 유타에서 와드마다 상호부조회를 세우도록 도왔다.",
+    "eventIds": [
+      "eliza-kirtland",
+      "dc-relief-society-organized",
+      "eliza-relief-society-utah"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 엘리자 알 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-mary-fielding-smith",
+    "nameKo": "메리 필딩 스미스",
+    "nameEn": "Mary Fielding Smith",
+    "collection": "history",
+    "summary": "캐나다에서 개종한 영국 출신 여성. 하이럼 스미스의 아내이자 조셉 에프 스미스의 어머니.",
+    "eventIds": [
+      "mfs-canada-conversion",
+      "mfs-kirtland-marriage",
+      "jfs-birth-far-west",
+      "mfs-liberty-jail-1839",
+      "emma-nauvoo-ordinances-1843"
+    ],
+    "journeyIds": [
+      "dc-pratt-canada-mission-1836"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 42장 “어깨를 맞대고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-jane-manning-james",
+    "nameKo": "제인 매닝 제임스",
+    "nameEn": "Jane Manning James",
+    "collection": "history",
+    "life": [
+      1822,
+      1908
+    ],
+    "lifeCirca": true,
+    "summary": "배를 타지 못하자 가족을 이끌고 걸어서 나부에 온 흑인 후기 성도 개척자.",
+    "eventIds": [
+      "jmj-wilton-1843",
+      "jmj-buffalo-1843",
+      "jmj-peoria-1843",
+      "jmj-nauvoo-1843",
+      "jmj-salt-lake-1847"
+    ],
+    "journeyIds": [
+      "jmj-journey-1843"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 5장 “숨 막히게 무거운 마음”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor"
+      }
+    ]
+  }
+]
