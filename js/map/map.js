@@ -976,16 +976,38 @@ function addPortalLayers(map) {
   map.addLayer(label('portal-label-low', 'label-low', ['interpolate', ['linear'], ['zoom'], 0.5, 10.5, PORTAL_LOW_ZOOM, 12], { maxzoom: PORTAL_LOW_ZOOM }));
 }
 
+// Phones: a one-line pill with small type and a thinner bracket, so the portal does not take over a
+// narrow map. Wide screens keep the two-line box.
+const PORTAL_SIZE = {
+  wide: { field: ['get', 'text'], size: 13, low: ['interpolate', ['linear'], ['zoom'], 0.5, 10.5, PORTAL_LOW_ZOOM, 12], pad: [5, 9, 5, 9], line: 1.6 },
+  compact: { field: ['get', 'short'], size: 12, low: 11, pad: [3, 7, 3, 7], line: 1.1 },
+};
+function applyPortalSize(map, compact) {
+  const ps = portalState(map);
+  const key = compact ? 'compact' : 'wide';
+  if (ps.sized === key) return;
+  ps.sized = key;
+  const z = PORTAL_SIZE[key];
+  for (const layer of ['portal-label', 'portal-label-low']) {
+    map.setLayoutProperty(layer, 'text-field', z.field);
+    map.setLayoutProperty(layer, 'text-size', layer === 'portal-label' ? z.size : z.low);
+    map.setLayoutProperty(layer, 'icon-text-fit-padding', z.pad);
+  }
+  map.setPaintProperty('portal-line', 'line-width', z.line);
+}
+
 /**
  * Shows or hides the portal (fades; instant under reduced motion). `onClick(e)` is called with the
  * map click event. Safe before the style is ready.
  */
-export function setPortal(map, { visible, onClick } = {}) {
+export function setPortal(map, { visible, onClick, compact } = {}) {
   const ps = portalState(map);
   if (onClick) ps.onClick = onClick;
-  ps.on = !!visible;
+  if (visible !== undefined) ps.on = !!visible;
+  if (compact !== undefined) ps.compact = !!compact;
   whenReady(map, () => {
     addPortalLayers(map);
+    applyPortalSize(map, ps.compact);
     const t = { duration: reducedMotion() ? 0 : 240, delay: 0 };
     const op = ps.on ? 1 : 0;
     for (const [layer, props] of [['portal-line', ['line-opacity']], ['portal-label', ['text-opacity', 'icon-opacity']], ['portal-label-low', ['text-opacity', 'icon-opacity']]]) {

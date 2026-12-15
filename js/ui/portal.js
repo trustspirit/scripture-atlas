@@ -13,9 +13,13 @@ import { mapPadding, isMobile } from './layout.js';
 /** `enter({lngLat, point})` is called when the portal is clicked. */
 export function mountPortal({ store, index, map, enter }) {
   let shown = null;
+  let shownCompact = null;
   let raf = 0;
   const arrow = el('span', { class: 'portal-cue__arrow', 'aria-hidden': 'true' });
-  const cue = el('button', { type: 'button', class: 'portal-cue', hidden: true }, [arrow, el('span', {}, ['미 대륙 · 몰몬경 개략도'])]);
+  // phones show the short label (CSS): a small tab instead of a wide button
+  const cue = el('button', { type: 'button', class: 'portal-cue', hidden: true }, [
+    arrow, el('span', { class: 'portal-cue__long' }, ['미 대륙 · 몰몬경 개략도']), el('span', { class: 'portal-cue__short' }, ['몰몬경']),
+  ]);
   cue.addEventListener('click', () => enter({}));
   map.getContainer().append(cue);
   // keyboard twin of the GL portal, shown only while the portal is
@@ -58,9 +62,11 @@ export function mountPortal({ store, index, map, enter }) {
     placeCue(s.surface === 'map' && !s.player && !crowded ? portalCue(v, map.getZoom(), opts) : null);
     const on = portalVisible(v, map.getZoom(), opts);
     keyBox.hidden = !(on && s.surface === 'map' && !s.player);
-    if (on === shown) return;
+    const compact = isMobile();
+    if (on === shown && compact === shownCompact) return;
     shown = on;
-    setPortal(map, { visible: on });
+    shownCompact = compact;
+    setPortal(map, { visible: on, compact });
   }
   const schedule = () => { if (!raf) raf = requestAnimationFrame(update); };
   setPortal(map, {

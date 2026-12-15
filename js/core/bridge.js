@@ -18,6 +18,8 @@ export const PORTAL_MAX_ZOOM = 4.2;
 export const PORTAL_TEXT = '몰몬경 미 대륙 · 개략도로 보기';
 /** The label as drawn on the map (two lines). */
 export const PORTAL_LINES = ['몰몬경 미 대륙', '개략도로 보기  →'];
+/** The label on phones: one short line, so the box stays small on a narrow map. */
+export const PORTAL_SHORT = '몰몬경 개략도 →';
 
 // A ")" bracket at sea in the Atlantic, from south of Greenland to the Drake Passage. Every waypoint
 // (and the smoothed curve between them) was checked against OpenMapTiles water at zoom 6–7.
@@ -40,8 +42,8 @@ export function portalGeoJSON() {
     type: 'FeatureCollection',
     features: [
       { type: 'Feature', properties: { part: 'bracket' }, geometry: { type: 'LineString', coordinates: [HOOK_TOP, ...smoothPath(BRACKET, 10), HOOK_BOTTOM] } },
-      { type: 'Feature', properties: { part: 'label', text: PORTAL_LINES.join('\n') }, geometry: { type: 'Point', coordinates: PORTAL_ANCHOR } },
-      { type: 'Feature', properties: { part: 'label-low', text: PORTAL_LINES.join('\n') }, geometry: { type: 'Point', coordinates: PORTAL_ANCHOR_LOW } },
+      { type: 'Feature', properties: { part: 'label', text: PORTAL_LINES.join('\n'), short: PORTAL_SHORT }, geometry: { type: 'Point', coordinates: PORTAL_ANCHOR } },
+      { type: 'Feature', properties: { part: 'label-low', text: PORTAL_LINES.join('\n'), short: PORTAL_SHORT }, geometry: { type: 'Point', coordinates: PORTAL_ANCHOR_LOW } },
     ],
   };
 }

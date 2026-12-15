@@ -200,3 +200,11 @@ test('history entries bring the landfall back on the schematic only', () => {
   assert.equal(bridgeFromHistory({ surface: 'schematic' }, 'schematic', sch), null);
   assert.equal(bridgeFromHistory(null, 'schematic', sch), null);
 });
+
+test('portal labels carry a one-line short text for phones', () => {
+  for (const part of ['label', 'label-low']) {
+    const f = portalGeoJSON().features.find(x => x.properties.part === part);
+    assert.equal(f.properties.short, '몰몬경 개략도 →');
+    assert.ok(!f.properties.short.includes('\n'));
+  }
+});
