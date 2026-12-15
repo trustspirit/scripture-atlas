@@ -105,6 +105,7 @@
   },
   {
     "id": "jesus-galilee-ministry",
+    "orderApproximate": true,
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 4장; 누가복음 4~5장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/05?lang=kor"},
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 8장; 마가복음 2~4장; 누가복음 7장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/09?lang=kor"},
@@ -309,6 +310,10 @@
       {
         "label": "교회 · 복음 자료실: 마가복음 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gospels (복음서의 순서는 저자마다 다름)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gospels?lang=eng"
       },
       {
         "label": "교회 · 경전 안내서: 갈릴리",
