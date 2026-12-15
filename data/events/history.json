@@ -3323,5 +3323,36 @@
         "url": "https://rsc.byu.edu/journey-west/journal-5"
       }
     ]
+  },
+  {
+    "id": "dc-harris-anthon",
+    "placeId": "new-york-city",
+    "collection": "history",
+    "year": [
+      1828,
+      1828
+    ],
+    "title": "마틴 해리스가 학자들을 찾아감",
+    "text": "1828년 2월 마틴 해리스는 판에 쓰인 문자 몇 개를 옮겨 적어 뉴욕시로 갔다. 그는 고대 미대륙 문화 학자 새뮤얼 엘 미칠과 컬럼비아 컬리지의 젊은 교수 찰스 안톤을 만났다. 해리스는 안톤이 문자가 진짜라는 증서를 써 주었다가 판을 얻은 경위를 듣고 찢었다고 전했으나, 안톤은 나중에 이를 부인했다. 해리스는 번역의 일이 조셉에게 달려 있다는 확신을 품고 하모니로 돌아왔다.",
+    "refs": [
+      "조역 1:63–65"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 학자들을 찾아간 마틴 해리스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/martin-harriss-consultations-with-scholars?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 5장 “모든 것을 잃다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "IYMg6xWsj-g",
+        "title": "Chapter 4: Martin Harris and the Lost Pages: 1827-1828",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
   }
 ]

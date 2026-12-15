@@ -4889,5 +4889,82 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-harris-scholars-1828",
+    "collection": "history",
+    "title": "마틴 해리스의 학자 방문 (하모니에서 뉴욕시까지, 1828)",
+    "year": [
+      1828,
+      1828
+    ],
+    "summary": "1828년 2월 마틴 해리스는 판의 문자를 옮겨 적은 종이를 들고 하모니를 떠났다. 뉴욕시로 가는 길에 올버니에 들러 루서 브래디시에게 누구를 만나야 할지 물었고, 뉴욕시에서 새뮤얼 엘 미칠과 찰스 안톤을 만난 뒤 하모니로 돌아왔다. 이동 경로는 기록되지 않았다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "harmony-pa",
+        "note": "1828년 2월 문자를 옮겨 적은 종이를 들고 출발",
+        "via": [
+          [
+            -75.4,
+            42.2
+          ],
+          [
+            -74.6,
+            42.5
+          ]
+        ],
+        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "albany-ny",
+        "note": "루서 브래디시를 만나 조언을 구함",
+        "via": [
+          [
+            -73.85,
+            42.25
+          ],
+          [
+            -73.95,
+            41.7
+          ],
+          [
+            -73.95,
+            41.2
+          ]
+        ],
+        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "new-york-city",
+        "eventId": "dc-harris-anthon",
+        "note": "새뮤얼 엘 미칠과 찰스 안톤을 만남",
+        "via": [
+          [
+            -74.6,
+            41.1
+          ],
+          [
+            -75.3,
+            41.5
+          ]
+        ],
+        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "harmony-pa",
+        "note": "확신을 품고 돌아와 조셉에게 학자들과 나눈 이야기를 전함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 학자들을 찾아간 마틴 해리스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/martin-harriss-consultations-with-scholars?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 5장 “모든 것을 잃다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor"
+      }
+    ]
   }
 ]
