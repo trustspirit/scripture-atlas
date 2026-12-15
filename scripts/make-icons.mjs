@@ -27,7 +27,7 @@ const browser = await chromium.launch({ channel: 'chrome' });
 for (const [file, src, size] of PNGS) {
   // a fresh page per size: resizing one page between shots can leave the old viewport for the screenshot
   const page = await browser.newPage({ viewport: { width: size, height: size }, deviceScaleFactor: 1 });
-  const svg = svgs[src].replace('width="512" height="512"', `width="${size}" height="${size}"`);
+  const svg = svgs[src].replace(/width="\d+" height="\d+"/, `width="${size}" height="${size}"`);
   await page.setContent(`<!doctype html><style>html,body{margin:0}svg{display:block}</style>${svg}`);
   await page.screenshot({ path: join(out, file), clip: { x: 0, y: 0, width: size, height: size } });
   await page.close();
