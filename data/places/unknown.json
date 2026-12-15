@@ -57,6 +57,30 @@
         "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
         "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
       }
+    ],
+    "proposals": [
+      {
+        "model": "메소아메리카 제한 모델",
+        "by": "존 엘 소렌슨",
+        "locationKo": "과테말라 고지대",
+        "sources": [
+          {
+            "label": "BYU · Matthew Roper, \"A preview from Sorenson's Mormon's Codex: Pre-Columbian figurines from highland Guatemala\", Maxwell Institute (2013) (영문)",
+            "url": "https://mi.byu.edu/a-preview-from-sorensons-mormons-codex-1-2"
+          }
+        ]
+      },
+      {
+        "model": "반구 모델 (19세기)",
+        "by": "올슨 프랫을 따른 19세기 견해",
+        "locationKo": "남아메리카 북부",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"Book of Mormon Geographies\", BYU Studies 60:3 (영문)",
+            "url": "https://byustudies.byu.edu/article/book-of-mormon-geographies"
+          }
+        ]
+      }
     ]
   },
   {
@@ -108,6 +132,52 @@
         "youtubeId": "pezQ82XAzko",
         "title": "앨마가 제이라헤믈라의 교회에 질서를 세우다 | 앨마서 5장",
         "channel": "예수 그리스도 교회"
+      }
+    ],
+    "proposals": [
+      {
+        "model": "메소아메리카 제한 모델",
+        "by": "존 엘 소렌슨",
+        "locationKo": "멕시코 치아파스주의 중앙 저지대(Central Depression of Chiapas)",
+        "sources": [
+          {
+            "label": "BYU · Matthew Roper, \"Final preview from Sorenson's Mormon's Codex: The flight of the Nephites\", Maxwell Institute (2013) (영문)",
+            "url": "https://mi.byu.edu/final-preview-from-sorensons-mormons-codex-on-the-flight-of-the-nephites"
+          }
+        ]
+      },
+      {
+        "model": "메소아메리카 제한 모델",
+        "by": "재닛 에프 힐턴·존 엘 힐턴",
+        "locationKo": "멕시코–과테말라 국경에 걸친 그리할바강(산미겔강) 유역 남단. 만타이 땅, 시돈 강과 함께 이 일대로 본다.",
+        "sources": [
+          {
+            "label": "BYU · Janet F. Hilton, John L. Hilton, \"A Correlation of the Sidon River and the Lands of Manti and Zarahemla with the Southern End of the Rio Grijalva (San Miguel)\", Journal of Book of Mormon Studies 1:1 (1992) (영문)",
+            "url": "https://scholarsarchive.byu.edu/jbms/vol1/iss1/8/"
+          }
+        ]
+      },
+      {
+        "model": "반구 모델 (19세기)",
+        "by": "올슨 프랫을 따른 19세기 견해",
+        "locationKo": "남아메리카 북부",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"Book of Mormon Geographies\", BYU Studies 60:3 (영문)",
+            "url": "https://byustudies.byu.edu/article/book-of-mormon-geographies"
+          }
+        ]
+      },
+      {
+        "model": "하트랜드 모델",
+        "by": "로드 엘 멜드럼 등",
+        "locationKo": "일리노이주 나부 맞은편, 미시시피강 건너편 땅",
+        "sources": [
+          {
+            "label": "기타 · Joseph Smith Foundation, \"Mississippi and River Sidon Connection\" (로드 엘 멜드럼의 글 인용, 하트랜드 모델 지지 단체) (영문)",
+            "url": "https://josephsmithfoundation.org/mississippi-and-river-sidon-connection/"
+          }
+        ]
       }
     ]
   },
@@ -210,6 +280,41 @@
       {
         "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
         "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ],
+    "proposals": [
+      {
+        "model": "메소아메리카 제한 모델",
+        "by": "존 엘 소렌슨",
+        "locationKo": "그리할바강 유역 (멕시코 치아파스주)",
+        "sources": [
+          {
+            "label": "BYU · Matthew Roper, \"Final preview from Sorenson's Mormon's Codex: The flight of the Nephites\", Maxwell Institute (2013) (영문)",
+            "url": "https://mi.byu.edu/final-preview-from-sorensons-mormons-codex-on-the-flight-of-the-nephites"
+          }
+        ]
+      },
+      {
+        "model": "메소아메리카 제한 모델",
+        "by": "재닛 에프 힐턴·존 엘 힐턴",
+        "locationKo": "그리할바강(산미겔강) 상류 남단, 멕시코–과테말라 국경 일대",
+        "sources": [
+          {
+            "label": "BYU · Janet F. Hilton, John L. Hilton, \"A Correlation of the Sidon River and the Lands of Manti and Zarahemla with the Southern End of the Rio Grijalva (San Miguel)\", Journal of Book of Mormon Studies 1:1 (1992) (영문)",
+            "url": "https://scholarsarchive.byu.edu/jbms/vol1/iss1/8/"
+          }
+        ]
+      },
+      {
+        "model": "하트랜드 모델",
+        "by": "로드 엘 멜드럼",
+        "locationKo": "미시시피강 수계(지류 포함)",
+        "sources": [
+          {
+            "label": "기타 · Joseph Smith Foundation, \"Mississippi and River Sidon Connection\" (로드 엘 멜드럼의 글 인용, 하트랜드 모델 지지 단체) (영문)",
+            "url": "https://josephsmithfoundation.org/mississippi-and-river-sidon-connection/"
+          }
+        ]
       }
     ]
   },
@@ -450,7 +555,73 @@
         "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
         "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
       }
-    ]
+    ],
+    "proposals": [
+      {
+        "model": "메소아메리카 제한 모델",
+        "by": "존 엘 소렌슨",
+        "locationKo": "작은 지협(테우안테펙 지협) 곁의 땅",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"Cumorah and the Limited Mesoamerican Theory\", Religious Educator 10:2 (2009) (영문)",
+            "url": "https://rsc.byu.edu/vol-10-no-2-2009/cumorah-limited-mesoamerican-theory"
+          }
+        ]
+      },
+      {
+        "model": "메소아메리카 제한 모델",
+        "feature": "작은 지협",
+        "by": "존 엘 소렌슨",
+        "locationKo": "멕시코 남부의 테우안테펙 지협",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"The Narrow Neck of Land\", Religious Educator 9:3 (2008) (영문)",
+            "url": "https://rsc.byu.edu/vol-9-no-3-2008/narrow-neck-land"
+          },
+          {
+            "label": "BYU · Matthew P. Roper, \"Plausibility, Probability, and the Cumorah Question\", Religious Educator 10:2 (2009) (영문)",
+            "url": "https://rsc.byu.edu/vol-10-no-2-2009/plausibility-probability-cumorah-question"
+          }
+        ]
+      },
+      {
+        "model": "반구 모델 (19세기)",
+        "feature": "작은 지협",
+        "by": "올슨 프랫을 따른 19세기 견해",
+        "locationKo": "다리엔 지협(오늘날 파나마)",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"Book of Mormon Geographies\", BYU Studies 60:3 (영문)",
+            "url": "https://byustudies.byu.edu/article/book-of-mormon-geographies"
+          }
+        ]
+      },
+      {
+        "model": "하트랜드 모델",
+        "feature": "작은 지협",
+        "by": "로드 엘 멜드럼 등",
+        "locationKo": "미시간호(본문의 서편 바다로 봄)와 그 동쪽의 멀지 않은 한 지점 사이의 짧은 땅",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"Book of Mormon Geographies\", BYU Studies 60:3 (영문)",
+            "url": "https://byustudies.byu.edu/article/book-of-mormon-geographies"
+          }
+        ]
+      },
+      {
+        "model": "개별 제안",
+        "feature": "작은 지협",
+        "by": "앤드루 에이치 헤지스",
+        "locationKo": "파나마(또는 코스타리카) 일대의 더 좁은 지협. 거리만 맞춰 본 제안이며 고고학 검토가 더 필요하다고 스스로 밝힌다.",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"The Narrow Neck of Land\", Religious Educator 9:3 (2008) (영문)",
+            "url": "https://rsc.byu.edu/vol-9-no-3-2008/narrow-neck-land"
+          }
+        ]
+      }
+    ],
+    "proposalsNote": "작은 지협은 따로 카드가 없어, 본문이 풍요 땅과 황무 땅 사이에 있다고 한 작은 지협(앨 22:32)에 대한 제안을 이 카드에 함께 싣습니다."
   },
   {
     "id": "land-of-desolation",
@@ -576,7 +747,54 @@
         "label": "교회 · 경전 안내서: 쿠모라 산",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cumorah-hill?lang=kor"
       }
-    ]
+    ],
+    "proposals": [
+      {
+        "model": "메소아메리카 제한 모델",
+        "by": "데이비드 에이 팔머·존 엘 소렌슨",
+        "locationKo": "멕시코 베라크루스주 남부의 세로 비히아(Cerro Vigía). 이 견해를 지지하는 매슈 피 로퍼도 이것으로 증명되지는 않는다고 밝힌다.",
+        "sources": [
+          {
+            "label": "BYU · Matthew P. Roper, \"Plausibility, Probability, and the Cumorah Question\", Religious Educator 10:2 (2009) (영문)",
+            "url": "https://rsc.byu.edu/vol-10-no-2-2009/plausibility-probability-cumorah-question"
+          }
+        ]
+      },
+      {
+        "model": "반구 모델 (19세기)",
+        "by": "올슨 프랫을 따른 19세기 견해",
+        "locationKo": "미국 뉴욕주의 쿠모라 산",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"Book of Mormon Geographies\", BYU Studies 60:3 (영문)",
+            "url": "https://byustudies.byu.edu/article/book-of-mormon-geographies"
+          }
+        ]
+      },
+      {
+        "model": "하트랜드 모델",
+        "by": "델버트 더블류 커티스, 로드 엘 멜드럼 등",
+        "locationKo": "미국 뉴욕주의 쿠모라 산",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"Book of Mormon Geographies\", BYU Studies 60:3 (영문)",
+            "url": "https://byustudies.byu.edu/article/book-of-mormon-geographies"
+          }
+        ]
+      },
+      {
+        "model": "개별 제안",
+        "by": "앤드루 에이치 헤지스",
+        "locationKo": "뉴욕주의 언덕 또는 그와 비슷한 북쪽 오지의 언덕도 가능성으로 검토할 만하다고 본다.",
+        "sources": [
+          {
+            "label": "BYU · Andrew H. Hedges, \"Cumorah and the Limited Mesoamerican Theory\", Religious Educator 10:2 (2009) (영문)",
+            "url": "https://rsc.byu.edu/vol-10-no-2-2009/cumorah-limited-mesoamerican-theory"
+          }
+        ]
+      }
+    ],
+    "proposalsNote": "뉴욕주의 쿠모라 산은 조셉 스미스가 판을 받은 곳으로 지도에 따로 있습니다. 그 언덕이 몰몬경의 마지막 전투가 있던 쿠모라인지에 대해서는 아래 제안들 사이에서 의견이 갈립니다."
   },
   {
     "id": "hill-amnihu",
