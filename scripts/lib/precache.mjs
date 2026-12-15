@@ -2,9 +2,10 @@
 // every local file the page names in a <link> or <script> (stylesheet, entry module, the modulepreload
 // and data preload lists kept in step with the code by tests/preload.test.mjs, icons, manifest, the
 // service-worker bootstrap), the manifest's icons, and the version-pinned CDN files the page loads
-// (MapLibre from unpkg, the Pretendard stylesheet from jsDelivr).
+// (MapLibre from unpkg, the Pretendard stylesheet from jsDelivr), and the data fetched only on demand
+// (LAZY_DATA_DIRS: the era overlay, Task 32), so it works offline too once the app is installed.
 // Used by scripts/build-sw.mjs (writes them into sw.js) and tests/pwa.test.mjs (checks sw.js is current).
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 
@@ -30,11 +31,16 @@ const isRemote = (u) => /^[a-z]+:/i.test(u);
 // a CDN URL that pins an exact release (…@5.24.1/…, …@v1.3.9/…): safe to keep until the next release
 const isPinned = (u) => /^https:\/\/[^/]+\/.*@v?\d+\.\d+\.\d+\//.test(u);
 
+/** Folders of JSON the app fetches lazily (not named in index.html); every file in them is precached. */
+export const LAZY_DATA_DIRS = ['data/overlays'];
+
 /** {local, remote}: site-relative paths ('./' is the page itself) and absolute CDN URLs. */
 export function precacheList(root) {
   const html = readFileSync(join(root, 'index.html'), 'utf8');
   const manifest = JSON.parse(readFileSync(join(root, 'manifest.webmanifest'), 'utf8'));
-  const urls = [...pageUrls(html), ...manifest.icons.map(i => i.src)];
+  const lazy = LAZY_DATA_DIRS.flatMap(d => (existsSync(join(root, d))
+    ? readdirSync(join(root, d)).filter(f => f.endsWith('.json')).sort().map(f => `${d}/${f}`) : []));
+  const urls = [...pageUrls(html), ...manifest.icons.map(i => i.src), ...lazy];
   const local = ['./', ...new Set(urls.filter(u => !isRemote(u)))];
   const remote = [...new Set(urls.filter(u => isRemote(u) && isPinned(u)))];
   return { local, remote };

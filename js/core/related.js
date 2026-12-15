@@ -40,6 +40,8 @@ const CHURCH_CHANNELS = [
   'Book of Mormon: Another Testament of Jesus Christ',
   'Bible Videos',
   'Church History',
+  'Church Newsroom', // @churchnewsroom
+  'General Conference of The Church of Jesus Christ', // @churchofjesuschristgeneralconf
   '예수 그리스도 후기 성도 교회', // @churchofjesuschrist_kr
   '예수 그리스도 교회', // @MormonMessagesKOR (Church's Korean channel)
 ];

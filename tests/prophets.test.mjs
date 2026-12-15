@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { prophetRows, prophetErrors, spanLabel } from '../js/core/prophets.js';
+import { prophetRows, prophetErrors, spanLabel, prophetKey, isProphetCurrent } from '../js/core/prophets.js';
 import { buildIndex } from '../js/core/query.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
@@ -38,6 +38,33 @@ test('prophetRows: hidden with the history collection off; era range filters by 
   assert.deepEqual(prophetRows({ ...ds, prophets: undefined }, index, state()), []);
 });
 
+test('isProphetCurrent: only the clicked row or chip is current, not every row on the same place', () => {
+  // seven presidents were born in the Salt Lake Valley: clicking Kimball's name must not mark Grant's, nor Young's 1847 chip
+  const kimball = prophetKey('prophet-spencer-w-kimball');
+  const grant = prophetKey('prophet-heber-j-grant');
+  const youngArrival = prophetKey('prophet-brigham-young', 'dc-salt-lake-arrival');
+  assert.equal(youngArrival, 'prophet-brigham-young:dc-salt-lake-arrival');
+  const pick = { key: kimball, placeId: 'salt-lake-valley' };
+  assert.equal(isProphetCurrent(pick, kimball, 'salt-lake-valley', 'salt-lake-valley'), true);
+  assert.equal(isProphetCurrent(pick, grant, 'salt-lake-valley', 'salt-lake-valley'), false);
+  assert.equal(isProphetCurrent(pick, youngArrival, 'salt-lake-valley', 'salt-lake-valley'), false);
+  // the place was changed elsewhere (map, search): nothing in the group is current
+  assert.equal(isProphetCurrent(pick, kimball, 'salt-lake-valley', 'provo-ut'), false);
+  assert.equal(isProphetCurrent(null, kimball, 'salt-lake-valley', 'salt-lake-valley'), false);
+  // the same event chip under two presidents (Laie temple) stays apart by president
+  const laie = { key: prophetKey('prophet-joseph-f-smith', 'dc-laie-temple'), placeId: 'laie-hi' };
+  assert.equal(isProphetCurrent(laie, prophetKey('prophet-heber-j-grant', 'dc-laie-temple'), 'laie-hi', 'laie-hi'), false);
+});
+
+test('on disk: no two presidents share a row key, and Salt Lake births say 솔트레이크시티', () => {
+  const ds = loadAllFromDisk('.');
+  const keys = ds.prophets.flatMap(p => [prophetKey(p.id), ...p.eventIds.map(e => prophetKey(p.id, e))]);
+  assert.equal(new Set(keys).size, keys.length);
+  const slc = ds.prophets.filter(p => p.birthPlaceId === 'salt-lake-valley');
+  assert.equal(slc.length, 7);
+  for (const p of slc) assert.equal(p.birthLabel, '솔트레이크시티', p.id);
+});
+
 test('spanLabel: closed and open spans', () => {
   assert.equal(spanLabel([1805, 1844]), '1805–1844');
   assert.equal(spanLabel([1932, null]), '1932–');
@@ -61,6 +88,7 @@ test('prophetErrors: names, numbering, spans and the ids it points at', () => {
   assert.deepEqual(prophetErrors([ok, { ...ok, id: 'q' }], ids), ['invalid n: q', 'prophet numbers must run 1..N']);
   assert.deepEqual(prophetErrors([{ ...ok, url: 'https://example.com' }], ids), ['invalid url: p']);
   assert.deepEqual(prophetErrors([{ ...ok, sources: [] }], ids), ['no sources: p']);
+  assert.deepEqual(prophetErrors([{ ...ok, birthLabel: '' }], ids), ['invalid birthLabel: p']);
 });
 
 test('on disk: 18 Presidents of the Church in order, each born at his birthplace with a birth event there', () => {

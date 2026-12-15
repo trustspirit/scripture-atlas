@@ -116,7 +116,7 @@ async function boot() {
   ]);
   mountSheet({ sheet, grab, topbar: $('topbar') });
   // The layers button sits in the top bar; on phones it floats over the map, top right.
-  const layers = createLayers({ store, map, places: ds.places });
+  const layers = createLayers({ store, map, places: ds.places, index });
   mountResponsive(layersSlot, [[layers, $('map-tools')]]);
 
   // ---------- map ----------

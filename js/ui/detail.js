@@ -1,4 +1,4 @@
-import { placeItems, placeCollection } from '../core/query.js';
+import { placeItems, placeCollection, hymnNumber } from '../core/query.js';
 import { googleMapsUrl, googleSatelliteUrl, formatYear } from '../core/commons.js';
 import { placeFacts, modernLabel, formatCoord } from '../core/placefacts.js';
 import { collectSources } from '../core/sources.js';
@@ -304,7 +304,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
 
   if (items.hymns.length) {
     parts.push(section('찬송가', el('ul', { class: 'pc-list' }, items.hymns.map(h => {
-      const no = h.numbers && (h.numbers.ko ? `${h.numbers.ko}장` : h.numbers.hfhc ? `Hymn ${h.numbers.hfhc}` : '');
+      const no = hymnNumber(h);
       const title = `${no ? no + ' ' : ''}${h.titleKo}`;
       const here = h.places.find(p => p.placeId === placeId);
       const kind = here && HYMN_KIND_KO[here.kind];
@@ -312,6 +312,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
         h.url ? link(title, h.url) : el('span', { class: 'pc-list__t', text: title }),
         here && (kind || here.note) ? el('span', { class: 'pc-list__m', text: [kind, here.note].filter(Boolean).join(' · ') }) : null,
         h.story ? el('span', { class: 'pc-list__m', text: h.story }) : null,
+        ...videoList(h.videos),
       ]);
     })), items.hymns.length));
   }

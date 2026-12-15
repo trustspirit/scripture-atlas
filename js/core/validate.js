@@ -223,6 +223,7 @@ export function validate(ds) {
     checkId(h.id);
     checkSources(h.id, h.sources);
     if (h.url !== undefined && !isChurchUrl(h.url)) errs.push(`invalid url in hymn ${h.id}`);
+    checkMedia(errs, h);
     if (!Array.isArray(h.places)) errs.push(`invalid places in hymn ${h.id}`);
     arr(h.places).forEach((hp, i) => {
       if (!isObj(hp)) { errs.push(`invalid place entry ${i} in hymn ${h.id}`); return; }

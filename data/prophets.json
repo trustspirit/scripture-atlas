@@ -230,6 +230,7 @@
       1945
     ],
     "birthPlaceId": "salt-lake-valley",
+    "birthLabel": "솔트레이크시티",
     "summary": "대공황과 제2차 세계 대전 시기에 교회를 이끌며 복지 프로그램을 키운 회장.",
     "eventIds": [
       "hjg-birth-slc",
@@ -262,6 +263,7 @@
       1951
     ],
     "birthPlaceId": "salt-lake-valley",
+    "birthLabel": "솔트레이크시티",
     "summary": "제2차 세계 대전 뒤 유럽 구호를 조직하고 국제적 친선을 넓힌 회장.",
     "eventIds": [
       "gas-birth-slc",
@@ -327,7 +329,8 @@
       1972
     ],
     "birthPlaceId": "salt-lake-valley",
-    "summary": "오랫동안 교회 역사가로 봉사하며 교리를 가르친 저술가로, 1955년 한국을 복음 전파를 위해 헌납한 회장.",
+    "birthLabel": "솔트레이크시티",
+    "summary": "교회 역사가이자 많은 교리서를 쓴 저술가로, 사도 시절인 1955년에는 한국을 복음 전파를 위해 헌납했다. 93세에 회장이 되었다.",
     "eventIds": [
       "jfds-birth-slc",
       "dc-korea-dedication",
@@ -345,6 +348,10 @@
       {
         "label": "교회 · 교회 회장",
         "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 조셉 필딩 스미스」 조셉 필딩 스미스의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-joseph-fielding-smith/the-life-and-ministry-of-joseph-fielding-smith?lang=kor"
       }
     ]
   },
@@ -393,6 +400,7 @@
       1985
     ],
     "birthPlaceId": "salt-lake-valley",
+    "birthLabel": "솔트레이크시티",
     "summary": "1978년 신권에 관한 계시를 받고 성전과 선교사 수를 크게 늘린 회장.",
     "eventIds": [
       "swk-birth-slc",
@@ -459,7 +467,7 @@
       1995
     ],
     "birthPlaceId": "boise-id",
-    "summary": "성전을 회원의 상징으로 삼고 성전에 합당하게 되라고 권고한 회장.",
+    "summary": "짧은 재임 동안 모든 회원에게 성전에 갈 수 있도록 합당하게 살라고 권하고, 교회를 떠난 이들에게 돌아오라고 손을 내민 회장.",
     "eventIds": [
       "hwh-birth-boise",
       "hwh-carthage-150"
@@ -490,6 +498,7 @@
       2008
     ],
     "birthPlaceId": "salt-lake-valley",
+    "birthLabel": "솔트레이크시티",
     "summary": "전 세계를 다니며 성전 건축을 크게 넓히고 교회를 널리 알린 회장.",
     "eventIds": [
       "gbh-birth-slc",
@@ -522,7 +531,8 @@
       2018
     ],
     "birthPlaceId": "salt-lake-valley",
-    "summary": "헌신적인 봉사와 다른 사람을 돌보는 일을 강조한 회장.",
+    "birthLabel": "솔트레이크시티",
+    "summary": "젊은 감독 시절 와드의 과부들을 각별히 보살폈고, 평생 한 사람 한 사람을 돌보는 봉사를 몸소 보인 회장.",
     "eventIds": [
       "tsm-birth-slc",
       "tsm-canada-mission"
@@ -540,6 +550,10 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 4권 36장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 토마스 에스 몬슨」 토마스 에스 몬슨의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-thomas-s-monson/the-life-and-ministry-of-thomas-s-monson?lang=kor"
       }
     ]
   },
@@ -557,6 +571,7 @@
       2025
     ],
     "birthPlaceId": "salt-lake-valley",
+    "birthLabel": "솔트레이크시티",
     "summary": "심장 외과 의사였으며, 교회의 정식 명칭 사용을 강조하고 많은 성전을 발표한 회장.",
     "eventIds": [
       "rmn-birth-slc",
