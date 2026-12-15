@@ -40,5 +40,167 @@
       "country": "가나",
       "note": "중부 주"
     }
+  },
+  {
+    "id": "luputa",
+    "nameKo": "루푸타",
+    "nameEn": "Luputa",
+    "kind": "city",
+    "coord": [
+      23.71778,
+      -7.16611
+    ],
+    "certainty": "known",
+    "summary": "콜웨지에서 피난한 성도들이 지부 없이 모여 예배하며 십일조를 모아 둔 콩고 민주 공화국의 마을.",
+    "background": "「성도들」 4권 28장에 따르면 콜웨지 인근의 민족 분쟁으로 윌리 비넨의 가족은 농업 중심 마을인 루푸타로 와서 농사를 지었고, 콜웨지에서 피난한 성도 50명가량이 이곳에 정착해 매주 큰 집에 모여 예배했다. 그들은 킨샤사의 선교 본부와 연락이 닿지 않는 동안에도 십일조를 떼어 두었다. 4권 36장에 따르면 2008년 무렵 윌리는 루푸타 지방부 회장이었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장 “밀고 나갑시다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Luputa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Luputa"
+      }
+    ],
+    "modern": {
+      "nameKo": "루푸타",
+      "nameEn": "Luputa",
+      "country": "콩고 민주 공화국",
+      "note": "로마니주"
+    }
+  },
+  {
+    "id": "kolwezi",
+    "nameKo": "콜웨지",
+    "nameEn": "Kolwezi",
+    "kind": "city",
+    "coord": [
+      25.46667,
+      -10.71667
+    ],
+    "certainty": "known",
+    "summary": "1995년 윌리 비넨이 루푸타 성도들의 십일조를 들고 기차로 나흘을 가서 선교부 회장에게 전한 콩고 민주 공화국의 도시.",
+    "background": "「성도들」 4권 28장에 따르면 윌리 비넨의 가족은 원래 콜웨지 인근에 살았으나 민족 분쟁으로 떠났다. 1995년 집을 팔러 콜웨지로 가게 된 윌리는 루푸타 성도들의 십일조 봉투를 옷 속에 숨기고 기차로 나흘을 여행했다. 그는 지방부 회장의 집에서 자이르 킨샤사 선교부의 로베르토 타벨라 회장을 만나 십일조를 전했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Kolwezi (영문)",
+        "url": "https://en.wikipedia.org/wiki/Kolwezi"
+      }
+    ],
+    "modern": {
+      "nameKo": "콜웨지",
+      "nameEn": "Kolwezi",
+      "country": "콩고 민주 공화국",
+      "note": "루알라바주"
+    }
+  },
+  {
+    "id": "mbuji-mayi",
+    "nameKo": "음부지마이",
+    "nameEn": "Mbuji-Mayi",
+    "kind": "city",
+    "coord": [
+      23.5997,
+      -6.1261
+    ],
+    "certainty": "known",
+    "summary": "2008년 비넨 가족이 요하네스버그 성전으로 가는 비행기를 탄 공항이 있는 콩고 민주 공화국의 도시.",
+    "background": "「성도들」 4권 36장에 따르면 2008년 6월 루푸타의 윌리와 릴리 비넨은 세 자녀와 함께 버스를 타고 집에서 북쪽으로 약 160킬로미터 떨어진 음부지마이 공항으로 가서 킨샤사로 날아갔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장 “밀고 나갑시다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Mbuji-Mayi (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mbuji-Mayi"
+      }
+    ],
+    "modern": {
+      "nameKo": "음부지마이",
+      "nameEn": "Mbuji-Mayi",
+      "country": "콩고 민주 공화국",
+      "note": "카사이오리앙탈주"
+    }
+  },
+  {
+    "id": "kinshasa",
+    "nameKo": "킨샤사",
+    "nameEn": "Kinshasa",
+    "kind": "city",
+    "coord": [
+      15.31194,
+      -4.32194
+    ],
+    "certainty": "known",
+    "summary": "콩고 민주 공화국의 수도. 1990년대 자이르 킨샤사 선교부의 본부가 있던 곳.",
+    "background": "「성도들」 4권 28장에 따르면 루푸타의 성도들은 킨샤사의 선교 본부와 연락하려 애썼지만 닿지 못했다. 4권 36장에 따르면 2008년 6월 비넨 가족은 음부지마이에서 킨샤사로 날아가 하룻밤을 보낸 뒤 남아프리카 공화국으로 가는 비행기를 탔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장 “밀고 나갑시다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Kinshasa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Kinshasa"
+      }
+    ],
+    "modern": {
+      "nameKo": "킨샤사",
+      "nameEn": "Kinshasa",
+      "country": "콩고 민주 공화국"
+    }
+  },
+  {
+    "id": "johannesburg",
+    "nameKo": "요하네스버그",
+    "nameEn": "Johannesburg",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      28.03919,
+      -26.17805
+    ],
+    "certainty": "known",
+    "summary": "2008년 비넨 가족이 영원히 인봉된 성전이 있는 남아프리카 공화국의 도시.",
+    "background": "「성도들」 4권 36장에 따르면 루푸타의 윌리와 릴리 비넨은 2008년 6월 세 자녀와 함께 요하네스버그 성전에 와서 인봉되었다. 프랑스어를 하는 사람이 없어 낯설었지만 그들은 몸짓으로 길을 찾았고, 인봉실에서 흰옷을 입은 자녀들과 다시 만났다. 남아프리카공화국 요하네스버그 성전은 1985년 8월 24일 헌납되었다(교회 성전 안내).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장 “밀고 나갑시다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 남아프리카공화국 요하네스버그 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/johannesburg-south-africa-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Johannesburg South Africa Temple",
+        "url": "https://www.wikidata.org/wiki/Q3845280"
+      }
+    ],
+    "modern": {
+      "nameKo": "요하네스버그",
+      "nameEn": "Johannesburg",
+      "country": "남아프리카 공화국",
+      "note": "좌표는 성전 위치"
+    }
   }
 ]

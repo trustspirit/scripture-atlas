@@ -1865,6 +1865,32 @@
     ]
   },
   {
+    "id": "saints-4-04",
+    "volume": 4,
+    "chapter": 4,
+    "titleKo": "교회의 사명",
+    "year": [
+      1958,
+      1960
+    ],
+    "placeIds": [
+      "rio-de-janeiro",
+      "argentina",
+      "chile",
+      "montevideo",
+      "joinville",
+      "sao-paulo"
+    ],
+    "summary": "1959년 스펜서 더블류 킴볼 장로 부부가 리우데자네이루에서 시작해 두 달 동안 남미 선교부들을 순방하고 상파울루에서 밀톤 카마르고를 축복한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 4장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-10",
     "volume": 4,
     "chapter": 10,
@@ -2062,6 +2088,29 @@
     ]
   },
   {
+    "id": "saints-4-28",
+    "volume": 4,
+    "chapter": 28,
+    "titleKo": "주님의 길",
+    "year": [
+      1995,
+      1996
+    ],
+    "placeIds": [
+      "luputa",
+      "kolwezi",
+      "kinshasa"
+    ],
+    "summary": "1995년 루푸타의 윌리 비넨이 피난한 성도들이 모아 둔 십일조를 들고 기차로 나흘을 가서 콜웨지에서 선교부 회장에게 전한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 28장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-36",
     "volume": 4,
     "chapter": 36,
@@ -2071,7 +2120,11 @@
       2009
     ],
     "placeIds": [
-      "salt-lake-valley"
+      "salt-lake-valley",
+      "luputa",
+      "mbuji-mayi",
+      "kinshasa",
+      "johannesburg"
     ],
     "summary": "2008년 1월 고든 비 힝클리 회장이 세상을 떠나고, 토마스 에스 몬슨 회장이 교회를 이끈다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor",

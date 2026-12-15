@@ -3805,5 +3805,132 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-kimball-south-america-1959",
+    "collection": "dc",
+    "title": "스펜서 더블류 킴볼 장로의 남미 순방 (1959)",
+    "year": [
+      1959,
+      1959
+    ],
+    "summary": "1959년 십이사도 정원회의 스펜서 더블류 킴볼 장로와 아내 커밀라는 두 달 동안 교회의 남미 선교부들을 둘러보았다. 원양 여객선으로 리우데자네이루에 도착한 뒤 아르헨티나와 칠레, 우루과이 몬테비데오를 방문했고, 브라질로 돌아와 조인빌리와 상파울루를 찾았다. 상파울루에서는 카마르고 부부의 아들 밀톤을 축복했다. 순방 뒤 킴볼 장로는 남미에 스테이크를 세울 준비가 곧 될 것이라고 보았다. 구간 선은 방문 순서를 잇는 대략적인 선이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 스펜서 더블류 킴볼",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/spencer-w-kimball?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "rio-de-janeiro",
+        "note": "원양 여객선으로 도착 · 순방의 첫 방문지",
+        "legNote": "브라질에 잠시 머문 뒤"
+      },
+      {
+        "placeId": "argentina",
+        "note": "25개 지부, 약 2,700명의 회원",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급 · 며칠 뒤 서쪽의 칠레로"
+      },
+      {
+        "placeId": "chile",
+        "note": "7개 지부, 약 300명의 회원",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "montevideo",
+        "note": "우루과이의 여러 도시와 마을에서 성도들을 만남",
+        "legNote": "브라질로 돌아와 남부를 두루 다님"
+      },
+      {
+        "placeId": "joinville",
+        "note": "교회가 브라질에서 처음 뿌리내린 도시 · 신권을 가질 수 없는 회원을 위로함"
+      },
+      {
+        "placeId": "sao-paulo",
+        "note": "카마르고 부부의 한 살배기 아들 밀톤을 축복함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 4장 “교회의 사명”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-binene-tithing-1995",
+    "collection": "dc",
+    "title": "윌리 비넨의 십일조 여정 (루푸타에서 콜웨지까지, 1995)",
+    "year": [
+      1995,
+      1995
+    ],
+    "summary": "콜웨지에서 피난해 루푸타에 정착한 성도들은 선교 본부와 연락이 닿지 않는 동안에도 십일조를 떼어 두었다. 1995년 가족의 옛집을 팔러 콜웨지로 가게 된 윌리 비넨은 다른 회원 한 명과 함께 십일조 봉투를 옷 속에 숨기고 기차로 나흘을 여행했다. 콜웨지에서 그는 자이르 킨샤사 선교부의 로베르토와 지니 타벨라 회장 부부를 만나 십일조를 전했다. 철도 노선은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 십일조",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/tithing?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "luputa",
+        "note": "루푸타 성도들이 십일조 봉투를 맡김",
+        "legNote": "기차로 나흘 · 기차에서 잠을 자고 음식을 살 때만 역에서 내림 (노선은 본문에 없어 바로 잇는 선으로 그림)"
+      },
+      {
+        "placeId": "kolwezi",
+        "note": "지방부 회장의 집에서 타벨라 회장을 만나 십일조를 전함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-binene-temple-2008",
+    "collection": "dc",
+    "title": "비넨 가족의 요하네스버그 성전 여행 (2008)",
+    "year": [
+      2008,
+      2008
+    ],
+    "summary": "2008년 6월 루푸타의 윌리와 릴리 비넨은 세 자녀와 함께 영원히 인봉되기 위해 요하네스버그 성전으로 떠났다. 버스로 북쪽 약 160킬로미터의 음부지마이 공항에 가서 킨샤사로 날아가 하룻밤을 보냈고, 다시 비행기로 남아프리카 공화국에 갔다. 성전에서 가족은 인봉실에서 흰옷을 입은 자녀들과 다시 만났다. 비행 구간은 바로 잇는 선으로 그렸다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "luputa",
+        "note": "윌리는 루푸타 지방부 회장",
+        "legNote": "버스로 북쪽으로 약 160킬로미터"
+      },
+      {
+        "placeId": "mbuji-mayi",
+        "note": "공항에서 비행기를 탐",
+        "legNote": "비행기로"
+      },
+      {
+        "placeId": "kinshasa",
+        "note": "하룻밤을 보냄",
+        "legNote": "비행기로 남아프리카 공화국에"
+      },
+      {
+        "placeId": "johannesburg",
+        "note": "요하네스버그 성전에서 가족이 인봉됨"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장 “밀고 나갑시다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      }
+    ]
   }
 ]
