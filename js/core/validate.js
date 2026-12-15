@@ -25,6 +25,20 @@ const YOUTUBE_ID = /^[A-Za-z0-9_-]{11}$/;
 // "<publisher> · <title>"; Church and BYU hosts must say so, other hosts must not claim to be either.
 const LINK_LABEL = /^\S[^·]*? · \S/;
 const PUBLISHER_OF = { church: '교회', byu: 'BYU' };
+// Wikimedia Commons photo licenses the site may show: public domain, CC0, CC BY, CC BY-SA (no NC/ND).
+const PHOTO_LICENSE = /^(Public domain|PD(-[\w-]+)?|CC0( 1\.0)?|CC BY(-SA)? \d\.\d( [A-Za-z-]+)?)$/;
+const PHOTO_FILE = /^[^/:#?|]+\.(jpe?g|png|tiff?|webp)$/i;
+
+function checkPhotos(errs, p) {
+  if (p.photos === undefined) return;
+  if (!Array.isArray(p.photos)) { errs.push(`invalid photos: ${p.id}`); return; }
+  if (p.coord === null && p.photos.length) errs.push(`photo on unmapped place: ${p.id}`);
+  p.photos.forEach((ph, i) => {
+    const ok = isObj(ph) && typeof ph.file === 'string' && PHOTO_FILE.test(ph.file)
+      && isStr(ph.author) && typeof ph.license === 'string' && PHOTO_LICENSE.test(ph.license) && isStr(ph.caption);
+    if (!ok) errs.push(`invalid photo: ${p.id}#${i}`);
+  });
+}
 
 function checkMedia(errs, owner) {
   if (owner.videos !== undefined) {
@@ -104,6 +118,7 @@ export function validate(ds) {
   for (const p of places) {
     checkId(p.id);
     checkMedia(errs, p);
+    checkPhotos(errs, p);
     checkSources(p.id, p.sources);
     checkEnum(p.certainty, CERTAINTIES, 'certainty', `place ${p.id}`);
     checkEnum(p.kind, PLACE_KINDS, 'kind', `place ${p.id}`);

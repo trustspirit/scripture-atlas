@@ -250,3 +250,16 @@ test('place kind and temple badge', () => {
   assert.ok(has(validate(ds({ places: [place({ temple: false })] })), 'invalid temple: p1'));
   assert.ok(has(validate(ds({ places: [place({ kind: 'temple', temple: true })] })), 'temple badge on a temple: p1'));
 });
+
+test('place photos: Commons file, author, free license, caption; none on unmapped places', () => {
+  const ph = (o = {}) => ({ file: 'Tyre ruins.jpg', author: 'A', license: 'CC BY-SA 4.0', caption: '두로', ...o });
+  for (const license of ['CC BY-SA 4.0', 'CC BY 2.0', 'CC0', 'Public domain', 'CC BY-SA 3.0 de']) {
+    assert.deepEqual(validate(ds({ places: [place({ photos: [ph({ license })] })] })), [], license);
+  }
+  for (const bad of [{ license: 'CC BY-NC 2.0' }, { license: 'CC BY-ND 4.0' }, { license: '' }, { author: '' },
+    { caption: '' }, { file: 'File:Tyre.jpg' }, { file: 'Tyre.svg' }]) {
+    assert.ok(has(validate(ds({ places: [place({ photos: [ph(bad)] })] })), 'invalid photo: p1#0'), JSON.stringify(bad));
+  }
+  const unmapped = place({ certainty: 'unknown', coord: null, photos: [ph()] });
+  assert.ok(has(validate(ds({ places: [unmapped] })), 'photo on unmapped place: p1'));
+});
