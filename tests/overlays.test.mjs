@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, statSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { ERA_OVERLAY_URL, AUTO, overlap, eraFocus, pickEra, activeEra } from '../js/core/overlays.js';
+import { ERA_OVERLAY_URL, AUTO, ERA_HINTS, overlap, eraFocus, pickEra, eraForFocus, activeEra } from '../js/core/overlays.js';
 import { WORLD_BANDS, MIN_YEAR, MAX_YEAR, yearToFraction } from '../js/core/era.js';
 import { precacheList } from '../scripts/lib/precache.mjs';
 import { loadAllFromDisk } from './helpers.mjs';
@@ -91,7 +91,18 @@ test('names follow the Church Bible maps (spot checks) and the twelve tribes are
   for (const t of ['르우벤', '시므온', '유다', '잇사갈', '스불론', '베냐민', '단', '납달리', '갓', '아셀', '에브라임', '므낫세']) assert.ok(tribes.has(t), t);
   assert.ok(names('divided').has('북이스라엘') && names('divided').has('유다'));
   for (const n of ['갈릴리', '사마리아', '유대', '이두매', '베레아', '데가볼리']) assert.ok(names('christ').has(n), n);
-  for (const n of ['마게도냐', '아가야', '아시아', '갈라디아', '길리기아', '수리아', '구브로', '그레데', '이달리야']) assert.ok(names('paul').has(n), n);
+  for (const n of ['마게도냐', '아가야', '아시아', '갈라디아', '길리기아', '수리아', '구브로', '그레데', '이달리야', '시칠리아', '멜리데']) assert.ok(names('paul').has(n), n);
+  // "트레이스" on Bible Map 13 is 트레이스 타베르네 (Three Taverns), not Thrace: no such region
+  assert.ok(!doc.features.some(f => f.properties.name === '트레이스'));
+  // after the division Philistia is its own, unshaded area; Judah stops at the Shephelah
+  const phil = doc.features.find(f => f.properties.era === 'divided' && f.properties.name === '블레셋' && !f.properties.label);
+  assert.equal(phil && phil.properties.kind, 'other');
+  const judah = doc.features.find(f => f.properties.era === 'divided' && f.properties.name === '유다' && !f.properties.label);
+  const lngs = (f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).flat(2).map(c => c[0]);
+  assert.ok(Math.min(...lngs(judah)) >= 34.4, 'Judah west edge');
+  // Persia ends at the Indus, not in the Tarim
+  const persia = doc.features.find(f => f.properties.era === 'persia' && !f.properties.label);
+  assert.ok(Math.max(...lngs(persia)) <= 75.5);
 });
 
 test('no Book of Mormon geography: no overlay name is a Book of Mormon place and nothing lies in the Americas', () => {
@@ -119,16 +130,45 @@ test('overlap counts shared years; touching ranges share 0', () => {
 });
 
 test('eraFocus: the selected journey first, then the ruler range (open ends clamped), else null', () => {
-  assert.deepEqual(eraFocus({ selectedJourneyId: 'paul-journey-2', yearRange: [-900, -800] }, journeyById), [50, 53]);
-  assert.deepEqual(eraFocus({ yearRange: [-900, -800] }, journeyById), [-900, -800]);
-  assert.deepEqual(eraFocus({ yearRange: [-Infinity, -1200] }, journeyById), [MIN_YEAR, -1200]);
-  assert.deepEqual(eraFocus({ yearRange: [1830, Infinity] }, journeyById), [1830, MAX_YEAR]);
+  assert.deepEqual(eraFocus({ selectedJourneyId: 'paul-journey-2', yearRange: [-900, -800] }, journeyById), { years: [50, 53], journey: true });
+  assert.deepEqual(eraFocus({ yearRange: [-900, -800] }, journeyById), { years: [-900, -800] });
+  assert.deepEqual(eraFocus({ yearRange: [-Infinity, -1200] }, journeyById), { years: [MIN_YEAR, -1200] });
+  assert.deepEqual(eraFocus({ yearRange: [1830, Infinity] }, journeyById), { years: [1830, MAX_YEAR] });
   assert.equal(eraFocus({ yearRange: null }, journeyById), null);
   assert.equal(eraFocus({}, journeyById), null);
 });
 
+const eraOf = (id, yearRange = null) => eraForFocus(doc.eras, eraFocus({ selectedJourneyId: id, yearRange }, journeyById));
+
+test('undated journeys use their own hint, never the ruler: Judges and Ruth → the twelve tribes, others none', () => {
+  for (const id of ['ot-gideon', 'ot-ruth', 'ot-samuel-circuit', 'ot-ark-journey']) {
+    assert.ok(journeyById.has(id), `${id} exists`);
+    assert.equal(journeyById.get(id).year, null, `${id} is undated`);
+    assert.equal(ERA_HINTS[id], 'tribes');
+    assert.equal(eraOf(id), 'tribes', id);
+    assert.equal(eraOf(id, [-900, -800]), 'tribes', `${id}: a narrowed ruler does not override the hint`);
+  }
+  for (const id of ['nt-seven-churches', 'bom-jaredites']) {
+    assert.ok(journeyById.has(id), `${id} exists`);
+    assert.equal(eraOf(id), null, id);
+    assert.equal(eraOf(id, [-900, -800]), null, `${id}: no fallback to the ruler`);
+  }
+  // every hint names a real era and an undated journey
+  for (const [id, era] of Object.entries(ERA_HINTS)) {
+    assert.ok(doc.eras.some(e => e.id === era), era);
+    assert.ok(journeyById.has(id) && !journeyById.get(id).year, id);
+  }
+  // a journey's own `era` field wins
+  const own = new Map([['x', { id: 'x', year: null, era: 'persia' }]]);
+  assert.equal(eraForFocus(doc.eras, eraFocus({ selectedJourneyId: 'x' }, own)), 'persia');
+});
+
+test('a journey that only grazes an era gets none; schematic journeys get none', () => {
+  assert.equal(eraOf('ot-exodus'), null); // 3 of its 40 years fall in the tribes' era
+  for (const j of ds.journeys.filter(x => x.view === 'schematic')) assert.equal(eraOf(j.id), null, j.id);
+});
+
 test('pickEra: each Bible journey gets the boundaries of its own time', () => {
-  const eraOf = (id) => pickEra(doc.eras, eraFocus({ selectedJourneyId: id }, journeyById));
   const expect = {
     'ot-conquest': 'tribes',
     'ot-elijah': 'divided',
@@ -139,13 +179,14 @@ test('pickEra: each Bible journey gets the boundaries of its own time', () => {
     'jesus-childhood': 'christ',
     'jesus-galilee-ministry': 'christ',
     'jesus-last-week': 'christ',
+    'peter-lydda-joppa-caesarea': 'christ',
     'paul-journey-1': 'paul',
     'paul-journey-2': 'paul',
     'paul-to-rome': 'paul',
     'ot-abraham': null, // patriarchs: no overlay
   };
   for (const [id, era] of Object.entries(expect)) {
-    if (!journeyById.has(id)) continue; // data may move on; the rule is what is tested
+    assert.ok(journeyById.has(id), id);
     assert.equal(eraOf(id), era, id);
   }
   // Church-history journeys lie after every era
@@ -158,6 +199,8 @@ test('pickEra: a ruler range picks the era it shares most years with; ties go to
   assert.equal(pickEra(doc.eras, [-20, 60]), 'christ');
   assert.equal(pickEra(doc.eras, [1800, 2026]), null);
   assert.equal(pickEra(doc.eras, null), null);
+  assert.equal(pickEra(doc.eras, [-1487, -1447], { minShare: 0.5 }), null);
+  assert.equal(pickEra(doc.eras, [-1487, -1447]), 'tribes');
   const eras = [{ id: 'x', year: [0, 10] }, { id: 'y', year: [10, 40] }];
   assert.equal(pickEra(eras, [10, 10]), 'x'); // both share 0 years: x's middle (5) is nearer than y's (25)
   assert.equal(pickEra([{ id: 'x', year: [0, 10] }, { id: 'y', year: [10, 14] }], [10, 10]), 'y');
