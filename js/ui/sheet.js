@@ -151,7 +151,9 @@ export function mountSheet({ sheet, grab, topbar }) {
     return null;
   }
   sheet.addEventListener('touchstart', (e) => {
-    if (!isMobile() || e.touches.length !== 1 || isHead(e.target) || e.target.closest('[role="slider"], .strip-box, .r-scroll, .snav__row')) return;
+    if (!isMobile() || e.touches.length !== 1 || isHead(e.target) || e.target.closest('[role="slider"], .strip-box, .snav__row')) return;
+    // the ruler pans sideways on its own; only its lane box takes part in vertical drags
+    if (e.target.closest('.r-scroll') && !e.target.closest('.r-lanes')) return;
     const t = e.touches[0];
     begin(t.clientY, t.clientX, scrollerOf(e.target));
   }, { passive: true });
@@ -159,7 +161,10 @@ export function mountSheet({ sheet, grab, topbar }) {
     if (!drag || drag.head) return;
     const t = e.touches[0];
     if (!drag.owner) {
-      const owner = dragOwner({ dy: t.clientY - drag.y0, dx: t.clientX - drag.x0, scrollTop: drag.scroller ? drag.scroller.scrollTop : 0, snap });
+      const sc = drag.scroller;
+      // scrollers marked data-handover="ends" also give an upward drag at their end to the sheet
+      const atEnd = !!sc && sc.dataset.handover === 'ends' && sc.scrollTop + sc.clientHeight >= sc.scrollHeight - 1;
+      const owner = dragOwner({ dy: t.clientY - drag.y0, dx: t.clientX - drag.x0, scrollTop: sc ? sc.scrollTop : 0, snap, atEnd });
       if (!owner) return;
       drag.owner = owner === 'scroll' && !drag.scroller ? 'sheet' : owner;
       if (drag.owner === 'scroll') { drag = null; return; }

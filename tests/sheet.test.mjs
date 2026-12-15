@@ -45,6 +45,10 @@ test('nested scroll hand-off', () => {
   assert.equal(dragOwner({ dy: -12, scrollTop: 0, snap: 'half' }), 'scroll');
   assert.equal(dragOwner({ dy: -12, scrollTop: 0, snap: 'peek' }), 'sheet');
   assert.equal(dragOwner({ dy: 12, scrollTop: 0, snap: 'full' }), 'sheet');
+  // opt-in bottom hand-over (the ruler's lane box): at its end an upward drag grows the sheet
+  assert.equal(dragOwner({ dy: -12, scrollTop: 30, snap: 'half', atEnd: true }), 'sheet');
+  assert.equal(dragOwner({ dy: -12, scrollTop: 10, snap: 'half', atEnd: false }), 'scroll');
+  assert.equal(dragOwner({ dy: 12, scrollTop: 30, snap: 'half', atEnd: true }), 'scroll');
 });
 
 test('each context remembers its snap', () => {

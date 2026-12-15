@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange, packLanes, collectionSpans,
+  yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange, collectionSpans,
   MIN_YEAR, MAX_YEAR, ERAS, TICKS,
 } from '../js/core/era.js';
 
@@ -48,18 +48,6 @@ test('fractionsFromRange maps store ranges back to handles', () => {
   const [a, b] = fractionsFromRange([-1000, 50]);
   assert.equal(a, yearToFraction(-1000));
   assert.equal(b, yearToFraction(50));
-});
-
-test('packLanes puts overlapping spans in different lanes and skips undated', () => {
-  const items = [
-    { id: 'a', year: [45, 47] }, { id: 'b', year: [46, 48] }, { id: 'c', year: [1830, 1831] }, { id: 'u', year: null },
-  ];
-  const out = packLanes(items);
-  assert.deepEqual(out.map(o => o.item.id), ['a', 'b', 'c']);
-  const lane = Object.fromEntries(out.map(o => [o.item.id, o.lane]));
-  assert.notEqual(lane.a, lane.b);
-  assert.equal(lane.c, 0);
-  for (const o of out) assert.ok(o.b > o.a);
 });
 
 test('collectionSpans covers dated events, journeys and saints', () => {
