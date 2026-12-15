@@ -5340,5 +5340,200 @@
       "nameEn": "Aleppo",
       "country": "시리아"
     }
+  },
+  {
+    "id": "jordan-river",
+    "nameKo": "요단 강",
+    "nameEn": "Jordan River",
+    "kind": "river",
+    "coord": [
+      35.558333,
+      31.761389
+    ],
+    "certainty": "known",
+    "certaintyNote": "요단 강은 강 전체를 가리킨다. 지도의 점은 OpenBible이 여리고 맞은편 하류에 둔 대표점이며, 엘리야와 엘리사가 건넌 곳이나 나아만이 몸을 담근 곳은 본문에 정확히 기록되어 있지 않다.",
+    "summary": "갈릴리 바다에서 사해로 흐르는 이스라엘의 가장 중요한 강.",
+    "background": "경전 안내서는 요단 강이 헤르몬 산에서 흘러내리는 여러 개천이 모여 이루어지며 갈릴리 바다에서 사해까지 약 160킬로미터를 흐른다고 설명한다. 성경 사전은 이 강과 관련된 가장 중요한 두 사건으로 이스라엘 자손이 건넌 일(수 3–4)과 주님의 침례를 들며, 두 사건 모두 정확한 지점을 정할 수 없다고 말한다. 엘리야와 엘리사가 겉옷으로 물을 쳐서 건넌 일(왕하 2장)과 나아만이 일곱 번 몸을 잠근 일(왕하 5장)도 요단에서 일어났다.",
+    "photos": [
+      {
+        "file": "Yardenit - Jordan River.JPG",
+        "author": "Rav",
+        "license": "Public domain",
+        "caption": "갈릴리 바다 남쪽 끝 야르데니트 부근의 요단 강"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 경전 안내서: 요단강",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jordan-river?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jordan River",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jordan-river?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "요단 강",
+      "nameEn": "Jordan River",
+      "country": "요르단 · 팔레스타인 (서안 지구)",
+      "note": "지도의 점은 여리고 맞은편 하류의 대표점이다."
+    }
+  },
+  {
+    "id": "gilgal-near-bethel",
+    "nameKo": "길갈 (벧엘 근처)",
+    "nameEn": "Gilgal (near Bethel)",
+    "kind": "city",
+    "coord": [
+      35.225,
+      32.030556
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 엘리야와 엘리사가 들른 길갈을 여리고 근처의 길갈과 다른, 벧엘 근처의 곳으로 본다. 지도의 점은 OpenBible의 최선 후보인 질질리야이며, 여리고 근처의 길갈과 같은 곳으로 보는 견해도 있다.",
+    "summary": "엘리야와 엘리사가 마지막 길을 떠난 곳. 엘리사가 선지자의 제자들과 머문 곳.",
+    "background": "성경 사전은 길갈이라는 이름의 장소를 셋으로 나누고, 그 가운데 벧엘 근처의 길갈을 엘리야와 엘리사가 들른 곳으로 설명한다(왕하 2:1). 엘리야는 회오리 바람으로 하늘에 올라가기 전 이곳에서 엘리사와 함께 길을 나섰고, 뒤에 엘리사는 흉년 때 이곳에서 선지자의 제자들과 함께 있었다(왕하 4:38).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gilgal",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilgal?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "질질리야",
+      "nameEn": "Jiljilyya",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치. 벧엘(베이틴) 북쪽."
+    }
+  },
+  {
+    "id": "decapolis",
+    "nameKo": "데가볼리",
+    "nameEn": "Decapolis",
+    "kind": "region",
+    "coord": [
+      35.8,
+      32.716667
+    ],
+    "certainty": "probable",
+    "certaintyNote": "데가볼리는 열 성읍이 모인 지방이다. 지도의 점은 OpenBible이 둔 지방의 대표점이다.",
+    "summary": "갈릴리 바다 동쪽과 동남쪽의 '열 성읍' 지방.",
+    "background": "성경 사전은 데가볼리를 '열 성읍'이라는 뜻의 이름으로, 갈릴리 바다 동쪽과 동남쪽에 있던 지방이라고 설명한다. 헬라인, 수리아인, 아랍인, 유대인이 섞여 살았고 헬라인이 가장 많았다(마 4:25; 막 5:20; 7:31). 마가복음은 예수께서 두로 지방에서 나와 시돈을 지나고 데가볼리 지방을 통과하여 갈릴리 호수에 이르셨다고 기록한다.",
+    "photos": [
+      {
+        "file": "Sussita - Aerial photography April 2017.jpg",
+        "author": "Michael Eisenberg",
+        "license": "CC BY-SA 4.0",
+        "caption": "데가볼리 성읍 가운데 하나였던 히포스(수시타) 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Decapolis",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/decapolis?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Hippos (ancient site) (영문)",
+        "url": "https://en.wikipedia.org/wiki/Hippos_(ancient_site)"
+      }
+    ],
+    "modern": {
+      "nameKo": "요르단 북부 일대",
+      "nameEn": "Decapolis region",
+      "country": "요르단",
+      "note": "지방의 대표점이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "arnon",
+    "nameKo": "아르논 강",
+    "nameEn": "Arnon",
+    "kind": "river",
+    "coord": [
+      35.573333,
+      31.465833
+    ],
+    "certainty": "known",
+    "summary": "사해로 흘러드는 모압의 강. 모압과 아모리 사이의 경계였다.",
+    "background": "성경 사전은 아르논을 사해로 흘러드는 모압의 강이라고 설명한다. 민수기는 아르논이 모압과 아모리 사이에서 모압의 경계가 되었고, 이스라엘이 그 건너편에 진을 쳤다고 기록한다(민 21:13). 성경 지도 2는 이곳에서 이스라엘이 자기들을 대적하는 아모리 족속을 멸하였다고 설명한다(신 2:24–37).",
+    "photos": [
+      {
+        "file": "WadiMujib-Canyon.jpg",
+        "author": "YousefTOmar",
+        "license": "CC BY-SA 3.0",
+        "caption": "아르논 강으로 여겨지는 와디 무지브의 협곡"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arnon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arnon?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/2?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "와디 무지브",
+      "nameEn": "Wadi Mujib",
+      "country": "요르단"
+    }
   }
 ]

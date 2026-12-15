@@ -2752,5 +2752,58 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/laodicea?lang=eng"
       }
     ]
+  },
+  {
+    "id": "deaf-man-decapolis",
+    "placeId": "decapolis",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "귀 먹고 말 더듬는 사람을 고치심",
+    "text": "예수께서 두로 지방에서 나와 시돈을 지나고 데가볼리 지방을 통과하여 갈릴리 호수에 이르셨을 때, 사람들이 귀 먹고 말 더듬는 사람을 데려왔다. 예수께서 그를 따로 데리고 가 고치시자 귀가 열리고 말이 분명해졌다.",
+    "refs": [
+      "막 7:31–37"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Decapolis",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/decapolis?lang=eng"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "I1TxEaGsAAQ",
+        "title": "제 3 1 장: 예수님이귀가 들리지 않는사람을 고치심",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "council-letter-antioch",
+    "placeId": "antioch-syria",
+    "collection": "nt",
+    "year": [
+      49,
+      49
+    ],
+    "circa": true,
+    "title": "안디옥에 공의회의 편지를 전함",
+    "text": "바울과 바나바는 예루살렘 교회가 택한 유다(바사바)와 실라와 함께 안디옥에 내려가 무리를 모으고 편지를 전했다. 형제들은 그 위로하는 말을 기뻐했고, 바울과 바나바는 안디옥에 머물며 말씀을 가르쳤다.",
+    "refs": [
+      "행 15:22–35"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      }
+    ]
   }
 ]

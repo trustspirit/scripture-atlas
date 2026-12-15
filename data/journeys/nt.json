@@ -2294,5 +2294,272 @@
         "url": "https://itiner-e.org/"
       }
     ]
+  },
+  {
+    "id": "nt-tyre-sidon-decapolis",
+    "collection": "nt",
+    "title": "두로와 시돈, 데가볼리 순회",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "certainty": "probable",
+    "summary": "예수께서 두로 지방으로 가셔서 한 여인의 딸을 고치시고, 다시 두로 지방에서 나와 시돈을 지나고 데가볼리 지방을 통과하여 갈릴리 호수에 이르셨다. 그곳에서 귀 먹고 말 더듬는 사람을 고치셨다(막 7:24–37). 이동한 길은 기록되지 않아 대략적으로 그렸다.",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 15~17장; 마가복음 7~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/15?lang=kor"
+      }
+    ],
+    "related": [
+      "jesus-galilee-ministry"
+    ],
+    "videos": [
+      {
+        "youtubeId": "I1TxEaGsAAQ",
+        "title": "제 3 1 장: 예수님이귀가 들리지 않는사람을 고치심",
+        "channel": "예수 그리스도 교회"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "tyre",
+        "eventId": "syrophoenician-woman",
+        "note": "두로 지방의 한 집에 들어가심. 수로보니게 여인의 딸을 고치심 (막 7:24–30)",
+        "mode": "land",
+        "via": [
+          [
+            35.25,
+            33.4
+          ]
+        ]
+      },
+      {
+        "placeId": "sidon",
+        "note": "시돈을 지나심 (막 7:31)",
+        "mode": "land",
+        "via": [
+          [
+            35.55,
+            33.45
+          ],
+          [
+            35.65,
+            33.2
+          ],
+          [
+            35.72,
+            32.95
+          ]
+        ],
+        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "decapolis",
+        "eventId": "deaf-man-decapolis",
+        "note": "데가볼리 지방을 통과하심 (막 7:31–37)",
+        "mode": "land",
+        "via": [
+          [
+            35.7,
+            32.78
+          ]
+        ]
+      },
+      {
+        "placeId": "sea-of-galilee",
+        "note": "갈릴리 호수에 이르심 (막 7:31)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Decapolis",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/decapolis?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nt-jerusalem-council",
+    "collection": "nt",
+    "title": "예루살렘 공의회 왕복",
+    "year": [
+      49,
+      49
+    ],
+    "circa": true,
+    "certainty": "probable",
+    "summary": "할례 문제로 다툼이 일어나자 안디옥 교회는 바울과 바나바와 몇 사람을 예루살렘의 사도와 장로들에게 보냈다. 그들은 베니게와 사마리아로 다니며 이방인이 주께 돌아온 일을 전했고, 공의회가 결정한 편지를 가지고 유다와 실라와 함께 안디옥으로 돌아왔다(행 15:1–35). 길은 해안 길로 대략 그렸다.",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/29?lang=kor"
+      }
+    ],
+    "related": [
+      "paul-journey-1",
+      "paul-journey-2"
+    ],
+    "videos": [
+      {
+        "youtubeId": "S3Hjmpnz-OM",
+        "title": "[성경 이야기 비디오] 예루살렘 회의 | 신약전서",
+        "channel": "예수 그리스도 교회"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "antioch-syria",
+        "note": "교회의 전송을 받고 떠남 (행 15:1–3)",
+        "mode": "land",
+        "via": [
+          [
+            36,
+            35.9
+          ],
+          [
+            35.78,
+            35.52
+          ],
+          [
+            35.9,
+            34.9
+          ],
+          [
+            35.84,
+            34.44
+          ],
+          [
+            35.5,
+            33.9
+          ],
+          [
+            35.37,
+            33.56
+          ],
+          [
+            35.2,
+            33.27
+          ],
+          [
+            35.08,
+            32.92
+          ],
+          [
+            35.12,
+            32.65
+          ],
+          [
+            35.18,
+            32.45
+          ]
+        ],
+        "legNote": "베니게와 사마리아로 다니며 이방인이 돌아온 일을 전함 (행 15:3) · 경로는 대략적"
+      },
+      {
+        "placeId": "samaria",
+        "certainty": "probable",
+        "note": "사마리아 (본문은 지방을 말함. 지도의 점은 사마리아 성)",
+        "mode": "land",
+        "via": [
+          [
+            35.24,
+            32.05
+          ],
+          [
+            35.23,
+            31.88
+          ]
+        ]
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "council-of-jerusalem",
+        "note": "사도와 장로들이 모여 의논하고 편지를 써서 보냄 (행 15:4–29)",
+        "mode": "land",
+        "via": [
+          [
+            35.23,
+            31.88
+          ],
+          [
+            35.24,
+            32.05
+          ],
+          [
+            35.18,
+            32.45
+          ],
+          [
+            35.12,
+            32.65
+          ],
+          [
+            35.08,
+            32.92
+          ],
+          [
+            35.2,
+            33.27
+          ],
+          [
+            35.37,
+            33.56
+          ],
+          [
+            35.5,
+            33.9
+          ],
+          [
+            35.84,
+            34.44
+          ],
+          [
+            35.9,
+            34.9
+          ],
+          [
+            35.78,
+            35.52
+          ],
+          [
+            36,
+            35.9
+          ]
+        ],
+        "legNote": "유다(바사바)와 실라가 함께 감 (행 15:22, 30) · 경로는 대략적"
+      },
+      {
+        "placeId": "antioch-syria",
+        "eventId": "council-letter-antioch",
+        "note": "무리를 모으고 편지를 전함 (행 15:30–35)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ]
   }
 ]
