@@ -1578,7 +1578,10 @@
       1906
     ],
     "placeIds": [
-      "sharon-vt"
+      "sharon-vt",
+      "rotterdam",
+      "berlin",
+      "bern"
     ],
     "summary": "스무트 청문회가 이어지는 가운데, 1905년 12월 조셉 에프 스미스 회장이 버몬트주 샤론의 조셉 스미스 탄생지에 기념비를 헌납한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor",
@@ -1664,7 +1667,14 @@
       1921
     ],
     "placeIds": [
-      "salt-lake-valley"
+      "salt-lake-valley",
+      "japan",
+      "korea-peninsula",
+      "china",
+      "laie-hi",
+      "tahiti",
+      "huntly-nz",
+      "new-zealand"
     ],
     "summary": "1918년 11월 히버 제이 그랜트가 교회 회장으로 성별되고, 독감 유행 속에서 교회를 이끈다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor",
@@ -1672,6 +1682,31 @@
       {
         "label": "교회 · 「성도들」 3권 14장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-15",
+    "volume": 3,
+    "chapter": 15,
+    "titleKo": "더 큰 보상",
+    "year": [
+      1921,
+      1923
+    ],
+    "placeIds": [
+      "samoa",
+      "fiji",
+      "australia",
+      "aintab",
+      "salt-lake-valley"
+    ],
+    "summary": "1921년 데이비드 오 맥케이 장로와 휴 캐넌이 사모아에서 터키까지 순방하며 아인타브의 아르메니아 성도들을 만나고, 돌아와 제일회장단에 보고한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 15장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
       }
     ]
   },
@@ -1693,6 +1728,30 @@
       {
         "label": "교회 · 「성도들」 3권 16장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-26",
+    "volume": 3,
+    "chapter": 26,
+    "titleKo": "전쟁의 폐해",
+    "year": [
+      1939,
+      1941
+    ],
+    "placeIds": [
+      "frankfurt",
+      "cologne",
+      "emmerich",
+      "copenhagen"
+    ],
+    "summary": "1939년 8월 선교사 대피 지시가 내려지자 노먼 세이볼드가 프랑크푸르트에서 라인강을 따라 선교사들을 찾아 코펜하겐으로 데려간다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor"
       }
     ]
   },
@@ -1770,7 +1829,10 @@
       1952
     ],
     "placeIds": [
-      "bern-ch"
+      "bern-ch",
+      "guatemala-city",
+      "mexico-city",
+      "mesa-az"
     ],
     "summary": "제일회장단이 영국과 함께 스위스에도 성전을 짓기로 결정하고, 1952년 맥케이 회장이 유럽을 순방한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor",

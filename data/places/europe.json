@@ -509,5 +509,124 @@
       "country": "폴란드",
       "note": "바르미아마주리주"
     }
+  },
+  {
+    "id": "frankfurt",
+    "nameKo": "프랑크푸르트",
+    "nameEn": "Frankfurt",
+    "kind": "city",
+    "coord": [
+      8.68222,
+      50.11056
+    ],
+    "certainty": "known",
+    "summary": "1939년 노먼 세이볼드가 선교부 회장에게서 선교사들을 찾아 대피시키는 임무를 받은 독일의 도시.",
+    "background": "「성도들」 3권 26장에 따르면 1939년 8월 24일 제일회장단이 유럽의 북미 출신 선교사들에게 대피를 지시하자, 서독 선교부의 노먼 세이볼드는 프랑크푸르트의 선교부 회장 사택으로 갔다. 통신이 끊기고 네덜란드가 입국을 막자 더글라스 우드 회장은 그에게 연락이 닿지 않은 선교사 31명을 찾아 독일에서 내보내라고 맡겼다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 26장 “전쟁의 폐해”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Frankfurt (영문)",
+        "url": "https://en.wikipedia.org/wiki/Frankfurt"
+      }
+    ],
+    "modern": {
+      "nameKo": "프랑크푸르트암마인",
+      "nameEn": "Frankfurt am Main",
+      "country": "독일",
+      "note": "헤센주"
+    }
+  },
+  {
+    "id": "cologne",
+    "nameKo": "쾰른",
+    "nameEn": "Cologne",
+    "kind": "city",
+    "coord": [
+      6.95278,
+      50.93639
+    ],
+    "certainty": "known",
+    "summary": "1939년 노먼 세이볼드가 역에서 휘파람으로 선교사들을 찾아낸 라인강 가의 독일 도시.",
+    "background": "「성도들」 3권 26장에 따르면 노먼 세이볼드는 프랑크푸르트에서 라인강을 따라 북쪽으로 가는 만원 열차를 탔고, 쾰른역에서 내려야 한다는 느낌을 받았다. 인파 속에서 선교사들을 찾지 못하자 그는 선교사라면 누구나 아는 찬송가 \"의의 일하세\"의 첫 소절을 휘파람으로 불었고, 선교사들과 현지 성도가 그를 찾아왔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 26장 “전쟁의 폐해”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Cologne (영문)",
+        "url": "https://en.wikipedia.org/wiki/Cologne"
+      }
+    ],
+    "modern": {
+      "nameKo": "쾰른",
+      "nameEn": "Köln",
+      "country": "독일",
+      "note": "노르트라인베스트팔렌주"
+    }
+  },
+  {
+    "id": "emmerich",
+    "nameKo": "에머리히",
+    "nameEn": "Emmerich am Rhein",
+    "kind": "city",
+    "coord": [
+      6.24528,
+      51.835
+    ],
+    "certainty": "known",
+    "summary": "1939년 노먼 세이볼드가 더 많은 선교사를 찾아내고 경찰에게 붙잡힐 뻔한 라인강 하류의 독일 도시.",
+    "background": "「성도들」 3권 26장에 따르면 노먼 세이볼드는 에머리히에서 더 많은 선교사를 찾아 선교부 회장이 준 돈을 건넸다. 이를 본 경찰관이 현금을 밀반출하려 한다고 의심해 그를 연행하려 했지만, 역의 군 간부는 그를 구금할 이유가 없다고 보고 오히려 사유서를 써 주었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 26장 “전쟁의 폐해”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Emmerich am Rhein (영문)",
+        "url": "https://en.wikipedia.org/wiki/Emmerich_am_Rhein"
+      }
+    ],
+    "modern": {
+      "nameKo": "에머리히 암 라인",
+      "nameEn": "Emmerich am Rhein",
+      "country": "독일",
+      "note": "네덜란드 국경 근처"
+    }
+  },
+  {
+    "id": "bern",
+    "nameKo": "베른",
+    "nameEn": "Bern",
+    "kind": "city",
+    "coord": [
+      7.4475,
+      46.94806
+    ],
+    "certainty": "known",
+    "summary": "1906년 조셉 에프 스미스 회장이 대회에서 여러 나라에 성전이 세워질 때가 오리라고 말한 스위스의 수도.",
+    "background": "「성도들」 3권 8장에 따르면 조셉 에프 스미스 회장은 1906년 유럽 순방 중 베를린에서 남쪽으로 여행해 스위스에 갔다. 베른에서 열린 대회에서 그는 성도들에게 지방 정부에 복종하고 타인의 신념을 존중하라고 권고했고, 하나님의 성전이 지상의 여러 나라에 세워질 때가 올 것이라는 예언으로 설교를 마쳤다. 1955년 헌납된 스위스 성전은 베른 근교 졸리코펜에 있다(지도의 \"스위스 베른 성전\").",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 8장 “계시의 반석”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Bern (영문)",
+        "url": "https://en.wikipedia.org/wiki/Bern"
+      }
+    ],
+    "modern": {
+      "nameKo": "베른",
+      "nameEn": "Bern",
+      "country": "스위스"
+    }
   }
 ]

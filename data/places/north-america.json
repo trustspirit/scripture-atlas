@@ -2430,5 +2430,40 @@
       "country": "미국",
       "note": "캔자스주. 추정 위치"
     }
+  },
+  {
+    "id": "mesa-az",
+    "nameKo": "메사",
+    "nameEn": "Mesa, Arizona",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -111.83139,
+      33.415
+    ],
+    "certainty": "known",
+    "summary": "1951년 과테말라와 멕시코의 성도들이 스페인어 대회에 참석하고 엔다우먼트를 받은 성전이 있는 애리조나주의 도시.",
+    "background": "「성도들」 3권 36장에 따르면 메사에서는 해마다 멕시코, 중미, 미국 서부의 성도 수백 명이 스페인어 대회와 성전 사업을 위해 모였고, 애리조나의 세 스테이크가 행사를 주최했다. 1951년 10월 20일 도착한 과테말라 성도 클레멘시아 피바랄은 10월 23일 이곳 성전에서 엔다우먼트를 받았다. 애리조나 메사 성전은 1927년 10월 23일 헌납되었다(교회 성전 안내).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 36장 “기도하는 마음으로 신중하게”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 애리조나 메사 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/mesa-arizona-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Mesa, Arizona (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mesa,_Arizona"
+      }
+    ],
+    "modern": {
+      "nameKo": "메사",
+      "nameEn": "Mesa",
+      "country": "미국",
+      "note": "애리조나주"
+    }
   }
 ]

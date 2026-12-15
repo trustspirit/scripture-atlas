@@ -283,5 +283,34 @@
       "country": "브라질",
       "note": "상파울루주"
     }
+  },
+  {
+    "id": "guatemala-city",
+    "nameKo": "과테말라시티",
+    "nameEn": "Guatemala City",
+    "kind": "city",
+    "coord": [
+      -90.5133,
+      14.6417
+    ],
+    "certainty": "known",
+    "summary": "1951년 10월 클레멘시아 피바랄이 메사 성전으로 가는 열차를 탄 과테말라의 수도.",
+    "background": "「성도들」 3권 36장에 따르면 케찰테낭고 출신의 클레멘시아 피바랄은 과테말라시티로 이사해 시각·청각·언어 장애 학생들을 가르치며 오도날 가족과 과테말라시티 지부에 다녔다. 1951년 10월 10일 아침 8시, 그녀는 아들 로드리고와 다른 과테말라 성도 두 명과 함께 이곳 중앙역에서 3천 킬로미터 떨어진 메사 성전으로 떠났다. 당시 과테말라의 교회 회원은 70명이 채 안 되었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 36장 “기도하는 마음으로 신중하게”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Guatemala City (영문)",
+        "url": "https://en.wikipedia.org/wiki/Guatemala_City"
+      }
+    ],
+    "modern": {
+      "nameKo": "과테말라시티",
+      "nameEn": "Guatemala City",
+      "country": "과테말라"
+    }
   }
 ]

@@ -3444,5 +3444,366 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-mckay-world-tour-1920",
+    "collection": "dc",
+    "title": "데이비드 오 맥케이 장로의 세계 선교부 순방 (1920~1921)",
+    "year": [
+      1920,
+      1921
+    ],
+    "summary": "1920년 12월 4일 데이비드 오 맥케이 장로와 휴 캐넌은 솔트레이크시티를 떠나 아시아와 태평양의 선교부를 둘러보았다. 일본과 한반도를 거쳐 중국을 미래의 선교 사업을 위해 헌납했고, 하와이 라이에와 뉴질랜드 헌틀리의 마오리족 대회를 찾았다. 1921년에는 사모아, 피지, 오스트레일리아, 동남아시아, 인도를 거쳐 이집트, 팔레스타인, 시리아, 터키를 방문했다. 본문은 대부분 나라 이름만 적으므로 그런 정거장은 나라의 대표점이며, 구간 선은 방문 순서를 잇는 대략적인 선이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 데이비드 오 맥케이",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/david-o-mckay?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "salt-lake-valley",
+        "note": "1920년 12월 4일 솔트레이크시티를 떠남"
+      },
+      {
+        "placeId": "japan",
+        "note": "약 130명의 성도가 있던 일본을 먼저 방문",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "korea-peninsula",
+        "note": "한반도를 둘러봄",
+        "certainty": "probable",
+        "legNote": "본문은 \"한반도\"라고만 언급"
+      },
+      {
+        "placeId": "china",
+        "note": "미래의 선교 사업을 위해 중국 땅을 헌납",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "laie-hi",
+        "note": "라이에 미션 스쿨의 국기 게양식을 봄"
+      },
+      {
+        "placeId": "tahiti",
+        "note": "하와이에서 타히티로",
+        "certainty": "probable",
+        "legNote": "본문은 섬 이름만 언급"
+      },
+      {
+        "placeId": "huntly-nz",
+        "note": "북섬 테 이카-아-마우이에서 기차로 헌틀리에 감 · 마오리족 성도 대회에서 말씀을 전함"
+      },
+      {
+        "placeId": "samoa",
+        "note": "1921년 5월 사모아의 성도들을 만남",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "fiji",
+        "note": "피지를 방문",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "new-zealand",
+        "note": "다시 뉴질랜드를 거침",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "australia",
+        "note": "오스트레일리아를 방문",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "southeast-asia",
+        "note": "동남아시아에 들름",
+        "certainty": "probable",
+        "legNote": "본문은 \"동남아시아\"라고만 언급"
+      },
+      {
+        "placeId": "india",
+        "note": "인도를 방문",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "egypt",
+        "note": "이집트를 방문",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "palestine",
+        "note": "팔레스타인을 방문",
+        "certainty": "probable",
+        "legNote": "본문은 지역 이름만 언급"
+      },
+      {
+        "placeId": "syria",
+        "note": "시리아를 방문",
+        "certainty": "probable",
+        "legNote": "본문은 나라 이름만 언급"
+      },
+      {
+        "placeId": "aintab",
+        "note": "피난을 준비하던 아르메니아 후기 성도 약 30명을 만남",
+        "legNote": "이후 미국으로 돌아와 제일회장단에 보고함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-seibold-evacuation-1939",
+    "collection": "dc",
+    "title": "노먼 세이볼드의 선교사 대피 (프랑크푸르트에서 코펜하겐까지, 1939)",
+    "year": [
+      1939,
+      1939
+    ],
+    "summary": "1939년 8월 24일 제일회장단은 유럽의 북미 출신 선교사들에게 중립국으로 대피하라고 지시했다. 네덜란드가 입국을 막자, 서독 선교부의 노먼 세이볼드는 프랑크푸르트에서 덴마크행 기차표와 돈을 받아 라인강을 따라 북쪽으로 가며 연락이 끊긴 선교사들을 찾았다. 쾰른역에서는 휘파람으로 선교사들을 불러 모았고, 에머리히와 이름 없는 외딴 마을에서도 선교사들을 찾았다. 그는 폴란드 침공 다음 날 코펜하겐에 도착했다. 철도 노선은 대략적이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 제2차 세계 대전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/world-war-ii?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 독일",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/germany?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "frankfurt",
+        "note": "선교부 회장 사택에서 선교사 31명을 찾는 임무를 받음",
+        "via": [
+          [
+            8.27,
+            50
+          ],
+          [
+            7.9,
+            50.08
+          ],
+          [
+            7.6,
+            50.36
+          ],
+          [
+            7.1,
+            50.73
+          ]
+        ],
+        "legNote": "그날 밤 라인강을 따라 북쪽으로 가는 만원 열차를 탐 (노선은 대략적)"
+      },
+      {
+        "placeId": "cologne",
+        "note": "역에서 \"의의 일하세\"를 휘파람으로 불어 선교사들을 찾음",
+        "via": [
+          [
+            6.78,
+            51.23
+          ],
+          [
+            6.76,
+            51.43
+          ],
+          [
+            6.62,
+            51.66
+          ]
+        ],
+        "legNote": "다른 도시로 가는 기차를 탐 (노선은 대략적)"
+      },
+      {
+        "placeId": "emmerich",
+        "note": "선교사들에게 돈을 건네다 경찰에게 붙잡힐 뻔함",
+        "via": [
+          [
+            7,
+            52
+          ],
+          [
+            8.05,
+            52.28
+          ],
+          [
+            8.8,
+            53.08
+          ],
+          [
+            10,
+            53.55
+          ],
+          [
+            9.44,
+            54.78
+          ],
+          [
+            9.75,
+            55.56
+          ],
+          [
+            10.4,
+            55.4
+          ],
+          [
+            11.1,
+            55.33
+          ],
+          [
+            11.8,
+            55.5
+          ]
+        ],
+        "legNote": "영의 지시대로 내리며 선교사들을 찾음 · 한 외딴 마을에서 두 장로를 찾음 · 징발된 병력 수송 열차로 덴마크까지 (마을 이름과 노선은 본문에 없음, 선은 대략적)"
+      },
+      {
+        "placeId": "copenhagen",
+        "note": "폴란드 침공 다음 날 도착 · 조셉 필딩 스미스가 이곳에서 대피를 조율함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 26장 “전쟁의 폐해”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-pivaral-mesa-temple-1951",
+    "collection": "dc",
+    "title": "클레멘시아 피바랄의 메사 성전 여행 (1951)",
+    "year": [
+      1951,
+      1951
+    ],
+    "summary": "1951년 10월 10일 아침 8시, 과테말라 성도 클레멘시아 피바랄은 아들 로드리고와 다른 과테말라 성도 두 명과 함께 과테말라시티 중앙역에서 열차를 타고 3천 킬로미터 떨어진 애리조나주 메사 성전으로 떠났다. 멕시코시티에서 멕시코 성도들과 합류해 승합차로 사흘 동안 북쪽으로 가서 10월 20일 메사에 도착했고, 10월 23일 엔다우먼트를 받았다. 대회 뒤에는 솔트레이크시티의 템플스퀘어를 찾았다. 노선은 대략적이다.",
+    "certainty": "known",
+    "stops": [
+      {
+        "placeId": "guatemala-city",
+        "note": "1951년 10월 10일 아침 8시 중앙역에서 출발",
+        "via": [
+          [
+            -90.79,
+            14.3
+          ],
+          [
+            -91.5,
+            14.53
+          ],
+          [
+            -92.26,
+            14.9
+          ],
+          [
+            -93.4,
+            15.7
+          ],
+          [
+            -94.6,
+            16.45
+          ],
+          [
+            -95.2,
+            17.3
+          ],
+          [
+            -96.4,
+            18.4
+          ],
+          [
+            -97.4,
+            18.9
+          ],
+          [
+            -98.2,
+            19.05
+          ]
+        ],
+        "legNote": "열차로 · 창밖으로 과테말라 해안이 보임 (노선은 대략적)"
+      },
+      {
+        "placeId": "mexico-city",
+        "note": "멕시코 교회 회원들과 합류",
+        "legNote": "승합차로 사흘 동안 북쪽으로 (길은 본문에 없어 바로 잇는 선으로 그림)"
+      },
+      {
+        "placeId": "mesa-az",
+        "note": "10월 20일 도착 · 10월 23일 성전에서 엔다우먼트를 받음",
+        "legNote": "대회가 끝난 뒤 오도날 부부와 함께 (교통수단은 본문에 없음)"
+      },
+      {
+        "placeId": "salt-lake-valley",
+        "note": "솔트레이크시티의 템플스퀘어를 방문함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 36장 “기도하는 마음으로 신중하게”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-jfs-europe-1906",
+    "collection": "dc",
+    "title": "조셉 에프 스미스 회장의 유럽 순방 (1906)",
+    "year": [
+      1906,
+      1906
+    ],
+    "summary": "1906년 여름 조셉 에프 스미스 회장은 유럽 대륙을 짧게 순회했다. 8월 9일 네덜란드 로테르담의 특별 모임에서 약 400명의 성도에게 말씀을 전했고, 동쪽으로 가서 베를린에서 성도와 선교사들을 만났다. 남쪽으로 스위스에 간 그는 베른 대회에서 하나님의 성전이 지상의 여러 나라에 세워질 때가 오리라고 예언했다. 구간 선은 방문 순서를 잇는 대략적인 선이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 에프 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-f-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 독일",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/germany?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "rotterdam",
+        "note": "1906년 8월 9일 특별 모임 · 시력을 잃은 얀 루토프가 참석함",
+        "legNote": "동쪽으로 이동해 약 3천 명의 성도가 사는 독일로"
+      },
+      {
+        "placeId": "berlin",
+        "note": "현지 회원과 선교사, 음악을 공부하던 미국 후기 성도들을 만남",
+        "legNote": "남쪽으로 여행해 스위스로"
+      },
+      {
+        "placeId": "bern",
+        "note": "대회에서 여러 나라에 성전이 세워질 때가 오리라고 예언함"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 8장 “계시의 반석”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor"
+      }
+    ]
   }
 ]

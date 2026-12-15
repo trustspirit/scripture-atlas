@@ -489,5 +489,339 @@
       "country": "사모아",
       "note": "추정 위치. 점은 우폴루섬 동쪽 끝 알레이파타 지역의 랄로마누 마을 좌표"
     }
+  },
+  {
+    "id": "japan",
+    "nameKo": "일본",
+    "nameEn": "Japan",
+    "kind": "region",
+    "coord": [
+      138,
+      36
+    ],
+    "certainty": "known",
+    "summary": "1920년 12월 데이비드 오 맥케이 장로가 세계 순방에서 처음 찾은 나라.",
+    "background": "「성도들」 3권 14장에 따르면 데이비드 오 맥케이 장로와 휴 캐넌은 1920년 12월 4일 솔트레이크시티를 떠나 먼저 약 130명의 성도가 있던 일본으로 갔다. 본문은 방문한 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Japan (영문)",
+        "url": "https://en.wikipedia.org/wiki/Japan"
+      }
+    ],
+    "modern": {
+      "nameKo": "일본",
+      "nameEn": "Japan",
+      "country": "일본",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "korea-peninsula",
+    "nameKo": "한반도",
+    "nameEn": "Korean Peninsula",
+    "kind": "region",
+    "coord": [
+      127.23333,
+      38.31667
+    ],
+    "certainty": "known",
+    "summary": "1921년 초 데이비드 오 맥케이 장로가 세계 순방 중 둘러본 곳.",
+    "background": "「성도들」 3권 14장은 맥케이 장로와 휴 캐넌이 일본에 이어 한반도를 둘러본 뒤 중국을 방문했다고 적는다. 본문은 방문한 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Korea (영문)",
+        "url": "https://en.wikipedia.org/wiki/Korea"
+      }
+    ],
+    "modern": {
+      "nameKo": "한반도",
+      "nameEn": "Korean Peninsula",
+      "country": "대한민국·북한",
+      "note": "반도를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "china",
+    "nameKo": "중국",
+    "nameEn": "China",
+    "kind": "region",
+    "coord": [
+      103.45194,
+      35.84472
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 미래의 선교 사업을 위해 헌납한 나라.",
+    "background": "「성도들」 3권 14장에 따르면 맥케이 장로는 한반도에 이어 중국을 방문해 미래의 선교 사업을 위해 중국 땅을 헌납했다. 본문은 헌납한 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: China (영문)",
+        "url": "https://en.wikipedia.org/wiki/China"
+      }
+    ],
+    "modern": {
+      "nameKo": "중국",
+      "nameEn": "China",
+      "country": "중국",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "tahiti",
+    "nameKo": "타히티",
+    "nameEn": "Tahiti",
+    "kind": "region",
+    "coord": [
+      -149.41667,
+      -17.66667
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 하와이에서 뉴질랜드로 가는 길에 들른 남태평양의 섬.",
+    "background": "「성도들」 3권 14장은 맥케이 장로와 휴 캐넌이 하와이에서 타히티로, 그다음에는 뉴질랜드로 향했다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Tahiti (영문)",
+        "url": "https://en.wikipedia.org/wiki/Tahiti"
+      }
+    ],
+    "modern": {
+      "nameKo": "타히티섬",
+      "nameEn": "Tahiti",
+      "country": "프랑스령 폴리네시아",
+      "note": "섬을 나타내는 대표점"
+    }
+  },
+  {
+    "id": "huntly-nz",
+    "nameKo": "헌틀리",
+    "nameEn": "Huntly, New Zealand",
+    "kind": "city",
+    "coord": [
+      175.15833,
+      -37.55833
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 마오리족 성도들의 연례 대회에서 말씀을 전한 뉴질랜드 북섬의 마을.",
+    "background": "「성도들」 3권 14장에 따르면 맥케이 장로와 휴 캐넌은 뉴질랜드의 북쪽 섬 테 이카-아-마우이에서 헌틀리 마을로 가는 기차를 탔다. 마을에서 멀지 않은 목초지에서 마오리족 성도들이 연례 교회 대회와 축제를 열고 있었고, 뉴질랜드를 처음 찾은 사도의 말씀을 들으려고 수백 명이 모였다. 맥케이 장로는 성도들이 성전을 갖게 될 것이라고 말했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Huntly, New Zealand (영문)",
+        "url": "https://en.wikipedia.org/wiki/Huntly,_New_Zealand"
+      }
+    ],
+    "modern": {
+      "nameKo": "헌틀리",
+      "nameEn": "Huntly",
+      "country": "뉴질랜드",
+      "note": "와이카토 지방"
+    }
+  },
+  {
+    "id": "samoa",
+    "nameKo": "사모아",
+    "nameEn": "Samoa",
+    "kind": "region",
+    "coord": [
+      -172.2175,
+      -13.745
+    ],
+    "certainty": "known",
+    "summary": "1921년 5월 데이비드 오 맥케이 장로가 성도들을 만난 남태평양의 섬들.",
+    "background": "「성도들」 3권 15장에 따르면 맥케이 장로와 휴 캐넌은 1921년 5월 사모아에서 성도들을 만난 뒤 피지를 방문했다. 본문은 방문한 섬과 마을 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Samoa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Samoa"
+      }
+    ],
+    "modern": {
+      "nameKo": "사모아",
+      "nameEn": "Samoa",
+      "country": "사모아",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "fiji",
+    "nameKo": "피지",
+    "nameEn": "Fiji",
+    "kind": "region",
+    "coord": [
+      179,
+      -18
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 사모아에 이어 방문한 남태평양의 나라.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 사모아에서 성도들을 만난 뒤 피지를 방문하고 다시 뉴질랜드를 거쳐 오스트레일리아로 갔다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Fiji (영문)",
+        "url": "https://en.wikipedia.org/wiki/Fiji"
+      }
+    ],
+    "modern": {
+      "nameKo": "피지",
+      "nameEn": "Fiji",
+      "country": "피지",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "new-zealand",
+    "nameKo": "뉴질랜드",
+    "nameEn": "New Zealand",
+    "kind": "region",
+    "coord": [
+      174,
+      -41.2
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 두 번 들른 남태평양의 나라.",
+    "background": "「성도들」 3권 14장에 따르면 맥케이 장로는 뉴질랜드를 방문한 첫 사도였고, 북섬 헌틀리 근처에서 마오리족 성도들의 대회에 참석했다. 3권 15장은 그가 피지를 방문한 뒤 다시 뉴질랜드를 거쳐 오스트레일리아로 갔다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: New Zealand (영문)",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand"
+      }
+    ],
+    "modern": {
+      "nameKo": "뉴질랜드",
+      "nameEn": "New Zealand",
+      "country": "뉴질랜드",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "australia",
+    "nameKo": "오스트레일리아",
+    "nameEn": "Australia",
+    "kind": "region",
+    "coord": [
+      133,
+      -25
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 뉴질랜드에 이어 방문한 나라.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 뉴질랜드를 거쳐 오스트레일리아를 방문한 뒤 동남아시아에 들렀다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Australia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Australia"
+      }
+    ],
+    "modern": {
+      "nameKo": "오스트레일리아",
+      "nameEn": "Australia",
+      "country": "오스트레일리아",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "southeast-asia",
+    "nameKo": "동남아시아",
+    "nameEn": "Southeast Asia",
+    "kind": "region",
+    "coord": [
+      105.1,
+      12
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 오스트레일리아에서 인도로 가는 길에 들른 지역.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 오스트레일리아에 이어 동남아시아에 들렀고 계속해서 인도로 갔다고 적는다. 본문은 나라와 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Southeast Asia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Southeast_Asia"
+      }
+    ],
+    "modern": {
+      "nameKo": "동남아시아",
+      "nameEn": "Southeast Asia",
+      "country": "동남아시아",
+      "note": "지역을 나타내는 대표점"
+    }
+  },
+  {
+    "id": "india",
+    "nameKo": "인도",
+    "nameEn": "India",
+    "kind": "region",
+    "coord": [
+      78,
+      21
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 동남아시아에 이어 방문한 나라.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 동남아시아에 들른 뒤 인도, 이집트, 팔레스타인, 시리아, 터키를 차례로 방문했다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: India (영문)",
+        "url": "https://en.wikipedia.org/wiki/India"
+      }
+    ],
+    "modern": {
+      "nameKo": "인도",
+      "nameEn": "India",
+      "country": "인도",
+      "note": "나라를 나타내는 대표점"
+    }
   }
 ]
