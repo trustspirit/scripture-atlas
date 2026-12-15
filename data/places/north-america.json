@@ -2744,5 +2744,735 @@
       "country": "미국",
       "note": "애리조나주"
     }
+  },
+  {
+    "id": "mountain-meadows-ut",
+    "nameKo": "마운틴메도스",
+    "nameEn": "Mountain Meadows",
+    "kind": "region",
+    "coord": [
+      -113.64369,
+      37.4755
+    ],
+    "certainty": "known",
+    "summary": "1857년 9월 유타 남부의 민병대가 아칸소 이주민 부대를 학살한 초원.",
+    "background": "「성도들」 2권 18장에 따르면 1857년 9월, 시더시티와 이웃 정착촌에서 나간 민병대가 존 디 리와 함께 마운틴메도스에 야영하던 아칸소 이주민 부대를 공격해 학살했고, 가담자들은 그 일을 비밀에 부치기로 했다. 브리검 영이 보낸, 행렬을 평화롭게 보내라는 지시는 학살 뒤에야 도착했다.",
+    "photos": [
+      {
+        "file": "Mmm 1999 cairn.jpg",
+        "author": "Mangoman88",
+        "license": "CC BY-SA 3.0",
+        "caption": "마운틴메도스 학살 기념 돌무덤 (1999년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 18장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/18-too-late-too-late?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Mountain Meadows massacre (Q303438)",
+        "url": "https://www.wikidata.org/wiki/Q303438"
+      }
+    ],
+    "modern": {
+      "nameKo": "마운틴메도스 학살 유적지",
+      "nameEn": "Mountain Meadows massacre",
+      "country": "미국",
+      "note": "유타주. 좌표는 기념 유적지."
+    }
+  },
+  {
+    "id": "provo-ut",
+    "nameKo": "프로보",
+    "nameEn": "Provo",
+    "kind": "city",
+    "coord": [
+      -111.65861,
+      40.23389
+    ],
+    "certainty": "known",
+    "summary": "유타 밸리의 도시. 1858년 유타 전쟁 때 솔트레이크시티 성도들이 피신했고, 브리검 영 아카데미가 있던 곳.",
+    "background": "「성도들」 2권 19장에 따르면 1858년 군대가 다가오자 솔트레이크시티와 인근 성도들은 남쪽 65킬로미터 거리의 프로보와 그 너머 정착촌으로 옮겼다. 3권 4장에는 프로보의 브리검 영 아카데미, 3권 25장에는 프로보 근처 아스펜 그로브의 교사 모임이 나온다.",
+    "photos": [
+      {
+        "file": "Downtown Provo.jpg",
+        "author": "Javin Weaver",
+        "license": "CC BY-SA 3.0",
+        "caption": "프로보 시내"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 19장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/19-the-chambers-of-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 4장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/04-a-great-amount-of-good?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/25-no-time-to-lose?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/30-precious-blessings?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/39-ever-at-the-helm?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Provo (Q23443)",
+        "url": "https://www.wikidata.org/wiki/Q23443"
+      }
+    ],
+    "modern": {
+      "nameKo": "프로보",
+      "nameEn": "Provo",
+      "country": "미국",
+      "note": "유타주."
+    }
+  },
+  {
+    "id": "pond-town-ut",
+    "nameKo": "폰드타운",
+    "nameEn": "Salem, Utah",
+    "kind": "city",
+    "coord": [
+      -111.6725,
+      40.05056
+    ],
+    "certainty": "known",
+    "summary": "프로보에서 남쪽으로 25킬로미터쯤 떨어진 정착촌. 오늘날의 세일럼.",
+    "background": "「성도들」 2권 19장에 따르면 1858년 남쪽으로 이주할 때 스무트 감독의 슈거하우스 와드 회원들이 폰드타운으로 갔고, 감독과 보좌들은 그곳에서 새 와드를 조직하자고 제안했다. 위키백과에 따르면 이 마을은 초기 정착민들이 폰드타운이라 불렀고 뒤에 세일럼으로 이름이 바뀌었다.",
+    "photos": [
+      {
+        "file": "Welcome to Salem (33489846352).jpg",
+        "author": "Ben P L",
+        "license": "CC BY-SA 2.0",
+        "caption": "세일럼 시 입구 표지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 19장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/19-the-chambers-of-the-lord?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Salem (Q483292)",
+        "url": "https://www.wikidata.org/wiki/Q483292"
+      },
+      {
+        "label": "기타 · Wikipedia: Salem, Utah (영문)",
+        "url": "https://en.wikipedia.org/wiki/Salem,_Utah"
+      }
+    ],
+    "modern": {
+      "nameKo": "세일럼",
+      "nameEn": "Salem",
+      "country": "미국",
+      "note": "유타주. 초기 정착민들이 폰드타운이라 부른 곳."
+    }
+  },
+  {
+    "id": "ephraim-ut",
+    "nameKo": "에프라임",
+    "nameEn": "Ephraim",
+    "kind": "city",
+    "coord": [
+      -111.58389,
+      39.35806
+    ],
+    "certainty": "known",
+    "summary": "샌피트밸리의 정착촌. 도리우스 가족이 모여 살던 에프라임 요새가 있던 곳.",
+    "background": "「성도들」 2권 20장과 23장에 따르면 1858년 칼과 요한 도리우스는 에프라임 요새에 와서 농사를 지었고, 1865년 샌피트밸리에서 성도들과 우트족 사이에 폭력 사태가 일어났다. 2권 39장에서 사도 안톤 룬드는 에프라임의 자택에서 제일회장단의 전보를 받았다.",
+    "photos": [
+      {
+        "file": "Ephraim utah 09-18-2010.jpg",
+        "author": "Ken Lund",
+        "license": "CC BY-SA 2.0",
+        "caption": "에프라임 시내 (2010년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 19장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/19-the-chambers-of-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 20장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/20-handwriting-on-the-wall?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/39-in-the-hands-of-god?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Ephraim (Q482749)",
+        "url": "https://www.wikidata.org/wiki/Q482749"
+      }
+    ],
+    "modern": {
+      "nameKo": "에프라임",
+      "nameEn": "Ephraim",
+      "country": "미국",
+      "note": "유타주 샌피트군."
+    }
+  },
+  {
+    "id": "philadelphia-pa",
+    "nameKo": "필라델피아",
+    "nameEn": "Philadelphia",
+    "kind": "city",
+    "coord": [
+      -75.16361,
+      39.95278
+    ],
+    "certainty": "known",
+    "summary": "미국 북동부의 대도시. 1858년 무렵 칼 메이저가 교회의 작은 지부를 감리한 곳.",
+    "background": "「성도들」 2권 20장에 따르면 학교 교사 칼 메이저는 타일러 부부의 제안을 사양하고 가족과 함께 필라델피아로 가서 교회의 작은 지부를 감리했다. 아내 아나는 재봉과 가정부 일로 생계를 도왔다.",
+    "photos": [
+      {
+        "file": "Philadelphia skyline 20240528 (cropped).jpg",
+        "author": "颐园居",
+        "license": "CC BY-SA 4.0",
+        "caption": "필라델피아 도심 (2024년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 20장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/20-handwriting-on-the-wall?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Philadelphia (Q1345)",
+        "url": "https://www.wikidata.org/wiki/Q1345"
+      }
+    ],
+    "modern": {
+      "nameKo": "필라델피아",
+      "nameEn": "Philadelphia",
+      "country": "미국",
+      "note": "펜실베이니아주."
+    }
+  },
+  {
+    "id": "washington-dc",
+    "nameKo": "워싱턴 D.C.",
+    "nameEn": "Washington, D.C.",
+    "kind": "city",
+    "coord": [
+      -77.03667,
+      38.895
+    ],
+    "certainty": "known",
+    "summary": "미국의 수도. 교회 지도자와 여성 지도자들이 주 승격과 중혼 금지법을 두고 의회와 대통령을 만난 곳.",
+    "background": "「성도들」 2권 21장에서 조지 큐 캐넌은 1862년 워싱턴에서 유타의 주 승격 청원을 도왔고, 2권 27장에서 1873년 하원의 유타준주 대표로 취임했다. 2권 35장에서 에멀라인 웰스는 백악관에서 클리블랜드 대통령을 만났고, 3권 31장에서 조지 앨버트 스미스 회장은 트루먼 대통령을 만나 유럽 구호를 의논했다.",
+    "photos": [
+      {
+        "file": "Aerial view of White House and downtown, Washington, D.C LCCN2010630891.jpg",
+        "author": "Carol M. Highsmith",
+        "license": "Public domain",
+        "caption": "백악관과 워싱턴 도심 항공 사진"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/21-the-same-great-work?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/25-the-dignity-of-our-calling?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/27-fire-in-the-dry-grass?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/37-to-the-throne-of-grace?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 41장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/41-so-long-submerged?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 6장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/06-our-wish-and-our-mission?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 9장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/09-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/31-the-right-track?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 18장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/18-all-the-blessings?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/33-what-is-this-church?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Washington, D.C. (Q61)",
+        "url": "https://www.wikidata.org/wiki/Q61"
+      }
+    ],
+    "modern": {
+      "nameKo": "워싱턴 D.C.",
+      "nameEn": "Washington, D.C.",
+      "country": "미국",
+      "note": "미국의 수도."
+    }
+  },
+  {
+    "id": "ogden-ut",
+    "nameKo": "오그던",
+    "nameEn": "Ogden",
+    "kind": "city",
+    "coord": [
+      -111.96111,
+      41.22778
+    ],
+    "certainty": "known",
+    "summary": "유타 북부의 도시. 1869년 대륙 횡단 철도가 이곳 서쪽에서 이어졌고, 쇼숀족이 조지 힐을 찾아온 곳.",
+    "background": "「성도들」 2권 23장에 따르면 1869년 3월 오그던 주민들이 철도 선로공들을 구경했고, 5월 10일 동서의 철도가 오그던 서쪽 골짜기에서 만났다. 2권 27장에서는 쇼숀족 사람들이 오그던에 있는 조지 힐의 집을 찾아와 침례를 청했고, 1873년 5월 그는 기차를 타고 오그던 북쪽 48킬로미터가량의 마을로 가서 새그위치의 부족을 찾아갔다.",
+    "photos": [
+      {
+        "file": "Downtown ogden.jpg",
+        "author": "Weberstate",
+        "license": "Public domain",
+        "caption": "오그던 시내"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/27-fire-in-the-dry-grass?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Ogden (Q52471)",
+        "url": "https://www.wikidata.org/wiki/Q52471"
+      }
+    ],
+    "modern": {
+      "nameKo": "오그던",
+      "nameEn": "Ogden",
+      "country": "미국",
+      "note": "유타주."
+    }
+  },
+  {
+    "id": "farmington-ut",
+    "nameKo": "파밍턴",
+    "nameEn": "Farmington",
+    "kind": "city",
+    "coord": [
+      -111.89917,
+      40.98667
+    ],
+    "certainty": "known",
+    "summary": "솔트레이크시티 북쪽의 마을. 1878년 오릴리아 로저스의 제안으로 첫 초등회가 조직된 곳.",
+    "background": "「성도들」 2권 30장에 따르면 1878년 여름 파밍턴의 상호부조회 서기 오릴리아 로저스는 엘리자 스노우와 에멀라인 웰스에게 어린이를 위한 모임을 제안했고, 그해 8월 헤스 감독과 함께 초등회를 조직하기 위해 부모들을 만났다.",
+    "photos": [
+      {
+        "file": "Farmington Utah New City Hall.jpeg",
+        "author": "Ntsimp",
+        "license": "CC0",
+        "caption": "파밍턴 시청"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Farmington (Q483000)",
+        "url": "https://www.wikidata.org/wiki/Q483000"
+      }
+    ],
+    "modern": {
+      "nameKo": "파밍턴",
+      "nameEn": "Farmington",
+      "country": "미국",
+      "note": "유타주."
+    }
+  },
+  {
+    "id": "snowflake-az",
+    "nameKo": "스노플레이크",
+    "nameEn": "Snowflake",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -110.08306,
+      34.51111
+    ],
+    "certainty": "known",
+    "summary": "애리조나 동부의 후기 성도 정착촌. 1882년 아이다 헌트가 세인트조지 성전으로 떠난 곳.",
+    "background": "「성도들」 2권 32장에 따르면 아이다 헌트는 1882년 5월 6일 데이비드와 엘라 우달 부부와 함께 스노플레이크를 떠나 18일 걸려 세인트조지 성전으로 갔다. 3권 19장에서 히버 제이 그랜트는 스노플레이크의 고등학생들에게 말씀했다. 오늘날 이곳에는 애리조나 스노플레이크 성전이 있다.",
+    "photos": [
+      {
+        "file": "SnowflakeTemple.jpg",
+        "author": "Mikejames",
+        "license": "CC BY-SA 3.0",
+        "caption": "애리조나 스노플레이크 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/32-stand-up-and-take-the-pelting?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 19장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/19-the-gospel-of-the-master?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 애리조나 스노플레이크 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/snowflake-arizona-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Snowflake (Q1012644)",
+        "url": "https://www.wikidata.org/wiki/Q1012644"
+      }
+    ],
+    "modern": {
+      "nameKo": "스노플레이크",
+      "nameEn": "Snowflake",
+      "country": "미국",
+      "note": "애리조나주."
+    }
+  },
+  {
+    "id": "st-johns-az",
+    "nameKo": "세인트존스",
+    "nameEn": "St. Johns",
+    "kind": "city",
+    "coord": [
+      -109.37167,
+      34.50194
+    ],
+    "certainty": "known",
+    "summary": "애리조나 동부의 마을. 1880년대 아이다 헌트 우달이 살다가 은신 생활을 시작한 곳.",
+    "background": "「성도들」 2권 32장과 33장에 따르면 아이다 헌트는 1881년 가을 스노플레이크에서 72킬로미터가량 떨어진 세인트존스에서 우달 부부와 함께 살았고, 1884년 증언 소환을 피해야 할 처지가 되었다. 2권 34장에서 그녀는 세인트존스의 집을 떠나 “지하 생활”에 들어갔다.",
+    "photos": [
+      {
+        "file": "Isaacson building address 1.jpg",
+        "author": "Ammodramus",
+        "license": "CC0",
+        "caption": "세인트존스의 옛 건물"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/32-stand-up-and-take-the-pelting?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/33-until-the-storm-blows-past?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/34-nothing-to-fear-from-the-wicked?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: St. Johns (Q79816)",
+        "url": "https://www.wikidata.org/wiki/Q79816"
+      }
+    ],
+    "modern": {
+      "nameKo": "세인트존스",
+      "nameEn": "St. Johns",
+      "country": "미국",
+      "note": "애리조나주."
+    }
+  },
+  {
+    "id": "nephi-ut",
+    "nameKo": "니파이 (유타주)",
+    "nameEn": "Nephi, Utah",
+    "kind": "city",
+    "coord": [
+      -111.83139,
+      39.70917
+    ],
+    "certainty": "known",
+    "summary": "솔트레이크시티에서 남쪽으로 130킬로미터가량 떨어진 마을. 1885–87년 아이다 우달이 숨어 지낸 곳.",
+    "background": "「성도들」 2권 34장에 따르면 아이다 우달은 애리조나를 떠난 뒤 니파이라는 마을에서 시아버지와 새어머니와 함께 지내며 은신했다. 2권 35장에서 남편 데이비드는 1887년 3월 아이다와 딸 폴린을 데리러 니파이로 왔다.",
+    "photos": [
+      {
+        "file": "Nephi city 2007.jpg",
+        "author": "Rolf Müller",
+        "license": "CC BY-SA 3.0",
+        "caption": "니파이 시 표지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/34-nothing-to-fear-from-the-wicked?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Nephi (Q130153)",
+        "url": "https://www.wikidata.org/wiki/Q130153"
+      }
+    ],
+    "modern": {
+      "nameKo": "니파이",
+      "nameEn": "Nephi",
+      "country": "미국",
+      "note": "유타주."
+    }
+  },
+  {
+    "id": "logan-ut",
+    "nameKo": "로건",
+    "nameEn": "Logan",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -111.83083,
+      41.73778
+    ],
+    "certainty": "known",
+    "summary": "유타 북부 캐시밸리의 도시. 1884년 헌납된 로건 성전과 브리검 영 대학이 있던 곳.",
+    "background": "「성도들」 2권 34장에 따르면 1885년 봄 쇼숀족 지도자 새그위치와 열여섯 명의 쇼숀족 성도들이 1년 전에 헌납된 로건 성전에서 나흘 동안 친척들을 위해 의식을 행했다. 2권 39장에서 제인 매닝 제임스는 로건 성전에서 가족을 위한 대리 침례를 받았고, 2권 41장에서 존 윗소는 로건의 브리검 영 대학을 졸업했다.",
+    "photos": [
+      {
+        "file": "LoganUtahCourthouse.jpg",
+        "author": "UtahStizzle",
+        "license": "Public domain",
+        "caption": "로건 시내의 옛 법원 건물"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/34-nothing-to-fear-from-the-wicked?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/39-in-the-hands-of-god?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 41장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/41-so-long-submerged?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 유타 로건 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/logan-utah-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Logan (Q482657)",
+        "url": "https://www.wikidata.org/wiki/Q482657"
+      }
+    ],
+    "modern": {
+      "nameKo": "로건",
+      "nameEn": "Logan",
+      "country": "미국",
+      "note": "유타주 캐시밸리."
+    }
+  },
+  {
+    "id": "manti-ut",
+    "nameKo": "맨타이 성전",
+    "nameEn": "Manti Utah Temple",
+    "kind": "temple",
+    "coord": [
+      -111.63306,
+      39.27306
+    ],
+    "certainty": "known",
+    "summary": "유타 샌피트밸리 맨타이에 있는 성전. 1888년 5월 윌포드 우드럽이 헌납했다.",
+    "background": "「성도들」 2권 37장에 따르면 1888년 5월 15일 윌포드 우드럽과 조지 큐 캐넌은 보안관들을 피해 밤에만 이동하여 맨타이 성전에 도착했고, 우드럽은 5월 17일 성전을 헌납했다.",
+    "photos": [
+      {
+        "file": "Manti LDS Temple in Sanpete County, Utah, USA.jpg",
+        "author": "Daver1956",
+        "license": "CC BY-SA 4.0",
+        "caption": "유타 맨타이 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/37-to-the-throne-of-grace?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 유타 맨타이 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/manti-utah-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Manti Utah Temple (Q1549220)",
+        "url": "https://www.wikidata.org/wiki/Q1549220"
+      }
+    ],
+    "modern": {
+      "nameKo": "유타 맨타이 성전",
+      "nameEn": "Manti Utah Temple",
+      "country": "미국",
+      "note": "유타주 맨타이. 몰몬경의 맨타이 땅과는 다른 곳."
+    }
+  },
+  {
+    "id": "iosepa-ut",
+    "nameKo": "이오세파",
+    "nameEn": "Iosepa",
+    "kind": "city",
+    "coord": [
+      -112.734,
+      40.5419
+    ],
+    "certainty": "known",
+    "summary": "유타에 세워진 하와이 성도들의 첫 정착촌. 이오세파는 조셉의 하와이식 이름이다.",
+    "background": "「성도들」 2권 39장에 따르면 1880년대에 일부 하와이 성도들이 성전 축복을 받으려고 유타로 모이기 시작했고, 1889년 그들의 첫 정착촌 이오세파가 세워졌다. 1890년 8월 제일회장단이 1주년 기념에 맞춰 이곳을 찾았다.",
+    "photos": [
+      {
+        "file": "Iosepa Welcome Sign.jpg",
+        "author": "Ikeosaurus",
+        "license": "Public domain",
+        "caption": "이오세파 정착촌 유적 입구 표지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/39-in-the-hands-of-god?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Iosepa (Q14711597)",
+        "url": "https://www.wikidata.org/wiki/Q14711597"
+      }
+    ],
+    "modern": {
+      "nameKo": "이오세파 (유적)",
+      "nameEn": "Iosepa",
+      "country": "미국",
+      "note": "유타주 스컬밸리."
+    }
+  },
+  {
+    "id": "manassa-co",
+    "nameKo": "매나사",
+    "nameEn": "Manassa",
+    "kind": "city",
+    "coord": [
+      -105.93611,
+      37.17444
+    ],
+    "certainty": "known",
+    "summary": "콜로라도 남부의 작은 후기 성도 마을. 1890년 무렵 에밀리 그랜트가 은신해 살던 곳.",
+    "background": "「성도들」 2권 39장과 41장에 따르면 에밀리 그랜트와 조지핀 스미스는 콜로라도의 작은 마을 매나사에 살았는데, 이곳은 로레나와 벤트 라슨이 사는 샌퍼드에서 남쪽으로 몇 킬로미터 떨어져 있었다. 2권 43장에서는 1893년 사도들이 이곳을 찾아 정치적 다툼을 다독였다.",
+    "photos": [
+      {
+        "file": "Manassa, Colorado.JPG",
+        "author": "Jeffrey Beall",
+        "license": "CC BY-SA 3.0",
+        "caption": "매나사 마을 입구"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/39-in-the-hands-of-god?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 41장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/41-so-long-submerged?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 43장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/43-a-greater-necessity-for-union?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Manassa (Q2306710)",
+        "url": "https://www.wikidata.org/wiki/Q2306710"
+      }
+    ],
+    "modern": {
+      "nameKo": "매나사",
+      "nameEn": "Manassa",
+      "country": "미국",
+      "note": "콜로라도주."
+    }
+  },
+  {
+    "id": "cambridge-ma",
+    "nameKo": "케임브리지 (하버드 대학교)",
+    "nameEn": "Harvard University, Cambridge",
+    "kind": "city",
+    "coord": [
+      -71.11694,
+      42.37444
+    ],
+    "certainty": "known",
+    "summary": "매사추세츠주 케임브리지의 하버드 대학교. 1890년대 존 윗소와 리아 던포드가 공부한 곳.",
+    "background": "「성도들」 2권 41장과 42장에 따르면 1891년 존 윗소는 젊은 후기 성도 학생들과 함께 하버드 대학교로 가서 공부했고, 1892년 하버드의 찰스 엘리엇 총장이 솔트레이크시티를 찾았다. 3권 1장에서 리아 던포드는 1893년 여름 매사추세츠주 케임브리지에 있는 하버드 대학교의 여름 학교에 다녔다.",
+    "photos": [
+      {
+        "file": "Sanders theater 2009y.JPG",
+        "author": "chensiyuan",
+        "license": "CC BY-SA 4.0",
+        "caption": "하버드 대학교 샌더스 극장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 41장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/41-so-long-submerged?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 42장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/42-inspiration-at-the-divine-fountain?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/01-a-brighter-and-a-better-day?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Harvard University (Q13371)",
+        "url": "https://www.wikidata.org/wiki/Q13371"
+      }
+    ],
+    "modern": {
+      "nameKo": "하버드 대학교",
+      "nameEn": "Harvard University",
+      "country": "미국",
+      "note": "매사추세츠주 케임브리지."
+    }
   }
 ]

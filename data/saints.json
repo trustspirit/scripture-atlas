@@ -1101,6 +1101,30 @@
     ]
   },
   {
+    "id": "saints-2-05",
+    "volume": 2,
+    "chapter": 5,
+    "titleKo": "숨 막히게 무거운 마음",
+    "year": [
+      1847,
+      1847
+    ],
+    "placeIds": [
+      "winter-quarters-ne",
+      "salt-lake-valley",
+      "tahiti",
+      "san-francisco-ca"
+    ],
+    "summary": "1847년 제인 매닝 제임스가 큰 우마차 행렬에 섞여 서부로 오고, 애디슨 프랫은 타히티를 떠나 샌프란시스코베이에 이른다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 5장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-06",
     "volume": 2,
     "chapter": 6,
@@ -1139,6 +1163,28 @@
       {
         "label": "교회 · 「성도들」 2권 7장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/07-keep-up-good-courage?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-08",
+    "volume": 2,
+    "chapter": 8,
+    "titleKo": "궁핍한 나날들",
+    "year": [
+      1848,
+      1849
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "council-bluffs-ia"
+    ],
+    "summary": "1848년 루이자 프랫 가족이 솔트레이크밸리에 도착하고, 올리버 카우드리는 케인스빌 근처 대회에서 말한 뒤 다시 침례를 받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/08-this-time-of-scarcity?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 8장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/08-this-time-of-scarcity?lang=kor"
       }
     ]
   },
@@ -1327,6 +1373,123 @@
     ]
   },
   {
+    "id": "saints-2-17",
+    "volume": 2,
+    "chapter": 17,
+    "titleKo": "개심하는 사람들",
+    "year": [
+      1856,
+      1857
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "hawaii-island"
+    ],
+    "summary": "개혁 운동으로 성도들이 회개하고 성찬을 다시 시작할 무렵, 미국 군대가 유타로 오고 있다는 소식이 퍼진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/17-the-folks-are-reforming?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 17장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/17-the-folks-are-reforming?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-18",
+    "volume": 2,
+    "chapter": 18,
+    "titleKo": "늦었어, 너무 늦어 버렸어",
+    "year": [
+      1857,
+      1857
+    ],
+    "placeIds": [
+      "mountain-meadows-ut",
+      "cedar-city-ut",
+      "salt-lake-valley"
+    ],
+    "summary": "1857년 9월 시더시티 일대의 민병대가 마운틴메도스에서 아칸소 이주민 부대를 학살하고, 그 일을 숨기기로 한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/18-too-late-too-late?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 18장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/18-too-late-too-late?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-19",
+    "volume": 2,
+    "chapter": 19,
+    "titleKo": "주님의 처소",
+    "year": [
+      1857,
+      1858
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "provo-ut",
+      "pond-town-ut",
+      "ephraim-ut"
+    ],
+    "summary": "군대가 다가오자 성도들은 솔트레이크시티를 비우고 프로보와 남쪽 정착촌으로 옮기며, 1858년 6월 군대가 빈 도시에 들어온다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/19-the-chambers-of-the-lord?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 19장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/19-the-chambers-of-the-lord?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-20",
+    "volume": 2,
+    "chapter": 20,
+    "titleKo": "재앙의 징조",
+    "year": [
+      1858,
+      1861
+    ],
+    "placeIds": [
+      "ephraim-ut",
+      "philadelphia-pa",
+      "nauvoo-il",
+      "salt-lake-valley"
+    ],
+    "summary": "유타 전쟁 뒤 도리우스 가족이 에프라임 요새에 모이고, 칼 메이저는 필라델피아 지부를 감리하며, 존 스미스는 나부의 에머를 찾는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/20-handwriting-on-the-wall?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 20장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/20-handwriting-on-the-wall?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-21",
+    "volume": 2,
+    "chapter": 21,
+    "titleKo": "하나의 위대한 사업",
+    "year": [
+      1861,
+      1862
+    ],
+    "placeIds": [
+      "washington-dc",
+      "salt-lake-valley",
+      "oslo",
+      "aalborg"
+    ],
+    "summary": "남북 전쟁 중 조지 큐 캐넌이 워싱턴에서 주 승격을 청원하고, 솔트레이크 극장이 문을 열며, 칼 도리우스는 노르웨이에서 체포된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/21-the-same-great-work?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/21-the-same-great-work?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-22",
     "volume": 2,
     "chapter": 22,
@@ -1344,6 +1507,119 @@
       {
         "label": "교회 · 「성도들」 2권 22장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/22-like-coals-of-living-fire?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-23",
+    "volume": 2,
+    "chapter": 23,
+    "titleKo": "조화로운 하나의 무리",
+    "year": [
+      1865,
+      1869
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "ephraim-ut",
+      "ogden-ut"
+    ],
+    "summary": "샌피트밸리에서 우트족과의 분쟁이 이어지고, 와드마다 상호부조회가 다시 조직되며, 1869년 오그던 서쪽에서 대륙 횡단 철도가 이어진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-24",
+    "volume": 2,
+    "chapter": 24,
+    "titleKo": "엄청난 과업",
+    "year": [
+      1869,
+      1869
+    ],
+    "placeIds": [
+      "salt-lake-valley"
+    ],
+    "summary": "1869년 제15와드 상호부조회 회관이 문을 열고, 조셉 스미스의 아들 알렉산더와 데이비드가 솔트레이크시티에 와서 전도한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/24-an-immense-labor?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 24장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/24-an-immense-labor?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-25",
+    "volume": 2,
+    "chapter": 25,
+    "titleKo": "우리가 받은 부름의 존엄성",
+    "year": [
+      1869,
+      1870
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "kirtland-oh",
+      "washington-dc"
+    ],
+    "summary": "윌리엄 호머가 커틀랜드에서 마틴 해리스를 만나고, 워싱턴의 중혼 금지 법안에 맞서 솔트레이크시티 여성들이 항의 집회를 연다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/25-the-dignity-of-our-calling?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/25-the-dignity-of-our-calling?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-26",
+    "volume": 2,
+    "chapter": 26,
+    "titleKo": "시온에 가장 유익하도록",
+    "year": [
+      1870,
+      1871
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "st-george-ut"
+    ],
+    "summary": "1870년 마틴 해리스가 유타에 와서 태버내클에서 증언하고, 1871년 11월 9일 세인트조지에서 성전 기공식이 열린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/26-for-the-best-good-of-zion?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/26-for-the-best-good-of-zion?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-27",
+    "volume": 2,
+    "chapter": 27,
+    "titleKo": "마른 풀에 불붙듯이",
+    "year": [
+      1872,
+      1874
+    ],
+    "placeIds": [
+      "ogden-ut",
+      "kalaupapa-hi",
+      "laie-hi",
+      "washington-dc"
+    ],
+    "summary": "쇼숀족이 오그던의 조지 힐을 찾아와 침례를 청하고, 나펠라는 아내를 따라 칼라우파파로 가며, 조지 큐 캐넌은 하원 대표가 된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/27-fire-in-the-dry-grass?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/27-fire-in-the-dry-grass?lang=kor"
       }
     ]
   },
@@ -1392,6 +1668,30 @@
     ]
   },
   {
+    "id": "saints-2-30",
+    "volume": 2,
+    "chapter": 30,
+    "titleKo": "부단히 앞으로 나아가며",
+    "year": [
+      1877,
+      1879
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "kalaupapa-hi",
+      "farmington-ut",
+      "washington-dc"
+    ],
+    "summary": "브리검 영의 장례가 치러지고, 칼라우파파의 나펠라가 병과 싸우며, 1878년 파밍턴에서 첫 초등회가 조직된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-31",
     "volume": 2,
     "chapter": 31,
@@ -1411,6 +1711,101 @@
       {
         "label": "교회 · 「성도들」 2권 31장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-32",
+    "volume": 2,
+    "chapter": 32,
+    "titleKo": "일어나 공격에 맞서다",
+    "year": [
+      1880,
+      1882
+    ],
+    "placeIds": [
+      "snowflake-az",
+      "st-george-ut",
+      "mexico-city",
+      "trondheim"
+    ],
+    "summary": "아이다 헌트가 스노플레이크에서 세인트조지 성전으로 여행하고, 멕시코의 데시데리아와 트론헤임의 아나 윗소가 침례를 받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/32-stand-up-and-take-the-pelting?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/32-stand-up-and-take-the-pelting?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-33",
+    "volume": 2,
+    "chapter": 33,
+    "titleKo": "폭풍이 지나갈 때까지",
+    "year": [
+      1882,
+      1885
+    ],
+    "placeIds": [
+      "cambridge-nz",
+      "oslo",
+      "st-johns-az"
+    ],
+    "summary": "뉴질랜드 케임브리지 근처에서 첫 마오리 지부가 조직되고, 아나 윗소가 오슬로를 떠나 시온으로 가며, 아이다 우달은 소환을 피한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/33-until-the-storm-blows-past?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/33-until-the-storm-blows-past?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-34",
+    "volume": 2,
+    "chapter": 34,
+    "titleKo": "사악한 자들을 조금도 두려워할 것 없으니",
+    "year": [
+      1885,
+      1886
+    ],
+    "placeIds": [
+      "st-johns-az",
+      "nephi-ut",
+      "logan-ut",
+      "laie-hi"
+    ],
+    "summary": "아이다 우달은 세인트존스를 떠나 니파이에 숨어 지내고, 쇼숀족 성도들은 로건 성전을 찾으며, 게이츠 가족은 하와이 라이에로 간다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/34-nothing-to-fear-from-the-wicked?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/34-nothing-to-fear-from-the-wicked?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-35",
+    "volume": 2,
+    "chapter": 35,
+    "titleKo": "어려운 시기",
+    "year": [
+      1886,
+      1887
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "washington-dc",
+      "ephraim-ut",
+      "nephi-ut"
+    ],
+    "summary": "체포된 조지 큐 캐넌이 솔트레이크시티로 압송되고, 에멀라인 웰스는 백악관에서 클리블랜드 대통령을 만나며, 에드먼즈-터커 법이 통과된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
       }
     ]
   },
@@ -1439,6 +1834,30 @@
     ]
   },
   {
+    "id": "saints-2-37",
+    "volume": 2,
+    "chapter": 37,
+    "titleKo": "은혜의 보좌를 향하여",
+    "year": [
+      1888,
+      1889
+    ],
+    "placeIds": [
+      "manti-ut",
+      "salt-lake-valley",
+      "laie-hi",
+      "washington-dc"
+    ],
+    "summary": "1888년 5월 윌포드 우드럽이 맨타이 성전을 헌납하고, 조지 큐 캐넌은 자수해 복역하며, 1889년 4월 우드럽이 회장으로 지지된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/37-to-the-throne-of-grace?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/37-to-the-throne-of-grace?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-38",
     "volume": 2,
     "chapter": 38,
@@ -1463,6 +1882,30 @@
     ]
   },
   {
+    "id": "saints-2-39",
+    "volume": 2,
+    "chapter": 39,
+    "titleKo": "하나님의 손에 맡기고",
+    "year": [
+      1889,
+      1890
+    ],
+    "placeIds": [
+      "iosepa-ut",
+      "logan-ut",
+      "manassa-co",
+      "ephraim-ut"
+    ],
+    "summary": "하와이 성도들의 정착촌 이오세파가 한 돌을 맞고, 제인 매닝 제임스는 로건 성전에서 대리 침례를 받으며, 에밀리 그랜트는 매나사에 산다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/39-in-the-hands-of-god?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/39-in-the-hands-of-god?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-40",
     "volume": 2,
     "chapter": 40,
@@ -1480,6 +1923,76 @@
       {
         "label": "교회 · 「성도들」 2권 40장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/40-the-right-thing?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-41",
+    "volume": 2,
+    "chapter": 41,
+    "titleKo": "아주 오랜 침잠",
+    "year": [
+      1891,
+      1891
+    ],
+    "placeIds": [
+      "washington-dc",
+      "salt-lake-valley",
+      "logan-ut",
+      "manassa-co"
+    ],
+    "summary": "제인 리차즈가 워싱턴 여성협의회에서 발표하고, 존 윗소는 로건에서 대학을 마치며, 우드럽 회장은 성명서에 관해 법정에서 증언한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/41-so-long-submerged?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 41장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/41-so-long-submerged?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-42",
+    "volume": 2,
+    "chapter": 42,
+    "titleKo": "하나님의 샘에서 영감을 얻어",
+    "year": [
+      1892,
+      1892
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "cambridge-ma"
+    ],
+    "summary": "상호부조회 50주년 기념행사가 열리고, 하버드 총장이 솔트레이크시티를 찾으며, 존 윗소는 하버드에서 공부한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/42-inspiration-at-the-divine-fountain?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 42장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/42-inspiration-at-the-divine-fountain?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-43",
+    "volume": 2,
+    "chapter": 43,
+    "titleKo": "더욱더 단합하여",
+    "year": [
+      1892,
+      1893
+    ],
+    "placeIds": [
+      "st-george-ut",
+      "salt-lake-valley",
+      "faaite",
+      "manassa-co"
+    ],
+    "summary": "사도들이 세인트조지와 매나사에서 정치적 다툼을 다독이고, 파아이테환초에서 대회가 열리며, 솔트레이크 성전 일꾼들이 화해한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/43-a-greater-necessity-for-union?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 43장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/43-a-greater-necessity-for-union?lang=kor"
       }
     ]
   },

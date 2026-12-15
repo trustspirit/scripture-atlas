@@ -991,5 +991,157 @@
       "country": "인도",
       "note": "나라를 나타내는 대표점"
     }
+  },
+  {
+    "id": "hawaii-island",
+    "nameKo": "빅아일랜드 (하와이섬)",
+    "nameEn": "Hawaiʻi Island",
+    "kind": "region",
+    "coord": [
+      -155.435,
+      19.59
+    ],
+    "certainty": "known",
+    "summary": "하와이제도에서 가장 큰 섬. 1856–57년 조셉 에프 스미스가 선교사로 봉사한 곳.",
+    "background": "「성도들」 2권 17장에 따르면 1856년부터 1857년 사이의 겨울, 열여덟 살의 조셉 에프 스미스는 하와이의 빅아일랜드에서 선교사로 봉사하며 하와이어를 익히고 선교부 지도자가 되었다.",
+    "photos": [
+      {
+        "file": "Island of Hawai'i - Landsat mosaic.jpg",
+        "author": "NOAA Coastal Services Center",
+        "license": "Public domain",
+        "caption": "하와이섬 위성 사진"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 17장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/17-the-folks-are-reforming?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Hawaii (Q68740)",
+        "url": "https://www.wikidata.org/wiki/Q68740"
+      }
+    ],
+    "modern": {
+      "nameKo": "하와이섬",
+      "nameEn": "Hawaii",
+      "country": "미국",
+      "note": "하와이주. 섬을 나타내는 대표점."
+    }
+  },
+  {
+    "id": "kalaupapa-hi",
+    "nameKo": "칼라우파파 반도",
+    "nameEn": "Kalaupapa",
+    "kind": "region",
+    "coord": [
+      -156.92389,
+      21.1525
+    ],
+    "certainty": "known",
+    "summary": "하와이 몰로카이섬 북쪽의 반도. 1870년대 한센병 환자 격리 지구가 있던 곳.",
+    "background": "「성도들」 2권 27장에 따르면 카메하메하 5세 왕은 몰로카이의 칼라우파파 반도에 한센병 격리 지구를 만들었고, 1873년 조너선 나펠라는 병에 걸린 아내 키티와 함께 그곳에 들어가 성도들과 모임을 열었다. 2권 30장에서는 1878년 병이 깊어진 나펠라는 선교사 손님들과 함께 반도의 지부들을 방문하려 했다.",
+    "photos": [
+      {
+        "file": "KalaupapaVillageCliffs.jpg",
+        "author": "Sanba38",
+        "license": "CC BY-SA 2.5",
+        "caption": "칼라우파파 마을과 절벽"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/27-fire-in-the-dry-grass?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Kalaupapa (Q2544383)",
+        "url": "https://www.wikidata.org/wiki/Q2544383"
+      }
+    ],
+    "modern": {
+      "nameKo": "칼라우파파",
+      "nameEn": "Kalaupapa",
+      "country": "미국",
+      "note": "하와이주 몰로카이섬."
+    }
+  },
+  {
+    "id": "cambridge-nz",
+    "nameKo": "케임브리지 (뉴질랜드)",
+    "nameEn": "Cambridge, New Zealand",
+    "kind": "city",
+    "coord": [
+      175.46667,
+      -37.88333
+    ],
+    "certainty": "known",
+    "summary": "뉴질랜드 북섬의 소도시. 1883년 근처에서 교회의 첫 마오리 지부가 조직되었다.",
+    "background": "「성도들」 2권 33장에 따르면 1882년 성탄절 전날 마오리족 족장 하레 테이마나는 뉴질랜드 케임브리지 근처 자신의 마을에서 선교사 윌리엄 맥도넬을 맞이했고, 1883년 2월 25일 교회의 첫 마오리 지부가 조직되었다. 본문은 마을 이름을 밝히지 않는다.",
+    "photos": [
+      {
+        "file": "Victoria Bridge, Cambridge NewZealand1.jpg",
+        "author": "Brian Gratwicke",
+        "license": "CC BY 2.0",
+        "caption": "케임브리지의 와이카토강과 빅토리아 다리"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/33-until-the-storm-blows-past?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Cambridge (Q1028261)",
+        "url": "https://www.wikidata.org/wiki/Q1028261"
+      }
+    ],
+    "modern": {
+      "nameKo": "케임브리지",
+      "nameEn": "Cambridge",
+      "country": "뉴질랜드",
+      "note": "와이카토 지방."
+    }
+  },
+  {
+    "id": "faaite",
+    "nameKo": "파아이테환초",
+    "nameEn": "Faaite",
+    "kind": "region",
+    "coord": [
+      -145.31667,
+      -16.71667
+    ],
+    "certainty": "known",
+    "summary": "투아모투제도의 환초. 1893년 1월 성도들의 대회가 열린 곳.",
+    "background": "「성도들」 2권 43장에 따르면 1893년 1월 투아모투제도 성도들의 지도자 마이헤아는 타히티에서 북동쪽으로 500킬로미터가량 떨어진 파아이테환초에서 대회를 소집했고, 성도들은 큰비를 무릅쓰고 모였다.",
+    "photos": [
+      {
+        "file": "Faaite2.jpg",
+        "author": "NASA Johnson Space Center",
+        "license": "Public domain",
+        "caption": "우주에서 본 파아이테환초"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 43장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/43-a-greater-necessity-for-union?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Faaite (Q989899)",
+        "url": "https://www.wikidata.org/wiki/Q989899"
+      }
+    ],
+    "modern": {
+      "nameKo": "파아이테",
+      "nameEn": "Faaite",
+      "country": "프랑스령 폴리네시아",
+      "note": "투아모투제도. 환초를 나타내는 대표점."
+    }
   }
 ]

@@ -747,5 +747,120 @@
       "nameEn": "Bern",
       "country": "스위스"
     }
+  },
+  {
+    "id": "oslo",
+    "nameKo": "오슬로",
+    "nameEn": "Oslo",
+    "kind": "city",
+    "coord": [
+      10.73889,
+      59.91333
+    ],
+    "certainty": "known",
+    "summary": "노르웨이의 수도. 1860년대에는 크리스티아니아라 불렸다.",
+    "background": "「성도들」 2권 21장에 따르면 1862년 무렵 노르웨이 성도 약 600명 가운데 250명가량이 수도 크리스티아니아(오늘날의 오슬로)에 살았고, 노르웨이 정부는 아직 종교의 자유를 법으로 인정하지 않았다. 2권 33장에서 아나 윗소와 아들들은 1883년 10월 오슬로에서 영국행 배를 탔다.",
+    "photos": [
+      {
+        "file": "View from siloen.jpg",
+        "author": "Sean Hayford O'Leary",
+        "license": "CC BY 2.0",
+        "caption": "오슬로 시내 전경"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/21-the-same-great-work?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 2권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/33-until-the-storm-blows-past?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Oslo (Q585)",
+        "url": "https://www.wikidata.org/wiki/Q585"
+      }
+    ],
+    "modern": {
+      "nameKo": "오슬로",
+      "nameEn": "Oslo",
+      "country": "노르웨이",
+      "note": "옛 이름 크리스티아니아."
+    }
+  },
+  {
+    "id": "aalborg",
+    "nameKo": "올보르",
+    "nameEn": "Aalborg",
+    "kind": "city",
+    "coord": [
+      9.91667,
+      57.05
+    ],
+    "certainty": "known",
+    "summary": "덴마크 북부의 도시. 1862년 엘리자베스 캐넌이 성도들의 대회에 참석한 곳.",
+    "background": "「성도들」 2권 21장에 따르면 1862년 엘리자베스 캐넌은 언어를 모르는 스칸디나비아를 여행하며 난감해했지만, 올보르라는 도시에서 열린 대회에서는 통역을 통해 성도들과 기쁘게 어울렸다.",
+    "photos": [
+      {
+        "file": "Aalborg NyTorv 2004 ubt.jpeg",
+        "author": "Tomasz Sienicki",
+        "license": "CC BY 2.5",
+        "caption": "올보르 뉘토르 광장 (2004년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/21-the-same-great-work?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Aalborg (Q25410)",
+        "url": "https://www.wikidata.org/wiki/Q25410"
+      }
+    ],
+    "modern": {
+      "nameKo": "올보르",
+      "nameEn": "Aalborg",
+      "country": "덴마크",
+      "note": "북유틀란트."
+    }
+  },
+  {
+    "id": "trondheim",
+    "nameKo": "트론헤임",
+    "nameEn": "Trondheim",
+    "kind": "city",
+    "coord": [
+      10.4,
+      63.44
+    ],
+    "certainty": "known",
+    "summary": "노르웨이 해안의 도시. 1881년 아나 윗소가 피오르에서 침례를 받은 곳.",
+    "background": "「성도들」 2권 32장에 따르면 노르웨이 해안의 번화한 마을 트론헤임에서 아나 윗소는 차가운 피오르에서 침례를 받았다. 그녀는 올라우스와 카렌 욘슨 부부의 집에서 열린 모임에 트론헤임 성도들과 함께 참석하며 복음을 배웠다.",
+    "photos": [
+      {
+        "file": "Overview of Trondheim 2008 03.jpg",
+        "author": "Åge Hojem / Trondheim Havn",
+        "license": "CC BY-SA 2.0",
+        "caption": "트론헤임 전경 (2008년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/32-stand-up-and-take-the-pelting?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Trondheim (Q25804)",
+        "url": "https://www.wikidata.org/wiki/Q25804"
+      }
+    ],
+    "modern": {
+      "nameKo": "트론헤임",
+      "nameEn": "Trondheim",
+      "country": "노르웨이",
+      "note": "트뢰넬라그주."
+    }
   }
 ]
