@@ -115,6 +115,17 @@ test('validateSchematic checks arrivals (point or area, origin on the map, cross
   ]) assert.ok(errs.includes(e), `missing "${e}" in ${JSON.stringify(errs)}`);
 });
 
+test('a point arrival may name the place node it lands at (drawn by that node)', () => {
+  const s = sch();
+  s.arrivals[0].placeId = 'a';
+  assert.deepEqual(validateSchematic(s, ds), []);
+  s.arrivals[0].placeId = 'k';
+  assert.ok(validateSchematic(s, ds).includes('arrival place is not a schematic node: j2'));
+  const s2 = sch();
+  s2.arrivals[0] = { journeyId: 'j2', origin: 'k', placeId: 'a', area: [[10, 0], [90, 0], [50, 20]], label: 'l', note: 'n', hint: 'h', refs: ['힐 6:10'] };
+  assert.ok(validateSchematic(s2, ds).includes('arrival place on an area landing: j2'));
+});
+
 test('schematic journey stops must be schematic nodes', () => {
   const d = { ...ds, journeys: [...ds.journeys, { id: 'j3', view: 'schematic', stops: [{ placeId: 'a' }, { placeId: 'k' }] }] };
   const s = sch();

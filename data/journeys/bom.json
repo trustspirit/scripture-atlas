@@ -976,5 +976,455 @@
         "url": "https://scholarsarchive.byu.edu/msr/vol23/iss1/4"
       }
     ]
+  },
+  {
+    "id": "bom-nephi-departs",
+    "videos": [
+      {"youtubeId": "S-yAk05Tuzc", "title": "니파이인들이 레이맨인들로부터 떨어져 나오다 | 니파이후서 5장", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "9_vgc0-ypuY", "title": "[시즌2, 2편] 니파이인들이 광야로 피신하다 | 니파이후서 4:17~30; 5:2~6", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "YO2lRzoLE_M", "title": "제 9 장: 약속의 땅에서의 새로운 가정", "channel": "예수 그리스도 교회"}
+    ],
+    "collection": "bom",
+    "view": "schematic",
+    "title": "니파이가 레이맨과 레뮤엘을 떠남",
+    "year": [-588, -559],
+    "circa": true,
+    "summary": "형들이 목숨을 빼앗으려 하자 니파이가 가족과 조램, 샘, 야곱, 요셉, 누이들과 함께 가려는 모든 자를 데리고 첫 번 기업의 땅을 떠난 여정. 본문은 여러 날 광야를 여행했다고만 하고 방향은 말하지 않는다. 그들은 장막을 친 곳을 니파이라 불렀다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "land-of-first-inheritance",
+        "eventId": "bom-first-inheritance",
+        "note": "장막과 가져갈 수 있는 모든 것을 취해 광야로 떠남",
+        "refs": [
+          "니후 5:5–7"
+        ],
+        "duration": "여러 날",
+        "legQuote": "여러 날 동안 광야를 여행하였나니",
+        "legRef": "니후 5:7",
+        "legDisputed": true
+      },
+      {
+        "placeId": "land-of-nephi",
+        "eventId": "bom-land-of-nephi",
+        "note": "장막을 치고 그 곳을 니파이라 부름. 따른 자들은 스스로 니파이 백성이라 칭함",
+        "refs": [
+          "니후 5:7–9"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 리하이의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-lehi?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      },
+      {
+        "label": "BYU · John E. Clark, \"Revisiting 'A Key for Evaluating Book of Mormon Geographies'\", Mormon Studies Review 23 (2011) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol23/iss1/4"
+      }
+    ]
+  },
+  {
+    "id": "bom-mosiah-zarahemla",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "모사이야 백성의 제이라헤믈라 이주",
+    "year": [-323, -130],
+    "circa": true,
+    "summary": "모사이야가 니파이 땅에서 도망하라는 경고를 받고, 따르려는 모든 자와 함께 광야를 지나 제이라헤믈라 땅으로 내려온 여정. 그곳에서 예루살렘에서 나온 제이라헤믈라 백성을 만났고, 두 백성은 연합해 모사이야를 왕으로 삼았다. 옴나이서는 이 일의 연대를 더 좁혀 말하지 않는다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "land-of-nephi",
+        "note": "따르려는 모든 자와 함께 그 땅을 떠나 광야로 들어감",
+        "refs": [
+          "옴 1:12–13"
+        ],
+        "duration": "내려옴",
+        "legQuote": "광야를 지나 제이라헤믈라 땅이라 하는 땅으로 내려왔느니라",
+        "legRef": "옴 1:13"
+      },
+      {
+        "placeId": "zarahemla",
+        "eventId": "bom-zarahemla",
+        "note": "제이라헤믈라 백성을 발견함. 두 백성이 연합해 모사이야를 왕으로 삼음",
+        "refs": [
+          "옴 1:14–19"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모사이야, 베냐민의 아버지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mosiah-father-of-benjamin?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 제이라헤믈라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zarahemla?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      },
+      {
+        "label": "BYU · John E. Clark, \"Revisiting 'A Key for Evaluating Book of Mormon Geographies'\", Mormon Studies Review 23 (2011) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol23/iss1/4"
+      }
+    ]
+  },
+  {
+    "id": "bom-limhi-expedition",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "림하이의 탐색대",
+    "year": [-122, -121],
+    "circa": true,
+    "summary": "림하이 왕이 레이맨인의 속박에서 건져 줄 것을 호소하려고 마흔세 사람을 보내 제이라헤믈라 땅을 찾게 한 여정. 그들은 여러 날 광야에서 길을 잃고, 사람과 짐승의 뼈와 건물 잔해로 뒤덮인 땅을 발견한 뒤 금판 스물넉 장을 가지고 돌아왔다. 길과 거리는 본문에 없다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "land-of-nephi",
+        "note": "림하이 왕이 마흔세 사람을 광야로 보내 제이라헤믈라 땅을 찾게 함",
+        "refs": [
+          "모사 8:7",
+          "모사 21:25"
+        ],
+        "duration": "여러 날",
+        "legQuote": "여러 날 동안 광야에서 길을 잃고",
+        "legRef": "모사 8:8",
+        "legDisputed": true
+      },
+      {
+        "placeId": "land-of-bones",
+        "eventId": "bom-land-of-bones",
+        "note": "많은 물들 가운데 있는 땅을 지나, 뼈와 건물 잔해로 뒤덮인 땅을 발견함",
+        "refs": [
+          "모사 8:8",
+          "모사 21:26"
+        ],
+        "legQuote": "그것을 제이라헤믈라 땅이라 생각하고 니파이 땅으로 돌아오되",
+        "legRef": "모사 21:26",
+        "legDisputed": true
+      },
+      {
+        "placeId": "land-of-nephi",
+        "note": "금판 스물넉 장과 가슴판, 녹슨 검을 가지고 돌아옴. 암몬이 오기 얼마 전이었음",
+        "refs": [
+          "모사 8:9–11",
+          "모사 21:26–27"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/28?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 림하이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/limhi?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      },
+      {
+        "label": "BYU · John E. Clark, \"Revisiting 'A Key for Evaluating Book of Mormon Geographies'\", Mormon Studies Review 23 (2011) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol23/iss1/4"
+      }
+    ]
+  },
+  {
+    "id": "bom-alma-mission",
+    "videos": [
+      {"youtubeId": "g5CIQDnkWuM", "title": "[시즌3, 4편] 앨마가 하나님의 말씀을 전파하다 | 앨마서 4~7장", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "lx24dz5Lu78", "title": "[시즌3, 5편] 앨마와 앰율레크가 하나님의 권능으로 구출되다 | 앨마서 8~15장", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "IXEzO0k3qe4", "title": "제 22 장: 앰몬아이하에서의 앨마의 선교 사업", "channel": "예수 그리스도 교회"}
+    ],
+    "collection": "bom",
+    "view": "schematic",
+    "title": "앨마의 선교 순회",
+    "year": [-83, -81],
+    "circa": true,
+    "summary": "대판사직을 내려놓은 앨마(앨마의 아들)가 제이라헤믈라에서 시작해 기드온, 밀렉, 앰몬아이하로 다니며 말씀을 전한 여정. 앰몬아이하에서 앰율레크와 함께 옥에 갇혔다가 풀려난 뒤 사이돔을 거쳐 제이라헤믈라로 돌아왔다. 본문은 기드온이 시돈 강 동편, 밀렉이 시돈 강 서편에 있고 앰몬아이하가 밀렉 북편으로 사흘 길이라고 기록하지만, 사이돔의 방향과 다른 거리는 말하지 않는다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "zarahemla",
+        "note": "제이라헤믈라 성의 교회에서 먼저 말씀을 전하고 질서를 세움",
+        "refs": [
+          "앨 5:1–2",
+          "앨 6:1–6"
+        ],
+        "legQuote": "시돈 강 동편으로 넘어가서 기드온 골짜기로 들어가니",
+        "legRef": "앨 6:7"
+      },
+      {
+        "placeId": "valley-of-gideon",
+        "eventId": "bom-valley-of-gideon",
+        "note": "기드온 골짜기에 세워진 교회에 말씀을 선포함",
+        "refs": [
+          "앨 6:8",
+          "앨 7:1"
+        ],
+        "legQuote": "제이라헤믈라에 있는 자기의 집으로 돌아갔느니라",
+        "legRef": "앨 8:1"
+      },
+      {
+        "placeId": "zarahemla",
+        "note": "기드온에서 돌아와 쉼 (판사 치세 제9년 끝)",
+        "refs": [
+          "앨 8:1–2"
+        ],
+        "legQuote": "광야의 변경 서편, 시돈 강 서편의 밀렉 땅으로 넘어 들어가더라",
+        "legRef": "앨 8:3"
+      },
+      {
+        "placeId": "land-of-melek",
+        "eventId": "bom-land-of-melek",
+        "note": "밀렉 온 땅에서 가르치고, 광야 편 변경 각처에서 온 백성에게 침례를 줌",
+        "refs": [
+          "앨 8:4–5"
+        ],
+        "duration": "사흘",
+        "legQuote": "밀렉 땅 북편으로 사흘 길을 여행하더니",
+        "legRef": "앨 8:6"
+      },
+      {
+        "placeId": "ammonihah",
+        "eventId": "bom-ammonihah",
+        "note": "쫓겨나 아론 성을 향해 가다 천사의 전갈을 받고 성 남쪽 길로 돌아옴. 앰율레크가 영접함. 둘이 가르치다 옥에 갇혔다가 풀려남",
+        "refs": [
+          "앨 8:13–21",
+          "앨 14:26–28"
+        ],
+        "legNote": "아론 성을 향해 가다 돌아옴 (앨 8:13–18)",
+        "legQuote": "사이돔 땅으로 나왔더니",
+        "legRef": "앨 15:1",
+        "legDisputed": true
+      },
+      {
+        "placeId": "land-of-sidom",
+        "eventId": "bom-land-of-sidom",
+        "note": "쫓겨난 신자들을 만나고 지에즈롬에게 침례를 줌. 사이돔에 교회를 세움",
+        "refs": [
+          "앨 15:1–17"
+        ],
+        "legQuote": "앰율레크를 데리고 제이라헤믈라 땅으로 넘어와",
+        "legRef": "앨 15:18",
+        "legDisputed": true
+      },
+      {
+        "placeId": "zarahemla",
+        "note": "앰율레크를 자기 집으로 데려가 굳세게 함 (판사 치세 제10년 끝)",
+        "refs": [
+          "앨 15:18–19"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앨마, 앨마의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/alma-son-of-alma?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앰율레크",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amulek?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      },
+      {
+        "label": "BYU · John E. Clark, \"Revisiting 'A Key for Evaluating Book of Mormon Geographies'\", Mormon Studies Review 23 (2011) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol23/iss1/4"
+      }
+    ]
+  },
+  {
+    "id": "bom-helaman-2000",
+    "videos": [
+      {"youtubeId": "KhX6fg9yw5E", "title": "힐라맨의 청년 용사들이 자유를 위해 싸우다 | 앨마서 53~58장", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "G3LDa-_6NDg", "title": "제 34 장: 힐라맨과 이천 명의 젊은 용사들", "channel": "예수 그리스도 교회"}
+    ],
+    "collection": "bom",
+    "view": "schematic",
+    "title": "힐라맨과 이천 명의 젊은 용사들",
+    "year": [-66, -62],
+    "circa": true,
+    "summary": "암몬 백성의 이천 명의 아들이 힐라맨을 지휘관으로 삼아 서해에 가까운 남방 경계의 백성을 도우러 간 여정. 유디아 성에서 앤티푸스의 군대와 합류해 앤티파라의 군대를 이기고, 쿠메나이 성을 얻어 지킨 뒤 맨타이 성을 되찾았다. 청년들 중 죽임을 당한 자는 한 명도 없었다. 앤티파라를 유디아 남쪽에 둔 것은 레이맨인들이 유디아의 군대 곁을 지나 제이라헤믈라로 내려가지 못했다는 기록(앨 56:24–25)에 기댄 해석이며, 떠난 자리와 성들 사이의 정확한 방향은 본문에 없다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "zarahemla",
+        "note": "제이라헤믈라 땅으로 인도되어 와 밀렉 땅으로 옮겨 간 암몬 백성의 아들 이천 명이 성약을 맺고 힐라맨에게 지휘관이 되어 주기를 원함. 떠난 자리는 본문에 없음",
+        "refs": [
+          "앨 35:13",
+          "앨 53:10–22"
+        ],
+        "duration": "제26년",
+        "legQuote": "앤티푸스를 돕기 위해 유디아 성으로 진군하였도다",
+        "legRef": "앨 56:9",
+        "legDisputed": true
+      },
+      {
+        "placeId": "city-of-judea",
+        "eventId": "bom-city-of-judea",
+        "note": "앤티푸스의 군대에 합류함",
+        "refs": [
+          "앨 56:9–20"
+        ],
+        "duration": "제27년",
+        "legQuote": "앤티파라 성 가까이로, 마치 그 너머 바닷가 변경에 있는 성읍으로 가고 있는 듯 진군하게 되어 있었느니라",
+        "legRef": "앨 56:31",
+        "legDisputed": true
+      },
+      {
+        "placeId": "city-of-antiparah",
+        "eventId": "bom-city-of-antiparah",
+        "note": "레이맨인들의 가장 강한 군대를 북쪽 광야로 유인한 뒤 돌이켜 앤티푸스의 군대와 함께 이김",
+        "refs": [
+          "앨 56:33–56"
+        ],
+        "legNote": "북쪽으로 유인한 뒤 돌아옴 (앨 56:36–57)",
+        "legQuote": "나의 젊은 암몬인들에게 합류시키고 유디아 성으로 행군하여 돌아왔느니라",
+        "legRef": "앨 56:57",
+        "legDisputed": true
+      },
+      {
+        "placeId": "city-of-judea",
+        "note": "포로들을 제이라헤믈라 땅으로 보냄. 앤티파라 성이 니파이인들의 수중에 떨어짐",
+        "refs": [
+          "앨 56:57",
+          "앨 57:1–4"
+        ],
+        "duration": "제29년",
+        "legQuote": "우리는 밤에 쿠메나이 성을 에워쌌느니라",
+        "legRef": "앨 57:8",
+        "legDisputed": true
+      },
+      {
+        "placeId": "city-of-cumeni",
+        "eventId": "bom-city-of-cumeni",
+        "note": "성을 얻고, 다시 공격해 온 레이맨인들을 맨타이 성까지 물리침",
+        "refs": [
+          "앨 57:7–27"
+        ],
+        "legQuote": "성에 가까운 광야 편에 우리의 장막을 쳤느니라",
+        "legRef": "앨 58:13",
+        "legDisputed": true
+      },
+      {
+        "placeId": "land-of-manti",
+        "eventId": "bom-land-of-manti-helaman",
+        "note": "매복과 밤 행군으로 피 흘림 없이 맨타이 성을 점령함. 청년들은 힐라맨과 함께 맨타이 성에 있음",
+        "refs": [
+          "앨 58:16–28",
+          "앨 58:39"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 53장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 56장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 57장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/57?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 58장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/58?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 힐라맨, 앨마의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/helaman-son-of-alma?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 힐라맨의 아들들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/helaman-sons-of?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      },
+      {
+        "label": "BYU · John E. Clark, \"Revisiting 'A Key for Evaluating Book of Mormon Geographies'\", Mormon Studies Review 23 (2011) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol23/iss1/4"
+      }
+    ]
   }
 ]

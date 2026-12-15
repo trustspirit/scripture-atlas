@@ -47,6 +47,18 @@ export function fitView(box, base, free, { pad = 40, max = 3 } = {}) {
   return clampView(view, base, free);
 }
 
+/**
+ * View that shows the grid box [x0, y0, x1, y1] (0–100 grid on the 1× plate `base`, plus `margin` grid
+ * units around it) as large as fits in `free`, up to `max`. Fitting the same box again when `free`
+ * changes keeps a played journey centred.
+ */
+export function fitGrid(box, base, free, { margin = 6, max = 3 } = {}) {
+  const bx = (x) => base.L + (x / 100) * (base.R - base.L);
+  const by = (y) => base.T + (y / 100) * (base.B - base.T);
+  const r = { L: bx(box[0] - margin), T: by(box[1] - margin), R: bx(box[2] + margin), B: by(box[3] + margin) };
+  return fitView(r, base, free, { pad: 0, max });
+}
+
 /** Step of an eased view animation, `u` in [0, 1] (zoom interpolated in log space). */
 export function lerpView(a, b, u) {
   const k = Math.exp(Math.log(a.k) + (Math.log(b.k) - Math.log(a.k)) * u);
