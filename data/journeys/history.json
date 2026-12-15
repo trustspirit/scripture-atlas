@@ -237,6 +237,7 @@
   },
   {
     "id": "dc-zions-camp",
+    "dates": ["1834-05", "1834-07-03"],
     "videos": [
       {"youtubeId": "A6ihwBvMFmw", "title": "Chapter 36: Zion’s Camp (February–June 1834)", "channel": "The Church of Jesus Christ of Latter-day Saints"}
     ],
@@ -617,6 +618,7 @@
   },
   {
     "id": "dc-pioneer-trek",
+    "dates": ["1846-02", "1847-07-24"],
     "videos": [
       {"youtubeId": "9CMbEwNLB8w", "title": "Chapter 60: The Saints Leave Nauvoo: September 1845 - September 1846", "channel": "The Church of Jesus Christ of Latter-day Saints"},
       {"youtubeId": "csJdqUDTja0", "title": "Chapter 63: The Pioneers Go to the Salt Lake Valley: April-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
@@ -995,6 +997,7 @@
   },
   {
     "id": "dc-british-mission-1837",
+    "dates": ["1837-06-13", "1837-07-30"],
     "videos": [
       {"youtubeId": "xyVzj8Kbr18", "title": "Chapter 49: Missionaries in Other Lands (June 1837–October 1841)", "channel": "The Church of Jesus Christ of Latter-day Saints"}
     ],
@@ -1172,6 +1175,7 @@
   },
   {
     "id": "dc-mormon-battalion",
+    "dates": ["1846-07-20", "1847-01-29"],
     "videos": [
       {"youtubeId": "znKjml29Kio", "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
     ],
@@ -1677,6 +1681,7 @@
   },
   {
     "id": "dc-orson-hyde-mission",
+    "dates": ["1840-04", "1841-10-24"],
     "videos": [
       {"youtubeId": "LHrdJ08YBqs", "title": "Y Religion Episode 68 – Orson Hyde and the Church in Jerusalem (David Whitchurch)", "channel": "BYU Religious Education"}
     ],
@@ -2348,6 +2353,7 @@
   },
   {
     "id": "dc-pacific-mission-1843",
+    "dates": ["1843-06-01", "1844-04-30"],
     "collection": "history",
     "title": "태평양 선교 (나부에서 투부아이까지)",
     "year": [
@@ -2572,6 +2578,7 @@
   },
   {
     "id": "dc-chile-mission-1851",
+    "dates": ["1851-09-05", "1852-03-02"],
     "collection": "history",
     "title": "팔리 피 프랫의 칠레 선교 (샌프란시스코에서 발파라이소까지)",
     "year": [
@@ -4363,6 +4370,7 @@
   },
   {
     "id": "dc-hole-in-the-rock-1880",
+    "duration": "약 6개월",
     "collection": "history",
     "title": "홀인더록 원정 (에스칼란테에서 블러프까지, 1879~1880)",
     "year": [
@@ -4460,6 +4468,7 @@
   },
   {
     "id": "dc-armenian-refuge-1921",
+    "duration": "나흘",
     "collection": "history",
     "title": "아르메니아 성도들의 피난 (아인타브에서 알레포까지, 1921)",
     "year": [
@@ -4508,6 +4517,7 @@
   },
   {
     "id": "dc-julia-ann-1855",
+    "dates": ["1855-09-07", "1855-12-19"],
     "collection": "history",
     "title": "줄리아 앤호의 이주 항해와 난파 (1855)",
     "year": [
@@ -4687,6 +4697,7 @@
   },
   {
     "id": "dc-snow-italy-mission-1850",
+    "dates": ["1849-10", "1850-09-19"],
     "collection": "history",
     "title": "로렌조 스노우의 이탈리아 선교 여행 (1849~1850)",
     "year": [
