@@ -17,7 +17,7 @@ const ds = {
   saints: [{ id: 's1', volume: 4, chapter: 15, titleKo: '영원한 성약', year: [1840, 1841], placeIds: ['jerusalem'] }],
   hymns: [{ id: 'h1', titleKo: '예루살렘 찬가', titleEn: 'Jerusalem', numbers: { ko: 16 }, places: [{ placeId: 'jerusalem', kind: 'setting' }] }],
 };
-const all = new Set(['ot', 'nt', 'bom', 'dc', 'pgp', 'saints', 'hymns']);
+const all = new Set(['ot', 'nt', 'bom', 'pgp', 'history', 'saints', 'hymns']);
 const st = (o = {}) => ({ collections: all, yearRange: null, query: '', ...o });
 
 test('results across types, places first, prefix matches first within a type', () => {
@@ -64,4 +64,44 @@ test('chapters and hymns carry their 복음 자료실 link (for results tied to 
   const state = { query: '성도들아', collections: new Set(ds.collections.map(c => c.id)), yearRange: null };
   const hymn = searchResults(index, ds, state).find(r => r.type === 'hymn');
   assert.ok(hymn && /churchofjesuschrist\.org/.test(hymn.url));
+});
+
+test('D&C sections stay findable in 교회 역사: "교성 76" and "교리와 성약 76편", journeys through their refs', async () => {
+  const { refQuery, refMatches } = await import('../js/core/aliases.js');
+  assert.equal(refQuery('교리와 성약 76편'), '교성 76');
+  assert.equal(refQuery('교리와성약 76'), '교성 76');
+  assert.equal(refQuery('교성76'), '교성 76');
+  assert.ok(refMatches('교성 76:22–24', '교성 76'));
+  assert.ok(refMatches('교성 105:25', '교리와 성약 105편'));
+  assert.ok(!refMatches('교성 105', '교성 10'));
+  assert.ok(!refMatches('교성 176', '교성 76'));
+  const hds = {
+    places: [place('hiram', '하이럼'), place('kirtland', '커틀랜드'), place('fishing', '피싱 강')],
+    events: [
+      { id: 'v', placeId: 'hiram', collection: 'history', year: [1832, 1832], title: '시현', refs: ['교성 76'] },
+      { id: 'f', placeId: 'fishing', collection: 'history', year: [1834, 1834], title: '피싱 강', refs: ['교성 105'] },
+    ],
+    journeys: [{ id: 'camp', collection: 'history', year: [1834, 1834], title: '시온 진영', stops: [{ placeId: 'kirtland', refs: ['교성 103:29–40'] }, { placeId: 'fishing', eventId: 'f' }] }],
+    saints: [], hymns: [],
+  };
+  const idx = buildIndex(hds);
+  const q = (query) => searchResults(idx, hds, st({ query, collections: new Set(['history']) })).map(x => `${x.type}:${x.id}`);
+  assert.deepEqual(q('교성 76'), ['event:v']);
+  assert.deepEqual(q('교리와 성약 76편'), ['event:v']);
+  assert.deepEqual(q('교성 103'), ['journey:camp']);
+  assert.deepEqual(q('교리와 성약 105편'), ['journey:camp', 'event:f']);
+  assert.deepEqual(q('교성 10'), []);
+});
+
+test('on disk: 교성 103 finds 시온 진영 and 교성 105 its Fishing River event, both 교회 역사', async () => {
+  const { loadAllFromDisk } = await import('./helpers.mjs');
+  const { withContent } = await import('../js/core/query.js');
+  const ds = withContent(loadAllFromDisk('.'));
+  const index = buildIndex(ds);
+  const q = (query) => searchResults(index, ds, { query, collections: new Set(ds.collections.map(c => c.id)), yearRange: null });
+  const camp = q('교성 103').find(r => r.id === 'dc-zions-camp');
+  assert.equal(camp && camp.collection, 'history');
+  const fr = q('교리와 성약 105편');
+  assert.ok(fr.some(r => r.id === 'dc-fishing-river' && r.collection === 'history'));
+  assert.ok(fr.some(r => r.id === 'dc-zions-camp'));
 });

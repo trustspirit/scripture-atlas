@@ -2,7 +2,7 @@
 // type badge per row, opened with ↑↓ and Enter. Pure, no DOM. Respects the scripture and era filters.
 import { placeItems, includesAtBoundary } from './query.js';
 import { formatYear } from './commons.js';
-import { normalizeQuery } from './aliases.js';
+import { normalizeQuery, refMatches } from './aliases.js';
 
 export const RESULT_TYPES = ['place', 'journey', 'event', 'saints', 'hymn'];
 export const TYPE_KO = { place: '장소', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가' };
@@ -21,6 +21,9 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
   if (!q) return [];
   const on = (c) => state.collections.has(c);
   const out = { place: [], journey: [], event: [], saints: [], hymn: [] };
+  // refs a journey carries: its own, its stops' and its stop events' (교성 103 finds 시온 진영)
+  const eventById = new Map(ds.events.map(e => [e.id, e]));
+  const journeyRefs = (j) => [...(j.refs || []), ...j.stops.flatMap(s => [...(s.refs || []), ...((eventById.get(s.eventId) || {}).refs || [])])];
 
   for (const p of ds.places) {
     const m = p.modern || {};
@@ -35,12 +38,13 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
     });
   }
   for (const j of ds.journeys) {
-    if (!on(j.collection) || !inRange(j.year, state.yearRange) || !has(j.title, q)) continue;
+    if (!on(j.collection) || !inRange(j.year, state.yearRange)) continue;
+    if (!has(j.title, q) && !journeyRefs(j).some(r => refMatches(r, q))) continue;
     out.journey.push({ type: 'journey', id: j.id, journeyId: j.id, title: j.title, meta: [formatYear(j.year, j.circa), `${j.stops.length}곳`].filter(Boolean).join(' · '), collection: j.collection });
   }
   for (const e of ds.events) {
     if (!on(e.collection) || !inRange(e.year, state.yearRange)) continue;
-    if (!has(e.title, q) && !(e.refs || []).some(r => has(r, q))) continue;
+    if (!has(e.title, q) && !(e.refs || []).some(r => refMatches(r, q))) continue;
     const place = index.placeById.get(e.placeId);
     out.event.push({
       type: 'event', id: e.id, placeId: e.placeId, title: e.title,

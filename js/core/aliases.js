@@ -33,3 +33,29 @@ export function normalizeQuery(query) {
   for (const [from, to] of ALIASES) q = q.split(from).join(to);
   return q;
 }
+
+/**
+ * A query naming a Doctrine and Covenants section in words ("교리와 성약 76편", "교리와성약 76") in the
+ * abbreviated form the refs use ("교성 76"); any other query unchanged. Lower-cased like normalizeQuery.
+ */
+export function refQuery(query) {
+  return normalizeQuery(query).replace(/^교리와\s*성약\s*(\d+)\s*편?/, '교성 $1').replace(/^교성\s*(\d)/, '교성 $1');
+}
+
+/**
+ * `ref` ("교성 105:25") matches a reference query ("교성 105", "교리와 성약 105편") without running into
+ * a longer number: "교성 10" is not "교성 105", and "5" is not "105".
+ */
+export function refMatches(ref, query) {
+  const q = refQuery(query);
+  const s = String(ref || '').toLowerCase();
+  if (!q) return false;
+  for (let i = s.indexOf(q); i !== -1; i = s.indexOf(q, i + 1)) {
+    const before = i === 0 ? '' : s[i - 1];
+    const after = s[i + q.length] || '';
+    if (/\d/.test(q[0]) && /\d/.test(before)) continue;
+    if (/\d/.test(q[q.length - 1]) && /\d/.test(after)) continue;
+    return true;
+  }
+  return false;
+}
