@@ -2655,15 +2655,8 @@
             20.3
           ]
         ],
-        "modes": [
-          "river",
-          "river",
-          "sea",
-          "sea",
-          "sea",
-          "sea"
-        ],
-        "legNote": "미시시피강을 내려가 멕시코만을 건넘 (선은 대략적)"
+        "mode": "sea",
+        "legNote": "증기선으로 베라크루스까지 (선은 대략적)"
       },
       {
         "placeId": "veracruz",
