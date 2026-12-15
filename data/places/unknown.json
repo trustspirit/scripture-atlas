@@ -1205,6 +1205,29 @@
     ]
   },
   {
+    "id": "mahujah",
+    "nameKo": "마후야",
+    "nameEn": "Mahujah",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "모세서는 에녹이 여행하던 중 서서 주께 부르짖은 곳이라고만 기록한다. 교회 자료에 위치가 나와 있지 않아 지도에 표시하지 않는다.",
+    "summary": "에녹이 서서 주께 부르짖었고, 하늘의 음성이 그에게 시므온 산에 오르라고 한 곳.",
+    "background": "모세서는 에녹이 백성에게 예언하며, 자신이 여행할 때 마후야라 하는 곳에 서서 주께 부르짖었더니 하늘에서 한 소리가 나서 시므온 산에 오르라고 했다고 전했다고 기록한다(모세 7:2).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "mount-simeon",
     "nameKo": "시므온 산",
     "nameEn": "Mount Simeon",

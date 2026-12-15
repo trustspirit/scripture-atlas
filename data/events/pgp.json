@@ -347,7 +347,7 @@
     "placeId": "jershon-abraham",
     "collection": "pgp",
     "year": [
-      -1920,
+      -1917,
       -1917
     ],
     "circa": true,
@@ -372,7 +372,7 @@
     "placeId": "shechem",
     "collection": "pgp",
     "year": [
-      -1920,
+      -1917,
       -1917
     ],
     "circa": true,
@@ -397,7 +397,7 @@
     "placeId": "bethel",
     "collection": "pgp",
     "year": [
-      -1920,
+      -1917,
       -1917
     ],
     "circa": true,
@@ -501,13 +501,13 @@
   },
   {
     "id": "enoch-called",
-    "placeId": "land-of-cainan",
+    "placeId": null,
     "collection": "pgp",
     "year": null,
     "title": "에녹이 부름을 받음",
-    "text": "에녹이 백성 가운데를 여행할 때 하나님의 영이 그에게 머물렀고, 그는 백성에게 회개를 외치라는 부르심을 받았다. 에녹은 자신이 말이 더딘 젊은이라고 아뢰었으나 부름을 받아들였다. 그는 작은 산과 높은 곳에 서서 백성에게 증언하며, 자신이 조상의 땅인 게난 땅에서 나왔고 그곳을 떠나 동쪽 바다 가까이를 지날 때 시현을 보았다고 말했다.",
+    "text": "에녹이 백성 가운데를 여행할 때 하나님의 영이 그에게 머물렀고, 그는 백성에게 회개를 외치라는 부르심을 받았다. 에녹은 자신이 말이 더딘 젊은이라고 아뢰었으나 부름을 받아들였다. 그는 작은 산과 높은 곳에 서서 백성에게 증언했다. 본문은 그가 부름을 받은 곳을 밝히지 않아 지도에 표시하지 않는다.",
     "refs": [
-      "모세 6:26–42"
+      "모세 6:26–37"
     ],
     "sources": [
       {
@@ -525,14 +525,57 @@
     ]
   },
   {
+    "id": "cainan-land-of-promise",
+    "placeId": "land-of-cainan",
+    "collection": "pgp",
+    "year": null,
+    "title": "약속의 땅 게난",
+    "text": "모세서는 이노스와 하나님의 백성의 나머지가 슐론이라 하는 땅에서 나와, 이노스가 아들 게난의 이름으로 일컬은 약속의 땅에서 살았다고 기록한다. 에녹은 백성에게 자신이 조상의 땅이자 오늘에 이르기까지 의의 땅인 게난 땅에서 나왔다고 말했고, 게난 땅에서 출발해 동쪽 바다 가까이를 지날 때 시현을 보았다고 증언했다.",
+    "refs": [
+      "모세 6:17",
+      "모세 6:41–42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "enoch-mahujah",
+    "placeId": "mahujah",
+    "collection": "pgp",
+    "year": null,
+    "title": "마후야에서 부르짖음",
+    "text": "에녹이 여행할 때 마후야라 하는 곳에 서서 주께 부르짖자, 하늘에서 한 소리가 나서 “너는 돌이켜 시므온 산에 오르라” 하였다.",
+    "refs": [
+      "모세 7:2"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "enoch-mount-simeon",
     "placeId": "mount-simeon",
     "collection": "pgp",
     "year": null,
     "title": "시므온 산의 시현",
-    "text": "에녹이 마후야라 하는 곳에 서서 주께 부르짖자 하늘에서 한 소리가 “너는 돌이켜 시므온 산에 오르라” 하였다. 에녹이 그 산에 오르자 하늘들이 열렸고, 그는 영광으로 옷 입고 주와 얼굴을 마주하여 말씀했다.",
+    "text": "마후야에서 하늘의 음성을 들은 에녹이 시므온 산에 오르자 하늘들이 열렸고, 그는 영광으로 옷 입고 주와 얼굴을 마주하여 말씀했다.",
     "refs": [
-      "모세 7:2–4"
+      "모세 7:3–4"
     ],
     "sources": [
       {

@@ -91,18 +91,19 @@ test('on disk: the 아브라함서 journey shares the 창세기 legs and leaves 
   assert.equal(j.stops[3].via, o.stops[2].via);
   assert.equal(j.stops[4].via, o.stops[3].via);
   const placeById = new Map(d.places.map(p => [p.id, p]));
-  for (const id of ['jershon-abraham', 'moses-high-mountain', 'land-of-cainan', 'mount-simeon', 'zion-city-of-enoch']) {
+  for (const id of ['jershon-abraham', 'moses-high-mountain', 'land-of-cainan', 'mahujah', 'mount-simeon', 'zion-city-of-enoch']) {
     assert.equal(placeById.get(id).coord, null, id);
   }
 });
 
-test('on disk: Moses and Enoch places are in 위치 미상, the Abraham 3 vision has no place', () => {
+test('on disk: Moses and Enoch places are in 위치 미상; the Abraham 3 vision and Enoch\'s call have no place', () => {
   const d = loadAllFromDisk('.');
   const state = { collections: new Set(['pgp']), yearRange: null, query: '' };
   const { unmapped } = visiblePlaces(buildIndex(d), d, state);
   const ids = unmapped.map(p => p.id);
-  for (const id of ['moses-high-mountain', 'land-of-cainan', 'mount-simeon', 'zion-city-of-enoch', 'jershon-abraham']) assert.ok(ids.includes(id), id);
-  assert.deepEqual(unplacedEvents(d, state).map(e => e.id), ['abraham-urim-stars']);
+  for (const id of ['moses-high-mountain', 'land-of-cainan', 'mahujah', 'mount-simeon', 'zion-city-of-enoch', 'jershon-abraham']) assert.ok(ids.includes(id), id);
+  // the text names no place for the 아브 3 vision or for Enoch's call (모세 6:26–37)
+  assert.deepEqual(unplacedEvents(d, state).map(e => e.id), ['abraham-urim-stars', 'enoch-called']);
   const ev = d.events.find(e => e.id === 'js-matthew-olivet');
   assert.equal(ev.placeId, 'mount-of-olives');
   assert.equal(ev.collection, 'pgp');
