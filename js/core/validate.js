@@ -27,7 +27,8 @@ const LINK_LABEL = /^\S[^·]*? · \S/;
 const PUBLISHER_OF = { church: '교회', byu: 'BYU' };
 // Wikimedia Commons photo licenses the site may show: public domain, CC0, CC BY, CC BY-SA (no NC/ND).
 const PHOTO_LICENSE = /^(Public domain|PD(-[\w-]+)?|CC0( 1\.0)?|CC BY(-SA)? \d\.\d( [A-Za-z-]+)?)$/;
-const PHOTO_FILE = /^[^/:#?|]+\.(jpe?g|png|tiff?|webp)$/i;
+// Bare Commons file title (no "File:" prefix); ':' and '/' are legal in titles, #?|[]{}<> are not.
+const PHOTO_FILE = /^(?!(File|Image):)[^#?|[\]{}<>]+\.(jpe?g|png|tiff?|webp)$/i;
 
 function checkPhotos(errs, p) {
   if (p.photos === undefined) return;
