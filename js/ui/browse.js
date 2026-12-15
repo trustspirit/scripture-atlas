@@ -12,6 +12,7 @@ import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
+import { prophetRows, spanLabel } from '../core/prophets.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
@@ -108,11 +109,66 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
 
   function renderJourneys(state) {
     const groups = groupByCollection(visibleJourneys(index, ds, state), order, j => j.collection);
-    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 여정이 없습니다' })];
-    return groups.map(g => el('section', { class: 'grp-sec' }, [
+    const prophets = prophetsBox(state);
+    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 여정이 없습니다' }), prophets].filter(Boolean);
+    return [...groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, colById.get(g.id).nameKo, g.items.length),
       ...g.items.map(j => journeyItem(j, state)),
-    ]));
+    ])), prophets].filter(Boolean);
+  }
+
+  // ---------- 후기의 선지자 (Task 34): the Presidents of the Church in order, from data/prophets.json ----------
+  let lastProphetsOpen = false;
+  const openPlace = (p) => {
+    store.set({ selectedPlaceId: p.id });
+    if (p.coord && store.get().surface === 'map') map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600, padding: mapPadding() });
+  };
+  function prophetsBox(state) {
+    const rows = prophetRows(ds, index, state);
+    if (!rows.length) return null;
+    const col = colById.get('history');
+    const items = rows.map(({ prophet: p, birthPlace, stops }) => {
+      const head = el('button', {
+        class: 'item prophet__head', type: 'button', 'data-prophet': p.id,
+        'aria-current': birthPlace && state.selectedPlaceId === birthPlace.id ? 'true' : 'false',
+      }, [
+        el('span', { class: 'item__t' }, [el('span', { class: 'prophet__n num', text: String(p.n) }), el('span', { text: p.nameKo })]),
+        el('span', { class: 'item__m num', text: [`${spanLabel(p.life)}`, `회장 ${spanLabel(p.presidency)}`, birthPlace ? `${birthPlace.nameKo} 출생` : ''].filter(Boolean).join(' · ') }),
+      ]);
+      if (birthPlace) head.addEventListener('click', () => openPlace(birthPlace));
+      const chips = stops.map(({ event: e, place }) => {
+        const b = el('button', {
+          class: 'prophet__chip', type: 'button', title: e.title, 'data-place': place.id,
+          'aria-current': state.selectedPlaceId === place.id ? 'true' : 'false',
+        }, [el('span', { class: 'num', text: e.year ? String(e.year[0]) : '' }), el('span', { text: e.title })]);
+        b.addEventListener('click', () => openPlace(place));
+        return el('li', {}, [b]);
+      });
+      const journeys = (p.journeyIds || []).map(id => index.journeyById.get(id)).filter(Boolean).map(j => {
+        const b = el('button', { class: 'prophet__chip prophet__chip--journey', type: 'button', 'data-journey': j.id }, [
+          el('span', { text: '여정' }), el('span', { text: j.title }),
+        ]);
+        b.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false }));
+        return el('li', {}, [b]);
+      });
+      return el('div', { class: 'prophet' }, [
+        head,
+        p.summary ? el('p', { class: 'prophet__sum', text: p.summary }) : null,
+        el('ul', { class: 'prophet__stops', 'aria-label': `${p.nameKo}의 장소` }, [...chips, ...journeys]),
+      ]);
+    });
+    const box = el('details', { class: 'grp-sec unmapped prophets' }, [
+      el('summary', { class: 'grp grp--toggle' }, [
+        el('span', { class: 'grp__bar', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
+        el('span', { text: '후기의 선지자' }),
+        el('span', { class: 'grp__num num', text: String(rows.length) }),
+      ]),
+      el('p', { class: 'unmapped__note', text: '조셉 스미스부터 오늘날까지 교회 회장의 순서입니다. 이름을 누르면 태어난 곳, 아래 항목을 누르면 그 장소가 열립니다.' }),
+      ...items,
+    ]);
+    if (lastProphetsOpen) box.open = true;
+    box.addEventListener('toggle', () => { lastProphetsOpen = box.open; });
+    return box;
   }
 
   function renderPlaces(state) {
@@ -123,6 +179,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       groupHead(g.id, g.id ? colById.get(g.id).nameKo : '기타', g.items.length),
       ...g.items.map(p => placeItem(p, state)),
     ]));
+    const prophets = prophetsBox(state);
+    if (prophets) out.push(prophets);
     // Book of Mormon New-World places live on the schematic: their own group, first on the schematic.
     const onSch = unmapped.filter(p => nodeOf(sch, p.id));
     const rest = unmapped.filter(p => !nodeOf(sch, p.id));
