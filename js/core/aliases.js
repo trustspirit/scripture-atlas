@@ -22,6 +22,9 @@ export const ALIASES = [
   ['히버 킴볼', '히버 시 킴볼'],
   ['global histories', '세계사'],
   ['church history topics', '교회 역사 주제'],
+  ['워싱턴 디시', '워싱턴 d.c.'],
+  ['워싱턴 dc', '워싱턴 d.c.'],
+  ['스노우플레이크', '스노플레이크'],
 ];
 
 /** A lower-cased query with every old spelling replaced by the official one. */
