@@ -475,6 +475,7 @@
   },
   {
     "id": "ot-exodus",
+    "alternates": [{"nameKo": "북쪽 경로설 (헬랄 산을 시내 산으로 보는 견해)", "note": "BYU의 레이 엘 헌팅턴은 「엔사인」(1998년 4월)에서 시내 산의 후보지로 흔히 꼽히는 세 지역을 소개한다. 그중 시나이 반도 북서부설은 이스라엘이 홍해를 건넌 뒤 북쪽으로 가서 르비딤에 진을 치고 가데스 바네아 가까운 므리바에 이르렀다고 보며, 가데스 서쪽 약 25마일의 헬랄 산(제벨 헬랄)을 호렙으로 본다. 이 견해는 호렙에서 가데스 바네아까지 열하루 길이라는 신명기 1:2와 맞지 않는다는 반론을 받는다. 선은 이 견해의 지점들을 잇는 대략적인 도식이며 재생되지 않는다.", "coords": [[32.377778, 30.338333], [32.8, 30.5], [33.4, 30.6], [34.028861, 30.653], [34.422222, 30.648333]], "sources": [{"label": "교회 · 「엔사인」 1998년 4월: Huntington, \"I Have a Question\" — 시내 산의 위치 (영문)", "url": "https://www.churchofjesuschrist.org/study/ensign/1998/04/i-have-a-question/i-have-a-question?lang=eng"}, {"label": "기타 · Wikipedia: Mount Helal (좌표, 영문)", "url": "https://en.wikipedia.org/wiki/Mount_Helal"}]}],
     "videos": [
       {"youtubeId": "xVKsDKvMao8", "title": "유월절", "channel": "예수 그리스도 교회"}
     ],
