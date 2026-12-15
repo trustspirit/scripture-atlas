@@ -219,22 +219,32 @@ export function renderRuler(root, ds, index, store) {
     measureCtx.font = "500 10.5px Pretendard, 'Apple SD Gothic Neo', sans-serif";
     const placed = [];
     const GAP = 6;
-    worldNames.replaceChildren(...WORLD_BANDS.flatMap((b) => {
+    const nameWidth = (text) => Math.ceil(measureCtx.measureText(text).width) + 2;
+    const bandPx = (b) => (yearToFraction(b.b) - yearToFraction(b.a)) * w;
+    // names that fit inside their own band go first; a narrow band's overflowing name (바벨론) takes
+    // what room is left, so it never pushes out a neighbour that fits (바사)
+    const order = [...WORLD_BANDS].sort((p, q) => (nameWidth(q.name) <= bandPx(q)) - (nameWidth(p.name) <= bandPx(p)));
+    const place = (b) => {
       const x0 = yearToFraction(b.a) * w;
       const x1 = yearToFraction(b.b) * w;
       const mid = (x0 + x1) / 2;
       for (const text of [b.name, b.short].filter(Boolean)) {
-        const tw = Math.ceil(measureCtx.measureText(text).width) + 2;
+        const tw = nameWidth(text);
         if (tw > (x1 - x0) + 2 * GAP + 24) continue; // far wider than its band: it would name a neighbour
         for (const at of [mid - tw / 2, x1 - tw, x0]) {
           const lo = Math.max(0, Math.min(w - tw, at));
           const hi = lo + tw;
           if (placed.some(([pl, ph]) => lo < ph + GAP && hi > pl - GAP)) continue;
           placed.push([lo, hi]);
-          return [el('span', { class: 'r-wname', style: `left:${lo.toFixed(1)}px`, text })];
+          return { lo, text };
         }
       }
-      return [];
+      return null;
+    };
+    const spans = new Map(order.map((b) => [b, place(b)]));
+    worldNames.replaceChildren(...WORLD_BANDS.flatMap((b) => {
+      const at = spans.get(b);
+      return at ? [el('span', { class: 'r-wname', style: `left:${at.lo.toFixed(1)}px`, text: at.text })] : [];
     }));
   }
   new ResizeObserver(() => { layoutEras(); layoutWorld(); layoutBars(); placeCallout(); }).observe(track);
