@@ -15,6 +15,7 @@ const WRONG = [
   [/포트 ?래러미/, '래러미 요새'],
   [/제 ?[34]니파이|제[34] 니파이/, '제 3 니파이 / 제 4 니파이'],
   [/후기성도/, '후기 성도'],
+  [/마운틴메도스/, '마운틴 메도스'],
   [/봉헌/, '헌납'],
   [/Global Histories/, '세계사'],
   [/Church History Topics/, '교회 역사 주제'],
@@ -64,11 +65,11 @@ const ds = {
     { id: 'fl', nameKo: '래러미 요새', nameEn: 'Fort Laramie', coord: [1, 1] },
     { id: 'sl', nameKo: '솔트레이크밸리', nameEn: 'Salt Lake Valley', coord: [2, 2] },
   ],
-  events: [{ id: 'e1', placeId: 'sl', collection: 'dc', year: [1847, 1847], title: '개척자들이 솔트레이크밸리에 도착하다' }],
-  journeys: [{ id: 'j1', collection: 'dc', year: [1847, 1847], title: '몰몬 트레일', summary: '', stops: [{ placeId: 'fl' }, { placeId: 'sl' }] }],
+  events: [{ id: 'e1', placeId: 'sl', collection: 'history', year: [1847, 1847], title: '개척자들이 솔트레이크밸리에 도착하다' }],
+  journeys: [{ id: 'j1', collection: 'history', year: [1847, 1847], title: '몰몬 트레일', summary: '', stops: [{ placeId: 'fl' }, { placeId: 'sl' }] }],
   hymns: [], saints: [],
 };
-const state = (query) => ({ collections: new Set(['dc']), yearRange: null, query });
+const state = (query) => ({ collections: new Set(['history']), yearRange: null, query });
 
 test('search still finds places, journeys and events by an old spelling', () => {
   const idx = buildIndex(ds);
@@ -82,7 +83,7 @@ test('search still finds places, journeys and events by an old spelling', () => 
 test('every alias is normalised, and a place named by its official form is found by it', () => {
   for (const [from, to] of ALIASES) {
     assert.equal(normalizeQuery(from), normalizeQuery(to), from);
-    const d = { ...ds, places: [{ id: 'x', nameKo: `가${to}나`, nameEn: 'x', coord: [1, 1] }], events: [{ id: 'ex', placeId: 'x', collection: 'dc', year: [1850, 1850], title: 't' }], journeys: [] };
+    const d = { ...ds, places: [{ id: 'x', nameKo: `가${to}나`, nameEn: 'x', coord: [1, 1] }], events: [{ id: 'ex', placeId: 'x', collection: 'history', year: [1850, 1850], title: 't' }], journeys: [] };
     const q = state(from);
     assert.deepEqual(visiblePlaces(buildIndex(d), d, q).mapped.map(p => p.id), ['x'], from);
     assert.deepEqual(searchResults(buildIndex(d), d, q).map(r => r.id), ['x'], from);

@@ -22,7 +22,7 @@ const ds = {
   hymns: [{ id: 'h1', titleKo: '찬송', places: [{ placeId: 'rome', kind: 'written' }] }],
   saints: [{ id: 's1', year: [1830, 1831], placeIds: ['zarahemla'] }],
 };
-const all = new Set(['ot', 'nt', 'bom', 'dc', 'pgp', 'saints', 'hymns']);
+const all = new Set(['ot', 'nt', 'bom', 'pgp', 'history', 'saints', 'hymns']);
 const st = (o = {}) => ({ collections: all, yearRange: null, query: '', ...o });
 const ids = ps => ps.map(p => p.id).sort();
 
@@ -141,7 +141,7 @@ test('groupByCollection keeps order, drops empty groups, collects the rest', () 
 test('withContent hides collections that have nothing yet', async () => {
   const { withContent } = await import('../js/core/query.js');
   const ds = {
-    collections: ['ot', 'nt', 'dc', 'saints', 'hymns'].map(id => ({ id })),
+    collections: ['ot', 'nt', 'history', 'saints', 'hymns'].map(id => ({ id })),
     events: [{ collection: 'ot' }], journeys: [{ collection: 'nt' }], hymns: [], saints: [],
   };
   assert.deepEqual(withContent(ds).collections.map(c => c.id), ['ot', 'nt']);
