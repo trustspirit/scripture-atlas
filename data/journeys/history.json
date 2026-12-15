@@ -744,19 +744,28 @@
           [
             -102.1,
             41.3
-          ],
-          [
-            -103.35,
-            41.76
-          ],
+          ]
+        ],
+        "legNote": "플랫 강 북쪽 기슭 · 애시 할로"
+      },
+      {
+        "placeId": "chimney-rock-ne",
+        "eventId": "dc-pioneers-chimney-rock",
+        "note": "1847년 5월 20일 무렵 코트하우스 록과 침니 록을 봄",
+        "mode": "land",
+        "via": [
           [
             -103.66,
             41.9
-          ],
-          [
-            -104.536,
-            42.209
-          ],
+          ]
+        ]
+      },
+      {
+        "placeId": "fort-laramie-wy",
+        "eventId": "dc-pioneers-fort-laramie",
+        "note": "1847년 6월 초, 플랫강을 남쪽으로 건너 오리건 트레일로",
+        "mode": "land",
+        "via": [
           [
             -106.32,
             42.85
@@ -790,7 +799,7 @@
             40.77
           ]
         ],
-        "legNote": "플랫 강 북쪽 기슭 · 래러미 요새 · 인디펜던스 록 · 사우스 패스 · 포트브리저 · 에코 캐니언"
+        "legNote": "인디펜던스 록 · 사우스 패스 · 포트브리저 · 에코 캐니언"
       },
       {
         "placeId": "salt-lake-valley",
@@ -830,6 +839,10 @@
       {
         "label": "BYU · RSC: Orton, “‘This Shall Be Our Covenant’: Brigham Young and D&C 136” (영문)",
         "url": "https://rsc.byu.edu/raising-standard-truth/shall-be-our-covenant-brigham-young-dc-136"
+      },
+      {
+        "label": "교회 · 「엔사인」 1979년 9월: “The Mormon Pioneer Trail, 1846–47” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1979/09/the-mormon-pioneer-trail-1846-47?lang=eng"
       },
       {
         "label": "기타 · Wikipedia: Mormon Trail (경로 근거, 영문)",
