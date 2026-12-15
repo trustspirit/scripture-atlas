@@ -1,0 +1,31 @@
+// Selected-place emphasis as feature-state (no DOM / no MapLibre).
+// Selecting a place must not change any layer filter or layout property: either one makes MapLibre
+// re-lay out every symbol of the source and re-run collision, so neighbouring names drop out and fade
+// back in, and the selected name jumps to another side. Only feature-state (paint) changes here.
+
+/** Feature-state for a place that is not selected. */
+export const UNSELECTED = Object.freeze({ selected: false, fallback: false });
+
+/**
+ * Feature-state updates for a selection change from `prev` to `next` (ids or null), as [id, state] pairs.
+ * The new selection starts without the fallback label; `fallbackFor` decides it once placement is known.
+ */
+export function selectionPatch(prev, next) {
+  if ((prev || null) === (next || null)) return [];
+  const out = [];
+  if (prev) out.push([prev, UNSELECTED]);
+  if (next) out.push([next, { selected: true, fallback: false }]);
+  return out;
+}
+
+/**
+ * Whether the selected place needs its always-on fallback name: when its regular label is hidden
+ * (a journey is open and place names are off) or lost the collision (not placed) while on screen.
+ * An off-screen place keeps whatever it has, so panning it back in does not show both names.
+ */
+export function fallbackFor({ selected, namesHidden = false, placed = false, onScreen = true, current = false }) {
+  if (!selected) return false;
+  if (namesHidden) return true;
+  if (!onScreen) return current;
+  return !placed;
+}

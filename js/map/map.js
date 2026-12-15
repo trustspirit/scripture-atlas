@@ -5,6 +5,7 @@ import { baseStyle, VECTOR_LAYER_IDS, COLORS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
 import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
 import { symbolKey, labelClass } from '../core/symbols.js';
+import { selectionPatch, fallbackFor } from '../core/selection.js';
 import { symbolParts, paintParts, SYMBOL_BOX, PAPER, WATER, INK } from './glyphs.js';
 const SEA_HALO = COLORS.water; // label halo: the sea colour
 
@@ -161,13 +162,6 @@ function whenReady(map, fn) {
   else st.queue.push(fn);
 }
 
-function upsertSource(map, id, data) {
-  const src = map.getSource(id);
-  if (src) src.setData(data);
-  else map.addSource(id, { type: 'geojson', data });
-}
-
-const selectedFilter = (id) => ['==', ['get', 'id'], id || ''];
 // A stop name beside a journey badge is dropped while that place is selected: the selected label
 // already names it, and the two would overlap.
 const badgeLabelFilter = (id) => (id ? ['!', ['in', `|${id}|`, ['get', 'members']]] : ['all']);
@@ -189,9 +183,12 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1) {
     }),
   };
   whenReady(map, () => {
-    upsertSource(map, 'places', data);
+    // promoteId: the selection is feature-state keyed by place id (no filter or data rewrite)
+    if (map.getSource('places')) map.getSource('places').setData(data);
+    else map.addSource('places', { type: 'geojson', data, promoteId: 'id' });
     if (!map.getLayer('places-symbol')) { addPlaceLayers(map); applyFocus(map); }
     const st = stateOf(map);
+    applySelection(map);
     st.onClick = onClick;
     if (!st.bound) { st.bound = true; bindPlaceInteraction(map, st); }
   });
@@ -200,10 +197,22 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1) {
 const PLACE_ICON = ['concat', 'atl:sym:', ['get', 'sym'], ':', ['get', 'color']];
 const LABEL_COLOR = ['match', ['get', 'lab'], 'water', WATER, 'region', '#6B706F', INK];
 
+// Selection is feature-state only (core/selection.js): changing a filter or a layout property on a
+// `places` layer re-lays out every place symbol and re-runs collision, which made neighbouring names
+// drop out and fade back in and moved the selected name to another side.
+const SELECTED = ['boolean', ['feature-state', 'selected'], false];
+const FALLBACK = ['boolean', ['feature-state', 'fallback'], false];
+// Selected name: ink on a paper-white, wider halo. Paint only, so its glyphs, size and side stay put.
+const LABEL_PAINT = {
+  'text-color': ['case', SELECTED, INK, LABEL_COLOR],
+  'text-halo-color': ['case', SELECTED, PAPER, SEA_HALO],
+  'text-halo-width': ['case', SELECTED, 3.2, 2.2],
+  'text-halo-blur': 0,
+};
+
 function addPlaceLayers(map) {
   const st = stateOf(map);
   if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
-  const sel = st.selectedId;
   map.addLayer({
     id: 'places-symbol', type: 'symbol', source: 'places',
     layout: {
@@ -214,15 +223,14 @@ function addPlaceLayers(map) {
       'symbol-sort-key': ['get', 'tier'],
     },
   });
-  // Selected place: a crosshair ring (d1), under its name.
+  // Selected place: a crosshair ring (d1), under its name. Every place has one; only the selected is opaque.
   map.addLayer({
     id: 'places-selected', type: 'symbol', source: 'places',
-    filter: selectedFilter(sel),
     layout: { 'icon-image': 'atl:focus', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
+    paint: { 'icon-opacity': ['case', SELECTED, 1, 0] },
   });
   map.addLayer({
     id: 'places-label', type: 'symbol', source: 'places',
-    filter: ['!', selectedFilter(sel)],
     layout: {
       'text-field': ['get', 'nameKo'],
       'text-font': ['case', ['==', ['get', 'tier'], 3], ['literal', FONT_BOLD], ['literal', FONT]],
@@ -239,12 +247,14 @@ function addPlaceLayers(map) {
       'symbol-sort-key': ['-', 4, ['get', 'tier']],
     },
     // a solid halo in the sea colour: water lines and coasts never cross the glyphs (and it is barely seen on land)
-    paint: { 'text-color': LABEL_COLOR, 'text-halo-color': SEA_HALO, 'text-halo-width': 2.2, 'text-halo-blur': 0 },
+    paint: LABEL_PAINT,
   });
-  // Selected place: its name larger and bold beside the crosshair, always shown.
+  // The selected place's name when its own label is not drawn (lost the collision, or place names are
+  // off while a journey is open): larger and bold beside the crosshair, clear of a journey badge, always
+  // shown. No label of that place is on screen when it shows, so nothing jumps. Its layout never changes
+  // and it takes no part in collision, so showing it never moves another name. Invisible for every other place.
   map.addLayer({
     id: 'places-selected-label', type: 'symbol', source: 'places',
-    filter: selectedFilter(sel),
     layout: {
       'text-field': ['get', 'nameKo'],
       'text-font': FONT_BOLD,
@@ -254,11 +264,48 @@ function addPlaceLayers(map) {
       'text-allow-overlap': true,
       'text-ignore-placement': true,
     },
-    paint: { 'text-color': INK, 'text-halo-color': SEA_HALO, 'text-halo-width': 3, 'text-halo-blur': 0 },
+    paint: {
+      'text-color': INK, 'text-halo-color': PAPER, 'text-halo-width': 3.2, 'text-halo-blur': 0,
+      'text-opacity': ['case', ['all', SELECTED, FALLBACK], 1, 0],
+    },
   });
+  map.on('idle', () => refreshFallback(map));
+}
+
+/** Writes the selection into feature-state (ring, label emphasis) and settles the fallback name. */
+function applySelection(map) {
+  const st = stateOf(map);
+  if (!map.getSource('places')) return;
+  for (const [id, state] of selectionPatch(st.shownId, st.selectedId)) map.setFeatureState({ source: 'places', id }, state);
+  st.shownId = st.selectedId;
+  refreshFallback(map);
+}
+
+/** Shows the selected place's fallback name only while its own label is not drawn. */
+function refreshFallback(map) {
+  const st = stateOf(map);
+  const id = st.shownId;
+  if (!id || !map.getLayer('places-label')) return;
+  const key = { source: 'places', id };
+  const current = !!map.getFeatureState(key).fallback;
+  const namesHidden = map.getLayoutProperty('places-label', 'visibility') === 'none';
+  // rendered symbol features are the placed ones (collision losers are left out)
+  const feats = map.queryRenderedFeatures({ layers: ['places-label'], filter: ['==', ['get', 'id'], id] });
+  const placed = feats.length > 0;
+  const f = placed ? null : map.querySourceFeatures('places', { filter: ['==', ['get', 'id'], id] })[0];
+  let onScreen = placed;
+  if (f) {
+    const p = map.project(f.geometry.coordinates);
+    const c = map.getCanvas();
+    onScreen = p.x >= 0 && p.y >= 0 && p.x <= c.clientWidth && p.y <= c.clientHeight;
+  }
+  const fallback = fallbackFor({ selected: true, namesHidden, placed, onScreen, current });
+  if (fallback !== current) map.setFeatureState(key, { fallback });
 }
 
 const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
+// The fallback name layer holds an invisible name for every place; only a shown one is a hit.
+const shownHit = (f) => f.layer.id !== 'places-selected-label' || !!(f.state && f.state.selected && f.state.fallback);
 const TOL_MOUSE = 12;
 const TOL_TOUCH = 22;
 const CLUSTER_ZOOM_STEP = 2;
@@ -272,7 +319,7 @@ function candidatesAt(map, point, tol) {
   const box = [[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]];
   const layers = PLACE_LAYERS.filter(id => map.getLayer(id));
   if (!layers.length) return [];
-  return map.queryRenderedFeatures(box, { layers }).map(f => {
+  return map.queryRenderedFeatures(box, { layers }).filter(shownHit).map(f => {
     const p = map.project(f.geometry.coordinates);
     return { id: f.properties.id, x: p.x, y: p.y };
   });
@@ -336,7 +383,7 @@ function labelsAt(map, point) {
   const layers = LABEL_LAYERS.filter(id => map.getLayer(id));
   if (!layers.length) return [];
   const box = [[point.x - 1, point.y - 1], [point.x + 1, point.y + 1]];
-  return map.queryRenderedFeatures(box, { layers }).map(f => f.properties.id);
+  return map.queryRenderedFeatures(box, { layers }).filter(shownHit).map(f => f.properties.id);
 }
 
 /** Rings the selected place's dot and boxes its label (null clears). Safe to call before the style is ready. */
@@ -345,9 +392,7 @@ export function setSelectedPlace(map, id) {
   st.selectedId = id || null;
   whenReady(map, () => {
     if (!map.getLayer('places-selected')) return;
-    map.setFilter('places-selected', selectedFilter(st.selectedId));
-    map.setFilter('places-selected-label', selectedFilter(st.selectedId));
-    map.setFilter('places-label', ['!', selectedFilter(st.selectedId)]);
+    applySelection(map);
     if (map.getLayer('journey-badge-label')) map.setFilter('journey-badge-label', badgeLabelFilter(st.selectedId));
     if (st.focus) applyFocus(map);
   });
@@ -751,6 +796,7 @@ function applyFocus(map) {
   }
   // Names of places outside the journey are hidden; stop names come from journey-badge-label.
   map.setLayoutProperty('places-label', 'visibility', st.focus ? 'none' : 'visible');
+  refreshFallback(map);
 }
 
 /**
