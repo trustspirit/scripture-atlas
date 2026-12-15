@@ -1091,5 +1091,373 @@
       "country": "튀르키예",
       "note": "좌표는 옛 도심."
     }
+  },
+  {
+    "id": "patmos",
+    "nameKo": "밧모",
+    "nameEn": "Patmos",
+    "kind": "region",
+    "coord": [
+      26.541667,
+      37.325
+    ],
+    "certainty": "known",
+    "summary": "요한이 계시를 받은 에게 해의 섬.",
+    "background": "요한은 하나님의 말씀과 예수를 증언한 까닭에 밧모라 하는 섬에 있었다고 말한다(계 1:9). 성경 사전은 밧모를 에게 해 남동쪽 스포라데스 제도의 한 섬으로, 요한이 유배된 곳이라고 설명한다. 전하는 바에 의하면 그는 그곳 대리석 채석장에서 일했고, 계시록으로 알려진 큰 시현을 보았다(교회 성경 사진 32).",
+    "photos": [
+      {
+        "file": "Patmos Skala from Near Monastary - panoramio.jpg",
+        "author": "IWYLLPA",
+        "license": "CC BY-SA 3.0",
+        "caption": "수도원 부근에서 본 밧모 섬 스칼라 항"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 성경 사진 32. 밧모 섬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-32?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Patmos",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/patmos?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Revelation of John",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/revelation-of-john?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "파트모스 섬",
+      "nameEn": "Patmos",
+      "country": "그리스",
+      "note": "도데카니소스 제도."
+    }
+  },
+  {
+    "id": "smyrna",
+    "nameKo": "서머나",
+    "nameEn": "Smyrna",
+    "kind": "city",
+    "coord": [
+      27.137778,
+      38.418889
+    ],
+    "certainty": "known",
+    "summary": "요한계시록의 일곱 교회 가운데 둘째 교회가 있던 아시아의 항구 도시.",
+    "background": "요한계시록은 일곱 교회에 보낸 편지 가운데 둘째를 서머나 교회에 보낸다(계 2:8–11). 성경 사전은 아시아를 오늘날 튀르키예 서부를 포함하는 로마의 속주로 설명한다. 서머나는 에베소 북쪽 만 안쪽의 항구 도시였다.",
+    "photos": [
+      {
+        "file": "Agora of İzmir, July 2012.jpg",
+        "author": "31774",
+        "license": "CC0",
+        "caption": "이즈미르(서머나)의 로마 시대 아고라"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Asia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/asia?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "이즈미르",
+      "nameEn": "İzmir",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "pergamum",
+    "nameKo": "버가모",
+    "nameEn": "Pergamos (Pergamum)",
+    "kind": "city",
+    "coord": [
+      27.18421,
+      39.13216
+    ],
+    "certainty": "known",
+    "summary": "요한계시록의 일곱 교회 가운데 셋째 교회가 있던 아시아의 도시.",
+    "background": "요한계시록은 셋째 편지를 버가모 교회에 보낸다(계 2:12–17). 성경 사전은 아시아를 에베소를 수도로 하여 오늘날 튀르키예 서부를 포함한 로마의 속주로 설명한다. 성경 지도는 버가모를 서머나 북쪽에 표시한다.",
+    "photos": [
+      {
+        "file": "Acropolis - Bergama (Pergamon) - Turkey - 10 (5747249729).jpg",
+        "author": "Adam Jones from Kelowna, BC, Canada",
+        "license": "CC BY-SA 2.0",
+        "caption": "베르가마(버가모)의 아크로폴리스 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Asia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/asia?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "베르가마 (페르가몬 유적)",
+      "nameEn": "Bergama (Pergamon)",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "thyatira",
+    "nameKo": "두아디라",
+    "nameEn": "Thyatira",
+    "kind": "city",
+    "coord": [
+      27.83655,
+      38.92021
+    ],
+    "certainty": "known",
+    "summary": "요한계시록의 일곱 교회 가운데 넷째 교회가 있던 도시. 자색 옷감 장사 루디아의 고향.",
+    "background": "성경 사전은 두아디라를 자색 염색으로 이름난 지방의 도시로, 빌립보에서 바울을 만난 루디아의 고향이라고 설명한다(행 16:14). 요한계시록은 넷째 편지를 두아디라 교회에 보낸다(계 2:18–29).",
+    "photos": [
+      {
+        "file": "Akhisar ruins Tempemezari 2.jpg",
+        "author": "Quintucket",
+        "license": "CC BY-SA 4.0",
+        "caption": "아크히사르(두아디라)의 템페메자르 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Thyatira",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/thyatira?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아크히사르",
+      "nameEn": "Akhisar",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "sardis",
+    "nameKo": "사데",
+    "nameEn": "Sardis",
+    "kind": "city",
+    "coord": [
+      28.040278,
+      38.488333
+    ],
+    "certainty": "known",
+    "summary": "요한계시록의 일곱 교회 가운데 다섯째 교회가 있던 도시.",
+    "background": "요한계시록은 다섯째 편지를 사데 교회에 보낸다(계 3:1–6). 성경 사전은 아시아 속주가 무시아, 리디아, 가리아와 브루기아 일부를 포함했다고 설명한다. 사데는 두아디라 남동쪽에 있었다.",
+    "photos": [
+      {
+        "file": "Temple of Artemis Sardis Turkey.jpg",
+        "author": "simonjenkins' photos",
+        "license": "CC BY-SA 2.0",
+        "caption": "사르트(사데)의 아르테미스 신전 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Asia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/asia?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "사르트 (사르디스 유적)",
+      "nameEn": "Sart (Sardis)",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "philadelphia-asia",
+    "nameKo": "빌라델비아",
+    "nameEn": "Philadelphia (in Asia)",
+    "kind": "city",
+    "coord": [
+      28.516667,
+      38.35
+    ],
+    "certainty": "known",
+    "summary": "요한계시록의 일곱 교회 가운데 여섯째 교회가 있던 아시아의 도시.",
+    "background": "요한계시록은 여섯째 편지를 빌라델비아 교회에 보낸다(계 3:7–13). 이 빌라델비아는 사데 남동쪽 리디아 지방의 도시로, 성경 지도 11의 데가볼리 빌라델비아(오늘날 암만)와는 다른 곳이다.",
+    "photos": [
+      {
+        "file": "Alaşehir Church of St. John.jpg",
+        "author": "simonjenkins' photos",
+        "license": "CC BY-SA 2.0",
+        "caption": "알라셰히르(빌라델비아)의 성 요한 교회 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Asia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/asia?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "알라셰히르",
+      "nameEn": "Alaşehir",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "laodicea",
+    "nameKo": "라오디게아",
+    "nameEn": "Laodicea",
+    "kind": "city",
+    "coord": [
+      29.1075,
+      37.835833
+    ],
+    "certainty": "known",
+    "summary": "요한계시록의 일곱 교회 가운데 일곱째 교회가 있던 리쿠스 골짜기의 도시.",
+    "background": "성경 사전은 라오디게아를 골로새와 히에라볼리 가까이, 리쿠스 골짜기에 있던 아시아 속주의 도시로 설명한다. 바울은 골로새서에서 라오디게아 교회에 보낸 편지를 언급한다(골 4:16). 성경 사전은 요한계시록 3:14–22가 이 교회의 특별한 위험이 미지근함이었음을 보여 준다고 말한다.",
+    "photos": [
+      {
+        "file": "Laodicea (2).JPG",
+        "author": "Rjdeadly",
+        "license": "CC BY-SA 3.0",
+        "caption": "라오디게아 유적의 열주 거리"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/49?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Laodicea",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/laodicea?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "라오디케이아 유적",
+      "nameEn": "Laodicea on the Lycus",
+      "country": "튀르키예",
+      "note": "데니즐리 북쪽."
+    }
   }
 ]

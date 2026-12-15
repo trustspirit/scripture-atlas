@@ -419,5 +419,197 @@
       "country": "이라크",
       "note": "오늘날 힐라 인근. 바벨론과 같은 지점."
     }
+  },
+  {
+    "id": "habor",
+    "nameKo": "하볼",
+    "nameEn": "Habor (Khabur River)",
+    "kind": "region",
+    "coord": [
+      40.427284,
+      35.130298
+    ],
+    "certainty": "known",
+    "summary": "앗수르 왕이 사로잡은 북이스라엘 사람들을 옮겨 둔 곳.",
+    "background": "열왕기하는 앗수르 왕이 사마리아를 점령하고 이스라엘 사람들을 \"고산 강 가에 있는 할라와 하볼과 메대 사람의 여러 고을\"에 두었다고 기록한다(왕하 17:6). OpenBible은 하볼을 유프라테스 강의 지류인 하부르 강으로 본다. 성경 사전은 고산을 티그리스와 유프라테스 사이의 지역으로 설명하며, 고산(텔 할라프)은 하부르 강 상류에 있다.",
+    "photos": [
+      {
+        "file": "Khabur,SheikhHamad.jpg",
+        "author": "Bertramz",
+        "license": "CC BY 3.0",
+        "caption": "텔 셰이크 하마드 부근의 하부르 강"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gozan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gozan?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 5. 앗수르 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "하부르 강 유역",
+      "nameEn": "Khabur River valley",
+      "country": "시리아",
+      "note": "한국어 본문(왕하 17:6)은 하볼을 고산 강 가의 고을로 읽는다. OpenBible은 하볼을 하부르 강으로 보며, 표시한 지점은 그 유역의 대표점이다."
+    }
+  },
+  {
+    "id": "halah",
+    "nameKo": "할라",
+    "nameEn": "Halah",
+    "kind": "region",
+    "coord": [
+      43.19459,
+      36.43173
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 할라를 앗수르의 한 지역으로만 설명한다. OpenBible은 니느웨 북동쪽 앗수르 문헌의 할라후 일대를 가장 유력하게 본다.",
+    "summary": "앗수르로 끌려간 북이스라엘 사람들이 살게 된 앗수르의 한 지역.",
+    "background": "성경 사전은 할라를 살만에셀이 이스라엘 포로들을 데려간 앗수르의 한 지역이라고 설명한다(왕하 17:6; 18:11). 경전 안내서는 앗수르가 정복한 백성을 제국의 다른 곳으로 대규모로 옮겨 적을 약하게 만들었다고 설명한다. 열왕기하는 이스라엘이 고향에서 앗수르로 사로잡혀 가서 \"오늘까지 이르렀더라\"고 기록한다(왕하 17:23).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Halah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/halah?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앗수르",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/assyria?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "할라후 일대 (니느웨 북동쪽)",
+      "nameEn": "Halahhu area",
+      "country": "이라크",
+      "note": "추정 지역의 대표점."
+    }
+  },
+  {
+    "id": "media",
+    "nameKo": "메대",
+    "nameEn": "Media",
+    "kind": "region",
+    "coord": [
+      48.516247,
+      34.8065
+    ],
+    "certainty": "known",
+    "summary": "카스피 해와 엘람 사이의 땅. 북이스라엘 포로들이 옮겨진 \"메대 사람의 여러 고을\"이 있던 곳.",
+    "background": "성경 사전은 메대를 카스피 해와 엘람 사이, 서쪽으로 자그로스 산맥에 닿은 나라로 설명한다. 한때 앗수르의 속주였다가 독립했고, 메대 왕은 바벨론과 함께 니느웨를 무너뜨렸다. 고레스가 메대를 차지해 바사와 합쳤다(주전 550년).",
+    "photos": [
+      {
+        "file": "Ecbatane - general view.jpg",
+        "author": "Philippe Chavin (Simorg)",
+        "license": "CC BY-SA 3.0",
+        "caption": "메대의 수도였던 엑바타나 유적 (하마단)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Media",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/media?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 6. 신 바빌로니아 제국 (느부갓네살)과 애굽 왕국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "하마단 (옛 엑바타나)",
+      "nameEn": "Hamadan (Ecbatana)",
+      "country": "이란",
+      "note": "지역의 대표점."
+    }
+  },
+  {
+    "id": "mount-ararat",
+    "nameKo": "아라랏 산",
+    "nameEn": "Mountains of Ararat",
+    "kind": "mountain",
+    "coord": [
+      44.300381,
+      39.702761
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 아라랏을 앗수르 사람들이 우라르투라 부른 지역(오늘날의 아르메니아 고원)으로 설명하며 방주가 그 산들 가운데 하나에 머물렀다고 할 뿐, 어느 산인지는 말하지 않는다. 표시한 지점은 전통적으로 아라랏 산이라 불리는 봉우리다.",
+    "summary": "홍수가 끝나 갈 때 방주가 머문 산지.",
+    "background": "창세기는 일곱째 달 열이렛날에 방주가 아라랏 산에 머물렀다고 기록한다(창 8:4). 성경 사전은 아라랏이 앗수르 사람들이 우라르투라 부른 지역의 히브리 이름이라고 설명한다. 성경 지도는 이 지역을 구약 세계의 북쪽 끝에 표시한다.",
+    "photos": [
+      {
+        "file": "2014 Prowincja Ararat, Widok na Wielki Ararat i klasztor Chor Wirap (01).jpg",
+        "author": "Marcin Konsek",
+        "license": "CC BY-SA 4.0",
+        "caption": "코르 비랍 수도원과 대아라랏 봉우리"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 6~11장; 모세서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/07?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ararat",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ararat?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아라라트 산 (아으르 산)",
+      "nameEn": "Mount Ararat (Ağrı Dağı)",
+      "country": "튀르키예",
+      "note": "전통적 위치. 아르메니아·이란 국경 부근."
+    }
   }
 ]
