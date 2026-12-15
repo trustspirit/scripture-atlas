@@ -4623,5 +4623,180 @@
       "country": "미국",
       "note": "뉴욕주 온타리오군 맨체스터"
     }
+  },
+  {
+    "id": "thompson-oh",
+    "nameKo": "톰슨",
+    "nameEn": "Thompson, Ohio",
+    "kind": "city",
+    "coord": [
+      -81.0575,
+      41.67444
+    ],
+    "certainty": "known",
+    "summary": "1831년 5월 교리와 성약 51편을 받은 곳으로, 뉴욕 주 콜스빌에서 온 성도들이 머문 톰슨 지부가 있던 오하이오주의 마을.",
+    "background": "교리와 성약 51편 머리말에 따르면 동부에서 이주한 성도들이 오하이오에 도착하기 시작하자 에드워드 파트리지 감독이 그들의 정착에 관한 가르침을 구했고, 선지자는 1831년 5월 톰슨에서 이 계시를 받았다. 54편 머리말은 톰슨 지부가 재산 헌납 문제로 분열되었고 레먼 코플리가 콜스빌 성도들에게 농장을 내놓겠다던 약속을 깨뜨렸다고 적는다. 58편 머리말에 따르면 톰슨 지부의 콜스빌 성도 몇 사람은 1831년 8월 미주리 주 잭슨 군에 도착했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 51편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 54편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/54?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Thompson Township, Geauga County, Ohio (영문)",
+        "url": "https://en.wikipedia.org/wiki/Thompson_Township,_Geauga_County,_Ohio"
+      }
+    ],
+    "modern": {
+      "nameKo": "톰슨 군구",
+      "nameEn": "Thompson Township",
+      "country": "미국",
+      "note": "오하이오주 지오가군"
+    }
+  },
+  {
+    "id": "mcilwaines-bend-mo",
+    "nameKo": "매킬웨인스 벤드",
+    "nameEn": "McIlwaine's Bend, Missouri River",
+    "kind": "river",
+    "coord": [
+      -93.3193,
+      39.3228
+    ],
+    "certainty": "probable",
+    "certaintyNote": "조셉 스미스 문서는 미주리주 설린군 마이애미에서 서쪽으로 약 8킬로미터 떨어진 곳으로 추정한다. 그 굽이는 물길이 바뀌어 지금은 남아 있지 않다.",
+    "summary": "1831년 8월 12일 커틀랜드로 돌아가던 선지자 일행이 교리와 성약 61편을 받은 미주리 강의 굽이.",
+    "background": "교리와 성약 61편 머리말에 따르면 선지자와 열 명의 장로는 카누를 타고 미주리 강을 내려가다 사흘째 여러 위험을 겪었고, 윌리엄 더블류 펠프스 장로는 한낮에 시현을 보았다. 조셉 스미스 문서는 일행이 인디펜던스에서 약 160킬로미터 하류에서 이 계시를 받았고, 시드니 길버트의 사본이 장소를 채리턴에서 약 64킬로미터 위쪽 강둑으로 적었다는 점을 근거로 위치를 추정한다.",
+    "photos": [
+      {
+        "file": "2011 Missouri River Flood (5998405859).jpg",
+        "author": "Kansas City District U.S. Army Corps of Engineers",
+        "license": "Public domain",
+        "caption": "마이애미 서쪽의 미주리 강 (2011년 홍수 때 항공 사진)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 61편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/61?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Revelation, 12 August 1831 [D&C 61] (역사적 소개, 영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/revelation-12-august-1831-dc-61/1"
+      },
+      {
+        "label": "좌표 · Wikipedia: Miami, Missouri (영문) — 마이애미에서 서쪽 약 8km",
+        "url": "https://en.wikipedia.org/wiki/Miami,_Missouri"
+      }
+    ],
+    "modern": {
+      "nameKo": "마이애미 서쪽의 미주리 강",
+      "nameEn": "Missouri River west of Miami, Missouri",
+      "country": "미국",
+      "note": "미주리주 설린군 · 추정 위치"
+    }
+  },
+  {
+    "id": "chariton-mo",
+    "nameKo": "채리턴",
+    "nameEn": "Chariton, Missouri",
+    "kind": "city",
+    "coord": [
+      -92.95815,
+      39.31282
+    ],
+    "certainty": "probable",
+    "certaintyNote": "옛 채리턴 마을은 남아 있지 않다. 채리턴 강이 미주리 강에 합류하는 어귀 근처로 본다.",
+    "summary": "1831년 8월 13일 미주리 강둑에서 교리와 성약 62편을 받은, 채리턴 강 어귀 근처의 옛 마을.",
+    "background": "교리와 성약 62편 머리말에 따르면 인디펜던스에서 커틀랜드로 가던 선지자 일행은 이날 시온 땅으로 가던 장로 몇 사람을 만나 인사를 나눈 뒤 이 계시를 받았다. 조셉 스미스 문서는 장소를 미주리주 채리턴 군의 채리턴으로 보며, 존 머독과 하이럼 스미스가 그곳에서 한 주를 머물렀다고 설명한다. 옛 채리턴은 채리턴 강과 미주리 강이 만나는 곳 근처의 마을로 모기와 잦은 홍수에 시달렸고, 군의 업무는 뒤에 키츠빌로 옮겨졌다.",
+    "photos": [
+      {
+        "file": "Big Muddy.jpg",
+        "author": "chief_huddleston",
+        "license": "CC BY 2.0",
+        "caption": "글래스고 부근의 미주리 강 (채리턴 강 어귀 하류)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 62편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/62?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Revelation, 13 August 1831 [D&C 62] (역사적 소개, 영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/revelation-13-august-1831-dc-62/1"
+      },
+      {
+        "label": "기타 · Wikipedia: Keytesville, Missouri (옛 채리턴, 영문)",
+        "url": "https://en.wikipedia.org/wiki/Keytesville,_Missouri"
+      },
+      {
+        "label": "좌표 · Wikidata: Chariton River 어귀 (Q3695896)",
+        "url": "https://www.wikidata.org/wiki/Q3695896"
+      }
+    ],
+    "modern": {
+      "nameKo": "채리턴 강 어귀",
+      "nameEn": "Mouth of the Chariton River",
+      "country": "미국",
+      "note": "미주리주 채리턴군 · 추정 위치"
+    }
+  },
+  {
+    "id": "amherst-oh",
+    "nameKo": "앰허스트",
+    "nameEn": "Amherst, Ohio",
+    "kind": "city",
+    "coord": [
+      -82.24389,
+      41.40417
+    ],
+    "certainty": "known",
+    "summary": "1832년 1월 25일 대회에서 조셉 스미스가 대신권의 회장으로 지지되고 교리와 성약 75편이 주어진 오하이오주의 마을.",
+    "background": "교리와 성약 75편 머리말에 따르면 1832년 1월 25일 앰허스트에서 미리 정해 둔 대회가 열렸고, 조셉 스미스는 이 대회에서 대신권의 회장으로 지지되고 성임되었다. 자기 말을 이해시키는 데 어려움을 겪던 장로들이 의무를 더 알고자 했고, 이 계시가 뒤따랐다. 교회 역사 지도 3도 앰허스트를 이 대회의 장소로 표시한다.",
+    "photos": [
+      {
+        "file": "Bandstand, Town Square, Amherst, OH - 52304070547.jpg",
+        "author": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "caption": "앰허스트 타운 광장의 음악당 (1915년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 75편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/75?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Amherst, Ohio (영문)",
+        "url": "https://en.wikipedia.org/wiki/Amherst,_Ohio"
+      }
+    ],
+    "modern": {
+      "nameKo": "앰허스트",
+      "nameEn": "Amherst",
+      "country": "미국",
+      "note": "오하이오주 로레인군"
+    }
   }
 ]
