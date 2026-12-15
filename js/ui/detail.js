@@ -11,6 +11,7 @@ import { relationsOf, nodeOf, unplacedOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 import { revelationsAt, narrativeEvents } from '../core/revelations.js';
+import { proposalGroups, CHURCH_GEOGRAPHY, PROPOSALS_FRAME } from '../core/proposals.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -49,6 +50,38 @@ function schematicSection(sch, place, store) {
     ]))));
   }
   return section('개략도에서의 위치 근거', kids, rels.length, '개략도');
+}
+
+/**
+ * "학자들의 여러 제안" (Task 23): scholars' proposed real-world locations for a Book of Mormon place, text only.
+ * Opens with the Church's statement of neutrality (verbatim, linked); rows are model → location → sources,
+ * never ranked (가나다순) and never drawn on the map.
+ */
+export function proposalsSection(place) {
+  const groups = proposalGroups(place);
+  if (!groups.length) return null;
+  const row = (x) => el('li', { class: 'pc-prop' }, [
+    el('p', { class: 'pc-prop__m' }, [
+      el('span', { class: 'pc-prop__model', text: x.model }),
+      x.by ? el('span', { class: 'pc-prop__by', text: x.by }) : null,
+    ]),
+    el('p', { class: 'pc-prop__loc' }, [el('span', { class: 'pc-prop__arrow', text: '→ ', 'aria-hidden': 'true' }), el('span', { text: x.locationKo })]),
+    el('ul', { class: 'pc-prop__src' }, x.sources.map(s => el('li', {}, [link(s.label, s.url)]))),
+  ]);
+  const kids = [
+    el('div', { class: 'pc-props__church' }, [
+      el('p', { class: 'pc-props__q', text: `“${CHURCH_GEOGRAPHY.quote}”` }),
+      link('— 주제 및 질문 「몰몬경의 지리」 ↗', CHURCH_GEOGRAPHY.url, 'link pc-props__cite'),
+    ]),
+    el('p', { class: 'pc-props__frame', text: PROPOSALS_FRAME }),
+    place.proposalsNote ? el('p', { class: 'pc-props__frame', text: place.proposalsNote }) : null,
+  ];
+  for (const g of groups) {
+    if (g.feature) kids.push(el('h4', { class: 'pc-props__sub', text: g.feature }));
+    kids.push(el('ol', { class: 'pc-props' }, g.rows.map(row)));
+  }
+  const count = groups.reduce((n, g) => n + g.rows.length, 0);
+  return section('학자들의 여러 제안', kids, count, '학자 제안');
 }
 
 const CERTAINTY_BADGE = { probable: '추정 위치', unknown: '위치 미상' };
@@ -176,6 +209,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   const parts = [el('div', { class: 'pc-intro', 'data-nav': '요약' }, intro)];
   if (place.background) parts.push(section('역사적 배경', el('p', { class: 'pc-text', text: place.background }), 0, '배경'));
   parts.push(schematicSection(sch, place, store));
+  parts.push(proposalsSection(place)); // text only; the map never shows these
 
   // "이곳에서 받은 계시": the D&C sections whose headings name this place (history filter respected). Each row
   // opens (<details>) to the section's own event — summary, refs, videos. Per-section events are listed only

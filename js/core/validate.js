@@ -2,6 +2,7 @@ import { videoKind, relatedGroup } from './related.js';
 import { legOfError } from './journey.js';
 import { isReceivedRef } from './revelations.js';
 import { prophetErrors } from './prophets.js';
+import { proposalErrors } from './proposals.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
@@ -134,6 +135,8 @@ export function validate(ds) {
     if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);
     if (p.certainty !== 'unknown' && p.coord === null) errs.push(`null coord requires unknown certainty: ${p.id}`);
+    // 학자들의 여러 제안 (Task 23): text only, on unmapped places, two models at least, BYU/기타 sources.
+    errs.push(...proposalErrors(p));
     if (p.modern !== undefined) {
       const m = p.modern;
       const ok = isObj(m) && isStr(m.nameKo) && isStr(m.country)
