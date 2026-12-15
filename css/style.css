@@ -413,6 +413,20 @@ html[data-place] #drawer { display: flex; }
 .rel__k { display: inline-block; margin-right: 6px; font-size: 12px; font-weight: 800; color: var(--grey); }
 .rel__q { font-size: 13.5px; color: var(--grey); line-height: 1.5; margin-top: 2px; }
 .rel__r { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; margin-top: 4px; }
+/* 학자들의 여러 제안 (Task 23): the Church statement boxed in a hairline frame, then plain model rows */
+.pc-props__church { margin: 0 0 10px; padding: 10px 12px; border: 1px solid var(--ink); }
+.pc-props__q { margin: 0; font-size: 14.5px; font-weight: 700; line-height: 1.6; }
+.pc-props__cite { display: inline-block; margin-top: 4px; font-size: 13px; }
+.pc-props__frame { margin: 0 0 8px; font-size: 13.5px; line-height: 1.6; color: var(--grey); }
+.pc-props__sub { margin: 14px 0 4px; font-size: 13px; font-weight: 800; color: var(--grey); }
+.pc-props { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--hair); }
+.pc-prop { padding: 9px 0; border-bottom: 1px solid var(--hair); }
+.pc-prop__m { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 0; }
+.pc-prop__model { font-size: 14.5px; font-weight: 800; }
+.pc-prop__by { font-size: 13px; color: var(--grey); }
+.pc-prop__loc { margin: 3px 0 0; font-size: 15px; line-height: 1.6; }
+.pc-prop__arrow { color: var(--grey); }
+.pc-prop__src { margin: 4px 0 0; padding: 0; list-style: none; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
 .pc-journey { display: grid; grid-template-columns: 10px 1fr auto; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 6px 12px;
   border: 1px solid var(--rule); font-size: 15px; font-weight: 700; text-align: left; }
 .pc-journey + .pc-journey { margin-top: 6px; }
