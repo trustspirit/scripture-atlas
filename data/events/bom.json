@@ -1259,5 +1259,210 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
       }
     ]
+  },
+  {
+    "id": "bom-first-inheritance",
+    "placeId": "land-of-first-inheritance",
+    "collection": "bom",
+    "year": [
+      -589,
+      -588
+    ],
+    "circa": true,
+    "title": "리하이 일행이 약속된 땅에 도착함",
+    "text": "많은 날을 항해한 뒤 리하이 일행이 약속된 땅에 도착해 장막을 치고 씨앗을 심었다. 뒤에 이 땅은 조상들의 첫 번 기업의 땅이라 불렸다.",
+    "refs": [
+      "니전 18:23–25",
+      "앨 22:28"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "YO2lRzoLE_M",
+        "title": "제 9 장: 약속의 땅에서의 새로운 가정",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-bones",
+    "placeId": "land-of-bones",
+    "collection": "bom",
+    "year": [
+      -122,
+      -121
+    ],
+    "circa": true,
+    "title": "림하이의 탐색대가 멸망당한 백성의 땅을 발견함",
+    "text": "제이라헤믈라를 찾으러 떠난 마흔세 사람이 광야에서 길을 잃고 뼈와 건물 잔해로 뒤덮인 땅을 발견해, 금판 스물넉 장과 가슴판과 검을 가지고 니파이 땅으로 돌아왔다.",
+    "refs": [
+      "모사 8:7–11",
+      "모사 21:25–27"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-sidom",
+    "placeId": "land-of-sidom",
+    "collection": "bom",
+    "year": [
+      -81,
+      -81
+    ],
+    "circa": true,
+    "title": "앨마가 사이돔에 교회를 세움",
+    "text": "앰몬아이하에서 나온 앨마와 앰율레크가 사이돔에서 쫓겨난 신자들을 만났다. 지에즈롬이 고침을 받고 침례를 받았으며, 앨마는 그곳에 교회를 세웠다.",
+    "refs": [
+      "앨 15:1–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/15?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "gaDGpCBI9u4",
+        "title": "지에즈롬이 치유받고 침례를 받다 | 앨마서 15장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-judea",
+    "placeId": "city-of-judea",
+    "collection": "bom",
+    "year": [
+      -66,
+      -66
+    ],
+    "circa": true,
+    "title": "힐라맨의 이천 청년이 유디아 성에 이름",
+    "text": "힐라맨이 이천 명의 청년들을 이끌고 유디아 성으로 가서 앤티푸스의 군대에 합류했다. 레이맨인들은 늘어난 병력을 보고 성을 치러 오지 못했다.",
+    "refs": [
+      "앨 56:9–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 56장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "KhX6fg9yw5E",
+        "title": "힐라맨의 청년 용사들이 자유를 위해 싸우다 | 앨마서 53~58장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-antiparah",
+    "placeId": "city-of-antiparah",
+    "collection": "bom",
+    "year": [
+      -65,
+      -63
+    ],
+    "circa": true,
+    "title": "앤티파라 성 앞의 유인과 승리",
+    "text": "힐라맨의 청년들이 앤티파라 성 가까이로 진군해 레이맨인들의 가장 강한 군대를 북쪽 광야로 유인했고, 앤티푸스의 군대와 함께 그들을 이겼다. 청년들 중 쓰러진 자는 한 명도 없었다. 뒤에 앤티파라 성은 니파이인들의 수중에 떨어졌다.",
+    "refs": [
+      "앨 56:30–56",
+      "앨 57:1–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 56장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 57장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/57?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "KhX6fg9yw5E",
+        "title": "힐라맨의 청년 용사들이 자유를 위해 싸우다 | 앨마서 53~58장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-city-of-cumeni",
+    "placeId": "city-of-cumeni",
+    "collection": "bom",
+    "year": [
+      -63,
+      -63
+    ],
+    "circa": true,
+    "title": "쿠메나이 성을 취하고 지킴",
+    "text": "힐라맨의 군대가 쿠메나이 성을 에워싸 보급을 끊어 성을 얻었다. 레이맨인들이 다시 공격했을 때 이천육십 명의 청년들이 굳게 서서 싸웠고, 그들 중 죽은 자는 한 명도 없었다.",
+    "refs": [
+      "앨 57:6–27"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 57장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/57?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "KhX6fg9yw5E",
+        "title": "힐라맨의 청년 용사들이 자유를 위해 싸우다 | 앨마서 53~58장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-land-of-manti-helaman",
+    "placeId": "land-of-manti",
+    "collection": "bom",
+    "year": [
+      -63,
+      -62
+    ],
+    "circa": true,
+    "title": "힐라맨이 맨타이 성을 되찾음",
+    "text": "힐라맨은 맨타이 성 가까이 장막을 치고, 기드와 티옴너를 광야에 매복시킨 뒤 레이맨인들의 군대를 광야로 끌어냈다. 그 사이 매복한 병사들이 성을 점령했고, 힐라맨의 군대는 밤에 다른 길로 행군해 피 흘림 없이 맨타이 성에 들어갔다.",
+    "refs": [
+      "앨 58:13–30",
+      "앨 58:39"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 58장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/58?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "KhX6fg9yw5E",
+        "title": "힐라맨의 청년 용사들이 자유를 위해 싸우다 | 앨마서 53~58장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
   }
 ]

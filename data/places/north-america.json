@@ -127,11 +127,11 @@
     "nameEn": "Sacred Grove",
     "kind": "city",
     "coord": [
-      -77.240893,
-      43.038234
+      -77.244404,
+      43.040669
     ],
     "certainty": "known",
-    "certaintyNote": "지도의 점은 위키백과가 밝힌 스미스 가족 농장 좌표이며 숲의 정확한 중심이 아닐 수 있다.",
+    "certaintyNote": "지도의 점은 위키백과가 밝힌 성스러운 숲의 좌표로, 스미스 가족 농장의 목조 집에서 북서쪽으로 약 380미터 떨어져 있다.",
     "summary": "1820년 이른 봄 소년 조셉 스미스가 기도하다 하나님 아버지와 아들을 본 숲.",
     "background": "조셉 스미스—역사는 조셉이 1820년 이른 봄 숲으로 들어가 기도했고, 하나님 아버지와 아들이 나타나셨다고 기록한다. 경전 안내서는 가족의 집에서 서쪽으로 가까운 곳에 큰 나무들이 있는 숲이 있었다고 설명한다. 교회는 1907년에 이 숲이 포함된 스미스 농장을 매입했고(BYU의 Boatright), 지금도 산책로로 개방되어 있다.",
     "photos": [
@@ -174,8 +174,8 @@
         "url": "https://rsc.byu.edu/joseph-smith-his-first-vision/sacred-grove"
       },
       {
-        "label": "좌표 · Wikipedia: Smith Family Farm (영문)",
-        "url": "https://en.wikipedia.org/wiki/Smith_Family_Farm"
+        "label": "좌표 · Wikipedia: Sacred Grove (Latter Day Saints) (영문)",
+        "url": "https://en.wikipedia.org/wiki/Sacred_Grove_(Latter_Day_Saints)"
       }
     ],
     "modern": {
@@ -4921,6 +4921,302 @@
       "nameEn": "Webster",
       "country": "미국",
       "note": "일리노이주 핸콕군"
+    }
+  },
+  {
+    "id": "whitingham-vt",
+    "nameKo": "위팅햄",
+    "nameEn": "Whitingham, Vermont",
+    "kind": "city",
+    "coord": [
+      -72.88056,
+      42.76389
+    ],
+    "certainty": "known",
+    "summary": "브리검 영이 1801년 6월 1일에 태어난 버몬트주 남부의 마을.",
+    "background": "교회 회장 약력은 제2대 회장 브리검 영이 1801년 6월 1일 버몬트주 위팅햄에서 태어났다고 기록한다. 그는 교회에 들어온 지 3년 만인 1835년 십이사도 정원회 일원으로 부름받았고, 조셉 스미스가 세상을 떠난 뒤 성도들을 이끌고 서부로 이주해 1847년 12월 27일 교회 회장으로 지지받았다.",
+    "photos": [
+      {
+        "file": "Brigham Young Birthplace historical marker, Whitingham VT.jpg",
+        "author": "John Phelan",
+        "license": "CC BY 4.0",
+        "caption": "위팅햄의 브리검 영 출생지 역사 표지판"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 브리검 영",
+        "url": "https://www.churchofjesuschrist.org/learn/people/brigham-young?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Whitingham, Vermont (영문)",
+        "url": "https://en.wikipedia.org/wiki/Whitingham,_Vermont"
+      }
+    ],
+    "modern": {
+      "nameKo": "위팅햄",
+      "nameEn": "Whitingham",
+      "country": "미국",
+      "note": "버몬트주."
+    }
+  },
+  {
+    "id": "farmington-ct",
+    "nameKo": "파밍턴 (코네티컷주)",
+    "nameEn": "Farmington, Connecticut",
+    "kind": "city",
+    "coord": [
+      -72.84028,
+      41.72778
+    ],
+    "certainty": "known",
+    "summary": "윌포드 우드럽이 1807년 3월 1일에 태어난 코네티컷주의 마을.",
+    "background": "교회 회장 약력에 따르면 제4대 회장 윌포드 우드럽은 1807년 3월 1일 코네티컷주 파밍턴에서 태어나 코네티컷주에서 자랐고 제분업자로 일했다. 그는 1833년 교회에 들어와 두 차례 선교 사업을 한 뒤 1839년 사도로 성임되었다.",
+    "photos": [
+      {
+        "file": "EXTERIOR VIEW - First Church of Christ (Congregational), Main Street, between School and Church Streets, Farmington, Hartford County, CT HABS CONN,2-FARM,2-8.tif",
+        "author": "Historic American Buildings Survey (Library of Congress)",
+        "license": "Public domain",
+        "caption": "파밍턴 메인 스트리트의 제일 그리스도 교회(회중교회)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 윌포드 우드럽",
+        "url": "https://www.churchofjesuschrist.org/learn/people/wilford-woodruff?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Farmington, Connecticut (영문)",
+        "url": "https://en.wikipedia.org/wiki/Farmington,_Connecticut"
+      }
+    ],
+    "modern": {
+      "nameKo": "파밍턴",
+      "nameEn": "Farmington",
+      "country": "미국",
+      "note": "코네티컷주 하트퍼드 군."
+    }
+  },
+  {
+    "id": "mantua-oh",
+    "nameKo": "맨추아",
+    "nameEn": "Mantua, Ohio",
+    "kind": "city",
+    "coord": [
+      -81.2225,
+      41.28194
+    ],
+    "certainty": "known",
+    "summary": "로렌조 스노우가 1814년 4월 3일에 태어난 오하이오주 북동부의 마을.",
+    "background": "「교회 회장들의 가르침: 로렌조 스노우」는 스노우 가족이 당시 미국 서쪽 끝 정착지 가운데 하나였던 맨추아로 옮겨 와 이 지역에 열한 번째로 정착한 가족이 되었고, 1814년 4월 3일 장남 로렌조가 태어났다고 전한다. 로렌조는 말을 타고 고향 맨추아를 지나다가 막 사도로 성임된 데이비드 더블류 패튼을 만났고, 이 만남이 그가 회복된 복음에 관심을 갖는 계기가 되었다. 그는 1836년 6월 침례를 받았다.",
+    "photos": [
+      {
+        "file": "Snow House.jpg",
+        "author": "JonRidinger",
+        "license": "CC BY 3.0",
+        "caption": "맨추아의 올리버·로제타 스노우 가옥"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 로렌조 스노우의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/the-life-and-ministry-of-lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/learn/people/lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Mantua, Ohio (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mantua,_Ohio"
+      }
+    ],
+    "modern": {
+      "nameKo": "맨추아",
+      "nameEn": "Mantua",
+      "country": "미국",
+      "note": "오하이오주 포티지 군."
+    }
+  },
+  {
+    "id": "huntsville-ut",
+    "nameKo": "헌츠빌",
+    "nameEn": "Huntsville, Utah",
+    "kind": "city",
+    "coord": [
+      -111.7725,
+      41.26
+    ],
+    "certainty": "known",
+    "summary": "데이비드 오 맥케이가 1873년 9월 8일에 태어나 어린 시절을 보낸 유타주 북부의 마을.",
+    "background": "교회 회장 약력은 제9대 회장 데이비드 오 맥케이가 1873년 9월 8일 유타주 헌츠빌에서 태어나 그곳에서 어린 시절을 보냈다고 전한다. 「성도들」 3권 35장은 그가 교회 임무를 수행하지 않을 때면 대개 헌츠빌의 가족 농장에서 일했다고 기록한다.",
+    "photos": [
+      {
+        "file": "HuntsvilleUtah.jpeg",
+        "author": "Tricia Simpson",
+        "license": "CC BY-SA 3.0",
+        "caption": "헌츠빌 마을의 동쪽"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 데이비드 오 맥케이",
+        "url": "https://www.churchofjesuschrist.org/learn/people/david-o-mckay?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/35-we-cannot-fail?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Huntsville, Utah (영문)",
+        "url": "https://en.wikipedia.org/wiki/Huntsville,_Utah"
+      }
+    ],
+    "modern": {
+      "nameKo": "헌츠빌",
+      "nameEn": "Huntsville",
+      "country": "미국",
+      "note": "유타주 웨버 군."
+    }
+  },
+  {
+    "id": "clifton-id",
+    "nameKo": "클리프턴",
+    "nameEn": "Clifton, Idaho",
+    "kind": "city",
+    "coord": [
+      -112.00167,
+      42.18556
+    ],
+    "certainty": "known",
+    "summary": "해롤드 비 리가 1899년 3월 28일에 태어난 아이다호주 남동부의 마을.",
+    "background": "교회 회장 약력은 제11대 회장 해롤드 비 리가 1899년 3월 28일 아이다호주 클리프턴에서 태어났고, 처음에는 아이다호주에서, 나중에는 유타주에서 교육·사업·정부 분야의 경력을 쌓았다고 전한다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 해롤드 비 리",
+        "url": "https://www.churchofjesuschrist.org/learn/people/harold-b-lee?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Clifton, Idaho (영문)",
+        "url": "https://en.wikipedia.org/wiki/Clifton,_Idaho"
+      }
+    ],
+    "modern": {
+      "nameKo": "클리프턴",
+      "nameEn": "Clifton",
+      "country": "미국",
+      "note": "아이다호주 프랭클린 군."
+    }
+  },
+  {
+    "id": "whitney-id",
+    "nameKo": "휘트니 (아이다호주)",
+    "nameEn": "Whitney, Idaho",
+    "kind": "city",
+    "coord": [
+      -111.83778,
+      42.06583
+    ],
+    "certainty": "known",
+    "summary": "에즈라 태프트 벤슨이 1899년 8월 4일에 태어나 묻힌 아이다호주 남동부의 마을.",
+    "background": "교회 회장 약력은 제13대 회장 에즈라 태프트 벤슨이 1899년 8월 4일 아이다호주 휘트니에서 태어나 일찍부터 가족 농장에서 근면의 원리를 배웠다고 전한다. 「교회 회장들의 가르침: 에즈라 태프트 벤슨」은 1994년 6월 4일 그의 운구 행렬이 유타주 로건과 휘트니를 잇는 도로를 지나 휘트니로 갔다고 기록하며, 그는 휘트니 묘지에 묻혔다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 에즈라 태프트 벤슨",
+        "url": "https://www.churchofjesuschrist.org/learn/people/ezra-taft-benson?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 에즈라 태프트 벤슨」 에즈라 태프트 벤슨의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-ezra-taft-benson/the-life-and-ministry-of-ezra-taft-benson?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Whitney, Idaho (영문)",
+        "url": "https://en.wikipedia.org/wiki/Whitney,_Idaho"
+      }
+    ],
+    "modern": {
+      "nameKo": "휘트니",
+      "nameEn": "Whitney",
+      "country": "미국",
+      "note": "아이다호주."
+    }
+  },
+  {
+    "id": "boise-id",
+    "nameKo": "보이시",
+    "nameEn": "Boise, Idaho",
+    "kind": "city",
+    "coord": [
+      -116.20167,
+      43.61583
+    ],
+    "certainty": "known",
+    "summary": "하워드 더블류 헌터가 1907년 11월 14일에 태어난 아이다호주의 주도.",
+    "background": "교회 회장 약력은 제14대 회장 하워드 더블류 헌터가 1907년 11월 14일 아이다호주 보이시에서 태어났다고 전한다. 음악을 사랑한 그는 고등학교를 마친 뒤 자신의 밴드와 함께 배를 타고 다섯 달 동안 아시아를 돌며 공연했고, 뒤에 법학을 공부해 캘리포니아주에서 변호사가 되었다.",
+    "photos": [
+      {
+        "file": "Idaho State Capitol building.jpg",
+        "author": "Quintin Soloviev",
+        "license": "CC BY 4.0",
+        "caption": "보이시의 아이다호주 의사당"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 하워드 더블류 헌터",
+        "url": "https://www.churchofjesuschrist.org/learn/people/howard-w-hunter?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Boise, Idaho (영문)",
+        "url": "https://en.wikipedia.org/wiki/Boise,_Idaho"
+      }
+    ],
+    "modern": {
+      "nameKo": "보이시",
+      "nameEn": "Boise",
+      "country": "미국",
+      "note": "아이다호주의 주도."
+    }
+  },
+  {
+    "id": "thatcher-az",
+    "nameKo": "대처",
+    "nameEn": "Thatcher, Arizona",
+    "kind": "city",
+    "coord": [
+      -109.74889,
+      32.84306
+    ],
+    "certainty": "known",
+    "summary": "스펜서 더블류 킴볼이 세 살 때인 1898년 가족과 함께 옮겨 와 자란 애리조나주 힐라 밸리의 마을.",
+    "background": "「교회 회장들의 가르침: 스펜서 더블류 킴볼」에 따르면 1898년 앤드류와 올리브 킴볼 부부는 세 살 된 스펜서를 포함한 여섯 자녀와 함께 솔트레이크시티에서 남쪽으로 965킬로미터 떨어진 애리조나 중남부 힐라 밸리로 이주했다. 가족은 마을 남쪽 끝의 작은 농장에서 살았고, 스펜서는 1914년 힐라 아카데미를 졸업했다. 교회 회장 약력은 그가 이곳에서 성장했다고 전한다(교재는 '태처'로 표기).",
+    "photos": [
+      {
+        "file": "Thatcher, Arizona (Juvenile Instructor, 1906).jpg",
+        "author": "Unknown author (Juvenile Instructor, 1906)",
+        "license": "Public domain",
+        "caption": "1906년 잡지에 실린 대처 마을"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 스펜서 더블류 킴볼」 스펜서 더블류 킴볼 회장의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-spencer-w-kimball/the-life-and-ministry-of-spencer-w-kimball?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 스펜서 더블류 킴볼",
+        "url": "https://www.churchofjesuschrist.org/learn/people/spencer-w-kimball?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Thatcher, Arizona (영문)",
+        "url": "https://en.wikipedia.org/wiki/Thatcher,_Arizona"
+      }
+    ],
+    "modern": {
+      "nameKo": "대처",
+      "nameEn": "Thatcher",
+      "country": "미국",
+      "note": "애리조나주."
     }
   }
 ]

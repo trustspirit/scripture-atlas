@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { isReceivedRef, revelationLabel, revelationsAt } from '../js/core/revelations.js';
+import { isReceivedRef, revelationLabel, revelationsAt, isSectionEvent, narrativeEvents } from '../js/core/revelations.js';
 import { validate } from '../js/core/validate.js';
 import { buildIndex } from '../js/core/query.js';
 import { searchResults } from '../js/core/search.js';
@@ -27,7 +27,9 @@ test('revelationsAt: one row per section at the place, in section order, declara
   ];
   const rows = revelationsAt(evs, 'k');
   assert.deepEqual(rows.map(r => r.ref), ['교성 9', '교성 110', '공식 선언 1']);
-  assert.deepEqual(rows[0], { ref: '교성 9', label: '교리와 성약 9편', date: '1829년 4월', where: '', url: `${GL}/dc/9?lang=kor`, eventId: 'b' });
+  const { event, ...plain } = rows[0];
+  assert.deepEqual(plain, { ref: '교성 9', label: '교리와 성약 9편', date: '1829년 4월', where: '', note: '', url: `${GL}/dc/9?lang=kor`, eventId: 'b', own: false });
+  assert.equal(event, evs[1]);
   assert.equal(rows[2].url, `${GL}/od/1?lang=kor`);
   assert.deepEqual(revelationsAt(evs, null), []);
   assert.deepEqual(revelationsAt(undefined, 'k'), []);
@@ -47,6 +49,60 @@ test('validate checks received: shape, a matching ref, and no `where` on an unpl
   assert.ok(validate(ds({ received: [{ ref: '교성 37' }] })).includes('invalid received: e1'));
   assert.ok(validate(ds({ received: [{ ref: '교성 38', date: 'x' }] })).includes('received not in refs: 교성 38 in e1'));
   assert.ok(validate(ds({ placeId: null, received: [{ ref: '교성 37', date: 'x', where: 'y' }] })).includes('received where on unplaced event: e1'));
+  assert.ok(validate(ds({ received: [{ ref: '교성 37', date: 'x' }] })).includes('received needs where: 교성 37 in e1'));
+  assert.ok(validate(ds({ received: [{ ref: '교성 37', date: 'x', where: 'y', note: '' }] })).includes('invalid received: e1'));
+  assert.deepEqual(validate(ds({ received: [{ ref: '교성 37', date: 'x', where: 'y', note: '편지' }] })), []);
+  // a section is received in one place only, across every event
+  const two = ds({ received: [{ ref: '교성 37', date: 'x', where: 'y' }] });
+  two.events.push({ ...two.events[0], id: 'e2' });
+  assert.ok(validate(two).includes('received ref twice: 교성 37 in e1 and e2'));
+});
+
+test('validate: ids are unique across every kind, not only within one', () => {
+  const src = [{ label: 's', url: 'https://example.com' }];
+  const errs = validate({
+    collections: [{ id: 'history', nameKo: '교회 역사', color: '#A8205E' }],
+    places: [{ id: 'same', nameKo: '가', nameEn: 'A', kind: 'city', coord: [35, 31], certainty: 'known', summary: '', background: '', photos: [], sources: src }],
+    events: [{ id: 'same', placeId: 'same', collection: 'history', year: [1831, 1831], title: 't', text: '', refs: ['교성 1'], sources: src }],
+    journeys: [], hymns: [], saints: [],
+  });
+  assert.ok(errs.includes('duplicate id: same'));
+});
+
+test('per-section events leave the event list; narrative events with received stay', () => {
+  assert.ok(isSectionEvent({ id: 'dc-section-4', received: [{ ref: '교성 4', date: 'x' }] }));
+  assert.ok(isSectionEvent({ id: 'dc-sections-24-26', received: [{ ref: '교성 24', date: 'x' }] }));
+  assert.ok(!isSectionEvent({ id: 'dc-liberty-jail', received: [{ ref: '교성 121', date: 'x' }] }));
+  assert.ok(!isSectionEvent({ id: 'dc-section-4' })); // no received: not one of ours
+  const ds = loadAllFromDisk('.');
+  const at = (id) => ds.events.filter(e => e.placeId === id);
+  // Kirtland's 경전 사건 is back to its narrative events (7, + the Twelve's 1835 organization from Task 34); Harmony 3, Hiram 2, Fayette 4
+  assert.deepEqual(narrativeEvents(at('kirtland-oh')).map(e => e.id).sort(), [
+    'dc-kirtland-headquarters', 'dc-kirtland-safety-society', 'dc-kirtland-temple-dedication', 'dc-kirtland-temple-keys',
+    'dc-kirtland-temple-vision-137', 'dc-lamanite-kirtland', 'dc-school-of-prophets', 'twelve-organized-1835']);
+  for (const [id, n] of [['harmony-pa', 3], ['hiram-oh', 2], ['fayette-ny', 4]]) assert.equal(narrativeEvents(at(id)).length, n, id);
+  // every per-section event is the `own` event of each row it records, and nowhere else
+  const sectionEvents = ds.events.filter(isSectionEvent);
+  assert.equal(sectionEvents.length, 103);
+  for (const e of sectionEvents.filter(x => x.placeId)) {
+    const rows = revelationsAt(ds.events, e.placeId).filter(r => r.eventId === e.id);
+    assert.deepEqual(rows.map(r => r.ref), e.received.map(r => r.ref), e.id);
+    assert.ok(rows.every(r => r.own && r.event === e), e.id);
+  }
+});
+
+test('on disk: non-revelation sections and the Official Declarations carry a neutral note', () => {
+  const ds = loadAllFromDisk('.');
+  const notes = Object.fromEntries(ds.events.flatMap(e => (e.received || []).filter(r => r.note).map(r => [r.ref, r.note])));
+  assert.equal(notes['교성 135'], '순교 기록');
+  assert.equal(notes['교성 102'], '회의록');
+  assert.equal(notes['공식 선언 1'], '대회에서 받아들임');
+  assert.equal(notes['공식 선언 2'], '대회에서 받아들임');
+  assert.equal(notes['교성 76'], undefined);
+  assert.equal(Object.keys(notes).length, 16);
+  const slc = revelationsAt(ds.events, 'salt-lake-valley');
+  assert.deepEqual(slc.filter(r => !r.note).map(r => r.ref), ['교성 138']);
+  assert.deepEqual(slc.filter(r => r.note).map(r => `${r.ref} ${r.date}`), ['공식 선언 1 1890년 10월 6일', '공식 선언 2 1978년 9월 30일']);
 });
 
 test('on disk: every D&C section and both Official Declarations are received exactly once', () => {
@@ -78,8 +134,13 @@ test('search: "교성 76" and "교리와 성약 76편" find the Hiram event', ()
   for (const q of ['교성 76', '교리와 성약 76편', '교성 76편']) {
     const ids = searchResults(index, ds, state(q)).filter(r => r.type === 'event').map(r => r.id);
     assert.ok(ids.includes('dc-hiram-revelations'), q);
-    assert.ok(!ids.some(id => id === 'dc-section-7'), q);
+    assert.ok(!ids.includes('dc-section-7'), q);
   }
+  // the boundary the other way: "교성 7" is section 7 only — not 70–79 (Hiram holds 76), not 107, 117, 137
+  const seven = searchResults(index, ds, state('교성 7')).filter(r => r.type === 'event').map(r => r.id);
+  assert.deepEqual(seven, ['dc-section-7']);
+  const seven2 = searchResults(index, ds, state('교리와 성약 7편')).filter(r => r.type === 'event').map(r => r.id);
+  assert.deepEqual(seven2, ['dc-section-7']);
   const od = searchResults(index, ds, state('공식 선언 2')).filter(r => r.type === 'event').map(r => r.id);
   assert.ok(od.includes('dc-priesthood-revelation-1978'));
 });

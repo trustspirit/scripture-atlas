@@ -428,11 +428,21 @@ html[data-place] #drawer { display: flex; }
 .pc-journey__y { color: var(--grey); font-weight: 500; font-size: 14px; }
 .pc-revs__note { margin: 0 0 6px; font-size: 13.5px; line-height: 1.55; color: var(--grey); }
 .pc-revs { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--hair); }
-.pc-rev { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 12px; min-height: 40px; padding: 8px 0; border-bottom: 1px solid var(--hair); }
-.pc-rev__t { font-size: 15px; font-weight: 700; color: var(--ink); text-decoration: none; justify-self: start; border-bottom: 1.5px solid var(--c, #A8205E); }
-a.pc-rev__t:hover { background: var(--tint); border-bottom-width: 2.5px; }
+.pc-rev { border-bottom: 1px solid var(--hair); }
+.pc-rev__s { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 12px; min-height: 40px; padding: 8px 0; cursor: pointer; list-style: none; }
+.pc-rev__s::-webkit-details-marker { display: none; }
+.pc-rev__s:hover .pc-rev__t, .pc-rev__x[open] .pc-rev__t { border-bottom-width: 2.5px; }
+.pc-rev__s:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.pc-rev__t { font-size: 15px; font-weight: 700; justify-self: start; border-bottom: 1.5px solid var(--c, #A8205E); }
+.pc-rev__t::before { content: '+'; display: inline-block; width: 1.1em; font-weight: 500; color: var(--grey); }
+.pc-rev__x[open] .pc-rev__t::before { content: '−'; }
 .pc-rev__d { font-size: 13.5px; color: var(--grey); text-align: right; white-space: nowrap; }
+.pc-rev__k { grid-column: 1 / -1; font-size: 12.5px; font-weight: 700; color: var(--grey); padding-left: 1.25em; }
+.pc-rev__b { padding: 0 0 12px 1.25em; }
+.pc-rev__h { margin: 0 0 2px; font-size: 14.5px; font-weight: 800; line-height: 1.45; }
+.pc-rev__gl { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 700; }
 .pc-revs__more > .pc-revs { border-top: 0; }
+.pc-revs__sub { margin: 16px 0 6px; font-size: 13.5px; font-weight: 800; }
 .pc-list li { display: flex; flex-direction: column; font-size: 15px; line-height: 1.55; }
 .pc-list li + li { margin-top: 6px; }
 .pc-list__m { color: var(--grey); font-size: 14px; }

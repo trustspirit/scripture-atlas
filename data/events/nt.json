@@ -2021,5 +2021,506 @@
         "channel": "예수 그리스도 교회"
       }
     ]
+  },
+  {
+    "id": "jesus-temple-age-twelve",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      7,
+      8
+    ],
+    "circa": true,
+    "title": "성전에서 가르치신 열두 살 예수님",
+    "text": "예수님이 열두 살 되었을 때 부모와 함께 유월절을 지키러 예루살렘에 올라가셨다. 부모가 돌아갈 때 예수님은 예루살렘에 머무셨고, 사흘 뒤 성전에서 선생들 가운데 앉아 듣고 묻고 계신 그분을 찾았다.",
+    "refs": [
+      "눅 2:41–50"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "QJB482R8oTk",
+        "title": "[성경 이야기 비디오] 성전에서 가르치시는 어린 예수 | 신약전서",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "7cVr-aZZc4Y",
+        "title": "제 9 장: 소년 예수",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "jesus-returns-nazareth-twelve",
+    "placeId": "nazareth",
+    "collection": "nt",
+    "year": [
+      7,
+      8
+    ],
+    "circa": true,
+    "title": "나사렛으로 내려가 순종하심",
+    "text": "예수님은 부모와 함께 나사렛으로 내려가 순종하여 받드셨고, 지혜와 키가 자라 가셨다. 어머니는 이 모든 말을 마음에 두었다.",
+    "refs": [
+      "눅 2:51–52"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "road-to-emmaus",
+    "placeId": "emmaus",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "엠마오로 가는 길",
+    "text": "부활하신 날 두 제자가 예루살렘에서 이십오 리 되는 엠마오로 가는데 예수님이 가까이 와서 동행하셨지만 그들은 알아보지 못했다. 함께 유하며 떡을 떼실 때 그들의 눈이 밝아져 그분인 줄 알아보았고, 예수님은 보이지 않게 되셨다.",
+    "refs": [
+      "눅 24:13–32"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Emmaus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/emmaus?lang=eng"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "rzp-CWrbqpU",
+        "title": "[성경 이야기 비디오] 엠마오로 가는 길에 나타나신 그리스도 | 신약전서",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "emmaus-disciples-return",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "예루살렘으로 돌아간 두 제자",
+    "text": "두 제자는 곧 일어나 예루살렘으로 돌아가 열한 제자와 함께 모인 사람들에게 길에서 된 일과 떡을 떼심으로 예수님을 알아본 일을 전했다.",
+    "refs": [
+      "눅 24:33–35"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gerasene-demoniac",
+    "placeId": "gerasenes",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "거라사인의 땅에서 귀신 들린 사람을 고치심",
+    "text": "예수님이 바다 건너편 거라사인의 지방에 이르시자 무덤 사이에 살던 더러운 귀신 들린 사람이 나아왔다. 귀신들이 돼지 떼에게 들어가 떼가 바다에서 몰사했고, 고침을 받은 사람은 데가볼리에 가서 예수님이 행하신 큰 일을 전파했다. 그 지방 사람들은 두려워하여 예수님께 떠나가시기를 구했다.",
+    "refs": [
+      "막 5:1–20",
+      "눅 8:26–39",
+      "마 8:28–34"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마가복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gergesenes",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gergesenes?lang=eng"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "rs5W_k8cv6Q",
+        "title": "제 2 2 장: 귀신들린 사람",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "chorazin-rebuked",
+    "placeId": "chorazin",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "고라신을 책망하심",
+    "text": "예수님은 권능을 가장 많이 행하신 고을들이 회개하지 않으므로 고라신과 벳새다를 책망하셨다. 성경 사전은 고라신에서 행하신 일들의 기록은 남아 있지 않다고 설명한다.",
+    "refs": [
+      "마 11:20–24",
+      "눅 10:13–15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Chorazin",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/chorazin?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "magadan",
+    "placeId": "magdala",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "마가단 지경으로 가심",
+    "text": "예수님은 사천 명을 먹이신 뒤 무리를 흩어 보내시고 배에 올라 마가단 지경으로 가셨다. 마가복음은 이곳을 달마누다 지방이라 하며, 성경 사전은 달마누다를 막달라와 같거나 가까운 곳으로 본다.",
+    "refs": [
+      "마 15:32–39",
+      "막 8:10"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dalmanutha",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dalmanutha?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 마리아, 막달라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "healing-at-bethesda",
+    "placeId": "pool-of-bethesda",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "베데스다 못에서 병자를 고치심",
+    "text": "예수님이 명절에 예루살렘에 올라가셨을 때, 양문 곁 베데스다 못가에 서른여덟 해 된 병자가 누워 있었다. 예수님이 그를 고치시자 그는 곧 나아 자리를 들고 걸어갔다. 그 날은 안식일이었다.",
+    "refs": [
+      "요 5:1–16"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Bethesda",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethesda?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "JzMspb2EcNs",
+        "title": "[성경 이야기 비디오] 안식일에 다리저는 사람을 고치신 예수님 | 신약전서 요한복음 5:2-12",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "healing-at-siloam",
+    "placeId": "pool-of-siloam",
+    "collection": "nt",
+    "year": [
+      32,
+      33
+    ],
+    "circa": true,
+    "title": "실로암 못에서 씻은 맹인",
+    "text": "예수님은 날 때부터 맹인 된 사람의 눈에 진흙을 이겨 바르시고 실로암 못에 가서 씻게 하셨다. 그가 가서 씻고 밝은 눈으로 돌아왔다. 요한은 실로암이 \"보냄을 받았다\"는 뜻이라고 설명한다.",
+    "refs": [
+      "요 9:1–11"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Siloam",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/siloam?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "IQiHCr0LNhI",
+        "title": "[성경 이야기 비디오] 예수께서 소경을 고치심 | 신약전서 요한복음 9:1~41",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "paul-in-arabia",
+    "placeId": "arabia",
+    "collection": "nt",
+    "year": [
+      35,
+      37
+    ],
+    "circa": true,
+    "title": "아라비아로 물러간 사울",
+    "text": "바울은 회심한 뒤 곧 예루살렘으로 가지 않고 아라비아로 갔다가 다시 다메섹으로 돌아갔다고 말한다. 성경 사전은 그가 아라비아로 물러갔다가 다메섹으로 돌아와 전도했다고 정리하고, BYU의 Frederick은 이곳을 나바테아 왕국으로 본다.",
+    "refs": [
+      "갈 1:15–17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 갈라디아서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
+        "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      }
+    ]
+  },
+  {
+    "id": "paul-in-tarsus",
+    "placeId": "tarsus",
+    "collection": "nt",
+    "year": [
+      38,
+      42
+    ],
+    "circa": true,
+    "title": "다소와 길리기아의 사울",
+    "text": "형제들이 사울을 다소로 보냈고, 사울은 수리아와 길리기아 지방에 이르렀다. 성경 사전은 그가 다소에서 여섯 해나 일곱 해 동안 머물며 수리아와 길리기아에서 전도했다고 설명한다. 그 뒤 바나바가 다소로 찾아가 그를 안디옥으로 데려왔다.",
+    "refs": [
+      "행 9:30",
+      "갈 1:21–24",
+      "행 11:25–26"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 갈라디아서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "john-on-patmos",
+    "placeId": "patmos",
+    "collection": "nt",
+    "year": null,
+    "title": "밧모 섬의 요한",
+    "text": "요한은 하나님의 말씀과 예수를 증언한 까닭에 밧모라 하는 섬에 있었고, 주의 날에 성령에 감동되어 계시를 받았다. 그는 본 것을 두루마리에 써서 아시아의 일곱 교회에 보내라는 명을 받았다. 성경 사전은 계시록을 받은 정확한 연대는 알려져 있지 않다고 설명한다.",
+    "refs": [
+      "계 1:9–11"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Patmos",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/patmos?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Revelation of John",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/revelation-of-john?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-ephesus",
+    "placeId": "ephesus",
+    "collection": "nt",
+    "year": null,
+    "title": "에베소 교회에 보낸 편지",
+    "text": "일곱 교회에 보낸 첫째 편지는 에베소 교회의 수고와 인내를 인정하면서 처음 사랑을 버린 것을 책망하고 회개를 촉구한다.",
+    "refs": [
+      "계 2:1–7"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-smyrna",
+    "placeId": "smyrna",
+    "collection": "nt",
+    "year": null,
+    "title": "서머나 교회에 보낸 편지",
+    "text": "둘째 편지는 환난과 궁핍을 겪는 서머나 교회에게 죽도록 충성하라고 권한다.",
+    "refs": [
+      "계 2:8–11"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-pergamos",
+    "placeId": "pergamum",
+    "collection": "nt",
+    "year": null,
+    "title": "버가모 교회에 보낸 편지",
+    "text": "셋째 편지는 사탄의 권좌가 있는 곳에서도 믿음을 지킨 버가모 교회를 인정하면서, 그릇된 교훈을 따르는 자들이 있는 것을 책망한다.",
+    "refs": [
+      "계 2:12–17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-thyatira",
+    "placeId": "thyatira",
+    "collection": "nt",
+    "year": null,
+    "title": "두아디라 교회에 보낸 편지",
+    "text": "넷째 편지는 두아디라 교회의 사랑과 믿음과 섬김을 인정하면서, 스스로 선지자라 하는 여자 이세벨을 용납한 것을 책망한다.",
+    "refs": [
+      "계 2:18–29"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Thyatira",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/thyatira?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-sardis",
+    "placeId": "sardis",
+    "collection": "nt",
+    "year": null,
+    "title": "사데 교회에 보낸 편지",
+    "text": "다섯째 편지는 살았다는 이름은 가졌으나 죽은 사데 교회에게 일깨어 받은 것을 생각하고 지켜 회개하라고 권한다.",
+    "refs": [
+      "계 3:1–6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-philadelphia",
+    "placeId": "philadelphia-asia",
+    "collection": "nt",
+    "year": null,
+    "title": "빌라델비아 교회에 보낸 편지",
+    "text": "여섯째 편지는 작은 능력으로도 말씀을 지킨 빌라델비아 교회 앞에 열린 문을 두었다고 하며, 가진 것을 굳게 잡으라고 권한다.",
+    "refs": [
+      "계 3:7–13"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-laodicea",
+    "placeId": "laodicea",
+    "collection": "nt",
+    "year": null,
+    "title": "라오디게아 교회에 보낸 편지",
+    "text": "일곱째 편지는 차지도 뜨겁지도 않은 라오디게아 교회를 책망하고 회개하라고 권한다. 성경 사전은 이 교회의 특별한 위험이 미지근함이었다고 설명한다.",
+    "refs": [
+      "계 3:14–22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Laodicea",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/laodicea?lang=eng"
+      }
+    ]
   }
 ]

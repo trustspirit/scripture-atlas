@@ -445,5 +445,45 @@
       "country": "이집트",
       "note": "시나이 반도 북동부, 이스라엘 국경 가까이."
     }
+  },
+  {
+    "id": "tahpanhes",
+    "nameKo": "다바네스",
+    "nameEn": "Tahpanhes",
+    "kind": "city",
+    "coord": [
+      32.171389,
+      30.860556
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 동부 나일 삼각주의 텔 데펜나(다프나이)를 가장 유력하게 본다.",
+    "summary": "유다의 남은 자들이 예레미야를 데리고 들어간 애굽 국경의 성읍.",
+    "background": "예루살렘 함락 뒤 요하난과 군 지휘관들은 유다의 남은 자와 선지자 예레미야와 바룩을 거느리고 애굽 땅에 들어가 다바네스에 이르렀다(렘 43:5–7). 다바네스에서도 여호와의 말씀이 예레미야에게 임했다(렘 43:8). 이곳은 애굽의 동쪽 국경, 나일 삼각주 동쪽 끝에 있었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 경전 안내서: 예레미야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeremiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/43?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 44장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/44?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 데펜나 (유적)",
+      "nameEn": "Tell Defenneh",
+      "country": "이집트",
+      "note": "추정 위치. 수에즈 운하 서쪽."
+    }
   }
 ]

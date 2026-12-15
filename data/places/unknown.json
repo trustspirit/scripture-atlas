@@ -1078,6 +1078,232 @@
     ]
   },
   {
+    "id": "land-of-first-inheritance",
+    "nameKo": "첫 번 기업의 땅",
+    "nameEn": "Land of First Inheritance",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "리하이 일행이 바다를 건너 처음 장막을 친 땅. 앨마서는 이곳을 서편 니파이 땅이라 부른다.",
+    "background": "니파이는 많은 날을 항해한 뒤 약속된 땅에 도착해 장막을 치고 그곳을 약속된 땅이라 불렀으며, 예루살렘에서 가져온 씨앗을 심었다고 기록한다(니전 18:23–24). 레이맨인들의 전통은 바다를 건넌 뒤 그들의 첫번 기업의 땅에서도 불의를 당했다고 말했다(모사 10:12–13). 니파이와 그를 따르는 자들은 이곳에서 광야로 떠났다(니후 5:5–8). 앨마서 시대에는 레이맨인들 중 일부가 서편 니파이 땅, 곧 조상들의 첫 번 기업의 땅에 퍼져 해변을 따라 살았다(앨 22:28).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 리하이의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-lehi?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "land-of-bones",
+    "nameKo": "뼈로 뒤덮인 땅",
+    "nameEn": "Land covered with bones",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "림하이의 탐색대가 제이라헤믈라를 찾다 길을 잃고 발견한, 사람과 짐승의 뼈와 건물 잔해로 뒤덮인 땅.",
+    "background": "림하이 왕이 보낸 마흔세 사람은 여러 날 광야에서 길을 잃고, 많은 물들 가운데 있는 한 땅을 지나 사람과 짐승의 뼈와 온갖 건물의 잔해로 뒤덮인 땅을 발견했다(모사 8:7–8). 그들은 그곳을 제이라헤믈라 땅이라 생각하고 니파이 땅으로 돌아왔으며, 새긴 것이 가득한 금판 스물넉 장을 가져왔다(모사 8:9; 21:25–27). 모사이야가 번역한 이 기록은 큰 탑 때까지 거슬러 올라가는 멸망당한 백성의 기사였다(모사 28:11–17). 앨마서는 황무 땅이 아주 먼 북방에 있어 사람들이 살았다가 멸망당한 이 땅에 이르며, 그곳이 제이라헤믈라 백성이 처음 상륙한 곳이라고 기록한다(앨 22:30).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/28?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 림하이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/limhi?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "land-of-sidom",
+    "nameKo": "사이돔 땅",
+    "nameEn": "Land of Sidom",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앨마와 앰율레크가 앰몬아이하에서 나와 이른 땅. 앨마가 이곳에 교회를 세웠다.",
+    "background": "앨마와 앰율레크는 앰몬아이하 성에서 떠나 사이돔 땅으로 나왔고, 그곳에서 앨마의 말을 믿은 까닭에 쫓겨난 앰몬아이하 사람들을 만났다(앨 15:1). 지에즈롬은 사이돔에서 병들어 누웠다가 고침을 받고 앨마에게 침례를 받았다(앨 15:3–12). 앨마는 사이돔에 교회를 세운 뒤 앰율레크를 데리고 제이라헤믈라 땅으로 넘어왔다(앨 15:13–18).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앰율레크",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amulek?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-judea",
+    "nameKo": "유디아 성",
+    "nameEn": "City of Judea",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "힐라맨이 이천 명의 청년들을 이끌고 앤티푸스를 도우러 간 성.",
+    "background": "판사 치세 제이십육년에 힐라맨은 이천 명의 청년들을 이끌고 앤티푸스를 돕기 위해 유디아 성으로 진군했다(앨 56:9–10). 그때 레이맨인들은 맨타이, 지에즈롬, 쿠메나이, 앤티파라 성을 차지하고 있었고, 앤티푸스의 군사들은 성을 견고히 하려고 애쓰고 있었다(앨 56:13–15). 힐라맨은 앞서 서해에 가까운 남방의 그 땅 경계에 있는 백성들을 돕고자 진군했다고 기록된다(앨 53:22).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 53장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 56장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 57장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/57?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 힐라맨, 앨마의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/helaman-son-of-alma?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-antiparah",
+    "nameKo": "앤티파라 성",
+    "nameEn": "City of Antiparah",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "레이맨인들의 가장 강한 군대가 지키던 성. 힐라맨의 청년들이 그 군대를 성 밖으로 유인했다.",
+    "background": "앤티파라 성은 레이맨인들이 차지한 성읍 중 하나였고, 그곳에 레이맨인들의 가장 강하고 수가 많은 군대가 있었다(앨 56:14, 34). 힐라맨의 청년들은 그 너머 바닷가 변경에 있는 성읍으로 물자를 나르는 듯 앤티파라 성 가까이로 진군해 그 군대를 북쪽으로 유인했다(앨 56:30–36). 뒤에 앤티파라의 백성들이 다른 성읍들로 도망해 성은 니파이인들의 수중에 떨어졌다(앨 57:4).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 56장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 57장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/57?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 힐라맨의 아들들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/helaman-sons-of?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-cumeni",
+    "nameKo": "쿠메나이 성",
+    "nameEn": "City of Cumeni",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "힐라맨의 군대가 에워싸 취하고 지켜 낸 성.",
+    "background": "쿠메나이 성은 레이맨인들이 차지한 성읍 중 하나였다(앨 56:14). 판사 치세 제이십구년에 힐라맨의 군대는 밤에 이 성을 에워싸고 보급을 끊어 성을 넘겨받았다(앨 57:6–12). 그 뒤 레이맨인들이 다시 공격했을 때 이천육십 명의 청년들은 굳게 서서 싸웠고, 레이맨인들은 맨타이 성까지 물러갔다. 청년들 중 죽은 자는 한 명도 없었다(앨 57:19–26).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 56장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 57장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/57?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 힐라맨, 앨마의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/helaman-son-of-alma?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
     "id": "valley-of-nimrod",
     "nameKo": "니므롯 골짜기",
     "nameEn": "Valley of Nimrod",

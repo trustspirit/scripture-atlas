@@ -1,6 +1,7 @@
 import { videoKind, relatedGroup } from './related.js';
 import { legOfError } from './journey.js';
 import { isReceivedRef } from './revelations.js';
+import { prophetErrors } from './prophets.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
@@ -98,6 +99,7 @@ export function validate(ds) {
   const journeyIds = new Set(journeys.map(j => j.id));
   const journeyById = new Map(journeys.map(j => [j.id, j]));
   const seen = new Set();
+  const receivedSeen = new Map(); // received ref -> event id
 
   const checkId = id => {
     if (typeof id !== 'string' || id === '') errs.push(`invalid id: ${String(id)}`);
@@ -158,8 +160,13 @@ export function validate(ds) {
     if (e.received !== undefined) {
       if (!Array.isArray(e.received) || !e.received.length) errs.push(`invalid received: ${e.id}`);
       for (const r of arr(e.received)) {
-        const ok = isObj(r) && isReceivedRef(r.ref) && isStr(r.date) && (r.where === undefined || isStr(r.where));
+        const ok = isObj(r) && isReceivedRef(r.ref) && isStr(r.date) && (r.where === undefined || isStr(r.where))
+          && (r.note === undefined || isStr(r.note));
         if (!ok) { errs.push(`invalid received: ${e.id}`); continue; }
+        // one place and date per section, across all events
+        if (receivedSeen.has(r.ref)) errs.push(`received ref twice: ${r.ref} in ${receivedSeen.get(r.ref)} and ${e.id}`);
+        else receivedSeen.set(r.ref, e.id);
+        if (e.placeId !== null && r.where === undefined) errs.push(`received needs where: ${r.ref} in ${e.id}`);
         if (!arr(e.refs).some(x => x === r.ref || String(x).startsWith(`${r.ref}:`))) errs.push(`received not in refs: ${r.ref} in ${e.id}`);
         if (e.placeId === null && r.where !== undefined) errs.push(`received where on unplaced event: ${e.id}`);
       }
@@ -227,6 +234,9 @@ export function validate(ds) {
     if (!Array.isArray(c.placeIds)) errs.push(`invalid placeIds in saints ${c.id}`);
     for (const pid of arr(c.placeIds)) checkPlace(pid, 'saints', c.id);
   }
+
+  // 후기의 선지자 (Task 34): optional list; every id it names must exist.
+  if (ds.prophets !== undefined) errs.push(...prophetErrors(ds.prophets, { placeIds, eventIds, journeyIds }));
 
   return errs;
 }

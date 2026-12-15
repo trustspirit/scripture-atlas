@@ -98,6 +98,11 @@ export function validateSchematic(sch, ds) {
     const point = a.x !== undefined || a.y !== undefined;
     if (point && (!inGrid(a.x) || !inGrid(a.y) || !nearGrid(a.from))) errs.push(`invalid arrival point: ${id}`);
     if (!point && !(Array.isArray(a.area) && a.area.length >= 3 && a.area.every(nearGrid))) errs.push(`invalid arrival area: ${id}`);
+    // A landfall point may name the place node it lands at; that node then stands for the landfall.
+    if (a.placeId !== undefined) {
+      if (!point) errs.push(`arrival place on an area landing: ${id}`);
+      else if (!nodeIds.has(a.placeId)) errs.push(`arrival place is not a schematic node: ${id}`);
+    }
     for (const k of ['label', 'note', 'hint']) if (typeof a[k] !== 'string' || !a[k].trim()) errs.push(`no ${k}: arrival ${id}`);
     checkRefs(a.refs, `arrival ${id}`);
     if (a.crossing !== undefined) {
