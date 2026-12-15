@@ -30,6 +30,11 @@ It is a static website with no build step, written in plain ES modules and rende
 | YouTube embeds | Related videos | Videos from official Church channels; the Beit Lehi Foundation video is the one exception and is labeled as such |
 | [Pretendard](https://github.com/orioncactus/pretendard) | Font | SIL OFL 1.1 |
 | [MapLibre GL JS](https://maplibre.org) 5.24.1 | Map rendering | BSD-3-Clause |
+| [Ancient World Mapping Center (AWMC) geodata](https://github.com/AWMC/geodata) | Era overlay: outlines of the Persian Empire and of Herod's kingdom | ODbL 1.0 (credited on the map) |
+| [Natural Earth](https://www.naturalearthdata.com/) 1:10m land and lakes | Era overlay: coastlines the boundaries are clipped to | Public domain |
+| W. R. Shepherd, *Historical Atlas* (1911), plates 5–8 and 20, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Historical_Atlas_by_William_R._Shepherd) | Era overlay: reference for the hand-traced, simplified boundaries | Public domain |
+
+The era overlay (시대 경계, in the layers panel) shows approximate ancient boundaries for eight periods, from the division of the twelve tribes to the Roman provinces of Paul's day. Which kingdoms and provinces appear, and their Korean names, follow the Church's Bible Maps 3–8, 11 and 13; the lines are simplified by hand and are approximate. **`data/overlays/eras.json` is released as a whole under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**: it is a derived database of AWMC data, and the hand-traced shapes in it (all eras, not only the AWMC-based Persian and Herodian outlines) are released under the same licence, unlike the rest of this repository. `scripts/build-eras.py` rebuilds its geometry. It has no Book of Mormon geography.
 
 ## Running locally
 

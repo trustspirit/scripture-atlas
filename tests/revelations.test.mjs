@@ -76,10 +76,10 @@ test('per-section events leave the event list; narrative events with received st
   assert.ok(!isSectionEvent({ id: 'dc-section-4' })); // no received: not one of ours
   const ds = loadAllFromDisk('.');
   const at = (id) => ds.events.filter(e => e.placeId === id);
-  // Kirtland's 경전 사건 is back to its 7 narrative events; Harmony 3, Hiram 2, Fayette 4
+  // Kirtland's 경전 사건 is back to its narrative events (7, + the Twelve's 1835 organization from Task 34); Harmony 3, Hiram 2, Fayette 4
   assert.deepEqual(narrativeEvents(at('kirtland-oh')).map(e => e.id).sort(), [
     'dc-kirtland-headquarters', 'dc-kirtland-safety-society', 'dc-kirtland-temple-dedication', 'dc-kirtland-temple-keys',
-    'dc-kirtland-temple-vision-137', 'dc-lamanite-kirtland', 'dc-school-of-prophets']);
+    'dc-kirtland-temple-vision-137', 'dc-lamanite-kirtland', 'dc-school-of-prophets', 'twelve-organized-1835']);
   for (const [id, n] of [['harmony-pa', 3], ['hiram-oh', 2], ['fayette-ny', 4]]) assert.equal(narrativeEvents(at(id)).length, n, id);
   // every per-section event is the `own` event of each row it records, and nowhere else
   const sectionEvents = ds.events.filter(isSectionEvent);

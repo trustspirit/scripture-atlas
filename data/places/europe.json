@@ -1841,5 +1841,42 @@
       "country": "영국",
       "note": "잉글랜드 햄프셔"
     }
+  },
+  {
+    "id": "milnthorpe",
+    "nameKo": "밀른소프",
+    "nameEn": "Milnthorpe, England",
+    "kind": "city",
+    "coord": [
+      -2.773,
+      54.227
+    ],
+    "certainty": "known",
+    "summary": "존 테일러가 1808년 11월 1일에 태어난 잉글랜드 북서부의 마을.",
+    "background": "교회 회장 약력에 따르면 제3대 회장 존 테일러는 1808년 11월 1일 영국 웨스트모어랜드 밀른소프에서 태어났다. 그는 1832년 캐나다 토론토로 이주해 용기 제조업자 겸 시간제 감리교 목사로 일했고, 1836년 아내 레오노라와 함께 교회에 들어왔다.",
+    "photos": [
+      {
+        "file": "The Square, Milnthorpe - geograph.org.uk - 4500101.jpg",
+        "author": "Richard Webb",
+        "license": "CC BY-SA 2.0",
+        "caption": "밀른소프 마을 광장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 존 테일러",
+        "url": "https://www.churchofjesuschrist.org/learn/people/john-taylor?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Milnthorpe (영문)",
+        "url": "https://en.wikipedia.org/wiki/Milnthorpe"
+      }
+    ],
+    "modern": {
+      "nameKo": "밀른소프",
+      "nameEn": "Milnthorpe",
+      "country": "영국",
+      "note": "잉글랜드 컴브리아주 (옛 웨스트모어랜드)."
+    }
   }
 ]

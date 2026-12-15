@@ -13,6 +13,7 @@ import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
+import { prophetRows, spanLabel, prophetKey, isProphetCurrent } from '../core/prophets.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
@@ -109,21 +110,86 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
 
   function renderJourneys(state) {
     const groups = groupByCollection(visibleJourneys(index, ds, state), order, j => j.collection);
-    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 여정이 없습니다' })];
-    return groups.map(g => el('section', { class: 'grp-sec' }, [
+    const prophets = prophetsBox(state);
+    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 여정이 없습니다' }), prophets].filter(Boolean);
+    const out = groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, colById.get(g.id).nameKo, g.items.length),
+      g.id === 'history' ? prophets : null,
       ...g.items.map(j => journeyItem(j, state)),
     ]));
+    if (prophets && !groups.some(g => g.id === 'history')) out.push(prophets);
+    return out;
+  }
+
+  // ---------- 후기의 선지자 (Task 34): the Presidents of the Church in order, from data/prophets.json ----------
+  let lastProphetsOpen = false;
+  // The row or chip last clicked here. Seven presidents share 솔트레이크밸리, so "is the selected place" alone
+  // would mark (and scroll to) every row on that place; only the clicked one is current.
+  let prophetPick = null;
+  const openPlace = (p, key) => {
+    prophetPick = key ? { key, placeId: p.id } : null;
+    store.set({ selectedPlaceId: p.id });
+    if (p.coord && store.get().surface === 'map') map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600, padding: mapPadding() });
+  };
+  function prophetsBox(state) {
+    const rows = prophetRows(ds, index, state);
+    if (!rows.length) return null;
+    const col = colById.get('history');
+    const items = rows.map(({ prophet: p, birthPlace, stops }) => {
+      const head = el('button', {
+        class: 'item prophet__head', type: 'button', 'data-prophet': p.id,
+        'aria-current': birthPlace && isProphetCurrent(prophetPick, prophetKey(p.id), birthPlace.id, state.selectedPlaceId) ? 'true' : 'false',
+      }, [
+        el('span', { class: 'item__t' }, [el('span', { class: 'prophet__n num', text: String(p.n) }), el('span', { text: p.nameKo })]),
+        el('span', { class: 'item__m num', text: [`${spanLabel(p.life)}`, `회장 ${spanLabel(p.presidency)}`, birthPlace ? `${p.birthLabel || birthPlace.nameKo} 출생` : ''].filter(Boolean).join(' · ') }),
+      ]);
+      if (birthPlace) head.addEventListener('click', () => openPlace(birthPlace, prophetKey(p.id)));
+      const chips = stops.map(({ event: e, place }) => {
+        const b = el('button', {
+          class: 'prophet__chip', type: 'button', title: e.title, 'data-place': place.id,
+          'aria-current': isProphetCurrent(prophetPick, prophetKey(p.id, e.id), place.id, state.selectedPlaceId) ? 'true' : 'false',
+        }, [el('span', { class: 'num', text: e.year ? String(e.year[0]) : '' }), el('span', { text: e.title })]);
+        b.addEventListener('click', () => openPlace(place, prophetKey(p.id, e.id)));
+        return el('li', {}, [b]);
+      });
+      const journeys = (p.journeyIds || []).map(id => index.journeyById.get(id)).filter(Boolean).map(j => {
+        const b = el('button', { class: 'prophet__chip prophet__chip--journey', type: 'button', 'data-journey': j.id }, [
+          el('span', { text: '여정' }), el('span', { text: j.title }),
+        ]);
+        b.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false }));
+        return el('li', {}, [b]);
+      });
+      return el('div', { class: 'prophet' }, [
+        head,
+        p.summary ? el('p', { class: 'prophet__sum', text: p.summary }) : null,
+        el('ul', { class: 'prophet__stops', 'aria-label': `${p.nameKo}의 장소` }, [...chips, ...journeys]),
+      ]);
+    });
+    const box = el('details', { class: 'grp-sec unmapped prophets' }, [
+      el('summary', { class: 'grp grp--toggle' }, [
+        el('span', { class: 'grp__bar', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
+        el('span', { text: '후기의 선지자' }),
+        el('span', { class: 'grp__num num', text: String(rows.length) }),
+      ]),
+      el('p', { class: 'unmapped__note', text: '조셉 스미스부터 오늘날까지 교회 회장의 순서입니다. 이름을 누르면 태어난 곳, 아래 항목을 누르면 그 장소가 열립니다.' }),
+      ...items,
+    ]);
+    if (lastProphetsOpen) box.open = true;
+    box.addEventListener('toggle', () => { lastProphetsOpen = box.open; });
+    return box;
   }
 
   function renderPlaces(state) {
     const { mapped, unmapped } = visiblePlaces(index, ds, state);
     const byName = (a, b) => a.nameKo.localeCompare(b.nameKo, 'ko');
     const groups = groupByCollection(mapped.slice().sort(byName), order, p => placeCollection(index, ds, p.id, state));
+    const prophets = prophetsBox(state);
     const out = groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, g.id ? colById.get(g.id).nameKo : '기타', g.items.length),
+      g.id === 'history' ? prophets : null,
       ...g.items.map(p => placeItem(p, state)),
     ]));
+    if (prophets && !groups.some(g => g.id === 'history')) out.push(prophets);
     // Book of Mormon New-World places live on the schematic: their own group, first on the schematic.
     const onSch = unmapped.filter(p => nodeOf(sch, p.id));
     const rest = unmapped.filter(p => !nodeOf(sch, p.id));
@@ -387,6 +453,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
   const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro'];
   let last = null;
   function render(state) {
+    if (prophetPick && prophetPick.placeId !== state.selectedPlaceId) prophetPick = null; // moved elsewhere: the pick is spent
     const keys = KEYS.map(k => state[k]);
     if (last && keys.every((v, i) => v === last[i])) return;
     const prev = last;
@@ -408,7 +475,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
         list.replaceChildren(...(searching ? renderResults(state) : state.intro ? renderStart(state) : state.view === 'places' ? renderPlaces(state) : renderJourneys(state)));
         if (searching) paintActive(); else { results = []; active = -1; paintActive(); }
         list.scrollTop = prev && prev[3] === keys[3] ? top : 0;
-        const sel = list.querySelector('[aria-current="true"]');
+        // a pick in 후기의 선지자 scrolls to that row, not to the first list row on the same place
+        const sel = list.querySelector('.prophets [aria-current="true"]') || list.querySelector('[aria-current="true"]');
         if (sel && prev && prev[5] !== keys[5]) sel.scrollIntoView({ block: 'nearest' });
       }
     }
