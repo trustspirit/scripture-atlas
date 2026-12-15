@@ -12,11 +12,22 @@
     "certainty": "known",
     "summary": "유다 왕국의 수도이자 성전이 있던 도시.",
     "background": "경전 안내서와 성경 사전에 따르면 본래 살렘으로 알려졌고, 다윗이 함락하기 전에는 여부스 족의 성이었다. 해발 약 800미터의 산지에 있어 북쪽을 뺀 삼면이 깊은 골짜기로 둘러싸였고, 동쪽 기드론 골짜기 건너편에 감람 산이 있다. 솔로몬이 성전을 지었고, 헤롯이 성벽과 성전을 재건했으나 서기 70년 로마인에게 완전히 파괴되었다. 구약 시대부터 신약 시대에 이르기까지 이스라엘 신앙의 중심지였다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Temple Mount (Aerial view, 2007) 07.jpg",
+        "author": "Godot13",
+        "license": "CC BY-SA 4.0",
+        "caption": "하늘에서 본 성전 산과 예루살렘 구시가지 (2007년)"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 성경 사진 9. 헤롯 성전",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 10. 성전으로 가는 계단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-10?lang=kor"
       }
     ],
     "sources": [
@@ -142,7 +153,14 @@
     "certainty": "known",
     "summary": "갈릴리에 있는 성읍. 요셉과 마리아가 살았고 예수 그리스도께서 자라신 곳.",
     "background": "신약 시대 갈릴리 지방의 작은 마을이었다. 성경 사전은 갈릴리 구릉 사이 우묵한 곳, 에스드라엘론 평야 바로 위에 있어 그 지역의 여러 주요 도로 가까이에 있었다고 설명한다. 예수 그리스도께서는 이곳 회당에서 이사야 61장 1–2절의 성취자로 자신을 밝히셨고(눅 4:16–30), 배척당하신 뒤로는 다시 찾지 않으신 것으로 보인다고 한다. BYU의 Pierce는 요한복음 1장 46절이 나사렛의 보잘것없는 이름을 보여 준다고 설명한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "99346 nazareth - general view PikiWiki Israel.jpg",
+        "author": "ישראל פרקר",
+        "license": "CC BY 2.5",
+        "caption": "나사렛 전경"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 4장; 누가복음 4~5장",
@@ -198,7 +216,14 @@
     "certaintyNote": "OpenBible의 최선 후보인 호르밧 카나(키르벳 카나)에 점을 찍었다. BYU RSC 글은 가나를 키르벳 카나로 보는 최근 연구를 소개한다. 관광객이 찾는 전통적 장소는 나사렛 인근의 케프르 켄나(Kefr Kenna)이나, BAS는 그곳에 로마 시대 유적이 없다고 지적한다.",
     "summary": "갈릴리의 마을. 예수 그리스도께서 첫 번째 표적을 행하신 곳.",
     "background": "요한복음은 가나의 혼례(요 2:1–11)와 왕의 신하의 아들을 고치신 일(요 4:46–54)을 기록한다. 이 지도는 OpenBible의 최선 후보인 호르밧 카나(Horbat Qana)에 점을 찍었다. 성경 사전은 나사렛에서 몇 마일 떨어진 성읍이며 정확한 위치는 불확실하다고 하고, 나다나엘의 고향이라고 한다(요 21:2).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Khirbet Qana - Columbarium.jpg",
+        "author": "Owenglyndur",
+        "license": "CC BY 4.0",
+        "caption": "가나 추정지 키르벳 카나의 바위 비둘기집 유적"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한복음 2~4장",
@@ -313,7 +338,14 @@
     "certaintyNote": "벳새다의 정확한 위치와 두 곳의 구분은 학자마다 견해가 다르며, 여기서는 OpenBible의 최선 후보(엣텔)를 사용했다.",
     "summary": "갈릴리 바다 북동쪽의 성읍. 빌립, 안드레, 베드로의 고향.",
     "background": "성경 사전은 신약에 같은 이름의 장소가 두 곳 있었을 것으로 본다. 오래된 어촌 마을은 갈릴리 바다 북동쪽에 있었고, 분봉왕 빌립이 그 북쪽에 벳새다 율리아스를 세웠다. BYU의 Pierce는 벳새다를 가버나움, 고라신과 함께 예수 그리스도의 갈릴리 사역과 연결된 갈릴리 바다 주변 마을로 소개한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tel Bethsaida (2).jpg",
+        "author": "Hanay",
+        "license": "CC BY-SA 3.0",
+        "caption": "벳새다 추정지 텔 벳새다(et-Tell) 유적"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 14장; 마가복음 6장; 요한복음 5~6장",
@@ -443,7 +475,14 @@
     "certainty": "known",
     "summary": "갈릴리의 성. 예수 그리스도께서 과부의 아들을 살리신 곳.",
     "background": "성경 사전은 나인이 잇사갈 지파 땅의 모레 산 북쪽 비탈, 엔돌 가까이에 있었다고 설명한다. 누가복음만 이 사건을 기록한다. 성경 사전은 가버나움에서 약 25마일 떨어져 있었다고 한다(눅 7:11).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Kfarnin (cropped).jpg",
+        "author": "Almog",
+        "license": "Public domain",
+        "caption": "오늘날의 네인 마을"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 8장; 마가복음 2~4장; 누가복음 7장",
@@ -550,7 +589,14 @@
     "certaintyNote": "성경은 산 이름을 밝히지 않는다. 교회 성경 지도는 헤르몬 산으로 보는 사람도, 다볼 산으로 보는 사람도 있다고 하고, 교회 교재 Jesus the Christ 23장은 다볼 산이 전통적 지목이었으나 지금은 헤르몬 산이 일반적으로 여겨진다고 한다. 지도의 점은 제안된 장소 중 헤르몬 산을 편집상 선택해 표시한 것이며(좌표는 OpenBible의 헤르몬 산), OpenBible이 변형의 산을 식별한 것은 아니다.",
     "summary": "예수 그리스도께서 베드로, 야고보, 요한 앞에서 영광스러운 모습으로 변형되신 높은 산.",
     "background": "복음서는 산의 이름을 밝히지 않고 '높은 산'이라고만 기록한다. 마태복음은 이 일을 가이사랴 빌립보에서의 사건 직후에 기록한다. 성경 사전은 이 일에서 베드로, 야고보, 요한이 신권의 열쇠를 받았다고 설명한다. 성경 사전은 베드로가 하늘 왕국의 열쇠를 약속받은 지 약 일주일 뒤의 일이며, 십자가 약 여섯 달 전인 10월경으로 본다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Hermonsnow.jpg",
+        "author": "Almog",
+        "license": "Public domain",
+        "caption": "눈 덮인 헤르몬 산 (변형의 산 후보지)"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 15~17장; 마가복음 7~9장",
@@ -607,7 +653,14 @@
     "certaintyNote": "OpenBible은 아스카르(Askar)를 최선 후보로 보고, 세겜(Shechem)의 다른 이름일 가능성은 낮은 점수로 제시한다. 성경 사전은 수가 항목에서 세겜을 참조하라고 한다.",
     "summary": "사마리아의 동네. 야곱의 우물 곁에서 예수 그리스도께서 사마리아 여인과 말씀하신 곳.",
     "background": "성경 사전은 수가를 야곱의 우물이 있던 곳으로 설명하고 세겜을 참조하라고 한다. 요한복음 4장은 사마리아를 지나시던 예수 그리스도께서 수가라는 동네에 이르셨다고 기록한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Church of Bir Ya'qub.JPG",
+        "author": "Tiamat",
+        "license": "CC BY-SA 3.0",
+        "caption": "수가 추정지 근처, 야곱의 우물 터에 세운 비르 야쿱 교회"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한복음 2~4장",
@@ -652,7 +705,14 @@
     "certaintyNote": "성경 사전은 정확한 위치를 알 수 없고 전통적으로 여리고 가까이로 본다고 한다. 지도의 점은 OpenBible의 후보인 알 마그타스(Al Maghtas)이다.",
     "summary": "침례 요한이 침례를 베푼 곳. 예수 그리스도께서 침례를 받으신 곳으로 전해진다.",
     "background": "요한복음 1장 28절은 요한이 침례를 베풀던 곳을 요단 강 건너편 베다니라고 기록한다. 성경 사전은 이곳을 베다바라로 설명하며, 정확한 위치는 알 수 없으나 전통적으로 여리고 가까이로 본다고 한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Al-Maghtas - Steps to the baptism pool.jpg",
+        "author": "Alena Belova for Exhibo",
+        "license": "CC BY-SA 4.0",
+        "caption": "요르단 알-마그타스의 침례 웅덩이로 내려가는 계단 (전통적 위치)"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 3장; 마가복음 1장; 누가복음 3장",
@@ -704,7 +764,14 @@
     "certainty": "known",
     "summary": "지중해 연안의 고대 무역 항구 도시.",
     "background": "성경 사전은 두로를 시리아 해안의 중요한 상업 항구 도시로 소개한다. 복음서에서 예수 그리스도께서 두로와 시돈 지방에 가신 일이 기록되며, 사도행전에서는 바울이 두로에 이레를 머물렀다. 성경 사전은 '바위'를 뜻하는 이름으로, 다윗과 솔로몬과 동맹을 맺었고(삼하 5:11; 왕상 5장) 선지자들이 그 멸망을 예언했다고 한다(겔 26장).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "TyreHippodrome1.jpg",
+        "author": "Clemens Schmillen",
+        "license": "CC BY-SA 4.0",
+        "caption": "두로(티르)의 로마 시대 전차 경기장 유적"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -750,7 +817,14 @@
     "certainty": "known",
     "summary": "두로 북쪽의 지중해 연안 항구 도시.",
     "background": "성경 사전은 구약 때부터 있던 도시로, 예수 그리스도께서 이 근처를 찾으신 일이 있다고 설명한다. 로마로 압송되던 바울의 배가 이곳에 들렀다. 성경 사전은 가나안의 맏아들의 이름이자 성읍의 이름이라고 한다(창 10:15, 19).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Sidon Sea Castle, Sidon, Lebanon.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "caption": "시돈(사이다)의 바다 성 (1228년 십자군 축성)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -856,7 +930,14 @@
     "certainty": "known",
     "summary": "감람 산 동남쪽 비탈의 마을. 나사로, 마리아, 마르다의 집이 있던 곳.",
     "background": "성경 사전은 베다니를 예루살렘에서 약 2마일 떨어진 마을로 설명한다. 예수 그리스도께서 마지막 주간에 이곳에 머무르셨다. BYU의 Griffin은 예수의 개선 입성이 감람 산 동쪽의 베다니·벳바게 일대에서 시작되었다고 소개한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "AlEizariyaMay232023.jpg",
+        "author": "Hagai Agmon-Snir",
+        "license": "CC BY-SA 4.0",
+        "caption": "알-에이자리야(옛 베다니) (2023년)"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 누가복음 12~17장; 요한복음 11장",
@@ -1207,7 +1288,14 @@
     "certainty": "known",
     "summary": "욥바에서 가까운 성읍. 베드로가 애니아를 고친 곳.",
     "background": "사도행전은 룻다가 욥바에서 가깝다고 기록한다. 베드로는 이곳의 성도들을 찾아갔다가 중풍병자 애니아를 만났다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "LodJune132022 01.jpg",
+        "author": "Hagai Agmon-Snir",
+        "license": "CC BY-SA 4.0",
+        "caption": "오늘날의 로드(옛 룻다)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -1307,7 +1395,14 @@
     "certainty": "known",
     "summary": "헤롯 대왕이 세운 지중해 항구 도시. 로마 총독의 관저가 있던 곳.",
     "background": "성경 사전은 욥바 북쪽 약 33마일, 예루살렘에서 약 60마일 떨어진 항구라고 설명한다. 베드로가 이방인 백부장 고넬료에게 침례를 베풀었고 전도자 빌립이 활동했으며, 바울은 이곳에서 2년 동안 갇혀 있었다. BYU의 Frederick은 바울이 총독 벨릭스 아래서 이곳에 2년 동안 갇혀 있었다고 정리한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "125423 caesarea national park PikiWiki Israel.jpg",
+        "author": "זאב שטיין",
+        "license": "CC BY 2.5",
+        "caption": "가이사랴 국립공원의 옛 항구"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 10~15장",
@@ -1362,7 +1457,14 @@
     "certainty": "known",
     "summary": "구약 때 이스라엘 왕국의 수도였던 도시이며, 신약 시대에는 중부 지역 전체를 가리키는 이름.",
     "background": "성경 사전은 오므리가 세운 성으로, 헤롯이 재건하여 세바스테라 불렀다고 설명한다. 신약 시대에 사마리아는 요단 서편 중부 지역의 이름이기도 했다. 박해 때 흩어진 빌립이 그곳에서 복음을 전했다. BYU의 Pierce는 이곳이 헤롯 대왕의 왕국에 속했고 그가 건물을 짓거나 재건한 곳이라고 설명한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Sebastia-393.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 3.0",
+        "caption": "세바스티아(옛 사마리아) 유적"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장",
@@ -1418,7 +1520,14 @@
     "certaintyNote": "이 길의 정확한 노선은 알려져 있지 않아 지도에는 가사 성읍 위치만 표시한다.",
     "summary": "블레셋의 다섯 성읍 중 하나. 빌립이 에디오피아 내시를 만난 길의 목적지.",
     "background": "성경 사전은 가사를 블레셋 다섯 성읍 가운데 하나로 설명한다. 사도행전은 천사가 빌립에게 예루살렘에서 가사로 내려가는 길로 가라고 했다고 기록한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Francis Frith, Gaza (The Old Town).jpg",
+        "author": "Francis Frith",
+        "license": "Public domain",
+        "caption": "19세기 프랜시스 프리스가 찍은 가사 옛 시가지"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -1465,7 +1574,14 @@
     "certainty": "known",
     "summary": "블레셋의 옛 성읍. 신약에서는 아소도로 불린다.",
     "background": "성경 사전은 사도행전 8장 40절의 아소도가 아스돗이라고 설명한다. 빌립은 에디오피아 내시에게 침례를 베푼 뒤 이곳에 나타나 가이사랴까지 여러 성에서 복음을 전했다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "112058 tel ashdod PikiWiki Israel.jpg",
+        "author": "סתיו קונשטיק",
+        "license": "CC BY 2.5",
+        "caption": "텔 아스돗 유적"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -1503,7 +1619,14 @@
     "certainty": "known",
     "summary": "오론테스 강변의 큰 도시. 바울의 선교 여행이 시작된 교회가 있던 곳.",
     "background": "성경 사전은 주전 300년경 셀레우코스가 세운 도시로, 신약 시대에는 로마 제국에서 세 번째로 큰 도시였고 동서가 만나는 길목이었다고 설명한다. 바울 시대 이방인 기독교의 중심지였다. BYU의 Frederick은 시리아 속주의 수도였고 이곳에서 제자들이 처음 그리스도인이라 불렸다고 소개한다(행 11:26).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "ChurchSaintPeterAntakya.jpg",
+        "author": "Carole Raddato",
+        "license": "CC BY-SA 2.0",
+        "caption": "안타키아(옛 안디옥)의 성 베드로 동굴 교회"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -1541,7 +1664,14 @@
     "certainty": "known",
     "summary": "안디옥의 항구. 바울과 바나바가 구브로로 배를 탄 곳.",
     "background": "사도행전 13장 4절은 성령의 보내심을 받은 두 사람이 실루기아에 내려가 거기서 배를 타고 구브로로 갔다고 기록한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Column plinths, Seleucia Pieria.jpg",
+        "author": "Htkava",
+        "license": "CC BY-SA 3.0",
+        "caption": "실루기아 피에리아의 항구 거리 기둥 받침 유적"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -1576,7 +1706,14 @@
     "certainty": "known",
     "summary": "에발 산과 그리심 산 사이의 오래된 성읍. 아브람과 야곱이 머물고 요셉이 묻힌 곳.",
     "background": "성경 사전은 세겜을 이스라엘의 가장 오래된 거룩한 성읍 가운데 하나로 설명한다. 아브람이 가나안에 처음 들어와 들렀고, 야곱이 땅을 샀으며, 요셉의 뼈가 이곳에 묻혔다. 신약의 수가 인근이기도 하다. BYU의 Gee는 아브라함이 가나안에 처음 들어와 세겜에 이르렀으며, 근처에 흐르는 물이 있어 멈췄을 수 있다고 본다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tell Balata.jpg",
+        "author": "TrickyH",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 발라타(세겜)의 성벽과 성문 유적"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -1631,7 +1768,14 @@
     "certainty": "known",
     "summary": "'하나님의 집'이라는 뜻의 성소. 아브람이 제단을 쌓고 야곱이 꿈을 꾼 곳.",
     "background": "성경 사전은 벧엘이 원래 루스로 불렸고 베냐민과 에브라임 경계에 있었다고 설명한다. 아브라함이 가나안에 처음 들어와 제단을 쌓았고, 야곱이 하늘에 닿은 사닥다리 꿈을 꾸고 이곳을 벧엘이라 불렀다. 훗날 여로보암이 이곳에 금송아지를 세웠다. 경전 안내서는 예루살렘에서 북쪽으로 약 16킬로미터 떨어져 있다고 설명한다. BYU의 Gee는 아브라함이 성안이 아니라 벧엘 동쪽 산에 장막을 쳤다고 정리한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Bethel MET DP116361.jpg",
+        "author": "Francis Frith",
+        "license": "CC0",
+        "caption": "19세기 프랜시스 프리스가 찍은 벧엘"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 24~33장",
@@ -1688,7 +1832,14 @@
     "certaintyNote": "OpenBible은 엣-텔(et-Tell)을 최선 후보로 보지만, 가까운 키르벳 엘-마카티르(Khirbet el-Maqatir) 등 다른 후보를 지지하는 학자도 있다.",
     "summary": "벧엘 가까이의 성읍. 아브람의 장막 터 곁에 있었고, 여호수아 때 두 번 공격받은 곳.",
     "background": "창세기는 아브람이 벧엘과 아이 사이에 장막을 쳤다고 기록한다. 성경 사전은 아이를 벧엘 남동쪽 약 2마일 지점으로 설명한다. 여호수아서는 이스라엘이 첫 공격에서 패했다가 두 번째에 성을 점령했다고 기록한다. BYU의 Calabro는 전통적으로 엣-텔로 보지만 브라이언트 우드는 키르벳 엘-마크타르를 주장한다고 소개하며, 고고학 증거는 아직 여호수아서의 기록을 확증하거나 반박하기에 충분하지 않다고 한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Et-Tell (Ai) ruins.jpg",
+        "author": "Alex Ostrovski",
+        "license": "CC BY-SA 4.0",
+        "caption": "아이 추정지 et-Tell 유적"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -1979,7 +2130,14 @@
     "certaintyNote": "OpenBible은 얍복 강변의 텔 에드-다하브 에슈-셰르키예(동쪽 언덕)를 최선 후보로 제시하며, 인접한 텔 에드-다하브 엘-가르비(서쪽 언덕)를 지지하는 견해도 있다.",
     "summary": "얍복 강 가의 나루. 야곱이 이스라엘이라는 이름을 받은 곳.",
     "background": "창세기는 야곱이 얍복 나루에서 밤새 한 사람과 씨름했고 그곳을 브니엘이라 불렀다고 기록한다. 성경 사전은 야곱이 브니엘에서 새 이름 이스라엘을 받고 에서와 화해했다고 설명한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tell ad-dahab ash-sharqiya2841.JPG",
+        "author": "יעקב",
+        "license": "CC BY-SA 4.0",
+        "caption": "브니엘 추정지 텔 에드-다합 에쉬-샤르키야와 얍복(자르카) 강"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2027,7 +2185,14 @@
     "certaintyNote": "에돔은 지역이다. 지도의 점은 OpenBible이 지역의 대표점으로 둔 좌표(오늘날 부세이라 일대)이며, 이스라엘이 우회한 정확한 길은 알려져 있지 않다.",
     "summary": "사해 남쪽의 산지. 에서의 자손이 살던 나라.",
     "background": "성경 사전은 에돔이 사해 남쪽에 있었고 북쪽은 모압과 접해 있었다고 설명한다. 이스라엘이 가데스에서 지나가기를 청했으나 에돔 왕이 허락하지 않아, 백성은 에돔 땅을 돌아서 갔다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Bazra.JPG",
+        "author": "Uri~commonswiki",
+        "license": "CC BY-SA 3.0",
+        "caption": "에돔의 옛 성읍 보스라(부세이라) 유적"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2071,7 +2236,14 @@
     "certaintyNote": "OpenBible은 텔 헤스반을 최선 후보로 보지만, 텔 잘룰 등 다른 후보를 지지하는 학자도 있다.",
     "summary": "아모리 왕 시혼의 도성. 이스라엘이 통과를 청했다가 싸워 이긴 곳.",
     "background": "민수기는 이스라엘이 아모리 왕 시혼에게 통과를 청했으나 거절당했고, 싸움에서 이기고 헤스본을 포함한 아모리 성읍들을 차지했다고 기록한다. 성경 사전은 느보가 헤스본 서쪽에 있었다고 설명한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tell Hesban (Column).jpg",
+        "author": "Bashar Tabbah",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 헤스반(헤스본 추정지) 유적의 기둥"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2159,7 +2331,14 @@
     "certaintyNote": "OpenBible은 텔 엘-함맘을 최선 후보로 제시하나, 인근 텔 카프라인 등 다른 후보도 있어 정확한 위치는 확정되지 않았다.",
     "summary": "요단 강 동쪽, 여리고 맞은편의 모압 평지. 이스라엘이 요단을 건너기 전에 진 친 곳.",
     "background": "성경 사전은 싯딤을 여리고 맞은편 요단 강 동쪽 지역으로 설명하며, 백성이 요단을 건너기 전에 이곳에 진 쳤다고 한다. 민수기는 이스라엘이 모압 평지 싯딤에 머물 때 일어난 일들을 기록한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tall el-Hammam overlooking the Jordan Valley 2007.jpg",
+        "author": "Deg777",
+        "license": "CC BY-SA 4.0",
+        "caption": "요단 골짜기를 내려다보는 텔 엘-함맘 (싯딤 추정지)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2203,7 +2382,14 @@
     "certaintyNote": "OpenBible은 키르벳 엘-메프지르를 최선 후보로 제시하지만 정확한 위치는 확정되지 않았다. 같은 이름의 장소가 여러 곳 있다.",
     "summary": "요단 강을 건넌 이스라엘이 처음 진 친 곳. 열두 돌을 세운 곳.",
     "background": "성경 사전은 길갈을 이스라엘이 요단을 건넌 첫날 밤 진을 친 여리고 가까운 곳으로 설명하며, 요단에서 가져온 열두 돌이 기념비로 세워졌다고 한다. 훗날 사울 시대에도 중요한 거룩한 장소였다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Excavations at Khirbet Mefjer near Ain el-Sultan, Jericho. Gen(eral) view looking east. Mts. (i.e., mountains) of Moab in distance LOC matpc.03716.jpg",
+        "author": "Matson Collection",
+        "license": "Public domain",
+        "caption": "길갈 추정지 키르벳 엘-메프지르 발굴 현장과 멀리 보이는 모압 산지 (20세기 전반 사진)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2309,7 +2495,14 @@
     "certainty": "known",
     "summary": "예루살렘 북쪽의 히위 사람 성읍. 여호수아와 화친한 곳.",
     "background": "성경 사전은 기브온을 예루살렘 북쪽 약 5마일의 베냐민 산지에 있던 히위 사람의 성읍으로 설명한다. 기브온 사람들이 여호수아와 화친을 맺었고, 이스라엘은 그들을 치러 온 아모리 왕들과 싸웠다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Eljibcenter9840.JPG",
+        "author": "יעקב",
+        "license": "CC BY-SA 3.0",
+        "caption": "선지자 사무엘의 무덤 쪽에서 본 엘-집(옛 기브온)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2444,7 +2637,14 @@
     "certainty": "known",
     "summary": "세겜 북쪽의 산. 여호수아가 제단을 쌓고 율법을 읽은 곳.",
     "background": "성경 사전은 에발 산을 세겜 북쪽의 높이 약 3000피트 산으로 설명한다. 여호수아가 아이를 점령한 뒤 이 산에 제단을 쌓고 율법을 돌에 기록했으며, 백성이 에발 산과 그리심 산 앞에 섰다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "View of Mount Ebal from the city of Nablus.jpg",
+        "author": "NaturalSoundsYEAH!",
+        "license": "CC BY-SA 4.0",
+        "caption": "나블루스에서 본 에발 산"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2559,7 +2759,14 @@
     "certainty": "known",
     "summary": "지중해 해안에 솟은 산지. 엘리야가 바알 선지자들과 맞선 곳.",
     "background": "성경 사전은 갈멜 산을 높이 약 1742피트의 산으로 팔레스타인 해안의 유일한 곶이라고 설명하며, 엘리야와 엘리사의 역사와 깊이 연결된다고 한다. 엘리야는 아합 왕 앞에서 이곳에 바알 선지자들을 모이게 했다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Caiobadner - mount carmel.JPG",
+        "author": "Chadner",
+        "license": "Public domain",
+        "caption": "해 질 녘 갈멜 산 남서쪽 사면"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기상 12~13장; 17~22장",
@@ -2654,7 +2861,14 @@
     "certaintyNote": "OpenBible은 텔 가트 헤페르를 최선 후보로 제시하며, 인접한 메슈하드 마을 일대로 보는 전승도 있다.",
     "summary": "선지자 요나의 고향으로 기록된 성읍.",
     "background": "열왕기하는 여로보암 2세 때 가드헤벨 사람 아밋대의 아들 선지자 요나를 언급한다. 성경 연대표는 요나를 이스라엘 왕 여로보암 2세 시대의 선지자로 배치한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Mashhad, Israel (1).jpg",
+        "author": "Hanay",
+        "license": "CC BY-SA 3.0",
+        "caption": "가드헤벨 추정지 텔 가트 헤페르 곁의 마쉬하드 마을"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2693,7 +2907,14 @@
     "certainty": "known",
     "summary": "엘라 골짜기 부근의 성읍. 다윗과 골리앗의 싸움이 있던 곳 가까이.",
     "background": "사무엘상은 블레셋이 유다의 소고에 모여 소고와 아세가 사이에 진을 쳤다고 기록한다. 이곳 엘라 골짜기 가까이에서 다윗이 블레셋의 골리앗과 싸웠다. 아세가는 여호수아가 기브온에서 이긴 뒤 아모리 왕들을 쫓은 길에도 나온다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tel Azeka (1).JPG",
+        "author": "Avi1111 dr. avishai teicher",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 아세가 유적"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
@@ -2737,7 +2958,14 @@
     "certainty": "known",
     "summary": "이스르엘 평야 남동쪽의 산지. 사울과 그의 아들들이 전사한 곳.",
     "background": "성경 사전은 길보아를 에스드렐론 평야 남동쪽 경계를 이루는 산등성이로, 많은 샘에서 이름이 유래했다고 설명한다. 사무엘상은 블레셋과의 전투에서 사울과 그의 아들들이 이곳에서 죽었다고 기록한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Gilboa 096.jpg",
+        "author": "Beivushtang",
+        "license": "CC BY-SA 3.0",
+        "caption": "길보아 산 능선"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2773,7 +3001,14 @@
     "certaintyNote": "유적의 위치는 알려져 있다. 다만 이곳을 리하이의 집이나 기업의 땅과 연결하는 것은 일부 연구자와 베이트 리하이 재단이 내놓은 제안일 뿐이며 교회의 공식 입장이 아니다. BYU 종교학 교수 채드윅 등은 이름과 고고학 증거로 보아 연결할 수 없다고 반박하고, 재단 스스로도 선지자 리하이가 이곳에 살았다는 증거는 아직 없다고 밝힌다.",
     "summary": "베이트 구브린 남동쪽의 유적. 일부 연구자가 몰몬경 리하이의 집과 기업의 땅 후보지로 제안했으나 논쟁 중이며, 교회는 공식 입장이 없다.",
     "background": "유적은 이스라엘 유다 평원(쉐펠라)의 해발 약 400m 언덕에 있으며 베이트 구브린에서 남동쪽으로 약 5.5km 떨어져 있다. 헬레니즘 시대부터 맘루크 시대까지의 마을 유적과 비잔틴 시대 교회가 발굴되었고, 근처의 철기 시대 암반 무덤(1961년 발견)에는 히브리어 글씨와 '예루살렘'이 적힌 낙서가 있다. 1971년 요셉 지나트가 이곳을 성경의 레히와 연결하고 몰몬경의 리하이와 관련짓는 견해를 내놓았다. 2005년부터 히브리 대학 오렌 구트펠트가 발굴을 이끌고 있으며, 후원은 미국의 베이트 리하이 재단이 한다. 채드윅은 'Lehi'가 히브리어로 '턱'을 뜻하는 말이어서 아랍어 지명 '레이'와 관련이 없고, 이 마을터에는 철기 시대 거주 흔적이 없다고 지적한다. 이 연결은 일부 연구자의 제안일 뿐이며 교회는 공식 입장이 없다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Hurvat-Beit-Loya-087.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 4.0",
+        "caption": "호르바트 베이트 로야(키르벳 베이트 레이) 유적"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -2829,7 +3064,14 @@
     "certainty": "known",
     "summary": "올슨 하이드가 1841년 10월 자파로 가기 전 머문 레바논 해안의 항구.",
     "background": "올슨 하이드는 1841년 10월 20일 자파에서 쓴 편지에서 스미르나(서머나, 오늘날 이즈미르)를 떠나 베이루트까지 보통 나흘이면 가는 뱃길이 19일이나 걸려 식량이 떨어졌다고 적었다. 그가 베이루트에 머무는 동안 레바논 산지에서 큰 전투가 벌어졌다. 조셉 스미스 문서의 지도는 하이드가 스미르나와 베이루트를 거쳐 자파로 간 바닷길을 보여 준다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Beirut Corniche, Beirut, Lebanon.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "caption": "베이루트 해안 산책로"
+      }
+    ],
     "sources": [
       {
         "label": "기타 · Orson Hyde, A Voice from Jerusalem (1842; Project Gutenberg, 영문)",
@@ -2927,7 +3169,14 @@
     "certainty": "known",
     "summary": "1921년 데이비드 오 맥케이 장로가 피난을 준비하던 아르메니아 후기 성도들을 만난 터키의 도시.",
     "background": "「성도들」 3권 15장에 따르면 전쟁으로 피폐해진 터키 아인타브에서 맥케이 장로와 휴 캐넌은 집을 떠날 준비를 하던 아르메니아 후기 성도 약 30명을 만났다. 지난 10년 동안 이곳에서 많은 아르메니아인이 살해되었고, 선교부 회장 조셉 부스와 현지 지도자 모세스 힌도이안은 53명의 여권을 마련해 성도들을 시리아 알레포로 피난시켰다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "AntepKale2 (cropped).jpg",
+        "author": "Klaus-Peter Simon",
+        "license": "CC BY-SA 3.0",
+        "caption": "가지안테프(옛 아인타브) 성채"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
