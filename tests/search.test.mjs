@@ -71,6 +71,8 @@ test('D&C sections stay findable in 교회 역사: "교성 76" and "교리와 �
   assert.equal(refQuery('교리와 성약 76편'), '교성 76');
   assert.equal(refQuery('교리와성약 76'), '교성 76');
   assert.equal(refQuery('교성76'), '교성 76');
+  assert.equal(refQuery('교성 76편'), '교성 76');
+  assert.equal(refQuery('교성 76:22'), '교성 76:22');
   assert.ok(refMatches('교성 76:22–24', '교성 76'));
   assert.ok(refMatches('교성 105:25', '교리와 성약 105편'));
   assert.ok(!refMatches('교성 105', '교성 10'));
@@ -88,6 +90,7 @@ test('D&C sections stay findable in 교회 역사: "교성 76" and "교리와 �
   const q = (query) => searchResults(idx, hds, st({ query, collections: new Set(['history']) })).map(x => `${x.type}:${x.id}`);
   assert.deepEqual(q('교성 76'), ['event:v']);
   assert.deepEqual(q('교리와 성약 76편'), ['event:v']);
+  assert.deepEqual(q('교성 76편'), ['event:v']);
   assert.deepEqual(q('교성 103'), ['journey:camp']);
   assert.deepEqual(q('교리와 성약 105편'), ['journey:camp', 'event:f']);
   assert.deepEqual(q('교성 10'), []);

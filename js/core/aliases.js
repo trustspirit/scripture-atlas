@@ -39,7 +39,7 @@ export function normalizeQuery(query) {
  * abbreviated form the refs use ("교성 76"); any other query unchanged. Lower-cased like normalizeQuery.
  */
 export function refQuery(query) {
-  return normalizeQuery(query).replace(/^교리와\s*성약\s*(\d+)\s*편?/, '교성 $1').replace(/^교성\s*(\d)/, '교성 $1');
+  return normalizeQuery(query).replace(/^교리와\s*성약\s*(\d+)\s*편?/, '교성 $1').replace(/^교성\s*(\d+)\s*편?/, '교성 $1');
 }
 
 /**
