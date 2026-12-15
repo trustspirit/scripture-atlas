@@ -300,5 +300,194 @@
       "country": "일본",
       "note": "가나가와현"
     }
+  },
+  {
+    "id": "maui",
+    "nameKo": "마우이섬",
+    "nameEn": "Maui",
+    "kind": "region",
+    "coord": [
+      -156.3,
+      20.8
+    ],
+    "certainty": "known",
+    "summary": "1854년 열다섯 살 선교사 조셉 에프 스미스가 프랜시스와 메리 제인 해먼드의 집에서 선교를 시작한 하와이의 섬.",
+    "background": "「성도들」 2권 13장에 따르면 1854년 9월 27일 호놀룰루에 도착한 조셉 에프 스미스는 마우이섬의 프랜시스와 메리 제인 해먼드 집으로 보내졌다. 그는 \"라하이나 열병\"을 앓다 메리 제인의 간호로 회복했고, 10월 8일 처음으로 성도들의 안식일 모임에 참석했다. 라나이를 방문한 뒤에는 조너선과 키티 나펠라가 사는 마우이로 돌아와 언어를 공부했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 13장 “가능한 모든 방법을 동원하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/13-by-every-possible-means?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Maui (영문)",
+        "url": "https://en.wikipedia.org/wiki/Maui"
+      }
+    ],
+    "modern": {
+      "nameKo": "마우이섬",
+      "nameEn": "Maui",
+      "country": "미국",
+      "note": "하와이주. 섬을 나타내는 대표점"
+    }
+  },
+  {
+    "id": "hawaiian-islands",
+    "nameKo": "하와이제도",
+    "nameEn": "Hawaiian Islands",
+    "kind": "region",
+    "coord": [
+      -156.6,
+      20.9
+    ],
+    "certainty": "known",
+    "summary": "1888년 조셉과 플로렌스 딘이 사모아로 떠난 태평양의 섬들.",
+    "background": "「성도들」 2권 36장에 따르면 사도 프랭클린 리차즈는 1887년 초 조셉 딘과 아내 플로렌스를 하와이 선교사로 부르며 사모아를 비롯한 태평양의 다른 섬들에도 복음을 전하라고 지시했다. 하와이에서 아들 재스퍼를 얻은 딘 부부는 1888년 6월 사모아로 떠났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Hawaiian Islands (영문)",
+        "url": "https://en.wikipedia.org/wiki/Hawaiian_Islands"
+      }
+    ],
+    "modern": {
+      "nameKo": "하와이제도",
+      "nameEn": "Hawaiian Islands",
+      "country": "미국",
+      "note": "하와이주. 제도를 나타내는 대표점 (위키백과 좌표)"
+    }
+  },
+  {
+    "id": "tutuila",
+    "nameKo": "투투일라섬",
+    "nameEn": "Tutuila",
+    "kind": "region",
+    "coord": [
+      -170.7225,
+      -14.29972
+    ],
+    "certainty": "known",
+    "summary": "1888–1889년 조셉 딘이 선교 근거지로 삼은 사모아 동부의 섬.",
+    "background": "「성도들」 2권 36장에 따르면 1888년 조셉과 플로렌스 딘이 탄 증기선은 아우누우로 가지 않고 서쪽으로 약 32킬로미터 떨어진 투투일라 근처를 경유했고, 사무엘라 마노아가 보낸 타니힐리가 작은 배로 그들을 아우누우까지 데려갔다. 2권 38장에 따르면 1888년 말 딘 가족과 선교사들은 근거지를 투투일라로 옮겼다. 사무엘라가 범선의 뱃길을 안내하던 파고파고 항구가 이 섬에 있다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Tutuila (영문)",
+        "url": "https://en.wikipedia.org/wiki/Tutuila"
+      }
+    ],
+    "modern": {
+      "nameKo": "투투일라섬",
+      "nameEn": "Tutuila",
+      "country": "미국령 사모아",
+      "note": "섬을 나타내는 대표점"
+    }
+  },
+  {
+    "id": "aunuu",
+    "nameKo": "아우누우섬",
+    "nameEn": "Aunuʻu",
+    "kind": "region",
+    "coord": [
+      -170.5539,
+      -14.28365
+    ],
+    "certainty": "known",
+    "summary": "1888년 하와이인 성도 사무엘라 마노아가 조셉과 플로렌스 딘 가족을 맞이한 사모아의 작은 섬.",
+    "background": "「성도들」 2권 36장에 따르면 1850년대 하와이에서 침례를 받은 사무엘라 마노아는 1862년 키모 벨리오와 함께 사모아에 온 첫 후기 성도 선교사였고, 이웃한 아우누우섬에 살며 25년 동안 교회 소식을 기다렸다. 1888년 그는 아내 파소포와 함께 해변에서 딘 가족을 맞았고, 이튿날 조셉에게서 재침례를 받았다. 2권 38장에 따르면 섬에는 곧 주일학교와 상호부조회가 있는 지부가 세워졌다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Aunuʻu, American Samoa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Aunu%CA%BBu,_American_Samoa"
+      }
+    ],
+    "modern": {
+      "nameKo": "아우누우섬",
+      "nameEn": "Aunuʻu",
+      "country": "미국령 사모아",
+      "note": "투투일라섬 동쪽"
+    }
+  },
+  {
+    "id": "apia",
+    "nameKo": "아피아",
+    "nameEn": "Apia",
+    "kind": "city",
+    "coord": [
+      -171.75,
+      -13.83333
+    ],
+    "certainty": "known",
+    "summary": "1889년 조셉 딘과 동반자들이 배가 뒤집히는 사고 끝에 도착한 사모아 우폴루섬의 행정·무역 중심지.",
+    "background": "「성도들」 2권 38장에 따르면 조셉 딘은 에드워드 우드, 애들버트 비슬리와 함께 1889년 3월 11일 밤 작은 배로 우폴루까지 약 112킬로미터를 항해했고, 해변 가까이에서 돌풍에 배가 뒤집혔으나 다른 배에 구조되었다. 아피아에서 그들은 미국 부영사 윌리엄 블랙록을 만났고, 항구에 군함 일곱 척이 정박해 있던 때 폭풍을 겪었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Apia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Apia"
+      }
+    ],
+    "modern": {
+      "nameKo": "아피아",
+      "nameEn": "Apia",
+      "country": "사모아",
+      "note": "우폴루섬 북쪽 해안"
+    }
+  },
+  {
+    "id": "saleaaumua",
+    "nameKo": "살레아아우무아",
+    "nameEn": "Saleaaumua",
+    "kind": "city",
+    "coord": [
+      -171.44083,
+      -14.04528
+    ],
+    "certainty": "probable",
+    "certaintyNote": "교회 자료와 위키백과에서 마을 좌표를 찾지 못했다. 본문이 말하는 \"사모아의 동쪽 끝\"인 우폴루섬 동쪽 끝(랄로마누 마을)에 대표점을 두었다.",
+    "summary": "1889년 조셉 딘이 이포포를 찾아가 다시 침례를 준 사모아 동쪽 끝의 마을.",
+    "background": "「성도들」 2권 38장에 따르면 이포포는 약 25년 전 하와이인 선교사 키모 벨리오에게서 침례를 받고 20년 동안 간증에 충실하게 살아왔다. 폭풍이 지나간 뒤 조셉 딘과 동반자들은 배를 타고 이포포가 사는 사모아 동쪽 끝 마을 살레아아우무아로 갔고, 백 명이 모인 모임에서 가르쳤으며, 가까운 개울에서 이포포에게 다시 침례를 주었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Lalomanu (영문)",
+        "url": "https://en.wikipedia.org/wiki/Lalomanu"
+      }
+    ],
+    "modern": {
+      "nameKo": "살레아아우무아 (아투아 지구)",
+      "nameEn": "Saleaaumua, Atua",
+      "country": "사모아",
+      "note": "추정 위치. 점은 우폴루섬 동쪽 끝 알레이파타 지역의 랄로마누 마을 좌표"
+    }
   }
 ]

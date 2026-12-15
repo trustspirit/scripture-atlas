@@ -2369,5 +2369,66 @@
       "country": "캐나다",
       "note": "온타리오주"
     }
+  },
+  {
+    "id": "cedar-city-ut",
+    "nameKo": "시더시티",
+    "nameEn": "Cedar City, Utah",
+    "kind": "city",
+    "coord": [
+      -113.07444,
+      37.6825
+    ],
+    "certainty": "known",
+    "summary": "1854년 5월 하와이로 가는 선교사들이 브리검 영과 헤어진 유타 준주 최남단의 정착촌.",
+    "background": "「성도들」 2권 13장에 따르면 브리검 영은 교회 지도자와 선교사들과 함께 남쪽 정착촌들을 차례로 들르며 인디언에 관한 말씀을 전했고, 준주의 최남단 정착촌인 시더시티를 방문한 뒤 인디언 선교부와 하와이 선교부로 가는 선교사들과 헤어졌다. 1854년 5월 20일 밤, 열다섯 살 선교사 조셉 에프 스미스는 이곳의 맨땅에 담요를 깔고 누워 집을 그리워했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 13장 “가능한 모든 방법을 동원하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/13-by-every-possible-means?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Cedar City, Utah (영문)",
+        "url": "https://en.wikipedia.org/wiki/Cedar_City,_Utah"
+      }
+    ],
+    "modern": {
+      "nameKo": "시더시티",
+      "nameEn": "Cedar City",
+      "country": "미국",
+      "note": "유타주"
+    }
+  },
+  {
+    "id": "mormon-grove-ks",
+    "nameKo": "몰몬그로브",
+    "nameEn": "Mormon Grove",
+    "kind": "city",
+    "coord": [
+      -95.1283,
+      39.5625
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 위치를 \"분지에서 동쪽으로 약 1,600킬로미터 떨어진 평원\"이라고만 적는다. 점은 캔자스주 애치슨 시의 좌표로 근사한 것이다.",
+    "summary": "1855년 유럽에서 온 이민자 성도들이 우마차 부대를 꾸려 솔트레이크밸리로 떠난 평원의 정착촌.",
+    "background": "「성도들」 2권 14장은 몰몬그로브를 분지에서 동쪽으로 약 1,600킬로미터 떨어진 평원의 이민자 정착촌으로 소개한다. 이민자들은 이곳에서 황소와 우마차를 마련할 돈을 벌려고 임시로 일했고, 덴마크와 노르웨이에서 온 성도들은 제이컵 시크리스트가 이끄는 부대에 편성되어 1855년 6월 13일 출발했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 14장 “이별의 고통”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/14-hard-to-be-separated?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Atchison, Kansas (영문)",
+        "url": "https://en.wikipedia.org/wiki/Atchison,_Kansas"
+      }
+    ],
+    "modern": {
+      "nameKo": "애치슨 일대",
+      "nameEn": "Atchison, Kansas area",
+      "country": "미국",
+      "note": "캔자스주. 추정 위치"
+    }
   }
 ]
