@@ -1128,7 +1128,7 @@
     "photos": [
       {
         "file": "South Street Seaport, Detroit Photographic Company (0616).jpg",
-        "author": "Detroit Photographic Company",
+        "author": "Unknown author (Detroit Photographic Company 발행)",
         "license": "Public domain",
         "caption": "뉴욕 사우스스트리트 항구 (1900년 무렵)"
       }
@@ -2578,7 +2578,7 @@
         "file": "HamiltonOntarioSkylineC.JPG",
         "author": "Nhl4hamilton",
         "license": "Public domain",
-        "caption": "나이아가라 단층 위에서 본 해밀턴"
+        "caption": "나이아가라 급경사면 위에서 본 해밀턴"
       }
     ],
     "sources": [
