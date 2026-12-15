@@ -4,8 +4,10 @@
 // between the era bands and the year axis; when they need more height than the fixed ruler has, that
 // box scrolls vertically (the bands and the axis stay put, so bars never cover their labels).
 // The ruler has no wheel zoom, so the wheel over the lanes simply scrolls them.
+// Behind the lanes lie faint world-history bands (Egypt's New Kingdom … Rome, Task 32). Their names sit in
+// a label row at the top of the scrolling lane content, above the first lane, so no bar ever covers them.
 import {
-  ERAS, TICKS, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange,
+  ERAS, TICKS, WORLD_BANDS, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange,
 } from '../core/era.js';
 import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
 import { formatSingleYear, formatYear } from '../core/commons.js';
@@ -43,8 +45,11 @@ export function renderRuler(root, ds, index, store) {
 
   const eras = el('div', { class: 'r-eras', 'aria-hidden': 'true' });
   const bars = el('div', { class: 'r-bars' });
+  // world-history bands: faint fills fixed behind the lanes, their names in the lanes' first row
+  const world = el('div', { class: 'r-world', 'aria-hidden': 'true' });
+  const worldNames = el('div', { class: 'r-wnames', 'aria-hidden': 'true' });
   // the vertical scroller; `data-handover` lets the phone sheet take a drag at either end (sheet.js)
-  const lanesBox = el('div', { class: 'r-lanes', 'data-handover': 'ends', role: 'group', 'aria-label': '여정 막대' }, [bars]);
+  const lanesBox = el('div', { class: 'r-lanes', 'data-handover': 'ends', role: 'group', 'aria-label': '여정 막대' }, [worldNames, bars]);
   const fade = el('div', { class: 'r-fade', 'aria-hidden': 'true' });
   // phones: an on-screen scroll indicator for the lanes (their own scrollbar is off in the pannable strip)
   const vthumb = el('div', { class: 'r-vbar__thumb' });
@@ -59,7 +64,7 @@ export function renderRuler(root, ds, index, store) {
     'aria-valuemin': String(fractionToYear(0)), 'aria-valuemax': String(fractionToYear(1)),
   }, [el('span', { class: 'r-grip', 'aria-hidden': 'true' })]);
   const handles = [handle(0, '시작 연도'), handle(1, '끝 연도')];
-  const track = el('div', { class: 'r-body' }, [eras, shadeL, shadeR, lanesBox, fade, axis, callout, ...handles]);
+  const track = el('div', { class: 'r-body' }, [eras, world, shadeL, shadeR, lanesBox, fade, axis, callout, ...handles]);
   const scroller = el('div', { class: 'r-scroll' }, [track]);
   root.append(label, scroller, vbar);
 
@@ -93,6 +98,7 @@ export function renderRuler(root, ds, index, store) {
       item.style.top = `calc(${lane} * var(--lane-h))`;
     }
     bars.style.width = `${w}px`; // not 100%: a classic scrollbar must not squeeze the bars off the axis
+    worldNames.style.width = `${w}px`;
     track.style.setProperty('--lanes', String(Math.max(1, lanes)));
     paintEdges();
   }
@@ -201,7 +207,37 @@ export function renderRuler(root, ds, index, store) {
       return el('div', { class: `r-era r-era--${i % 2 ? 'b' : 'a'}${e.gap ? ' r-era--gap' : ''}`, style: `left:${pct(a)};width:${pct(b - a)}`, title: e.name }, [el('span', { class: 'r-era__n', text: eraLabel(e, (b - a) * w) })]);
     }));
   }
-  new ResizeObserver(() => { layoutEras(); layoutBars(); placeCallout(); }).observe(track);
+  // Bands are placed in %, so they only need drawing once; their names are fitted to the width in px:
+  // each goes centred on its band, else flush with its end or its start, wherever it clears the names
+  // already placed (in list order); a name with no such place is left out.
+  world.append(...WORLD_BANDS.map((b, i) => {
+    const a = yearToFraction(b.a);
+    return el('div', { class: `r-wband r-wband--${i % 2 ? 'b' : 'a'}`, style: `left:${pct(a)};width:${pct(yearToFraction(b.b) - a)}` });
+  }));
+  function layoutWorld() {
+    const w = track.clientWidth || 1000;
+    measureCtx.font = "500 10.5px Pretendard, 'Apple SD Gothic Neo', sans-serif";
+    const placed = [];
+    const GAP = 6;
+    worldNames.replaceChildren(...WORLD_BANDS.flatMap((b) => {
+      const x0 = yearToFraction(b.a) * w;
+      const x1 = yearToFraction(b.b) * w;
+      const mid = (x0 + x1) / 2;
+      for (const text of [b.name, b.short].filter(Boolean)) {
+        const tw = Math.ceil(measureCtx.measureText(text).width) + 2;
+        if (tw > (x1 - x0) + 2 * GAP + 24) continue; // far wider than its band: it would name a neighbour
+        for (const at of [mid - tw / 2, x1 - tw, x0]) {
+          const lo = Math.max(0, Math.min(w - tw, at));
+          const hi = lo + tw;
+          if (placed.some(([pl, ph]) => lo < ph + GAP && hi > pl - GAP)) continue;
+          placed.push([lo, hi]);
+          return [el('span', { class: 'r-wname', style: `left:${lo.toFixed(1)}px`, text })];
+        }
+      }
+      return [];
+    }));
+  }
+  new ResizeObserver(() => { layoutEras(); layoutWorld(); layoutBars(); placeCallout(); }).observe(track);
 
   // ---- range handles ----
   let frac = fractionsFromRange(store.get().yearRange);
