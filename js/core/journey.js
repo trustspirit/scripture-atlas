@@ -88,11 +88,19 @@ function retraces(coords, earlier) {
 export function journeySegments(journey, placeById) {
   const stops = journey.stops || [];
   const legs = [];
+  // Unwrapped across the whole journey: a leg after an antimeridian crossing continues on the same
+  // world copy as the leg before it.
+  let lastLng;
+  const unwrap = (coords) => {
+    const out = unwrapLngs(coords, lastLng);
+    lastLng = out[out.length - 1][0];
+    return out;
+  };
   for (let i = 0; i < stops.length - 1; i++) {
     const from = stopPlace(stops[i], placeById);
     const to = stopPlace(stops[i + 1], placeById);
     if (!from || !to) continue;
-    const points = unwrapLngs([from.coord, ...viaOf(stops[i]), to.coord]);
+    const points = unwrap([from.coord, ...viaOf(stops[i]), to.coord]);
     legs.push({
       from, to, index: i, toIndex: i + 1, open: false,
       dashed: unsure(from, stops[i]) || unsure(to, stops[i + 1]),
@@ -102,7 +110,7 @@ export function journeySegments(journey, placeById) {
   const last = stops.length - 1;
   const end = last >= 0 ? stopPlace(stops[last], placeById) : null;
   if (end && viaOf(stops[last]).length) {
-    const points = unwrapLngs([end.coord, ...viaOf(stops[last])]);
+    const points = unwrap([end.coord, ...viaOf(stops[last])]);
     legs.push({
       from: end, to: null, index: last, toIndex: last, open: true, dashed: unsure(end, stops[last]),
       parts: legParts(points, spanModes(stops[last], points.length - 1)),

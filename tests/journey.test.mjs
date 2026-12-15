@@ -186,3 +186,17 @@ test('a leg across the antimeridian is drawn the short way (no jump of 180° or 
   for (let i = 1; i < seg.coords.length; i++) assert.ok(Math.abs(seg.coords[i][0] - seg.coords[i - 1][0]) < 180);
   assert.equal(seg.coords.at(-1)[0], 210.5);
 });
+
+test('legs after an antimeridian crossing continue from the unwrapped longitude', () => {
+  const places = new Map([
+    ['a', { id: 'a', coord: [170, -20], certainty: 'known' }],
+    ['b', { id: 'b', coord: [-170, -20], certainty: 'known' }],
+    ['c', { id: 'c', coord: [-160, -15], certainty: 'known' }],
+  ]);
+  const j = { stops: [{ placeId: 'a', mode: 'sea' }, { placeId: 'b', mode: 'sea' }, { placeId: 'c' }] };
+  const segs = journeySegments(j, places);
+  const all = segs.flatMap(s => s.coords);
+  for (let i = 1; i < all.length; i++) assert.ok(Math.abs(all[i][0] - all[i - 1][0]) < 180);
+  assert.equal(segs[1].coords[0][0], 190);
+  assert.equal(segs.at(-1).coords.at(-1)[0], 200);
+});

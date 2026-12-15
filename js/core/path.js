@@ -17,12 +17,13 @@ function dedupe(coords) {
 /**
  * Shifts each longitude by whole turns so it lies within 180° of the one before it. A line that
  * crosses the antimeridian (e.g. 179.5° → -149.5°) then runs the short way across it (to 210.5°);
- * the map draws longitudes past ±180 on the neighbouring world copy.
+ * the map draws longitudes past ±180 on the neighbouring world copy. `fromLng` (optional) is the
+ * longitude the line continues from, so the first point is unwrapped relative to it too.
  */
-export function unwrapLngs(coords) {
+export function unwrapLngs(coords, fromLng) {
   const out = [];
   for (const c of coords || []) {
-    const prev = out.length ? out[out.length - 1][0] : c[0];
+    const prev = out.length ? out[out.length - 1][0] : (Number.isFinite(fromLng) ? fromLng : c[0]);
     out.push([c[0] + 360 * Math.round((prev - c[0]) / 360), c[1]]);
   }
   return out;

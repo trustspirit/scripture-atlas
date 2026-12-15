@@ -121,3 +121,7 @@ test('unwrapLngs keeps a line across the antimeridian continuous', () => {
   assert.deepEqual(unwrapLngs([[10, 0], [20, 0]]), [[10, 0], [20, 0]]);
   assert.deepEqual(unwrapLngs([]), []);
 });
+
+test('unwrapLngs can start from a reference longitude', () => {
+  assert.deepEqual(unwrapLngs([[-170, 0], [-160, 0]], 185), [[190, 0], [200, 0]]);
+});
