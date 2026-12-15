@@ -36,6 +36,20 @@ export function prophetRows(ds, index, state) {
     });
 }
 
+/** Key of one clickable target in a president's row: his name (→ birthplace) or one of his event chips. */
+export function prophetKey(prophetId, eventId = null) {
+  return eventId ? `${prophetId}:${eventId}` : prophetId;
+}
+
+/**
+ * Whether target `key` (on place `placeId`) is the current one: it is the one last clicked (`pick` = {key, placeId})
+ * and its place is still the selected place. Several presidents share a place (seven were born in the Salt Lake
+ * Valley), so the selected place alone must not mark every row on it.
+ */
+export function isProphetCurrent(pick, key, placeId, selectedPlaceId) {
+  return !!pick && pick.key === key && pick.placeId === placeId && selectedPlaceId === placeId;
+}
+
 /** Errors in data/prophets.json against the rest of the dataset (ids it names must exist). */
 export function prophetErrors(prophets, { placeIds, eventIds, journeyIds }) {
   const errs = [];
@@ -52,6 +66,8 @@ export function prophetErrors(prophets, { placeIds, eventIds, journeyIds }) {
       errs.push(`presidency outside life: ${id}`);
     }
     if (!placeIds.has(p.birthPlaceId)) errs.push(`unknown birthPlaceId: ${p.birthPlaceId} in ${id}`);
+    // birthLabel: the town the bio names when the place is a wider one (솔트레이크시티 on 솔트레이크밸리)
+    if (p.birthLabel !== undefined && !isStr(p.birthLabel)) errs.push(`invalid birthLabel: ${id}`);
     if (!Array.isArray(p.eventIds) || !p.eventIds.length) errs.push(`no eventIds: ${id}`);
     for (const e of Array.isArray(p.eventIds) ? p.eventIds : []) if (!eventIds.has(e)) errs.push(`unknown event: ${e} in ${id}`);
     if (p.journeyIds !== undefined) {
