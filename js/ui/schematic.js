@@ -328,7 +328,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       }
       // label
       // zoomed in (k ≥ 2) the quiet and dimmed names come back: there is room for them
-      const showLabel = !(A.lite && ctx.focus && !isFocus) && !(dim && (A.lite || (ctx.quiet && A.k < 2)) && !isStop);
+      const landfallHere = !!arrival && arrival.a.placeId === id && arrival.a.x !== undefined; // the bridge labels it
+      const showLabel = !landfallHere && !(A.lite && ctx.focus && !isFocus) && !(dim && (A.lite || (ctx.quiet && A.k < 2)) && !isStop);
       if (showLabel) {
         const land = n.kind === 'land' && !isStop;
         const off = isStop ? 18 : isFocus ? 22 : land ? 0 : 13;
@@ -368,8 +369,12 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const g = s('g', { class: 'sch-arrival' });
     for (const a of pointArrivals) {
       const [cx, cy] = P([a.x, a.y]);
-      g.append(s('circle', { cx, cy, r: 7, fill: '#fff', stroke: '#111', 'stroke-width': 1.5, 'stroke-dasharray': '3 2.5' }));
       const big = !!arrival && arrival.a === a;
+      // a landfall at a place on the plate (Lehi: the land of first inheritance) is that place's node;
+      // only the bridge adds its large label there
+      const atNode = !!a.placeId && nodeById.has(a.placeId);
+      if (atNode && !big) continue;
+      if (!atNode) g.append(s('circle', { cx, cy, r: 7, fill: '#fff', stroke: '#111', 'stroke-width': 1.5, 'stroke-dasharray': '3 2.5' }));
       if (!A.m || big) {
         g.append(s('text', { x: cx + 12, y: cy + (big ? -8 : 4), class: 'sch-lbl', 'font-size': big ? 14 : 12, 'font-weight': 700 }, [
           t(a.label), tspan(` (${a.note}, ${a.refs.join('; ')})`, { 'font-weight': 600, fill: '#555' }),
