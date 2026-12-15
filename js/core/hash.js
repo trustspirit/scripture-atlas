@@ -6,15 +6,21 @@ import { unwrapLngs } from './path.js';
 const SURFACES = ['map', 'schematic'];
 
 /**
- * Ids retired by a content merge → the id of the item that now carries their content (Task 40: D&C
- * merged into Church history). Old deep links keep working: `#journey=<old>` opens the survivor.
+ * Ids retired by a content merge → the id of the item that now carries their content, one map per kind
+ * (a place and a journey may share an id, so each link kind resolves only in its own map). Task 40: D&C
+ * merged into Church history. Old deep links keep working: `#journey=<old>` opens the surviving journey.
  * Add an entry whenever two items are merged; tests check every target exists and no old id is left.
- * The D&C → 교회 역사 move itself kept every id, so it needs no entry.
+ * The D&C → 교회 역사 move itself kept every id, so it needs no entry. Events are not deep-linked; their
+ * map keeps the record for journey stops and future links.
  */
-export const MERGED_IDS = Object.freeze({});
+export const MERGED_IDS = Object.freeze({
+  place: Object.freeze({}),
+  journey: Object.freeze({}),
+  event: Object.freeze({}),
+});
 
-/** The live id for `id`: its survivor when it was merged away (following chains), else `id` itself. */
-export function resolveId(id, aliases = MERGED_IDS) {
+/** The live id for `id` in one kind's map: its survivor when merged away (following chains), else `id`. */
+export function resolveId(id, aliases = {}) {
   let cur = id;
   for (let i = 0; cur && Object.prototype.hasOwnProperty.call(aliases, cur) && i < 8; i++) cur = aliases[cur];
   return cur;
@@ -26,8 +32,8 @@ export function parseHash(hash, aliases = MERGED_IDS) {
   const view = params.get('view');
   return {
     surface: SURFACES.includes(view) ? view : 'map',
-    placeId: resolveId(params.get('place') || null, aliases),
-    journeyId: resolveId(params.get('journey') || null, aliases),
+    placeId: resolveId(params.get('place') || null, aliases.place),
+    journeyId: resolveId(params.get('journey') || null, aliases.journey),
   };
 }
 
@@ -58,13 +64,13 @@ export function placeCamera(place, currentZoom = 0) {
 export function linkedView(state, { placeById, journeyById }, aliases = MERGED_IDS) {
   if (state.surface !== 'map') return null;
   if (state.selectedJourneyId) {
-    const j = journeyById.get(resolveId(state.selectedJourneyId, aliases));
+    const j = journeyById.get(resolveId(state.selectedJourneyId, aliases.journey));
     const coords = unwrapLngs((j ? j.stops : []).map(s => placeById.get(s.placeId)).filter(p => p && Array.isArray(p.coord)).map(p => p.coord));
     if (!coords.length) return null;
     const lngs = coords.map(c => c[0]);
     const lats = coords.map(c => c[1]);
     return { bounds: [[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]] };
   }
-  const camera = state.selectedPlaceId ? placeCamera(placeById.get(resolveId(state.selectedPlaceId, aliases))) : null;
+  const camera = state.selectedPlaceId ? placeCamera(placeById.get(resolveId(state.selectedPlaceId, aliases.place))) : null;
   return camera ? { camera } : null;
 }

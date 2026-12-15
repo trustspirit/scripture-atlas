@@ -71,7 +71,7 @@ test('resolveId: a merged id resolves to its survivor (chains followed), anythin
 });
 
 test('merged ids in #journey / #place links open the survivor (parseHash and linkedView)', () => {
-  const aliases = { 'dc-old-trip': 'dc-trip', 'old-town': 'town' };
+  const aliases = { journey: { 'dc-old-trip': 'dc-trip', town: 'dc-trip' }, place: { 'old-town': 'town' } };
   assert.deepEqual(parseHash('#journey=dc-old-trip', aliases), { surface: 'map', placeId: null, journeyId: 'dc-trip' });
   assert.deepEqual(parseHash('#view=schematic&place=old-town', aliases), { surface: 'schematic', placeId: 'town', journeyId: null });
   const ctx = {
@@ -80,19 +80,28 @@ test('merged ids in #journey / #place links open the survivor (parseHash and lin
   };
   assert.deepEqual(linkedView({ surface: 'map', selectedJourneyId: 'dc-old-trip' }, ctx, aliases), { bounds: [[-91, 40], [-90, 41]] });
   assert.deepEqual(linkedView({ surface: 'map', selectedPlaceId: 'old-town' }, ctx, aliases), { camera: { center: [-91, 40], zoom: PLACE_LINK_ZOOM } });
+  // each link kind resolves in its own map: a journey alias never redirects a place of the same id
+  assert.equal(parseHash('#place=town', aliases).placeId, 'town');
+  assert.equal(parseHash('#journey=old-town', aliases).journeyId, 'old-town');
   // the D&C -> 교회 역사 move kept its ids: they are not aliases and still link directly
   assert.equal(parseHash('#journey=dc-zions-camp').journeyId, 'dc-zions-camp');
 });
 
-test('on-disk merge map: every survivor exists, no retired id is left in the data or pointed at', () => {
+test('on-disk merge map: every survivor exists in its own kind, no retired id is left in the data or pointed at', () => {
   const ds = loadAllFromDisk('.');
-  const ids = new Set([...ds.places, ...ds.events, ...ds.journeys].map(x => x.id));
+  const ids = { place: new Set(ds.places.map(x => x.id)), event: new Set(ds.events.map(x => x.id)), journey: new Set(ds.journeys.map(x => x.id)) };
   assert.ok(Object.isFrozen(MERGED_IDS));
-  for (const [old, to] of Object.entries(MERGED_IDS)) {
-    assert.ok(ids.has(resolveId(old)), `${old} -> ${to} has no survivor`);
-    assert.ok(!ids.has(old), `${old} was merged away but still exists`);
+  assert.deepEqual(Object.keys(MERGED_IDS).sort(), ['event', 'journey', 'place']);
+  for (const kind of Object.keys(MERGED_IDS)) {
+    assert.ok(Object.isFrozen(MERGED_IDS[kind]), kind);
+    for (const old of Object.keys(MERGED_IDS[kind])) {
+      assert.ok(ids[kind].has(resolveId(old, MERGED_IDS[kind])), `${kind} ${old} has no survivor`);
+      assert.ok(!ids[kind].has(old), `${kind} ${old} was merged away but still exists`);
+    }
   }
-  const retired = new Set(Object.keys(MERGED_IDS));
-  for (const j of ds.journeys) for (const s of j.stops) assert.ok(!retired.has(s.eventId) && !retired.has(s.placeId), `${j.id} stop points at a merged id`);
-  for (const c of ds.saints) for (const p of c.placeIds || []) assert.ok(!retired.has(p), `${c.id} points at a merged id`);
+  const gonePlace = new Set(Object.keys(MERGED_IDS.place));
+  const goneEvent = new Set(Object.keys(MERGED_IDS.event));
+  for (const j of ds.journeys) for (const s of j.stops) assert.ok(!goneEvent.has(s.eventId) && !gonePlace.has(s.placeId), `${j.id} stop points at a merged id`);
+  for (const e of ds.events) assert.ok(!gonePlace.has(e.placeId), `${e.id} points at a merged place`);
+  for (const c of ds.saints) for (const p of c.placeIds || []) assert.ok(!gonePlace.has(p), `${c.id} points at a merged place`);
 });
