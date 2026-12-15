@@ -10,6 +10,7 @@ import { isMobile } from './sheet.js';
 import { relationsOf, nodeOf, unplacedOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
+import { revelationsAt } from '../core/revelations.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -175,6 +176,28 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   const parts = [el('div', { class: 'pc-intro', 'data-nav': '요약' }, intro)];
   if (place.background) parts.push(section('역사적 배경', el('p', { class: 'pc-text', text: place.background }), 0, '배경'));
   parts.push(schematicSection(sch, place, store));
+
+  // "이곳에서 받은 계시": the D&C sections whose headings name this place (history filter respected).
+  const revs = revelationsAt(items.events, placeId);
+  if (revs.length) {
+    const hist = colorOf.get('history');
+    const row = (r) => el('li', { class: 'pc-rev' }, [
+      r.url ? link(r.label, r.url, 'pc-rev__t') : el('span', { class: 'pc-rev__t', text: r.label }),
+      el('span', { class: 'pc-rev__d num', text: r.date }),
+    ]);
+    const FIRST = 10;
+    const list = el('ol', { class: 'pc-revs' }, revs.slice(0, FIRST).map(row));
+    const more = revs.length > FIRST ? el('details', { class: 'src-more pc-revs__more' }, [
+      el('summary', { class: 'src-more__toggle', text: `나머지 ${revs.length - FIRST}편 더 보기` }),
+      el('ol', { class: 'pc-revs', start: String(FIRST + 1) }, revs.slice(FIRST).map(row)),
+    ]) : null;
+    const sec = section('이곳에서 받은 계시', [
+      el('p', { class: 'pc-revs__note', text: '교리와 성약 각 편의 머리말이 이곳을 받은 곳으로 적은 계시입니다. 날짜는 머리말 그대로입니다.' }),
+      list, more,
+    ], revs.length, '계시');
+    sec.style.setProperty('--c', hist ? hist.color : '#A8205E'); // link underline in the 교회 역사 colour
+    parts.push(sec);
+  }
 
   if (items.events.length) {
     parts.push(section('경전 사건', items.events.map(e => {

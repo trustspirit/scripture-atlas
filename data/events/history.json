@@ -1,5 +1,903 @@
 [
   {
+    "id": "dc-harmony-revelations",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1828,
+      1829
+    ],
+    "title": "하모니에서 받은 계시들",
+    "text": "교리와 성약 3편은 1828년 7월 펜실베이니아 주 하모니에서 몰몬경 원고 116장 분실에 관해 받은 계시이다. 이어 하모니에서 번역이 계속되는 동안 여러 계시가 주어졌고, 13편 머리말은 1829년 5월 15일 하모니 근처 사스케하나 강둑에서 조셉 스미스와 올리버 카우드리가 아론 신권에 성임되었다고 기록한다.",
+    "refs": [
+      "교성 3",
+      "교성 13"
+    ],
+    "received": [
+      {
+        "ref": "교성 3",
+        "date": "1828년 7월",
+        "where": "펜실베이니아 주 하모니"
+      },
+      {
+        "ref": "교성 13",
+        "date": "1829년 5월 15일",
+        "where": "펜실베이니아 주 하모니 근처 사스케하나 강둑"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 3편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 13편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/13?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "IYMg6xWsj-g",
+        "title": "Chapter 4: Martin Harris and the Lost Pages: 1827-1828",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "HbEdH9OMZwQ",
+        "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-fayette-translation",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "페이에트에서 번역을 마침",
+    "text": "교리와 성약 14편 머리말은 선지자가 1829년 6월 피터 휘트머 일세의 집으로 거처를 옮겨 그곳에서 번역을 마쳤다고 기록한다. 같은 달 휘트머 집안의 세 아들 데이비드, 존, 피터 이세가 각자의 의무를 여쭌 데 대한 응답으로 14–16편이 주어졌고, 세 증인이 판을 보기 전에 17편이 주어졌다. 교회 역사 지도는 이곳에서 세 증인이 금판과 천사 모로나이를 보았다고 설명한다.",
+    "refs": [
+      "교성 14",
+      "교성 15",
+      "교성 16",
+      "교성 17"
+    ],
+    "received": [
+      {
+        "ref": "교성 14",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      },
+      {
+        "ref": "교성 15",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      },
+      {
+        "ref": "교성 16",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      },
+      {
+        "ref": "교성 17",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 14편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/14?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 15편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 16편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 17편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/17?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "0d2EX0POX-g",
+        "title": "Chapter 7: Witnesses See the Gold Plates: 1829-1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-church-organized",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교회의 조직",
+    "text": "1830년 4월 6일 조셉 스미스와 올리버 카우드리는 교회를 조직하기 위해 모였다. 교리와 성약 21편 머리말은 피터 휘트머 일세의 집에서 이미 침례받은 여섯 사람이 참여했고, 두 사람이 서로를 장로로 성임한 뒤 성찬을 베풀고 참여자들을 교회 회원으로 확인했다고 기록한다. 교회 역사 주제는 참석자들의 기록이 장소를 페이에트 또는 맨체스터로 서로 다르게 전한다고 밝힌다.",
+    "refs": [
+      "교성 20:1",
+      "교성 21"
+    ],
+    "received": [
+      {
+        "ref": "교성 21",
+        "date": "1830년 4월 6일",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 20편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 21편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/21?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 그리스도 교회의 창립 모임",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/founding-meeting-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "WyFM6i_YKCA",
+        "title": "Chapter 9: Organization of the Church of Jesus Christ: 6 April 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-gather-to-ohio",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1831
+    ],
+    "title": "오하이오로 모이라는 계시",
+    "text": "교리와 성약 37편은 1830년 12월 페이에트 근처에서 받은 계시로, 이 경륜의 시대의 집합에 관한 첫 계명을 담고 있다. 1831년 1월 2일 대회 중에 받은 38편도 성도들이 오하이오로 가야 한다고 가르친다. 교회 역사 지도에 따르면 선지자는 1831년 1월 페이에트를 떠났고, 뉴욕의 세 지부가 4~5월에 이리 운하와 이리 호를 거쳐 뒤따랐다.",
+    "refs": [
+      "교성 37:3",
+      "교성 38:32"
+    ],
+    "received": [
+      {
+        "ref": "교성 37",
+        "date": "1830년 12월",
+        "where": "뉴욕 주 페이에트 근처"
+      },
+      {
+        "ref": "교성 38",
+        "date": "1831년 1월 2일",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 37편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/37?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 38편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/38?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-headquarters",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1838
+    ],
+    "title": "커틀랜드의 교회 본부",
+    "text": "교회 역사 지도는 커틀랜드가 1831년 2월 1일부터 1838년 1월 12일까지 교회 본부였다고 설명한다. 교회 역사 주제에 따르면 조셉 스미스는 이곳에서 여러 계시를 받고 신권의 직분과 정원회를 조직했다.",
+    "refs": [
+      "교성 38:32",
+      "교성 88:119"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 오하이오주 커틀랜드",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-ohio?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 88편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-temple-dedication",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "커틀랜드 성전 헌납",
+    "text": "커틀랜드 성전은 1835년 말에 완공되어 1836년 3월 27일 헌납되었다. 교리와 성약 109편은 이 헌납식에서 드린 기도이며, 머리말은 이 기도가 계시로 선지자에게 주어졌다고 기록한다. 교회 장소 안내는 헌납식 참석자들이 영적 현시를 경험했다고 전한다.",
+    "refs": [
+      "교성 109"
+    ],
+    "received": [
+      {
+        "ref": "교성 109",
+        "date": "1836년 3월 27일",
+        "where": "오하이오 주 커틀랜드 성전 헌납식"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 109편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/109?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/kirtland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-temple?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "6nyQSIMh3zY",
+        "title": "Chapter 39: The Kirtland Temple Is Dedicated: January-March 1836",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-temple-keys",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "커틀랜드 성전에서 열린 시현",
+    "text": "교리와 성약 110편은 1836년 4월 3일 안식일 모임 중 커틀랜드 성전에서 조셉 스미스와 올리버 카우드리에게 열린 시현이다. 교회 장소 안내는 구주께서 나타나 이 집을 받아들이셨고, 이어 모세, 일라이어스, 엘리야가 나타나 신권 열쇠를 주었다고 설명한다.",
+    "refs": [
+      "교성 110"
+    ],
+    "received": [
+      {
+        "ref": "교성 110",
+        "date": "1836년 4월 3일",
+        "where": "오하이오 주 커틀랜드에 있는 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 110편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/110?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/kirtland-temple?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "mpZRex8kQTA",
+        "title": "Chapter 40: Visions in the Kirtland Temple: April 1836",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-zion-independence",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "시온의 중심지",
+    "text": "교리와 성약 57편은 1831년 7월 20일 미주리 주 잭슨 군 시온에서 받은 계시로, 인디펜던스가 시온 성과 성전을 위한 장소라고 밝힌다. 교회 역사 주제에 따르면 8월 2일 이 땅이 헌납되었고, 8월 3일 성전 부지가 헌납되어 조셉 스미스가 첫 모퉁잇돌을 놓았다.",
+    "refs": [
+      "교성 57:1–3"
+    ],
+    "received": [
+      {
+        "ref": "교성 57",
+        "date": "1831년 7월 20일",
+        "where": "미주리 주 잭슨 군 시온"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 57편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/57?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 미주리주 인디펜던스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/independence-missouri?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "g_FXYFLrdB4",
+        "title": "Chapter 22: Saints Begin to Settle in Missouri: July-August 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-jackson-county-expulsion",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "잭슨 군에서 쫓겨남",
+    "text": "1833년 여름까지 잭슨 군에 모인 성도는 약 1,200명이었으나 이웃 주민들과의 긴장이 커졌다. 교리와 성약 97편 머리말은 성도들이 1833년 7월 23일 잭슨 군을 떠나기로 하는 합의서에 강제로 서명했다고 기록하고, 교회 역사 지도는 1833년 11월 폭도들이 성도들을 잭슨 군에서 쫓아냈다고 설명한다. 101편 머리말은 그 무렵 대부분의 성도가 클레이 군에 있었다고 전한다.",
+    "refs": [
+      "교성 97",
+      "교성 101"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 97편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/97?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 101편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/101?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 잭슨군 폭력 사건",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jackson-county-violence?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "u3eoSzq9N1I",
+        "title": "Chapter 35: The Saints Leave Jackson County (Missouri, September–December 1833)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-fishing-river",
+    "placeId": "fishing-river-mo",
+    "collection": "history",
+    "year": [
+      1834,
+      1834
+    ],
+    "title": "시온 진영과 교리와 성약 105편",
+    "text": "1834년 6월 19일 무장한 남자들이 피싱 강의 시온 진영을 위협했으나 그날 밤 폭우로 강물이 불어 공격이 이루어지지 않았다. 교리와 성약 105편은 6월 22일 이곳에서 받은 계시로, 머리말은 시온의 구속이 잠시 늦추어진다고 요약한다. 진영은 6월 말 해산하기 시작했다.",
+    "refs": [
+      "교성 105"
+    ],
+    "received": [
+      {
+        "ref": "교성 105",
+        "date": "1834년 6월 22일",
+        "where": "미주리 주 피싱 강"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 105편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/105?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 시온 진영(이스라엘 진영)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zions-camp-camp-of-israel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 18장 “이스라엘 진영”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/18-the-camp-of-israel?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "A6ihwBvMFmw",
+        "title": "Chapter 36: Zion’s Camp (February–June 1834)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-clay-county",
+    "placeId": "liberty-mo",
+    "collection": "history",
+    "year": [
+      1833,
+      1836
+    ],
+    "title": "클레이 군의 피난처",
+    "text": "교회 역사 지도는 1833년부터 1836년까지 잭슨 군의 성도들이 클레이 군으로 모였다가 다시 떠나라는 요구를 받았다고 설명한다. 1834년 시온 진영은 리버티 동쪽 약 3킬로미터의 시드니 길버트의 집에 이르렀고, 콜레라로 후기 성도 열다섯 명이 숨진 뒤 7월 3일 그곳에서 열린 모임에서 공식 해산했다.",
+    "refs": [
+      "교성 101",
+      "교성 105:25"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 「엔사인」 2005년 6월: Baugh, “Joseph Smith and Zion’s Camp” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2005/06/joseph-smith-and-zions-camp?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 시온 진영(이스라엘 진영)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zions-camp-camp-of-israel?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Baugh, “Reflections on the Mormon Experience in Clay County, Missouri, and the Liberty Jail” (영문)",
+        "url": "https://rsc.byu.edu/winter-2014/reflections-mormon-experience-clay-county-missouri-liberty-jail"
+      }
+    ]
+  },
+  {
+    "id": "dc-liberty-jail",
+    "placeId": "liberty-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1839
+    ],
+    "title": "리버티 감옥",
+    "text": "1838년 가을 파웨스트에서 체포된 조셉 스미스와 동료들은 리치먼드에서 심리를 받은 뒤 12월 1일부터 1839년 4월 6일까지 리버티 감옥에 갇혔다. 교리와 성약 121편은 1839년 3월 20일자로 기록한 기도와 예언이며, 122·123편도 같은 달 감옥에서 나온 것이다.",
+    "refs": [
+      "교성 121",
+      "교성 122",
+      "교성 123"
+    ],
+    "received": [
+      {
+        "ref": "교성 121",
+        "date": "1839년 3월 20일",
+        "where": "미주리 주 리버티에 있는 감옥"
+      },
+      {
+        "ref": "교성 122",
+        "date": "1839년 3월",
+        "where": "미주리 주 리버티에 있는 감옥"
+      },
+      {
+        "ref": "교성 123",
+        "date": "1839년 3월",
+        "where": "미주리 주 리버티에 있는 감옥"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 121편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/121?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 122편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/122?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 123편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/123?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/liberty-jail?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 리버티 감옥",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/liberty-jail?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "IvzMlLNDOJo",
+        "title": "Chapter 46: Joseph Smith in Liberty Jail (November 1838-April 1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-far-west",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "파웨스트의 교회 본부",
+    "text": "조셉 스미스는 1838년 3월 파웨스트에 도착했고, 이곳은 교회 본부가 되었다. 교리와 성약 115편은 1838년 4월 26일 파웨스트에서 받은 계시로 그곳을 개발하고 주의 집을 짓는 일에 관한 것이다. 성도들은 7월 4일 성전 모퉁잇돌을 놓았으나, 근절령 뒤 10월 31일 교회 지도자들이 체포되었다.",
+    "refs": [
+      "교성 115"
+    ],
+    "received": [
+      {
+        "ref": "교성 115",
+        "date": "1838년 4월 26일",
+        "where": "미주리 주 파웨스트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 115편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/115?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 파웨스트",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/far-west?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 파웨스트",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/far-west?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "-zI4reTSm_s",
+        "title": "Chapter 43: Jesus Christ Names His Church (April 1838)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "lS0-wy6vZXA",
+        "title": "Chapter 42: Far West, Missouri (January–July 1838)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-twelve-called",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "십이사도를 영국으로 부르는 계시",
+    "text": "교리와 성약 118편은 1838년 7월 8일 파웨스트에서 십이사도에 관한 간구에 응답하여 받은 계시이다. 교회 역사 지도는 이 계시로 십이사도 정원회가 영국 제도에서 선교사로 봉사하라는 부름을 받았다고 설명한다.",
+    "refs": [
+      "교성 118"
+    ],
+    "received": [
+      {
+        "ref": "교성 118",
+        "date": "1838년 7월 8일",
+        "where": "미주리 주 파웨스트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 118편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/118?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: “Opening the British Isles” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/england/stories-of-faith/xe-01-opening-the-british-isles?lang=eng"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "xyVzj8Kbr18",
+        "title": "Chapter 49: Missionaries in Other Lands (June 1837–October 1841)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 48
+      }
+    ]
+  },
+  {
+    "id": "dc-adam-ondi-ahman",
+    "placeId": "adam-ondi-ahman",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "아담-온다이-아만",
+    "text": "교리와 성약 116편은 1838년 5월 19일 미주리 주 데이비스 군 와이츠페리 근처 스프링힐에서 받은 계시이다. 경전 안내서는 이곳을 아담이 자손을 축복한 장소이자 재림 전에 그가 올 장소로 설명한다. 같은 해 6월 28일 이곳에 시온의 스테이크가 조직되었다.",
+    "refs": [
+      "교성 107:53–56",
+      "교성 116"
+    ],
+    "received": [
+      {
+        "ref": "교성 116",
+        "date": "1838년 5월 19일",
+        "where": "미주리 주 데이비스 군 와이츠페리 근처 스프링힐이라 하는 곳"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 116편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/116?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아담-온다이-아만",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/adam-ondi-ahman?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 아담-온다이-아만",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/adam-ondi-ahman?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "lS0-wy6vZXA",
+        "title": "Chapter 42: Far West, Missouri (January–July 1838)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 82
+      }
+    ]
+  },
+  {
+    "id": "dc-nauvoo",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1839,
+      1846
+    ],
+    "title": "나부의 건설과 교리와 성약 124편",
+    "text": "미주리에서 쫓겨난 성도들은 1839년 퀸시 일대에 머문 뒤 커머스와 주변 땅을 사들여 나부를 세웠다. 교리와 성약 124편은 1841년 1월 19일 나부에서 받은 계시로, 그 무렵 나부에 교회 본부가 있었다고 머리말은 기록한다. 교회 역사 지도는 이곳에서 죽은 자를 위한 침례, 엔다우먼트, 가족 인봉 같은 의식이 시작되었다고 설명한다.",
+    "refs": [
+      "교성 124",
+      "교성 127",
+      "교성 128"
+    ],
+    "received": [
+      {
+        "ref": "교성 124",
+        "date": "1841년 1월 19일",
+        "where": "일리노이 주 나부"
+      },
+      {
+        "ref": "교성 127",
+        "date": "1842년 9월 1일",
+        "where": "일리노이 주 나부"
+      },
+      {
+        "ref": "교성 128",
+        "date": "1842년 9월 6일",
+        "where": "일리노이 주 나부"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 124편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/124?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 일리노이주 나부(커머스)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-commerce-illinois?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 127편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/127?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 128편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/128?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "W2Gr8K9HaoM",
+        "title": "Chapter 50: The Saints in Nauvoo: January-July 1841",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-carthage-martyrdom",
+    "placeId": "carthage-il",
+    "collection": "history",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "조셉과 하이럼 스미스의 순교",
+    "text": "교리와 성약 135편은 1844년 6월 27일 일리노이 주 카테지에서 선지자 조셉 스미스와 그의 형 하이럼 스미스가 순교한 일을 목격자 존 테일러 장로가 기술한 것이다. 교회 역사 주제는 두 사람이 재판을 기다리며 감옥 위층에 있다가 무장 폭도의 습격으로 목숨을 잃었다고 설명한다.",
+    "refs": [
+      "교성 135"
+    ],
+    "received": [
+      {
+        "ref": "교성 135",
+        "date": "1844년 6월 27일",
+        "where": "일리노이 주 카테지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 135편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/135?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉과 하이럼 스미스의 죽음",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/deaths-of-joseph-and-hyrum-smith?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Taylor, “John Taylor: Witness to the Martyrdom of the Prophet Joseph Smith” (영문)",
+        "url": "https://rsc.byu.edu/champion-liberty-john-taylor/john-taylor-witness-martyrdom-prophet-joseph-smith"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "t_zZMjw-G_w",
+        "title": "Chapter 57: The Prophet Is Killed: June 1844",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "dZGLU1GxBQI",
+        "title": "The Martyrdom D&C 135-136",
+        "channel": "BYU Religious Education",
+        "start": 80
+      }
+    ]
+  },
+  {
+    "id": "dc-winter-quarters",
+    "placeId": "winter-quarters-ne",
+    "collection": "history",
+    "year": [
+      1846,
+      1848
+    ],
+    "title": "윈터쿼터스와 교리와 성약 136편",
+    "text": "교리와 성약 136편은 1847년 1월 14일 윈터쿼터스에서 브리검 영 회장을 통해 주신 말씀으로, 이스라엘 진영을 서부 여행을 위해 부대로 편성하는 일을 다룬다. 교회 역사 주제에 따르면 1846년 7,000여 명이 이곳에 도착했고, 브리검 영은 1847년 4월 7일 선발 부대에 합류하기 위해 떠났다.",
+    "refs": [
+      "교성 136"
+    ],
+    "received": [
+      {
+        "ref": "교성 136",
+        "date": "1847년 1월 14일",
+        "where": "아이오와 주 카운슬블러프스에 가까운 미주리 강 서쪽 기슭, 오마하 족 땅에 친 이스라엘 진영, 윈터쿼터스"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 136편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/136?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 윈터쿼터스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/winter-quarters?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Orton, “‘This Shall Be Our Covenant’: Brigham Young and D&C 136” (영문)",
+        "url": "https://rsc.byu.edu/raising-standard-truth/shall-be-our-covenant-brigham-young-dc-136"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HXh6ll_ooUc",
+        "title": "Chapter 62: The Saints Establish Winter Quarters: 1846-1847",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "dZGLU1GxBQI",
+        "title": "The Martyrdom D&C 135-136",
+        "channel": "BYU Religious Education",
+        "start": 1455
+      }
+    ]
+  },
+  {
+    "id": "dc-lamanite-mission-call",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "레이맨인에게 가는 선교사들의 부름",
+    "text": "1830년 9–10월 페이에트에서 받은 계시들에서 올리버 카우드리, 피터 휘트머 이세, 팔리 피 프랫, 지바 피터슨이 레이맨인에게 복음을 전하도록 부름받았다(교성 28, 30, 32편 머리말). 「성도들」 1권 9장은 이 선교가 미국 서부 국경 지역의 아메리칸 인디언에게 회복된 복음을 전하는 일이었으며, 시온 성이 그 주민들 가까이에 세워질 것이라는 약속과 함께였다고 전한다. 에머와 여성들은 선교사들의 옷을 지었다.",
+    "refs": [
+      "교성 28:8–10",
+      "교성 30:5–8",
+      "교성 32:1–3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 28편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/28?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 30편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/30?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "D8Upvw3MrOA",
+        "title": "Chapter 15: A Mission to the Lamanites: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-lamanite-cattaraugus",
+    "placeId": "cattaraugus-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "캐터로거스 부족에게 몰몬경을 전하다",
+    "text": "레이맨인 선교사들은 1830년 가을 뉴욕주 버펄로 근처의 캐터로거스 부족에게서 선교를 시작했다. 교리와 성약 학생 교재에 따르면 그들은 비교적 호의적으로 받아들여졌고, 몰몬경 몇 권을 남기고 서쪽으로 떠났다.",
+    "refs": [
+      "교성 32"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교리와 성약 학생 교재: 제32편 “The First Mission among the Lamanites” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-nauvoo-exodus",
     "placeId": "nauvoo-il",
     "collection": "history",
@@ -1471,6 +2369,4333 @@
       {
         "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
         "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      }
+    ]
+  },
+  {
+    "id": "dc-hiram-revelations",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1832
+    ],
+    "title": "하이럼에서 받은 계시와 시현",
+    "text": "1831년 11월 하이럼에서 열린 장로들의 특별 대회는 그때까지 받은 계시들을 책으로 펴내기로 했고, 이 대회 동안 교리와 성약 1편(주님의 서문)과 133편이 주어졌고, 계시에 쓰인 언어를 두고 몇몇 사람이 부정적으로 말한 뒤 67편이 이어졌다. 조셉과 에머는 존 존슨 부부의 집에 살았고, 조셉은 위층 방에서 성경 번역에 힘썼다. 1832년 2월 16일 요한복음 5장 29절을 번역한 뒤 조셉 스미스와 시드니 리그돈은 부활과 영광의 왕국들에 관한 시현(교리와 성약 76편)을 보았다.",
+    "refs": [
+      "교성 1",
+      "교성 67",
+      "교성 76",
+      "교성 133"
+    ],
+    "received": [
+      {
+        "ref": "교성 1",
+        "date": "1831년 11월 1일",
+        "where": "오하이오 주 하이럼"
+      },
+      {
+        "ref": "교성 67",
+        "date": "1831년 11월",
+        "where": "오하이오 주 하이럼"
+      },
+      {
+        "ref": "교성 76",
+        "date": "1832년 2월 16일",
+        "where": "오하이오 주 하이럼"
+      },
+      {
+        "ref": "교성 133",
+        "date": "1831년 11월 3일",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 1편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 133편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/133?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 76편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/76?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 시현(교리와 성약 76편)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/the-vision-dc-76?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 14장 “시현과 악몽들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 67편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/67?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "_iTrTlanQ9Q",
+        "title": "Chapter 23: The Doctrine and Covenants: August-November 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "M1ZPBny1PHM",
+        "title": "Chapter 26: The Three Kingdoms of Heaven (16 February 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-hiram-mob-attack",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "하이럼에서 당한 폭도의 습격",
+    "text": "1832년 3월 하순 밤, 얼굴을 검게 칠한 남자들이 존슨 농가에 들이닥쳐 조셉 스미스를 끌어내 폭행하고 몸에 타르를 바르고 깃털을 붙였다. 시드니 리그돈도 끌려 나가 크게 다쳤다. 이튿날 조셉은 존슨의 집 문간에서 설교했고, 홍역을 앓던 쌍둥이 아기 중 아들 조셉은 그 주에 세상을 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 14장 “시현과 악몽들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "bdDM3n7IM6k",
+        "title": "Chapter 27: The Prophet Continues His Work Despite Persecution (March 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 75
+      }
+    ]
+  },
+  {
+    "id": "dc-kanesville-first-presidency",
+    "placeId": "council-bluffs-ia",
+    "collection": "history",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "케인스빌 통나무 회당에서 제일회장단 재조직",
+    "text": "1847년 12월 27일 미주리강 유역 정착촌의 성도 천 명가량이 강 동편, 나중에 케인스빌이라 불린 곳에 지은 통나무 회당에 모였다. 성도들은 브리검 영을 교회 회장으로, 히버 시 킴볼과 윌라드 리차즈를 보좌로 지지했다. 조셉 스미스가 세상을 떠난 뒤 3년여 만에 제일회장단이 다시 조직된 것이다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 제일회장단",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 윈터쿼터스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/winter-quarters?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 6장 “일곱 우레가 울리듯”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/06-seven-thunders-rolling?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-cowdery-returns",
+    "placeId": "council-bluffs-ia",
+    "collection": "history",
+    "year": [
+      1848,
+      1848
+    ],
+    "title": "올리버 카우드리의 귀환",
+    "text": "교회를 떠난 지 10년 만에 올리버 카우드리가 1848년 케인스빌 근처에서 열린 대회에서 몰몬경이 참되다고 간증했다. 대회 2주 뒤 그는 케인스빌의 통나무 회당에서 교회 지도자들을 만나 다시 침례를 받기를 청했고, 일주일 뒤 올슨 하이드가 그에게 침례를 주었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 8장 “궁핍한 나날들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/08-this-time-of-scarcity?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 올리버 카우드리",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/oliver-cowdery?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-redemption-of-dead-vision",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1918,
+      1918
+    ],
+    "title": "죽은 자의 구속에 관한 시현",
+    "text": "1918년 10월 3일 조셉 에프 스미스 회장은 솔트레이크시티에서 구주께서 육신이 무덤에 있는 동안 죽은 자의 영들을 찾아가신 일에 관한 시현을 받았다. 그는 이튿날 대회 개회 말씀에서 이를 언급했고, 기록된 시현은 10월 31일 제일회장단 보좌들과 십이사도 평의회에서 만장일치로 받아들여졌다. 오늘날 교리와 성약 138편이다.",
+    "refs": [
+      "교성 138"
+    ],
+    "received": [
+      {
+        "ref": "교성 138",
+        "date": "1918년 10월 3일",
+        "where": "유타 주 솔트레이크시티"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 138편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/138?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 죽은 자의 구속에 관한 시현(교리와 성약 138편)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/vision-of-the-redemption-of-the-dead?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 13장 “구원의 상속자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/13-heirs-of-salvation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-priesthood-revelation-1978",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1978,
+      1978
+    ],
+    "title": "신권에 관한 계시 (공식 선언 2)",
+    "text": "1978년 6월 초 제일회장단은 스펜서 더블류 킴볼 회장이 신권과 성전 축복을 교회의 합당한 모든 남성 회원에게 주라는 계시를 받았다고 발표했다. 킴볼 회장은 성전에서 오래 기도한 뒤 이 계시를 받았고, 보좌들과 십이사도 정원회가 만장일치로 승인했다. 1978년 9월 30일 반연차 대회에서 성도들은 이를 주님의 뜻으로 받아들였다.",
+    "refs": [
+      "공식 선언 2"
+    ],
+    "received": [
+      {
+        "ref": "공식 선언 2",
+        "date": "1978년 9월 30일",
+        "where": "유타 주 솔트레이크시티"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 공식 선언 2",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/2?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 신권 및 성전 제한",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/priesthood-and-temple-restriction?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 19장 “가족으로 하나가 될 거란다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/19-united-as-a-family?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "52-y98r2ZYs",
+        "title": "Be One - A Celebration of the Revelation on the Priesthood",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-manifesto-1890",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1890,
+      1890
+    ],
+    "title": "성명서 (공식 선언 1)",
+    "text": "윌포드 우드럽 회장은 1890년 9월 24일 자 성명서에서 교회가 새로 행하는 복수결혼을 허용하지 않는다고 발표했다. 1890년 10월 6일 솔트레이크시티의 반연차 대회에서 성도들은 이 선언을 권세 있는 것으로 받아들였다. 이로써 교회 내의 복수결혼은 종료되었다.",
+    "refs": [
+      "공식 선언 1"
+    ],
+    "received": [
+      {
+        "ref": "공식 선언 1",
+        "date": "1890년 10월 6일",
+        "where": "유타 주 솔트레이크시티"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 공식 선언 1",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/1?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 성명서",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/manifesto?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 40장 “옳은 일”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/40-the-right-thing?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-crickets-and-gulls",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1848,
+      1848
+    ],
+    "title": "메뚜기 떼와 갈매기",
+    "text": "1848년 5월 말 솔트레이크밸리의 첫 농작물에 메뚜기 떼가 덮쳤다. 개척자들은 한 달 넘게 빗자루와 막대기 등으로 맞서며 도움을 간구했다. 6월 초 캘리포니아 갈매기 떼가 날아와 메뚜기를 잡아먹어 피해가 줄었다. 교회 역사 주제는 그해 늦서리와 관개 부족도 큰 걱정거리였다고 덧붙인다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 메뚜기 떼와 갈매기",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/crickets-and-seagulls?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-tabernacle-dedication",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1867,
+      1867
+    ],
+    "title": "솔트레이크 태버내클 헌납",
+    "text": "브리검 영과 교회 지도자들은 1863년 무렵 더 나은 좌석과 음향, 큰 오르간을 갖춘 새 태버내클을 계획했다. 1867년 템플스퀘어의 새 솔트레이크 태버내클이 헌납될 때 150명의 합창단이 노래했고, 합창단은 곧 그 건물의 이름으로 불리게 되었다. 이곳에서 연차 대회와 연주회가 열렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 태버내클 합창단",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/tabernacle-choir?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-temple-vision-137",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "커틀랜드 성전에서 본 해의 왕국 시현",
+    "text": "1836년 1월 21일 커틀랜드 성전에서 당시까지 계시된 엔다우먼트 의식을 행하던 중 조셉 스미스는 해의 왕국을 보는 시현을 받았다(교리와 성약 137편). 그는 그곳에서 교회가 조직되기 몇 해 전에 세상을 떠난 형 앨빈을 보았다. 이 시현에서 복음을 알지 못하고 죽었으나 허락되었더라면 받아들였을 사람들도 해의 왕국의 상속자가 된다는 죽은 자를 위한 구원의 교리가 계시되었다.",
+    "refs": [
+      "교성 137"
+    ],
+    "received": [
+      {
+        "ref": "교성 137",
+        "date": "1836년 1월 21일",
+        "where": "오하이오 주 커틀랜드 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 137편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/137?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 죽은 자를 위한 침례",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/baptism-for-the-dead?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-school-of-prophets",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "휘트니 상점의 선지자 학교와 지혜의 말씀",
+    "text": "1833년 1월 22일 커틀랜드의 뉴얼 케이 휘트니 상점 위층에서 선지자 학교의 첫 모임이 열렸다(교리와 성약 88편의 지시). 수업 중 담배 연기와 얼룩을 걱정한 에머 스미스의 말을 계기로 조셉이 주님께 여쭈었고, 1833년 2월 27일 지혜의 말씀(교리와 성약 89편)을 받았다.",
+    "refs": [
+      "교성 88:119",
+      "교성 89"
+    ],
+    "received": [
+      {
+        "ref": "교성 89",
+        "date": "1833년 2월 27일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 선지자 학교",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/school-of-the-prophets?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 지혜의 말씀(교리와 성약 89편)",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/word-of-wisdom-dc-89?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 88편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 89편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/89?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 15장 “거룩한 곳”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "6qASKslipXc",
+        "title": "Chapter 31: The Word of Wisdom (February 1833)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-safety-society",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1836,
+      1837
+    ],
+    "title": "커틀랜드 세이프티 소사이어티",
+    "text": "1836년 11월 2일 조셉 스미스와 시드니 리그돈을 임원으로 커틀랜드 세이프티 소사이어티가 설립되었다. 주 의회의 인가를 얻지 못한 채 1837년 1월 영업을 시작했으나 1837년 공황 속에 어려움을 겪다 8월에 운영을 멈추었다. 많은 성도가 재정난을 겪었고, 이 시련은 교회 안의 분쟁과 배도로 이어졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 세이프티 소사이어티",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-safety-society?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 23장 “어떠한 덫이 놓일지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "ITz2GGX9m-g",
+        "title": "Chapter 41: Trouble in Kirtland: 1837-1838",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 15
+      }
+    ]
+  },
+  {
+    "id": "dc-hauns-mill-massacre",
+    "placeId": "hauns-mill-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "혼즈밀 대학살",
+    "text": "1838년 10월 30일 무장한 미주리 민병대가 숄크리크 강변의 작은 정착촌 혼즈밀을 습격했다. 여자와 아이들 대부분은 숲으로 피했으나 대장간에 몸을 숨긴 남자와 소년들이 총격을 받아 후기 성도 17명이 죽고 12~15명이 다쳤다. 근절령이 내려진 지 사흘 뒤의 일이었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 혼즈밀 대학살",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hawns-mill-massacre?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 30장 “천사처럼 싸우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/30-fight-like-angels?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "trZd4tKfjcE",
+        "title": "Chapter 45: More Mobs in Missouri (1838–1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 57
+      }
+    ]
+  },
+  {
+    "id": "dc-relief-society-organized",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1842,
+      1842
+    ],
+    "title": "여성 상호부조회 조직",
+    "text": "1842년 3월 17일 여성 스무 명이 나부에 있는 조셉 스미스의 붉은 벽돌 상점 위층 회의실에 모였다. 에머 스미스가 만장일치로 회장에 선출되었고, 세라 엠 클리블랜드와 엘리자베스 앤 휘트니를 보좌로 택했다. 조셉은 이 조직을 신권의 방식에 따라 세웠다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부의 여성 상호부조회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/female-relief-society-of-nauvoo?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 37장 “우리는 그들을 시험하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/37-we-will-prove-them?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "iTjO5AHpMVY",
+        "title": "Chapter 52: The Relief Society: March 1842",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-king-follett-discourse",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "킹 폴레트 설교",
+    "text": "1844년 4월 7일 나부 대회에서 조셉 스미스는 사고로 세상을 떠난 회원 킹 폴레트의 가족과 친구들의 요청으로 죽은 자에 관해 말씀했다. 그의 생전 마지막 대회 설교였다. 그는 하나님의 성품과 인간의 영원한 진보에 관해 가르쳤고, 여러 사람이 남긴 기록으로 설교가 전해진다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 킹 폴레트 설교",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/king-follett-discourse?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-nauvoo-expositor",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "나부 익스포지터 사건",
+    "text": "1844년 6월 7일 교회를 떠난 사람들이 교회에 적대적인 신문 나부 익스포지터를 펴냈다. 6월 10일 나부 시의회는 이 신문을 사회적 해악으로 보고 폐간을 결정했고, 보안관이 이끄는 사람들이 인쇄기를 부수었다. 이 일로 토머스 포드 주지사는 조셉 스미스가 카테지에서 재판을 받아야 한다고 결정했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부 익스포지터",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-expositor?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "jLDHYxYE3h0",
+        "title": "Chapter 56: More Trouble for the Saints: 1843-1844",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 65
+      }
+    ]
+  },
+  {
+    "id": "dc-succession-meeting-1844",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "1844년 8월 8일 승계 모임",
+    "text": "조셉과 하이럼 스미스가 순교한 뒤 누가 교회를 이끌지 불확실했다. 1844년 8월 8일 오전 시드니 리그돈이 모임을 주재했고, 그날 오후 모임에서 브리검 영은 성도들에게 십이사도를 교회의 지도자로 지지해 달라고 요청했다. 성도들은 십이사도를 지지했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 교회 지도자 승계",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/succession-of-church-leadership?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "R0KfF0tm18w",
+        "title": "Chapter 58: A New Leader for the Church: July-August 1844",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-st-george-temple-dedication",
+    "placeId": "st-george-ut",
+    "collection": "history",
+    "year": [
+      1877,
+      1877
+    ],
+    "title": "세인트조지 성전 헌납과 죽은 자를 위한 첫 엔다우먼트",
+    "text": "1877년 1월 1일 1,200여 명이 모인 가운데 세인트조지 성전의 완공된 부분이 헌납되었다. 그전까지 성도들은 산 자를 위한 엔다우먼트만 행했으나, 1월 9일 이곳에서 첫 죽은 자를 위한 침례가, 이틀 뒤에는 죽은 자를 위한 첫 엔다우먼트가 행해졌다. 윌포드 우드럽은 이 성전의 첫 성전장으로 봉사했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 28장 “인자가 오실 때까지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/28-until-the-coming-of-the-son-of-man?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 윌포드 우드럽",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/wilford-woodruff?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-snow-tithing-st-george",
+    "placeId": "st-george-ut",
+    "collection": "history",
+    "year": [
+      1899,
+      1899
+    ],
+    "title": "로렌조 스노우의 십일조 설교",
+    "text": "1899년 5월 로렌조 스노우 회장은 영이 가라 했다며 483킬로미터 떨어진 세인트조지로 갔다. 5월 17일 세인트조지 태버내클에서 성도들에게 말씀을 전하며 십일조의 법을 다시 충실히 지키라고 권고했다. 이 권고는 교회의 재정 안정과 부채 청산으로 이어졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 5장 “필수적인 준비 사항”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 십일조",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/tithing?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-laie-temple",
+    "placeId": "laie-hi",
+    "collection": "history",
+    "year": [
+      1915,
+      1919
+    ],
+    "title": "라이에 성전 부지 헌납과 성전 헌납",
+    "text": "1915년 6월 1일 조셉 에프 스미스 회장은 라이에의 집회소 터를 태평양 제도 주민들이 성전 사업을 할 곳으로 즉석에서 헌납했다. 1919년 11월 히버 제이 그랜트 회장이 라이에 성전을 헌납했다. 유타 이오세파에 이주했던 하와이 성도들도 새 성전에서 봉사하려고 고향으로 돌아왔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 11장 “너무도 무거운”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/11-too-heavy?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-first-sister-missionaries",
+    "placeId": "liverpool",
+    "collection": "history",
+    "year": [
+      1898,
+      1898
+    ],
+    "title": "첫 독신 자매 선교사들의 도착",
+    "text": "1898년 4월 22일 이네즈 나이트와 제니 브림홀이 증기선으로 리버풀에 도착했다. 두 사람은 교회의 “여성 선교사”로 성별받은 최초의 독신 여성이었다. 그들은 올덤의 길거리 집회에서 설교한 뒤 첼트넘에서 봉사했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 5장 “필수적인 준비 사항”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-whitney-new-york-1832",
+    "placeId": "new-york-city",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "조셉 스미스와 뉴얼 케이 휘트니의 뉴욕 방문",
+    "text": "1832년 가을 조셉 스미스는 교리와 성약 84편의 지시에 따라 뉴얼 케이 휘트니와 함께 동부 도시들을 찾아 복음을 전하고 휘트니 상점의 물건을 샀다. 10월 13일 그는 뉴욕시 펄 스트리트의 호텔에서 에머에게 편지를 썼다. 이 편지는 이 여행에서 남아 있는 유일한 편지다.",
+    "refs": [
+      "교성 84:114"
+    ],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 13 October 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-13-october-1832/1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 15장 “거룩한 곳”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-turkish-mission",
+    "placeId": "constantinople",
+    "collection": "history",
+    "year": [
+      1884,
+      1889
+    ],
+    "title": "터키 선교부",
+    "text": "아르메니아 기독교인 하곱 바투기언의 요청으로 교회는 1884년 오스만 제국에 처음 진출했고, 스위스인 선교사 제이콥 스포리가 콘스탄티노플에서 일했다. 1887년 콘스탄티노플에서 페르디난드 힌츠의 간증을 들은 데크란 샤하비언이 침례를 받으며 아르메니아인들 사이에 복음이 퍼졌고, 아인타브와 알레포 등에 지부가 생겼다. 1889년 선교부 본부는 아인타브로 옮겨졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 터키 선교부",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/turkish-mission?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-ensign-peak",
+    "placeId": "ensign-peak-ut",
+    "collection": "history",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "엔사인피크에 오르다",
+    "text": "1847년 7월 26일 오전 브리검 영은 성전 부지를 정한 뒤, 오후에 시현에서 본 곳이라며 분지 북쪽의 봉우리에 오르고자 했다. 윌포드 우드럽, 히버 킴볼, 윌라드 리차즈 등이 함께 올랐고, 일행은 이스라엘의 쫓겨난 자들이 하나의 기치 아래 모이리라는 이사야의 예언을 되새기며 그곳을 엔사인피크라 이름했다.",
+    "refs": [
+      "사 11:12"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 4장 “열방을 향해 기를 들어 올리고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/04-an-ensign-to-the-nations?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-crooked-river-battle",
+    "placeId": "crooked-river-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "크룩트 강 전투",
+    "text": "1838년 10월 24일 밤 남쪽 정착지가 습격당해 성도들이 포로로 잡혀 갔다는 소식에 찰스 리치와 사도 데이비드 더블류 패튼이 구조대를 꾸렸다. 75명으로 불어난 구조대는 25일 동트기 전 크룩트 강에 이르러 미주리 민병대와 충돌했다. 양측에서 사망자가 났고 패튼은 치명상을 입었다. 과장된 보고가 전해진 뒤 10월 27일 보그스 주지사는 근절령을 내렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 근절령",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/extermination-order?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-orange-conference",
+    "placeId": "orange-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "오렌지 대회와 교리와 성약 66편",
+    "text": "1831년 10월 25일 오하이오주 오렌지에서 중요한 대회가 시작되었다. 그 첫날 윌리엄 이 매클렐른의 요청으로 조셉 스미스가 주님께 여쭈어 교리와 성약 66편을 받았다.",
+    "refs": [
+      "교성 66"
+    ],
+    "received": [
+      {
+        "ref": "교성 66",
+        "date": "1831년 10월 25일",
+        "where": "오하이오 주 오렌지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 66편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/66?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-morley-burning",
+    "placeId": "morley-settlement-il",
+    "collection": "history",
+    "year": [
+      1845,
+      1845
+    ],
+    "title": "몰리 정착촌 방화",
+    "text": "1845년 9월 무장한 폭도들이 핸콕군 남서부의 몰리 정착촌에서 성도들의 집과 작업장에 불을 지르기 시작했다. 나부의 신문은 그린플레인스와 라이마 일대에서 가옥과 부속 건물 44채가 불탔다고 보도했다. 브리검 영은 나부 밖의 성도들에게 나부로 모이라고 했고, 이듬해 봄까지 일리노이를 떠나겠다고 포드 주지사에게 약속했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Nauvoo Neighbor, 1845년 9월 10일 (영문)",
+        "url": "https://byustudies.byu.edu/online-book/nauvoo-neighbor/2745"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Morley Settlement, Illinois (영문)",
+        "url": "https://www.josephsmithpapers.org/place/morley-settlement-illinois"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-iosepa-settlement",
+    "placeId": "iosepa-ut",
+    "collection": "history",
+    "year": [
+      1889,
+      1919
+    ],
+    "title": "이오세파 정착촌",
+    "text": "1889년 제일회장단은 하와이인 세 명이 포함된 위원회를 조직해 유타에 온 하와이 성도들이 살 곳을 찾게 했고, 솔트레이크시티 남서쪽 스컬밸리의 목장을 사들여 정착촌 이오세파를 세웠다. 1890년 8월 제일회장단이 1주년을 맞은 정착촌을 찾았다. 1919년 라이에 성전이 헌납되자 많은 이오세파 주민이 하와이로 돌아갔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 39장 “하나님의 손에 맡기고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/39-in-the-hands-of-god?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Iosepa (하와이, 영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/hawaii/stories-of-faith/hi-03-iosepa?lang=eng"
+      },
+      {
+        "label": "BYU · BYU Studies: “Iosepa: A Utah Home for Polynesians” (영문)",
+        "url": "https://byustudies.byu.edu/online-book/voyages-of-faith/iosepa-a-utah-home-for-polynesians"
+      }
+    ]
+  },
+  {
+    "id": "dc-mountain-meadows-massacre",
+    "placeId": "mountain-meadows-ut",
+    "collection": "history",
+    "year": [
+      1857,
+      1857
+    ],
+    "title": "마운틴 메도스 대학살",
+    "text": "1857년 9월 유타 전쟁의 긴장 속에서, 아칸소에서 캘리포니아로 가던 이주민 마차 행렬이 유타 남부의 마운틴 메도스에 머물렀다. 남부 유타에서 시민과 민병대의 지도자를 겸하던 지역 교회 지도자들은 이 행렬을 두고 일련의 비극적인 결정을 내렸다. 스테이크 회장이자 민병대 지도자였던 아이작 시 헤이트는 민병대 소령 존 디 리를 보내 공격을 지휘하게 했다. 후기 성도로 이루어진 민병대는 그들이 모은 파이우트족과 함께 행렬을 포위했고, 거짓 휴전의 백기로 이주민들을 원형 마차 대열 밖으로 끌어낸 뒤 120명을 살해했다. 어린아이 17명만 살아남았다. 이주민들을 건드리지 말라는 브리검 영의 서신은 학살 이틀 뒤에야 도착했다. 가담자 가운데 유죄 판결을 받아 처형된 사람은 존 디 리 한 명뿐이었다. 교회 역사 주제는 이 사건을 아마도 교회 역사상 가장 비극적인 사건이라고 부른다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 마운틴 메도스 대학살",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mountain-meadows-massacre?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 주제 에세이: 19세기 후기 성도들: 평화와 폭력",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/peace-and-violence-among-19th-century-latter-day-saints?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 18장 “늦었어, 너무 늦어 버렸어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/18-too-late-too-late?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-italy-dedicated",
+    "placeId": "torre-pellice",
+    "collection": "history",
+    "year": [
+      1850,
+      1850
+    ],
+    "title": "로렌조 스노우의 이탈리아 헌납",
+    "text": "1849년 이탈리아 선교 부름을 받은 사도 로렌조 스노우는 1850년 6월 제노바에 도착한 뒤 7월 토리노를 거쳐 왈도파 마을 토레 펠리체로 갔다. 1850년 9월 19일 그는 두 동료 선교사와 함께 토레 펠리체 위의 산에 올라 이탈리아를 복음 전파를 위해 헌납하고, 그 산을 “브리검 산”이라 불렀다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 2014년 6월: “Latter-day Saints in Italy: A Legacy of Faith” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2014/06/latter-day-saints-in-italy-a-legacy-of-faith?lang=eng"
+      },
+      {
+        "label": "BYU · RSC: Toronto 외, “Great Basin Kingdom, Kingdom of Sardinia, 1849–51” (영문)",
+        "url": "https://rsc.byu.edu/mormons-piazza/great-basin-kingdom-kingdom-sardinia-1849-51"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-aleppo-refuge",
+    "placeId": "aleppo",
+    "collection": "history",
+    "year": [
+      1921,
+      1921
+    ],
+    "title": "아르메니아 성도들의 알레포 피난",
+    "text": "1921년 선교부 회장 조셉 부스와 현지 지도자 모세스 힌도이안은 아인타브의 아르메니아 성도 53명의 여권을 마련했다. 성도들은 계속되는 비를 뚫고 나흘 동안 남쪽으로 110킬로미터 넘게 이동해 시리아 알레포에 무사히 도착했고, 그곳 지부와 합류했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 터키 선교부",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/turkish-mission?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-bear-river-massacre",
+    "placeId": "bear-river-id",
+    "collection": "history",
+    "year": [
+      1863,
+      1873
+    ],
+    "title": "베어리버강 학살과 새그위치",
+    "text": "1863년 1월 29일 패트릭 에드워드 코너 대령이 보낸 미국 군대가 베어리버강 근처에 있던 쇼숀족의 겨울 야영지를 기습해 남녀와 어린이 400명 가까이가 목숨을 잃었다. 쇼숀족 지도자 새그위치는 부상을 입고 살아남았으나 아내와 두 양아들을 잃었다. 군대를 안내한 사람 가운데 후기 성도도 있었다. 10년 뒤인 1873년 새그위치는 교회에 들어오기를 청했고, 선교사 조지 워싱턴 힐이 쇼숀족 101명에게 침례를 주었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 새그위치",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/sagwitch?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 27장 “마른 풀에 불붙듯이”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/27-fire-in-the-dry-grass?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "w4ueV4knWjY",
+        "title": "BYU Studies Podcast #25 - Voice from the Dust: A Shoshone Perspective on the Bear River Massacre",
+        "channel": "BYU Studies"
+      }
+    ]
+  },
+  {
+    "id": "dc-logan-temple-shoshone",
+    "placeId": "logan-ut",
+    "collection": "history",
+    "year": [
+      1884,
+      1885
+    ],
+    "title": "로건 성전과 쇼숀족 성도들",
+    "text": "새그위치와 쇼숀족 성도들은 로건 성전 건축을 도와 석재를 나르고 회반죽과 석회를 준비하며 수천 시간을 일했다. 1885년 봄 새그위치와 쇼숀족 성도 열여섯 명은 1년 전에 헌납된 로건 성전에서 나흘 동안 친척들을 위해 의식을 행했다. 교회 역사 주제는 그들이 베어리버강 학살에서 죽은 이들을 위해서도 의식을 행했다고 전한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 34장 “사악한 자들을 조금도 두려워할 것 없으니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/34-nothing-to-fear-from-the-wicked?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 새그위치",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/sagwitch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-manti-temple-dedication",
+    "placeId": "manti-ut",
+    "collection": "history",
+    "year": [
+      1888,
+      1888
+    ],
+    "title": "맨타이 성전 헌납",
+    "text": "1888년 5월 17일 윌포드 우드럽은 보안관들의 눈을 피해 밤에 도착한 맨타이 성전에서 해의 왕국실 제단에 무릎을 꿇고 성전을 헌납했다. 한 주 뒤 사도 로렌조 스노우가 공식 헌납식을 감리했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 37장 “은혜의 보좌를 향하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/37-to-the-throne-of-grace?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-hole-in-the-rock-descent",
+    "placeId": "hole-in-the-rock-ut",
+    "collection": "history",
+    "year": [
+      1879,
+      1880
+    ],
+    "title": "홀인더록 하강",
+    "text": "샌환 정착 선교 부름을 받은 개척자 약 250명은 1879~1880년 겨울 에스칼란테에서 출발했다. 포티마일 스프링에서 길이 끊기자 그들은 6주 동안 벼랑의 틈을 넓히고 절벽에 길을 덧대어 길이 550미터의 내리막길을 만들었다. 1880년 1월 26일 우마차들이 홀인더록을 내려갔고, 한 대도 잃지 않았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「프렌드」 2002년 11월: “About the Hole-in-the-Rock” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/2002/11/about-the-hole-in-the-rock?lang=eng"
+      },
+      {
+        "label": "교회 · 「엔사인」 2011년 7월: “Sand and Stone” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2011/07/sand-and-stone?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-bluff-founded",
+    "placeId": "bluff-ut",
+    "collection": "history",
+    "year": [
+      1880,
+      1880
+    ],
+    "title": "블러프 정착",
+    "text": "홀인더록에서 콜로라도강을 건넌 원정대는 사암 협곡과 절벽 사이로 193킬로미터의 길을 더 낸 끝에 1880년 4월 6일 샌환강 가에 도착했다. 6주로 잡았던 여정은 6개월이 걸렸다. 그들은 미루나무 통나무집을 짓고 정착촌을 블러프라 불렀다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 2011년 7월: “Sand and Stone” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2011/07/sand-and-stone?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-joseph-standing-killed",
+    "placeId": "varnell-ga",
+    "collection": "history",
+    "year": [
+      1879,
+      1879
+    ],
+    "title": "선교사 조셉 스탠딩의 순교",
+    "text": "1879년 7월 21일 오전 조지아주에서 선교하던 조셉 스탠딩과 동반자 러저 클로슨은 총과 몽둥이를 든 남자 여남은 명에게 붙잡혀 숲으로 끌려갔다. 스탠딩은 그곳에서 총에 맞아 숨졌고 클로슨은 살아남았다. BYU Studies는 이 일이 바넬스 스테이션에서 일어났다고 적으며, 남부에서 선교사들이 살해된 사건들에서 유죄 판결을 받은 사람은 아무도 없었다고 덧붙인다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "BYU · BYU Studies: “Chattanooga’s Southern Star: Mormon Window on the South, 1898–1900” (영문)",
+        "url": "https://byustudies.byu.edu/article/chattanoogas-southern-star-mormon-window-on-the-south-18981900"
+      },
+      {
+        "label": "교회 · 교회 역사 전기 데이터베이스: Joseph Standing (영문)",
+        "url": "https://history.churchofjesuschrist.org/chd/individual/joseph-standing-1854?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-chatburn-baptisms",
+    "placeId": "chatburn",
+    "collection": "history",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "채트번의 헛간 설교",
+    "text": "1837년 히버 시 킴볼은 채트번에서 초청을 받아 사람들이 모인 헛간의 큰 통 위에 서서 복음의 첫째 원리와 부활에 대해 설교했다. 설교가 끝나자 많은 사람이 침례를 청했고, 그는 그날 25명에게 침례를 주었다. 킴볼과 조셉 필딩은 이 지역에서 닷새 동안 약 110명에게 침례와 확인을 베풀었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: “Photo Essay: Church History Sites in Liverpool and the Ribble Valley” (영문)",
+        "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-british-isles/photo-essay-church-history-sites-liverpool-ribble-valley"
+      }
+    ]
+  },
+  {
+    "id": "dc-downham-baptisms",
+    "placeId": "downham",
+    "collection": "history",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "다운엄의 침례",
+    "text": "채트번에서 설교한 이튿날 아침 히버 시 킴볼은 이웃 마을 다운엄에서도 비슷한 환영을 받아 25~30명에게 침례를 주었다. 그날 저녁 채트번으로 돌아오자 모인 사람이 너무 많아 그는 돌담 위에 서서 야외에서 설교했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: “Photo Essay: Church History Sites in Liverpool and the Ribble Valley” (영문)",
+        "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-british-isles/photo-essay-church-history-sites-liverpool-ribble-valley"
+      }
+    ]
+  },
+  {
+    "id": "dc-saluda-explosion",
+    "placeId": "lexington-mo",
+    "collection": "history",
+    "year": [
+      1852,
+      1852
+    ],
+    "title": "증기선 설루다호 폭발",
+    "text": "1852년 4월 9일 성도 이주민 100명 가까이를 태우고 세인트루이스에서 카운슬블러프스로 가던 미주리강 증기선 설루다호가 렉싱턴에서 출항하려다 보일러가 폭발했다. 성도 사망자는 자료에 따라 20여 명에서 29명으로 다르다. 살아남은 많은 이주민은 케인스빌에 이르러 일라이 비 켈시 부대와 함께 서부로 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Hartley, “The Closedown of LDS Iowa Settlements in 1852” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-closedown-of-lds-iowa-settlements-in-1852-that-completed-the-nauvoo-exodus-and-jampacked-the-mormon-trail"
+      },
+      {
+        "label": "교회 · 「엔사인」 2001년 10월: “Sturdy Shoes and a Waterproof Tent” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2001/10/sturdy-shoes-and-a-waterproof-tent?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-las-vegas-mission",
+    "placeId": "las-vegas-nv",
+    "collection": "history",
+    "year": [
+      1855,
+      1857
+    ],
+    "title": "라스베이거스 선교부",
+    "text": "1855년 파이우트족에게 복음을 전하고 농사와 평화로운 생활 방식을 가르치기 위해 라스베이거스 선교부가 세워졌고, 윌리엄 브링허스트가 회장으로 봉사했다. 선교사들은 많은 파이우트족을 개종시키고 그들을 위한 농장을 일구었다. 1856년 납 채굴 선교가 더해졌으나 성과가 적었고, 1857년 대부분이 유타로 돌아갔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 전기 데이터베이스: Las Vegas Mission (영문)",
+        "url": "https://history.churchofjesuschrist.org/chd/organization/mission/las-vegas-1855"
+      },
+      {
+        "label": "BYU · Encyclopedia of Mormonism: “Nevada, Pioneer Settlements in” (영문)",
+        "url": "https://eom.byu.edu/index.php/Nevada,_Pioneer_Settlements_in"
+      }
+    ]
+  },
+  {
+    "id": "dc-julia-ann-wreck",
+    "placeId": "manuae-scilly",
+    "collection": "history",
+    "year": [
+      1855,
+      1855
+    ],
+    "title": "이주선 줄리아 앤호 난파",
+    "text": "1855년 9월 7일 시드니를 떠나 샌프란시스코로 가던 줄리아 앤호가 10월 3일 밤(국제 기준) 실리 환초의 산호초에 부서졌다. 후기 성도 이주민 가운데 여성 두 명과 어린이 세 명이 익사했다. 살아남은 사람들은 무인도에서 두 달 가까이 버틴 끝에 12월 초 범선 에마 패커호에 구조되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Devitry-Smith, “The Wreck of the Julia Ann” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-wreck-of-the-julia-ann"
+      },
+      {
+        "label": "교회 · 세계사: Australia Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-circleville-massacre",
+    "placeId": "circleville-ut",
+    "collection": "history",
+    "year": [
+      1866,
+      1866
+    ],
+    "title": "서클빌 학살",
+    "text": "블랙 호크 전쟁 중이던 1866년 봄, 서클빌의 교회 회원들이 평화롭게 살던 파이우트족 스무 명가량을 블랙 호크의 첩자로 의심해 붙잡아 가두었다. 몇 사람이 탈출하려 하자 정착민들은 그들을 쏘고 남은 포로들도 살해했으며, 여자와 어느 정도 자란 아이들도 예외가 아니었다. 브리검 영은 이 폭력을 강하게 규탄하며, 무고한 인디언을 쏜 사람은 살인죄를 저지른 것이라고 말했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 23장 “조화로운 하나의 무리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 주제 에세이: 19세기 후기 성도들: 평화와 폭력",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/peace-and-violence-among-19th-century-latter-day-saints?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-pratt-columbia-escape",
+    "placeId": "columbia-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1839
+    ],
+    "title": "팔리 피 프랫의 컬럼비아 탈옥",
+    "text": "1838년 몰몬 미주리 전쟁 뒤 팔리 피 프랫은 미주리 주민들과 맞서 싸웠다는 이유로 체포되었다. 그는 리치몬드와 컬럼비아의 감옥에서 몇 달을 보낸 뒤 1839년 탈옥해 일리노이에 있던 성도들의 본대와 합류했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-harkers-island-1906",
+    "placeId": "harkers-island-nc",
+    "collection": "history",
+    "year": [
+      1906,
+      1906
+    ],
+    "title": "하커스섬 집회소 방화",
+    "text": "1894년 11월 이후 5년 동안 노스캐롤라이나에서는 700명 가까이 침례를 받고 집회소 일곱 채가 세워졌으나, 교회에 대한 반대는 사그라지지 않았다. 1906년 하커스섬에 새로 완공된 집회소가 폭도에게 불탔고 선교사들은 섬에서 쫓겨났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 뉴스룸: USA-North Carolina (영문)",
+        "url": "https://newsroom.churchofjesuschrist.org/country/usa-north-carolina"
+      }
+    ]
+  },
+  {
+    "id": "dc-pioneers-scotts-bluff",
+    "placeId": "scotts-bluff-ne",
+    "collection": "history",
+    "year": [
+      1847,
+      1847
+    ],
+    "title": "스코츠블러프 부근에서의 책망",
+    "text": "1847년 5월 27일 개척자 선발대는 스코츠블러프로 불리는 절벽 지대에 이르렀다. 5월 29일 브리검 영은 며칠 동안 카드놀이와 경박한 행동에 빠진 대원들을 꾸짖으며 이대로라면 더 가지 않겠다고 말했다. 이튿날 대원들은 금식하며 기도하고 잘못을 고백하는 모임을 가졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: Journey West, Journal 5 (윌리엄 클레이턴 일기, 영문)",
+        "url": "https://rsc.byu.edu/journey-west/journal-5"
+      }
+    ]
+  },
+  {
+    "id": "dc-harris-anthon",
+    "placeId": "new-york-city",
+    "collection": "history",
+    "year": [
+      1828,
+      1828
+    ],
+    "title": "마틴 해리스가 학자들을 찾아감",
+    "text": "1828년 2월 마틴 해리스는 판에 쓰인 문자 몇 개를 옮겨 적어 뉴욕시로 갔다. 그는 고대 미대륙 문화 학자 새뮤얼 엘 미칠과 컬럼비아 컬리지의 젊은 교수 찰스 안톤을 만났다. 해리스는 안톤이 문자가 진짜라는 증서를 써 주었다가 판을 얻은 경위를 듣고 찢었다고 전했으나, 안톤은 나중에 이를 부인했다. 해리스는 번역의 일이 조셉에게 달려 있다는 확신을 품고 하모니로 돌아왔다.",
+    "refs": [
+      "조역 1:63–65"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 학자들을 찾아간 마틴 해리스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/martin-harriss-consultations-with-scholars?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 5장 “모든 것을 잃다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "IYMg6xWsj-g",
+        "title": "Chapter 4: Martin Harris and the Lost Pages: 1827-1828",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-2",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1823,
+      1823
+    ],
+    "title": "교리와 성약 2편 — 모로나이가 전한 말씀",
+    "text": "1823년 9월 21일 저녁 맨체스터에 있던 부친의 집에서 천사 모로나이가 조셉 스미스에게 한 말씀 가운데 일부를 옮긴 편이다. 머리말은 모로나이를 몰몬경 기록을 만든 역사가들 가운데 마지막 사람으로 소개한다.",
+    "refs": [
+      "교성 2"
+    ],
+    "received": [
+      {
+        "ref": "교성 2",
+        "date": "1823년 9월 21일 저녁",
+        "where": "뉴욕 주 맨체스터에 있는 선지자의 부친의 집"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 2편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/2?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "YVIa8lnqejs",
+        "title": "Chapter 3: The Angel Moroni and the Gold Plates: 1823-1827",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-4",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 4편 — 조셉 스미스 일세에게 주신 계시",
+    "text": "1829년 2월 하모니에서 선지자를 통해 그의 아버지 조셉 스미스 일세에게 주어진 계시로, 주님의 일에 봉사하려는 사람에게 필요한 자질을 다룬다.",
+    "refs": [
+      "교성 4"
+    ],
+    "received": [
+      {
+        "ref": "교성 4",
+        "date": "1829년 2월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 4편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/4?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-5",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 5편 — 마틴 해리스의 요청",
+    "text": "1829년 3월 마틴 해리스의 요청으로 받은 계시이다. 금판에 관한 증거를 원한 그에게 주어졌으며, 몰몬경의 세 증인에 관한 내용을 담고 있다.",
+    "refs": [
+      "교성 5"
+    ],
+    "received": [
+      {
+        "ref": "교성 5",
+        "date": "1829년 3월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 5편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/5?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-6",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 6편 — 올리버 카우드리가 서기가 되다",
+    "text": "1829년 4월 7일 올리버 카우드리가 몰몬경 번역 서기로 일하기 시작한 뒤, 선지자가 우림과 둠밈을 통해 여쭈어 받은 응답이다. 머리말은 올리버가 그 전에 이미 판에 관한 선지자의 증언이 참되다는 나타내심을 받았다고 적는다.",
+    "refs": [
+      "교성 6"
+    ],
+    "received": [
+      {
+        "ref": "교성 6",
+        "date": "1829년 4월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 6편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-7",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 7편 — 사도 요한에 관한 물음",
+    "text": "조셉 스미스와 올리버 카우드리가 우림과 둠밈을 통해 사랑받던 제자 요한이 아직 육체로 머물러 있는지를 물었을 때 받은 계시이다. 머리말은 이를 요한이 양피지에 기록해 감춘 기록의 번역이라고 설명한다.",
+    "refs": [
+      "교성 7"
+    ],
+    "received": [
+      {
+        "ref": "교성 7",
+        "date": "1829년 4월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 7편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/7?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-8",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 8편 — 번역하는 은사를 구한 올리버",
+    "text": "서기로 일하던 올리버 카우드리가 번역하는 은사를 받기 원하자, 1829년 4월 하모니에서 그에게 주어진 계시이다.",
+    "refs": [
+      "교성 8"
+    ],
+    "received": [
+      {
+        "ref": "교성 8",
+        "date": "1829년 4월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 8편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-9",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 9편 — 올리버 카우드리에게 주신 권면",
+    "text": "1829년 4월 올리버 카우드리에게 주어진 계시이다. 머리말에 따르면 그는 인내하라는 훈계를 받았고, 당분간 번역을 시도하기보다 구술을 받아 적는 일에 만족하라는 권면을 받았다.",
+    "refs": [
+      "교성 9"
+    ],
+    "received": [
+      {
+        "ref": "교성 9",
+        "date": "1829년 4월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 9편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/9?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-10",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1828,
+      1828
+    ],
+    "title": "교리와 성약 10편 — 잃어버린 원고를 둘러싼 계획",
+    "text": "1828년 여름 하모니에서 받은 계시로, 마틴 해리스가 맡았다가 잃어버린 116쪽의 원고를 악인들이 고쳐 번역자를 불신하게 하려던 계획을 다룬다. 머리말은 몰몬의 말씀 1:3–7과 함께 읽도록 안내한다.",
+    "refs": [
+      "교성 10"
+    ],
+    "received": [
+      {
+        "ref": "교성 10",
+        "date": "1828년 여름",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 10편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/10?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "IYMg6xWsj-g",
+        "title": "Chapter 4: Martin Harris and the Lost Pages: 1827-1828",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-11",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 11편 — 하이럼 스미스에게 주신 계시",
+    "text": "1829년 5월 하모니에서 선지자의 형 하이럼 스미스에게 주어진 계시로, 조셉이 우림과 둠밈을 통해 여쭈어 받았다. 머리말은 이 계시를 아론 신권이 회복된 뒤에 받은 것으로 본다.",
+    "refs": [
+      "교성 11"
+    ],
+    "received": [
+      {
+        "ref": "교성 11",
+        "date": "1829년 5월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 11편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/11?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HbEdH9OMZwQ",
+        "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-12",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 12편 — 조셉 나이트 일세에게 주신 계시",
+    "text": "번역이 이어지도록 여러 차례 물질로 도운 조셉 나이트 일세의 요청에 따라, 1829년 5월 하모니에서 선지자가 여쭈어 받은 계시이다.",
+    "refs": [
+      "교성 12"
+    ],
+    "received": [
+      {
+        "ref": "교성 12",
+        "date": "1829년 5월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 12편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/12?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HbEdH9OMZwQ",
+        "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-18",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 18편 — 멜기세덱 신권에 관한 간구",
+    "text": "1829년 6월 페이에트에서 선지자, 올리버 카우드리, 데이비드 휘트머에게 주어진 계시이다. 머리말은 아론 신권을 받을 때 약속된 멜기세덱 신권에 관해 알기를 구한 데 대한 응답이라고 설명한다.",
+    "refs": [
+      "교성 18"
+    ],
+    "received": [
+      {
+        "ref": "교성 18",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 18편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-19",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 19편 — 마틴 해리스에게 주신 계명",
+    "text": "1830년 3월 맨체스터에서 받은 계시이다. 선지자는 자신의 역사에서 이를 마틴 해리스에게 주신 계명이라고 소개했다.",
+    "refs": [
+      "교성 19"
+    ],
+    "received": [
+      {
+        "ref": "교성 19",
+        "date": "1830년 3월",
+        "where": "뉴욕 주 맨체스터"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 19편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-20",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 20편 — 교회 조직과 다스림",
+    "text": "1830년 4월에 받은 교회 조직과 다스림에 관한 계시이다. 선지자는 이 계시가 교회를 조직할 정확한 날짜를 알려 주었다고 기록했다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 20"
+    ],
+    "received": [
+      {
+        "ref": "교성 20",
+        "date": "1830년 4월"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 20편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/20?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "WyFM6i_YKCA",
+        "title": "Chapter 9: Organization of the Church of Jesus Christ: 6 April 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-22",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 22편 — 다시 침례를 받는 일",
+    "text": "1830년 4월 맨체스터에서 받은 계시로, 이전에 침례를 받은 사람들이 다시 침례받지 않고 교회에 들어오기를 원한 일에 대한 응답이다.",
+    "refs": [
+      "교성 22"
+    ],
+    "received": [
+      {
+        "ref": "교성 22",
+        "date": "1830년 4월",
+        "where": "뉴욕 주 맨체스터"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 22편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-23",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 23편 — 다섯 사람의 의무",
+    "text": "올리버 카우드리, 하이럼 스미스, 새뮤얼 에이치 스미스, 조셉 스미스 일세, 조셉 나이트 일세가 각자의 의무를 간절히 알고자 하여, 1830년 4월 맨체스터에서 선지자가 여쭈어 받은 계시이다.",
+    "refs": [
+      "교성 23"
+    ],
+    "received": [
+      {
+        "ref": "교성 23",
+        "date": "1830년 4월",
+        "where": "뉴욕 주 맨체스터"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 23편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/23?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-sections-24-26",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 24–26편 — 박해 속에 주신 세 계시",
+    "text": "1830년 7월 하모니에서 받은 세 편의 계시이다. 24편 머리말은 교회가 조직된 지 넉 달이 채 안 되어 박해가 심해져 지도자들이 잠시 몸을 피해야 했고, 그들을 강화하고 가르치려고 이 세 계시가 주어졌다고 설명한다. 25편은 선지자의 아내 에머 스미스에 관한 계시이다.",
+    "refs": [
+      "교성 24",
+      "교성 25",
+      "교성 26"
+    ],
+    "received": [
+      {
+        "ref": "교성 24",
+        "date": "1830년 7월",
+        "where": "펜실베이니아 주 하모니"
+      },
+      {
+        "ref": "교성 25",
+        "date": "1830년 7월",
+        "where": "펜실베이니아 주 하모니"
+      },
+      {
+        "ref": "교성 26",
+        "date": "1830년 7월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 24편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 25편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 26편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/26?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "nvlpoCwdHpY",
+        "title": "Chapter 13: Joseph and Emma: July 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-27",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 27편 — 성찬에 관한 계시",
+    "text": "1830년 8월 성찬 모임에 쓸 포도주를 구하러 나섰던 조셉 스미스가 하늘의 사자를 만나 받은 계시이다. 일부는 그때 기록되었고 나머지는 9월에 기록되었다. 오늘날 교회는 성찬에 포도주 대신 물을 쓴다.",
+    "refs": [
+      "교성 27"
+    ],
+    "received": [
+      {
+        "ref": "교성 27",
+        "date": "1830년 8월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 27편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-28",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 28편 — 하이럼 페이지의 돌",
+    "text": "하이럼 페이지가 돌 하나의 도움으로 시온의 건설과 교회의 질서에 관한 계시를 받는다고 주장해 몇몇 회원과 올리버 카우드리까지 영향을 받자, 대회 직전 선지자가 여쭈어 받은 계시로 올리버 카우드리에게 주어졌다.",
+    "refs": [
+      "교성 28"
+    ],
+    "received": [
+      {
+        "ref": "교성 28",
+        "date": "1830년 9월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 28편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/28?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "qo6TFmiqYoI",
+        "title": "Chapter 14: The Prophet and Revelations for the Church: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-29",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 29편 — 여섯 장로 앞에서 주신 계시",
+    "text": "1830년 9월 26일에 시작된 대회 며칠 전, 페이에트에 모인 여섯 장로 앞에서 받은 계시이다.",
+    "refs": [
+      "교성 29"
+    ],
+    "received": [
+      {
+        "ref": "교성 29",
+        "date": "1830년 9월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 29편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/29?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "qo6TFmiqYoI",
+        "title": "Chapter 14: The Prophet and Revelations for the Church: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-30",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 30편 — 휘트머 형제들에게 주신 계시",
+    "text": "1830년 9월 페이에트에서 열린 사흘간의 대회가 끝나고 장로들이 흩어지기 전에 데이비드 휘트머, 피터 휘트머 이세, 존 휘트머에게 주어진 계시이다. 원래 세 편으로 출판되었으나 1835년판에서 선지자가 한 편으로 묶었다.",
+    "refs": [
+      "교성 30"
+    ],
+    "received": [
+      {
+        "ref": "교성 30",
+        "date": "1830년 9월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 30편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/30?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "D8Upvw3MrOA",
+        "title": "Chapter 15: A Mission to the Lamanites: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-31",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 31편 — 토머스 비 마쉬에게 주신 계시",
+    "text": "1830년 9월 교회 대회가 끝난 직후 토머스 비 마쉬에게 주어진 계시이다. 그는 그달 초 침례를 받고 장로로 성임되었다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 31"
+    ],
+    "received": [
+      {
+        "ref": "교성 31",
+        "date": "1830년 9월"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 31편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/31?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-32",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 32편 — 팔리 피 프랫과 지바 피터슨의 부름",
+    "text": "몰몬경에 예언된 레이맨인의 축복을 알게 된 장로들이 서부의 인디언 부족들에게 장로들을 보내야 할지 여쭌 뒤, 1830년 10월 팔리 피 프랫과 지바 피터슨에게 주어진 계시이다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 32"
+    ],
+    "received": [
+      {
+        "ref": "교성 32",
+        "date": "1830년 10월"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "D8Upvw3MrOA",
+        "title": "Chapter 15: A Mission to the Lamanites: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-33",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 33편 — 에즈라 테이어와 노드롭 스위트",
+    "text": "1830년 10월 페이에트에서 에즈라 테이어와 노드롭 스위트에게 주어진 계시이다.",
+    "refs": [
+      "교성 33"
+    ],
+    "received": [
+      {
+        "ref": "교성 33",
+        "date": "1830년 10월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 33편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-34",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 34편 — 올슨 프랫에게 주신 계시",
+    "text": "1830년 11월 4일 피터 휘트머 일세의 집에서 열아홉 살의 올슨 프랫에게 주어진 계시이다. 그는 여섯 주 전 형 팔리 피 프랫에게서 회복된 복음을 처음 듣고 침례를 받았다.",
+    "refs": [
+      "교성 34"
+    ],
+    "received": [
+      {
+        "ref": "교성 34",
+        "date": "1830년 11월 4일",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 34편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-35",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 35편 — 시드니 리그돈이 서기로 부름받다",
+    "text": "1830년 12월 시드니 리그돈과 에드워드 파트리지가 오하이오에서 온 직후 받은 계시이다. 머리말에 따르면 선지자는 거의 매일 성경 번역에 매달려 있었고, 시드니 리그돈이 이 일의 서기로 부름받았다.",
+    "refs": [
+      "교성 35"
+    ],
+    "received": [
+      {
+        "ref": "교성 35",
+        "date": "1830년 12월",
+        "where": "뉴욕 주 페이에트 또는 그 근처"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 35편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/35?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "tDff4fUf3fo",
+        "title": "Chapter 16: Joseph Smith and Sidney Rigdon Learn about Zion: 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-36",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 36편 — 에드워드 파트리지에게 주신 계시",
+    "text": "1830년 12월 페이에트 근처에서 에드워드 파트리지에게 주어진 계시이다. 선지자는 그를 경건의 모범이자 주의 위대한 사람 가운데 하나로 평했다.",
+    "refs": [
+      "교성 36"
+    ],
+    "received": [
+      {
+        "ref": "교성 36",
+        "date": "1830년 12월",
+        "where": "뉴욕 주 페이에트 근처"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 36편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/36?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-39",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 39편 — 제임스 코빌에게 주신 계시",
+    "text": "1831년 1월 5일 페이에트에서 약 40년 동안 침례교회 목사였던 제임스 코빌에게 주어진 계시이다. 그는 선지자를 통해 받는 명령에 순종하기로 성약했다.",
+    "refs": [
+      "교성 39"
+    ],
+    "received": [
+      {
+        "ref": "교성 39",
+        "date": "1831년 1월 5일",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 39편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/39?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-40",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 40편 — 제임스 코빌이 돌아선 뒤",
+    "text": "제임스 코빌이 받은 말씀을 따르지 않고 이전의 원리와 사람들에게 돌아가자, 1831년 1월 페이에트에서 선지자와 시드니 리그돈에게 주어진 계시이다.",
+    "refs": [
+      "교성 40"
+    ],
+    "received": [
+      {
+        "ref": "교성 40",
+        "date": "1831년 1월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 40편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/40?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-41",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 41편 — 커틀랜드 지부와 감독의 지명",
+    "text": "1831년 2월 4일 커틀랜드에서 교회에 주어진 계시로, 에드워드 파트리지가 교회의 감독으로 지명되었다. 이 무렵 커틀랜드 지부는 회원이 빠르게 늘고 있었고, 선지자는 이상한 생각과 거짓 영이 일부 회원 사이에 들어왔다고 기록했다.",
+    "refs": [
+      "교성 41"
+    ],
+    "received": [
+      {
+        "ref": "교성 41",
+        "date": "1831년 2월 4일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 41편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/41?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GFR0OJNe4lc",
+        "title": "Chapter 17: The First Bishops of the Church: February and December 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-42",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 42편 — 교회의 율법",
+    "text": "1831년 2월 9일 열두 장로가 있는 자리에서 받은 계시로, 율법이 오하이오에서 주어지리라는 이전 약속(교리와 성약 38:32)이 이루어진 것이다. 선지자는 이를 교회의 율법을 담은 계시라고 불렀다.",
+    "refs": [
+      "교성 42"
+    ],
+    "received": [
+      {
+        "ref": "교성 42",
+        "date": "1831년 2월 9일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 42편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/42?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "M5pvqhHOkYU",
+        "title": "Chapter 18: The Law of the Church: 9 February 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-43",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 43편 — 거짓 계시자들에 관한 계시",
+    "text": "스스로 계시자라고 거짓 주장하는 사람들 때문에 몇몇 회원이 혼란을 겪던 1831년 2월, 장로들에게 주어진 계시이다. 전반부는 교회의 방침을, 후반부는 세상에 전할 경고를 다룬다.",
+    "refs": [
+      "교성 43"
+    ],
+    "received": [
+      {
+        "ref": "교성 43",
+        "date": "1831년 2월",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 43편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/43?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-44",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 44편 — 대회를 열라는 계시",
+    "text": "1831년 2월 하순 선지자와 시드니 리그돈에게 주어진 계시로, 교회는 이에 따라 6월 초에 대회를 열기로 했다.",
+    "refs": [
+      "교성 44"
+    ],
+    "received": [
+      {
+        "ref": "교성 44",
+        "date": "1831년 2월 하순",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 44편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/44?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-45",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 45편 — 거짓 소문 속에 주신 계시",
+    "text": "교회에 관한 거짓 소문과 어리석은 이야기가 출판되어 퍼지던 1831년 3월 7일, 커틀랜드에서 교회에 주어진 계시로 재림의 징조를 다룬다.",
+    "refs": [
+      "교성 45"
+    ],
+    "received": [
+      {
+        "ref": "교성 45",
+        "date": "1831년 3월 7일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 45편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/45?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "NNalljDgak4",
+        "title": "Chapter 19: The Second Coming of Jesus Christ",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-46",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 46편 — 모임의 관리와 영의 은사",
+    "text": "1831년 3월 8일 커틀랜드에서 교회에 주어진 계시로, 예배 모임을 관리하고 사회하는 문제와 영의 은사를 다룬다. 당시에는 회원과 열성적인 구도자만 모임에 참석하게 하는 관습이 어느 정도 퍼져 있었다.",
+    "refs": [
+      "교성 46"
+    ],
+    "received": [
+      {
+        "ref": "교성 46",
+        "date": "1831년 3월 8일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 46편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/46?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "TIk8dH6Bbfk",
+        "title": "Chapter 20: Gifts of the Spirit: 8 March 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-47",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 47편 — 존 휘트머, 교회 역사가로",
+    "text": "1831년 3월 8일 커틀랜드에서 받은 계시로, 그때까지 역사가 겸 기록자였던 올리버 카우드리에 이어 존 휘트머가 교회 역사가로 봉사하게 되었다.",
+    "refs": [
+      "교성 47"
+    ],
+    "received": [
+      {
+        "ref": "교성 47",
+        "date": "1831년 3월 8일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 47편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/47?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-48",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 48편 — 정착할 땅",
+    "text": "미국 동부의 회원들이 오하이오로 모여들던 1831년 3월, 성도들이 정착할 땅을 어떻게 얻을지 선지자가 여쭈어 받은 계시이다.",
+    "refs": [
+      "교성 48"
+    ],
+    "received": [
+      {
+        "ref": "교성 48",
+        "date": "1831년 3월",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 48편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/48?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-49",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 49편 — 셰이커교도에게 전한 계시",
+    "text": "1831년 3월 시드니 리그돈, 팔리 피 프랫, 레먼 코플리에게 주어진 계시로, 셰이커교의 몇 가지 기본 생각에 답한다. 세 사람은 클리블랜드 근처 셰이커 공동체에 가서 이를 읽어 주었으나 받아들여지지 않았다. 일부 역사 자료는 날짜를 1831년 5월로 적는다.",
+    "refs": [
+      "교성 49"
+    ],
+    "received": [
+      {
+        "ref": "교성 49",
+        "date": "1831년 3월",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 49편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/49?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-50",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 50편 — 영을 분별하는 일",
+    "text": "여러 다른 영의 나타남을 이해하지 못한 장로들이 이에 관해 물은 데 대한 응답으로 1831년 5월 커틀랜드에서 받은 계시이다.",
+    "refs": [
+      "교성 50"
+    ],
+    "received": [
+      {
+        "ref": "교성 50",
+        "date": "1831년 5월",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 50편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/50?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-51",
+    "placeId": "thompson-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 51편 — 톰슨에 모인 성도들의 정착",
+    "text": "동부에서 온 성도들의 정착지를 정하는 일에 관해 에드워드 파트리지 감독이 가르침을 구하자, 1831년 5월 오하이오 주 톰슨에서 선지자가 여쭈어 받은 계시이다.",
+    "refs": [
+      "교성 51"
+    ],
+    "received": [
+      {
+        "ref": "교성 51",
+        "date": "1831년 5월",
+        "where": "오하이오 주 톰슨"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 51편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/51?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-52",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 52편 — 대회 뒤 장로들에게 주신 계시",
+    "text": "6월 3일부터 6일까지 커틀랜드에서 열린 대회 직후인 1831년 6월 7일 장로들에게 주어진 계시로, 다음 대회를 미주리에서 열도록 하고 여러 장로를 짝지어 그곳으로 가며 복음을 전하게 했다. 이 대회에서 처음으로 대제사 직분에 성임하는 일이 있었다.",
+    "refs": [
+      "교성 52"
+    ],
+    "received": [
+      {
+        "ref": "교성 52",
+        "date": "1831년 6월 7일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 52편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/52?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "RZFVKrOHF5A",
+        "title": "Chapter 21: A Revelation to Settle in Missouri: May-June 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-53",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 53편 — 시드니 길버트에게 주신 계시",
+    "text": "알저논 시드니 길버트의 요청으로 그의 교회 안에서의 일과 지명에 관해 1831년 6월 커틀랜드에서 선지자가 여쭈어 받은 계시이다.",
+    "refs": [
+      "교성 53"
+    ],
+    "received": [
+      {
+        "ref": "교성 53",
+        "date": "1831년 6월",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 53편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/53?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-54",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 54편 — 톰슨 지부의 뉴얼 나이트에게",
+    "text": "오하이오 주 톰슨 지부가 재산 헌납 문제로 분열되고, 레먼 코플리가 콜스빌에서 오는 성도들에게 농장을 내놓겠다던 약속을 깨뜨리자 지부장 뉴얼 나이트와 장로들이 물은 데 대한 응답이다.",
+    "refs": [
+      "교성 54"
+    ],
+    "received": [
+      {
+        "ref": "교성 54",
+        "date": "1831년 6월",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 54편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/54?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-55",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 55편 — 윌리엄 더블류 펠프스에게 주신 계시",
+    "text": "인쇄업자 윌리엄 더블류 펠프스가 가족과 함께 커틀랜드에 막 도착했을 때, 그에 관해 선지자가 여쭈어 받은 계시이다.",
+    "refs": [
+      "교성 55"
+    ],
+    "received": [
+      {
+        "ref": "교성 55",
+        "date": "1831년 6월",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 55편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/55?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-56",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 56편 — 떠나지 못한 에즈라 테이어",
+    "text": "토머스 비 마쉬와 함께 미주리로 가도록 지명된 에즈라 테이어가 톰슨의 문제에 휘말려 떠날 준비가 되지 않자, 선지자가 물은 데 대한 응답으로 1831년 6월 커틀랜드에서 받은 계시이다.",
+    "refs": [
+      "교성 56"
+    ],
+    "received": [
+      {
+        "ref": "교성 56",
+        "date": "1831년 6월",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 56편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/56?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-58",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 58편 — 시온 땅에 모인 성도들",
+    "text": "선지자 일행이 잭슨 군에 도착한 뒤 처음 맞은 안식일에 예배 모임을 가진 다음 1831년 8월 1일 받은 계시이다. 그 주에 톰슨 지부의 콜스빌 성도들이 도착했고, 많은 사람이 새 집합 장소에서 자신들에 대한 주의 뜻을 알고 싶어 했다.",
+    "refs": [
+      "교성 58"
+    ],
+    "received": [
+      {
+        "ref": "교성 58",
+        "date": "1831년 8월 1일",
+        "where": "미주리 주 잭슨 군 시온"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 58편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/58?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "g_FXYFLrdB4",
+        "title": "Chapter 22: Saints Begin to Settle in Missouri: July-August 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-59",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 59편 — 시온의 성도들에게 주신 계명",
+    "text": "시온 땅이 성별되고 장차 성전을 세울 부지가 헌납된 뒤 1831년 8월 7일 받은 계시로, 시온의 성도들에게 특별히 적용되는 계명들을 담고 있다.",
+    "refs": [
+      "교성 59"
+    ],
+    "received": [
+      {
+        "ref": "교성 59",
+        "date": "1831년 8월 7일",
+        "where": "미주리 주 잭슨 군 시온"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 59편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/59?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "g_FXYFLrdB4",
+        "title": "Chapter 22: Saints Begin to Settle in Missouri: July-August 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-60",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 60편 — 동부로 돌아가는 장로들",
+    "text": "동부로 돌아가도록 지명된 장로들이 어떤 경로와 방식으로 여행할지 알기 원하자, 1831년 8월 8일 잭슨 군에서 받은 계시이다.",
+    "refs": [
+      "교성 60"
+    ],
+    "received": [
+      {
+        "ref": "교성 60",
+        "date": "1831년 8월 8일",
+        "where": "미주리 주 잭슨 군"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 60편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/60?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-61",
+    "placeId": "mcilwaines-bend-mo",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 61편 — 미주리 강 위의 위험",
+    "text": "커틀랜드로 돌아가던 선지자와 열 명의 장로가 카누로 미주리 강을 내려가다 사흘째 여러 위험을 겪은 뒤, 1831년 8월 12일 매킬웨인스 벤드 강둑에서 받은 계시이다. 이날 윌리엄 더블류 펠프스 장로는 한낮에 시현을 보았다.",
+    "refs": [
+      "교성 61"
+    ],
+    "received": [
+      {
+        "ref": "교성 61",
+        "date": "1831년 8월 12일",
+        "where": "미주리 강 매킬웨인스 벤드 강둑"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 61편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/61?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-62",
+    "placeId": "chariton-mo",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 62편 — 시온으로 가던 장로들과의 만남",
+    "text": "인디펜던스에서 커틀랜드로 가던 선지자 일행이 1831년 8월 13일 채리턴의 미주리 강둑에서 시온 땅으로 가던 장로 몇 사람을 만나 반갑게 인사를 나눈 뒤 받은 계시이다.",
+    "refs": [
+      "교성 62"
+    ],
+    "received": [
+      {
+        "ref": "교성 62",
+        "date": "1831년 8월 13일",
+        "where": "미주리 주 채리턴의 미주리 강둑"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 62편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/62?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-63",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 63편 — 시온 땅과 집합에 관한 계시",
+    "text": "선지자와 시드니 리그돈, 올리버 카우드리가 미주리를 방문하고 8월 27일 커틀랜드에 돌아온 뒤 받은 계시로, 선지자는 성도들의 집합과 토지 구입에 관해 더 알기를 구했다.",
+    "refs": [
+      "교성 63"
+    ],
+    "received": [
+      {
+        "ref": "교성 63",
+        "date": "1831년 8월 하순",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 63편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/63?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-64",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 64편 — 하이럼으로 옮기기 전에",
+    "text": "선지자가 성경 번역을 다시 하려고 하이럼으로 옮길 준비를 하고 한 무리가 10월에 시온으로 떠날 준비를 하던 바쁜 시기, 1831년 9월 11일 장로들에게 주어진 계시이다.",
+    "refs": [
+      "교성 64"
+    ],
+    "received": [
+      {
+        "ref": "교성 64",
+        "date": "1831년 9월 11일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 64편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/64?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-65",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 65편 — 기도로 불린 계시",
+    "text": "1831년 10월 하이럼에서 받은 계시로, 선지자는 이를 하나의 기도라고 불렀다.",
+    "refs": [
+      "교성 65"
+    ],
+    "received": [
+      {
+        "ref": "교성 65",
+        "date": "1831년 10월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 65편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/65?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-68",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 68편 — 네 장로의 요청",
+    "text": "1831년 11월 하이럼에서 올슨 하이드, 룩 에스 존슨, 라이먼 이 존슨, 윌리엄 이 매클렐른의 요청으로 받은 계시이다. 이들에 관한 물음에 대한 응답이지만 내용의 많은 부분은 교회 전체에 관련된다.",
+    "refs": [
+      "교성 68"
+    ],
+    "received": [
+      {
+        "ref": "교성 68",
+        "date": "1831년 11월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 68편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/68?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "M8ixhimEZ5U",
+        "title": "Chapter 24: Parents Should Teach Their Children (November 1831)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-69",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 69편 — 계시 원고를 미주리로",
+    "text": "11월 1일 특별 대회의 결정으로 올리버 카우드리가 편집된 계시 원고와 교회 건축 헌금을 가지고 인디펜던스로 가게 되자, 정착촌이 드문 변경을 지나는 길에 동반자가 필요하여 1831년 11월 하이럼에서 받은 계시이다.",
+    "refs": [
+      "교성 69"
+    ],
+    "received": [
+      {
+        "ref": "교성 69",
+        "date": "1831년 11월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 69편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/69?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-70",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 70편 — 계명의 책을 맡은 사람들",
+    "text": "1831년 11월 1일부터 12일까지 열린 네 번의 특별 대회 가운데 마지막 모임에서 받은 계시이다. 이 모임에서는 훗날 교리와 성약이 된 계명의 책의 중요성이 다루어졌다.",
+    "refs": [
+      "교성 70"
+    ],
+    "received": [
+      {
+        "ref": "교성 70",
+        "date": "1831년 11월 12일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 70편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/70?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-71",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 71편 — 나쁜 감정을 누그러뜨리러",
+    "text": "배도한 에즈라 부스의 신문 기사로 교회에 대한 나쁜 감정이 생기자, 선지자와 시드니 리그돈이 성경 번역을 잠시 멈추고 전도하러 나가도록 1831년 12월 1일 하이럼에서 받은 계시이다.",
+    "refs": [
+      "교성 71"
+    ],
+    "received": [
+      {
+        "ref": "교성 71",
+        "date": "1831년 12월 1일",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 71편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/71?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "XPwGeXmCIwU",
+        "title": "Chapter 25: Joseph Smith and Sidney Rigdon Go on a Mission (December 1831–January 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-72",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 72편 — 뉴얼 케이 휘트니, 감독으로",
+    "text": "1831년 12월 4일 커틀랜드에서 같은 날 받은 두 계시를 모은 편이다. 1–8절에 따라 뉴얼 케이 휘트니가 감독으로 부름받아 성임되었고, 이어 감독의 의무에 관한 9–26절이 주어졌다.",
+    "refs": [
+      "교성 72"
+    ],
+    "received": [
+      {
+        "ref": "교성 72",
+        "date": "1831년 12월 4일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 72편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/72?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GFR0OJNe4lc",
+        "title": "Chapter 17: The First Bishops of the Church: February and December 1831",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-73",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 73편 — 번역을 다시 하라는 계시",
+    "text": "선지자와 시드니 리그돈이 1831년 12월 초부터 전도하여 교회에 대한 나쁜 감정을 많이 누그러뜨린 뒤, 1832년 1월 10일 하이럼에서 받은 계시이다.",
+    "refs": [
+      "교성 73"
+    ],
+    "received": [
+      {
+        "ref": "교성 73",
+        "date": "1832년 1월 10일",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 73편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/73?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "XPwGeXmCIwU",
+        "title": "Chapter 25: Joseph Smith and Sidney Rigdon Go on a Mission (December 1831–January 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-74",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 74편 — 고린도전서 7장 14절 설명",
+    "text": "선지자가 경전 번역을 다시 시작한 1832년 1월, 1월 25일 대회 직전에 고린도전서 7장 14절의 설명으로 받은 계시이다.",
+    "refs": [
+      "교성 74"
+    ],
+    "received": [
+      {
+        "ref": "교성 74",
+        "date": "1832년 1월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 74편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/74?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-75",
+    "placeId": "amherst-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 75편 — 앰허스트 대회",
+    "text": "1832년 1월 25일 오하이오 주 앰허스트에서 열린 대회 중에 받은 계시이다. 이 대회에서 조셉 스미스는 대신권의 회장으로 지지되고 성임되었고, 자기 말을 이해시키는 데 어려움을 겪던 장로들이 자신들의 의무를 더 알기 원했다.",
+    "refs": [
+      "교성 75"
+    ],
+    "received": [
+      {
+        "ref": "교성 75",
+        "date": "1832년 1월 25일",
+        "where": "오하이오 주 앰허스트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 75편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/75?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-77",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 77편 — 요한계시록에 대한 설명",
+    "text": "경전 번역과 관련하여 1832년 3월 하이럼에서 받은 요한계시록에 대한 설명이다.",
+    "refs": [
+      "교성 77"
+    ],
+    "received": [
+      {
+        "ref": "교성 77",
+        "date": "1832년 3월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 77편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/77?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-78",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 78편 — 가난한 자를 위한 창고",
+    "text": "가난한 자를 위한 창고를 세울 목적으로 1832년 3월 하이럼에서 받은 계시이다. 초기 출판본에서는 언급된 사람들의 본명 대신 다른 이름을 썼으나, 지금은 원래 원고대로 본명만 쓴다.",
+    "refs": [
+      "교성 78"
+    ],
+    "received": [
+      {
+        "ref": "교성 78",
+        "date": "1832년 3월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 78편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/78?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-79",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 79편 — 제이레드 카터의 부름",
+    "text": "1832년 3월 하이럼에서 받은 계시로, 제이레드 카터가 다시 동부 지역으로 가서 복음을 전하도록 부름받았다.",
+    "refs": [
+      "교성 79"
+    ],
+    "received": [
+      {
+        "ref": "교성 79",
+        "date": "1832년 3월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 79편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/79?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-80",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 80편 — 스티븐 버넷과 이든 스미스의 부름",
+    "text": "1832년 3월 하이럼에서 받은 계시로, 스티븐 버넷과 이든 스미스가 복음을 전하도록 부름받았다.",
+    "refs": [
+      "교성 80"
+    ],
+    "received": [
+      {
+        "ref": "교성 80",
+        "date": "1832년 3월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 80편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/80?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-81",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 81편 — 프레드릭 지 윌리엄스의 부름",
+    "text": "1832년 3월 하이럼에서 받은 계시로, 대신권 회장단 보좌의 부름을 다룬다. 머리말은 처음 이 부름을 받은 제시 고즈가 합당하게 행하지 못해 부름이 프레드릭 지 윌리엄스에게 넘어갔다고 설명하며, 이 계시를 제일회장단 조직을 향한 한 단계로 본다.",
+    "refs": [
+      "교성 81"
+    ],
+    "received": [
+      {
+        "ref": "교성 81",
+        "date": "1832년 3월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 81편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/81?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-82",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 82편 — 총평의회에서 받은 계시",
+    "text": "선지자가 대신권의 회장으로 지지받은 교회의 총평의회에서 1832년 4월 26일 잭슨 군에서 받은 계시이다.",
+    "refs": [
+      "교성 82"
+    ],
+    "received": [
+      {
+        "ref": "교성 82",
+        "date": "1832년 4월 26일",
+        "where": "미주리 주 잭슨 군"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 82편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/82?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "m0rT9avbnvI",
+        "title": "Chapter 28: The Prophet Joseph Goes to Missouri Again (March–May 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-83",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 83편 — 여자와 어린이를 돌보는 일",
+    "text": "선지자가 형제들과 함께 평의회에 앉아 있던 1832년 4월 30일 인디펜던스에서 받은 계시로, 여자와 어린이의 부양을 다룬다.",
+    "refs": [
+      "교성 83"
+    ],
+    "received": [
+      {
+        "ref": "교성 83",
+        "date": "1832년 4월 30일",
+        "where": "미주리 주 인디펜던스"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 83편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/83?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "m0rT9avbnvI",
+        "title": "Chapter 28: The Prophet Joseph Goes to Missouri Again (March–May 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-84",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 84편 — 신권에 관한 계시",
+    "text": "동부 여러 주에서 선교를 마치고 돌아온 장로들이 모여 보고하던 1832년 9월 22일과 23일, 커틀랜드에서 받은 계시이다. 선지자는 이를 신권에 관한 계시라고 불렀다.",
+    "refs": [
+      "교성 84"
+    ],
+    "received": [
+      {
+        "ref": "교성 84",
+        "date": "1832년 9월 22일과 23일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "jXhWfbxfRYQ",
+        "title": "Chapter 29: A Revelation about the Priesthood (September 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-85",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 85편 — 시온의 기업과 기록",
+    "text": "1832년 11월 27일 커틀랜드에서 인디펜던스의 윌리엄 더블류 펠프스에게 보낸 선지자의 편지에서 발췌한 편이다. 시온으로 이주했으나 정해진 규정에 따라 기업을 받지 않은 성도들에 관한 물음에 답한다.",
+    "refs": [
+      "교성 85"
+    ],
+    "received": [
+      {
+        "ref": "교성 85",
+        "date": "1832년 11월 27일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 85편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/85?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-86",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 86편 — 밀과 가라지의 비유",
+    "text": "선지자가 성경 번역 원고를 검토하고 편집하던 1832년 12월 6일 커틀랜드에서 받은 계시로, 밀과 가라지의 비유를 설명한다.",
+    "refs": [
+      "교성 86"
+    ],
+    "received": [
+      {
+        "ref": "교성 86",
+        "date": "1832년 12월 6일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 86편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/86?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-87",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 87편 — 전쟁에 관한 계시와 예언",
+    "text": "1832년 12월 25일에 받은 전쟁에 관한 계시와 예언으로, 형제들이 노예 제도에 대해 생각하고 토론하던 때에 주어졌다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 87"
+    ],
+    "received": [
+      {
+        "ref": "교성 87",
+        "date": "1832년 12월 25일"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 87편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/87?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "0rmn5fr3ehM",
+        "title": "Chapter 30: A Revelation about War (25 December 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-88",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1833
+    ],
+    "title": "교리와 성약 88편 — 감람잎",
+    "text": "1832년 12월 27일 커틀랜드에서 받은 계시로, 선지자는 이를 낙원의 나무에서 딴 감람잎, 곧 평화의 메시지라고 불렀다. 역사 기록에 따르면 여러 부분을 1832년 12월 27일과 28일, 1833년 1월 3일에 받았다.",
+    "refs": [
+      "교성 88"
+    ],
+    "received": [
+      {
+        "ref": "교성 88",
+        "date": "1832년 12월 27일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 88편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/88?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-90",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 90편 — 제일회장단을 세우는 계시",
+    "text": "제일회장단을 세워 가는 과정의 한 단계로 1833년 3월 8일 커틀랜드에서 받은 계시이다. 그 결과 언급된 보좌들이 3월 18일에 성임되었다.",
+    "refs": [
+      "교성 90"
+    ],
+    "received": [
+      {
+        "ref": "교성 90",
+        "date": "1833년 3월 8일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 90편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/90?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-91",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 91편 — 외경에 관한 가르침",
+    "text": "구약전서를 번역하던 선지자가 외경이라 불리는 부분에 이르러 여쭈어, 1833년 3월 9일 커틀랜드에서 받은 가르침이다.",
+    "refs": [
+      "교성 91"
+    ],
+    "received": [
+      {
+        "ref": "교성 91",
+        "date": "1833년 3월 9일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 91편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/91?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-92",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 92편 — 프레드릭 지 윌리엄스와 협동교단",
+    "text": "1833년 3월 15일 커틀랜드에서 받은 계시로, 얼마 전 제일회장단 보좌로 임명된 프레드릭 지 윌리엄스를 협동교단에 받아들이는 일을 다룬다.",
+    "refs": [
+      "교성 92"
+    ],
+    "received": [
+      {
+        "ref": "교성 92",
+        "date": "1833년 3월 15일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 92편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/92?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-93",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 93편 — 빛과 진리에 관한 계시",
+    "text": "1833년 5월 6일 커틀랜드에서 받은 계시로, 예수 그리스도께서 은혜에서 은혜로 나아가 충만함을 받으신 일과 빛과 진리에 관한 가르침을 담고 있다. 머리말은 날짜와 장소만 적는다.",
+    "refs": [
+      "교성 93"
+    ],
+    "received": [
+      {
+        "ref": "교성 93",
+        "date": "1833년 5월 6일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 93편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "qmyc8gx31aA",
+        "title": "Chapter 33: A Revelation about Jesus Christ (May 1833)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-94",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 94편 — 교회 건축 위원회",
+    "text": "1833년 5월 6일 커틀랜드에서 받은 또 하나의 계시로, 하이럼 스미스, 레이놀즈 케이훈, 제이레드 카터가 교회 건축 위원으로 임명되었다.",
+    "refs": [
+      "교성 94"
+    ],
+    "received": [
+      {
+        "ref": "교성 94",
+        "date": "1833년 5월 6일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 94편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/94?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-95",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 95편 — 주의 집을 지으라는 계시",
+    "text": "예배와 가르침을 위한 집, 특히 주의 집 건축에 관한 지시를 이어 가는 계시로 1833년 6월 1일 커틀랜드에서 받았다.",
+    "refs": [
+      "교성 95"
+    ],
+    "received": [
+      {
+        "ref": "교성 95",
+        "date": "1833년 6월 1일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 95편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/95?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-96",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 96편 — 프랑스 농장의 관리",
+    "text": "대제사 대회에서 교회가 커틀랜드 근처에 가지고 있던 프랑스 농장을 누가 맡을지 의견이 모이지 않아 주께 묻기로 하고, 1833년 6월 4일 받은 계시이다. 시온의 도시 또는 스테이크의 질서를 보여 준다.",
+    "refs": [
+      "교성 96"
+    ],
+    "received": [
+      {
+        "ref": "교성 96",
+        "date": "1833년 6월 4일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 96편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/96?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-97",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 97편 — 잭슨 군의 성도들",
+    "text": "미주리 주 잭슨 군 시온의 성도들이 심한 박해 속에 1833년 7월 23일 잭슨 군을 떠나겠다는 합의서에 억지로 서명한 무렵, 선지자가 커틀랜드에서 인도를 구하여 1833년 8월 2일 받은 계시이다.",
+    "refs": [
+      "교성 97"
+    ],
+    "received": [
+      {
+        "ref": "교성 97",
+        "date": "1833년 8월 2일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 97편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/97?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "sMjnq6mHxx0",
+        "title": "Chapter 34: God Warns the People of Zion (July–August 1833)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-98",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 98편 — 박해 앞에서 주신 계시",
+    "text": "미주리 성도들이 박해로 몸과 재산에 큰 피해를 입어 보복하려는 마음이 생길 수 있던 때, 1833년 8월 6일 커틀랜드에서 받은 계시이다. 머리말은 커틀랜드가 미주리에서 1440킬로미터 떨어져 있었다고 적는다.",
+    "refs": [
+      "교성 98"
+    ],
+    "received": [
+      {
+        "ref": "교성 98",
+        "date": "1833년 8월 6일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 98편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/98?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-99",
+    "placeId": "hiram-oh",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "교리와 성약 99편 — 존 머독에게 주신 계시",
+    "text": "1832년 8월 하이럼에서 존 머독에게 주어진 계시이다. 1876년판부터는 1833년 8월 커틀랜드에서 받은 것으로 적혀 있었으나, 그 이전 판과 다른 역사 기록이 하이럼과 1832년을 뒷받침한다.",
+    "refs": [
+      "교성 99"
+    ],
+    "received": [
+      {
+        "ref": "교성 99",
+        "date": "1832년 8월",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 99편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/99?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-100",
+    "placeId": "perrysburg-ny",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 100편 — 가족을 걱정한 두 사람",
+    "text": "며칠 동안 가족과 떨어져 있던 선지자와 시드니 리그돈이 가족의 안부를 염려하던 1833년 10월 12일, 뉴욕 주 페리스버그에서 받은 계시이다.",
+    "refs": [
+      "교성 100"
+    ],
+    "received": [
+      {
+        "ref": "교성 100",
+        "date": "1833년 10월 12일",
+        "where": "뉴욕 주 페리스버그"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 100편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/100?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-101",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "교리와 성약 101편 — 쫓겨난 시온의 성도들",
+    "text": "잭슨 군에서 쫓겨난 미주리 성도들이 대부분 클레이 군에 머물며 가재도구와 가축과 농작물을 잃고 죽음의 위협을 받던 때, 1833년 12월 16일 커틀랜드에서 받은 계시이다.",
+    "refs": [
+      "교성 101"
+    ],
+    "received": [
+      {
+        "ref": "교성 101",
+        "date": "1833년 12월 16일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 101편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/101?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "u3eoSzq9N1I",
+        "title": "Chapter 35: The Saints Leave Jackson County (Missouri, September–December 1833)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-102",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1834,
+      1834
+    ],
+    "title": "교리와 성약 102편 — 첫 고등평의회의 조직",
+    "text": "1834년 2월 17일 커틀랜드에서 교회 최초의 고등평의회를 조직한 회의록이다. 올리버 카우드리와 올슨 하이드가 기록했고, 이틀 뒤 선지자가 수정한 것을 평의회가 승인했다. 십이사도 평의회에 관한 30–32절은 1835년에 덧붙여졌다.",
+    "refs": [
+      "교성 102"
+    ],
+    "received": [
+      {
+        "ref": "교성 102",
+        "date": "1834년 2월 17일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 102편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/102?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-103",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1834,
+      1834
+    ],
+    "title": "교리와 성약 103편 — 시온 진영의 부름",
+    "text": "미주리에서 온 팔리 피 프랫과 라이먼 와이트가 쫓겨난 성도들을 구제하고 잭슨 군의 땅으로 돌려보내는 일을 의논하러 커틀랜드에 온 뒤, 1834년 2월 24일 받은 계시이다.",
+    "refs": [
+      "교성 103"
+    ],
+    "received": [
+      {
+        "ref": "교성 103",
+        "date": "1834년 2월 24일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 103편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/103?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "A6ihwBvMFmw",
+        "title": "Chapter 36: Zion’s Camp (February–June 1834)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-104",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1834,
+      1834
+    ],
+    "title": "교리와 성약 104편 — 협동교단",
+    "text": "1834년 4월 23일 협동교단, 곧 가난한 자의 유익을 위한 교회의 교단에 관해 받은 계시이다. 제일회장단과 대제사들이 평의회에서 백성의 현세적 필요를 검토하던 때였고, 커틀랜드의 협동교단은 재조직될 예정이었다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 104"
+    ],
+    "received": [
+      {
+        "ref": "교성 104",
+        "date": "1834년 4월 23일"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 104편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/104?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-106",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1834,
+      1834
+    ],
+    "title": "교리와 성약 106편 — 워렌 에이 카우드리의 부름",
+    "text": "1834년 11월 25일 커틀랜드에서 올리버 카우드리의 형 워렌 에이 카우드리에게 주어진 계시로, 그는 프리덤 지역의 교회를 관할하는 감리 대제사로 부름받았다.",
+    "refs": [
+      "교성 106"
+    ],
+    "received": [
+      {
+        "ref": "교성 106",
+        "date": "1834년 11월 25일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 106편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/106?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-107",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1835,
+      1835
+    ],
+    "title": "교리와 성약 107편 — 신권에 관한 계시",
+    "text": "1835년 3월 28일 십이사도가 각자 맡은 지역으로 떠나기 전 평의회에 모여 인도를 구했을 때 받은 신권에 관한 계시이다. 머리말은 여러 부분이 여러 시기에 걸쳐 주어졌고 일부는 1831년 11월까지 거슬러 올라간다고 설명한다.",
+    "refs": [
+      "교성 107"
+    ],
+    "received": [
+      {
+        "ref": "교성 107",
+        "date": "1835년 3월 28일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 107편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "RqWAFtZNbIA",
+        "title": "Chapter 37: Priesthood Leaders (February–March 1835)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-108",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1835,
+      1835
+    ],
+    "title": "교리와 성약 108편 — 라이먼 셔먼에게 주신 계시",
+    "text": "대제사이자 칠십인으로 성임된 라이먼 셔먼이 자신의 의무를 알게 해 줄 계시를 요청하여, 1835년 12월 26일 커틀랜드에서 받은 계시이다.",
+    "refs": [
+      "교성 108"
+    ],
+    "received": [
+      {
+        "ref": "교성 108",
+        "date": "1835년 12월 26일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 108편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/108?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-111",
+    "placeId": "salem-ma",
+    "collection": "history",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "교리와 성약 111편 — 살렘 여행",
+    "text": "교회 지도자들이 큰 빚을 지고 있던 때 살렘에서 많은 돈을 구할 수 있다는 말을 듣고 선지자, 시드니 리그돈, 하이럼 스미스, 올리버 카우드리가 그곳에 갔을 때 1836년 8월 6일 받은 계시이다. 돈은 나오지 않았고 그들은 교회 일을 보고 전도한 뒤 커틀랜드로 돌아왔다.",
+    "refs": [
+      "교성 111"
+    ],
+    "received": [
+      {
+        "ref": "교성 111",
+        "date": "1836년 8월 6일",
+        "where": "매사추세츠 주 살렘"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 111편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/111?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-112",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "교리와 성약 112편 — 토머스 비 마쉬와 십이사도",
+    "text": "1837년 7월 23일 커틀랜드에서 십이사도 정원회 회장 토머스 비 마쉬에게 십이사도에 관해 주어진 계시이다. 선지자는 이것이 영국에서 복음이 처음 전파되던 날에 받은 것이라고 기록했다.",
+    "refs": [
+      "교성 112"
+    ],
+    "received": [
+      {
+        "ref": "교성 112",
+        "date": "1837년 7월 23일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 112편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/112?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-113",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "교리와 성약 113편 — 이사야서에 관한 질문과 대답",
+    "text": "1838년 3월 이사야서의 글에 관한 몇 가지 질문에 선지자가 준 대답이다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 113"
+    ],
+    "received": [
+      {
+        "ref": "교성 113",
+        "date": "1838년 3월"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 113편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/113?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-114",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "교리와 성약 114편 — 데이비드 더블류 패튼의 사명",
+    "text": "1838년 4월 17일 파웨스트에서 받은 계시로, 데이비드 더블류 패튼이 일을 정리하고 이듬해 봄 다른 사도들과 함께 사명을 수행하도록 했다.",
+    "refs": [
+      "교성 114"
+    ],
+    "received": [
+      {
+        "ref": "교성 114",
+        "date": "1838년 4월 17일",
+        "where": "미주리 주 파웨스트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 114편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/114?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-117",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "교리와 성약 117편 — 윌리엄 마크스, 뉴얼 케이 휘트니, 올리버 그랜저",
+    "text": "1838년 7월 8일 파웨스트에서 받은 계시로, 윌리엄 마크스, 뉴얼 케이 휘트니, 올리버 그랜저의 당면한 의무를 다룬다.",
+    "refs": [
+      "교성 117"
+    ],
+    "received": [
+      {
+        "ref": "교성 117",
+        "date": "1838년 7월 8일",
+        "where": "미주리 주 파웨스트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 117편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/117?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-sections-119-120",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "교리와 성약 119·120편 — 십일조의 법과 그 처리",
+    "text": "1838년 7월 8일 파웨스트에서 받은 두 계시이다. 119편은 십일조로 재산 가운데 얼마를 바쳐야 하는지 선지자가 물은 데 대한 응답이며, 머리말은 그전까지 십일조라는 말이 교회에 바치는 모든 자발적인 헌물을 뜻했다고 설명한다. 120편은 앞의 계시에 따라 바친 재산을 어떻게 처리할지 알려 준다.",
+    "refs": [
+      "교성 119",
+      "교성 120"
+    ],
+    "received": [
+      {
+        "ref": "교성 119",
+        "date": "1838년 7월 8일",
+        "where": "미주리 주 파웨스트"
+      },
+      {
+        "ref": "교성 120",
+        "date": "1838년 7월 8일",
+        "where": "미주리 주 파웨스트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 119편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/119?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 120편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/120?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "Cw6sV77vPdw",
+        "title": "Chapter 44: Tithing (July 1838)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-125",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1841,
+      1841
+    ],
+    "title": "교리와 성약 125편 — 아이오와 준주의 성도들",
+    "text": "1841년 3월 나부에서 아이오와 준주에 있는 성도들에 관해 받은 계시로, 그들이 도시를 세우고 시온의 스테이크로 모이는 일을 다룬다.",
+    "refs": [
+      "교성 125"
+    ],
+    "received": [
+      {
+        "ref": "교성 125",
+        "date": "1841년 3월",
+        "where": "일리노이 주 나부"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 125편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/125?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-126",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1841,
+      1841
+    ],
+    "title": "교리와 성약 126편 — 브리검 영의 집에서",
+    "text": "1841년 7월 9일 나부에 있는 브리검 영의 집에서 받은 계시이다. 브리검 영은 이때 십이사도 정원회 회장이었다.",
+    "refs": [
+      "교성 126"
+    ],
+    "received": [
+      {
+        "ref": "교성 126",
+        "date": "1841년 7월 9일",
+        "where": "일리노이 주 나부에 있는 브리검 영의 집"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 126편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/126?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "W2Gr8K9HaoM",
+        "title": "Chapter 50: The Saints in Nauvoo: January-July 1841",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-129",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "교리와 성약 129편 — 천사와 영을 분별하는 열쇠",
+    "text": "1843년 2월 9일 나부에서 선지자가 준 가르침으로, 성역을 베푸는 천사와 영의 올바른 본질을 분별하는 세 가지 큰 열쇠를 알려 준다.",
+    "refs": [
+      "교성 129"
+    ],
+    "received": [
+      {
+        "ref": "교성 129",
+        "date": "1843년 2월 9일",
+        "where": "일리노이 주 나부"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 129편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/129?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "xQxZ-0oQTIY",
+        "title": "Chapter 54: God and Angels: February-April 1843",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-130",
+    "placeId": "ramus-il",
+    "collection": "history",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "교리와 성약 130편 — 라무스에서 준 가르침",
+    "text": "1843년 4월 2일 일리노이 주 라무스에서 선지자가 준 여러 가지 가르침이다.",
+    "refs": [
+      "교성 130"
+    ],
+    "received": [
+      {
+        "ref": "교성 130",
+        "date": "1843년 4월 2일",
+        "where": "일리노이 주 라무스"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 130편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "xQxZ-0oQTIY",
+        "title": "Chapter 54: God and Angels: February-April 1843",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-131",
+    "placeId": "ramus-il",
+    "collection": "history",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "교리와 성약 131편 — 라무스에서 준 가르침",
+    "text": "1843년 5월 16일과 17일 일리노이 주 라무스에서 선지자가 준 가르침으로, 해의 영광과 영원한 결혼을 다룬다.",
+    "refs": [
+      "교성 131"
+    ],
+    "received": [
+      {
+        "ref": "교성 131",
+        "date": "1843년 5월 16일과 17일",
+        "where": "일리노이 주 라무스"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 131편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/131?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-132",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1843,
+      1843
+    ],
+    "title": "교리와 성약 132편 — 결혼 성약의 영원성",
+    "text": "1843년 7월 12일 나부에서 기록된 계시로, 새롭고도 영원한 성약과 결혼 성약의 영원성, 그리고 다처 문제를 다룬다. 머리말은 선지자가 그 교리와 원리를 1831년부터 알고 있었다고 설명한다.",
+    "refs": [
+      "교성 132"
+    ],
+    "received": [
+      {
+        "ref": "교성 132",
+        "date": "1843년 7월 12일",
+        "where": "일리노이 주 나부"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 132편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/132?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "_3vFmcKeH9I",
+        "title": "Chapter 55: A Revelation about Marriage: July 1843",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-134",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1835,
+      1835
+    ],
+    "title": "교리와 성약 134편 — 정부와 법률에 관한 선언",
+    "text": "1835년 8월 17일 커틀랜드에서 교리와 성약 초판의 내용을 검토하려고 모인 교회 총회에서 만장일치로 채택된 정부와 법률에 관한 신조의 선언문이다.",
+    "refs": [
+      "교성 134"
+    ],
+    "received": [
+      {
+        "ref": "교성 134",
+        "date": "1835년 8월 17일",
+        "where": "오하이오 주 커틀랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 134편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/134?lang=kor"
       }
     ]
   }

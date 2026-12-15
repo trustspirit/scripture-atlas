@@ -1934,5 +1934,75 @@
       "country": "인도네시아",
       "note": "서누사틍가라주 숨바와섬."
     }
+  },
+  {
+    "certainty": "known",
+    "id": "manuae-scilly",
+    "nameKo": "실리 환초 (마누아에)",
+    "nameEn": "Scilly Atoll (Manuae)",
+    "kind": "region",
+    "coord": [
+      -154.68333,
+      -16.53333
+    ],
+    "summary": "1855년 10월 시드니를 떠난 이주선 줄리아 앤호가 산호초에 부서진 소시에테 제도 서쪽 끝의 환초.",
+    "background": "BYU Studies에 따르면 실리 환초는 1767년 새뮤얼 월리스가 발견한 소시에테 제도 가장 서쪽의 산호섬들로, 해도에 암초가 잘못 표시되어 있어 항해에 매우 위험한 곳이었다. 1840~1890년 바다를 건넌 후기 성도 이주선 가운데 승객이 익사한 난파는 줄리아 앤호가 유일했다.",
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Devitry-Smith, “The Wreck of the Julia Ann” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-wreck-of-the-julia-ann"
+      },
+      {
+        "label": "교회 · 세계사: Australia Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/australia/au-chronology?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Manuae (Society Islands) (Q1340719)",
+        "url": "https://www.wikidata.org/wiki/Q1340719"
+      }
+    ],
+    "modern": {
+      "nameKo": "마누아에 (실리 환초)",
+      "nameEn": "Manuae (Scilly Atoll)",
+      "country": "프랑스령 폴리네시아",
+      "note": "소시에테 제도 리워드 제도"
+    }
+  },
+  {
+    "id": "huahine",
+    "nameKo": "후아히네",
+    "nameEn": "Huahine",
+    "kind": "region",
+    "coord": [
+      -151,
+      -16.73
+    ],
+    "certainty": "known",
+    "summary": "1855년 줄리아 앤호 생존자들이 구조된 뒤 처음 닿은 소시에테 제도의 섬.",
+    "background": "BYU Studies에 따르면 구조선 에마 패커호는 후아히네에서 오렌지를 싣기 위해 기다리던 범선이었다. 생존자들은 1855년 12월 11일 이 섬에 닿아 사흘을 머물렀고, 그곳에서 이전 항해 때 세상을 떠난 시스터 앨런의 무덤을 보았다.",
+    "photos": [
+      {
+        "file": "Approaching Huahine, atoll pass to Tahateao - panoramio.jpg",
+        "author": "David Broad",
+        "license": "CC BY 3.0",
+        "caption": "바다에서 본 후아히네"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Devitry-Smith, “The Wreck of the Julia Ann” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-wreck-of-the-julia-ann"
+      },
+      {
+        "label": "좌표 · Wikidata: Huahine (Q521020)",
+        "url": "https://www.wikidata.org/wiki/Q521020"
+      }
+    ],
+    "modern": {
+      "nameKo": "후아히네",
+      "nameEn": "Huahine",
+      "country": "프랑스령 폴리네시아",
+      "note": "소시에테 제도 리워드 제도"
+    }
   }
 ]

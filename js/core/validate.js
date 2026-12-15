@@ -1,5 +1,6 @@
 import { videoKind, relatedGroup } from './related.js';
 import { legOfError } from './journey.js';
+import { isReceivedRef } from './revelations.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
@@ -152,6 +153,17 @@ export function validate(ds) {
     } else checkPlace(e.placeId, 'event', e.id);
     checkCollection(e.collection, 'event', e.id);
     if (e.year !== null) checkYears(errs, `event ${e.id}`, e.year); // null = undated event
+    // received (Task 31): D&C sections whose heading says they were received here — {ref, date, where?} in the
+    // heading's words; every one is also a ref of the event (whole or a verse of it). No `where` when unplaced.
+    if (e.received !== undefined) {
+      if (!Array.isArray(e.received) || !e.received.length) errs.push(`invalid received: ${e.id}`);
+      for (const r of arr(e.received)) {
+        const ok = isObj(r) && isReceivedRef(r.ref) && isStr(r.date) && (r.where === undefined || isStr(r.where));
+        if (!ok) { errs.push(`invalid received: ${e.id}`); continue; }
+        if (!arr(e.refs).some(x => x === r.ref || String(x).startsWith(`${r.ref}:`))) errs.push(`received not in refs: ${r.ref} in ${e.id}`);
+        if (e.placeId === null && r.where !== undefined) errs.push(`received where on unplaced event: ${e.id}`);
+      }
+    }
   }
 
   for (const j of journeys) {

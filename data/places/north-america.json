@@ -2747,7 +2747,7 @@
   },
   {
     "id": "mountain-meadows-ut",
-    "nameKo": "마운틴메도스",
+    "nameKo": "마운틴 메도스",
     "nameEn": "Mountain Meadows",
     "kind": "region",
     "coord": [
@@ -2756,13 +2756,13 @@
     ],
     "certainty": "known",
     "summary": "1857년 9월 유타 남부의 민병대가 아칸소 이주민 부대를 학살한 초원.",
-    "background": "「성도들」 2권 18장에 따르면 1857년 9월, 시더시티와 이웃 정착촌에서 나간 민병대가 존 디 리와 함께 마운틴메도스에 야영하던 아칸소 이주민 부대를 공격해 학살했고, 가담자들은 그 일을 비밀에 부치기로 했다. 브리검 영이 보낸, 행렬을 평화롭게 보내라는 지시는 학살 뒤에야 도착했다.",
+    "background": "「성도들」 2권 18장에 따르면 1857년 9월, 시더시티와 이웃 정착촌에서 나간 민병대가 존 디 리와 함께 마운틴 메도스에 야영하던 아칸소 이주민 부대를 공격해 학살했고, 가담자들은 그 일을 비밀에 부치기로 했다. 브리검 영이 보낸, 행렬을 평화롭게 보내라는 지시는 학살 뒤에야 도착했다.",
     "photos": [
       {
         "file": "Mmm 1999 cairn.jpg",
         "author": "Mangoman88",
         "license": "CC BY-SA 3.0",
-        "caption": "마운틴메도스 학살 기념 돌무덤 (1999년)"
+        "caption": "마운틴 메도스 학살 기념 돌무덤 (1999년)"
       }
     ],
     "sources": [
@@ -2776,7 +2776,7 @@
       }
     ],
     "modern": {
-      "nameKo": "마운틴메도스 학살 유적지",
+      "nameKo": "마운틴 메도스 학살 유적지",
       "nameEn": "Mountain Meadows massacre",
       "country": "미국",
       "note": "유타주. 좌표는 기념 유적지."
@@ -3846,6 +3846,1081 @@
       "nameEn": "Dixon, Illinois",
       "country": "미국",
       "note": "일리노이주 리군."
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "ensign-peak-ut",
+    "nameKo": "엔사인피크",
+    "nameEn": "Ensign Peak",
+    "kind": "mountain",
+    "coord": [
+      -111.89056,
+      40.79417
+    ],
+    "summary": "1847년 7월 26일 브리검 영 일행이 올라 이사야의 예언을 따라 이름 지은 솔트레이크밸리 북쪽의 둥근 봉우리.",
+    "background": "「성도들」 2권 4장에 따르면 솔트레이크밸리에 도착한 지 이틀 뒤 브리검 영은 시현에서 보았던 분지 북쪽의 봉우리에 오르고 싶어 했다. 윌포드 우드럽이 가장 먼저 정상에 닿았고, 일행은 열방을 향해 기를 세우리라는 이사야의 예언을 떠올리며 이곳을 엔사인피크라 불렀다.",
+    "photos": [
+      {
+        "file": "Ensign Peak - Salt Lake City, Utah - 8 June 2024.jpg",
+        "author": "Beneathtimp",
+        "license": "CC0",
+        "caption": "솔트레이크시티 북쪽의 엔사인피크"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 4장 “열방을 향해 기를 들어 올리고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/04-an-ensign-to-the-nations?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Ensign Peak (Q5380003)",
+        "url": "https://www.wikidata.org/wiki/Q5380003"
+      }
+    ],
+    "modern": {
+      "nameKo": "엔사인피크",
+      "nameEn": "Ensign Peak",
+      "country": "미국",
+      "note": "유타주 솔트레이크시티"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "crooked-river-mo",
+    "nameKo": "크룩트 강 전투지",
+    "nameEn": "Crooked River battlefield",
+    "kind": "region",
+    "coord": [
+      -94.12693,
+      39.49735
+    ],
+    "summary": "1838년 10월 25일 성도 구조대와 미주리 민병대가 충돌해 사도 데이비드 더블류 패튼이 치명상을 입은 미주리주 레이군의 강가.",
+    "background": "「성도들」 1권 29장에 따르면 포로가 된 성도들은 파웨스트에서 19킬로미터 떨어진 크룩트 강 유역의 막사에 잡혀 있었다. 1838년 몰몬 미주리 전쟁 중 일어난 이 충돌은 과장된 보고와 함께 주지사에게 전해졌고, 사흘 뒤 근절령이 내려졌다.",
+    "photos": [
+      {
+        "file": "The Battle of Crooked River by C.C.A. Christensen.png",
+        "author": "C. C. A. Christensen",
+        "license": "Public domain",
+        "caption": "크룩트 강 전투 (시 시 에이 크리스턴슨 그림)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 근절령",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/extermination-order?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Battle of Crooked River (Q4870807)",
+        "url": "https://www.wikidata.org/wiki/Q4870807"
+      }
+    ],
+    "modern": {
+      "nameKo": "크룩트강 전투지",
+      "nameEn": "Battle of Crooked River site",
+      "country": "미국",
+      "note": "미주리주 레이군. 좌표는 전투지 추정 지점."
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "orange-oh",
+    "nameKo": "오렌지",
+    "nameEn": "Orange, Ohio",
+    "kind": "city",
+    "coord": [
+      -81.4753,
+      41.4456
+    ],
+    "summary": "1831년 10월 25일 대회 첫날 교리와 성약 66편이 주어진 오하이오주의 마을.",
+    "background": "교리와 성약 66편 머리말에 따르면 이 계시는 1831년 10월 25일 오하이오주 오렌지에서 열린 중요한 대회의 첫날, 윌리엄 이 매클렐른의 요청으로 조셉 스미스가 주님께 여쭈어 받은 것이다.",
+    "photos": [
+      {
+        "file": "Brainard Road, Orange.jpg",
+        "author": "Nyttend",
+        "license": "Public domain",
+        "caption": "오렌지 마을의 브레이너드 로드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 66편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/66?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Orange, Ohio (Q1253863)",
+        "url": "https://www.wikidata.org/wiki/Q1253863"
+      }
+    ],
+    "modern": {
+      "nameKo": "오렌지",
+      "nameEn": "Orange",
+      "country": "미국",
+      "note": "오하이오주 카이어호가군"
+    }
+  },
+  {
+    "certainty": "probable",
+    "id": "morley-settlement-il",
+    "nameKo": "몰리 정착촌 (옐롬)",
+    "nameEn": "Morley Settlement (Yelrome), Illinois",
+    "kind": "city",
+    "coord": [
+      -91.37,
+      40.2
+    ],
+    "certaintyNote": "조셉 스미스 페이퍼스는 정착촌이 핸콕군 남서쪽 끝, 애덤스군 경계에 있었다고만 적는다. 점은 그 경계 바로 북쪽의 근사 위치다.",
+    "summary": "나부 남쪽 핸콕군에 있던 성도들의 정착촌으로, 1845년 9월 폭도의 방화로 성도들이 나부로 피신하게 된 곳.",
+    "background": "옐롬, 몰리 타운이라고도 불렸다. 1845년 9월 핸콕군의 성도 정착촌들에 방화가 잇따르자 브리검 영은 나부 밖의 성도들을 나부로 불러 모았고, 이듬해 봄까지 일리노이를 떠나겠다고 약속했다(「성도들」 1권 46장).",
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: Morley Settlement, Illinois (영문)",
+        "url": "https://www.josephsmithpapers.org/place/morley-settlement-illinois"
+      },
+      {
+        "label": "BYU · BYU Studies: Nauvoo Neighbor, 1845년 9월 10일 (영문)",
+        "url": "https://byustudies.byu.edu/online-book/nauvoo-neighbor/2745"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Lima, Illinois (근사 위치 기준) (Q2339931)",
+        "url": "https://www.wikidata.org/wiki/Q2339931"
+      }
+    ],
+    "modern": {
+      "nameKo": "라이마 북쪽 (정착촌 터)",
+      "nameEn": "near Lima, Illinois",
+      "country": "미국",
+      "note": "일리노이주 핸콕군. 근사 위치."
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "bear-river-id",
+    "nameKo": "베어리버강 학살지",
+    "nameEn": "Bear River Massacre site",
+    "kind": "region",
+    "coord": [
+      -111.914,
+      42.1461
+    ],
+    "summary": "1863년 1월 미국 군대가 쇼숀족 겨울 야영지를 공격해 400명 가까이가 숨진 아이다호주 프레스턴 근처의 강가.",
+    "background": "교회 역사 주제 「새그위치」에 따르면 이 공격은 당시 베어리버강 전투로 불렸으나 훗날 베어리버강 학살로 알려졌다. 살아남은 쇼숀족 지도자 새그위치는 10년 뒤 부족민과 함께 침례를 받았다.",
+    "photos": [
+      {
+        "file": "BearRiverMassacreSite071710.jpg",
+        "author": "Wilson44691",
+        "license": "Public domain",
+        "caption": "아이다호주 프레스턴 근처의 베어리버강 학살지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 새그위치",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/sagwitch?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 27장 “마른 풀에 불붙듯이”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/27-fire-in-the-dry-grass?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Bear River Massacre Site (Q4876560)",
+        "url": "https://www.wikidata.org/wiki/Q4876560"
+      }
+    ],
+    "modern": {
+      "nameKo": "베어리버 학살 국립 사적지",
+      "nameEn": "Bear River Massacre Site",
+      "country": "미국",
+      "note": "아이다호주 프랭클린군 프레스턴 근처"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "hole-in-the-rock-ut",
+    "nameKo": "홀인더록",
+    "nameEn": "Hole-in-the-Rock",
+    "kind": "region",
+    "coord": [
+      -110.9,
+      37.2564
+    ],
+    "summary": "1880년 1월 샌환 선교 개척자들이 길을 내어 우마차를 내린 콜로라도강 협곡 서쪽 벼랑의 틈.",
+    "background": "「엔사인」 2011년 7월호에 따르면 존 테일러 회장의 부름을 받은 개척자 약 250명은 1879~1880년 겨울 에스칼란테에서 샌환 지역으로 가는 지름길을 냈다. 그들은 곡괭이와 삽, 화약으로 협곡 가장자리의 틈을 넓혀 길을 만들었고, 아래의 콜로라도강은 뗏목으로 우마차를 띄워 건넜다.",
+    "photos": [
+      {
+        "file": "HoleInTheRock.jpg",
+        "author": "G. Thomas",
+        "license": "Public domain",
+        "caption": "홀인더록에서 내려다본 파월호 (옛 콜로라도강 협곡)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 2011년 7월: “Sand and Stone” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2011/07/sand-and-stone?lang=eng"
+      },
+      {
+        "label": "교회 · 「프렌드」 2002년 11월: “About the Hole-in-the-Rock” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/2002/11/about-the-hole-in-the-rock?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Hole in the Rock (Q14711578)",
+        "url": "https://www.wikidata.org/wiki/Q14711578"
+      }
+    ],
+    "modern": {
+      "nameKo": "홀인더록",
+      "nameEn": "Hole-in-the-Rock",
+      "country": "미국",
+      "note": "유타주 케인군, 오늘날 파월호 가"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "bluff-ut",
+    "nameKo": "블러프",
+    "nameEn": "Bluff, Utah",
+    "kind": "city",
+    "coord": [
+      -109.553,
+      37.2836
+    ],
+    "summary": "1880년 4월 6일 홀인더록 원정대가 샌환강 가에 세운 유타주 남동부의 정착촌.",
+    "background": "「엔사인」 2011년 7월호에 따르면 지친 원정대는 1880년 4월 6일 샌환강 근처의 농사지을 만한 땅에 이르러 미루나무 통나무집을 짓고, 둘레의 사암 절벽을 따라 이곳을 블러프라 이름했다. BYU Studies는 1884년 홍수 뒤에도 정착민들이 블러프를 지켜 낸 과정을 다룬다.",
+    "photos": [
+      {
+        "file": "Bluff, Utah (from east).jpg",
+        "author": "François5000",
+        "license": "CC BY-SA 4.0",
+        "caption": "동쪽에서 본 블러프 마을"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 2011년 7월: “Sand and Stone” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2011/07/sand-and-stone?lang=eng"
+      },
+      {
+        "label": "BYU · BYU Studies: “That They May Secure It and Hold It Forever”: Bluff’s Revival, 1885–1886 (영문)",
+        "url": "https://byustudies.byu.edu/article/that-they-may-secure-it-and-hold-it-forever-bluffs-revival-18851886"
+      },
+      {
+        "label": "좌표 · Wikidata: Bluff, Utah (Q886112)",
+        "url": "https://www.wikidata.org/wiki/Q886112"
+      }
+    ],
+    "modern": {
+      "nameKo": "블러프",
+      "nameEn": "Bluff",
+      "country": "미국",
+      "note": "유타주 샌환군"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "varnell-ga",
+    "nameKo": "바넬스 스테이션",
+    "nameEn": "Varnell's Station, Georgia",
+    "kind": "city",
+    "coord": [
+      -84.9644,
+      34.8994
+    ],
+    "summary": "1879년 7월 21일 선교사 조셉 스탠딩이 폭도에게 살해된 미국 조지아주 북서부의 마을.",
+    "background": "「성도들」 2권 31장은 조셉 스탠딩과 동반자 러저 클로슨이 조지아주 시골에서 선교하던 중 무장한 남자들에게 붙잡힌 일을 전한다. BYU Studies는 이 일이 바넬스 스테이션에서 일어났으며, 남부에서 선교사들이 폭력에 희생된 첫 사건이었다고 적는다.",
+    "photos": [
+      {
+        "file": "Varnell, Georgia City Hall.JPG",
+        "author": "Thomson200",
+        "license": "CC0",
+        "caption": "바넬 시청"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "BYU · BYU Studies: “Chattanooga’s Southern Star: Mormon Window on the South, 1898–1900” (영문)",
+        "url": "https://byustudies.byu.edu/article/chattanoogas-southern-star-mormon-window-on-the-south-18981900"
+      },
+      {
+        "label": "교회 · 교회 역사 전기 데이터베이스: Joseph Standing (영문)",
+        "url": "https://history.churchofjesuschrist.org/chd/individual/joseph-standing-1854?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Varnell, Georgia (Q2590667)",
+        "url": "https://www.wikidata.org/wiki/Q2590667"
+      }
+    ],
+    "modern": {
+      "nameKo": "바넬",
+      "nameEn": "Varnell",
+      "country": "미국",
+      "note": "조지아주 휘트필드군"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "lexington-mo",
+    "nameKo": "렉싱턴",
+    "nameEn": "Lexington, Missouri",
+    "kind": "city",
+    "coord": [
+      -93.87222,
+      39.18444
+    ],
+    "summary": "1852년 4월 9일 후기 성도 이주민을 태운 증기선 설루다호가 폭발한 미주리강 가의 도시.",
+    "background": "BYU Studies에 따르면 설루다호는 세인트루이스에서 미주리강을 거슬러 올라가던 중 렉싱턴에서 보일러가 폭발했다. 「엔사인」 2001년 10월호는 렉싱턴 주민들이 부모를 잃은 성도 아이들을 집으로 데려가 길렀다고 전한다.",
+    "photos": [
+      {
+        "file": "Lafayette County Courthouse, Lexington, Missouri.jpg",
+        "author": "Calvin Beale",
+        "license": "Public domain",
+        "caption": "렉싱턴의 라파예트군 법원"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · BYU Studies: Hartley, “The Closedown of LDS Iowa Settlements in 1852” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-closedown-of-lds-iowa-settlements-in-1852-that-completed-the-nauvoo-exodus-and-jampacked-the-mormon-trail"
+      },
+      {
+        "label": "교회 · 「엔사인」 2001년 10월: “Sturdy Shoes and a Waterproof Tent” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2001/10/sturdy-shoes-and-a-waterproof-tent?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Lexington, Missouri (Q966449)",
+        "url": "https://www.wikidata.org/wiki/Q966449"
+      }
+    ],
+    "modern": {
+      "nameKo": "렉싱턴",
+      "nameEn": "Lexington",
+      "country": "미국",
+      "note": "미주리주 라파예트군"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "las-vegas-nv",
+    "nameKo": "라스베이거스 (몰몬 요새)",
+    "nameEn": "Las Vegas Mormon Fort",
+    "kind": "city",
+    "coord": [
+      -115.13361,
+      36.18056
+    ],
+    "summary": "1855년 라스베이거스 선교부가 세워져 파이우트족에게 복음과 농사를 가르친 네바다 남부의 샘터.",
+    "background": "교회 역사 전기 데이터베이스에 따르면 라스베이거스 선교부는 1855년에 조직되었고 윌리엄 브링허스트가 1855년 4월부터 1856년 10월까지 회장으로 봉사했다. BYU의 「Encyclopedia of Mormonism」은 1856년 납 채굴 선교가 더해졌으나 성과가 적었고, 1857년 군대가 유타로 진군한다는 소식에 대부분이 돌아갔다고 적는다.",
+    "photos": [
+      {
+        "file": "Las Vegas, NV - Mormon Fort (1).jpg",
+        "author": "Jrozwado",
+        "license": "CC BY-SA 4.0",
+        "caption": "라스베이거스 몰몬 요새 유적"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 전기 데이터베이스: Las Vegas Mission (영문)",
+        "url": "https://history.churchofjesuschrist.org/chd/organization/mission/las-vegas-1855"
+      },
+      {
+        "label": "BYU · Encyclopedia of Mormonism: “Nevada, Pioneer Settlements in” (영문)",
+        "url": "https://eom.byu.edu/index.php/Nevada,_Pioneer_Settlements_in"
+      },
+      {
+        "label": "좌표 · Wikidata: Old Las Vegas Mormon Fort State Historic Park (Q3816781)",
+        "url": "https://www.wikidata.org/wiki/Q3816781"
+      }
+    ],
+    "modern": {
+      "nameKo": "올드 라스베이거스 몰몬 요새 주립 역사 공원",
+      "nameEn": "Old Las Vegas Mormon Fort State Historic Park",
+      "country": "미국",
+      "note": "네바다주 라스베이거스"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "circleville-ut",
+    "nameKo": "서클빌",
+    "nameEn": "Circleville, Utah",
+    "kind": "city",
+    "coord": [
+      -112.27167,
+      38.17028
+    ],
+    "summary": "1866년 블랙 호크 전쟁 중 정착민들이 파이우트족 포로들을 살해한 유타 남부의 작은 마을.",
+    "background": "「성도들」 2권 23장은 1865년 시작된 우트족과 성도들 사이의 분쟁(블랙 호크 전쟁)이 1867년까지 이어졌다고 전한다. 교회 지도자들은 신중하고 방어적으로 행동하라고 지시했으나, 분쟁의 영향을 직접 받은 일부 성도들은 두려움과 불신에 휩싸여 따르지 않았다.",
+    "photos": [
+      {
+        "file": "Landscape View, at Circleville, UT.jpg",
+        "author": "Barbara Whitney",
+        "license": "CC BY-SA 4.0",
+        "caption": "서클빌 둘레의 들판과 산"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 23장 “조화로운 하나의 무리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 주제 에세이: 19세기 후기 성도들: 평화와 폭력",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/peace-and-violence-among-19th-century-latter-day-saints?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Circleville, Utah (Q483398)",
+        "url": "https://www.wikidata.org/wiki/Q483398"
+      }
+    ],
+    "modern": {
+      "nameKo": "서클빌",
+      "nameEn": "Circleville",
+      "country": "미국",
+      "note": "유타주 파이우트군"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "columbia-mo",
+    "nameKo": "컬럼비아",
+    "nameEn": "Columbia, Missouri",
+    "kind": "city",
+    "coord": [
+      -92.32667,
+      38.9475
+    ],
+    "summary": "팔리 피 프랫이 1839년 감옥에서 탈출한 미주리주 분군의 도시.",
+    "background": "교회 역사 주제 「팔리 피 프랫」에 따르면 그는 1838년 몰몬 미주리 전쟁 뒤 체포되어 리치몬드와 컬럼비아의 감옥에 몇 달 동안 갇혀 있다가 탈옥해 일리노이의 성도들과 합류했다.",
+    "photos": [
+      {
+        "file": "800-810EastBroadway.JPG",
+        "author": "HornColumbia",
+        "license": "CC BY-SA 3.0",
+        "caption": "컬럼비아 시내 브로드웨이 거리"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Columbia, Missouri (Q59670)",
+        "url": "https://www.wikidata.org/wiki/Q59670"
+      }
+    ],
+    "modern": {
+      "nameKo": "컬럼비아",
+      "nameEn": "Columbia",
+      "country": "미국",
+      "note": "미주리주 분군"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "harkers-island-nc",
+    "nameKo": "하커스섬",
+    "nameEn": "Harkers Island, North Carolina",
+    "kind": "region",
+    "coord": [
+      -76.55861,
+      34.69944
+    ],
+    "summary": "1906년 새로 지은 집회소가 폭도에게 불타고 선교사들이 쫓겨난 노스캐롤라이나주 해안의 섬.",
+    "background": "교회 뉴스룸은 1894년 이후 노스캐롤라이나에서 교회가 빠르게 성장했으나 반대가 완전히 가라앉지 않았고, 1906년 하커스섬에 새로 완공된 집회소가 불타고 선교사들이 폭도에게 쫓겨났다고 전한다. 반감은 20세기 들어 점차 누그러졌다.",
+    "photos": [
+      {
+        "file": "Harkers Island, Carteret County (6811943501).jpg",
+        "author": "Government & Heritage Library, State Library of NC",
+        "license": "Public domain",
+        "caption": "1920년대 초의 하커스섬"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 뉴스룸: USA-North Carolina (영문)",
+        "url": "https://newsroom.churchofjesuschrist.org/country/usa-north-carolina"
+      },
+      {
+        "label": "좌표 · Wikidata: Harkers Island, North Carolina (Q2024887)",
+        "url": "https://www.wikidata.org/wiki/Q2024887"
+      }
+    ],
+    "modern": {
+      "nameKo": "하커스섬",
+      "nameEn": "Harkers Island",
+      "country": "미국",
+      "note": "노스캐롤라이나주 카터렛군"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "scotts-bluff-ne",
+    "nameKo": "스코츠블러프",
+    "nameEn": "Scotts Bluff",
+    "kind": "mountain",
+    "coord": [
+      -103.70722,
+      41.83472
+    ],
+    "summary": "1847년 5월 개척자 선발대가 지난 플랫강 북쪽 갈래 가의 절벽 지대.",
+    "background": "선발대 서기 윌리엄 클레이턴의 일기(BYU 「Journey West」)는 1847년 5월 27일 일행이 지나온 마지막 절벽이 스코츠블러프로 불리는 산줄기의 끝이라고 적었다. 이틀 뒤 이 일대 야영지에서 브리검 영이 선발대의 경박한 행동을 꾸짖었다.",
+    "photos": [
+      {
+        "file": "Covered Wagon In Scotts Bluff National Monument, Nebraska.jpg",
+        "author": "Podruznik",
+        "license": "Public domain",
+        "caption": "스코츠블러프 국립 기념물의 포장마차"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · RSC: Journey West, Journal 5 (윌리엄 클레이턴 일기, 영문)",
+        "url": "https://rsc.byu.edu/journey-west/journal-5"
+      },
+      {
+        "label": "좌표 · Wikidata: Scotts Bluff National Monument (Q635209)",
+        "url": "https://www.wikidata.org/wiki/Q635209"
+      }
+    ],
+    "modern": {
+      "nameKo": "스코츠블러프 국립 기념물",
+      "nameEn": "Scotts Bluff National Monument",
+      "country": "미국",
+      "note": "네브래스카주"
+    }
+  },
+  {
+    "id": "albany-ny",
+    "nameKo": "올버니",
+    "nameEn": "Albany, New York",
+    "kind": "city",
+    "coord": [
+      -73.75722,
+      42.6525
+    ],
+    "certainty": "known",
+    "summary": "교리와 성약 84편이 경고의 소리를 전하라고 명한 세 도시 가운데 하나인 뉴욕주의 주도.",
+    "background": "교리와 성약 84:114는 감독에게 뉴욕시와 올버니, 보스턴에 가서 복음을 전하라고 명한다. 조셉 스미스 페이퍼스는 1832년 조셉 스미스와 뉴얼 케이 휘트니가 이리 운하의 종점인 올버니를 거쳐 뉴욕시로 갔을 가능성이 크다고 본다. 1828년 마틴 해리스도 뉴욕시로 가는 길에 이곳에 들러 루서 브래디시를 만났다.",
+    "photos": [
+      {
+        "file": "Albany, New York.jpg",
+        "author": "Quintin Soloviev",
+        "license": "CC BY 4.0",
+        "caption": "올버니 시내 전경"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 13 October 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-13-october-1832/1"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 학자들을 찾아간 마틴 해리스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/martin-harriss-consultations-with-scholars?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Albany, New York (Q24861)",
+        "url": "https://www.wikidata.org/wiki/Q24861"
+      }
+    ],
+    "modern": {
+      "nameKo": "올버니",
+      "nameEn": "Albany",
+      "country": "미국",
+      "note": "뉴욕주의 주도"
+    }
+  },
+  {
+    "id": "boston-ma",
+    "nameKo": "보스턴",
+    "nameEn": "Boston, Massachusetts",
+    "kind": "city",
+    "coord": [
+      -71.05778,
+      42.36028
+    ],
+    "certainty": "known",
+    "summary": "1832년 조셉 스미스와 뉴얼 케이 휘트니가 교리와 성약 84편에 따라 찾아간 매사추세츠주의 항구 도시.",
+    "background": "조셉 스미스 페이퍼스에 따르면 조셉 스미스의 기록은 이 여행에서 올버니와 뉴욕시, 보스턴에 갔다고 적는다. 그해 11월 뉴잉글랜드에서 전도하던 새뮤얼 스미스는 한 회원에게서 조셉이 보스턴에 와서 그 도시에 예언했다는 말을 들었다.",
+    "photos": [
+      {
+        "file": "Boston from the Harbour, Massachusetts (493360) (10772382303).jpg",
+        "author": "Robert Linsdell",
+        "license": "CC BY 2.0",
+        "caption": "항구에서 본 보스턴"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 13 October 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-13-october-1832/1"
+      },
+      {
+        "label": "좌표 · Wikidata: Boston (Q100)",
+        "url": "https://www.wikidata.org/wiki/Q100"
+      }
+    ],
+    "modern": {
+      "nameKo": "보스턴",
+      "nameEn": "Boston",
+      "country": "미국",
+      "note": "매사추세츠주"
+    }
+  },
+  {
+    "id": "st-louis-mo",
+    "nameKo": "세인트루이스",
+    "nameEn": "St. Louis, Missouri",
+    "kind": "city",
+    "coord": [
+      -90.19778,
+      38.62722
+    ],
+    "certainty": "known",
+    "summary": "19세기 중반 서부로 가는 성도 이주민과 선교사들이 증기선을 갈아타고 물자를 갖추던 미시시피강 가의 도시.",
+    "background": "교회 역사 주제 「윈터쿼터스」는 1846~1847년 겨울 1,700명 정도의 성도가 미주리주에서, 대부분 세인트루이스에서 겨울을 났다고 전한다. BYU 종교 연구 센터에 따르면 1850년 초 이곳에는 4,000명 가까운 회원이 모인 지부와 넓은 집회소가 있었다.",
+    "photos": [
+      {
+        "file": "Gateway Arch - St. Louis - Missouri (17275578342).jpg",
+        "author": "Sam valadi",
+        "license": "CC BY 2.0",
+        "caption": "세인트루이스의 게이트웨이 아치와 미시시피강"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 윈터쿼터스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/winter-quarters?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Toronto 외, “Great Basin Kingdom, Kingdom of Sardinia, 1849–51” (영문)",
+        "url": "https://rsc.byu.edu/mormons-piazza/great-basin-kingdom-kingdom-sardinia-1849-51"
+      },
+      {
+        "label": "BYU · BYU Studies: Hartley, “The Closedown of LDS Iowa Settlements in 1852” (영문)",
+        "url": "https://byustudies.byu.edu/article/the-closedown-of-lds-iowa-settlements-in-1852-that-completed-the-nauvoo-exodus-and-jampacked-the-mormon-trail"
+      },
+      {
+        "label": "좌표 · Wikidata: St. Louis (Q38022)",
+        "url": "https://www.wikidata.org/wiki/Q38022"
+      }
+    ],
+    "modern": {
+      "nameKo": "세인트루이스",
+      "nameEn": "St. Louis",
+      "country": "미국",
+      "note": "미주리주"
+    }
+  },
+  {
+    "id": "escalante-ut",
+    "nameKo": "에스칼란테",
+    "nameEn": "Escalante, Utah",
+    "kind": "city",
+    "coord": [
+      -111.60139,
+      37.76944
+    ],
+    "certainty": "known",
+    "summary": "1879~1880년 홀인더록 원정대가 샌환 지역으로 가는 길을 내기 시작한 유타 남부의 마을.",
+    "background": "「엔사인」 2011년 7월호는 홀인더록 길이 에스칼란테와 블러프 사이에 놓였다고 소개한다. 「프렌드」 2002년 11월호에 따르면 원정대는 4주를 이동한 끝에 포티마일 스프링에서 길이 끊겨 홀인더록에 길을 내기 시작했다.",
+    "photos": [
+      {
+        "file": "SR12inEscalante.jpg",
+        "author": "GerthMichael",
+        "license": "CC BY-SA 3.0",
+        "caption": "에스칼란테 시내를 지나는 유타 12번 도로"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「엔사인」 2011년 7월: “Sand and Stone” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2011/07/sand-and-stone?lang=eng"
+      },
+      {
+        "label": "교회 · 「프렌드」 2002년 11월: “About the Hole-in-the-Rock” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/2002/11/about-the-hole-in-the-rock?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Escalante, Utah (Q483705)",
+        "url": "https://www.wikidata.org/wiki/Q483705"
+      }
+    ],
+    "modern": {
+      "nameKo": "에스칼란테",
+      "nameEn": "Escalante",
+      "country": "미국",
+      "note": "유타주 가필드군"
+    }
+  },
+  {
+    "id": "manchester-ny",
+    "nameKo": "맨체스터 (조셉 스미스 일세 농장)",
+    "nameEn": "Manchester, New York (Smith Family Farm)",
+    "kind": "city",
+    "coord": [
+      -77.24077,
+      43.03824
+    ],
+    "certainty": "known",
+    "summary": "교리와 성약 2, 19, 22, 23편의 머리말이 받은 곳으로 적은 뉴욕주 맨체스터. 조셉 스미스 일세 가족의 농장과 목조 집이 있던 곳이다.",
+    "background": "교회 역사 지도 2에 따르면 스미스 가족은 1820년부터 1829년까지 100에이커의 농장을 개간했고, 앨빈 스미스가 1822년에 지은 목조 집에서 1825년부터 1829년까지 살았다. 이 농장은 오늘날 맨체스터에 있는 스미스 가족 농장 사적지이다. 교리와 성약 2편 머리말은 1823년 9월 21일 저녁 모로나이의 방문을 맨체스터에 있는 선지자 부친의 집에서 있었던 일로 적고, 같은 지도는 그 방문이 조셉 스미스 일세의 통나무 집 다락방에서 있었다고 설명한다. 1830년 3월과 4월에도 이곳에서 계시가 주어졌다.",
+    "photos": [
+      {
+        "file": "Smith frame home 1.jpg",
+        "author": "JonRidinger",
+        "license": "CC BY 3.0",
+        "caption": "스미스 가족 농장의 목조 집"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 2편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 19편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 2. 팔마이라-맨체스터, 1820~1831",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-2?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Smith Family Farm (영문)",
+        "url": "https://en.wikipedia.org/wiki/Smith_Family_Farm"
+      }
+    ],
+    "modern": {
+      "nameKo": "스미스 가족 농장",
+      "nameEn": "Smith Family Farm",
+      "country": "미국",
+      "note": "뉴욕주 온타리오군 맨체스터"
+    }
+  },
+  {
+    "id": "thompson-oh",
+    "nameKo": "톰슨",
+    "nameEn": "Thompson, Ohio",
+    "kind": "city",
+    "coord": [
+      -81.0575,
+      41.67444
+    ],
+    "certainty": "known",
+    "summary": "1831년 5월 교리와 성약 51편을 받은 곳으로, 뉴욕 주 콜스빌에서 온 성도들이 머문 톰슨 지부가 있던 오하이오주의 마을.",
+    "background": "교리와 성약 51편 머리말에 따르면 동부에서 이주한 성도들이 오하이오에 도착하기 시작하자 에드워드 파트리지 감독이 그들의 정착에 관한 가르침을 구했고, 선지자는 1831년 5월 톰슨에서 이 계시를 받았다. 54편 머리말은 톰슨 지부가 재산 헌납 문제로 분열되었고 레먼 코플리가 콜스빌 성도들에게 농장을 내놓겠다던 약속을 깨뜨렸다고 적는다. 58편 머리말에 따르면 톰슨 지부의 콜스빌 성도 몇 사람은 1831년 8월 미주리 주 잭슨 군에 도착했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 51편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 54편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/54?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Thompson Township, Geauga County, Ohio (영문)",
+        "url": "https://en.wikipedia.org/wiki/Thompson_Township,_Geauga_County,_Ohio"
+      }
+    ],
+    "modern": {
+      "nameKo": "톰슨 군구",
+      "nameEn": "Thompson Township",
+      "country": "미국",
+      "note": "오하이오주 지오가군"
+    }
+  },
+  {
+    "id": "mcilwaines-bend-mo",
+    "nameKo": "매킬웨인스 벤드",
+    "nameEn": "McIlwaine's Bend, Missouri River",
+    "kind": "river",
+    "coord": [
+      -93.3193,
+      39.3228
+    ],
+    "certainty": "probable",
+    "certaintyNote": "조셉 스미스 문서는 미주리주 설린군 마이애미에서 서쪽으로 약 8킬로미터 떨어진 곳으로 추정한다. 그 굽이는 물길이 바뀌어 지금은 남아 있지 않다.",
+    "summary": "1831년 8월 12일 커틀랜드로 돌아가던 선지자 일행이 교리와 성약 61편을 받은 미주리 강의 굽이.",
+    "background": "교리와 성약 61편 머리말에 따르면 선지자와 열 명의 장로는 카누를 타고 미주리 강을 내려가다 사흘째 여러 위험을 겪었고, 윌리엄 더블류 펠프스 장로는 한낮에 시현을 보았다. 조셉 스미스 문서는 일행이 인디펜던스에서 약 160킬로미터 하류에서 이 계시를 받았고, 시드니 길버트의 사본이 장소를 채리턴에서 약 64킬로미터 위쪽 강둑으로 적었다는 점을 근거로 위치를 추정한다.",
+    "photos": [
+      {
+        "file": "2011 Missouri River Flood (5998405859).jpg",
+        "author": "Kansas City District U.S. Army Corps of Engineers",
+        "license": "Public domain",
+        "caption": "마이애미 서쪽의 미주리 강 (2011년 홍수 때 항공 사진)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 61편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/61?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Revelation, 12 August 1831 [D&C 61] (역사적 소개, 영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/revelation-12-august-1831-dc-61/1"
+      },
+      {
+        "label": "좌표 · Wikipedia: Miami, Missouri (영문) — 마이애미에서 서쪽 약 8km",
+        "url": "https://en.wikipedia.org/wiki/Miami,_Missouri"
+      }
+    ],
+    "modern": {
+      "nameKo": "마이애미 서쪽의 미주리 강",
+      "nameEn": "Missouri River west of Miami, Missouri",
+      "country": "미국",
+      "note": "미주리주 설린군 · 추정 위치"
+    }
+  },
+  {
+    "id": "chariton-mo",
+    "nameKo": "채리턴",
+    "nameEn": "Chariton, Missouri",
+    "kind": "city",
+    "coord": [
+      -92.95815,
+      39.31282
+    ],
+    "certainty": "probable",
+    "certaintyNote": "옛 채리턴 마을은 남아 있지 않다. 채리턴 강이 미주리 강에 합류하는 어귀 근처로 본다.",
+    "summary": "1831년 8월 13일 미주리 강둑에서 교리와 성약 62편을 받은, 채리턴 강 어귀 근처의 옛 마을.",
+    "background": "교리와 성약 62편 머리말에 따르면 인디펜던스에서 커틀랜드로 가던 선지자 일행은 이날 시온 땅으로 가던 장로 몇 사람을 만나 인사를 나눈 뒤 이 계시를 받았다. 조셉 스미스 문서는 장소를 미주리주 채리턴 군의 채리턴으로 보며, 존 머독과 하이럼 스미스가 그곳에서 한 주를 머물렀다고 설명한다. 옛 채리턴은 채리턴 강과 미주리 강이 만나는 곳 근처의 마을로 모기와 잦은 홍수에 시달렸고, 군의 업무는 뒤에 키츠빌로 옮겨졌다.",
+    "photos": [
+      {
+        "file": "Big Muddy.jpg",
+        "author": "chief_huddleston",
+        "license": "CC BY 2.0",
+        "caption": "글래스고 부근의 미주리 강 (채리턴 강 어귀 하류)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 62편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/62?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Revelation, 13 August 1831 [D&C 62] (역사적 소개, 영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/revelation-13-august-1831-dc-62/1"
+      },
+      {
+        "label": "기타 · Wikipedia: Keytesville, Missouri (옛 채리턴, 영문)",
+        "url": "https://en.wikipedia.org/wiki/Keytesville,_Missouri"
+      },
+      {
+        "label": "좌표 · Wikidata: Chariton River 어귀 (Q3695896)",
+        "url": "https://www.wikidata.org/wiki/Q3695896"
+      }
+    ],
+    "modern": {
+      "nameKo": "채리턴 강 어귀",
+      "nameEn": "Mouth of the Chariton River",
+      "country": "미국",
+      "note": "미주리주 채리턴군 · 추정 위치"
+    }
+  },
+  {
+    "id": "amherst-oh",
+    "nameKo": "앰허스트",
+    "nameEn": "Amherst, Ohio",
+    "kind": "city",
+    "coord": [
+      -82.24389,
+      41.40417
+    ],
+    "certainty": "known",
+    "summary": "1832년 1월 25일 대회에서 조셉 스미스가 대신권의 회장으로 지지되고 교리와 성약 75편이 주어진 오하이오주의 마을.",
+    "background": "교리와 성약 75편 머리말에 따르면 1832년 1월 25일 앰허스트에서 미리 정해 둔 대회가 열렸고, 조셉 스미스는 이 대회에서 대신권의 회장으로 지지되고 성임되었다. 자기 말을 이해시키는 데 어려움을 겪던 장로들이 의무를 더 알고자 했고, 이 계시가 뒤따랐다. 교회 역사 지도 3도 앰허스트를 이 대회의 장소로 표시한다.",
+    "photos": [
+      {
+        "file": "Bandstand, Town Square, Amherst, OH - 52304070547.jpg",
+        "author": "w_lemay",
+        "license": "CC BY-SA 2.0",
+        "caption": "앰허스트 타운 광장의 음악당 (1915년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 75편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/75?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Amherst, Ohio (영문)",
+        "url": "https://en.wikipedia.org/wiki/Amherst,_Ohio"
+      }
+    ],
+    "modern": {
+      "nameKo": "앰허스트",
+      "nameEn": "Amherst",
+      "country": "미국",
+      "note": "오하이오주 로레인군"
+    }
+  },
+  {
+    "id": "perrysburg-ny",
+    "nameKo": "페리스버그",
+    "nameEn": "Perrysburg, New York",
+    "kind": "city",
+    "coord": [
+      -79.00083,
+      42.45778
+    ],
+    "certainty": "known",
+    "summary": "1833년 10월 12일 선지자와 시드니 리그돈이 교리와 성약 100편을 받은 뉴욕주 서부의 마을.",
+    "background": "교리와 성약 100편 머리말에 따르면 며칠 동안 가족과 떨어져 있던 선지자와 시드니 리그돈은 가족의 안부를 염려하고 있었고, 1833년 10월 12일 페리스버그에서 이 계시를 받았다. 교회 역사 지도 3에도 페리스버그가 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Amish buggy on NY 39, Perrysburg, New York, October 2012 (01).jpg",
+        "author": "Ron Shawley",
+        "license": "CC BY 3.0",
+        "caption": "페리스버그를 지나는 뉴욕주 39번 도로 (2012년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 100편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/100?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Perrysburg, New York (영문)",
+        "url": "https://en.wikipedia.org/wiki/Perrysburg,_New_York"
+      }
+    ],
+    "modern": {
+      "nameKo": "페리스버그",
+      "nameEn": "Perrysburg",
+      "country": "미국",
+      "note": "뉴욕주 캐터로거스군"
+    }
+  },
+  {
+    "id": "salem-ma",
+    "nameKo": "살렘",
+    "nameEn": "Salem, Massachusetts",
+    "kind": "city",
+    "coord": [
+      -70.89722,
+      42.51944
+    ],
+    "certainty": "known",
+    "summary": "1836년 8월 6일 교리와 성약 111편이 주어진 매사추세츠주의 항구 도시.",
+    "background": "교리와 성약 111편 머리말에 따르면 성역에 힘을 기울이느라 큰 빚을 진 교회 지도자들은 살렘에서 많은 돈을 구할 수 있다는 말을 듣고, 선지자와 시드니 리그돈, 하이럼 스미스, 올리버 카우드리가 커틀랜드에서 이곳으로 왔다. 그들은 교회 일을 보고 전도도 했으나 돈이 나오지 않자 커틀랜드로 돌아갔다. 교회 역사 지도 1에도 살렘이 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Salem Common.JPG",
+        "author": "Fletcher6",
+        "license": "CC BY-SA 3.0",
+        "caption": "살렘 커먼 주변의 옛 집들 (겨울)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 111편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/111?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Salem, Massachusetts (영문)",
+        "url": "https://en.wikipedia.org/wiki/Salem,_Massachusetts"
+      }
+    ],
+    "modern": {
+      "nameKo": "살렘",
+      "nameEn": "Salem",
+      "country": "미국",
+      "note": "매사추세츠주 에식스군"
+    }
+  },
+  {
+    "id": "ramus-il",
+    "nameKo": "라무스",
+    "nameEn": "Ramus, Illinois",
+    "kind": "city",
+    "coord": [
+      -91.00056,
+      40.46639
+    ],
+    "certainty": "known",
+    "summary": "1843년 선지자가 교리와 성약 130편과 131편의 가르침을 준 일리노이주 핸콕 군의 후기 성도 정착지. 오늘날의 웹스터.",
+    "background": "조셉 스미스 문서에 따르면 라무스는 미주리에서 쫓겨난 후기 성도들이 1839–1840년에 세운 정착지로, 오늘날 핸콕 군의 웹스터이다. 교리와 성약 130편과 131편 머리말은 선지자가 1843년 4월 2일과 5월 16–17일 이곳에서 가르침을 주었다고 기록한다. 교회 역사 지도 5에도 라무스가 표시되어 있다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 130편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 131편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/131?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Ramus, Illinois (영문)",
+        "url": "https://www.josephsmithpapers.org/place/ramus-illinois"
+      },
+      {
+        "label": "좌표 · Wikipedia: Webster, Hancock County, Illinois (영문)",
+        "url": "https://en.wikipedia.org/wiki/Webster,_Hancock_County,_Illinois"
+      }
+    ],
+    "modern": {
+      "nameKo": "웹스터",
+      "nameEn": "Webster",
+      "country": "미국",
+      "note": "일리노이주 핸콕군"
     }
   }
 ]

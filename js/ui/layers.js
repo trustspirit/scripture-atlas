@@ -55,7 +55,7 @@ export function createLayers({ store, map, places }) {
     el('div', { class: 'layers__seg', role: 'group', 'aria-label': '바탕 지도' }, [terrainBtn, satBtn]),
     el('p', { class: 'layers__h', text: '기호' }),
     legend,
-    el('p', { class: 'legend__note', text: '기호 크기는 사건과 정거장 수에 따릅니다. 선 색은 경전·교회 역사 구분입니다.' }),
+    el('p', { class: 'legend__note', text: '기호 크기는 사건과 정거장 수에 따릅니다. 선 색은 경전·교회 역사 구분이며, 교리와 성약은 교회 역사에 들어 있습니다.' }),
     google,
   ]);
   const root = el('div', { class: 'layers' }, [btn, panel]);

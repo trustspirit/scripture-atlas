@@ -9,7 +9,7 @@ test('on-disk dataset passes validation', () => {
 
 test('on-disk dataset has sample content', () => {
   const ds = loadAllFromDisk('.');
-  assert.equal(ds.collections.length, 8);
+  assert.equal(ds.collections.length, 7); // 교리와 성약 merged into 교회 역사 (Task 40)
   assert.ok(ds.places.some(p => p.id === 'jerusalem'));
   assert.ok(ds.events.some(e => e.placeId === 'bethlehem'));
 });

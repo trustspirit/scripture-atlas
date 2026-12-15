@@ -14,12 +14,14 @@ test('bible, Book of Mormon, D&C and Pearl of Great Price references link to the
   assert.equal(scriptureUrl('교성 124'), `${GL}/dc-testament/dc/124?lang=kor`);
   assert.equal(scriptureUrl('교성 109:1'), `${GL}/dc-testament/dc/109?lang=kor&id=p1#p1`);
   assert.equal(scriptureUrl('조역 1:3'), `${GL}/pgp/js-h/1?lang=kor&id=p3#p3`);
+  assert.equal(scriptureUrl('공식 선언 1'), `${GL}/dc-testament/od/1?lang=kor`);
+  assert.equal(scriptureUrl('공식 선언 2'), `${GL}/dc-testament/od/2?lang=kor`);
   assert.equal(scriptureUrl('행 13:51–14:6'), `${GL}/nt/acts/13?lang=kor&id=p51#p51`);
   assert.equal(scriptureUrl('앨 43:31, 35'), `${GL}/bofm/alma/43?lang=kor&id=p31#p31`);
 });
 
 test('unknown books and malformed references give no link', () => {
-  for (const r of ['JST 요 1:34', 'Luke 2', '행', '', null, '행 17:', '행17:1']) assert.equal(scriptureUrl(r), null, String(r));
+  for (const r of ['JST 요 1:34', '공식 선언 3', '공식선언 1', 'Luke 2', '행', '', null, '행 17:', '행17:1']) assert.equal(scriptureUrl(r), null, String(r));
   assert.deepEqual(parseScriptureRef('요 1:28–34'), { book: '요', vol: 'nt', slug: 'john', chapter: 1, verse: 28 });
 });
 

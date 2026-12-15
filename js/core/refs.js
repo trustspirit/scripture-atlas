@@ -25,8 +25,13 @@ const BOOK = new Map(Object.entries(VOLUMES).flatMap(([vol, books]) => Object.en
 // "<book> <chapter>[:<verse>[–[<chapter>:]<verse>]][, <verse>…]" — a chapter alone links to the chapter.
 const REF = /^(\S+) (\d+)(?::(\d+)(?:[–-]\d+(?::\d+)?)?(?:, ?\d+(?:[–-]\d+)?)*)?$/;
 
+// "공식 선언 1" / "공식 선언 2": the Official Declarations at the end of the Doctrine and Covenants (dc-testament/od/N).
+const OD = /^공식 선언 ([12])$/;
+
 /** {book, vol, slug, chapter, verse|null} for a reference in a known book; null otherwise (e.g. "JST 요 1:34"). */
 export function parseScriptureRef(ref) {
+  const od = OD.exec(String(ref || '').trim());
+  if (od) return { book: '공식 선언', vol: 'dc-testament', slug: 'od', chapter: Number(od[1]), verse: null };
   const m = REF.exec(String(ref || '').trim());
   if (!m || !BOOK.has(m[1])) return null;
   const { vol, slug } = BOOK.get(m[1]);

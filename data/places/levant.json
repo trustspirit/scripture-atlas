@@ -3229,5 +3229,45 @@
       "country": "이스라엘",
       "note": "하이파 지구. 갈멜 산 북쪽 기슭의 항구 도시."
     }
+  },
+  {
+    "certainty": "known",
+    "id": "aleppo",
+    "nameKo": "알레포",
+    "nameEn": "Aleppo",
+    "kind": "city",
+    "coord": [
+      37.16,
+      36.2
+    ],
+    "summary": "1921년 아인타브의 아르메니아 후기 성도들이 피난해 그곳 지부와 합류한 시리아 북부의 도시.",
+    "background": "교회 역사 주제 「터키 선교부」에 따르면 1887년 이후 아르메니아인들 사이에 복음이 퍼지며 알레포에도 지부가 생겼다. 「성도들」 3권 15장은 1921년 아인타브 성도 53명이 남쪽으로 110킬로미터 넘게 떨어진 알레포로 피난했다고 전한다.",
+    "photos": [
+      {
+        "file": "Aleppo Citadel entrance - seen from southeast 9933.jpg",
+        "author": "Dosseman",
+        "license": "CC BY-SA 4.0",
+        "caption": "알레포 성채 입구"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 터키 선교부",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/turkish-mission?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Aleppo (영문)",
+        "url": "https://en.wikipedia.org/wiki/Aleppo"
+      }
+    ],
+    "modern": {
+      "nameKo": "알레포",
+      "nameEn": "Aleppo",
+      "country": "시리아"
+    }
   }
 ]

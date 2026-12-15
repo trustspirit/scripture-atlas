@@ -1685,5 +1685,161 @@
       "country": "헝가리",
       "note": "헝가리의 수도."
     }
+  },
+  {
+    "certainty": "known",
+    "id": "chatburn",
+    "nameKo": "채트번",
+    "nameEn": "Chatburn",
+    "kind": "city",
+    "coord": [
+      -2.359,
+      53.896
+    ],
+    "summary": "1837년 히버 시 킴볼이 헛간에서 설교하고 많은 사람에게 침례를 준 잉글랜드 랭커셔 리블 밸리의 마을.",
+    "background": "BYU 종교 연구 센터의 사진 에세이에 따르면 다른 교파 목사들이 성과를 거두지 못해 사람들이 완고하다는 말을 듣던 채트번과 다운엄에서 첫 선교사들이 가장 감동적인 환영을 받았다. 다운엄은 채트번에서 동쪽으로 2킬로미터쯤 떨어진 이웃 마을이다.",
+    "photos": [
+      {
+        "file": "Chatburn - geograph.org.uk - 38576.jpg",
+        "author": "Mike and Kirsty Grundy",
+        "license": "CC BY-SA 2.0",
+        "caption": "채트번 마을 길"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · RSC: “Photo Essay: Church History Sites in Liverpool and the Ribble Valley” (영문)",
+        "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-british-isles/photo-essay-church-history-sites-liverpool-ribble-valley"
+      },
+      {
+        "label": "좌표 · Wikidata: Chatburn (Q677309)",
+        "url": "https://www.wikidata.org/wiki/Q677309"
+      }
+    ],
+    "modern": {
+      "nameKo": "채트번",
+      "nameEn": "Chatburn",
+      "country": "영국",
+      "note": "잉글랜드 랭커셔"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "downham",
+    "nameKo": "다운엄",
+    "nameEn": "Downham, Lancashire",
+    "kind": "city",
+    "coord": [
+      -2.327,
+      53.893
+    ],
+    "summary": "1837년 히버 시 킴볼이 하루에 25~30명에게 침례를 준 채트번 이웃의 랭커셔 마을.",
+    "background": "BYU 종교 연구 센터의 사진 에세이는 다운엄이 클리서로 경의 영지로 보존되어 초기 선교사 시절의 모습을 간직한 드문 마을이라고 소개한다.",
+    "photos": [
+      {
+        "file": "Downham Village - geograph.org.uk - 22337.jpg",
+        "author": "Alan Fleming",
+        "license": "CC BY-SA 2.0",
+        "caption": "다운엄 마을"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · RSC: “Photo Essay: Church History Sites in Liverpool and the Ribble Valley” (영문)",
+        "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-british-isles/photo-essay-church-history-sites-liverpool-ribble-valley"
+      },
+      {
+        "label": "좌표 · Wikidata: Downham, Lancashire (Q2376413)",
+        "url": "https://www.wikidata.org/wiki/Q2376413"
+      }
+    ],
+    "modern": {
+      "nameKo": "다운엄",
+      "nameEn": "Downham",
+      "country": "영국",
+      "note": "잉글랜드 랭커셔"
+    }
+  },
+  {
+    "certainty": "known",
+    "id": "torre-pellice",
+    "nameKo": "토레 펠리체",
+    "nameEn": "Torre Pellice",
+    "kind": "city",
+    "coord": [
+      7.22333,
+      44.82028
+    ],
+    "summary": "1850년 로렌조 스노우가 이탈리아 선교를 시작하고 이탈리아를 복음 전파를 위해 헌납한 피에몬테의 왈도파 중심 마을.",
+    "background": "BYU 종교 연구 센터에 따르면 토레 펠리체는 코티안 알프스 기슭, 앙그로냐강과 펠리체강이 만나는 곳에 있는 인구 3,000명가량의 마을로, 수백 년 박해를 견딘 왈도파 공동체의 중심지였다. 1848년 사르데냐 왕국이 왈도파에게 동등한 권리를 준 뒤 스노우는 이곳을 선교지로 택했다.",
+    "photos": [
+      {
+        "file": "Torre Pellice, veduta 3.jpg",
+        "author": "Mastrocom",
+        "license": "CC BY-SA 4.0",
+        "caption": "토레 펠리체 전경"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · RSC: Toronto 외, “Great Basin Kingdom, Kingdom of Sardinia, 1849–51” (영문)",
+        "url": "https://rsc.byu.edu/mormons-piazza/great-basin-kingdom-kingdom-sardinia-1849-51"
+      },
+      {
+        "label": "교회 · 「엔사인」 2014년 6월: “Latter-day Saints in Italy: A Legacy of Faith” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/2014/06/latter-day-saints-in-italy-a-legacy-of-faith?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Torre Pellice (Q10318)",
+        "url": "https://www.wikidata.org/wiki/Q10318"
+      }
+    ],
+    "modern": {
+      "nameKo": "토레 펠리체",
+      "nameEn": "Torre Pellice",
+      "country": "이탈리아",
+      "note": "피에몬테주 토리노 대도시권"
+    }
+  },
+  {
+    "id": "southampton",
+    "nameKo": "사우샘프턴",
+    "nameEn": "Southampton",
+    "kind": "city",
+    "coord": [
+      -1.40444,
+      50.90667
+    ],
+    "certainty": "known",
+    "summary": "1850년 6월 로렌조 스노우가 영국의 대회 방문을 마치고 증기선 원더호로 프랑스를 향해 떠난 잉글랜드 남부의 항구 도시.",
+    "background": "BYU 종교 연구 센터에 따르면 로렌조 스노우는 1850년 봄 영국에서 두 달을 머물며 맨체스터, 매클스필드, 버밍엄, 첼트넘, 런던, 사우샘프턴 등의 대회를 방문했다. 그는 6월 15일 사우샘프턴에서 증기선 원더호를 타고 영국 해협을 건너 프랑스의 르아브르로 갔다.",
+    "photos": [
+      {
+        "file": "De pier bij Southampton The Pier (titel op object), RP-F-F16392.jpg",
+        "author": "Rijksmuseum",
+        "license": "CC0",
+        "caption": "사우샘프턴 부두의 옛 사진 (레이크스 미술관 소장)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · RSC: Toronto 외, “Great Basin Kingdom, Kingdom of Sardinia, 1849–51” (영문)",
+        "url": "https://rsc.byu.edu/mormons-piazza/great-basin-kingdom-kingdom-sardinia-1849-51"
+      },
+      {
+        "label": "좌표 · Wikidata: Southampton (Q79848)",
+        "url": "https://www.wikidata.org/wiki/Q79848"
+      }
+    ],
+    "modern": {
+      "nameKo": "사우샘프턴",
+      "nameEn": "Southampton",
+      "country": "영국",
+      "note": "잉글랜드 햄프셔"
+    }
   }
 ]
