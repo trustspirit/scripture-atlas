@@ -290,3 +290,38 @@ test('place photos: Commons file, author, free license, caption; none on unmappe
   const unmapped = place({ certainty: 'unknown', coord: null, photos: [ph()] });
   assert.ok(has(validate(ds({ places: [unmapped] })), 'photo on unmapped place: p1'));
 });
+
+// ---- Task 17: journey dates, duration, orderApproximate, alternates ----
+const journey = (o = {}) => ({
+  id: 'j1', collection: 'nt', title: 't', year: [1846, 1847], summary: '', certainty: 'known',
+  stops: [{ placeId: 'p1' }], sources: src, ...o,
+});
+const jErrs = (o) => validate(ds({ journeys: [journey(o)] }));
+
+test('journey dates: whole or month-only, ordered, within the years', () => {
+  assert.deepEqual(jErrs({ dates: ['1846-02', '1847-07-24'] }), []);
+  for (const dates of [['1846-02'], ['1847-07-24', '1846-02-01'], ['1845-12-01', '1846-01-01'], ['1846-2-1', '1847-01-01'], '1846']) {
+    assert.ok(has(jErrs({ dates }), 'invalid dates: journey j1'), JSON.stringify(dates));
+  }
+});
+
+test('journey duration must be text', () => {
+  assert.deepEqual(jErrs({ duration: '약 6개월' }), []);
+  assert.ok(has(jErrs({ duration: 6 }), 'invalid duration'));
+  assert.ok(has(jErrs({ duration: ' ' }), 'invalid duration'));
+});
+
+test('orderApproximate is true or absent', () => {
+  assert.deepEqual(jErrs({ orderApproximate: true }), []);
+  assert.ok(has(jErrs({ orderApproximate: 'yes' }), 'invalid orderApproximate'));
+});
+
+test('alternates: name, two coords at least, sources', () => {
+  const alt = (o = {}) => ({ nameKo: '북쪽 경로', coords: [[32, 30], [34, 30.6]], note: 'n', sources: src, ...o });
+  assert.deepEqual(jErrs({ alternates: [alt()] }), []);
+  assert.ok(has(jErrs({ alternates: [] }), 'invalid alternates'));
+  assert.ok(has(jErrs({ alternates: [alt({ coords: [[32, 30]] })] }), 'invalid alternate: j1#0'));
+  assert.ok(has(jErrs({ alternates: [alt({ coords: [[32, 300], [1, 1]] })] }), 'invalid alternate: j1#0'));
+  assert.ok(has(jErrs({ alternates: [alt({ nameKo: '' })] }), 'invalid alternate: j1#0'));
+  assert.ok(has(jErrs({ alternates: [alt({ sources: [] })] }), 'no sources: j1#alt0'));
+});

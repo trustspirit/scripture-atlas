@@ -36,7 +36,7 @@ test('geojson upToStep limits lines and points', () => {
   const part = journeyToGeoJSON(j, placeById, 1);
   const lines = part.features.filter(f => f.geometry.type === 'LineString');
   assert.equal(lines.length, 1);
-  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', open: false, arrow: true, back: false, pass: 0 });
+  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', open: false, arrow: true, back: false, pass: 0, loose: false });
   assert.equal(part.features.filter(f => f.geometry.type === 'Point').length, 2);
 });
 

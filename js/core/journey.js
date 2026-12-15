@@ -1,5 +1,5 @@
 // Pure journey geometry helpers (no DOM).
-import { smoothPathKnots, pathLength, unwrapLngs } from './path.js';
+import { smoothPath, smoothPathKnots, pathLength, unwrapLngs } from './path.js';
 import { minZoomOf } from './symbols.js';
 
 const MODES = ['land', 'sea', 'river'];
@@ -119,6 +119,9 @@ export function journeySegments(journey, placeById) {
   }
   const segments = [];
   const earlierLegs = [];
+  // orderApproximate: the sources do not fix the order of the stops (the Gospels differ), so the
+  // connecting line is drawn softer.
+  const loose = journey.orderApproximate === true;
   for (const leg of legs) {
     const all = leg.parts.flatMap(p => p.coords);
     // pass = how many earlier legs this one runs over (0 = first time along this way).
@@ -129,7 +132,7 @@ export function journeySegments(journey, placeById) {
     leg.parts.forEach((p, k) => { p.km = pathLength(p.coords); if (p.km > leg.parts[longest].km) longest = k; });
     leg.parts.forEach((p, k) => segments.push({
       from: leg.from, to: leg.to, index: leg.index, toIndex: leg.toIndex, dashed: leg.dashed, open: leg.open,
-      mode: p.mode, coords: p.coords, part: k, parts: leg.parts.length, arrow: k === longest, back, pass,
+      mode: p.mode, coords: p.coords, part: k, parts: leg.parts.length, arrow: k === longest, back, pass, loose,
     }));
   }
   return segments;
@@ -138,14 +141,29 @@ export function journeySegments(journey, placeById) {
 /** GeoJSON properties shared by the drawn route and the animated progress lines. */
 export const segmentProps = (seg) => ({
   dashed: seg.dashed, index: seg.index, toIndex: seg.toIndex, mode: seg.mode, open: seg.open, arrow: seg.arrow, back: seg.back, pass: seg.pass || 0,
+  loose: !!seg.loose,
 });
+
+/**
+ * The other routes scholars propose for a journey (`alternates`, Task 17) as faint LineStrings
+ * ({alt: true, name}), smoothed like the route. They are only drawn, never played or reached.
+ */
+export function alternateFeatures(journey) {
+  return (Array.isArray(journey.alternates) ? journey.alternates : [])
+    .filter(a => a && Array.isArray(a.coords) && a.coords.length >= 2)
+    .map(a => ({
+      type: 'Feature', properties: { alt: true, name: a.nameKo },
+      geometry: { type: 'LineString', coordinates: smoothPath(unwrapLngs(a.coords)) },
+    }));
+}
 
 /**
  * FeatureCollection of LineString segments and Point stops.
  * upToStep: only include stops with order <= upToStep (and segments ending there).
  */
 export function journeyToGeoJSON(journey, placeById, upToStep = Infinity) {
-  const features = [];
+  // alternate routes first (drawn underneath), only with the whole route
+  const features = upToStep === Infinity ? alternateFeatures(journey) : [];
   for (const seg of journeySegments(journey, placeById)) {
     if (seg.toIndex > upToStep) continue;
     features.push({ type: 'Feature', properties: segmentProps(seg), geometry: { type: 'LineString', coordinates: seg.coords } });
@@ -232,7 +250,7 @@ export function mergeBadges(badges) {
 export const ROUTE_NOTE = '경로는 대략적인 묘사입니다.';
 
 /**
- * Legend rows ({kind: land|sea|dashed|trail|unknown, label}) and note for a journey's drawn route, shown
+ * Legend rows ({kind: land|sea|dashed|trail|unknown|loose|alt, label}) and note for a journey's drawn route, shown
  * in the journey panel header and the player header (not over the map). `segs` = journeySegments();
  * `crossing` adds the sea crossing drawn only as a picture. Null when nothing is drawn.
  */
@@ -248,6 +266,8 @@ export function routeKey(journey, segs, { crossing = false } = {}) {
     [segs.some(s => s.mode !== 'land'), 'sea', '뱃길'],
     [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실'],
     [crossing, 'unknown', '경로 미상 (그림으로만)'],
+    [journey.orderApproximate === true, 'loose', '순서는 대략적'],
+    [alternateFeatures(journey).length > 0, 'alt', '다른 학설 경로'],
   ].filter(r => r[0]).map(([, kind, label]) => ({ kind, label }));
   return { rows, note: ROUTE_NOTE };
 }
