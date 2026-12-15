@@ -1,6 +1,10 @@
 [
   {
     "id": "bom-jaredites",
+    "videos": [
+      {"youtubeId": "JD_bsX_oLbo", "title": "제 51 장: 야렛 백성들이 약속의 땅으로 감", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "KNS2ELWEynE", "title": "주께서 야렛의 형제에게 나타나시다 | 이더서 1~6, 12~13장", "channel": "예수 그리스도 교회"}
+    ],
     "collection": "bom",
     "title": "야렛인의 여정",
     "year": null,
@@ -70,7 +74,8 @@
   {
     "id": "bom-lehi-arabia",
     "videos": [
-      {"youtubeId": "x-4gutKVNtw", "title": "[시즌1, 5편] 주께서 리하이의 여행을 인도하시다 | 니파이전서 16장", "channel": "예수 그리스도 교회"}
+      {"youtubeId": "x-4gutKVNtw", "title": "[시즌1, 5편] 주께서 리하이의 여행을 인도하시다 | 니파이전서 16장", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "m959zfNbwWk", "title": "제 5 장: 광야 여행", "channel": "예수 그리스도 교회"}
     ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이전서 1~5장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/02?lang=kor"},
@@ -366,6 +371,9 @@
   },
   {
     "id": "bom-zeniff-return",
+    "videos": [
+      {"youtubeId": "qwy5kowPzgQ", "title": "제 13 장: 지니프", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 7~10장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/19?lang=kor"}
     ],
@@ -738,6 +746,9 @@
   },
   {
     "id": "bom-moroni-campaign",
+    "videos": [
+      {"youtubeId": "GeSp9iRi7ig", "title": "제 31 장: 모로나이 대장이 제래헴나를 패배시킴", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 43~52장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/33?lang=kor"}
     ],
@@ -816,6 +827,9 @@
   },
   {
     "id": "bom-nephite-retreat",
+    "videos": [
+      {"youtubeId": "_K7JA7LM_6g", "title": "제 49 장: 몰몬과 그의 가르침", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2024 몰몬경: 몰몬서 1~6장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/44?lang=kor"}
     ],

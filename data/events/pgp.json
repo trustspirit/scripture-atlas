@@ -36,6 +36,13 @@
         "label": "교회 · 경전 안내서: 아브라함",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
       }
+    ],
+    "videos": [
+      {
+        "youtubeId": "y1b00E9fwSw",
+        "title": "아브라함의 구출",
+        "channel": "예수 그리스도 교회"
+      }
     ]
   },
   {
@@ -124,6 +131,13 @@
         "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
         "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
       }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GS86DE-PUGw",
+        "title": "Chapter 1: Joseph Smith and His Family: 1805-1820",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
     ]
   },
   {
@@ -152,6 +166,14 @@
       {
         "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
         "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GS86DE-PUGw",
+        "title": "Chapter 1: Joseph Smith and His Family: 1805-1820",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 101
       }
     ]
   },
@@ -223,6 +245,11 @@
         "youtubeId": "uvR4QIquSr0",
         "title": "제 1 장: 몰몬경이 나온 과정",
         "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "YVIa8lnqejs",
+        "title": "Chapter 3: The Angel Moroni and the Gold Plates: 1823-1827",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
       }
     ]
   },
@@ -281,6 +308,13 @@
         "label": "BYU · RSC: Barney, \"The Restoration of the Priesthoods\" (영문)",
         "url": "https://rsc.byu.edu/raising-standard-truth/restoration-priesthoods"
       }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HbEdH9OMZwQ",
+        "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
     ]
   },
   {
@@ -310,6 +344,14 @@
       {
         "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
         "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GS86DE-PUGw",
+        "title": "Chapter 1: Joseph Smith and His Family: 1805-1820",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 36
       }
     ]
   },
