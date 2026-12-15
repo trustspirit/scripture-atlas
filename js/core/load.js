@@ -1,3 +1,5 @@
+import { resolveSharedLegs } from './journey.js';
+
 const REGIONS = ['levant', 'egypt-sinai', 'mesopotamia', 'arabia', 'mediterranean', 'north-america', 'latin-america', 'europe', 'africa', 'asia-pacific', 'unknown'];
 // Collections with their own events/journeys files (saints and hymns have their own data files).
 const ITEM_COLLECTIONS = ['ot', 'nt', 'bom', 'dc', 'pgp', 'history'];
@@ -21,5 +23,6 @@ export async function loadAll(fetchJson) {
       return [key, parts.flat()];
     }),
   );
-  return Object.fromEntries(entries);
+  const ds = Object.fromEntries(entries);
+  return { ...ds, journeys: resolveSharedLegs(ds.journeys) };
 }

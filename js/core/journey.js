@@ -250,3 +250,43 @@ export function routeKey(journey, segs, { crossing = false } = {}) {
   ].filter(r => r[0]).map(([, kind, label]) => ({ kind, label }));
   return { rows, note: ROUTE_NOTE };
 }
+
+/*
+ * Shared legs: a stop with `legOf: {journey, stop}` travels the same leg as that stop of another journey
+ * (e.g. the 아브라함서 journey and the 창세기 one from 우르 to 하란). The route (`via`, `mode`, `modes`) is
+ * kept once, in the other journey, and copied in at load time.
+ */
+const ROUTE_KEYS = ['via', 'mode', 'modes'];
+
+/** Why stop `i` of journey `j` cannot share its leg as `legOf` says, or null when it can. */
+export function legOfError(j, i, journeyById) {
+  const stop = j.stops[i];
+  const ref = stop && stop.legOf;
+  if (!ref || typeof ref !== 'object' || typeof ref.journey !== 'string' || !Number.isInteger(ref.stop)) return 'malformed';
+  const other = journeyById.get(ref.journey);
+  if (!other || other === j || !Array.isArray(other.stops)) return 'unknown journey';
+  const from = other.stops[ref.stop];
+  if (!from) return 'unknown stop';
+  if (from.legOf) return 'chained';
+  // (after resolveSharedLegs the stop holds the very same route values: still valid)
+  if (ROUTE_KEYS.some(k => stop[k] !== undefined && stop[k] !== from[k])) return 'own route too';
+  const next = j.stops[i + 1];
+  const otherNext = other.stops[ref.stop + 1];
+  if (from.placeId !== stop.placeId || (next ? next.placeId : null) !== (otherNext ? otherNext.placeId : null)) return 'different leg';
+  return null;
+}
+
+/** Journeys with every valid `legOf` stop given the shared leg's route (new objects; input untouched). */
+export function resolveSharedLegs(journeys) {
+  const byId = new Map(journeys.map(j => [j.id, j]));
+  return journeys.map(j => {
+    if (!Array.isArray(j.stops) || !j.stops.some(s => s && s.legOf)) return j;
+    const stops = j.stops.map((s, i) => {
+      if (!s || !s.legOf || legOfError(j, i, byId)) return s;
+      const from = byId.get(s.legOf.journey).stops[s.legOf.stop];
+      const route = Object.fromEntries(ROUTE_KEYS.filter(k => from[k] !== undefined).map(k => [k, from[k]]));
+      return { ...s, ...route };
+    });
+    return { ...j, stops };
+  });
+}

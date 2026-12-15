@@ -12,7 +12,7 @@ export function buildIndex(ds) {
   const journeysByPlace = new Map();
   const hymnsByPlace = new Map();
   const saintsByPlace = new Map();
-  for (const e of ds.events) push(eventsByPlace, e.placeId, e);
+  for (const e of ds.events) if (e.placeId) push(eventsByPlace, e.placeId, e); // placeId null: see unplacedEvents
   for (const j of ds.journeys) {
     for (const id of new Set(j.stops.map(s => s.placeId))) push(journeysByPlace, id, j);
   }
@@ -93,6 +93,22 @@ export function visiblePlaces(index, ds, state) {
     (place.coord ? mapped : unmapped).push(place);
   }
   return { mapped, unmapped };
+}
+
+/**
+ * Events the text records without naming a place (placeId null, e.g. 아브 3), passing the collection + era
+ * filters and the search query (title or a ref). Listed with the 위치 미상 places, never drawn on the map.
+ */
+export function unplacedEvents(ds, state) {
+  const q = normalizeQuery(state.query || '');
+  return ds.events.filter(e => e.placeId === null && passes(e.collection, e.year, state)
+    && (!q || [e.title, ...(e.refs || [])].some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q))));
+}
+
+/** Journeys linked by `related`, in either direction (a journey lists the other, or the other lists it). */
+export function relatedJourneys(j, journeys) {
+  const ids = new Set(j.related || []);
+  return journeys.filter(o => o !== j && (ids.has(o.id) || (o.related || []).includes(j.id)));
 }
 
 /** Journeys passing the collection + era filters and the search query (title, summary, a stop's note or place names). */

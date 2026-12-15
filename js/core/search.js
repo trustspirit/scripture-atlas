@@ -3,6 +3,7 @@
 import { placeItems, includesAtBoundary } from './query.js';
 import { formatYear } from './commons.js';
 import { normalizeQuery } from './aliases.js';
+import { scriptureUrl } from './refs.js';
 
 export const RESULT_TYPES = ['place', 'journey', 'event', 'saints', 'hymn'];
 export const TYPE_KO = { place: '장소', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가' };
@@ -42,9 +43,11 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
     if (!on(e.collection) || !inRange(e.year, state.yearRange)) continue;
     if (!has(e.title, q) && !(e.refs || []).some(r => has(r, q))) continue;
     const place = index.placeById.get(e.placeId);
+    // an event with no recorded place opens its first ref in 복음 자료실 (like a chapter tied to no place)
     out.event.push({
-      type: 'event', id: e.id, placeId: e.placeId, title: e.title,
-      meta: [(e.refs || []).join('; '), place ? place.nameKo : null].filter(Boolean).join(' · '), collection: e.collection,
+      type: 'event', id: e.id, placeId: e.placeId || null, title: e.title,
+      meta: [(e.refs || []).join('; '), place ? place.nameKo : e.placeId === null ? '장소 기록 없음' : null].filter(Boolean).join(' · '), collection: e.collection,
+      ...(e.placeId === null ? { url: scriptureUrl((e.refs || [])[0]) } : {}),
     });
   }
   if (on('saints')) {
