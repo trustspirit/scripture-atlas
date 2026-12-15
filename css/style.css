@@ -773,3 +773,21 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 .boot-fail__msg { margin: 0; font-size: 20px; line-height: 1.5; font-weight: 700; word-break: keep-all; }
 .boot-fail__retry { min-height: 44px; padding: 0 20px; border: 1px solid var(--rule); background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 700; cursor: pointer; }
 .boot-fail__retry:hover { background: var(--paper); color: var(--ink); }
+/* ================= installable app: update bar + offline map note (js/ui/pwa.js, js/ui/offline.js) ================= */
+/* a plate label: paper, ink hairline with a second rule outside, square corners, no shadow */
+.update-bar { position: fixed; left: 50%; top: calc(var(--top-h) + 14px); transform: translateX(-50%); z-index: 40; display: flex; align-items: center; gap: 4px;
+  max-width: calc(100vw - 24px); padding: 4px 4px 4px 14px; background: var(--paper); border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 2px;
+  font-size: 14px; font-weight: 600; white-space: nowrap; }
+.update-bar__t { margin-right: 6px; }
+.update-bar__go { min-height: 36px; padding: 0 12px; background: var(--ink); color: var(--paper); font-weight: 700; }
+.update-bar__go:disabled { opacity: 0.6; }
+.update-bar__x { min-width: 36px; min-height: 36px; font-size: 20px; line-height: 1; text-align: center; color: var(--grey); }
+.update-bar__x:hover { color: var(--ink); }
+.update-bar :focus-visible { outline-offset: 1px; }
+.map-offline { position: absolute; z-index: 4; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto; padding: 6px 12px; pointer-events: none;
+  background: var(--paper); border: 1px solid var(--ink); font-size: 13.5px; font-weight: 700; line-height: 1.4; }
+.map-offline[hidden] { display: none; }
+@media (max-width: 600px) {
+  .update-bar { top: 60px; }
+}
+[data-surface="schematic"] .map-offline { display: none; }
