@@ -3474,5 +3474,305 @@
       "country": "미국",
       "note": "매사추세츠주 케임브리지."
     }
+  },
+  {
+    "id": "chicago",
+    "nameKo": "시카고",
+    "nameEn": "Chicago",
+    "kind": "city",
+    "coord": [
+      -87.62778,
+      41.88194
+    ],
+    "certainty": "known",
+    "summary": "미국 중서부의 대도시. 1893년 만국 박람회에서 태버내클 합창단이 노래한 곳.",
+    "background": "「성도들」 3권 1장에 따르면 1893년 5월 시카고에서 만국 박람회가 열렸고, 태버내클 합창단이 합창 경연에 나섰다. 에멀라인 웰스와 상호부조회 지도자들은 박람회의 세계 여성 대표자 대회에서 상호부조회를 소개했다.",
+    "photos": [
+      {
+        "file": "Chicago River ferry b.jpg",
+        "author": "John Picken, Georgfotoart",
+        "license": "CC BY 2.0",
+        "caption": "시카고강과 도심"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/01-a-brighter-and-a-better-day?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Chicago (Q1297)",
+        "url": "https://www.wikidata.org/wiki/Q1297"
+      }
+    ],
+    "modern": {
+      "nameKo": "시카고",
+      "nameEn": "Chicago",
+      "country": "미국",
+      "note": "일리노이주."
+    }
+  },
+  {
+    "id": "cardston-ab",
+    "nameKo": "카드스턴",
+    "nameEn": "Cardston",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -113.30194,
+      49.2025
+    ],
+    "certainty": "known",
+    "summary": "캐나다 앨버타 남부의 후기 성도 마을. 1923년 앨버타 카드스턴 성전이 헌납되었다.",
+    "background": "「성도들」 3권 6장에 따르면 1900년 지나 프레센디아 카드는 솔트레이크시티에서 어머니 지나 영과 지낸 뒤 캐나다 카드스턴의 집으로 돌아갔다. 3권 34장에서 에미 치엡과 글렌은 1949년 5월 24일 카드스턴 성전에서 인봉되었다.",
+    "photos": [
+      {
+        "file": "Cardston Alberta Temple.jpg",
+        "author": "Kim Siever",
+        "license": "Public domain",
+        "caption": "앨버타 카드스턴 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 6장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/06-our-wish-and-our-mission?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/34-go-and-see?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 앨버타 카드스턴 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/cardston-alberta-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Cardston (Q1743545)",
+        "url": "https://www.wikidata.org/wiki/Q1743545"
+      }
+    ],
+    "modern": {
+      "nameKo": "카드스턴",
+      "nameEn": "Cardston",
+      "country": "캐나다",
+      "note": "앨버타주."
+    }
+  },
+  {
+    "id": "cincinnati",
+    "nameKo": "신시내티",
+    "nameEn": "Cincinnati",
+    "kind": "city",
+    "coord": [
+      -84.5125,
+      39.1
+    ],
+    "certainty": "known",
+    "summary": "오하이오주의 도시. 1920–40년대 방 가족과 호프 가족이 속한 신시내티 지부가 있던 곳.",
+    "background": "「성도들」 3권 18장과 19장에 따르면 1929년 신시내티 지부는 장로교회가 내놓은 작은 벽돌 예배당을 사서 고쳤고, 벼락 피해를 복구한 뒤 헌납했다. 3권 22장에서 아프리카계 미국인 성도 렌과 메리 호프 가족은 신시내티 외곽에 살며 교회 안의 편견을 겪었다.",
+    "photos": [
+      {
+        "file": "Cincinnati Skyline from Devou Park.jpg",
+        "author": "Ynsalh",
+        "license": "CC BY-SA 4.0",
+        "caption": "데보 공원에서 본 신시내티"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 17장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/17-spared-for-each-other?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 18장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/18-any-place-on-earth?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 19장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/19-the-gospel-of-the-master?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/21-a-keener-understanding?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/22-eternal-reward?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/23-all-that-is-necessary?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 24장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/24-the-aim-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/34-go-and-see?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Cincinnati (Q43196)",
+        "url": "https://www.wikidata.org/wiki/Q43196"
+      }
+    ],
+    "modern": {
+      "nameKo": "신시내티",
+      "nameEn": "Cincinnati",
+      "country": "미국",
+      "note": "오하이오주."
+    }
+  },
+  {
+    "id": "preston-id",
+    "nameKo": "프레스턴 (아이다호주)",
+    "nameEn": "Preston, Idaho",
+    "kind": "city",
+    "coord": [
+      -111.875,
+      42.0953
+    ],
+    "certainty": "known",
+    "summary": "아이다호 남부의 마을. 1927년 윗소 부부의 아들 마셀이 세미나리를 가르치다 숨진 곳.",
+    "background": "「성도들」 3권 17장에 따르면 1927년 5월 아이다호주 프레스턴에서 세미나리를 가르치던 마셀 윗소가 폐렴으로 위독하다는 편지가 왔고, 리아와 존이 달려갔으나 마셀은 세상을 떠났다.",
+    "photos": [
+      {
+        "file": "Franklin County Courthouse, Preston, Idaho.jpg",
+        "author": "Ken Lund",
+        "license": "CC BY-SA 2.0",
+        "caption": "프레스턴의 프랭클린군 법원"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 17장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/17-spared-for-each-other?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Preston (Q607332)",
+        "url": "https://www.wikidata.org/wiki/Q607332"
+      }
+    ],
+    "modern": {
+      "nameKo": "프레스턴",
+      "nameEn": "Preston",
+      "country": "미국",
+      "note": "아이다호주."
+    }
+  },
+  {
+    "id": "moscow-id",
+    "nameKo": "모스코 (아이다호주)",
+    "nameEn": "Moscow, Idaho",
+    "kind": "city",
+    "coord": [
+      -116.99722,
+      46.73167
+    ],
+    "certainty": "known",
+    "summary": "아이다호 북부의 대학 도시. 1927년 교회의 첫 종교 교육원이 시작된 곳.",
+    "background": "「성도들」 3권 17장에 따르면 와일리와 맥덜런 세션스는 교회 회원이 거의 없는 아이다호 북부 모스코의 아이다호 대학교 곁에서 일했고, 1927년 그곳에 “후기 성도 종교 교육원”이 세워졌다.",
+    "photos": [
+      {
+        "file": "UIArboretum.jpg",
+        "author": "cheryl.reed",
+        "license": "CC BY 2.0",
+        "caption": "아이다호 대학교 수목원"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 17장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/17-spared-for-each-other?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Moscow (Q499927)",
+        "url": "https://www.wikidata.org/wiki/Q499927"
+      }
+    ],
+    "modern": {
+      "nameKo": "모스코",
+      "nameEn": "Moscow",
+      "country": "미국",
+      "note": "아이다호주."
+    }
+  },
+  {
+    "id": "los-angeles",
+    "nameKo": "로스앤젤레스",
+    "nameEn": "Los Angeles",
+    "kind": "city",
+    "coord": [
+      -118.24368,
+      34.05223
+    ],
+    "certainty": "known",
+    "summary": "캘리포니아 남부의 대도시. 1930년대 그랜트 회장이 성전 건립을 구상한 곳.",
+    "background": "「성도들」 3권 24장에 따르면 히버 제이 그랜트 회장은 로스앤젤레스에도 성전이 필요하다는 느낌을 받고 그곳의 스테이크들을 방문했다. 3권 33장에서 조지 앨버트 스미스 회장은 1949년 1월 로스앤젤레스 성전 부지를 살피러 캘리포니아에 왔다.",
+    "photos": [
+      {
+        "file": "Los Angeles with Mount Baldy.jpg",
+        "author": "Alek Leckszas",
+        "license": "CC BY-SA 4.0",
+        "caption": "로스앤젤레스 도심과 볼디산"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 24장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/24-the-aim-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/33-our-fathers-hand?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Los Angeles (Q65)",
+        "url": "https://www.wikidata.org/wiki/Q65"
+      }
+    ],
+    "modern": {
+      "nameKo": "로스앤젤레스",
+      "nameEn": "Los Angeles",
+      "country": "미국",
+      "note": "캘리포니아주."
+    }
+  },
+  {
+    "id": "raymond-ab",
+    "nameKo": "레이먼드",
+    "nameEn": "Raymond",
+    "kind": "city",
+    "coord": [
+      -112.651,
+      49.4658
+    ],
+    "certainty": "known",
+    "summary": "캐나다 앨버타 남부의 작은 마을. 1948년 에미 치엡이 정착한 곳.",
+    "background": "「성도들」 3권 34장에 따르면 유럽의 도시에서 자란 에미 치엡은 캐나다 앨버타주 레이먼드의 새집에 처음 왔을 때 상점 몇 곳뿐인 작은 마을에 별 감명을 받지 못했다. 그녀는 1949년 카드스턴 성전에서 결혼했다.",
+    "photos": [
+      {
+        "file": "Former Raymond Sugar Factory 2010.JPG",
+        "author": "Hero122",
+        "license": "CC BY-SA 3.0",
+        "caption": "레이먼드의 옛 설탕 공장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/34-go-and-see?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Raymond (Q1001461)",
+        "url": "https://www.wikidata.org/wiki/Q1001461"
+      }
+    ],
+    "modern": {
+      "nameKo": "레이먼드",
+      "nameEn": "Raymond",
+      "country": "캐나다",
+      "note": "앨버타주."
+    }
   }
 ]

@@ -237,5 +237,54 @@
       "country": "남아프리카 공화국",
       "note": "좌표는 성전 위치"
     }
+  },
+  {
+    "id": "cape-town",
+    "nameKo": "케이프타운",
+    "nameEn": "Cape Town",
+    "kind": "city",
+    "coord": [
+      18.42389,
+      -33.92528
+    ],
+    "certainty": "known",
+    "summary": "남아프리카 공화국의 도시. 1930년대 대니얼스 가족이 사랑 지부를 이끈 곳.",
+    "background": "「성도들」 3권 20장과 21장에 따르면 1930년 케이프타운의 윌리엄과 클라라 대니얼스 부부는 집에서 월요일마다 성도들과 모였고, 이 모임은 사랑 지부가 되었다. 3권 37장에서 1954년 맥케이 회장이 케이프타운을 찾아 클라라 대니얼스를 만났다.",
+    "photos": [
+      {
+        "file": "Ciudad del Cabo desde Cabeza de León, Sudáfrica, 2018-07-22, DD 34.jpg",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "caption": "라이언스헤드에서 본 케이프타운 (2018년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 20장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/20-hard-times?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/21-a-keener-understanding?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/22-eternal-reward?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/37-with-real-intent?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Cape Town (Q5465)",
+        "url": "https://www.wikidata.org/wiki/Q5465"
+      }
+    ],
+    "modern": {
+      "nameKo": "케이프타운",
+      "nameEn": "Cape Town",
+      "country": "남아프리카 공화국",
+      "note": "웨스턴케이프주."
+    }
   }
 ]

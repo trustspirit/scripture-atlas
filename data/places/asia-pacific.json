@@ -1143,5 +1143,158 @@
       "country": "프랑스령 폴리네시아",
       "note": "투아모투제도. 환초를 나타내는 대표점."
     }
+  },
+  {
+    "id": "hilo-hi",
+    "nameKo": "힐로",
+    "nameEn": "Hilo",
+    "kind": "city",
+    "coord": [
+      -155.08583,
+      19.70556
+    ],
+    "certainty": "known",
+    "summary": "하와이 빅아일랜드의 도시. 1939년 테라자와 치예가 선교사로 옮겨 간 곳.",
+    "background": "「성도들」 3권 25장에 따르면 1939년 선교부 회장은 호놀룰루에서 봉사하던 테라자와 치예와 이네즈 벡스테드를 빅아일랜드의 도시 힐로로 보냈다.",
+    "photos": [
+      {
+        "file": "A Rainy Day in Hilo.jpg",
+        "author": "thunderpaw",
+        "license": "CC BY-SA 2.0",
+        "caption": "비 오는 날의 힐로 해안"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/25-no-time-to-lose?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Hilo (Q216258)",
+        "url": "https://www.wikidata.org/wiki/Q216258"
+      }
+    ],
+    "modern": {
+      "nameKo": "힐로",
+      "nameEn": "Hilo",
+      "country": "미국",
+      "note": "하와이주 하와이섬."
+    }
+  },
+  {
+    "id": "okinawa",
+    "nameKo": "오키나와 섬",
+    "nameEn": "Okinawa Island",
+    "kind": "region",
+    "coord": [
+      127.95,
+      26.48333
+    ],
+    "certainty": "known",
+    "summary": "일본 남쪽의 섬. 1945년 닐 맥스웰이 미군으로 싸운 곳.",
+    "background": "「성도들」 3권 30장에 따르면 1945년 5월 8일 유럽 전승 소식이 전해졌을 때 닐 맥스웰과 미군들은 일본의 오키나와 섬을 점령하려고 싸우고 있었다. 6월 미군이 섬을 점령하기까지 7천여 명의 군인이 목숨을 잃었다.",
+    "photos": [
+      {
+        "file": "Okinawa Island-ISS042.jpg",
+        "author": "NASA Johnson Space Center",
+        "license": "Public domain",
+        "caption": "우주에서 본 오키나와섬"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/30-such-grief?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Okinawa (Q600614)",
+        "url": "https://www.wikidata.org/wiki/Q600614"
+      }
+    ],
+    "modern": {
+      "nameKo": "오키나와섬",
+      "nameEn": "Okinawa",
+      "country": "일본",
+      "note": "오키나와현. 섬을 나타내는 대표점."
+    }
+  },
+  {
+    "id": "philippines",
+    "nameKo": "필리핀",
+    "nameEn": "Philippines",
+    "kind": "region",
+    "coord": [
+      123,
+      12
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 나라 이름만 언급한다. 좌표는 나라를 나타내는 대표점이다.",
+    "summary": "동남아시아의 섬나라. 1945년 닐 맥스웰이 일본 본토 침공 훈련을 받은 곳.",
+    "background": "「성도들」 3권 30장에 따르면 닐 맥스웰은 1945년 8월 첫 주까지 필리핀에 머물며 일본 본토 침공을 위한 훈련을 받았다. 본문은 나라 이름만 밝힌다.",
+    "photos": [
+      {
+        "file": "Manila Bay, Roxas Boulevard buildings with navy fleet (Ermita and Malate, Manila)(2017-12-31).jpg",
+        "author": "Patrick Roque",
+        "license": "CC BY-SA 4.0",
+        "caption": "마닐라만"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/30-such-grief?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Philippines (Q928)",
+        "url": "https://www.wikidata.org/wiki/Q928"
+      }
+    ],
+    "modern": {
+      "nameKo": "필리핀",
+      "nameEn": "Philippines",
+      "country": "필리핀",
+      "note": "나라를 나타내는 대표점."
+    }
+  },
+  {
+    "id": "nagoya",
+    "nameKo": "나고야",
+    "nameEn": "Nagoya",
+    "kind": "city",
+    "coord": [
+      136.90639,
+      35.18139
+    ],
+    "certainty": "known",
+    "summary": "일본 중부의 도시. 1948–51년 야나기다 도시코가 근처 나루미의 모임에서 복음을 배운 곳.",
+    "background": "「성도들」 3권 34장에 따르면 나고야에 사는 야나기다 도시코는 집에서 두 시간 거리의 나루미에서 봉사하던 프라이스 장로를 찾아가 몰몬경을 배웠고, 일요일마다 나루미의 주일학교에 참석했다. 3권 35장에서 선교부 회장 모스가 나고야를 찾았다.",
+    "photos": [
+      {
+        "file": "Nagoya Station - View from the Main Building in Nagoya Campus of Aichi University 2022-6-29.jpg",
+        "author": "ウィキ太郎(WikiTaro)",
+        "license": "Public domain",
+        "caption": "나고야역 일대 (2022년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/34-go-and-see?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/35-we-cannot-fail?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Nagoya (Q11751)",
+        "url": "https://www.wikidata.org/wiki/Q11751"
+      }
+    ],
+    "modern": {
+      "nameKo": "나고야",
+      "nameEn": "Nagoya",
+      "country": "일본",
+      "note": "아이치현. 나루미는 오늘날 나고야시 미도리구."
+    }
   }
 ]

@@ -558,5 +558,116 @@
       "country": "브라질",
       "note": "산타카타리나주"
     }
+  },
+  {
+    "id": "santa-barbara-doeste",
+    "nameKo": "산타바르바라 도에스테",
+    "nameEn": "Santa Bárbara d’Oeste",
+    "kind": "city",
+    "coord": [
+      -47.41389,
+      -22.75389
+    ],
+    "certainty": "known",
+    "summary": "브라질 상파울루주의 도시. 1943년 메리 두스 산투스가 선교사들을 만난 농장이 근처에 있었다.",
+    "background": "「성도들」 3권 29장에 따르면 서른 살의 메리 두스 산투스는 산타바르바라 도에스테 마을 근처의 샐리 이모 농장을 찾았다가 미국에서 온 후기 성도 선교사들을 만났다.",
+    "photos": [
+      {
+        "file": "Panorama de Santa Bárbara d'Oeste.jpg",
+        "author": "Chronus",
+        "license": "CC BY-SA 4.0",
+        "caption": "산타바르바라두에스치 전경"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 29장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/29-tis-eventide?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Santa Bárbara d'Oeste (Q983747)",
+        "url": "https://www.wikidata.org/wiki/Q983747"
+      }
+    ],
+    "modern": {
+      "nameKo": "산타바르바라두에스치",
+      "nameEn": "Santa Bárbara d'Oeste",
+      "country": "브라질",
+      "note": "상파울루주."
+    }
+  },
+  {
+    "id": "teotihuacan",
+    "nameKo": "태양의 피라미드 (테오티우아칸)",
+    "nameEn": "Pyramid of the Sun",
+    "kind": "region",
+    "coord": [
+      -98.8438,
+      19.6925
+    ],
+    "certainty": "known",
+    "summary": "멕시코시티 북동쪽 테오티우아칸 유적의 피라미드. 1946년 조지 앨버트 스미스 회장이 올랐다.",
+    "background": "「성도들」 3권 31장에 따르면 1946년 5월 22일 멕시코 선교부 회장 아르웰 피어스는 조지 앨버트 스미스 회장과 함께 멕시코시티 북동쪽의 유적지 태양의 피라미드 꼭대기에 섰다. 스미스 회장의 방문은 제3차 협의회 회원들과의 화해로 이어졌다.",
+    "photos": [
+      {
+        "file": "2020-02-11 Teotihuacan la Avenida de los Muertos y la Pirámide del Sol.jpg",
+        "author": "Burkhard Mücke",
+        "license": "CC BY-SA 4.0",
+        "caption": "죽은 자의 거리와 태양의 피라미드 (2020년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/31-the-right-track?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Pyramid of the Sun (Q29238)",
+        "url": "https://www.wikidata.org/wiki/Q29238"
+      }
+    ],
+    "modern": {
+      "nameKo": "테오티우아칸 유적",
+      "nameEn": "Pyramid of the Sun",
+      "country": "멕시코",
+      "note": "멕시코주. 고대 유적지."
+    }
+  },
+  {
+    "id": "tela",
+    "nameKo": "텔라",
+    "nameEn": "Tela",
+    "kind": "city",
+    "coord": [
+      -87.45141,
+      15.78245
+    ],
+    "certainty": "known",
+    "summary": "온두라스 북부 해안의 도시. 근처 식물원에서 존 오도날이 과테말라 선교를 위해 기도했다.",
+    "background": "「성도들」 3권 33장에 따르면 서른한 살의 존 오도날은 온두라스 텔라 근처 식물원의 한적한 곳에서 무릎을 꿇고 기도했다. 그는 지난 6년 동안 과테말라에서 고무 농장을 운영해 왔다.",
+    "photos": [
+      {
+        "file": "Ciudad de tela honduras mar.jpg",
+        "author": "Stefano Foggetti",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔라 해안 항공 사진"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/33-our-fathers-hand?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Tela (Q1027018)",
+        "url": "https://www.wikidata.org/wiki/Q1027018"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔라",
+      "nameEn": "Tela",
+      "country": "온두라스",
+      "note": "아틀란티다주."
+    }
   }
 ]

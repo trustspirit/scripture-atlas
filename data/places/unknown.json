@@ -1130,5 +1130,26 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
       }
     ]
+  },
+  {
+    "id": "tecalco",
+    "nameKo": "테칼코",
+    "nameEn": "Tecalco",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "본문은 “멕시코의 테칼코”라고만 한다. 멕시코주에는 같은 이름의 마을이 둘(오숨바의 산마테오 테칼코, 테카막의 산파블로 테칼코) 있어 위치를 정하지 않았다.",
+    "summary": "1936년 4월 26일 제3차 협의회가 열린 멕시코의 마을.",
+    "background": "「성도들」 3권 24장에 따르면 1936년 4월 26일 성도 120명이 제3차 협의회를 위해 멕시코의 테칼코에 모였다. 그들은 만장일치로 제일회장단을 지지했다. 3권 31장에서는 1946년 조지 앨버트 스미스 회장의 방문 며칠 뒤 테칼코에서 열린 모임에 성도 500명가량이 참석했다.",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 24장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/24-the-aim-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 3권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/31-the-right-track?lang=kor"
+      }
+    ]
   }
 ]

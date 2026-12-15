@@ -2018,6 +2018,53 @@
     ]
   },
   {
+    "id": "saints-3-01",
+    "volume": 3,
+    "chapter": 1,
+    "titleKo": "더 밝고 더 좋은 날",
+    "year": [
+      1893,
+      1893
+    ],
+    "placeIds": [
+      "chicago",
+      "new-york-city",
+      "cambridge-ma",
+      "salt-lake-valley"
+    ],
+    "summary": "1893년 태버내클 합창단과 상호부조회 지도자들이 시카고 만국 박람회에 서고, 히버 제이 그랜트는 뉴욕에서 교회의 대출을 협상한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/01-a-brighter-and-a-better-day?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/01-a-brighter-and-a-better-day?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-02",
+    "volume": 3,
+    "chapter": 2,
+    "titleKo": "우리가 준비가 되었다는 것을 증명하면",
+    "year": [
+      1893,
+      1894
+    ],
+    "placeIds": [
+      "liverpool",
+      "london",
+      "salt-lake-valley"
+    ],
+    "summary": "리버풀의 유럽 선교부 회장 안톤 룬드가 윌리엄 자먼의 반대 강연에 맞서고, 1894년 우드럽 회장은 입양의 율법에 관한 계시를 알린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/02-as-we-prove-ourselves-ready?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 2장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/02-as-we-prove-ourselves-ready?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-3-03",
     "volume": 3,
     "chapter": 3,
@@ -2035,6 +2082,30 @@
       {
         "label": "교회 · 「성도들」 3권 3장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/03-the-path-of-right?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-04",
+    "volume": 3,
+    "chapter": 4,
+    "titleKo": "훌륭한 일을 아주 많이",
+    "year": [
+      1896,
+      1897
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "london",
+      "new-york-city",
+      "provo-ut"
+    ],
+    "summary": "메레 화앙가가 솔트레이크 성전에서 친구들을 위해 침례를 받고, 엘리자베스 맥큔은 런던에서 선교사들을 도우며, 존 윗소는 리아에게 청혼한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/04-a-great-amount-of-good?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 4장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/04-a-great-amount-of-good?lang=kor"
       }
     ]
   },
@@ -2057,6 +2128,30 @@
       {
         "label": "교회 · 「성도들」 3권 5장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-06",
+    "volume": 3,
+    "chapter": 6,
+    "titleKo": "우리의 소망과 사명",
+    "year": [
+      1898,
+      1901
+    ],
+    "placeIds": [
+      "gottingen",
+      "washington-dc",
+      "cardston-ab",
+      "honolulu-hi"
+    ],
+    "summary": "존 윗소가 괴팅겐에서 공부하고, 비 에이치 로버츠는 워싱턴에서 하원 취임에 반대를 받으며, 조지 큐 캐넌은 반세기 만에 하와이를 찾는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/06-our-wish-and-our-mission?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 6장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/06-our-wish-and-our-mission?lang=kor"
       }
     ]
   },
@@ -2106,6 +2201,30 @@
     ]
   },
   {
+    "id": "saints-3-09",
+    "volume": 3,
+    "chapter": 9,
+    "titleKo": "힘겹게 싸우며",
+    "year": [
+      1906,
+      1911
+    ],
+    "placeIds": [
+      "washington-dc",
+      "salt-lake-valley",
+      "berlin",
+      "liverpool"
+    ],
+    "summary": "리드 스무트가 상원 의석을 지키고, 제인 매닝 제임스가 세상을 떠나며, 리버풀 건너편 버켄헤드에서는 반몰몬 폭동이 일어난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/09-struggle-and-fight?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 9장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/09-struggle-and-fight?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-3-10",
     "volume": 3,
     "chapter": 10,
@@ -2146,6 +2265,30 @@
       {
         "label": "교회 · 「성도들」 3권 11장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/11-too-heavy?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-12",
+    "volume": 3,
+    "chapter": 12,
+    "titleKo": "이 끔찍한 전쟁",
+    "year": [
+      1915,
+      1916
+    ],
+    "placeIds": [
+      "liege",
+      "verdun",
+      "glasgow",
+      "salt-lake-valley"
+    ],
+    "summary": "제1차 세계 대전 중 리에주 지부가 다시 모여 예배하고, 베르됭에서 전투가 벌어지며, 글래스고의 상호부조회 여성들이 선교사로 부름받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/12-this-terrible-war?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 12장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/12-this-terrible-war?lang=kor"
       }
     ]
   },
@@ -2251,6 +2394,221 @@
     ]
   },
   {
+    "id": "saints-3-17",
+    "volume": 3,
+    "chapter": 17,
+    "titleKo": "서로를 위해 목숨이 붙어 있기를",
+    "year": [
+      1926,
+      1927
+    ],
+    "placeIds": [
+      "cincinnati",
+      "preston-id",
+      "moscow-id",
+      "salt-lake-valley"
+    ],
+    "summary": "신시내티의 폴 방이 침례를 준비하고, 세션스 부부는 모스코에 첫 종교 교육원을 열며, 윗소 부부는 프레스턴에서 아들 마셀을 잃는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/17-spared-for-each-other?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 17장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/17-spared-for-each-other?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-18",
+    "volume": 3,
+    "chapter": 18,
+    "titleKo": "지상 어디라도",
+    "year": [
+      1927,
+      1929
+    ],
+    "placeIds": [
+      "joinville",
+      "buenos-aires",
+      "cincinnati",
+      "tilsit"
+    ],
+    "summary": "라인홀트 스투프가 부에노스아이레스를 떠나 브라질 조인빌리의 독일계 이민자들을 가르치고, 신시내티와 틸지트의 지부도 자란다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/18-any-place-on-earth?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 18장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/18-any-place-on-earth?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-19",
+    "volume": 3,
+    "chapter": 19,
+    "titleKo": "주님의 복음",
+    "year": [
+      1929,
+      1930
+    ],
+    "placeIds": [
+      "cincinnati",
+      "tilsit",
+      "snowflake-az",
+      "salt-lake-valley"
+    ],
+    "summary": "벼락 피해를 이겨 낸 신시내티 예배당이 헌납되고, 틸지트 지부는 주일학교를 이어 가며, 1930년 4월 교회 조직 100주년 대회가 열린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/19-the-gospel-of-the-master?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 19장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/19-the-gospel-of-the-master?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-20",
+    "volume": 3,
+    "chapter": 20,
+    "titleKo": "힘든 시기",
+    "year": [
+      1929,
+      1931
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "cape-town",
+      "basel",
+      "tilsit"
+    ],
+    "summary": "대공황 속에 에블린 호지스가 상호부조회 사회봉사부에서 일하고, 케이프타운의 대니얼스 부부와 틸지트의 헬가 마이주스가 신앙을 키운다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/20-hard-times?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 20장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/20-hard-times?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-21",
+    "volume": 3,
+    "chapter": 21,
+    "titleKo": "더 깊이 이해하며",
+    "year": [
+      1931,
+      1932
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "cape-town",
+      "cincinnati"
+    ],
+    "summary": "케이프타운의 대니얼스 가족이 집에서 모임을 이어 가고, 신시내티의 폴 방이 집사가 되며, 해롤드 비 리는 대공황 속 구제에 나선다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/21-a-keener-understanding?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/21-a-keener-understanding?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-22",
+    "volume": 3,
+    "chapter": 22,
+    "titleKo": "영원한 보상",
+    "year": [
+      1933,
+      1934
+    ],
+    "placeIds": [
+      "jerusalem",
+      "berlin",
+      "cape-town",
+      "cincinnati"
+    ],
+    "summary": "존과 리아 윗소가 성지와 나치 집권 뒤의 베를린을 찾고, 케이프타운의 대니얼스는 지부를 이끌며, 신시내티의 호프 가족은 교회 안의 편견을 겪는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/22-eternal-reward?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/22-eternal-reward?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-23",
+    "volume": 3,
+    "chapter": 23,
+    "titleKo": "필요한 것은 오직",
+    "year": [
+      1935,
+      1936
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "honolulu-hi",
+      "cincinnati",
+      "tilsit"
+    ],
+    "summary": "해롤드 비 리가 교회 구제 계획을 맡고, 그랜트 회장은 하와이 오아후에 스테이크를 조직하며, 틸지트의 헬가는 나치 치하에서 지낸다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/23-all-that-is-necessary?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/23-all-that-is-necessary?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-24",
+    "volume": 3,
+    "chapter": 24,
+    "titleKo": "교회의 목적",
+    "year": [
+      1936,
+      1937
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "los-angeles",
+      "tecalco",
+      "cincinnati"
+    ],
+    "summary": "교회 안전 보장 프로그램이 시작되고, 그랜트 회장은 로스앤젤레스 성전을 구상하며, 멕시코에서는 제3차 협의회와의 갈등이 깊어진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/24-the-aim-of-the-church?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 24장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/24-the-aim-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-25",
+    "volume": 3,
+    "chapter": 25,
+    "titleKo": "당장 떠나야 해",
+    "year": [
+      1938,
+      1939
+    ],
+    "placeIds": [
+      "vienna",
+      "honolulu-hi",
+      "hilo-hi",
+      "provo-ut"
+    ],
+    "summary": "오스트리아가 독일에 병합되자 빈의 치엡 가족이 위기를 맞고, 테라자와 치예는 호놀룰루와 힐로에서 선교한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/25-no-time-to-lose?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/25-no-time-to-lose?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-3-26",
     "volume": 3,
     "chapter": 26,
@@ -2317,6 +2675,77 @@
     ]
   },
   {
+    "id": "saints-3-29",
+    "volume": 3,
+    "chapter": 29,
+    "titleKo": "이 저녁에",
+    "year": [
+      1943,
+      1944
+    ],
+    "placeIds": [
+      "cheltenham",
+      "birmingham",
+      "sao-paulo",
+      "santa-barbara-doeste"
+    ],
+    "summary": "첼트넘의 넬리 미들턴 가족이 미군 성도들과 성찬을 나누고 버밍엄에서 침례를 받으며, 브라질에서는 두스 산투스 부부가 교회에 들어온다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/29-tis-eventide?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 29장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/29-tis-eventide?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-30",
+    "volume": 3,
+    "chapter": 30,
+    "titleKo": "이런 큰 슬픔",
+    "year": [
+      1945,
+      1945
+    ],
+    "placeIds": [
+      "berlin",
+      "okinawa",
+      "philippines"
+    ],
+    "summary": "1945년 베를린의 헬가가 전쟁의 마지막 날들을 견디고, 오키나와와 필리핀에서 싸운 닐 맥스웰은 종전을 맞는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/30-such-grief?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/30-such-grief?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-31",
+    "volume": 3,
+    "chapter": 31,
+    "titleKo": "올바른 방향",
+    "year": [
+      1945,
+      1946
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "washington-dc",
+      "berlin",
+      "teotihuacan"
+    ],
+    "summary": "조지 앨버트 스미스 회장이 워싱턴에서 트루먼 대통령을 만나 유럽 구호를 의논하고, 1946년 멕시코를 찾아 제3차 협의회와의 화해의 길을 연다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/31-the-right-track?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/31-the-right-track?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-3-32",
     "volume": 3,
     "chapter": 32,
@@ -2335,6 +2764,77 @@
       {
         "label": "교회 · 「성도들」 3권 32장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-33",
+    "volume": 3,
+    "chapter": 33,
+    "titleKo": "하늘 아버지의 손",
+    "year": [
+      1946,
+      1949
+    ],
+    "placeIds": [
+      "prague",
+      "tela",
+      "guatemala-city"
+    ],
+    "summary": "토론토 부부가 프라하에서 체코슬로바키아 선교부를 이끌고, 온두라스 텔라에서 기도한 존 오도날의 아내 카르멘은 과테말라시티에서 침례를 결심한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/33-our-fathers-hand?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/33-our-fathers-hand?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-34",
+    "volume": 3,
+    "chapter": 34,
+    "titleKo": "가서 보렴",
+    "year": [
+      1948,
+      1949
+    ],
+    "placeIds": [
+      "raymond-ab",
+      "cardston-ab",
+      "nagoya",
+      "cincinnati"
+    ],
+    "summary": "에미 치엡이 앨버타주 레이먼드에 정착해 카드스턴 성전에서 결혼하고, 나고야의 야나기다 도시코는 나루미의 모임에서 복음을 배운다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/34-go-and-see?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/34-go-and-see?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-35",
+    "volume": 3,
+    "chapter": 35,
+    "titleKo": "우리는 실패할 수 없습니다",
+    "year": [
+      1950,
+      1951
+    ],
+    "placeIds": [
+      "prostejov",
+      "prague",
+      "nagoya",
+      "valence"
+    ],
+    "summary": "체코슬로바키아에서 선교사들이 투옥된 뒤 추방되고, 나고야에서는 교회 모임이 자라며, 프랑스 발랑스 근처의 잔 샤리이는 복음을 받아들인다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/35-we-cannot-fail?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/35-we-cannot-fail?lang=kor"
       }
     ]
   },
@@ -2359,6 +2859,54 @@
       {
         "label": "교회 · 「성도들」 3권 36장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-37",
+    "volume": 3,
+    "chapter": 37,
+    "titleKo": "진정한 의도로",
+    "year": [
+      1953,
+      1954
+    ],
+    "placeIds": [
+      "bernburg",
+      "san-diego-ca",
+      "cape-town",
+      "salt-lake-valley"
+    ],
+    "summary": "동독 베른부르크의 잉아 리만이 침례를 받고, 샌디에이고에서 새벽 세미나리가 열리며, 맥케이 회장은 케이프타운의 성도들을 찾는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/37-with-real-intent?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/37-with-real-intent?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-38",
+    "volume": 3,
+    "chapter": 38,
+    "titleKo": "더 많은 권능, 더 많은 빛",
+    "year": [
+      1954,
+      1955
+    ],
+    "placeIds": [
+      "privas",
+      "valence",
+      "bern-ch",
+      "cammin"
+    ],
+    "summary": "잔 샤리이가 프리바와 발랑스에서 봉사하고, 고든 비 힝클리는 스위스 성전의 엔다우먼트 영상을 준비하며, 카민의 헬가 마이어는 주일학교를 연다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/38-more-power-more-light?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 38장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/38-more-power-more-light?lang=kor"
       }
     ]
   },
