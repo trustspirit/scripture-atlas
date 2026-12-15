@@ -184,12 +184,12 @@ test('journey view and schematic leg fields are checked', () => {
     places: [{ id: 'a', coord: null, certainty: 'unknown', sources: [{}] }],
     events: [], hymns: [], saints: [],
     journeys: [{
-      id: 'j', collection: 'bom', year: [-100, -90], certainty: 'unknown', view: 'globe', sources: [{}],
+      id: 'j', collection: 'bom', year: [-100, -90], certainty: 'unknown', view: 'globe', refs: '교성 118', sources: [{}],
       stops: [{ placeId: 'a', duration: 8, legQuote: '', legRef: 'x', legDisputed: 'yes', refs: 'x' }, { placeId: 'a' }],
     }],
   };
   const errs = validate(ds);
-  for (const e of ['invalid view: globe in journey j', 'invalid duration: j#0', 'invalid legQuote: j#0', 'invalid legDisputed: j#0', 'invalid refs: j#0']) {
+  for (const e of ['invalid view: globe in journey j', 'invalid duration: j#0', 'invalid legQuote: j#0', 'invalid legDisputed: j#0', 'invalid refs: j#0', 'invalid refs: journey j']) {
     assert.ok(errs.includes(e), `missing ${e}: ${JSON.stringify(errs)}`);
   }
   assert.ok(!errs.includes('invalid legRef: j#0'));

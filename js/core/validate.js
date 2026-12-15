@@ -155,6 +155,8 @@ export function validate(ds) {
     if (j.year !== null) checkYears(errs, `journey ${j.id}`, j.year); // null = undated (e.g. the Jaredites)
     checkEnum(j.certainty, CERTAINTIES, 'certainty', `journey ${j.id}`);
     if (j.view !== undefined) checkEnum(j.view, VIEWS, 'view', `journey ${j.id}`);
+    // Journey-level refs: the scripture that occasioned the whole trip (e.g. D&C 118 for the Twelve's mission).
+    if (j.refs !== undefined && !(Array.isArray(j.refs) && j.refs.every(isStr))) errs.push(`invalid refs: journey ${j.id}`);
     if (!Array.isArray(j.stops)) errs.push(`invalid stops in journey ${j.id}`);
     arr(j.stops).forEach((s, i) => {
       if (!isObj(s)) { errs.push(`invalid stop ${i} in journey ${j.id}`); return; }

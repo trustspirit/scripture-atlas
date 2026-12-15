@@ -1,6 +1,8 @@
 # Scripture Atlas (경전 지도)
 
-An interactive map for following the places and journeys of the scriptures — the Old and New Testaments, the Book of Mormon, the Doctrine and Covenants, and the Pearl of Great Price — together with Church history from *Saints* and the history of the hymns. The interface is in Korean.
+An interactive map for following the places and journeys of the scriptures — the Old and New Testaments, the Book of Mormon, the Doctrine and Covenants, and the Pearl of Great Price — together with Church history and the chapters of *Saints*, and the history of the hymns. The interface is in Korean.
+
+The filters and colours follow eight collections: 구약전서, 신약전서, 몰몬경, 교리와 성약, 값진 진주, 교회 역사 (Church history), 성도들 (*Saints*) and 찬송가 (hymns). The Doctrine and Covenants and the Pearl of Great Price hold only the events and journeys their own text records or directs; every other Church history item is under 교회 역사.
 
 It is a static website with no build step, written in plain ES modules and rendered with MapLibre GL JS.
 

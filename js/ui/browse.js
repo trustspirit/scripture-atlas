@@ -58,7 +58,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     const allOn = store.get().collections.size === order.length;
     store.set({ collections: new Set(allOn ? [] : order) });
   });
-  const filters = el('div', { class: 'filters', role: 'group', 'aria-label': '경전 선택' }, [...chips, allBtn]);
+  const filters = el('div', { class: 'filters', role: 'group', 'aria-label': '경전과 교회 역사 선택' }, [...chips, allBtn]);
 
   // ---------- lists ----------
   const list = el('div', { class: 'list' });
