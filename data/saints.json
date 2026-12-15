@@ -2932,6 +2932,77 @@
     ]
   },
   {
+    "id": "saints-4-01",
+    "volume": 4,
+    "chapter": 1,
+    "titleKo": "언제, 어디서",
+    "year": [
+      1954,
+      1956
+    ],
+    "placeIds": [
+      "hong-kong",
+      "sao-paulo",
+      "nukualofa",
+      "niue"
+    ],
+    "summary": "홍콩의 노라 쿠트가 바라던 선교부가 다시 열리고, 상파울루의 엘리오 카마르고가 선교사들을 만나며, 통가의 무티 가족은 니우에로 떠난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/01-where-and-when?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/01-where-and-when?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-02",
+    "volume": 4,
+    "chapter": 2,
+    "titleKo": "길을 찾아 가게",
+    "year": [
+      1956,
+      1957
+    ],
+    "placeIds": [
+      "niue",
+      "salt-lake-valley",
+      "sao-paulo"
+    ],
+    "summary": "무티 부부가 니우에에서 선교하고, 솔트레이크시티에 상호부조회 건물이 세워지며, 초등회 대회에서 「난 하나님의 자녀」가 처음 불린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/02-lead-me-guide-me?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 2장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/02-lead-me-guide-me?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-03",
+    "volume": 4,
+    "chapter": 3,
+    "titleKo": "훌륭하게 싸우고",
+    "year": [
+      1957,
+      1958
+    ],
+    "placeIds": [
+      "niue",
+      "auckland",
+      "new-zealand-temple",
+      "berlin"
+    ],
+    "summary": "니우에 선교사 척 우드워스가 오클랜드에서 권투 시합에 나서고, 무티 부부는 뉴질랜드 성전을 찾으며, 동독의 헨리 부르크하트가 체포된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/03-a-good-fight?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 3장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/03-a-good-fight?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-04",
     "volume": 4,
     "chapter": 4,
@@ -2954,6 +3025,124 @@
       {
         "label": "교회 · 「성도들」 4권 4장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-05",
+    "volume": 4,
+    "chapter": 5,
+    "titleKo": "지상의 어떤 세력도",
+    "year": [
+      1959,
+      1961
+    ],
+    "placeIds": [
+      "berlin",
+      "london",
+      "beverley",
+      "denton-tx"
+    ],
+    "summary": "맥케이 회장이 런던 스테이크를 조직하고, 베벌리의 수지 타우스와 텍사스주 덴턴의 성도들이 교회를 세워 가며, 베를린 장벽이 세워진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/05-no-power-on-earth?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 5장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/05-no-power-on-earth?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-06",
+    "volume": 4,
+    "chapter": 6,
+    "titleKo": "모든 곳에서 축복을",
+    "year": [
+      1962,
+      1963
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "aba",
+      "colonia-suiza",
+      "london"
+    ],
+    "summary": "나이지리아 선교 소식에 아바의 찰스 아구가 기뻐하고, 콜로니아수이사의 델리아 로촌은 십일조를 내며, 신권 연계 계획이 승인된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/06-blessings-everywhere?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 6장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/06-blessings-everywhere?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-07",
+    "volume": 4,
+    "chapter": 7,
+    "titleKo": "똑같은 하나님의 자녀",
+    "year": [
+      1963,
+      1964
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "new-york-city"
+    ],
+    "summary": "솔트레이크시티에서 NAACP가 시위를 준비하고, 브라질의 엘리오 카마르고는 곳곳을 다니며, 상호부조회는 뉴욕 세계 박람회에 참여한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/07-children-of-the-same-god?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 7장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/07-children-of-the-same-god?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-08",
+    "volume": 4,
+    "chapter": 8,
+    "titleKo": "영혼을 구원하는 문제",
+    "year": [
+      1964,
+      1965
+    ],
+    "placeIds": [
+      "colonia-suiza",
+      "beverley",
+      "lagos",
+      "palermo"
+    ],
+    "summary": "콜로니아수이사의 델리아가 초등회를 이끌고, 수지 타우스는 베벌리로 돌아오며, 러마 윌리엄스는 라고스에서 교회 인가를 구한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/08-a-matter-of-saving-souls?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 8장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/08-a-matter-of-saving-souls?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-09",
+    "volume": 4,
+    "chapter": 9,
+    "titleKo": "이 놀라운 날",
+    "year": [
+      1965,
+      1966
+    ],
+    "placeIds": [
+      "sao-paulo",
+      "nigeria",
+      "colonia-suiza",
+      "palermo"
+    ],
+    "summary": "1966년 상파울루에 남미 첫 스테이크가 조직되고, 러마 윌리엄스는 나이지리아에서 돌아오며, 팔레르모의 주세파 올리바는 계속 복음을 전한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/09-this-marvelous-day?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 9장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/09-this-marvelous-day?lang=kor"
       }
     ]
   },
@@ -3003,6 +3192,29 @@
     ]
   },
   {
+    "id": "saints-4-12",
+    "volume": 4,
+    "chapter": 12,
+    "titleKo": "삶의 완전한 방식",
+    "year": [
+      1970,
+      1971
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "osaka",
+      "nigeria"
+    ],
+    "summary": "맥케이 회장이 서거하고, 오사카 박람회 교회관에서 야마시타 가즈히코가 복음을 만나며, 나이지리아의 앤서니 오비나가 교회에 편지를 쓴다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/12-a-complete-way-of-life?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 12장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/12-a-complete-way-of-life?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-13",
     "volume": 4,
     "chapter": 13,
@@ -3022,6 +3234,30 @@
       {
         "label": "교회 · 「성도들」 4권 13장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/13-an-undying-knowledge?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-14",
+    "volume": 4,
+    "chapter": 14,
+    "titleKo": "이제 달라졌어요",
+    "year": [
+      1972,
+      1972
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "rio-de-janeiro",
+      "london",
+      "mexico-city"
+    ],
+    "summary": "러셀 엠 넬슨 박사가 킴볼 장로의 심장을 수술하고, 오즈먼드 형제들은 런던에서 공연하며, 1972년 8월 멕시코시티에서 지역 대회가 열린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/14-different-now?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 14장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/14-different-now?lang=kor"
       }
     ]
   },
@@ -3090,6 +3326,30 @@
     ]
   },
   {
+    "id": "saints-4-18",
+    "volume": 4,
+    "chapter": 18,
+    "titleKo": "복음의 모든 축복",
+    "year": [
+      1977,
+      1978
+    ],
+    "placeIds": [
+      "sao-paulo",
+      "dresden",
+      "washington-dc",
+      "salt-lake-valley"
+    ],
+    "summary": "킴볼 회장이 상파울루 성전 정초식에 참석하고, 드레스덴 모임에 동독 관리가 오며, 1978년 신권에 관한 계시가 주어진다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/18-all-the-blessings?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 18장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/18-all-the-blessings?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-19",
     "volume": 4,
     "chapter": 19,
@@ -3134,6 +3394,78 @@
     ]
   },
   {
+    "id": "saints-4-21",
+    "volume": 4,
+    "chapter": 21,
+    "titleKo": "사랑의 씨앗",
+    "year": [
+      1981,
+      1982
+    ],
+    "placeIds": [
+      "soweto",
+      "johannesburg",
+      "freiberg",
+      "mount-of-olives"
+    ],
+    "summary": "소웨토의 줄리아 마빔벨라가 교회에 들어오고, 동독 프라이베르크에 성전이 계획되며, 1982년 요하네스버그에서 성전 기공식이 열린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/21-a-seed-of-love?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/21-a-seed-of-love?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-22",
+    "volume": 4,
+    "chapter": 22,
+    "titleKo": "좀 더 주님과 같이",
+    "year": [
+      1984,
+      1985
+    ],
+    "placeIds": [
+      "guatemala-city",
+      "freiberg",
+      "jerusalem",
+      "soweto"
+    ],
+    "summary": "과테말라시티와 프라이베르크에서 성전이 헌납되고, 예루살렘에서는 BYU 센터 반대 시위가 벌어지며, 소웨토의 줄리아는 엔다우먼트를 받는다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/22-more-like-our-lord?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/22-more-like-our-lord?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-23",
+    "volume": 4,
+    "chapter": 23,
+    "titleKo": "모든 노력",
+    "year": [
+      1985,
+      1987
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "nazca",
+      "monterrey",
+      "hill-cumorah-ny"
+    ],
+    "summary": "벤슨 회장이 몰몬경을 강조하며 쿠모라 산을 찾고, 페루 나스카의 마누엘 나바로와 몬테레이의 콘수엘로 웡은 신앙을 키운다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/23-every-effort?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/23-every-effort?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-24",
     "volume": 4,
     "chapter": 24,
@@ -3151,6 +3483,78 @@
       {
         "label": "교회 · 「성도들」 4권 24장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/24-our-search-for-truth?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-25",
+    "volume": 4,
+    "chapter": 25,
+    "titleKo": "복음을 위해",
+    "year": [
+      1989,
+      1990
+    ],
+    "placeIds": [
+      "koforidua",
+      "brno",
+      "manila-temple",
+      "huaraz"
+    ],
+    "summary": "가나에서 교회 활동이 금지되어 코포리두아의 선교사들이 집으로 가고, 브르노의 올가는 혁명을 맞으며, 우아라스에서 마누엘 나바로가 폭발로 다친다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/25-for-the-gospels-sake?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/25-for-the-gospels-sake?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-26",
+    "volume": 4,
+    "chapter": 26,
+    "titleKo": "봉사하고 싶습니다",
+    "year": [
+      1990,
+      1991
+    ],
+    "placeIds": [
+      "lima",
+      "takoradi",
+      "budapest",
+      "salt-lake-valley"
+    ],
+    "summary": "다친 마누엘 나바로가 리마에서 치료를 받고, 가나의 교회 금지령이 풀리며, 태버내클 합창단이 부다페스트에서 순회 공연을 시작한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/26-i-want-to-serve?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/26-i-want-to-serve?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-27",
+    "volume": 4,
+    "chapter": 27,
+    "titleKo": "우정의 손",
+    "year": [
+      1992,
+      1994
+    ],
+    "placeIds": [
+      "hong-kong",
+      "kolwezi",
+      "mistolar",
+      "carthage-il"
+    ],
+    "summary": "홍콩 성전 부지가 정해지고, 콜웨지의 윌리 비넨은 진로를 고민하며, 미스톨라르의 니바클레족 성도들이 도움을 받고, 카테지에서 순교 150주년을 기린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/27-the-hand-of-friendship?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/27-the-hand-of-friendship?lang=kor"
       }
     ]
   },
@@ -3178,6 +3582,173 @@
     ]
   },
   {
+    "id": "saints-4-29",
+    "volume": 4,
+    "chapter": 29,
+    "titleKo": "하나의 대가족",
+    "year": [
+      1996,
+      1997
+    ],
+    "placeIds": [
+      "iloilo",
+      "santiago",
+      "hong-kong",
+      "colonia-juarez"
+    ],
+    "summary": "일로일로의 마리단 솔레스타가 상호부조회를 이끌고, 홍콩 성전이 헌납되며, 힝클리 회장은 콜로니아후아레스 방문 뒤 새 성전의 평면도를 그린다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 29장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-30",
+    "volume": 4,
+    "chapter": 30,
+    "titleKo": "값진 축복들",
+    "year": [
+      1997,
+      1999
+    ],
+    "placeIds": [
+      "santiago",
+      "brisbane",
+      "provo-ut",
+      "suva"
+    ],
+    "summary": "산티아고의 콘트레라스 부부가 성전을 찾고, 메리 맥케나는 프로보의 EFY를 본떠 브리즈번에 청소년 대회를 열며, 수바의 줄리엣 토로는 교회에 다가간다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/30-precious-blessings?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/30-precious-blessings?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-31",
+    "volume": 4,
+    "chapter": 31,
+    "titleKo": "기이한 방법",
+    "year": [
+      1999,
+      2000
+    ],
+    "placeIds": [
+      "accra",
+      "suva",
+      "salt-lake-valley"
+    ],
+    "summary": "조지스 보닛이 아크라 성전 건축을 위해 애쓰고, 「살아 계신 그리스도」가 발표되며, 피지 수바에서는 쿠데타가 일어난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/31-mysterious-ways?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/31-mysterious-ways?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-32",
+    "volume": 4,
+    "chapter": 32,
+    "titleKo": "우리의 힘은 신앙입니다",
+    "year": [
+      2000,
+      2002
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "santiago",
+      "iloilo",
+      "new-york-city"
+    ],
+    "summary": "프리드먼 은행 기록이 공개되고, 산티아고의 베로니카 콘트레라스와 일로일로의 세브 솔레스타가 봉사하며, 2001년 9월 11일 테러가 일어난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-33",
+    "volume": 4,
+    "chapter": 33,
+    "titleKo": "이 교회가 어떤 교회인가요?",
+    "year": [
+      2002,
+      2004
+    ],
+    "placeIds": [
+      "monterrey",
+      "baulkham-hills",
+      "accra",
+      "washington-dc"
+    ],
+    "summary": "몬테레이 성전이 헌납되고, 시드니 교외 볼컴힐스의 청소년들이 모이며, 2004년 1월 가나 아크라 성전이 헌납된다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/33-what-is-this-church?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/33-what-is-this-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-34",
+    "volume": 4,
+    "chapter": 34,
+    "titleKo": "어떤 상황도 맞설 수 있는 힘",
+    "year": [
+      2004,
+      2005
+    ],
+    "placeIds": [
+      "santiago",
+      "chennai",
+      "colombo",
+      "tegucigalpa"
+    ],
+    "summary": "앤 핑그리가 산티아고에서 상호부조회를 훈련하고, 첸나이의 선교사들이 쓰나미를 겪으며, 테구시갈파의 에마와 엑토르는 결혼을 준비한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/34-strength-for-any-situation?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/34-strength-for-any-situation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-35",
+    "volume": 4,
+    "chapter": 35,
+    "titleKo": "손을 잡고",
+    "year": [
+      2006,
+      2008
+    ],
+    "placeIds": [
+      "kinshasa",
+      "sydney",
+      "buenos-aires",
+      "salt-lake-valley"
+    ],
+    "summary": "윌리 비넨이 킨샤사로 옮기고, 시드니의 블레이크 맥키온은 인명 구조원을 꿈꾸며, 부에노스아이레스의 실비나 모우센은 동생을 돌본다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/35-hand-in-hand?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/35-hand-in-hand?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-36",
     "volume": 4,
     "chapter": 36,
@@ -3199,6 +3770,78 @@
       {
         "label": "교회 · 「성도들」 4권 36장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-37",
+    "volume": 4,
+    "chapter": 37,
+    "titleKo": "응답이 올 거야",
+    "year": [
+      2009,
+      2010
+    ],
+    "placeIds": [
+      "el-coca",
+      "tauranga",
+      "port-au-prince",
+      "luputa"
+    ],
+    "summary": "비야비센시오 가족이 에콰도르 엘코카에서 교회를 세워 가고, 2010년 아이티 지진이 포르토프랭스를 덮치며, 루푸타에는 송수관이 놓인다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/37-answers-will-come?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/37-answers-will-come?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-38",
+    "volume": 4,
+    "chapter": 38,
+    "titleKo": "실재하며 측량할 수 없는",
+    "year": [
+      2011,
+      2011
+    ],
+    "placeIds": [
+      "el-coca",
+      "san-salvador",
+      "luputa",
+      "salt-lake-valley"
+    ],
+    "summary": "엘코카 지부 이야기가 교회 잡지에 실리고, 2011년 8월 산살바도르 성전이 헌납되며, 루푸타 성도들은 집회소에 모여 대회 방송을 본다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/38-real-and-immeasurable?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 38장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/38-real-and-immeasurable?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-39",
+    "volume": 4,
+    "chapter": 39,
+    "titleKo": "항상 키를 잡고 계십니다",
+    "year": [
+      2013,
+      2020
+    ],
+    "placeIds": [
+      "luputa",
+      "mbuji-mayi",
+      "provo-ut",
+      "salt-lake-valley"
+    ],
+    "summary": "윌리 비넨이 음부지마이에서 앤더슨 장로를 만나고, 2018년 넬슨 회장이 성임되며, 2020년 프로보의 라우디 카오크가 대회에서 말씀한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/39-ever-at-the-helm?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 39장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/39-ever-at-the-helm?lang=kor"
       }
     ]
   }

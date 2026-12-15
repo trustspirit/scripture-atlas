@@ -3774,5 +3774,42 @@
       "country": "캐나다",
       "note": "앨버타주."
     }
+  },
+  {
+    "id": "denton-tx",
+    "nameKo": "덴턴",
+    "nameEn": "Denton",
+    "kind": "city",
+    "coord": [
+      -97.13333,
+      33.21667
+    ],
+    "certainty": "known",
+    "summary": "텍사스 북부의 소도시. 1959년부터 성도들이 모임을 시작해 예배당을 지은 곳.",
+    "background": "「성도들」 4권 5장에 따르면 1959년 텍사스주 덴턴의 교회 회원 24명이 존과 마거릿 포터의 집에서 모이기 시작했고, 예배당을 지으려면 회원들이 비용의 50퍼센트를 기부해야 했다.",
+    "photos": [
+      {
+        "file": "Old Courthouse Denton TX.jpg",
+        "author": "Aaron Jacobs",
+        "license": "CC BY-SA 2.5",
+        "caption": "덴턴의 옛 법원 건물"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 5장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/05-no-power-on-earth?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Denton (Q128306)",
+        "url": "https://www.wikidata.org/wiki/Q128306"
+      }
+    ],
+    "modern": {
+      "nameKo": "덴턴",
+      "nameEn": "Denton",
+      "country": "미국",
+      "note": "텍사스주."
+    }
   }
 ]

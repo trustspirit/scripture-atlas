@@ -286,5 +286,282 @@
       "country": "남아프리카 공화국",
       "note": "웨스턴케이프주."
     }
+  },
+  {
+    "id": "aba",
+    "nameKo": "아바",
+    "nameEn": "Aba",
+    "kind": "city",
+    "coord": [
+      7.36667,
+      5.11667
+    ],
+    "certainty": "known",
+    "summary": "나이지리아 남동부의 도시. 1960년대 찰스 아구가 이끈 예비 성도 그룹이 있던 곳.",
+    "background": "「성도들」 4권 6장에 따르면 1963년 교회가 나이지리아 선교를 발표하자 나이지리아 아바의 예비 성도 그룹 지도자 찰스 아구는 크게 기뻐했다. 그 그룹은 150명이 넘었다.",
+    "photos": [
+      {
+        "file": "Aba Nigeria hotel.jpg",
+        "author": "pjotter05",
+        "license": "CC BY 2.0",
+        "caption": "아바 시내"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 6장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/06-blessings-everywhere?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Aba (Q202162)",
+        "url": "https://www.wikidata.org/wiki/Q202162"
+      }
+    ],
+    "modern": {
+      "nameKo": "아바",
+      "nameEn": "Aba",
+      "country": "나이지리아",
+      "note": "아비아주."
+    }
+  },
+  {
+    "id": "lagos",
+    "nameKo": "라고스",
+    "nameEn": "Lagos",
+    "kind": "city",
+    "coord": [
+      3.39361,
+      6.45611
+    ],
+    "certainty": "known",
+    "summary": "나이지리아의 대도시. 1965년 러마 윌리엄스가 교회 인가를 구한 곳.",
+    "background": "「성도들」 4권 8장에 따르면 러마 윌리엄스는 맥케이 회장의 승인을 받아 다시 나이지리아로 가서 라고스에서 변호사를 만났고, 영구 비자와 교회 인가를 받을 수 있으리라는 말을 들었다.",
+    "photos": [
+      {
+        "file": "5th Avenue Road, Egbeda, Lagos.jpg",
+        "author": "Fachab",
+        "license": "CC BY-SA 4.0",
+        "caption": "라고스의 거리"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 8장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/08-a-matter-of-saving-souls?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Lagos (Q8673)",
+        "url": "https://www.wikidata.org/wiki/Q8673"
+      }
+    ],
+    "modern": {
+      "nameKo": "라고스",
+      "nameEn": "Lagos",
+      "country": "나이지리아",
+      "note": "라고스주."
+    }
+  },
+  {
+    "id": "nigeria",
+    "nameKo": "나이지리아",
+    "nameEn": "Nigeria",
+    "kind": "region",
+    "coord": [
+      8,
+      9
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 나라 이름만 언급한다. 좌표는 나라를 나타내는 대표점이다.",
+    "summary": "서아프리카의 나라. 1960년대 교회 선교가 계획되었다가 미뤄진 곳.",
+    "background": "「성도들」 4권 9장에 따르면 1966년 초 러마 윌리엄스는 제일회장단의 지시로 나이지리아를 떠났으나 그 이유를 알지 못했다. 4권 12장에서 1971년 나이지리아의 학교 교사 앤서니 오비나가 교회 회장에게 편지를 썼다. 본문은 이 장면들에서 나라 이름만 밝힌다.",
+    "photos": [
+      {
+        "file": "The City Gate of Abuja.jpg",
+        "author": "Wang-gp",
+        "license": "CC BY-SA 4.0",
+        "caption": "아부자의 시 관문"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 9장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/09-this-marvelous-day?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 12장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/12-a-complete-way-of-life?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Nigeria (Q1033)",
+        "url": "https://www.wikidata.org/wiki/Q1033"
+      }
+    ],
+    "modern": {
+      "nameKo": "나이지리아",
+      "nameEn": "Nigeria",
+      "country": "나이지리아",
+      "note": "나라를 나타내는 대표점."
+    }
+  },
+  {
+    "id": "soweto",
+    "nameKo": "소웨토",
+    "nameEn": "Soweto",
+    "kind": "city",
+    "coord": [
+      27.85861,
+      -26.26778
+    ],
+    "certainty": "known",
+    "summary": "요하네스버그 서쪽의 흑인 거주 지역. 1981년 줄리아 마빔벨라가 교회에 들어온 곳.",
+    "background": "「성도들」 4권 21장에 따르면 1981년 예순세 살의 줄리아 마빔벨라는 요하네스버그 서쪽의 흑인 거주 지역 소웨토에서 공용 농장을 운영하다 선교사들을 만났다. 4권 22장에서 그녀는 소웨토 지부의 상호부조회 회장이 되었다.",
+    "photos": [
+      {
+        "file": "Soweto-003.jpg",
+        "author": "Fiver Löcker",
+        "license": "CC BY-SA 2.0",
+        "caption": "소웨토의 주택가"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/21-a-seed-of-love?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/22-more-like-our-lord?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Soweto (Q217426)",
+        "url": "https://www.wikidata.org/wiki/Q217426"
+      }
+    ],
+    "modern": {
+      "nameKo": "소웨토",
+      "nameEn": "Soweto",
+      "country": "남아프리카 공화국",
+      "note": "하우텡주 요하네스버그."
+    }
+  },
+  {
+    "id": "koforidua",
+    "nameKo": "코포리두아",
+    "nameEn": "Koforidua",
+    "kind": "city",
+    "coord": [
+      -0.25,
+      6.08333
+    ],
+    "certainty": "known",
+    "summary": "가나 남부의 도시. 1989년 교회 활동이 금지되었을 때 선교사들이 봉사하던 곳.",
+    "background": "「성도들」 4권 25장에 따르면 1989년 6월 14일 가나 코포리두아의 선교사 앨리스 존슨과 헤티 브리마는 사람들의 시선을 느꼈고, 곧 가나 정부가 교회 활동을 금지했다는 사실을 알게 되었다.",
+    "photos": [
+      {
+        "file": "Koforidua Township and Market.jpg",
+        "author": "Samson Craig McArthur Sik",
+        "license": "CC BY-SA 4.0",
+        "caption": "코포리두아 시내와 시장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/25-for-the-gospels-sake?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Koforidua (Q406358)",
+        "url": "https://www.wikidata.org/wiki/Q406358"
+      }
+    ],
+    "modern": {
+      "nameKo": "코포리두아",
+      "nameEn": "Koforidua",
+      "country": "가나",
+      "note": "이스턴주."
+    }
+  },
+  {
+    "id": "takoradi",
+    "nameKo": "타코라디",
+    "nameEn": "Takoradi",
+    "kind": "city",
+    "coord": [
+      -1.76667,
+      4.91667
+    ],
+    "certainty": "known",
+    "summary": "가나 서부의 항구 도시. 1990년 앨리스 존슨이 교사 양성 대학에서 공부한 곳.",
+    "background": "「성도들」 4권 26장에 따르면 1990년 9월 가나의 앨리스 존슨은 타코라디의 홀리 차일드 교사 양성 대학에서 공부했고, 그해 11월 정부가 교회 금지령을 풀었다는 소식을 들었다.",
+    "photos": [
+      {
+        "file": "Fresh coconuts in Takoradi Market Circle, Ghana.jpg",
+        "author": "Canny Kay",
+        "license": "CC BY-SA 4.0",
+        "caption": "타코라디 마켓 서클"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/26-i-want-to-serve?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Sekondi-Takoradi (Q243293)",
+        "url": "https://www.wikidata.org/wiki/Q243293"
+      }
+    ],
+    "modern": {
+      "nameKo": "세콘디타코라디",
+      "nameEn": "Sekondi-Takoradi",
+      "country": "가나",
+      "note": "웨스턴주."
+    }
+  },
+  {
+    "id": "accra",
+    "nameKo": "아크라",
+    "nameEn": "Accra",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -0.1969,
+      5.55602
+    ],
+    "certainty": "known",
+    "summary": "가나의 수도. 2004년 1월 가나 아크라 성전이 헌납되었다.",
+    "background": "「성도들」 4권 31장에 따르면 조지스 보닛은 아크라 성전 건축을 위해 가나에서 일했다. 4권 33장에서 2004년 1월 10일 그는 힝클리 회장과 수천 명의 서아프리카 성도들과 함께 아크라의 경기장에 모였다.",
+    "photos": [
+      {
+        "file": "Accra town.jpg",
+        "author": "Goldenwabbit",
+        "license": "CC BY-SA 4.0",
+        "caption": "아크라 시내"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/31-mysterious-ways?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/33-what-is-this-church?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 가나 아크라 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/accra-ghana-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Accra (Q3761)",
+        "url": "https://www.wikidata.org/wiki/Q3761"
+      }
+    ],
+    "modern": {
+      "nameKo": "아크라",
+      "nameEn": "Accra",
+      "country": "가나",
+      "note": "가나의 수도."
+    }
   }
 ]

@@ -1296,5 +1296,606 @@
       "country": "일본",
       "note": "아이치현. 나루미는 오늘날 나고야시 미도리구."
     }
+  },
+  {
+    "id": "hong-kong",
+    "nameKo": "홍콩",
+    "nameEn": "Hong Kong",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      114.15861,
+      22.27833
+    ],
+    "certainty": "known",
+    "summary": "중국 남부의 도시. 1955년 극동 남부 선교부가 열리고 1996년 홍콩 성전이 헌납된 곳.",
+    "background": "「성도들」 4권 1장에 따르면 1954년 9월 홍콩의 노라 쿠트는 방문한 교회 지도자들을 만났고, 1955년 극동 남부 선교부가 문을 열었다. 4권 27장에서 홍콩 성전 부지가 정해졌고, 4권 29장에서 홍콩 성전이 헌납되었다.",
+    "photos": [
+      {
+        "file": "Hong Kong from Victoria Peak1.jpg",
+        "author": "Mustang Joe",
+        "license": "CC0",
+        "caption": "빅토리아 피크에서 본 홍콩"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/01-where-and-when?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/27-the-hand-of-friendship?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 29장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 중국 홍콩 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/hong-kong-china-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Hong Kong (Q8646)",
+        "url": "https://www.wikidata.org/wiki/Q8646"
+      }
+    ],
+    "modern": {
+      "nameKo": "홍콩",
+      "nameEn": "Hong Kong",
+      "country": "중국",
+      "note": "중국 홍콩 특별행정구."
+    }
+  },
+  {
+    "id": "nukualofa",
+    "nameKo": "누쿠알로파",
+    "nameEn": "Nukuʻalofa",
+    "kind": "city",
+    "coord": [
+      -175.20181,
+      -21.13434
+    ],
+    "certainty": "known",
+    "summary": "통가의 수도. 1956년 무티 가족이 니우에 선교를 준비한 곳.",
+    "background": "「성도들」 4권 1장에 따르면 1956년 5월 모세세 무티와 친구 아토니오 아마시오는 통가 누쿠알로파시 외곽의 길을 걸으며 이야기를 나누었고, 무티 가족은 곧 니우에로 선교를 떠났다.",
+    "photos": [
+      {
+        "file": "Royal Palace, Nuku'alofa, Nov 18.jpg",
+        "author": "Uhooep",
+        "license": "CC BY-SA 4.0",
+        "caption": "누쿠알로파 왕궁"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/01-where-and-when?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Nukuʻalofa (Q38834)",
+        "url": "https://www.wikidata.org/wiki/Q38834"
+      }
+    ],
+    "modern": {
+      "nameKo": "누쿠알로파",
+      "nameEn": "Nukuʻalofa",
+      "country": "통가",
+      "note": "통가의 수도."
+    }
+  },
+  {
+    "id": "niue",
+    "nameKo": "니우에",
+    "nameEn": "Niue",
+    "kind": "region",
+    "coord": [
+      -169.91667,
+      -19.05
+    ],
+    "certainty": "known",
+    "summary": "남태평양의 섬나라. 1956–58년 무티 가족이 선교사로 봉사한 곳.",
+    "background": "「성도들」 4권 2장과 3장에 따르면 모세세와 살라비아 무티 부부는 니우에의 열세 개 마을에서 선교했고, 섬에 첫 상호부조회가 조직되었다. 선교사들은 월요일부터 토요일까지 니우에의 예배당 건축 현장에서 일했다.",
+    "photos": [
+      {
+        "file": "A sandy oasis amongst coral (2762563840).jpg",
+        "author": "Pia Andrews from Australia",
+        "license": "CC BY 2.0",
+        "caption": "니우에의 산호 해안"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 1장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/01-where-and-when?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 2장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/02-lead-me-guide-me?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 3장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/03-a-good-fight?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Niue (Q34020)",
+        "url": "https://www.wikidata.org/wiki/Q34020"
+      }
+    ],
+    "modern": {
+      "nameKo": "니우에",
+      "nameEn": "Niue",
+      "country": "니우에",
+      "note": "섬나라를 나타내는 대표점."
+    }
+  },
+  {
+    "id": "auckland",
+    "nameKo": "오클랜드",
+    "nameEn": "Auckland",
+    "kind": "city",
+    "coord": [
+      174.76528,
+      -36.84917
+    ],
+    "certainty": "known",
+    "summary": "뉴질랜드 북섬의 대도시. 1957년 니우에 선교사 척 우드워스가 권투 시합을 한 곳.",
+    "background": "「성도들」 4권 3장에 따르면 1만 5천 명에 이르는 관중이 오클랜드 칼로 공원에 모여 니우에에서 온 선교사 척 우드워스의 권투 경기를 보았다.",
+    "photos": [
+      {
+        "file": "Auckland CBD.jpg",
+        "author": "ChewyPineapple",
+        "license": "CC BY-SA 3.0",
+        "caption": "오클랜드 도심과 항구"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 3장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/03-a-good-fight?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Auckland (Q37100)",
+        "url": "https://www.wikidata.org/wiki/Q37100"
+      }
+    ],
+    "modern": {
+      "nameKo": "오클랜드",
+      "nameEn": "Auckland",
+      "country": "뉴질랜드",
+      "note": "오클랜드 지방."
+    }
+  },
+  {
+    "id": "new-zealand-temple",
+    "nameKo": "뉴질랜드 성전",
+    "nameEn": "Hamilton New Zealand Temple",
+    "kind": "temple",
+    "coord": [
+      175.225,
+      -37.8263
+    ],
+    "certainty": "known",
+    "summary": "뉴질랜드 해밀턴 근처의 성전. 1958년 무티 부부가 처음 찾아갔다.",
+    "background": "「성도들」 4권 3장에 따르면 1958년 4월 12일 아침 모세세와 살라비아 무티는 오클랜드에서 남쪽으로 120킬로미터가량 떨어진, 강이 굽이치는 계곡이 내려다보이는 언덕의 뉴질랜드 성전을 처음 보았다. 본문은 도시 이름을 쓰지 않지만 교회의 성전 안내는 이 성전을 뉴질랜드 해밀턴 성전이라 부른다.",
+    "photos": [
+      {
+        "file": "LDSTempleHamiltonNewZealand.JPG",
+        "author": "DO'Neil",
+        "license": "CC BY-SA 3.0",
+        "caption": "뉴질랜드 해밀턴 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 3장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/03-a-good-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 뉴질랜드 해밀턴 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/hamilton-new-zealand-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Hamilton New Zealand Temple (Q1573455)",
+        "url": "https://www.wikidata.org/wiki/Q1573455"
+      }
+    ],
+    "modern": {
+      "nameKo": "뉴질랜드 해밀턴 성전",
+      "nameEn": "Hamilton New Zealand Temple",
+      "country": "뉴질랜드",
+      "note": "와이카토 지방 해밀턴 템플뷰."
+    }
+  },
+  {
+    "id": "osaka",
+    "nameKo": "오사카",
+    "nameEn": "Osaka",
+    "kind": "city",
+    "coord": [
+      135.50211,
+      34.69375
+    ],
+    "certainty": "known",
+    "summary": "일본의 대도시. 1970년 만국 박람회 교회관에서 야마시타 가즈히코가 복음을 접한 곳.",
+    "background": "「성도들」 4권 12장에 따르면 1970년 7월 오사카의 열여섯 살 소년 야마시타 가즈히코는 박람회 교회관에서 일본 배우들이 나오는 영화를 보았고, 영화는 사람이 어디서 왔으며 왜 이곳에 있는지를 물었다.",
+    "photos": [
+      {
+        "file": "Osaka Castle 03bs3200.jpg",
+        "author": "663highland",
+        "license": "CC BY 2.5",
+        "caption": "오사카성"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 12장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/12-a-complete-way-of-life?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Osaka (Q35765)",
+        "url": "https://www.wikidata.org/wiki/Q35765"
+      }
+    ],
+    "modern": {
+      "nameKo": "오사카",
+      "nameEn": "Osaka",
+      "country": "일본",
+      "note": "오사카부."
+    }
+  },
+  {
+    "id": "manila-temple",
+    "nameKo": "마닐라 성전",
+    "nameEn": "Manila Philippines Temple",
+    "kind": "temple",
+    "coord": [
+      121.06982,
+      14.60136
+    ],
+    "certainty": "known",
+    "summary": "필리핀 마닐라에 있는 성전. 1989년 반란 때 보안 담당자가 성전을 지킨 곳.",
+    "background": "「성도들」 4권 25장에 따르면 1989년 12월 1일 마닐라에서 무장 반란이 일어난 날 저녁, 마닐라 성전의 보안 담당자 디그나르디노 에스피는 불안한 마음으로 성전에 도착했다.",
+    "photos": [
+      {
+        "file": "Manila Philippines Temple - Whiting.jpg",
+        "author": "18sdjackson",
+        "license": "CC BY-SA 4.0",
+        "caption": "필리핀 마닐라 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/25-for-the-gospels-sake?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 필리핀 마닐라 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/manila-philippines-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Manila Philippines Temple (Q3235452)",
+        "url": "https://www.wikidata.org/wiki/Q3235452"
+      }
+    ],
+    "modern": {
+      "nameKo": "필리핀 마닐라 성전",
+      "nameEn": "Manila Philippines Temple",
+      "country": "필리핀",
+      "note": "메트로마닐라 케손시티."
+    }
+  },
+  {
+    "id": "iloilo",
+    "nameKo": "일로일로시티",
+    "nameEn": "Iloilo City",
+    "kind": "city",
+    "coord": [
+      122.56667,
+      10.7
+    ],
+    "certainty": "known",
+    "summary": "필리핀 파나이섬의 도시. 1990년대–2000년대 솔레스타 가족이 스테이크에서 봉사한 곳.",
+    "background": "「성도들」 4권 29장에 따르면 1996년 일로일로 스테이크의 상호부조회 회장 마리단 나바 솔레스타는 스테이크 회장에게서 반가운 소식을 들었다. 4권 32장과 33장에서 남편 세브는 일로일로시티를 떠나 미국에서 일하다 돌아왔다.",
+    "photos": [
+      {
+        "file": "Iloilo River, Tabucan, Mandurriao drone (Iloilo City; 01-24-2026).jpg",
+        "author": "Patrickroque01",
+        "license": "CC BY-SA 4.0",
+        "caption": "일로일로강 (2026년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 29장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/33-what-is-this-church?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Iloilo City (Q459787)",
+        "url": "https://www.wikidata.org/wiki/Q459787"
+      }
+    ],
+    "modern": {
+      "nameKo": "일로일로시티",
+      "nameEn": "Iloilo City",
+      "country": "필리핀",
+      "note": "파나이섬 일로일로주."
+    }
+  },
+  {
+    "id": "brisbane",
+    "nameKo": "브리즈번",
+    "nameEn": "Brisbane",
+    "kind": "city",
+    "coord": [
+      153.02778,
+      -27.46778
+    ],
+    "certainty": "known",
+    "summary": "오스트레일리아 동부의 도시. 1998년 무렵 메리 맥케나가 청소년 대회를 준비한 곳.",
+    "background": "「성도들」 4권 30장에 따르면 브리즈번 출신 귀환 선교사 메리 맥케나는 1998년 중반 미국 청소년을 위한 EFY 대회를 알아보려고 유타주 프로보에 갔고, 호주에도 그런 청소년 대회가 필요하다며 도움을 구했다.",
+    "photos": [
+      {
+        "file": "Skyline of Brisbane from Kangaroo Point Cliffs Park, Nov 2020, 05.jpg",
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "caption": "캥거루 포인트에서 본 브리즈번 (2020년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/30-precious-blessings?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Brisbane (Q34932)",
+        "url": "https://www.wikidata.org/wiki/Q34932"
+      }
+    ],
+    "modern": {
+      "nameKo": "브리즈번",
+      "nameEn": "Brisbane",
+      "country": "오스트레일리아",
+      "note": "퀸즐랜드주."
+    }
+  },
+  {
+    "id": "suva",
+    "nameKo": "수바",
+    "nameEn": "Suva",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      178.44,
+      -18.12667
+    ],
+    "certainty": "known",
+    "summary": "피지의 수도. 2000년 쿠데타 직전 피지 수바 성전이 완공된 곳.",
+    "background": "「성도들」 4권 30장에 따르면 피지 성도들은 줄리엣 토로 가족이 사는 수도 수바에 성전이 세워지기를 기다렸다. 4권 31장에서 2000년 5월 쿠데타가 일어났을 때 피지 수바 성전은 막 완공되어 일반 공개와 헌납을 앞두고 있었다.",
+    "photos": [
+      {
+        "file": "Suva, Fiji 52.jpg",
+        "author": "Maksym Kozlenko",
+        "license": "CC BY-SA 4.0",
+        "caption": "수바 시내"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/30-precious-blessings?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 31장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/31-mysterious-ways?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 피지 수바 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/suva-fiji-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Suva (Q38807)",
+        "url": "https://www.wikidata.org/wiki/Q38807"
+      }
+    ],
+    "modern": {
+      "nameKo": "수바",
+      "nameEn": "Suva",
+      "country": "피지",
+      "note": "피지의 수도."
+    }
+  },
+  {
+    "id": "baulkham-hills",
+    "nameKo": "볼컴힐스",
+    "nameEn": "Baulkham Hills",
+    "kind": "city",
+    "coord": [
+      151.00111,
+      -33.75944
+    ],
+    "certainty": "known",
+    "summary": "오스트레일리아 시드니 교외의 지역. 2003년 청소년 대회가 열린 스테이크 센터가 있던 곳.",
+    "background": "「성도들」 4권 33장에 따르면 2003년 4월 열네 살의 블레이크 맥커운은 형 웨이드와 함께 시드니 교외 볼컴힐스의 스테이크 센터에 도착했고, 그곳은 청소년 대회로 북적였다.",
+    "photos": [
+      {
+        "file": "BaulkhamHillsNSWBullAndBush.jpg",
+        "author": "Crico",
+        "license": "CC BY-SA 4.0",
+        "caption": "볼컴힐스 거리"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/33-what-is-this-church?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Baulkham Hills (Q4873530)",
+        "url": "https://www.wikidata.org/wiki/Q4873530"
+      }
+    ],
+    "modern": {
+      "nameKo": "볼컴힐스",
+      "nameEn": "Baulkham Hills",
+      "country": "오스트레일리아",
+      "note": "뉴사우스웨일스주 시드니 교외."
+    }
+  },
+  {
+    "id": "chennai",
+    "nameKo": "첸나이",
+    "nameEn": "Chennai",
+    "kind": "city",
+    "coord": [
+      80.275,
+      13.0825
+    ],
+    "certainty": "known",
+    "summary": "인도 남동부 해안의 도시. 2004년 선교사 얼윈 킬버트가 봉사하다 쓰나미를 겪은 곳.",
+    "background": "「성도들」 4권 34장에 따르면 2004년 9월 얼윈 킬버트는 첸나이의 지역 지도자로 부름받아 『나의 복음을 전파하라』로 선교사들을 훈련했고, 12월 26일 지진과 쓰나미가 첸나이를 덮쳤다.",
+    "photos": [
+      {
+        "file": "Ripon Building aerial view.jpg",
+        "author": "Saiphani02",
+        "license": "CC BY-SA 4.0",
+        "caption": "첸나이 리펀 빌딩"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/34-strength-for-any-situation?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Chennai (Q1352)",
+        "url": "https://www.wikidata.org/wiki/Q1352"
+      }
+    ],
+    "modern": {
+      "nameKo": "첸나이",
+      "nameEn": "Chennai",
+      "country": "인도",
+      "note": "타밀나두주."
+    }
+  },
+  {
+    "id": "colombo",
+    "nameKo": "콜롬보",
+    "nameEn": "Colombo",
+    "kind": "city",
+    "coord": [
+      79.86056,
+      6.92667
+    ],
+    "certainty": "known",
+    "summary": "스리랑카의 최대 도시. 2004년 쓰나미 뒤 교회 구호 책임자들이 모인 곳.",
+    "background": "「성도들」 4권 34장에 따르면 2004년 12월 쓰나미 뒤 스탠리 완과 동료는 사태의 심각성을 깨닫고 스리랑카 콜롬보에서 만나 상황을 살폈다. 스리랑카에는 선교사 여러 명과 회원 850명 정도가 있었다.",
+    "photos": [
+      {
+        "file": "Colombo skyline 2024.jpg",
+        "author": "T Chamika",
+        "license": "CC0",
+        "caption": "콜롬보 스카이라인 (2024년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/34-strength-for-any-situation?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Colombo (Q35381)",
+        "url": "https://www.wikidata.org/wiki/Q35381"
+      }
+    ],
+    "modern": {
+      "nameKo": "콜롬보",
+      "nameEn": "Colombo",
+      "country": "스리랑카",
+      "note": "서부주."
+    }
+  },
+  {
+    "id": "sydney",
+    "nameKo": "시드니",
+    "nameEn": "Sydney",
+    "kind": "city",
+    "coord": [
+      151.21,
+      -33.86778
+    ],
+    "certainty": "known",
+    "summary": "오스트레일리아의 대도시. 2006년 무렵 블레이크 맥키온이 본다이비치 인명 구조원을 꿈꾼 곳.",
+    "background": "「성도들」 4권 35장에 따르면 시드니의 열여덟 살 블레이크 맥키온은 고등학교 졸업을 앞두고 앞날을 고민하며, 집에서 65킬로미터쯤 떨어진 본다이비치의 인명 구조원을 다룬 텔레비전 프로그램을 보고 해양 인명 구조를 생각했다.",
+    "photos": [
+      {
+        "file": "00 3178 Sydney, Australia.jpg",
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "caption": "시드니 항구와 도심"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/35-hand-in-hand?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Sydney (Q3130)",
+        "url": "https://www.wikidata.org/wiki/Q3130"
+      }
+    ],
+    "modern": {
+      "nameKo": "시드니",
+      "nameEn": "Sydney",
+      "country": "오스트레일리아",
+      "note": "뉴사우스웨일스주."
+    }
+  },
+  {
+    "id": "tauranga",
+    "nameKo": "타우랑가",
+    "nameEn": "Tauranga",
+    "kind": "city",
+    "coord": [
+      176.16667,
+      -37.68583
+    ],
+    "certainty": "known",
+    "summary": "뉴질랜드 플렌티만의 도시. 2009년 무렵 앤절라 폴렌타인이 스테이크 청녀 회장으로 봉사한 곳.",
+    "background": "「성도들」 4권 37장에 따르면 앤절라 피터슨 폴렌타인 부부는 뉴질랜드 플렌티만의 대도시 타우랑가로 이사했고, 앤절라는 스테이크 청녀 회장으로 부름받았다.",
+    "photos": [
+      {
+        "file": "00 1020 Tauranga - Bay of Plenty region (New Zealand).jpg",
+        "author": "W. Bulach",
+        "license": "CC BY-SA 4.0",
+        "caption": "타우랑가 항구와 시가지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/37-answers-will-come?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Tauranga (Q207756)",
+        "url": "https://www.wikidata.org/wiki/Q207756"
+      }
+    ],
+    "modern": {
+      "nameKo": "타우랑가",
+      "nameEn": "Tauranga",
+      "country": "뉴질랜드",
+      "note": "베이오브플렌티 지방."
+    }
   }
 ]

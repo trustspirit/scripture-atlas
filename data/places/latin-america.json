@@ -669,5 +669,452 @@
       "country": "온두라스",
       "note": "아틀란티다주."
     }
+  },
+  {
+    "id": "colonia-suiza",
+    "nameKo": "콜로니아수이사",
+    "nameEn": "Nueva Helvecia",
+    "kind": "city",
+    "coord": [
+      -57.23333,
+      -34.28889
+    ],
+    "certainty": "known",
+    "summary": "우루과이 남부의 도시. 1960년대 델리아 로촌이 속한 작은 지부가 있던 곳.",
+    "background": "「성도들」 4권 6장에 따르면 1963년 3월 콜로니아수이사의 약 20명 지부에 속한 열세 살 델리아 로촌은 십일조를 내고 싶어 했다. 4권 8장에서 그녀는 지부의 초등회 회장이 되었다.",
+    "photos": [
+      {
+        "file": "Plaza de los fundadores de la Colonia Suiza.JPG",
+        "author": "Diego Ocampo Herrera",
+        "license": "CC BY-SA 3.0",
+        "caption": "콜로니아 수이사 창립자 광장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 6장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/06-blessings-everywhere?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 8장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/08-a-matter-of-saving-souls?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 9장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/09-this-marvelous-day?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Nueva Helvecia (Q999572)",
+        "url": "https://www.wikidata.org/wiki/Q999572"
+      }
+    ],
+    "modern": {
+      "nameKo": "누에바엘베시아",
+      "nameEn": "Nueva Helvecia",
+      "country": "우루과이",
+      "note": "콜로니아주. 콜로니아수이사라고도 부름."
+    }
+  },
+  {
+    "id": "nazca",
+    "nameKo": "나스카",
+    "nameEn": "Nazca",
+    "kind": "city",
+    "coord": [
+      -74.94361,
+      -14.82889
+    ],
+    "certainty": "known",
+    "summary": "페루 남부의 작은 도시. 1986년 마누엘 나바로가 산카를로스 지부의 제사로 봉사한 곳.",
+    "background": "「성도들」 4권 23장에 따르면 1986년 초 페루 남부의 작은 도시 나스카에 살던 열여섯 살 마누엘 나바로는 산카를로스 지부의 제사였다.",
+    "photos": [
+      {
+        "file": "Nasca main square garden.jpg",
+        "author": "Drmad",
+        "license": "CC BY-SA 3.0",
+        "caption": "나스카 중앙 광장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/23-every-effort?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Nazca (Q1711521)",
+        "url": "https://www.wikidata.org/wiki/Q1711521"
+      }
+    ],
+    "modern": {
+      "nameKo": "나스카",
+      "nameEn": "Nazca",
+      "country": "페루",
+      "note": "이카주."
+    }
+  },
+  {
+    "id": "monterrey",
+    "nameKo": "몬테레이",
+    "nameEn": "Monterrey",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -100.31806,
+      25.68444
+    ],
+    "certainty": "known",
+    "summary": "멕시코 북동부의 도시. 2002년 몬테레이 성전이 헌납되었다.",
+    "background": "「성도들」 4권 23장에 따르면 몬테레이에 사는 열일곱 살의 콘수엘로 웡 모레노는 1986년 쿠에르나바카의 언니를 찾아갔다. 4권 33장에서 2002년 4월 28일 힝클리 회장이 몬테레이 성전을 헌납했다.",
+    "photos": [
+      {
+        "file": "Cerro de la Silla.jpg",
+        "author": "Nathaniel C. Sheetz",
+        "license": "CC BY-SA 3.0",
+        "caption": "세로 데 라 시야와 몬테레이"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 23장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/23-every-effort?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 33장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/33-what-is-this-church?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 멕시코 몬테레이 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/monterrey-mexico-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Monterrey (Q81033)",
+        "url": "https://www.wikidata.org/wiki/Q81033"
+      }
+    ],
+    "modern": {
+      "nameKo": "몬테레이",
+      "nameEn": "Monterrey",
+      "country": "멕시코",
+      "note": "누에보레온주."
+    }
+  },
+  {
+    "id": "huaraz",
+    "nameKo": "우아라스",
+    "nameEn": "Huaraz",
+    "kind": "city",
+    "coord": [
+      -77.53333,
+      -9.53333
+    ],
+    "certainty": "known",
+    "summary": "페루 안데스산맥의 도시. 1990년 선교사 마누엘 나바로가 폭발로 크게 다친 곳.",
+    "background": "「성도들」 4권 25장에 따르면 1990년 6월 7일 밤 우아라스에서 마누엘 나바로와 동반자 기예르모 추키망고가 숙소로 돌아가다 폭발 사고를 당했다. 4권 26장에서 의사들은 다음 날 마누엘을 리마의 병원으로 옮겼다.",
+    "photos": [
+      {
+        "file": "Huascaran Huandoy Chopicalqui seen from Huaraz.JPG",
+        "author": "Uwebart",
+        "license": "CC BY-SA 3.0",
+        "caption": "우아라스와 와스카란산"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/25-for-the-gospels-sake?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/26-i-want-to-serve?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Huaraz (Q793809)",
+        "url": "https://www.wikidata.org/wiki/Q793809"
+      }
+    ],
+    "modern": {
+      "nameKo": "우아라스",
+      "nameEn": "Huaraz",
+      "country": "페루",
+      "note": "앙카시주."
+    }
+  },
+  {
+    "id": "lima",
+    "nameKo": "리마",
+    "nameEn": "Lima",
+    "kind": "city",
+    "coord": [
+      -77.0375,
+      -12.06
+    ],
+    "certainty": "known",
+    "summary": "페루의 수도. 1990년 다친 마누엘 나바로가 치료를 받은 곳.",
+    "background": "「성도들」 4권 26장에 따르면 우아라스의 폭발 다음 날 마누엘 나바로는 리마의 병원으로 옮겨졌고, 선교부 회장 엔리케 이바라가 그를 맞았다. 그는 1991년 3월 리마에서 선교를 마쳤다.",
+    "photos": [
+      {
+        "file": "Plaza Mayor de Lima-1.jpg",
+        "author": "JulioKuLu",
+        "license": "CC BY-SA 4.0",
+        "caption": "리마 마요르 광장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/26-i-want-to-serve?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Lima (Q2868)",
+        "url": "https://www.wikidata.org/wiki/Q2868"
+      }
+    ],
+    "modern": {
+      "nameKo": "리마",
+      "nameEn": "Lima",
+      "country": "페루",
+      "note": "페루의 수도."
+    }
+  },
+  {
+    "id": "mistolar",
+    "nameKo": "미스톨라르",
+    "nameEn": "Mistolar",
+    "kind": "city",
+    "coord": [
+      -61.87758,
+      -22.98287
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 파라과이 차코의 니바클레족 마을 미스톨라르라고만 한다. 좌표는 OpenStreetMap에 등록된 보케론주의 미스톨라르 원주민 공동체이다.",
+    "summary": "파라과이 차코의 니바클레족 마을. 1990년대 초 얼리드 부부가 식량을 전한 곳.",
+    "background": "「성도들」 4권 27장에 따르면 파라과이 차코에는 토착민 니바클레족 성도들이 큰길에서 조금 떨어진 미스톨라르와 아분단시아 두 마을에 살았고, 실비아와 제프 얼리드는 더 외딴 마을인 미스톨라르로 식량을 전하러 갔다.",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 27장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/27-the-hand-of-friendship?lang=kor"
+      },
+      {
+        "label": "좌표 · OpenStreetMap: Comunidad Indígena Mistolar",
+        "url": "https://www.openstreetmap.org/node/812494243"
+      }
+    ],
+    "modern": {
+      "nameKo": "미스톨라르 원주민 공동체",
+      "nameEn": "Mistolar",
+      "country": "파라과이",
+      "note": "보케론주 마리스칼에스티가리비아."
+    }
+  },
+  {
+    "id": "santiago",
+    "nameKo": "산티아고",
+    "nameEn": "Santiago",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -70.65,
+      -33.4375
+    ],
+    "certainty": "known",
+    "summary": "칠레의 수도. 콘트레라스 가족이 살고 칠레 산티아고 성전이 있는 곳.",
+    "background": "「성도들」 4권 29장과 30장에 따르면 펠리신도와 베로니카 콘트레라스 부부는 칠레 산티아고의 와드에서 봉사했고 1998년 산티아고 성전을 찾았다. 4권 34장에서 2004년 앤 핑그리가 산티아고에서 상호부조회와 신권 지도자들을 훈련했다.",
+    "photos": [
+      {
+        "file": "Santiago de Chile, Desde Cerro San Cristóbal (cropped).jpg",
+        "author": "Omnespsx (D•ES)",
+        "license": "CC BY-SA 4.0",
+        "caption": "산크리스토발 언덕에서 본 산티아고"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 29장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 30장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/30-precious-blessings?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 32장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/34-strength-for-any-situation?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 칠레 산티아고 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/santiago-chile-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Santiago (Q2887)",
+        "url": "https://www.wikidata.org/wiki/Q2887"
+      }
+    ],
+    "modern": {
+      "nameKo": "산티아고",
+      "nameEn": "Santiago",
+      "country": "칠레",
+      "note": "칠레의 수도."
+    }
+  },
+  {
+    "id": "tegucigalpa",
+    "nameKo": "테구시갈파",
+    "nameEn": "Tegucigalpa",
+    "kind": "city",
+    "coord": [
+      -87.20471,
+      14.10578
+    ],
+    "certainty": "known",
+    "summary": "온두라스의 수도. 2005년 에마 아코스타와 엑토르 다비드 에르난데스가 결혼을 준비한 곳.",
+    "background": "「성도들」 4권 34장에 따르면 온두라스 테구시갈파에 사는 에마 아코스타와 엑토르 다비드 에르난데스는 결혼을 이야기하기 시작했고, 열네 시간 걸려 과테말라시티 성전에 가서 인봉되었다.",
+    "photos": [
+      {
+        "file": "Centro historico de Tegucigalpa y Comayagüela.jpg",
+        "author": "Luis Alfredo Romero",
+        "license": "CC BY-SA 4.0",
+        "caption": "테구시갈파와 코마야궬라 역사 지구"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 34장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/34-strength-for-any-situation?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Tegucigalpa (Q3238)",
+        "url": "https://www.wikidata.org/wiki/Q3238"
+      }
+    ],
+    "modern": {
+      "nameKo": "테구시갈파",
+      "nameEn": "Tegucigalpa",
+      "country": "온두라스",
+      "note": "온두라스의 수도."
+    }
+  },
+  {
+    "id": "el-coca",
+    "nameKo": "엘코카",
+    "nameEn": "El Coca (Puerto Francisco de Orellana)",
+    "kind": "city",
+    "coord": [
+      -76.98417,
+      -0.4625
+    ],
+    "certainty": "known",
+    "summary": "에콰도르 아마존 지역의 도시. 2009–11년 비야비센시오 가족이 지부를 세운 곳.",
+    "background": "「성도들」 4권 37장에 따르면 마르코 비야비센시오는 에콰도르 엘코카에 통신 사무실을 열고 가족과 함께 그곳의 교회를 세워 갔다. 4권 38장에서 2011년 이들의 이야기가 교회 잡지에 실렸다.",
+    "photos": [
+      {
+        "file": "B4 Ecuador 011 Rio Napo, Harbour in Coca, February 1985.jpg",
+        "author": "Hubertl",
+        "license": "CC BY-SA 4.0",
+        "caption": "코카의 나포강 선착장 (1985년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/37-answers-will-come?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 38장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/38-real-and-immeasurable?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Coca (Q1014564)",
+        "url": "https://www.wikidata.org/wiki/Q1014564"
+      }
+    ],
+    "modern": {
+      "nameKo": "푸에르토프란시스코데오레야나",
+      "nameEn": "Coca",
+      "country": "에콰도르",
+      "note": "오레야나주. 흔히 엘코카라고 부름."
+    }
+  },
+  {
+    "id": "port-au-prince",
+    "nameKo": "포르토프랭스",
+    "nameEn": "Port-au-Prince",
+    "kind": "city",
+    "coord": [
+      -72.34028,
+      18.54694
+    ],
+    "certainty": "known",
+    "summary": "아이티의 수도. 2010년 1월 큰 지진이 일어난 곳.",
+    "background": "「성도들」 4권 37장에 따르면 아이티의 알렉산드레 모라는 1977년 침례를 받고 포르토프랭스의 집으로 돌아와 복음을 가르쳤다. 2010년 지진이 일어났을 때 솔린 생텔루스는 포르토프랭스 집회소에서 감독과 모임을 하고 있었다.",
+    "photos": [
+      {
+        "file": "US Navy 100221-N-5787K-002 An aerial view of the logistical area near the port in Port-au-Prince (cropped).jpg",
+        "author": "U.S. Navy, Meranda Keller",
+        "license": "Public domain",
+        "caption": "포르토프랭스 항구 일대 항공 사진 (2010년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 37장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/37-answers-will-come?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Port-au-Prince (Q34261)",
+        "url": "https://www.wikidata.org/wiki/Q34261"
+      }
+    ],
+    "modern": {
+      "nameKo": "포르토프랭스",
+      "nameEn": "Port-au-Prince",
+      "country": "아이티",
+      "note": "아이티의 수도."
+    }
+  },
+  {
+    "id": "san-salvador",
+    "nameKo": "산살바도르",
+    "nameEn": "San Salvador",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -89.19116,
+      13.6976
+    ],
+    "certainty": "known",
+    "summary": "엘살바도르의 수도. 2011년 8월 산살바도르 성전이 헌납되었다.",
+    "background": "「성도들」 4권 38장에 따르면 2011년 8월 17일 실비아와 제프 얼리드는 산살바도르로 날아갔고, 나흘 뒤 실비아가 태어나고 자란 그 도시에서 성전이 헌납되었다.",
+    "photos": [
+      {
+        "file": "Monumento al Salvador del Mundo 1.jpg",
+        "author": "Frankjh",
+        "license": "CC BY-SA 3.0",
+        "caption": "산살바도르의 구세주 기념비"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 38장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/38-real-and-immeasurable?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 엘살바도르 산살바도르 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/san-salvador-el-salvador-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: San Salvador (Q3110)",
+        "url": "https://www.wikidata.org/wiki/Q3110"
+      }
+    ],
+    "modern": {
+      "nameKo": "산살바도르",
+      "nameEn": "San Salvador",
+      "country": "엘살바도르",
+      "note": "엘살바도르의 수도."
+    }
   }
 ]

@@ -1438,5 +1438,252 @@
       "country": "독일",
       "note": "메클렌부르크포어포메른주 부르크슈타르가르트."
     }
+  },
+  {
+    "id": "beverley",
+    "nameKo": "베벌리",
+    "nameEn": "Beverley",
+    "kind": "city",
+    "coord": [
+      -0.43157,
+      53.84255
+    ],
+    "certainty": "known",
+    "summary": "잉글랜드 북동부의 소도시. 1960년대 수지 타우스가 침례를 받은 베벌리 지부가 있던 곳.",
+    "background": "「성도들」 4권 5장에 따르면 열여섯 살의 수지 타우스는 친구의 초대로 영국 베벌리 지부의 청소년 활동에 참석하며 복음을 사랑하게 되었다. 4권 8장에서 그녀는 1964년 선교 사업을 마치고 베벌리로 돌아왔다.",
+    "photos": [
+      {
+        "file": "Beverley - Saturday Market - 2.jpg",
+        "author": "Benjamin Smith",
+        "license": "CC BY-SA 4.0",
+        "caption": "베벌리 토요 시장 광장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 5장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/05-no-power-on-earth?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 8장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/08-a-matter-of-saving-souls?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Beverley (Q851718)",
+        "url": "https://www.wikidata.org/wiki/Q851718"
+      }
+    ],
+    "modern": {
+      "nameKo": "베벌리",
+      "nameEn": "Beverley",
+      "country": "영국",
+      "note": "잉글랜드 이스트라이딩오브요크셔."
+    }
+  },
+  {
+    "id": "palermo",
+    "nameKo": "팔레르모",
+    "nameEn": "Palermo",
+    "kind": "city",
+    "coord": [
+      13.36126,
+      38.11566
+    ],
+    "certainty": "known",
+    "summary": "이탈리아 시칠리아의 도시. 1960년대 주세파 올리바가 복음을 전한 곳.",
+    "background": "「성도들」 4권 8장과 9장에 따르면 주세파 올리바는 아르헨티나에서 이탈리아 팔레르모로 돌아와 친구와 이웃에게 복음을 전했고, 오빠 안토니노가 그곳에서 처음으로 침례를 받았다.",
+    "photos": [
+      {
+        "file": "Palermo02 flickr.jpg",
+        "author": "Xerones",
+        "license": "CC BY 2.0",
+        "caption": "팔레르모 항구와 시가지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 8장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/08-a-matter-of-saving-souls?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 9장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/09-this-marvelous-day?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Palermo (Q2656)",
+        "url": "https://www.wikidata.org/wiki/Q2656"
+      }
+    ],
+    "modern": {
+      "nameKo": "팔레르모",
+      "nameEn": "Palermo",
+      "country": "이탈리아",
+      "note": "시칠리아주."
+    }
+  },
+  {
+    "id": "dresden",
+    "nameKo": "드레스덴",
+    "nameEn": "Dresden",
+    "kind": "city",
+    "coord": [
+      13.73814,
+      51.04933
+    ],
+    "certainty": "known",
+    "summary": "독일 동부의 도시. 1977년 킴볼 회장이 동독 성도들에게 말씀한 곳.",
+    "background": "「성도들」 4권 18장에 따르면 1977년 드레스덴에서 열린 교회 특별 모임의 맨 앞줄에 동독 관리가 앉아 있었고, 킴볼 회장은 연단에서 신앙개조 제12조에 관해 말씀했다.",
+    "photos": [
+      {
+        "file": "DD-canaletto-blick.jpg",
+        "author": "Bgabel",
+        "license": "CC BY-SA 3.0",
+        "caption": "엘베강 너머 드레스덴 구시가"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 18장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/18-all-the-blessings?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Dresden (Q1731)",
+        "url": "https://www.wikidata.org/wiki/Q1731"
+      }
+    ],
+    "modern": {
+      "nameKo": "드레스덴",
+      "nameEn": "Dresden",
+      "country": "독일",
+      "note": "작센주."
+    }
+  },
+  {
+    "id": "freiberg",
+    "nameKo": "프라이베르크",
+    "nameEn": "Freiberg",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      13.34278,
+      50.91194
+    ],
+    "certainty": "known",
+    "summary": "독일 동부의 도시. 1985년 동독 최초의 성전인 프라이베르크 성전이 헌납되었다.",
+    "background": "「성도들」 4권 21장에 따르면 동독 정부가 성전 건립을 제안한 뒤 헨리 부르크하트와 보좌들은 금식하고 기도하며 작은 지부가 있는 프라이베르크를 진지하게 고려했다. 4권 22장에서 1985년 6월 29일 프라이베르크 성전이 헌납되었다.",
+    "photos": [
+      {
+        "file": "Altstadt von Freiberg.jpg",
+        "author": "Detlev Müller",
+        "license": "CC BY-SA 3.0",
+        "caption": "프라이베르크 구시가 항공 사진"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/21-a-seed-of-love?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 22장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/22-more-like-our-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 독일 프라이베르크 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/freiberg-germany-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Freiberg (Q14819)",
+        "url": "https://www.wikidata.org/wiki/Q14819"
+      }
+    ],
+    "modern": {
+      "nameKo": "프라이베르크",
+      "nameEn": "Freiberg",
+      "country": "독일",
+      "note": "작센주."
+    }
+  },
+  {
+    "id": "brno",
+    "nameKo": "브르노",
+    "nameEn": "Brno",
+    "kind": "city",
+    "coord": [
+      16.60833,
+      49.19528
+    ],
+    "certainty": "known",
+    "summary": "체코 동부의 도시. 공산 정권 아래에서 보이쿠브카 가족과 올가 코바르소바가 신앙을 지킨 곳.",
+    "background": "「성도들」 3권 35장에서 브르노의 테레지에 보이쿠브코바는 마사 토론토가 보낸 소포를 받았다. 4권 21장에서 올가 코바르소바는 1982년 브르노 근처 저수지에서 침례를 받았고, 4권 25장에서 1989년 11월 브르노에서 혁명을 맞았다.",
+    "photos": [
+      {
+        "file": "Brno, Štýřice, Pražákova, výhled z AZ Toweru (2013-05-22; 28).jpg",
+        "author": "Harold",
+        "license": "CC BY-SA 3.0",
+        "caption": "브르노 시내 전경 (2013년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 35장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/35-we-cannot-fail?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 21장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/21-a-seed-of-love?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 4권 25장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/25-for-the-gospels-sake?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Brno (Q14960)",
+        "url": "https://www.wikidata.org/wiki/Q14960"
+      }
+    ],
+    "modern": {
+      "nameKo": "브르노",
+      "nameEn": "Brno",
+      "country": "체코",
+      "note": "남모라바주."
+    }
+  },
+  {
+    "id": "budapest",
+    "nameKo": "부다페스트",
+    "nameEn": "Budapest",
+    "kind": "city",
+    "coord": [
+      19.04083,
+      47.49833
+    ],
+    "certainty": "known",
+    "summary": "헝가리의 수도. 1991년 태버내클 합창단이 동유럽 순회 공연을 시작한 곳.",
+    "background": "「성도들」 4권 26장에 따르면 1991년 6월 15일 태버내클 합창단은 부다페스트 오페라 하우스에서 1,400명의 청중 앞에 공연했다.",
+    "photos": [
+      {
+        "file": "Budapest, Hungary (explored) (14995308504).jpg",
+        "author": "Thomas Depenbusch",
+        "license": "CC BY 2.0",
+        "caption": "겔레르트 언덕에서 본 부다페스트와 다뉴브강"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/26-i-want-to-serve?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Budapest (Q1781)",
+        "url": "https://www.wikidata.org/wiki/Q1781"
+      }
+    ],
+    "modern": {
+      "nameKo": "부다페스트",
+      "nameEn": "Budapest",
+      "country": "헝가리",
+      "note": "헝가리의 수도."
+    }
   }
 ]
