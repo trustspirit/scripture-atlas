@@ -47,8 +47,8 @@ for (const [file, hash, opts] of shots) {
     return { x: r('#index').right, y: r('#topbar').bottom, right: innerWidth, bottom: r('#ruler').top };
   });
   // a touch wider than the app's own framing, so the end labels clear the crop's edges
-  await page.mouse.move((free.x + free.right) / 2 - 60, (free.y + free.bottom) / 2);
-  await page.mouse.wheel(0, 130);
+  await page.mouse.move((free.x + free.right) / 2 - 140, (free.y + free.bottom) / 2 + 40);
+  await page.mouse.wheel(0, 190);
   await page.waitForLoadState('networkidle');
   await page.waitForTimeout(1500);
   const crop = await page.screenshot({ clip: { x: free.x, y: free.y, width: free.right - free.x, height: free.bottom - free.y } });
