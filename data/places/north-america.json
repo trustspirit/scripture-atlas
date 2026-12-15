@@ -2747,7 +2747,7 @@
   },
   {
     "id": "mountain-meadows-ut",
-    "nameKo": "마운틴메도스",
+    "nameKo": "마운틴 메도스",
     "nameEn": "Mountain Meadows",
     "kind": "region",
     "coord": [
@@ -2756,13 +2756,13 @@
     ],
     "certainty": "known",
     "summary": "1857년 9월 유타 남부의 민병대가 아칸소 이주민 부대를 학살한 초원.",
-    "background": "「성도들」 2권 18장에 따르면 1857년 9월, 시더시티와 이웃 정착촌에서 나간 민병대가 존 디 리와 함께 마운틴메도스에 야영하던 아칸소 이주민 부대를 공격해 학살했고, 가담자들은 그 일을 비밀에 부치기로 했다. 브리검 영이 보낸, 행렬을 평화롭게 보내라는 지시는 학살 뒤에야 도착했다.",
+    "background": "「성도들」 2권 18장에 따르면 1857년 9월, 시더시티와 이웃 정착촌에서 나간 민병대가 존 디 리와 함께 마운틴 메도스에 야영하던 아칸소 이주민 부대를 공격해 학살했고, 가담자들은 그 일을 비밀에 부치기로 했다. 브리검 영이 보낸, 행렬을 평화롭게 보내라는 지시는 학살 뒤에야 도착했다.",
     "photos": [
       {
         "file": "Mmm 1999 cairn.jpg",
         "author": "Mangoman88",
         "license": "CC BY-SA 3.0",
-        "caption": "마운틴메도스 학살 기념 돌무덤 (1999년)"
+        "caption": "마운틴 메도스 학살 기념 돌무덤 (1999년)"
       }
     ],
     "sources": [
@@ -2776,7 +2776,7 @@
       }
     ],
     "modern": {
-      "nameKo": "마운틴메도스 학살 유적지",
+      "nameKo": "마운틴 메도스 학살 유적지",
       "nameEn": "Mountain Meadows massacre",
       "country": "미국",
       "note": "유타주. 좌표는 기념 유적지."
@@ -4269,10 +4269,10 @@
     "background": "「성도들」 2권 23장은 1865년 시작된 우트족과 성도들 사이의 분쟁(블랙 호크 전쟁)이 1867년까지 이어졌다고 전한다. 교회 지도자들은 신중하고 방어적으로 행동하라고 지시했으나, 분쟁의 영향을 직접 받은 일부 성도들은 두려움과 불신에 휩싸여 따르지 않았다.",
     "photos": [
       {
-        "file": "Circleville Utah FD.jpeg",
-        "author": "Ntsimp",
-        "license": "Public domain",
-        "caption": "서클빌 소방서"
+        "file": "Landscape View, at Circleville, UT.jpg",
+        "author": "Barbara Whitney",
+        "license": "CC BY-SA 4.0",
+        "caption": "서클빌 둘레의 들판과 산"
       }
     ],
     "sources": [

@@ -25,6 +25,7 @@ export const ALIASES = [
   ['워싱턴 디시', '워싱턴 d.c.'],
   ['워싱턴 dc', '워싱턴 d.c.'],
   ['스노우플레이크', '스노플레이크'],
+  ['마운틴메도스', '마운틴 메도스'],
 ];
 
 /** A lower-cased query with every old spelling replaced by the official one. */

@@ -1804,5 +1804,42 @@
       "country": "이탈리아",
       "note": "피에몬테주 토리노 대도시권"
     }
+  },
+  {
+    "id": "southampton",
+    "nameKo": "사우샘프턴",
+    "nameEn": "Southampton",
+    "kind": "city",
+    "coord": [
+      -1.40444,
+      50.90667
+    ],
+    "certainty": "known",
+    "summary": "1850년 6월 로렌조 스노우가 영국의 대회 방문을 마치고 증기선 원더호로 프랑스를 향해 떠난 잉글랜드 남부의 항구 도시.",
+    "background": "BYU 종교 연구 센터에 따르면 로렌조 스노우는 1850년 봄 영국에서 두 달을 머물며 맨체스터, 매클스필드, 버밍엄, 첼트넘, 런던, 사우샘프턴 등의 대회를 방문했다. 그는 6월 15일 사우샘프턴에서 증기선 원더호를 타고 영국 해협을 건너 프랑스의 르아브르로 갔다.",
+    "photos": [
+      {
+        "file": "De pier bij Southampton The Pier (titel op object), RP-F-F16392.jpg",
+        "author": "Rijksmuseum",
+        "license": "CC0",
+        "caption": "사우샘프턴 부두의 옛 사진 (레이크스 미술관 소장)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · RSC: Toronto 외, “Great Basin Kingdom, Kingdom of Sardinia, 1849–51” (영문)",
+        "url": "https://rsc.byu.edu/mormons-piazza/great-basin-kingdom-kingdom-sardinia-1849-51"
+      },
+      {
+        "label": "좌표 · Wikidata: Southampton (Q79848)",
+        "url": "https://www.wikidata.org/wiki/Q79848"
+      }
+    ],
+    "modern": {
+      "nameKo": "사우샘프턴",
+      "nameEn": "Southampton",
+      "country": "영국",
+      "note": "잉글랜드 햄프셔"
+    }
   }
 ]
