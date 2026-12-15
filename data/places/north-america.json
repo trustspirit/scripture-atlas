@@ -4578,5 +4578,50 @@
       "country": "미국",
       "note": "유타주 가필드군"
     }
+  },
+  {
+    "id": "manchester-ny",
+    "nameKo": "맨체스터 (조셉 스미스 일세 농장)",
+    "nameEn": "Manchester, New York (Smith Family Farm)",
+    "kind": "city",
+    "coord": [
+      -77.24077,
+      43.03824
+    ],
+    "certainty": "known",
+    "summary": "교리와 성약 2, 19, 22, 23편의 머리말이 받은 곳으로 적은 뉴욕주 맨체스터. 조셉 스미스 일세 가족의 농장과 목조 집이 있던 곳이다.",
+    "background": "교회 역사 지도 2에 따르면 스미스 가족은 1820년부터 1829년까지 100에이커의 농장을 개간했고, 앨빈 스미스가 1822년에 지은 목조 집에서 1825년부터 1829년까지 살았다. 이 농장은 오늘날 맨체스터에 있는 스미스 가족 농장 사적지이다. 교리와 성약 2편 머리말은 1823년 9월 21일 저녁 모로나이의 방문을 맨체스터에 있는 선지자 부친의 집에서 있었던 일로 적고, 같은 지도는 그 방문이 조셉 스미스 일세의 통나무 집 다락방에서 있었다고 설명한다. 1830년 3월과 4월에도 이곳에서 계시가 주어졌다.",
+    "photos": [
+      {
+        "file": "Smith frame home 1.jpg",
+        "author": "JonRidinger",
+        "license": "CC BY 3.0",
+        "caption": "스미스 가족 농장의 목조 집"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 2편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 19편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 2. 팔마이라-맨체스터, 1820~1831",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-2?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Smith Family Farm (영문)",
+        "url": "https://en.wikipedia.org/wiki/Smith_Family_Farm"
+      }
+    ],
+    "modern": {
+      "nameKo": "스미스 가족 농장",
+      "nameEn": "Smith Family Farm",
+      "country": "미국",
+      "note": "뉴욕주 온타리오군 맨체스터"
+    }
   }
 ]

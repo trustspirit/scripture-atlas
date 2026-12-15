@@ -13,6 +13,18 @@
       "교성 3",
       "교성 13"
     ],
+    "received": [
+      {
+        "ref": "교성 3",
+        "date": "1828년 7월",
+        "where": "펜실베이니아 주 하모니"
+      },
+      {
+        "ref": "교성 13",
+        "date": "1829년 5월 15일",
+        "where": "펜실베이니아 주 하모니 근처 사스케하나 강둑"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 교리와 성약 3편",
@@ -49,10 +61,34 @@
       1829
     ],
     "title": "페이에트에서 번역을 마침",
-    "text": "교리와 성약 14편 머리말은 선지자가 1829년 6월 피터 휘트머 일세의 집으로 거처를 옮겨 그곳에서 번역을 마쳤다고 기록한다. 교회 역사 지도는 이곳에서 세 증인이 금판과 천사 모로나이를 보았다고 설명한다.",
+    "text": "교리와 성약 14편 머리말은 선지자가 1829년 6월 피터 휘트머 일세의 집으로 거처를 옮겨 그곳에서 번역을 마쳤다고 기록한다. 같은 달 휘트머 집안의 세 아들 데이비드, 존, 피터 이세가 각자의 의무를 여쭌 데 대한 응답으로 14–16편이 주어졌고, 세 증인이 판을 보기 전에 17편이 주어졌다. 교회 역사 지도는 이곳에서 세 증인이 금판과 천사 모로나이를 보았다고 설명한다.",
     "refs": [
       "교성 14",
-      "교성 17"
+      "교성 17",
+      "교성 15",
+      "교성 16"
+    ],
+    "received": [
+      {
+        "ref": "교성 14",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      },
+      {
+        "ref": "교성 15",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      },
+      {
+        "ref": "교성 16",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      },
+      {
+        "ref": "교성 17",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      }
     ],
     "sources": [
       {
@@ -62,6 +98,18 @@
       {
         "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 15편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 16편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 17편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/17?lang=kor"
       }
     ],
     "videos": [
@@ -85,6 +133,13 @@
     "refs": [
       "교성 20:1",
       "교성 21"
+    ],
+    "received": [
+      {
+        "ref": "교성 21",
+        "date": "1830년 4월 6일",
+        "where": "뉴욕 주 페이에트"
+      }
     ],
     "sources": [
       {
@@ -124,7 +179,21 @@
     "text": "교리와 성약 37편은 1830년 12월 페이에트 근처에서 받은 계시로, 이 경륜의 시대의 집합에 관한 첫 계명을 담고 있다. 1831년 1월 2일 대회 중에 받은 38편도 성도들이 오하이오로 가야 한다고 가르친다. 교회 역사 지도에 따르면 선지자는 1831년 1월 페이에트를 떠났고, 뉴욕의 세 지부가 4~5월에 이리 운하와 이리 호를 거쳐 뒤따랐다.",
     "refs": [
       "교성 37:3",
-      "교성 38:32"
+      "교성 38:32",
+      "교성 37",
+      "교성 38"
+    ],
+    "received": [
+      {
+        "ref": "교성 37",
+        "date": "1830년 12월",
+        "where": "뉴욕 주 페이에트 근처"
+      },
+      {
+        "ref": "교성 38",
+        "date": "1831년 1월 2일",
+        "where": "뉴욕 주 페이에트"
+      }
     ],
     "sources": [
       {
@@ -2215,6 +2284,13 @@
       "교성 76",
       "교성 133"
     ],
+    "received": [
+      {
+        "ref": "교성 1",
+        "date": "1831년 11월 1일",
+        "where": "오하이오 주 하이럼"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 교리와 성약 1편",
@@ -3352,6 +3428,898 @@
         "youtubeId": "IYMg6xWsj-g",
         "title": "Chapter 4: Martin Harris and the Lost Pages: 1827-1828",
         "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-2",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1823,
+      1823
+    ],
+    "title": "교리와 성약 2편 — 모로나이가 전한 말씀",
+    "text": "1823년 9월 21일 저녁 맨체스터에 있던 부친의 집에서 천사 모로나이가 조셉 스미스에게 한 말씀 가운데 일부를 옮긴 편이다. 머리말은 모로나이를 몰몬경 기록을 만든 역사가들 가운데 마지막 사람으로 소개한다.",
+    "refs": [
+      "교성 2"
+    ],
+    "received": [
+      {
+        "ref": "교성 2",
+        "date": "1823년 9월 21일 저녁",
+        "where": "뉴욕 주 맨체스터에 있는 선지자의 부친의 집"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 2편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/2?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "YVIa8lnqejs",
+        "title": "Chapter 3: The Angel Moroni and the Gold Plates: 1823-1827",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-4",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 4편 — 조셉 스미스 일세에게 주신 계시",
+    "text": "1829년 2월 하모니에서 선지자를 통해 그의 아버지 조셉 스미스 일세에게 주어진 계시로, 주님의 일에 봉사하려는 사람에게 필요한 자질을 다룬다.",
+    "refs": [
+      "교성 4"
+    ],
+    "received": [
+      {
+        "ref": "교성 4",
+        "date": "1829년 2월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 4편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/4?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-5",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 5편 — 마틴 해리스의 요청",
+    "text": "1829년 3월 마틴 해리스의 요청으로 받은 계시이다. 금판에 관한 증거를 원한 그에게 주어졌으며, 몰몬경의 세 증인에 관한 내용을 담고 있다.",
+    "refs": [
+      "교성 5"
+    ],
+    "received": [
+      {
+        "ref": "교성 5",
+        "date": "1829년 3월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 5편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/5?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-6",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 6편 — 올리버 카우드리가 서기가 되다",
+    "text": "1829년 4월 7일 올리버 카우드리가 몰몬경 번역 서기로 일하기 시작한 뒤, 선지자가 우림과 둠밈을 통해 여쭈어 받은 응답이다. 머리말은 올리버가 그 전에 이미 판에 관한 선지자의 증언이 참되다는 나타내심을 받았다고 적는다.",
+    "refs": [
+      "교성 6"
+    ],
+    "received": [
+      {
+        "ref": "교성 6",
+        "date": "1829년 4월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 6편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/6?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-7",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 7편 — 사도 요한에 관한 물음",
+    "text": "조셉 스미스와 올리버 카우드리가 우림과 둠밈을 통해 사랑받던 제자 요한이 아직 육체로 머물러 있는지를 물었을 때 받은 계시이다. 머리말은 이를 요한이 양피지에 기록해 감춘 기록의 번역이라고 설명한다.",
+    "refs": [
+      "교성 7"
+    ],
+    "received": [
+      {
+        "ref": "교성 7",
+        "date": "1829년 4월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 7편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/7?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-8",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 8편 — 번역하는 은사를 구한 올리버",
+    "text": "서기로 일하던 올리버 카우드리가 번역하는 은사를 받기 원하자, 1829년 4월 하모니에서 그에게 주어진 계시이다.",
+    "refs": [
+      "교성 8"
+    ],
+    "received": [
+      {
+        "ref": "교성 8",
+        "date": "1829년 4월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 8편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/8?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-9",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 9편 — 올리버 카우드리에게 주신 권면",
+    "text": "1829년 4월 올리버 카우드리에게 주어진 계시이다. 머리말에 따르면 그는 인내하라는 훈계를 받았고, 당분간 번역을 시도하기보다 구술을 받아 적는 일에 만족하라는 권면을 받았다.",
+    "refs": [
+      "교성 9"
+    ],
+    "received": [
+      {
+        "ref": "교성 9",
+        "date": "1829년 4월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 9편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/9?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GqNWvQQDK4w",
+        "title": "Chapter 5: Joseph Smith and Oliver Cowdery: February-April 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-10",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1828,
+      1828
+    ],
+    "title": "교리와 성약 10편 — 잃어버린 원고를 둘러싼 계획",
+    "text": "1828년 여름 하모니에서 받은 계시로, 마틴 해리스가 맡았다가 잃어버린 116쪽의 원고를 악인들이 고쳐 번역자를 불신하게 하려던 계획을 다룬다. 머리말은 몰몬의 말씀 1:3–7과 함께 읽도록 안내한다.",
+    "refs": [
+      "교성 10"
+    ],
+    "received": [
+      {
+        "ref": "교성 10",
+        "date": "1828년 여름",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 10편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/10?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "IYMg6xWsj-g",
+        "title": "Chapter 4: Martin Harris and the Lost Pages: 1827-1828",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-11",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 11편 — 하이럼 스미스에게 주신 계시",
+    "text": "1829년 5월 하모니에서 선지자의 형 하이럼 스미스에게 주어진 계시로, 조셉이 우림과 둠밈을 통해 여쭈어 받았다. 머리말은 이 계시를 아론 신권이 회복된 뒤에 받은 것으로 본다.",
+    "refs": [
+      "교성 11"
+    ],
+    "received": [
+      {
+        "ref": "교성 11",
+        "date": "1829년 5월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 11편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/11?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HbEdH9OMZwQ",
+        "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-12",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 12편 — 조셉 나이트 일세에게 주신 계시",
+    "text": "번역이 이어지도록 여러 차례 물질로 도운 조셉 나이트 일세의 요청에 따라, 1829년 5월 하모니에서 선지자가 여쭈어 받은 계시이다.",
+    "refs": [
+      "교성 12"
+    ],
+    "received": [
+      {
+        "ref": "교성 12",
+        "date": "1829년 5월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 12편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/12?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HbEdH9OMZwQ",
+        "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-18",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "교리와 성약 18편 — 멜기세덱 신권에 관한 간구",
+    "text": "1829년 6월 페이에트에서 선지자, 올리버 카우드리, 데이비드 휘트머에게 주어진 계시이다. 머리말은 아론 신권을 받을 때 약속된 멜기세덱 신권에 관해 알기를 구한 데 대한 응답이라고 설명한다.",
+    "refs": [
+      "교성 18"
+    ],
+    "received": [
+      {
+        "ref": "교성 18",
+        "date": "1829년 6월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 18편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/18?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-19",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 19편 — 마틴 해리스에게 주신 계명",
+    "text": "1830년 3월 맨체스터에서 받은 계시이다. 선지자는 자신의 역사에서 이를 마틴 해리스에게 주신 계명이라고 소개했다.",
+    "refs": [
+      "교성 19"
+    ],
+    "received": [
+      {
+        "ref": "교성 19",
+        "date": "1830년 3월",
+        "where": "뉴욕 주 맨체스터"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 19편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-20",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 20편 — 교회 조직과 다스림",
+    "text": "1830년 4월에 받은 교회 조직과 다스림에 관한 계시이다. 선지자는 이 계시가 교회를 조직할 정확한 날짜를 알려 주었다고 기록했다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 20"
+    ],
+    "received": [
+      {
+        "ref": "교성 20",
+        "date": "1830년 4월"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 20편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/20?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "WyFM6i_YKCA",
+        "title": "Chapter 9: Organization of the Church of Jesus Christ: 6 April 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-22",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 22편 — 다시 침례를 받는 일",
+    "text": "1830년 4월 맨체스터에서 받은 계시로, 이전에 침례를 받은 사람들이 다시 침례받지 않고 교회에 들어오기를 원한 일에 대한 응답이다.",
+    "refs": [
+      "교성 22"
+    ],
+    "received": [
+      {
+        "ref": "교성 22",
+        "date": "1830년 4월",
+        "where": "뉴욕 주 맨체스터"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 22편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-23",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 23편 — 다섯 사람의 의무",
+    "text": "올리버 카우드리, 하이럼 스미스, 새뮤얼 에이치 스미스, 조셉 스미스 일세, 조셉 나이트 일세가 각자의 의무를 간절히 알고자 하여, 1830년 4월 맨체스터에서 선지자가 여쭈어 받은 계시이다.",
+    "refs": [
+      "교성 23"
+    ],
+    "received": [
+      {
+        "ref": "교성 23",
+        "date": "1830년 4월",
+        "where": "뉴욕 주 맨체스터"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 23편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/23?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-sections-24-26",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 24–26편 — 박해 속에 주신 세 계시",
+    "text": "1830년 7월 하모니에서 받은 세 편의 계시이다. 24편 머리말은 교회가 조직된 지 넉 달이 채 안 되어 박해가 심해져 지도자들이 잠시 몸을 피해야 했고, 그들을 강화하고 가르치려고 이 세 계시가 주어졌다고 설명한다. 25편은 선지자의 아내 에머 스미스에 관한 계시이다.",
+    "refs": [
+      "교성 24",
+      "교성 25",
+      "교성 26"
+    ],
+    "received": [
+      {
+        "ref": "교성 24",
+        "date": "1830년 7월",
+        "where": "펜실베이니아 주 하모니"
+      },
+      {
+        "ref": "교성 25",
+        "date": "1830년 7월",
+        "where": "펜실베이니아 주 하모니"
+      },
+      {
+        "ref": "교성 26",
+        "date": "1830년 7월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 24편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 25편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 26편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/26?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "nvlpoCwdHpY",
+        "title": "Chapter 13: Joseph and Emma: July 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-27",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 27편 — 성찬에 관한 계시",
+    "text": "1830년 8월 성찬 모임에 쓸 포도주를 구하러 나섰던 조셉 스미스가 하늘의 사자를 만나 받은 계시이다. 일부는 그때 기록되었고 나머지는 9월에 기록되었다. 오늘날 교회는 성찬에 포도주 대신 물을 쓴다.",
+    "refs": [
+      "교성 27"
+    ],
+    "received": [
+      {
+        "ref": "교성 27",
+        "date": "1830년 8월",
+        "where": "펜실베이니아 주 하모니"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 27편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-28",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 28편 — 하이럼 페이지의 돌",
+    "text": "하이럼 페이지가 돌 하나의 도움으로 시온의 건설과 교회의 질서에 관한 계시를 받는다고 주장해 몇몇 회원과 올리버 카우드리까지 영향을 받자, 대회 직전 선지자가 여쭈어 받은 계시로 올리버 카우드리에게 주어졌다.",
+    "refs": [
+      "교성 28"
+    ],
+    "received": [
+      {
+        "ref": "교성 28",
+        "date": "1830년 9월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 28편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/28?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "qo6TFmiqYoI",
+        "title": "Chapter 14: The Prophet and Revelations for the Church: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-29",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 29편 — 여섯 장로 앞에서 주신 계시",
+    "text": "1830년 9월 26일에 시작된 대회 며칠 전, 페이에트에 모인 여섯 장로 앞에서 받은 계시이다.",
+    "refs": [
+      "교성 29"
+    ],
+    "received": [
+      {
+        "ref": "교성 29",
+        "date": "1830년 9월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 29편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/29?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "qo6TFmiqYoI",
+        "title": "Chapter 14: The Prophet and Revelations for the Church: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-30",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 30편 — 휘트머 형제들에게 주신 계시",
+    "text": "1830년 9월 페이에트에서 열린 사흘간의 대회가 끝나고 장로들이 흩어지기 전에 데이비드 휘트머, 피터 휘트머 이세, 존 휘트머에게 주어진 계시이다. 원래 세 편으로 출판되었으나 1835년판에서 선지자가 한 편으로 묶었다.",
+    "refs": [
+      "교성 30"
+    ],
+    "received": [
+      {
+        "ref": "교성 30",
+        "date": "1830년 9월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 30편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/30?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "D8Upvw3MrOA",
+        "title": "Chapter 15: A Mission to the Lamanites: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-31",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 31편 — 토머스 비 마쉬에게 주신 계시",
+    "text": "1830년 9월 교회 대회가 끝난 직후 토머스 비 마쉬에게 주어진 계시이다. 그는 그달 초 침례를 받고 장로로 성임되었다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 31"
+    ],
+    "received": [
+      {
+        "ref": "교성 31",
+        "date": "1830년 9월"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 31편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/31?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-32",
+    "placeId": null,
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 32편 — 팔리 피 프랫과 지바 피터슨의 부름",
+    "text": "몰몬경에 예언된 레이맨인의 축복을 알게 된 장로들이 서부의 인디언 부족들에게 장로들을 보내야 할지 여쭌 뒤, 1830년 10월 팔리 피 프랫과 지바 피터슨에게 주어진 계시이다. 머리말은 받은 장소를 적지 않는다.",
+    "refs": [
+      "교성 32"
+    ],
+    "received": [
+      {
+        "ref": "교성 32",
+        "date": "1830년 10월"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "D8Upvw3MrOA",
+        "title": "Chapter 15: A Mission to the Lamanites: September 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-33",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 33편 — 에즈라 테이어와 노드롭 스위트",
+    "text": "1830년 10월 페이에트에서 에즈라 테이어와 노드롭 스위트에게 주어진 계시이다.",
+    "refs": [
+      "교성 33"
+    ],
+    "received": [
+      {
+        "ref": "교성 33",
+        "date": "1830년 10월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 33편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-34",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 34편 — 올슨 프랫에게 주신 계시",
+    "text": "1830년 11월 4일 피터 휘트머 일세의 집에서 열아홉 살의 올슨 프랫에게 주어진 계시이다. 그는 여섯 주 전 형 팔리 피 프랫에게서 회복된 복음을 처음 듣고 침례를 받았다.",
+    "refs": [
+      "교성 34"
+    ],
+    "received": [
+      {
+        "ref": "교성 34",
+        "date": "1830년 11월 4일",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 34편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-35",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 35편 — 시드니 리그돈이 서기로 부름받다",
+    "text": "1830년 12월 시드니 리그돈과 에드워드 파트리지가 오하이오에서 온 직후 받은 계시이다. 머리말에 따르면 선지자는 거의 매일 성경 번역에 매달려 있었고, 시드니 리그돈이 이 일의 서기로 부름받았다.",
+    "refs": [
+      "교성 35"
+    ],
+    "received": [
+      {
+        "ref": "교성 35",
+        "date": "1830년 12월",
+        "where": "뉴욕 주 페이에트 또는 그 근처"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 35편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/35?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "tDff4fUf3fo",
+        "title": "Chapter 16: Joseph Smith and Sidney Rigdon Learn about Zion: 1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-36",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "교리와 성약 36편 — 에드워드 파트리지에게 주신 계시",
+    "text": "1830년 12월 페이에트 근처에서 에드워드 파트리지에게 주어진 계시이다. 선지자는 그를 경건의 모범이자 주의 위대한 사람 가운데 하나로 평했다.",
+    "refs": [
+      "교성 36"
+    ],
+    "received": [
+      {
+        "ref": "교성 36",
+        "date": "1830년 12월",
+        "where": "뉴욕 주 페이에트 근처"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 36편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/36?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-39",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 39편 — 제임스 코빌에게 주신 계시",
+    "text": "1831년 1월 5일 페이에트에서 약 40년 동안 침례교회 목사였던 제임스 코빌에게 주어진 계시이다. 그는 선지자를 통해 받는 명령에 순종하기로 성약했다.",
+    "refs": [
+      "교성 39"
+    ],
+    "received": [
+      {
+        "ref": "교성 39",
+        "date": "1831년 1월 5일",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 39편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/39?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-section-40",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1831,
+      1831
+    ],
+    "title": "교리와 성약 40편 — 제임스 코빌이 돌아선 뒤",
+    "text": "제임스 코빌이 받은 말씀을 따르지 않고 이전의 원리와 사람들에게 돌아가자, 1831년 1월 페이에트에서 선지자와 시드니 리그돈에게 주어진 계시이다.",
+    "refs": [
+      "교성 40"
+    ],
+    "received": [
+      {
+        "ref": "교성 40",
+        "date": "1831년 1월",
+        "where": "뉴욕 주 페이에트"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 40편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/40?lang=kor"
       }
     ]
   }
