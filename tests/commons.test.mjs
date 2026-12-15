@@ -67,3 +67,25 @@ test('photoWidth picks the smallest of 400/800/1200 covering panel px x dpr', ()
   assert.equal(photoWidth(0, 2), 400);
   assert.equal(photoWidth(150, 0), 400);
 });
+
+test('commonsInfoUrl asks the imageinfo API for a CORS thumbnail of the file', async () => {
+  const { commonsInfoUrl } = await import('../js/core/commons.js');
+  const u = new URL(commonsInfoUrl('Church of the Nativity (Bethlehem) 01.jpg', 800));
+  assert.equal(u.origin + u.pathname, 'https://commons.wikimedia.org/w/api.php');
+  const q = Object.fromEntries(u.searchParams);
+  assert.equal(q.titles, 'File:Church of the Nativity (Bethlehem) 01.jpg');
+  assert.equal(q.iiurlwidth, '800');
+  assert.equal(q.prop, 'imageinfo');
+  assert.equal(q.origin, '*');
+});
+
+test('thumbFromInfo reads the thumbnail URL and rejects anything not on Wikimedia upload hosts', async () => {
+  const { thumbFromInfo } = await import('../js/core/commons.js');
+  const answer = (info) => ({ query: { pages: [{ title: 'File:X.jpg', imageinfo: [info] }] } });
+  const t = 'https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/X.jpg/800px-X.jpg';
+  assert.equal(thumbFromInfo(answer({ thumburl: t, url: 'https://upload.wikimedia.org/wikipedia/commons/9/99/X.jpg' })), t);
+  assert.equal(thumbFromInfo(answer({ url: 'https://upload.wikimedia.org/wikipedia/commons/9/99/X.jpg' })), 'https://upload.wikimedia.org/wikipedia/commons/9/99/X.jpg');
+  assert.equal(thumbFromInfo(answer({ thumburl: 'https://evil.example/x.jpg' })), null);
+  assert.equal(thumbFromInfo({ query: { pages: [{ title: 'File:Missing.jpg', missing: true }] } }), null);
+  assert.equal(thumbFromInfo(null), null);
+});

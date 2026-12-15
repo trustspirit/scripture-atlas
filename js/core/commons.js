@@ -6,6 +6,27 @@ export function commonsThumbUrl(file, width) {
   return `${COMMONS}/Special:FilePath/${encodeURIComponent(file)}?width=${width}`;
 }
 
+/**
+ * Commons imageinfo API query for a thumbnail `width` px wide. It answers with CORS (origin=*), and the
+ * thumbnail it names (upload.wikimedia.org) does too, so the photo can be loaded with crossorigin and
+ * cached by the service worker as a normal response — Special:FilePath's redirects carry no CORS headers.
+ */
+export function commonsInfoUrl(file, width) {
+  const q = new URLSearchParams({
+    action: 'query', format: 'json', formatversion: '2', redirects: '1',
+    prop: 'imageinfo', iiprop: 'url', iiurlwidth: String(width), titles: `File:${file}`, origin: '*',
+  });
+  return `https://commons.wikimedia.org/w/api.php?${q}`;
+}
+
+/** The thumbnail URL from a commonsInfoUrl() answer, or null (missing file, no image info). */
+export function thumbFromInfo(json) {
+  const page = json && json.query && Array.isArray(json.query.pages) ? json.query.pages[0] : null;
+  const info = page && Array.isArray(page.imageinfo) ? page.imageinfo[0] : null;
+  const url = info && (info.thumburl || info.url);
+  return typeof url === 'string' && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(url) ? url : null;
+}
+
 export function commonsPageUrl(file) {
   return `${COMMONS}/File:${encodeURIComponent(file)}`;
 }

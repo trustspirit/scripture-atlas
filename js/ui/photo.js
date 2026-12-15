@@ -1,7 +1,21 @@
-import { commonsThumbUrl, commonsPageUrl, photoWidth } from '../core/commons.js';
+import { commonsInfoUrl, thumbFromInfo, commonsPageUrl, photoWidth } from '../core/commons.js';
 import { el } from './dom.js';
 
 const RATIO = { wide: [3, 2], square: [1, 1] };
+
+// file|width → Promise of the CORS thumbnail URL (one API answer per photo per page view)
+const thumbs = new Map();
+function thumbnail(file, width) {
+  const key = `${file}|${width}`;
+  if (!thumbs.has(key)) {
+    const p = fetch(commonsInfoUrl(file, width))
+      .then(r => (r.ok ? r.json() : null))
+      .then(thumbFromInfo);
+    p.catch(() => thumbs.delete(key)); // a failure (offline) is retried next time
+    thumbs.set(key, p);
+  }
+  return thumbs.get(key);
+}
 
 /**
  * Commons photo in a frame whose size is fixed before the image loads (no layout shift): a quiet
@@ -16,10 +30,9 @@ export function photoFigure(photo, { frameWidth = 440, shape = 'wide', caption =
   const w = photoWidth(frameWidth, window.devicePixelRatio || 1);
   const img = el('img', {
     class: 'ph__img',
-    src: commonsThumbUrl(photo.file, w),
     width: String(w), height: String(Math.round((w * rh) / rw)),
     alt: photo.caption || '',
-    loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer',
+    loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer', crossorigin: 'anonymous',
   });
   const frame = el('div', { class: 'ph__frame', 'data-state': 'loading', style: `aspect-ratio:${rw} / ${rh}` }, [
     el('span', { class: 'ph__bar', 'aria-hidden': 'true' }),
@@ -29,7 +42,7 @@ export function photoFigure(photo, { frameWidth = 440, shape = 'wide', caption =
   const done = (state) => { frame.dataset.state = state; };
   img.addEventListener('load', () => done('loaded'));
   img.addEventListener('error', () => done('error'));
-  if (img.complete && img.naturalWidth) done('loaded');
+  thumbnail(photo.file, w).then((src) => { if (src) img.src = src; else done('error'); }, () => done('error'));
 
   const cap = caption !== 'none'
     ? el('figcaption', { class: 'ph__cap' }, [
