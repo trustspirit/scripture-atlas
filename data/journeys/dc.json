@@ -2752,5 +2752,215 @@
         "url": "https://www.churchofjesuschrist.org/study/history/topics/colonies-in-mexico?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-pratt-canada-mission-1836",
+    "collection": "dc",
+    "title": "팔리 피 프랫의 캐나다 선교 (1836)",
+    "year": [
+      1836,
+      1836
+    ],
+    "summary": "히버 시 킴볼은 팔리 프랫에게 토론토로 가면 복음을 받아들일 사람들을 찾을 것이라고 축복했다. 1836년 팔리는 커틀랜드에서 역마차로 북동쪽으로 가서 나이아가라 폭포에서 캐나다로 들어갔고, 걸어서 해밀턴에 이른 뒤 증기선으로 토론토에 갔다. 그는 존과 레오노라 테일러, 필딩 가족에게 복음을 전해 지부를 세울 만큼 많은 사람에게 침례를 주고 커틀랜드로 돌아갔다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 존 테일러",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/john-taylor?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 캐나다",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/canada?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "kirtland-oh",
+        "note": "아내 생크풀을 두고 선교를 떠남",
+        "via": [
+          [
+            -80.6,
+            41.95
+          ],
+          [
+            -80.08,
+            42.13
+          ],
+          [
+            -79.3,
+            42.5
+          ],
+          [
+            -78.88,
+            42.9
+          ]
+        ],
+        "legNote": "역마차로 진창길을 달려 북동쪽으로 (길은 대략적)"
+      },
+      {
+        "placeId": "niagara-falls",
+        "note": "캐나다로 들어감",
+        "mode": "land",
+        "via": [
+          [
+            -79.25,
+            43.15
+          ],
+          [
+            -79.6,
+            43.2
+          ]
+        ],
+        "legNote": "걸어서 해밀턴까지"
+      },
+      {
+        "placeId": "hamilton-on",
+        "note": "10달러와 존 테일러에게 가는 소개장을 받음",
+        "mode": "sea",
+        "via": [
+          [
+            -79.75,
+            43.32
+          ],
+          [
+            -79.55,
+            43.55
+          ]
+        ],
+        "legNote": "증기선으로 토론토까지 (온타리오호)"
+      },
+      {
+        "placeId": "toronto",
+        "note": "존과 레오노라 테일러를 만남 · 필딩 가족에게도 복음을 전하고 지부를 세움",
+        "legNote": "친구들이 쥐어 준 돈으로 빚을 갚으려 돌아감 (돌아간 길은 본문에 없음)"
+      },
+      {
+        "placeId": "kirtland-oh",
+        "note": "건강해진 생크풀을 만남 · 뒤에 함께 캐나다로 돌아감"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-woodruff-fox-islands-1837",
+    "collection": "dc",
+    "title": "윌포드 우드럽의 폭스 제도 선교와 시온 이주 (1837~1839)",
+    "year": [
+      1837,
+      1839
+    ],
+    "summary": "1837년 윌포드 우드럽은 조너선 헤일과 함께 커틀랜드를 떠나 코네티컷의 가족을 찾고, 해안을 따라 메인주로 간 뒤 8월 마지막 주 폭스 제도에 도착해 지부를 세웠다. 1838년 그는 동부 해안 도시들에서 설교하고 7월 1일 코네티컷에서 가족에게 침례를 주었으며, 딸이 태어난 뒤 다시 폭스 제도를 찾았다. 가을에 그는 약 50명의 폭스 제도 성도와 함께 서쪽으로 떠났고, 피비가 오하이오 서부의 여관에서 앓다 회복한 뒤 일행은 일리노이에 이르렀다. 본문은 대부분 주 이름만 적으므로 그런 정거장은 주의 대표점이다.",
+    "certainty": "known",
+    "links": [
+      {
+        "label": "교회 · 교회 역사 주제: 윌포드 우드럽",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/wilford-woodruff?lang=kor"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "kirtland-oh",
+        "note": "1837년 조너선 헤일과 함께 떠남"
+      },
+      {
+        "placeId": "connecticut",
+        "note": "윌포드의 가족에게 복음을 전함 · 삼촌, 숙모, 사촌이 침례를 받음",
+        "certainty": "probable",
+        "via": [
+          [
+            -71.4,
+            41.9
+          ],
+          [
+            -70.9,
+            42.6
+          ],
+          [
+            -70.6,
+            43.3
+          ],
+          [
+            -70,
+            43.9
+          ]
+        ],
+        "legNote": "본문은 주 이름만 언급 · 피비와 함께 해안을 따라 메인주로"
+      },
+      {
+        "placeId": "maine",
+        "note": "피비가 친정에 머묾",
+        "certainty": "probable",
+        "legNote": "본문은 주 이름만 언급"
+      },
+      {
+        "placeId": "fox-islands-me",
+        "note": "1837년 8월 마지막 주 도착 · 저스터스와 벳시 에임스가 첫 침례",
+        "legNote": "지부를 조직한 뒤 본토로 · 보스턴과 뉴욕을 비롯한 동부 해안 도시들에서 설교함 (거친 도시와 순서는 본문에 없음)"
+      },
+      {
+        "placeId": "connecticut",
+        "note": "1838년 7월 1일 집 근처 운하에서 아버지와 새어머니, 누이 등에게 침례",
+        "certainty": "probable",
+        "legNote": "본문은 주 이름만 언급 · 이틀 후 서둘러 메인주로"
+      },
+      {
+        "placeId": "maine",
+        "note": "딸 세라 에머가 태어남",
+        "certainty": "probable",
+        "legNote": "본문은 주 이름만 언급 · 딸이 태어난 지 2주 만에 일주일 남짓 걸려 폭스 제도로"
+      },
+      {
+        "placeId": "fox-islands-me",
+        "note": "토머스 마쉬의 편지로 십이사도 부름을 알게 됨 · 성도들에게 함께 시온으로 가자고 권함",
+        "legNote": "실망한 채 본토로 돌아옴"
+      },
+      {
+        "placeId": "maine",
+        "note": "1838년 가을 약 50명의 폭스 제도 성도가 찾아옴",
+        "certainty": "probable",
+        "legNote": "본문은 주 이름만 언급 · 짐마차로 눈과 비를 뚫고 두 달 동안 서쪽으로 (길은 본문에 없음)"
+      },
+      {
+        "placeId": "ohio",
+        "note": "피비가 오하이오 서부의 노변 여관에서 앓다 다시 살아남",
+        "certainty": "probable",
+        "legNote": "본문은 \"오하이오 서부\"라고만 언급 · 일리노이주에 이름"
+      },
+      {
+        "placeId": "quincy-il",
+        "note": "1839년 3월 중순 성도들과 합류"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 23장 “어떠한 덫이 놓일지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 27장 “우리에게 자유가 있음을 선포합니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 28장 “할 만큼 했기에”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      }
+    ]
   }
 ]

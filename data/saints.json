@@ -470,7 +470,10 @@
     ],
     "placeIds": [
       "kirtland-oh",
-      "liberty-mo"
+      "liberty-mo",
+      "toronto",
+      "hamilton-on",
+      "niagara-falls"
     ],
     "summary": "성전 헌납 후 커틀랜드는 희망에 차지만, 클레이군의 성도들은 다시 떠나라는 압박을 받는다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor",
@@ -491,7 +494,8 @@
       1837
     ],
     "placeIds": [
-      "kirtland-oh"
+      "kirtland-oh",
+      "fox-islands-me"
     ],
     "summary": "커틀랜드 세이프티 소사이어티가 문을 열지만 경제 위기 속에 흔들리고, 교회 안에 불화가 번진다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor",
@@ -536,7 +540,10 @@
     "placeIds": [
       "preston",
       "kirtland-oh",
-      "far-west-mo"
+      "far-west-mo",
+      "fox-islands-me",
+      "connecticut",
+      "maine"
     ],
     "summary": "영국에서 개종자가 늘어나는 동안, 조셉과 시드니는 1838년 1월 커틀랜드를 떠나 파웨스트로 향한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor",
@@ -579,7 +586,9 @@
       1838
     ],
     "placeIds": [
-      "far-west-mo"
+      "far-west-mo",
+      "connecticut",
+      "maine"
     ],
     "summary": "파웨스트 성도들이 7월 4일 성전 기초를 기념하고, 십이사도는 이듬해 영국으로 떠나라는 지시를 받는다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor",
@@ -601,7 +610,9 @@
     ],
     "placeIds": [
       "adam-ondi-ahman",
-      "far-west-mo"
+      "far-west-mo",
+      "maine",
+      "fox-islands-me"
     ],
     "summary": "1838년 8월 갤러틴 선거일의 충돌을 계기로 성도들과 미주리 주민들 사이의 갈등이 격화된다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor",
@@ -689,7 +700,9 @@
     ],
     "placeIds": [
       "far-west-mo",
-      "liberty-mo"
+      "liberty-mo",
+      "ohio",
+      "quincy-il"
     ],
     "summary": "굶주림과 추위 속에 파웨스트 성도들이 미주리를 떠나 일리노이 퀸시로 피난한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor",
