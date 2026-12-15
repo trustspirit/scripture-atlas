@@ -590,5 +590,260 @@
         "url": "https://en.wikipedia.org/wiki/Nearer,_My_God,_to_Thee"
       }
     ]
+  },
+  {
+    "id": "oh-how-great-is-our-joy",
+    "titleKo": "주님 사업을 행할 때에",
+    "titleEn": "Oh, How Great Is Our Joy",
+    "numbers": {
+      "hfhc": 1033
+    },
+    "author": "Andrés C. González",
+    "composer": "Joseph P. Webster, 개작",
+    "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/oh-how-great-is-our-joy?lang=kor",
+    "places": [
+      {
+        "placeId": "mexico-city",
+        "kind": "written",
+        "note": "1910년 거리에서 찬송가를 부르다 동반자와 함께 갇힌 감옥에서 그날 밤 새 가사를 씀"
+      }
+    ],
+    "story": "멕시코 출신으로 처음 전임 선교사로 부름받은 이들 중 한 사람인 안드레스 시 곤살레스 장로는 1910년 멕시코시티의 길모퉁이에서 사람들을 모으려고 잘 알려진 찬송가 “In the Sweet By and By”를 불렀다. 화가 난 군중이 경찰을 불러 그와 동반자는 감옥에 갇혔고, 그날 밤 그는 선교사로서 주님의 빛을 나누는 기쁨을 담은 새 가사를 받았다. 풀려난 두 사람은 같은 길모퉁이로 돌아가 새 가사로 노래했으며, 이 찬송가는 1912년부터 교회의 스페인어 찬송가에 실려 왔다.",
+    "videos": [
+      {
+        "youtubeId": "orGgxAfnvSY",
+        "title": "Oh, How Great Is Our Joy | October 2025 General Conference",
+        "channel": "General Conference of The Church of Jesus Christ"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 가정과 교회를 위한 찬송가 1033번 “주님 사업을 행할 때에”",
+        "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/oh-how-great-is-our-joy?lang=kor"
+      },
+      {
+        "label": "교회 · About the Hymns: “Oh, How Great Is Our Joy” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1033-oh-how-great-is-our-joy?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "gethsemane-hoffman",
+    "titleKo": "겟세마네",
+    "titleEn": "Gethsemane",
+    "numbers": {
+      "hfhc": 1009
+    },
+    "author": "Melanie M. Hoffman",
+    "composer": "Melanie M. Hoffman, Roger Hoffman 편곡",
+    "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/gethsemane?lang=kor",
+    "places": [
+      {
+        "placeId": "gethsemane",
+        "kind": "setting",
+        "note": "예수 그리스도께서 겟세마네에서 고난받으신 일(마태복음 26:36–45, 누가복음 22:40–46)"
+      }
+    ],
+    "story": "멜러니 엠 호프만은 남편 로저 호프만과 함께 구주의 생애를 다룬 어린이 노래 모음을 만들며, 겟세마네와 갈보리에서 구주께서 겪으신 고난을 어린이도 이해할 수 있게 전할 방법을 오래 고민했다. 산에서 작곡을 마치고 집으로 돌아가는 차 안에서 노래의 첫 말이 떠올랐고, 나머지 부분도 빠르게 완성되었다. 찬송가에 실린 성구 참조는 마태복음 26:36–45, 누가복음 22:40–46, 교리와 성약 19:16–19이다.",
+    "videos": [
+      {
+        "youtubeId": "2GijSuQM5OU",
+        "title": "Gethsemane | The Tabernacle Choir at Temple Square & a Children's Choir",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "gxjQeqbzVq4",
+        "title": "Gethsemane | October 2024 General Conference",
+        "channel": "General Conference of The Church of Jesus Christ"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 가정과 교회를 위한 찬송가 1009번 “겟세마네”",
+        "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/gethsemane?lang=kor"
+      },
+      {
+        "label": "교회 · About the Hymns: “Gethsemane” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1009-gethsemane?lang=eng"
+      },
+      {
+        "label": "교회 · 뉴스룸: Behind the Scenes: ‘Gethsemane’ Music Video for Easter (영문)",
+        "url": "https://newsroom.churchofjesuschrist.org/article/behind-the-scenes-gethsemane-music-video-for-easter"
+      }
+    ]
+  },
+  {
+    "id": "long-ago-within-a-garden",
+    "titleKo": "에덴에서 아담 이브",
+    "titleEn": "Long Ago, Within a Garden",
+    "numbers": {
+      "hfhc": 1210
+    },
+    "author": "R. Devan Jensen",
+    "composer": "Daniel Lyman Carter",
+    "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/long-ago-within-a-garden?lang=kor",
+    "places": [
+      {
+        "placeId": "gethsemane",
+        "kind": "setting",
+        "note": "둘째 절이 노래하는 겟세마네 동산. 첫째 절은 에덴동산, 셋째 절은 빈 무덤의 동산을 노래한다"
+      }
+    ],
+    "story": "1985년 4월 브루스 알 맥콩키 장로는 속죄를 깊이 생각할 때 에덴동산, 겟세마네 동산, 예수께서 막달라 마리아에게 나타나신 빈 무덤의 동산이라는 하나님의 세 동산을 보게 될 것이라고 말했다. 이 말에서 영감을 받은 데반 젠슨이 처음 세 절에 그 동산들을, 넷째 절에 생명나무 열매로 오라는 구주의 초대를 담았다. 곡은 그의 친구 대니얼 카터가 지었다.",
+    "videos": [
+      {
+        "youtubeId": "X8Lvr2sFzDE",
+        "title": "Elder Gérald Caussé Plays the Piano and Speaks About New Hymn",
+        "channel": "Church Newsroom"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 가정과 교회를 위한 찬송가 1210번 “에덴에서 아담 이브”",
+        "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/long-ago-within-a-garden?lang=kor"
+      },
+      {
+        "label": "교회 · About the Hymns: “Long Ago, Within a Garden” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1210-long-ago-within-a-garden?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "joseph-prayed-in-faith",
+    "titleKo": "조셉처럼 나 기도하리",
+    "titleEn": "Joseph Prayed in Faith",
+    "numbers": {
+      "hfhc": 1049
+    },
+    "author": "Rebecca H. Martin",
+    "composer": "Rebecca H. Martin",
+    "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/joseph-prayed-in-faith?lang=kor",
+    "places": [
+      {
+        "placeId": "sacred-grove",
+        "kind": "setting",
+        "note": "첫번째 시현의 장면(조셉 스미스—역사 1:11–17). 소년 조셉은 기도하려고 숲으로 들어갔다(1:14)"
+      }
+    ],
+    "story": "2005년 감독이 와드 회원들에게 조셉 스미스에 대한 간증을 창의적으로 표현해 보라고 권하자, 와드 초등회 음악 지도자였던 레베카 에이치 마틴은 어린이를 위한 노래를 쓰기로 했다. 그녀는 기도한 뒤 조셉 스미스의 첫번째 시현 기록을 읽고 그 장면을 떠올리며 가사와 곡을 지었다. 찬송가에 실린 성구 참조는 조셉 스미스—역사 1:11–17과 야고보서 1:5 등이다.",
+    "sources": [
+      {
+        "label": "교회 · 가정과 교회를 위한 찬송가 1049번 “조셉처럼 나 기도하리”",
+        "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/joseph-prayed-in-faith?lang=kor"
+      },
+      {
+        "label": "교회 · About the Hymns: “Joseph Prayed in Faith” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1049-joseph-prayed-in-faith?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "come-lord-jesus",
+    "titleKo": "주 예수님 오소서",
+    "titleEn": "Come, Lord Jesus",
+    "numbers": {
+      "hfhc": 1018
+    },
+    "author": "교회 제작 뮤지컬 Savior of the World (2000)",
+    "composer": "David A. Zabriskie",
+    "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/come-lord-jesus?lang=kor",
+    "places": [
+      {
+        "placeId": "salt-lake-valley",
+        "kind": "history",
+        "note": "이 노래가 실린 뮤지컬이 2000년 솔트레이크시티의 새로 완공된 컨퍼런스 센터 극장에서 초연됨"
+      }
+    ],
+    "story": "원래 교회 제일회장단의 지시로 만든 뮤지컬 Savior of the World: His Birth and Resurrection을 위해 쓴 노래로, 이 뮤지컬은 2000년 솔트레이크시티에 새로 완공된 컨퍼런스 센터 극장에서 초연되었다. 노래는 베들레헴에서 나신 구주의 탄생과 치유와 구원의 사명, 그리고 영광 중에 다시 오실 일을 다룬다. 뮤지컬은 부활하신 주님께서 승천하시고 제자들이 그분의 재림을 간구하는 장면으로 끝난다.",
+    "videos": [
+      {
+        "youtubeId": "_Qb5TDDJrc8",
+        "title": "Come, Lord Jesus | October 2024 General Conference",
+        "channel": "General Conference of The Church of Jesus Christ"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 가정과 교회를 위한 찬송가 1018번 “주 예수님 오소서”",
+        "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/come-lord-jesus?lang=kor"
+      },
+      {
+        "label": "교회 · About the Hymns: “Come, Lord Jesus” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1018-come-lord-jesus?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "elijah-and-the-still-small-voice",
+    "titleKo": "엘리야와 작은 음성",
+    "titleEn": "Elijah and the Still, Small Voice",
+    "numbers": {
+      "hfhc": 1056
+    },
+    "author": "Alan L. Patterson",
+    "composer": "Alan L. Patterson",
+    "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/elijah-and-the-still-small-voice?lang=kor",
+    "places": [
+      {
+        "placeId": "mount-sinai",
+        "kind": "setting",
+        "note": "엘리야가 바람과 지진과 불 뒤에 세미한 소리를 들은 산(열왕기상 19:11–12). 이 산은 하나님의 산 호렙이다(19:8)"
+      }
+    ],
+    "story": "낙심하여 인도를 구하던 선지자 엘리야는 산에 올라가 바람과 지진과 불이 지나간 뒤에야 세미한 소리를 듣고 원하던 지시를 받았다. 작사·작곡자 앨런 엘 패터슨은 이 이야기에서 영감을 받았다. 두 자녀가 청각 장애인이었던 그는 자녀들과 수화로 소통하며, 몸의 조건이 하나님께서 우리와 소통하시는 데 장애가 되지 않는다는 것을 깨달았다.",
+    "sources": [
+      {
+        "label": "교회 · 가정과 교회를 위한 찬송가 1056번 “엘리야와 작은 음성”",
+        "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/elijah-and-the-still-small-voice?lang=kor"
+      },
+      {
+        "label": "교회 · About the Hymns: “Elijah and the Still, Small Voice” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1056-elijah-and-the-still-small-voice?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "come-thou-fount-of-every-blessing",
+    "titleKo": "모든 축복 주는 주여",
+    "titleEn": "Come, Thou Fount of Every Blessing",
+    "numbers": {
+      "hfhc": 1001
+    },
+    "author": "Robert Robinson",
+    "composer": "미국 민속 곡조",
+    "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/come-thou-fount-of-every-blessing?lang=kor",
+    "places": [
+      {
+        "placeId": "nauvoo-il",
+        "kind": "history",
+        "note": "1841년 나부에서 출판된 에마 스미스의 두 번째 찬송가 모음에 가사가 실림"
+      }
+    ],
+    "story": "영국의 목사 로버트 로빈슨이 20대 초반에 하나님의 자비와 용서를 간구하며 쓴 찬송가다. 이 가사는 1841년 나부에서 출판된 에마 스미스의 두 번째 찬송가 모음에 실렸는데, 그 책은 1835년 찬송가처럼 가사만 담아 운율이 맞는 곡조에 맞추어 불렀다. 1948년 찬송가에 지금의 미국 민속 곡조와 함께 실렸다가 1985년 찬송가에서 빠졌고, 「가정과 교회를 위한 찬송가」에 다시 실렸다.",
+    "videos": [
+      {
+        "youtubeId": "Zijo5yZJMHI",
+        "title": "Come, Thou Fount of Every Blessing | October 2023 General Conference",
+        "channel": "General Conference of The Church of Jesus Christ"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 가정과 교회를 위한 찬송가 1001번 “모든 축복 주는 주여”",
+        "url": "https://www.churchofjesuschrist.org/study/music/hymns-for-home-and-church/come-thou-fount-of-every-blessing?lang=kor"
+      },
+      {
+        "label": "교회 · About the Hymns: “Come, Thou Fount of Every Blessing” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1001-come-thou-fount-of-every-blessing?lang=eng"
+      }
+    ]
   }
 ]
