@@ -3229,5 +3229,1163 @@
       "country": "이스라엘",
       "note": "하이파 지구. 갈멜 산 북쪽 기슭의 항구 도시."
     }
+  },
+  {
+    "id": "aphek",
+    "nameKo": "아벡",
+    "nameEn": "Aphek",
+    "kind": "city",
+    "coord": [
+      34.930417,
+      32.105
+    ],
+    "certainty": "known",
+    "summary": "블레셋 사람들이 이스라엘과 싸우려고 진을 친 곳.",
+    "background": "사무엘상은 이스라엘이 에벤에셀 곁에, 블레셋 사람들이 아벡에 진을 쳤다고 기록한다. OpenBible은 이 아벡을 야르콘 강 수원지의 텔 아펙(라스 엘-아인)으로 본다. 블레셋 사람들은 사울과 마지막으로 싸울 때에도 모든 군대를 아벡에 모았다(삼상 29:1).",
+    "photos": [
+      {
+        "file": "מבצר אנטיפטריס בתל אפק.jpg",
+        "author": "Giladtop",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 아펙(안디바드리)의 유적과 요새"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 29장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/29?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 아펙 (유적)",
+      "nameEn": "Tel Aphek (Ras el-Ain)",
+      "country": "이스라엘",
+      "note": "로시 하아인 부근, 야르콘 강 수원지."
+    }
+  },
+  {
+    "id": "ebenezer",
+    "nameKo": "에벤에셀",
+    "nameEn": "Ebenezer",
+    "kind": "city",
+    "coord": [
+      34.9645,
+      32.1046
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 위치를 아얄론 골짜기 머리 쪽으로 추측하고, OpenBible은 아벡 맞은편 이즈벳 사르타를 가장 유력하게 본다. 사무엘이 세운 돌 에벤에셀(삼상 7:12, 미스바와 센 사이)과는 다른 곳일 수 있다.",
+    "summary": "이스라엘이 블레셋에게 패하고 언약궤를 빼앗긴 진영.",
+    "background": "성경 사전은 에벤에셀이 \"도움의 돌\"이라는 뜻이며, 사무엘이 블레셋에게서 구원받은 것을 기념해 세운 돌의 이름이라고 설명한다. 그 이전 두 번의 패배 기사(삼상 4:1; 5:1)에서도 이 장소를 나중에 얻은 이름으로 부른다. 이스라엘은 실로에서 언약궤를 가져왔지만 이곳에서 궤를 빼앗겼다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ebenezer",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ebenezer?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "이즈벳 사르타 (유적)",
+      "nameEn": "Izbet Sartah",
+      "country": "이스라엘",
+      "note": "추정 위치. 텔 아펙 동쪽 구릉."
+    }
+  },
+  {
+    "id": "gath",
+    "nameKo": "가드",
+    "nameEn": "Gath",
+    "kind": "city",
+    "coord": [
+      34.84694,
+      31.69972
+    ],
+    "certainty": "known",
+    "summary": "블레셋의 다섯 성읍 가운데 하나. 골리앗의 고향이자 다윗의 피난처.",
+    "background": "성경 사전은 가드를 블레셋 다섯 성읍 가운데 하나로 소개하며, 언약궤 때문에 그 주민이 벌을 받았고 골리앗이 태어났으며 다윗이 피난한 곳이라고 정리한다. 다윗은 사울을 피해 가드 왕 아기스에게 두 번 갔다(삼상 21; 27). 오늘날 텔 에스-사피(텔 차피트)로 확인된다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gath",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gath?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Philistines",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/philistines?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/27?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 에스-사피 (텔 차피트, 유적)",
+      "nameEn": "Tell es-Safi (Tel Zafit)",
+      "country": "이스라엘",
+      "note": "키르얏 가트 북동쪽."
+    }
+  },
+  {
+    "id": "ekron",
+    "nameKo": "에그론",
+    "nameEn": "Ekron",
+    "kind": "city",
+    "coord": [
+      34.851944,
+      31.7775
+    ],
+    "certainty": "known",
+    "summary": "블레셋 성읍 가운데 가장 북쪽에 있던 곳. 언약궤가 머물다 돌려보내졌다.",
+    "background": "성경 사전은 에그론을 블레셋 성읍 가운데 가장 북쪽, 바다에서 약 9마일 떨어진 곳으로 설명한다. 처음에는 유다, 다음에는 단 지파에게 배정되었으나 블레셋이 되찾았다. 언약궤가 이곳에 오자 에그론 사람들이 부르짖어 궤를 이스라엘로 돌려보내자고 했다(삼상 5:10–12).",
+    "photos": [
+      {
+        "file": "Tel-Mikne-105320.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 4.0",
+        "caption": "에그론 유적 텔 미크네"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ekron",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ekron?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 1. 성지 지도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 미크네 (유적)",
+      "nameEn": "Tel Miqne",
+      "country": "이스라엘",
+      "note": "레바딤 키부츠 부근."
+    }
+  },
+  {
+    "id": "beth-shemesh",
+    "nameKo": "벧세메스",
+    "nameEn": "Beth-shemesh",
+    "kind": "city",
+    "coord": [
+      34.974744,
+      31.750621
+    ],
+    "certainty": "known",
+    "summary": "블레셋이 돌려보낸 언약궤가 소가 끄는 수레에 실려 도착한 유다의 성읍.",
+    "background": "성경 사전은 벧세메스를 \"태양의 집\"이라는 뜻의 유다 경계의 제사장 성읍으로, 에그론에서 남동쪽으로 약 12마일 떨어진 곳이라고 설명한다. 젖 나는 소 두 마리가 언약궤를 실은 수레를 끌고 벧세메스 길로 곧장 왔고, 밀을 베던 사람들이 궤를 보고 기뻐했다(삼상 6:12–13). 소렉 골짜기가 산지로 들어가는 길목에 있다.",
+    "photos": [
+      {
+        "file": "Tel Bet Shemesh 3.JPG",
+        "author": "AVRAHAM GRAICER",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 벳 셰메시 유적 항공 사진"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Beth-shemesh",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beth-shemesh?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 벳 셰메시 (유적)",
+      "nameEn": "Tel Beth Shemesh",
+      "country": "이스라엘",
+      "note": "오늘날 베이트 셰메시 시 서쪽."
+    }
+  },
+  {
+    "id": "kiriath-jearim",
+    "nameKo": "기럇여아림",
+    "nameEn": "Kirjath-jearim",
+    "kind": "city",
+    "coord": [
+      35.10378,
+      31.808957
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 아부 고시의 데이르 엘-아자르 언덕을 가장 유력한 위치로 본다.",
+    "summary": "언약궤가 아비나답의 집에서 이십 년 동안 머문 성읍.",
+    "background": "성경 사전은 기럇여아림을 \"숲의 성읍\"이라는 뜻으로, 유다와 베냐민 경계에 있으며 예루살렘에서 북서쪽으로 7.5마일 떨어진 곳이라고 설명한다. 바알레유다(삼하 6:2)라고도 불렸다. 언약궤는 이곳에서 이십 년 동안 있다가 다윗이 예루살렘으로 옮겼다.",
+    "photos": [
+      {
+        "file": "Église Notre Dame de l'Arche d'Alliance, 2019 (03).jpg",
+        "author": "Bahnfrend",
+        "license": "CC BY-SA 4.0",
+        "caption": "기럇여아림 추정지 데이르 엘-아자르의 언약궤 성모 교회"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Kirjath-jearim",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/kirjath-jearim?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "데이르 엘-아자르 (아부 고시)",
+      "nameEn": "Deir el-Azar, Abu Ghosh",
+      "country": "이스라엘",
+      "note": "추정 위치. 예루살렘 서쪽."
+    }
+  },
+  {
+    "id": "gibeah",
+    "nameKo": "기브아",
+    "nameEn": "Gibeah (of Saul)",
+    "kind": "city",
+    "coord": [
+      35.230718,
+      31.823113
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 예루살렘 북쪽 텔 엘-풀을 가장 유력하게 본다. 게바(자바)로 보는 견해도 있다.",
+    "summary": "이스라엘의 첫 왕 사울의 고향이자 그의 집이 있던 성읍.",
+    "background": "사무엘상은 사울이 왕으로 뽑힌 뒤 기브아 자기 집으로 돌아갔고(삼상 10:26), 사무엘과 갈라선 뒤에도 기브아 자기 집으로 올라갔다고 기록한다(삼상 15:34). 사울은 기브아 높은 곳 에셀 나무 아래에 앉아 다윗을 쫓을 일을 의논했다(삼상 22:6). 베냐민 지파의 땅, 예루살렘 북쪽 산등성이 길에 있었다.",
+    "photos": [
+      {
+        "file": "Air views of Palestine. Various points of interest around Jerusalem. Tell el-Ful. Indentified (i.e., identified) as Gibeah of Saul. I Sam. 10- 26 LOC matpc.22167.jpg",
+        "author": "Matson Collection (Library of Congress)",
+        "license": "Public domain",
+        "caption": "사울의 기브아로 여겨지는 텔 엘-풀 항공 사진 (옛 사진)"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘상 8~10장; 13장; 15~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/24?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 경전 안내서: 사울, 이스라엘의 왕",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/saul-king-of-israel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 엘-풀 (유적)",
+      "nameEn": "Tell el-Ful",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치. 예루살렘 북쪽 피스갓 제에브 부근."
+    }
+  },
+  {
+    "id": "ramah",
+    "nameKo": "라마",
+    "nameEn": "Ramah",
+    "kind": "city",
+    "coord": [
+      35.23161,
+      31.85434
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 위치에 대해 논란이 많다고 하면서 베냐민의 라마를 사무엘의 고향으로 본다. OpenBible은 알-람을 가장 유력하게 본다. 사무엘상 1:1의 라마다임소빔을 다른 곳으로 보는 견해도 있다.",
+    "summary": "사무엘의 집이 있던 곳. 바벨론 포로들이 끌려가기 전에 모인 곳이기도 하다.",
+    "background": "성경 사전은 라마를 베냐민 땅, 에브라임 경계의 성읍으로 설명하며 사무엘의 고향으로 정리한다. 사무엘은 해마다 순회를 마치면 집이 있는 라마로 돌아왔고(삼상 7:17), 사울을 피한 다윗도 라마의 사무엘에게 갔다(삼상 19:18). 포로로 끌려가던 예레미야가 라마에서 풀려났다(렘 40:1).",
+    "photos": [
+      {
+        "file": "Northern views. Rama of Benjamin (Er-Ram) LOC matpc.00039.jpg",
+        "author": "Matson Collection (Library of Congress)",
+        "license": "Public domain",
+        "caption": "베냐민의 라마로 여겨지는 에르-람 마을 (옛 사진)"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/23?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ramah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ramah?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 사무엘, 구약전서의 선지자",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samuel-old-testament-prophet?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 40장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "알-람",
+      "nameEn": "Al-Ram (er-Ram)",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치. 예루살렘 북쪽."
+    }
+  },
+  {
+    "id": "mizpeh",
+    "nameKo": "미스바",
+    "nameEn": "Mizpeh (Mizpah of Benjamin)",
+    "kind": "city",
+    "coord": [
+      35.216417,
+      31.885136
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 텔 엔-나스베를 가장 유력하게 보고, 네비 삼윌을 다른 후보로 든다.",
+    "summary": "사무엘이 온 이스라엘을 모아 기도하고 사울을 왕으로 뽑은 곳.",
+    "background": "성경 사전은 미스바(미스베)가 \"망대\"라는 뜻이라고 설명한다. 사무엘은 해마다 벧엘과 길갈과 미스바를 순회하며 이스라엘을 다스렸고(삼상 7:16), 미스바에서 백성을 모아 사울을 왕으로 뽑았다(삼상 10:17–24). 예루살렘이 함락된 뒤 바벨론이 세운 총독 그다랴가 미스바에 있었다(렘 40:6).",
+    "photos": [
+      {
+        "file": "Tel a-Nasba.jpg",
+        "author": "דניאל צבי",
+        "license": "CC BY-SA 4.0",
+        "caption": "미스바로 여겨지는 텔 엔-나스베 항공 사진"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mizpah or Mizpeh",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mizpah?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 40장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 엔-나스베 (유적)",
+      "nameEn": "Tell en-Nasbeh",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치. 라말라 남쪽."
+    }
+  },
+  {
+    "id": "nob",
+    "nameKo": "놉",
+    "nameEn": "Nob",
+    "kind": "city",
+    "coord": [
+      35.244167,
+      31.7925
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 예루살렘 북동쪽 스코푸스 산의 라스 엘-메샤리프를 가장 유력하게 보지만, 이웃한 다른 언덕들도 후보다.",
+    "summary": "제사장 아히멜렉이 다윗에게 거룩한 떡과 골리앗의 칼을 준 제사장 성읍.",
+    "background": "성경 사전은 놉을 예루살렘 북쪽 베냐민 땅의 제사장 성읍으로, 성전이 지어지기 전 성막이 있던 곳 가운데 하나라고 설명한다. 다윗이 사울을 피해 이곳에 오자 아히멜렉이 진설병과 골리앗의 칼을 주었다. 나중에 사울은 이 일로 놉의 제사장들을 죽였다(삼상 22:9–19).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Nob",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nob?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "라스 엘-메샤리프 (스코푸스 산 부근)",
+      "nameEn": "Ras el-Mesharif",
+      "country": "이스라엘 (예루살렘)",
+      "note": "추정 위치."
+    }
+  },
+  {
+    "id": "adullam",
+    "nameKo": "아둘람",
+    "nameEn": "Adullam",
+    "kind": "city",
+    "coord": [
+      35.001667,
+      31.651667
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 키르벳 에시-셰이크 마드쿠르를 가장 유력하게 본다. 굴의 정확한 위치는 알 수 없다.",
+    "summary": "사울을 피한 다윗이 숨은 굴이 있던 유다 저지대의 성읍.",
+    "background": "다윗은 가드를 떠나 아둘람 굴로 도망했고, 그의 형제와 아버지의 온 집이 그리로 내려왔다(삼상 22:1). 환난 당한 자와 빚진 자와 마음이 원통한 자들 사백 명 가량이 그에게 모여 그가 우두머리가 되었다(삼상 22:2). 아둘람은 엘라 골짜기 남쪽 유다의 쉐펠라(저지대)에 있었다.",
+    "photos": [
+      {
+        "file": "Hill of Adullam, Covered in Pines.jpg",
+        "author": "Davidbena",
+        "license": "CC BY-SA 3.0",
+        "caption": "소나무로 덮인 아둘람 언덕"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키르벳 에시-셰이크 마드쿠르 (유적)",
+      "nameEn": "Khirbet esh-Sheikh Madhkur",
+      "country": "이스라엘",
+      "note": "추정 위치. 아둘람 공원."
+    }
+  },
+  {
+    "id": "keilah",
+    "nameKo": "그일라",
+    "nameEn": "Keilah",
+    "kind": "city",
+    "coord": [
+      35.0036,
+      31.6137
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 키르벳 킬라를 가장 유력하게 본다.",
+    "summary": "다윗이 블레셋 사람들에게서 구해 낸 유다의 성읍.",
+    "background": "블레셋 사람들이 그일라를 쳐서 타작 마당을 탈취하자 다윗과 그의 사람들이 내려가 그들을 쳐서 그일라 주민을 구원했다(삼상 23:1–5). 사울이 그일라로 내려오려 하자 다윗은 육백 명 가량의 사람과 함께 그곳을 떠났다(삼상 23:13). 유다 저지대, 아둘람 남쪽에 있었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키르벳 킬라 (유적)",
+      "nameEn": "Khirbet Qila",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치. 헤브론 북서쪽."
+    }
+  },
+  {
+    "id": "wilderness-of-ziph",
+    "nameKo": "십 광야",
+    "nameEn": "Wilderness of Ziph",
+    "kind": "region",
+    "coord": [
+      35.13514,
+      31.47475
+    ],
+    "certainty": "known",
+    "summary": "다윗이 사울을 피해 머물고, 요나단이 찾아와 그를 격려한 유다 광야.",
+    "background": "다윗은 광야의 요새와 십 광야 산골에 머물렀고, 사울이 날마다 찾았으나 잡지 못했다(삼상 23:14). 요나단이 수풀로 찾아와 다윗이 하나님을 힘 있게 의지하게 했다(삼상 23:16–17). 십 사람들이 다윗이 숨은 곳을 사울에게 알렸고(삼상 23:19; 26:1), 다윗은 이곳에서 다시 한 번 사울을 살려 주었다(삼상 26). 십 성읍(텔 지프)은 헤브론 남동쪽에 있다.",
+    "photos": [
+      {
+        "file": "IHM תל זיף.jpeg",
+        "author": "hatul",
+        "license": "CC BY-SA 4.0",
+        "caption": "십 광야의 텔 지프"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/25?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/26?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 지프 일대",
+      "nameEn": "Tell Zif area",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "광야의 대표점. 헤브론 남동쪽."
+    }
+  },
+  {
+    "id": "en-gedi",
+    "nameKo": "엔게디",
+    "nameEn": "En-gedi",
+    "kind": "city",
+    "coord": [
+      35.383333,
+      31.45
+    ],
+    "certainty": "known",
+    "summary": "사해 서쪽 기슭의 샘. 다윗이 굴에서 사울의 겉옷 자락을 벤 곳.",
+    "background": "성경 사전은 엔게디를 \"새끼 염소의 샘\"이라는 뜻으로, 사해 서쪽 기슭에 있는 곳이라고 설명한다. 다윗은 엔게디 요새에 머물렀고, 사울이 삼천 명을 거느리고 찾아왔을 때 굴 깊은 곳에서 사울의 겉옷 자락만 베고 그를 해치지 않았다(삼상 24). 광야 한가운데 물이 솟는 오아시스다.",
+    "photos": [
+      {
+        "file": "En Gedi Waterfall.jpg",
+        "author": "Grauesel",
+        "license": "CC BY-SA 3.0",
+        "caption": "엔게디 나할 다윗의 폭포"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/25?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): En-gedi",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/en-gedi?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/24?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "엔게디 (자연 보호구역)",
+      "nameEn": "Ein Gedi",
+      "country": "이스라엘",
+      "note": "사해 서쪽 기슭."
+    }
+  },
+  {
+    "id": "ziklag",
+    "nameKo": "시글락",
+    "nameEn": "Ziklag",
+    "kind": "city",
+    "coord": [
+      34.6816,
+      31.3912
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 텔 에시-샤리아(텔 셰라)를 가장 유력하게 보고, 텔 할리프 등을 다른 후보로 든다.",
+    "summary": "가드 왕 아기스가 다윗에게 준 네게브의 성읍.",
+    "background": "성경 사전은 시글락을 네게브의 성읍으로, 처음에는 유다, 다음에는 시므온에게 배정되었으나 사울 때에는 블레셋의 성읍이었다고 설명한다. 아기스가 그 날에 시글락을 다윗에게 주었고, 다윗은 블레셋 땅에서 일 년 사 개월을 살았다(삼상 27:6–7). 아말렉 사람들이 이곳을 습격하기도 했다(삼상 30).",
+    "photos": [
+      {
+        "file": "Tel A-Sheria 5.jpg",
+        "author": "Danny Gershoni",
+        "license": "CC BY-SA 4.0",
+        "caption": "시글락 추정지 텔 셰라"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ziklag",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ziklag?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/27?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 셰라 (텔 에시-샤리아, 유적)",
+      "nameEn": "Tel Sera (Tell esh-Shariah)",
+      "country": "이스라엘",
+      "note": "추정 위치. 브엘세바 북서쪽 그랄 시내 가."
+    }
+  },
+  {
+    "id": "moab",
+    "nameKo": "모압",
+    "nameEn": "Moab",
+    "kind": "region",
+    "coord": [
+      35.701389,
+      31.180556
+    ],
+    "certainty": "known",
+    "summary": "사해 동쪽의 땅. 룻의 고향이며 나오미의 가족이 흉년을 피해 머문 곳.",
+    "background": "경전 안내서는 모압을 사해 동쪽에 있던 구약 시대의 땅으로, 모압 사람은 롯의 후손이며 이스라엘 사람과 동족 관계였다고 설명한다. 히브리어와 비슷한 말을 썼지만 두 나라 사이에는 전쟁이 끊이지 않았다. 사사들이 다스리던 때에 엘리멜렉과 나오미의 가족이 흉년을 피해 모압 지방에 가서 살았다(룻 1:1–2).",
+    "photos": [
+      {
+        "file": "Karak area - panoramio.jpg",
+        "author": "Adeeb Atwan",
+        "license": "CC BY 3.0",
+        "caption": "모압 고원의 카라크 지역"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/23?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모압",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moab?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Moab",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/moab?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 1. 성지 지도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "카라크 일대 (요르단 중서부 고원)",
+      "nameEn": "Karak area",
+      "country": "요르단",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "ophrah",
+    "nameKo": "오브라",
+    "nameEn": "Ophrah (of the Abiezrites)",
+    "kind": "city",
+    "coord": [
+      35.29,
+      32.6057
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 아풀라를 가장 유력하게 보고, 키르벳 타이이베 등을 다른 후보로 든다. 베냐민의 오브라와는 다른 곳이다.",
+    "summary": "여호와의 사자가 기드온에게 나타난, 아비에셀 사람의 성읍.",
+    "background": "성경 사전은 기드온이 므낫세 지파의 성읍 오브라에 살았다고 설명한다. 여호와의 사자가 오브라의 상수리나무 아래에 앉았을 때 기드온은 미디안 사람 몰래 포도주 틀에서 밀을 타작하고 있었다(삿 6:11). 기드온은 그곳에 제단을 쌓고 \"여호와 살롬\"이라 불렀으며, 죽은 뒤 오브라에 있는 아버지의 묘실에 장사되었다(삿 6:24; 8:32).",
+    "photos": [
+      {
+        "file": "Afula Fortress P1170741.JPG",
+        "author": "Deror_avi",
+        "license": "CC BY-SA 3.0",
+        "caption": "오브라 추정지 아풀라의 옛 요새 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gideon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gideon?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 기드온 (구약전서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gideon-old-testament?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아풀라",
+      "nameEn": "Afula",
+      "country": "이스라엘",
+      "note": "추정 위치. 이스르엘 골짜기."
+    }
+  },
+  {
+    "id": "well-of-harod",
+    "nameKo": "하롯 샘",
+    "nameEn": "Well of Harod",
+    "kind": "river",
+    "coord": [
+      35.355833,
+      32.548611
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 길보아 산 북쪽 기슭의 마아얀 하롯(하롯 샘)을 가장 유력하게 본다.",
+    "summary": "기드온이 진을 치고 물 마시는 모습으로 삼백 명을 가려낸 샘.",
+    "background": "기드온과 그를 따르는 백성은 하롯 샘 곁에 진을 쳤고, 미디안의 진영은 그 북쪽 모레 산 앞 골짜기에 있었다(삿 7:1). 여호와께서 백성의 수를 줄이게 하셨고, 손으로 물을 움켜 입에 대고 핥은 삼백 명만 남았다(삿 7:2–8). 샘은 길보아 산 북쪽 기슭, 이스르엘 골짜기 동쪽에 있다.",
+    "photos": [
+      {
+        "file": "Ma'ayan Harod National Park, Harod Valley, Israel 10.jpg",
+        "author": "Hoshvilim",
+        "license": "CC BY-SA 4.0",
+        "caption": "하롯 골짜기의 마아얀 하롯 샘"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/7?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "마아얀 하롯 (국립공원)",
+      "nameEn": "Ma'ayan Harod",
+      "country": "이스라엘",
+      "note": "길보아 산 북쪽 기슭."
+    }
+  },
+  {
+    "id": "hill-of-moreh",
+    "nameKo": "모레 산",
+    "nameEn": "Hill of Moreh",
+    "kind": "mountain",
+    "coord": [
+      35.34873,
+      32.61764
+    ],
+    "certainty": "known",
+    "summary": "미디안 군대가 진을 쳤던 이스르엘 골짜기의 산.",
+    "background": "사사기는 미디안의 진영이 하롯 샘의 북쪽, 모레 산 앞 골짜기에 있었다고 기록한다(삿 7:1). 미디안과 아말렉과 동방 사람들은 요단 강을 건너와 이스르엘 골짜기에 진을 쳤다(삿 6:33). 기드온의 삼백 명이 밤에 나팔을 불고 항아리를 부수자 진영의 군사들이 도망했다(삿 7:19–22). 성경 지도는 이곳을 \"모레 언덕\"으로 표기한다.",
+    "photos": [
+      {
+        "file": "Givatamore.jpg",
+        "author": "Almog",
+        "license": "Public domain",
+        "caption": "북서쪽에서 본 모레 산 (기브앗 하모레)"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 1. 성지 지도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "기브앗 하모레",
+      "nameEn": "Givat HaMoreh",
+      "country": "이스라엘",
+      "note": "아풀라 동쪽."
+    }
+  },
+  {
+    "id": "zorah",
+    "nameKo": "소라",
+    "nameEn": "Zorah",
+    "kind": "city",
+    "coord": [
+      34.985289,
+      31.773992
+    ],
+    "certainty": "known",
+    "summary": "삼손이 태어나고 묻힌 단 지파의 성읍.",
+    "background": "소라 땅의 단 지파 사람 마노아에게 아들 삼손이 태어났고, 여호와의 영이 소라와 에스다올 사이 마하네단에서 그를 움직이기 시작하셨다(삿 13:2, 24–25). 삼손은 죽은 뒤 소라와 에스다올 사이 아버지 마노아의 장지에 장사되었다(삿 16:31). 경전 안내서는 단 지파가 블레셋 때문에 이 땅을 지키는 데 큰 어려움을 겪었다고 설명한다.",
+    "photos": [
+      {
+        "file": "Mosaic floor at Zorah.jpg",
+        "author": "Davidbena",
+        "license": "CC BY-SA 4.0",
+        "caption": "소라(텔 초라) 유적의 모자이크 바닥"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 경전 안내서: 삼손",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samson?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/dan?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/16?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 초라 (유적)",
+      "nameEn": "Tel Tzora",
+      "country": "이스라엘",
+      "note": "베이트 셰메시 북쪽 초라 키부츠 부근."
+    }
+  },
+  {
+    "id": "timnah",
+    "nameKo": "딤나",
+    "nameEn": "Timnath (Timnah)",
+    "kind": "city",
+    "coord": [
+      34.910297,
+      31.784831
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 소렉 골짜기의 텔 바타시를 가장 유력하게 본다.",
+    "summary": "삼손이 블레셋 여자를 아내로 맞으려 내려간 성읍.",
+    "background": "삼손은 딤나에 내려가 블레셋 사람의 딸들 가운데 한 여자를 보았다(삿 14:1). 부모와 함께 다시 내려가던 길에 딤나의 포도원에서 젊은 사자를 만났고, 여호와의 영이 강하게 임하여 맨손으로 사자를 찢었다(삿 14:5–6). 소렉 골짜기, 벧세메스와 에그론 사이에 있었다.",
+    "photos": [
+      {
+        "file": "Tel-Batash-692.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 4.0",
+        "caption": "딤나로 여겨지는 텔 바타시 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/14?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 바타시 (유적)",
+      "nameEn": "Tel Batash",
+      "country": "이스라엘",
+      "note": "추정 위치. 소렉 골짜기."
+    }
+  },
+  {
+    "id": "dan",
+    "nameKo": "단",
+    "nameEn": "Dan (Laish)",
+    "kind": "city",
+    "coord": [
+      35.652,
+      33.249
+    ],
+    "certainty": "known",
+    "summary": "단 지파가 라이스를 쳐서 세운 이스라엘 북쪽 끝의 성읍.",
+    "background": "경전 안내서는 단 지파가 처음 받은 땅을 지키기 어려워 북쪽 라이스 부근으로 옮겨 가 그 성읍을 단이라 했고, 이곳이 \"단에서 브엘세바까지\"라는 말처럼 이스라엘의 북쪽 끝으로 알려졌다고 설명한다. 성경 사전은 여로보암이 북쪽 지파들을 위해 송아지 숭배를 세운 곳 가운데 하나라고 덧붙인다(왕상 12:29). 교회 성경 사진 설명은 이곳의 샘들이 가이사랴 빌립보의 샘들과 함께 요단 강의 주 발원지라고 설명한다.",
+    "photos": [
+      {
+        "file": "Abraham's Gate.jpg",
+        "author": "Lajoya02",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 단의 옛 성문"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 성경 사진 28. 단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-28?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 경전 안내서: 단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/dan?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dan?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 1. 성지 지도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 단 (유적)",
+      "nameEn": "Tel Dan",
+      "country": "이스라엘",
+      "note": "골란 고원 서쪽 기슭, 단 자연 보호구역."
+    }
+  },
+  {
+    "id": "megiddo",
+    "nameKo": "므깃도",
+    "nameEn": "Megiddo",
+    "kind": "city",
+    "coord": [
+      35.184444,
+      32.585278
+    ],
+    "certainty": "known",
+    "summary": "애굽에서 다메섹으로 가는 큰길을 지키던 이스르엘 평야의 성읍. 요시야 왕이 전사한 곳.",
+    "background": "성경 사전은 므깃도를 에스드랠론 평야 남서쪽, 애굽에서 다메섹으로 가는 대상로 위에 있는 성읍으로 설명한다. 시스라가 패한 곳이고 솔로몬이 성을 쌓았으며, 요시야 왕이 애굽 왕 바로 느고와 맞서다 죽은 곳이다(왕하 23:29–30). 스가랴서는 이곳을 \"므깃도 골짜기\"라고 부른다(슥 12:11).",
+    "photos": [
+      {
+        "file": "4.10.17-השער הראשי מבט לכיוון דרום.jpg",
+        "author": "Liorca",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 므깃도의 성문 유적"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 16~25장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/29?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Megiddo",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/megiddo?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 1. 성지 지도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 므깃도 (유적)",
+      "nameEn": "Tel Megiddo",
+      "country": "이스라엘",
+      "note": "므깃도 국립공원."
+    }
   }
 ]

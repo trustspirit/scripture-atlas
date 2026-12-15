@@ -1432,5 +1432,913 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
       }
     ]
+  },
+  {
+    "id": "ot-ark-journey",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 룻기; 사무엘상 1~7장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/23?lang=kor"},
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/25?lang=kor"}
+    ],
+    "collection": "ot",
+    "title": "법궤의 이동",
+    "year": null,
+    "summary": "실로에서 싸움터로 나간 언약궤가 블레셋에게 빼앗겨 아스돗·가드·에그론을 돌고, 벧세메스와 기럇여아림을 거쳐 다윗 때 예루살렘에 들어가기까지. 사사 시대의 일이라 성경 연대표에 연대가 없으며, 마지막 구간만 다윗이 예루살렘에서 왕이 된 뒤(BC 1047년 이후)의 일이다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "shiloh",
+        "eventId": "ark-from-shiloh",
+        "note": "언약궤를 실로에서 진영으로 가져옴 (삼상 4:3–4)",
+        "mode": "land",
+        "via": [
+          [35.2, 32.07],
+          [35.1, 32.09],
+          [35.02, 32.1]
+        ]
+      },
+      {
+        "placeId": "ebenezer",
+        "eventId": "ark-captured",
+        "note": "에벤에셀 곁 진영에서 궤를 빼앗김. 블레셋은 아벡에 진을 침 (삼상 4:1–11)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [34.92, 32],
+          [34.83, 31.9],
+          [34.73, 31.82]
+        ]
+      },
+      {
+        "placeId": "ashdod",
+        "eventId": "ark-in-ashdod",
+        "note": "다곤의 신전 (삼상 5:1–7)",
+        "mode": "land",
+        "via": [
+          [34.73, 31.74],
+          [34.8, 31.71]
+        ]
+      },
+      {
+        "placeId": "gath",
+        "eventId": "ark-in-gath",
+        "note": "가드로 옮김 (삼상 5:8–9)",
+        "mode": "land",
+        "via": [
+          [34.85, 31.74]
+        ]
+      },
+      {
+        "placeId": "ekron",
+        "eventId": "ark-in-ekron",
+        "note": "에그론에서 돌려보내기로 함 (삼상 5:10–6:12)",
+        "mode": "land",
+        "via": [
+          [34.9, 31.77],
+          [34.94, 31.76]
+        ]
+      },
+      {
+        "placeId": "beth-shemesh",
+        "eventId": "ark-at-beth-shemesh",
+        "note": "소가 끄는 수레로 벧세메스에 이름 (삼상 6:12–20)",
+        "mode": "land",
+        "via": [
+          [35.02, 31.77],
+          [35.06, 31.79]
+        ]
+      },
+      {
+        "placeId": "kiriath-jearim",
+        "eventId": "ark-at-kiriath-jearim",
+        "note": "아비나답의 집에서 이십 년 (삼상 6:21–7:2)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.14, 31.8],
+          [35.18, 31.79]
+        ]
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "ark-to-jerusalem",
+        "note": "오벧에돔의 집에 석 달 머문 뒤 다윗 성으로 (삼하 6:1–17). 오벧에돔의 집 위치는 기록되어 있지 않다."
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 언약궤",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ark-of-the-covenant?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ark of the Covenant",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ark-of-the-covenant?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Philistines",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/philistines?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-samuel-circuit",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 룻기; 사무엘상 1~7장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/23?lang=kor"}
+    ],
+    "collection": "ot",
+    "title": "사무엘의 순회",
+    "year": null,
+    "summary": "사무엘이 해마다 벧엘과 길갈과 미스바를 순회하며 이스라엘을 다스리고, 집이 있는 라마로 돌아온 길(삼상 7:16–17). 순서는 본문에 적힌 차례를 따랐다. 사사 시대의 일이라 성경 연대표에 연대가 없다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "ramah",
+        "eventId": "samuel-circuit",
+        "note": "사무엘의 집이 있는 라마 (삼상 7:17)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.235, 31.89]
+        ]
+      },
+      {
+        "placeId": "bethel",
+        "note": "벧엘에서 이스라엘을 다스림 (삼상 7:16)",
+        "mode": "land",
+        "via": [
+          [35.29, 31.91],
+          [35.36, 31.88],
+          [35.42, 31.87]
+        ]
+      },
+      {
+        "placeId": "gilgal",
+        "note": "길갈에서 이스라엘을 다스림 (삼상 7:16)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.4, 31.86],
+          [35.33, 31.86],
+          [35.26, 31.88]
+        ]
+      },
+      {
+        "placeId": "mizpeh",
+        "eventId": "samuel-mizpeh",
+        "note": "미스바 (삼상 7:5–12, 16)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.225, 31.87]
+        ]
+      },
+      {
+        "placeId": "ramah",
+        "note": "라마로 돌아옴 (삼상 7:17)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 사무엘, 구약전서의 선지자",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samuel-old-testament-prophet?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Samuel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/samuel?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ramah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ramah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mizpah or Mizpeh",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mizpah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-david-flight",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/25?lang=kor"}
+    ],
+    "collection": "ot",
+    "title": "사울을 피한 다윗의 도피",
+    "year": [
+      -1063,
+      -1055
+    ],
+    "circa": true,
+    "summary": "사울의 기브아를 떠난 다윗이 라마, 놉, 가드, 아둘람, 그일라, 십 광야, 엔게디를 거쳐 블레셋 땅 시글락에 이르기까지(삼상 19–27). 연대는 성경 연대표의 다윗의 기름부음(BC 1063년)과 헤브론 즉위(BC 1055년) 사이다. 장소 사이의 길은 기록되어 있지 않아 산지와 저지대의 골짜기를 따라 대략 그렸다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "gibeah",
+        "eventId": "saul-gibeah",
+        "note": "사울의 성읍 기브아. 사울의 창을 피해 도망함 (삼상 19:10–12)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.232, 31.84]
+        ]
+      },
+      {
+        "placeId": "ramah",
+        "eventId": "david-flees-to-ramah",
+        "note": "라마의 사무엘에게 피함 (삼상 19:18)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.235, 31.83],
+          [35.24, 31.805]
+        ]
+      },
+      {
+        "placeId": "nob",
+        "eventId": "david-at-nob",
+        "note": "제사장 아히멜렉 (삼상 21:1–9)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.2, 31.78],
+          [35.1, 31.76],
+          [35, 31.72],
+          [34.92, 31.7]
+        ]
+      },
+      {
+        "placeId": "gath",
+        "eventId": "david-at-gath",
+        "note": "가드 왕 아기스 앞에서 미친 체함 (삼상 21:10–15)",
+        "mode": "land",
+        "via": [
+          [34.9, 31.69],
+          [34.95, 31.68],
+          [34.99, 31.66]
+        ]
+      },
+      {
+        "placeId": "adullam",
+        "eventId": "david-adullam",
+        "note": "아둘람 굴 (삼상 22:1–2)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35, 31.63]
+        ]
+      },
+      {
+        "placeId": "keilah",
+        "eventId": "david-keilah",
+        "note": "그일라를 구원함 (삼상 23:1–13)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.05, 31.58],
+          [35.1, 31.53]
+        ]
+      },
+      {
+        "placeId": "wilderness-of-ziph",
+        "eventId": "david-ziph",
+        "note": "십 광야 (삼상 23:14–24)",
+        "mode": "land",
+        "via": [
+          [35.2, 31.47],
+          [35.3, 31.46]
+        ]
+      },
+      {
+        "placeId": "en-gedi",
+        "eventId": "david-engedi",
+        "note": "엔게디에서 사울을 살려 줌 (삼상 23:29–24:22)",
+        "mode": "land",
+        "via": [
+          [35.25, 31.48],
+          [35.12, 31.52],
+          [35.02, 31.6],
+          [34.93, 31.66]
+        ]
+      },
+      {
+        "placeId": "gath",
+        "note": "다시 아기스에게 감 (삼상 27:1–4)",
+        "mode": "land",
+        "via": [
+          [34.78, 31.58],
+          [34.72, 31.48]
+        ]
+      },
+      {
+        "placeId": "ziklag",
+        "eventId": "david-ziklag",
+        "note": "아기스가 시글락을 줌 (삼상 27:5–7)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/26?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/27?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Saul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/saul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-ruth",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 룻기; 사무엘상 1~7장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/23?lang=kor"}
+    ],
+    "collection": "ot",
+    "title": "나오미와 룻의 여정",
+    "year": null,
+    "summary": "흉년에 베들레헴을 떠나 모압 지방에 살던 엘리멜렉의 가족 가운데 나오미가 며느리 룻과 함께 베들레헴으로 돌아온 길(룻 1). 사사 시대의 일이라 성경 연대표에 연대가 없다. 길은 기록되어 있지 않아 요단 강을 건너 모압 고원으로 가는 길로 대략 그렸다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "bethlehem",
+        "eventId": "elimelech-to-moab",
+        "note": "흉년에 모압 지방으로 감 (룻 1:1–2)",
+        "mode": "land",
+        "via": [
+          [35.28, 31.76],
+          [35.38, 31.82],
+          [35.46, 31.85],
+          [35.55, 31.84],
+          [35.66, 31.8],
+          [35.74, 31.7],
+          [35.78, 31.55],
+          [35.75, 31.38]
+        ]
+      },
+      {
+        "placeId": "moab",
+        "eventId": "ruth-in-moab",
+        "note": "모압 지방에서 십 년쯤 삶. 룻이 나오미를 따르기로 함 (룻 1:3–18)",
+        "mode": "land",
+        "via": [
+          [35.75, 31.38],
+          [35.78, 31.55],
+          [35.74, 31.7],
+          [35.66, 31.8],
+          [35.55, 31.84],
+          [35.46, 31.85],
+          [35.38, 31.82],
+          [35.28, 31.76]
+        ]
+      },
+      {
+        "placeId": "bethlehem",
+        "eventId": "ruth-in-bethlehem",
+        "note": "보리 추수를 시작할 때 베들레헴에 이름 (룻 1:19–22)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 룻기 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 룻",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ruth?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 나오미",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/naomi?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ruth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ruth?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모압",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moab?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 1. 성지 지도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-moses-midian",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 출애굽기 1~6장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/13?lang=kor"}
+    ],
+    "collection": "ot",
+    "title": "모세의 미디안 도피와 귀환",
+    "year": [
+      -1527,
+      -1488
+    ],
+    "circa": true,
+    "summary": "애굽 사람을 죽인 모세가 바로를 피해 미디안으로 가서 사십 년을 지낸 뒤, 호렙 산의 떨기나무에서 부름을 받고 이드로에게 돌아갔다가 하나님의 산에서 아론을 만나 애굽으로 돌아간 길(출 2–4; 행 7:23–30). 연대는 출애굽(이 사이트의 BC 1487년) 무렵 모세가 팔십 세였고(출 7:7) 미디안에서 사십 년을 지냈다는 스데반의 말(행 7:30)로 거슬러 센 대략값이다. 미디안과 호렙(시내 산)의 위치는 추정이며, 길은 시내 반도와 아카바 만 북쪽 끝을 돌아가는 길로 대략 그렸다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "egypt",
+        "eventId": "moses-flees-egypt",
+        "note": "바로의 낯을 피함 (출 2:11–15)",
+        "mode": "land",
+        "via": [
+          [31.9, 30.1],
+          [32.55, 30.02],
+          [33.2, 29.95],
+          [33.75, 29.91],
+          [34.4, 29.72],
+          [34.96, 29.6],
+          [35.02, 29.5],
+          [34.97, 29.15],
+          [35, 28.8]
+        ]
+      },
+      {
+        "placeId": "midian",
+        "eventId": "moses-in-midian",
+        "note": "미디안 제사장의 집, 십보라와 결혼 (출 2:15–22)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35, 28.8],
+          [34.97, 29.15],
+          [35.02, 29.5],
+          [34.96, 29.6],
+          [34.9, 29.54],
+          [34.85, 29.45],
+          [34.72, 29.2],
+          [34.6, 28.97],
+          [34.4, 28.85],
+          [34.15, 28.65]
+        ]
+      },
+      {
+        "placeId": "mount-sinai",
+        "eventId": "moses-burning-bush",
+        "note": "하나님의 산 호렙의 떨기나무 (출 3:1–4:17)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [34.15, 28.65],
+          [34.4, 28.85],
+          [34.6, 28.97],
+          [34.72, 29.2],
+          [34.85, 29.45],
+          [34.9, 29.54],
+          [34.96, 29.6],
+          [35.02, 29.5],
+          [34.97, 29.15],
+          [35, 28.8]
+        ]
+      },
+      {
+        "placeId": "midian",
+        "eventId": "moses-leaves-midian",
+        "note": "이드로에게 돌아가 허락을 받음 (출 4:18–20)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35, 28.8],
+          [34.97, 29.15],
+          [35.02, 29.5],
+          [34.96, 29.6],
+          [34.9, 29.54],
+          [34.85, 29.45],
+          [34.72, 29.2],
+          [34.6, 28.97],
+          [34.4, 28.85],
+          [34.15, 28.65]
+        ]
+      },
+      {
+        "placeId": "mount-sinai",
+        "eventId": "aaron-meets-moses",
+        "note": "하나님의 산에서 아론을 만남 (출 4:27–28)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [33.85, 28.65],
+          [33.62, 28.7],
+          [33.35, 28.85],
+          [33.1, 29.1],
+          [32.85, 29.45],
+          [32.72, 29.85],
+          [32.6, 30.02],
+          [32.2, 30.06],
+          [31.75, 30.12]
+        ]
+      },
+      {
+        "placeId": "egypt",
+        "eventId": "moses-gathers-elders",
+        "note": "이스라엘 장로들을 모음 (출 4:29–31)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모세",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moses?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Moses",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/moses?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jethro",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jethro?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-assyrian-captivity",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 16~25장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/29?lang=kor"}
+    ],
+    "collection": "ot",
+    "title": "북이스라엘의 앗수르 포로",
+    "year": [
+      -721,
+      -721
+    ],
+    "circa": true,
+    "summary": "앗수르 왕이 사마리아를 점령하고 북이스라엘 사람들을 사로잡아 고산 강 가의 할라와 하볼과 메대 사람의 여러 고을에 둔 일(왕하 17:6; 18:11). 본문은 포로들이 옮겨진 곳을 나열할 뿐 이동 순서를 말하지 않는다. 선은 비옥한 초승달 지대의 큰길을 따라 그 곳들을 차례로 이은 대략적 도식이다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "samaria",
+        "eventId": "fall-of-samaria",
+        "note": "사마리아 함락 (왕하 17:5–6; 18:9–11)",
+        "mode": "land",
+        "via": [
+          [35.4, 32.45],
+          [35.63, 32.95],
+          [36, 33.25],
+          [36.3, 33.5],
+          [36.5, 34],
+          [36.72, 34.75],
+          [36.75, 35.15],
+          [37.15, 36.2],
+          [37.95, 36.78],
+          [39, 36.85],
+          [39.9, 36.8],
+          [40.3, 36.4],
+          [40.45, 35.8]
+        ]
+      },
+      {
+        "placeId": "habor",
+        "note": "하볼 (왕하 17:6)",
+        "mode": "land",
+        "via": [
+          [40.9, 35.45],
+          [41.6, 35.8],
+          [42.3, 36.15],
+          [42.9, 36.35]
+        ]
+      },
+      {
+        "placeId": "halah",
+        "note": "할라 (왕하 17:6)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [44, 36.19],
+          [44.9, 35.8],
+          [45.43, 35.56],
+          [46.3, 35.4],
+          [47, 35.31],
+          [47.8, 35]
+        ]
+      },
+      {
+        "placeId": "media",
+        "note": "메대 사람의 여러 고을 (왕하 17:6)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앗수르",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/assyria?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Assyria and Babylonia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/assyria-and-babylonia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Halah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/halah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gozan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gozan?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Media",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/media?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 5. 앗수르 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-gideon",
+    "links": [
+      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"}
+    ],
+    "collection": "ot",
+    "title": "기드온과 미디안",
+    "year": null,
+    "summary": "오브라에서 부름받은 기드온이 하롯 샘 곁에 진을 치고 삼백 명을 가려내, 모레 산 앞 골짜기의 미디안 진영을 친 일(삿 6–7). 사사 시대의 일이라 성경 연대표에 연대가 없다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "ophrah",
+        "eventId": "gideon-called",
+        "note": "여호와의 사자가 나타남 (삿 6:11–24)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.32, 32.58]
+        ]
+      },
+      {
+        "placeId": "well-of-harod",
+        "eventId": "gideon-harod",
+        "note": "하롯 샘 곁의 진영, 삼백 명 (삿 7:1–8)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.355, 32.58]
+        ]
+      },
+      {
+        "placeId": "hill-of-moreh",
+        "eventId": "gideon-moreh",
+        "note": "모레 산 앞 골짜기의 미디안 진영 (삿 7:1, 19–22)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gideon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gideon?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 기드온 (구약전서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gideon-old-testament?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-jeremiah-egypt",
+    "collection": "ot",
+    "title": "예레미야의 애굽행",
+    "year": [
+      -587,
+      -586
+    ],
+    "circa": true,
+    "summary": "예루살렘이 함락된 뒤 라마에서 풀려난 예레미야가 미스바의 그다랴에게 갔다가, 그다랴가 죽자 애굽으로 가려는 요하난과 남은 백성에게 끌려 다바네스에 이르기까지(렘 40–43). 연대는 성경 연대표의 예루살렘 함락(BC 587년) 직후다. 애굽으로 간 길은 기록되어 있지 않아 해안의 옛 길로 대략 그렸다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "eventId": "jerusalem-fall",
+        "note": "예루살렘 함락. 예레미야도 사슬에 묶여 끌려감 (렘 39:1–10; 40:1)",
+        "mode": "land",
+        "via": [
+          [35.225, 31.81]
+        ]
+      },
+      {
+        "placeId": "ramah",
+        "eventId": "jeremiah-freed-ramah",
+        "note": "라마에서 풀려남 (렘 40:1–5)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.225, 31.87]
+        ]
+      },
+      {
+        "placeId": "mizpeh",
+        "eventId": "jeremiah-mizpah",
+        "note": "미스바의 그다랴 (렘 40:6; 41:1–16)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.22, 31.83],
+          [35.215, 31.77],
+          [35.205, 31.73]
+        ]
+      },
+      {
+        "placeId": "bethlehem",
+        "eventId": "jeremiah-geruth-chimham",
+        "note": "베들레헴 근처 게롯김함 (렘 41:17–42:22)",
+        "mode": "land",
+        "via": [
+          [35.15, 31.6],
+          [35.1, 31.53],
+          [34.85, 31.45],
+          [34.6, 31.42],
+          [34.25, 31.3],
+          [33.8, 31.1],
+          [33.2, 30.98],
+          [32.8, 30.96],
+          [32.45, 30.9]
+        ]
+      },
+      {
+        "placeId": "tahpanhes",
+        "eventId": "jeremiah-tahpanhes",
+        "note": "애굽 땅 다바네스 (렘 43:7–13)",
+        "certainty": "probable"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 예레미야 40장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/40?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 41장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/41?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 42장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/42?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/43?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 예레미야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeremiah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jeremiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ramah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ramah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 6. 신 바빌로니아 제국 (느부갓네살)과 애굽 왕국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-6?lang=kor"
+      }
+    ]
   }
 ]

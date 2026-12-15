@@ -222,5 +222,69 @@
       "country": "오만",
       "note": "학자들의 제안 위치. 도파르 지방."
     }
+  },
+  {
+    "id": "midian",
+    "nameKo": "미디안",
+    "nameEn": "Midian",
+    "kind": "region",
+    "coord": [
+      35.0122,
+      28.4947
+    ],
+    "certainty": "probable",
+    "certaintyNote": "미디안 사람들은 유목민이어서 땅의 경계가 분명하지 않다. OpenBible과 성경 지도는 아카바 만 동쪽 아라비아 북서부에 둔다.",
+    "summary": "모세가 바로를 피해 머물며 이드로의 딸 십보라와 결혼한 땅.",
+    "background": "성경 사전은 미디안 사람들을 아브라함과 그두라의 후손으로, 북아라비아를 떠돌던 부족들 가운데 으뜸이었다고 설명한다. 모세는 바로의 낯을 피해 미디안 땅에 머물렀고, 미디안 제사장 이드로의 딸 십보라와 결혼했다(출 2:15–21). 교리와 성약은 모세가 이드로에게서 신권을 받았다고 기록한다(교성 84:6).",
+    "photos": [
+      {
+        "file": "Djebel Umm ad Dami.jpg",
+        "author": "Roupicou",
+        "license": "CC BY-SA 4.0",
+        "caption": "미디안 지역 북쪽 끝 움 앗다미 산에서 본 풍경"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 출애굽기 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/13?lang=kor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Midian",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/midian?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arabia, Arabians",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arabia?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 이드로",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jethro?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아라비아 북서부 (타북 주 서부)",
+      "nameEn": "Northwestern Arabia",
+      "country": "사우디아라비아",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
   }
 ]
