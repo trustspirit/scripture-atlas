@@ -152,7 +152,8 @@ export function alternateFeatures(journey) {
   return (Array.isArray(journey.alternates) ? journey.alternates : [])
     .filter(a => a && Array.isArray(a.coords) && a.coords.length >= 2)
     .map(a => ({
-      type: 'Feature', properties: { alt: true, name: a.nameKo },
+      // on the map the name without its parenthesised gloss, short enough to fit along the line
+      type: 'Feature', properties: { alt: true, name: a.nameKo.replace(/\s*\(.*\)\s*$/, '') || a.nameKo },
       geometry: { type: 'LineString', coordinates: smoothPath(unwrapLngs(a.coords)) },
     }));
 }

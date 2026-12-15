@@ -230,3 +230,21 @@ test('legDetailZoom: a leg joining detail sites zooms in to their minzoom, other
   assert.equal(legDetailZoom([city, { id: 'bethany', coord: [35.26, 31.77] }], 5), null);
   assert.equal(legDetailZoom([], 5), null);
 });
+
+test('alternate routes: faint lines before the route, only with the whole route; legend rows', async () => {
+  const { alternateFeatures } = await import('../js/core/journey.js');
+  const j = { ...J([{ placeId: 'a' }, { placeId: 'c' }]), orderApproximate: true,
+    alternates: [{ nameKo: '북쪽 경로설 (헬랄 산)', coords: [[0, 0], [1, 1], [2, 2]], sources: [] }] };
+  const alts = alternateFeatures(j);
+  assert.equal(alts.length, 1);
+  assert.deepEqual(alts[0].properties, { alt: true, name: '북쪽 경로설' });
+  assert.ok(alts[0].geometry.coordinates.length > 3);
+  const full = journeyToGeoJSON(j, placeById);
+  assert.equal(full.features[0].properties.alt, true);
+  assert.equal(journeyToGeoJSON(j, placeById, 1).features.some(f => f.properties.alt), false);
+  const segs = journeySegments(j, placeById);
+  assert.equal(segs[0].loose, true);
+  const kinds = routeKey(j, segs).rows.map(r => r.kind);
+  assert.ok(kinds.includes('loose') && kinds.includes('alt'));
+  assert.deepEqual(routeKey(J([{ placeId: 'a' }, { placeId: 'c' }]), journeySegments(J([{ placeId: 'a' }, { placeId: 'c' }]), placeById)).rows.map(r => r.kind), ['land']);
+});
