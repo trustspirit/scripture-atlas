@@ -4798,5 +4798,129 @@
       "country": "미국",
       "note": "오하이오주 로레인군"
     }
+  },
+  {
+    "id": "perrysburg-ny",
+    "nameKo": "페리스버그",
+    "nameEn": "Perrysburg, New York",
+    "kind": "city",
+    "coord": [
+      -79.00083,
+      42.45778
+    ],
+    "certainty": "known",
+    "summary": "1833년 10월 12일 선지자와 시드니 리그돈이 교리와 성약 100편을 받은 뉴욕주 서부의 마을.",
+    "background": "교리와 성약 100편 머리말에 따르면 며칠 동안 가족과 떨어져 있던 선지자와 시드니 리그돈은 가족의 안부를 염려하고 있었고, 1833년 10월 12일 페리스버그에서 이 계시를 받았다. 교회 역사 지도 3에도 페리스버그가 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Amish buggy on NY 39, Perrysburg, New York, October 2012 (01).jpg",
+        "author": "Ron Shawley",
+        "license": "CC BY 3.0",
+        "caption": "페리스버그를 지나는 뉴욕주 39번 도로 (2012년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 100편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/100?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Perrysburg, New York (영문)",
+        "url": "https://en.wikipedia.org/wiki/Perrysburg,_New_York"
+      }
+    ],
+    "modern": {
+      "nameKo": "페리스버그",
+      "nameEn": "Perrysburg",
+      "country": "미국",
+      "note": "뉴욕주 캐터로거스군"
+    }
+  },
+  {
+    "id": "salem-ma",
+    "nameKo": "살렘",
+    "nameEn": "Salem, Massachusetts",
+    "kind": "city",
+    "coord": [
+      -70.89722,
+      42.51944
+    ],
+    "certainty": "known",
+    "summary": "1836년 8월 6일 교리와 성약 111편이 주어진 매사추세츠주의 항구 도시.",
+    "background": "교리와 성약 111편 머리말에 따르면 성역에 힘을 기울이느라 큰 빚을 진 교회 지도자들은 살렘에서 많은 돈을 구할 수 있다는 말을 듣고, 선지자와 시드니 리그돈, 하이럼 스미스, 올리버 카우드리가 커틀랜드에서 이곳으로 왔다. 그들은 교회 일을 보고 전도도 했으나 돈이 나오지 않자 커틀랜드로 돌아갔다. 교회 역사 지도 1에도 살렘이 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Salem Common.JPG",
+        "author": "Fletcher6",
+        "license": "CC BY-SA 3.0",
+        "caption": "살렘 커먼 주변의 옛 집들 (겨울)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 111편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/111?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Salem, Massachusetts (영문)",
+        "url": "https://en.wikipedia.org/wiki/Salem,_Massachusetts"
+      }
+    ],
+    "modern": {
+      "nameKo": "살렘",
+      "nameEn": "Salem",
+      "country": "미국",
+      "note": "매사추세츠주 에식스군"
+    }
+  },
+  {
+    "id": "ramus-il",
+    "nameKo": "라무스",
+    "nameEn": "Ramus, Illinois",
+    "kind": "city",
+    "coord": [
+      -91.00056,
+      40.46639
+    ],
+    "certainty": "known",
+    "summary": "1843년 선지자가 교리와 성약 130편과 131편의 가르침을 준 일리노이주 핸콕 군의 후기 성도 정착지. 오늘날의 웹스터.",
+    "background": "조셉 스미스 문서에 따르면 라무스는 미주리에서 쫓겨난 후기 성도들이 1839–1840년에 세운 정착지로, 오늘날 핸콕 군의 웹스터이다. 교리와 성약 130편과 131편 머리말은 선지자가 1843년 4월 2일과 5월 16–17일 이곳에서 가르침을 주었다고 기록한다. 교회 역사 지도 5에도 라무스가 표시되어 있다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 130편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 131편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/131?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Ramus, Illinois (영문)",
+        "url": "https://www.josephsmithpapers.org/place/ramus-illinois"
+      },
+      {
+        "label": "좌표 · Wikipedia: Webster, Hancock County, Illinois (영문)",
+        "url": "https://en.wikipedia.org/wiki/Webster,_Hancock_County,_Illinois"
+      }
+    ],
+    "modern": {
+      "nameKo": "웹스터",
+      "nameEn": "Webster",
+      "country": "미국",
+      "note": "일리노이주 핸콕군"
+    }
   }
 ]
