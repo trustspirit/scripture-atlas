@@ -11,7 +11,7 @@ import {
   schematicLegs, relationsOf, refUrl, planarPointAt, planarUpTo, planarFootprints, planarLength,
 } from '../core/schematic.js';
 import { smoothPath } from '../core/path.js';
-import { IDENTITY, zoomAbout, panBy, clampView, fitView, lerpView, exitPull, pinchExit, wheelGesture, PINCH_EXIT } from '../core/zoom.js';
+import { IDENTITY, zoomAbout, panBy, clampView, fitGrid as fitGridBox, lerpView, exitPull, pinchExit, wheelGesture, PINCH_EXIT } from '../core/zoom.js';
 import { el } from './dom.js';
 import { VESSELS, vesselSvgParts } from '../map/vessel.js';
 import { templePath } from '../map/glyphs.js';
@@ -111,6 +111,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const MAX_ZOOM = 2.2; // a played journey is fitted up to this zoom
   let view = { ...IDENTITY }; // zoom/pan over the 1× fit (core/zoom.js)
   let autoFit = false; // the view was set by a played journey (undone when it closes)
+  let fitTarget = null; // {box, max, key}: the grid box the played journey was fitted to, and the area it was fitted in
+  let viewRaf = 0;
+  let viewTo = null; // where the running ease is heading (a refit may move it)
 
   /** Grid bbox [x0, y0, x1, y1] of the shown journey (stops + trail), or null. */
   function journeyBox() {
@@ -122,6 +125,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const xs = pts.map(p => p[0]), ys = pts.map(p => p[1]);
     return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
   }
+
+  const areaKey = (base, free) => [base.L, base.T, base.R, base.B, free.L, free.T, free.R, free.B].map(v => Math.round(v)).join(' ');
+  const gridFitView = (box, max, base, free) => fitGridBox(box, base, free, { max });
 
   function computeArea() {
     const r = root.getBoundingClientRect();
@@ -154,6 +160,16 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     let L = FL + (FW - h * ASPECT) / 2, T = FT + (FH - h) / 2;
     const base = { L, T, R: L + 100 * ux, B: T + 100 * uy };
     const free = { L: FL, T: FT, R: FR, B: FB };
+    // A played journey stays fitted while the free area changes under it (the sheet settling on
+    // another snap, banners, the player): fit the same grid box again rather than keep the old pan.
+    if (autoFit && fitTarget && fitTarget.key !== null) {
+      const key = areaKey(base, free);
+      if (key !== fitTarget.key) {
+        fitTarget.key = key;
+        const to = gridFitView(fitTarget.box, fitTarget.max, base, free);
+        if (viewRaf) viewTo = to; else view = to;
+      }
+    }
     view = clampView(view, base, free);
     const k = view.k;
     return {
@@ -346,13 +362,18 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         const showRef = !A.lite && (!ctx.quiet || A.k >= 2.5) && !ctx.focus && ['hill', 'water', 'temple'].includes(n.kind);
         const kids = [t(name)];
         if (n.alt && !A.lite) kids.push(tspan(`(${n.alt})`, { 'font-weight': 600, fill: '#555', dx: 4 }));
-        if (n.disputed && !A.lite && !ctx.journeyShown) kids.push(tspan('위치 추정', { 'font-size': fs - 3, 'font-weight': 600, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
+        if (n.disputed && !A.lite && !ctx.journeyShown) kids.push(tspan('위치 추정', { class: 'sch-est', 'font-size': fs - 3, 'font-weight': 600, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
         if (showRef) kids.push(tspan(n.refs.join('; '), { 'font-size': fs - 3, 'font-weight': 500, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
+        const hasSub = !!n.sub && !A.lite && !isStop;
+        // settleLabels() may move it to another side (or quiet it) when it lands on other lettering
+        const movable = !(A.m && isFocus) && !hasSub;
+        const pri = isStop || isFocus ? 5 : n.kind === 'way' ? 0 : n.disputed ? 1 : land ? 2 : n.kind === 'city' ? 4 : 3;
         grp.append(s('text', {
           x: lx, y: ly + size * 0.36, class: 'sch-lbl', 'text-anchor': anchor, 'font-size': size, 'font-weight': weight, fill: colr,
           'letter-spacing': land ? '.22em' : null, opacity: dim ? 0.45 : 1,
+          'data-lbl': movable ? [fmt(cx), fmt(cy), off, land ? 1 : 0, side, pri, fmt(size * 0.36)].join(' ') : null,
         }, kids));
-        if (n.sub && !A.lite && !isStop) {
+        if (hasSub) {
           grp.append(s('text', { x: lx, y: ly + size * 0.36 + 15, class: 'sch-lbl', 'text-anchor': anchor, 'font-size': fs - 2, 'font-weight': 600, fill: '#555', 'letter-spacing': '.15em', opacity: dim ? 0.45 : 1 }, [t(n.sub)]));
         }
       }
@@ -703,6 +724,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       for (const b of badges) svg.append(b);
     }
     placeOverlays(ctx);
+    settleLabels();
     if (layers.journey) placeTags();
     if (layers.all) placeTitles();
     // A running leg animation keeps going: its next frame redraws the (new) journey layer.
@@ -745,6 +767,92 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       obstacles.push(best.b);
       if (isNote) { it.setAttribute('x', fmt(best.p.x + 2)); it.setAttribute('y', fmt(best.p.y + 4)); }
       else it.setAttribute('transform', `translate(${fmt(best.p.x)} ${fmt(best.p.y)})`);
+    }
+  }
+
+  /**
+   * Place names, most important first (stops and the selected place, then plain cities, other places,
+   * lands, places whose location is estimated, waypoints): each keeps its own side unless it lands on
+   * plate lettering, another place's symbol, an overlay or an earlier name; then the cheapest of
+   * right / left / below / above wins. A name still crowded drops its "위치 추정" note, and a low one
+   * (estimated or a waypoint, with a symbol of its own) still crowded below LABEL_QUIET_K waits for a closer zoom.
+   */
+  const LABEL_SIDES = ['r', 'l', 'b', 't'];
+  const LABEL_SIDE_COST = 40; // px² of overlap a name would rather take than leave its own side
+  const LABEL_QUIET_K = 1.6;
+  function settleLabels() {
+    const lbls = [...svg.querySelectorAll('.sch-nodes text[data-lbl]')];
+    if (!lbls.length) return;
+    const sb = svg.getBoundingClientRect();
+    const rel = (r, p = 0) => ({ l: r.left - sb.left - p, t: r.top - sb.top - p, r: r.right - sb.left + p, b: r.bottom - sb.top + p });
+    const mine = new Set(lbls);
+    const fixed = [...overlayBoxes()];
+    for (const n of svg.querySelectorAll('text')) {
+      if (mine.has(n)) continue;
+      const r = n.getBoundingClientRect();
+      if (r.width && r.height) fixed.push(rel(r, 1));
+    }
+    const glyphs = []; // place symbols, each owned by its node
+    for (const g of svg.querySelectorAll('.sch-nodes .sch-node')) {
+      for (const c of g.children) {
+        if (c.tagName === 'text' || c.classList.contains('sch-hit')) continue;
+        const r = c.getBoundingClientRect();
+        if (r.width && r.height) glyphs.push({ ...rel(r), g });
+      }
+    }
+    const ov = (a, o) => Math.max(0, Math.min(a.r, o.r) - Math.max(a.l, o.l)) * Math.max(0, Math.min(a.b, o.b) - Math.max(a.t, o.t));
+    const items = lbls.map((el, i) => {
+      const [cx, cy, off, land, side, pri, base] = el.dataset.lbl.split(' ');
+      return { el, i, cx: +cx, cy: +cy, off: +off, land: land === '1', side, pri: +pri, base: +base };
+    }).sort((a, b) => b.pri - a.pri || a.i - b.i);
+    const placed = [];
+    for (const it of items) {
+      const { el } = it;
+      const g = el.parentNode;
+      const bb = el.getBBox();
+      if (!bb.width) continue;
+      const top = bb.y - Number(el.getAttribute('y')); // baseline to the top of the box
+      const est = el.querySelector('.sch-est');
+      const at = (side) => {
+        const { cx, cy, off } = it;
+        if (side === 'b') return { x: cx, y: cy + off + 8, a: 'middle' };
+        if (side === 't') return { x: cx, y: cy - off - 8, a: 'middle' };
+        const dx = it.land ? 0 : off; // land names are lettered at the point
+        return side === 'l' ? { x: cx - dx, y: cy, a: 'end' } : { x: cx + dx, y: cy, a: 'start' };
+      };
+      const boxAt = (p, w) => {
+        const l = p.x - (p.a === 'end' ? w : p.a === 'middle' ? w / 2 : 0), t0 = p.y + it.base + top;
+        return { l, t: t0, r: l + w, b: t0 + bb.height };
+      };
+      const crowd = (b) => {
+        let c = 0;
+        for (const o of placed) c += ov(b, o) * 3;
+        for (const o of fixed) c += ov(b, o) * 2;
+        for (const o of glyphs) if (o.g !== g) c += ov(b, o) * 2;
+        const out = Math.max(0, 4 - b.l) + Math.max(0, b.r - (area.W - 4)) + Math.max(0, 4 - b.t) + Math.max(0, b.b - (area.H - 4));
+        return c + out * bb.height * 4;
+      };
+      const pick = (w) => {
+        let best = null;
+        for (const side of [it.side, ...LABEL_SIDES.filter(x => x !== it.side)]) {
+          const p = at(side), b = boxAt(p, w), c = crowd(b);
+          const cost = c + (side === it.side ? 0 : LABEL_SIDE_COST);
+          if (!best || cost < best.cost) best = { cost, c, p, b };
+          if (cost === 0) break;
+        }
+        return best;
+      };
+      let best = pick(bb.width);
+      if (best.c > 0 && est) {
+        const lean = pick(bb.width - est.getComputedTextLength() - 5);
+        if (lean.cost < best.cost) { est.remove(); best = lean; }
+      }
+      const area0 = (best.b.r - best.b.l) * (best.b.b - best.b.t);
+      if (it.pri <= 1 && !it.land && area.k < LABEL_QUIET_K && best.c > 0.3 * area0) { el.setAttribute('display', 'none'); continue; }
+      el.setAttribute('x', fmt(best.p.x));
+      el.setAttribute('y', fmt(best.p.y + it.base));
+      el.setAttribute('text-anchor', best.p.a);
+      placed.push(best.b);
     }
   }
 
@@ -907,7 +1015,6 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   });
 
   // ---------- zoom / pan ----------
-  let viewRaf = 0;
   const html = document.documentElement;
   function setView(v) {
     view = v;
@@ -919,12 +1026,12 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     viewRaf = 0;
     if (!area) { view = { ...target }; return; }
     const from = { ...view };
-    const to = clampView(target, area.base, area.free);
-    if (reducedMotion() || ms <= 0) { setView(to); return; }
+    viewTo = clampView(target, area.base, area.free);
+    if (reducedMotion() || ms <= 0) { setView(viewTo); return; }
     const t0 = performance.now();
     const tick = (now) => {
       const u = Math.min(1, (now - t0) / ms);
-      setView(lerpView(from, to, 1 - Math.pow(1 - u, 3)));
+      setView(lerpView(from, viewTo, 1 - Math.pow(1 - u, 3)));
       viewRaf = u < 1 ? requestAnimationFrame(tick) : 0;
     };
     viewRaf = requestAnimationFrame(tick);
@@ -1055,11 +1162,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   function fitGrid(box, max) {
     if (!box || !area) return;
     if (html.classList.contains('surface-zoom-in')) { setTimeout(() => { if (journey && playerOpen && autoFit) fitGrid(journeyBox(), max); }, 200); return; }
-    const PADU = 6;
-    const bx = (x) => area.base.L + (x / 100) * (area.base.R - area.base.L);
-    const by = (y) => area.base.T + (y / 100) * (area.base.B - area.base.T);
-    const r = { L: bx(box[0] - PADU), T: by(box[1] - PADU), R: bx(box[2] + PADU), B: by(box[3] + PADU) };
-    animateView(fitView(r, area.base, area.free, { pad: 0, max }), 520);
+    fitTarget = { box, max, key: areaKey(area.base, area.free) };
+    animateView(gridFitView(box, max, area.base, area.free), 520);
   }
   /** Selecting a place off screen while zoomed: bring it to the middle of the free area. */
   let lastSel = store.get().selectedPlaceId;
@@ -1107,7 +1211,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     isSchematicId,
     showJourney(j) {
       cancelAnim();
-      if (journey && journey !== j && playerOpen) { autoFit = true; requestAnimationFrame(() => fitGrid(journeyBox(), MAX_ZOOM)); }
+      if (journey && journey !== j && playerOpen) { autoFit = true; fitTarget = null; requestAnimationFrame(() => fitGrid(journeyBox(), MAX_ZOOM)); }
       journey = j;
       legs = schematicLegs(j, sch);
       arrival = null;
@@ -1128,7 +1232,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const closed = !player && playerOpen;
       playerOpen = !!player;
       // playing: ease onto the journey's part of the plate once; closing the player gives the plate back
-      if (opened && journey) { autoFit = true; requestAnimationFrame(() => fitGrid(journeyBox(), MAX_ZOOM)); }
+      if (opened && journey) { autoFit = true; fitTarget = null; requestAnimationFrame(() => fitGrid(journeyBox(), MAX_ZOOM)); }
       if (closed && autoFit) { autoFit = false; animateView(IDENTITY); }
       if (document.documentElement.dataset.surface !== 'schematic' || !area) { render(); return 0; }
       render();

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { zoomAbout, panBy, clampView, fitView, lerpView, exitPull, IDENTITY, MAX_K, EXIT_AT } from '../js/core/zoom.js';
+import { zoomAbout, panBy, clampView, fitView, fitGrid, lerpView, exitPull, IDENTITY, MAX_K, EXIT_AT } from '../js/core/zoom.js';
 
 const near = (a, b, eps = 1e-6) => assert.ok(Math.abs(a - b) < eps, `${a} ≈ ${b}`);
 const base = { L: 100, T: 50, R: 700, B: 600 };
@@ -81,4 +81,26 @@ test('wheel momentum that reaches 1× does not pull out', async () => {
   assert.equal(g.counts, false);
   g = wheelGesture(g.tracker, 800, 1); // a new gesture, begun at 1×
   assert.equal(g.counts, true);
+});
+
+test('fitting a grid box again after the free area changes centres it in the new area', () => {
+  // a phone plate (1.1 wide per unit tall) laid out in the free area, as the schematic does
+  const plateIn = (f) => {
+    const fw = f.R - f.L, fh = f.B - f.T, h = Math.min(fh, fw / 1.1);
+    const L = f.L + (fw - h * 1.1) / 2, T = f.T + (fh - h) / 2;
+    return { L, T, R: L + h * 1.1, B: T + h };
+  };
+  const box = [9, 55, 40, 72]; // a played journey, grid units
+  const centreY = (v, plate, f) => {
+    const y = (g) => plate.T + (g / 100) * (plate.B - plate.T);
+    return v.k * (y(box[1] - 6) + y(box[3] + 6)) / 2 + v.ty - (f.T + f.B) / 2;
+  };
+  const half = { L: 8, T: 102, R: 382, B: 369 };
+  const peek = { L: 8, T: 102, R: 382, B: 629 };
+  const atHalf = fitGrid(box, plateIn(half), half, { max: 2.2 });
+  near(centreY(atHalf, plateIn(half), half), 0, 0.5);
+  // the sheet settles on peek: the view kept from the half sheet leaves the journey off centre…
+  assert.ok(Math.abs(centreY(clampView(atHalf, plateIn(peek), peek), plateIn(peek), peek)) > 50);
+  // …fitting the same grid box again centres it
+  near(centreY(fitGrid(box, plateIn(peek), peek, { max: 2.2 }), plateIn(peek), peek), 0, 0.5);
 });
