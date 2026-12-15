@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { journeySegments, journeyToGeoJSON, legModeRuns, legHowKo, formatSteps, mergeBadges } from '../js/core/journey.js';
+import { journeySegments, journeyToGeoJSON, legModeRuns, legHowKo, formatSteps, mergeBadges, routeKey, ROUTE_NOTE } from '../js/core/journey.js';
 
 const P = (id, coord, certainty = 'known') => ({ id, coord, certainty });
 const placeById = new Map([
@@ -199,4 +199,23 @@ test('legs after an antimeridian crossing continue from the unwrapped longitude'
   for (let i = 1; i < all.length; i++) assert.ok(Math.abs(all[i][0] - all[i - 1][0]) < 180);
   assert.equal(segs[1].coords[0][0], 190);
   assert.equal(segs.at(-1).coords.at(-1)[0], 200);
+});
+
+test('routeKey: the legend rows and note shown with a route (journey panel and player header)', () => {
+  const segs = [
+    { mode: 'land', dashed: false }, { mode: 'sea', dashed: false }, { mode: 'river', dashed: false }, { mode: 'land', dashed: true },
+  ];
+  assert.deepEqual(routeKey({ stops: [] }, segs), {
+    rows: [{ kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실' }],
+    note: ROUTE_NOTE,
+  });
+  assert.deepEqual(routeKey({ stops: [] }, [{ mode: 'sea', dashed: false }], { crossing: true }).rows,
+    [{ kind: 'sea', label: '뱃길' }, { kind: 'unknown', label: '경로 미상 (그림으로만)' }]);
+  // nothing drawn: no key at all
+  assert.equal(routeKey({ stops: [] }, []), null);
+  // schematic journeys: the plate's trail, the disputed direction, and the plate note
+  assert.deepEqual(routeKey({ view: 'schematic', stops: [{}, { legDisputed: true }] }, []), {
+    rows: [{ kind: 'trail', label: '여정 경로 (개략도)' }, { kind: 'dashed', label: '방향은 해석에 따라 다름' }],
+    note: '개략도 · 본문 해석',
+  });
 });

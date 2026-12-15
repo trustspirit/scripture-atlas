@@ -2,8 +2,9 @@
 // its ordered stop list. While the player is open (desktop) it collapses to a narrow rail.
 import { visibleJourneys, visiblePlaces, groupByCollection, placeCollection } from '../core/query.js';
 import { formatYear } from '../core/commons.js';
-import { journeySegments, legHowKo } from '../core/journey.js';
+import { journeySegments, legHowKo, routeKey } from '../core/journey.js';
 import { el } from './dom.js';
+import { routeKeyEl } from './routekey.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
@@ -312,14 +313,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     const play = el('button', { class: 'jd__play', type: 'button' }, [icon('play'), el('span', { text: '여정 재생' })]);
     play.addEventListener('click', () => store.set({ player: true }));
     const segs = journeySegments(j, index.placeById);
-    const kinds = isSchematicJourney(j) ? [
-      [true, 'trail', '여정 경로 (개략도)'],
-      [j.stops.some(x => x.legDisputed), 'dashed', '방향은 해석에 따라 다름'],
-    ].filter(k => k[0]) : [
-      [segs.some(s => s.mode === 'land' && !s.dashed), 'land', '육로'],
-      [segs.some(s => s.mode !== 'land'), 'sea', '뱃길'],
-      [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실'],
-    ].filter(k => k[0]);
+    // route legend + note: in the header (seen without scrolling; on phones at peek), not over the map
+    const key = routeKeyEl(routeKey(j, segs), color);
     const srcEl = sourceGroupsEl(j.sources, 'd-sources');
     const vids = videoList(j.videos);
     const related = relatedEl(j.links);
@@ -341,13 +336,13 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
         isSchematicJourney(j) ? schTag() : null,
       ]),
       el('h2', { class: 'jd__title', text: j.title }),
+      key,
     ]);
     // the section nav sits right under the title; the summary and 여정 재생 are its first section
     const intro = el('div', { class: 'jd__intro', 'data-nav': '요약' }, [
       j.summary ? el('p', { class: 'jd__sum', text: j.summary }) : null,
       el('div', { class: 'jd__meta' }, [
         el('span', { text: `${j.stops.length}곳` }),
-        ...kinds.map(([, k, label]) => el('span', { class: 'jd__legend' }, [el('span', { class: `ln ln--${k}`, style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: label })])),
       ]),
       play,
     ]);

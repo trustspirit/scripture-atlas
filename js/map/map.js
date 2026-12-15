@@ -763,64 +763,6 @@ export function setPlaceFocus(map, focus) {
   whenReady(map, () => applyFocus(map));
 }
 
-/** Small legend for the selected journey's line styles; null hides it. */
-export function setRouteLegend(map, legend) {
-  const st = stateOf(map);
-  if (!st.legend) {
-    st.legend = new RouteLegend();
-    map.addControl(st.legend, 'top-right');
-  }
-  st.legend.update(legend);
-}
-
-const SVG_NS = 'http://www.w3.org/2000/svg';
-function legendSample(kind) {
-  const svg = document.createElementNS(SVG_NS, 'svg');
-  svg.setAttribute('width', '30'); svg.setAttribute('height', '8'); svg.setAttribute('aria-hidden', 'true');
-  svg.setAttribute('viewBox', '0 0 30 8'); svg.setAttribute('preserveAspectRatio', 'none');
-  const ln = document.createElementNS(SVG_NS, 'line');
-  for (const [k, v] of Object.entries({ x1: 2, y1: 4, x2: 28, y2: 4, stroke: 'currentColor', 'stroke-width': kind === 'sea' ? 3.5 : 3 })) ln.setAttribute(k, String(v));
-  if (kind === 'sea') { ln.setAttribute('stroke-dasharray', '0 6.5'); ln.setAttribute('stroke-linecap', 'round'); }
-  if (kind === 'dashed') ln.setAttribute('stroke-dasharray', '7 4');
-  svg.append(ln);
-  return svg;
-}
-
-class RouteLegend {
-  onAdd() {
-    const box = document.createElement('div');
-    box.className = 'maplibregl-ctrl atl-legend';
-    box.hidden = true;
-    this.box = box;
-    return box;
-  }
-  onRemove() { this.box.remove(); }
-  update(legend) {
-    if (!this.box) return;
-    this.box.hidden = !legend;
-    if (!legend) { this.box.replaceChildren(); return; }
-    this.box.style.setProperty('--c', legend.color || INK);
-    const rows = [['land', '육로'], ['sea', '뱃길'], ['dashed', '불확실'], ['unknown', '경로 미상 (그림으로만)']].filter(([k]) => legend[k]);
-    const list = document.createElement('ul');
-    list.setAttribute('aria-label', '경로 범례');
-    for (const [k, label] of rows) {
-      const li = document.createElement('li');
-      const t = document.createElement('span');
-      t.textContent = label;
-      const sample = legendSample(k === 'unknown' ? 'sea' : k);
-      if (k === 'unknown') sample.style.opacity = '0.55';
-      li.append(sample, t);
-      list.append(li);
-    }
-    this.box.replaceChildren(list);
-    if (legend.approx) {
-      const p = document.createElement('p');
-      p.textContent = '경로는 대략적인 묘사입니다.';
-      this.box.append(p);
-    }
-  }
-}
-
 /**
  * Fit padding on top of the map's own padding. flyTo/easeTo with `padding` leave it set on the map,
  * and fitBounds/cameraForBounds add their padding to it, so pass the difference to get `pad`.

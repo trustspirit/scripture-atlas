@@ -226,3 +226,27 @@ export function mergeBadges(badges) {
     };
   });
 }
+
+/** The note shown with every drawn route. */
+export const ROUTE_NOTE = '경로는 대략적인 묘사입니다.';
+
+/**
+ * Legend rows ({kind: land|sea|dashed|trail|unknown, label}) and note for a journey's drawn route, shown
+ * in the journey panel header and the player header (not over the map). `segs` = journeySegments();
+ * `crossing` adds the sea crossing drawn only as a picture. Null when nothing is drawn.
+ */
+export function routeKey(journey, segs, { crossing = false } = {}) {
+  if (journey.view === 'schematic') {
+    const rows = [{ kind: 'trail', label: '여정 경로 (개략도)' }];
+    if ((journey.stops || []).some(s => s.legDisputed)) rows.push({ kind: 'dashed', label: '방향은 해석에 따라 다름' });
+    return { rows, note: '개략도 · 본문 해석' };
+  }
+  if (!segs.length) return null;
+  const rows = [
+    [segs.some(s => s.mode === 'land' && !s.dashed), 'land', '육로'],
+    [segs.some(s => s.mode !== 'land'), 'sea', '뱃길'],
+    [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실'],
+    [crossing, 'unknown', '경로 미상 (그림으로만)'],
+  ].filter(r => r[0]).map(([, kind, label]) => ({ kind, label }));
+  return { rows, note: ROUTE_NOTE };
+}

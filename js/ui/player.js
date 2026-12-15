@@ -1,7 +1,7 @@
-import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey } from '../core/journey.js';
 import { formatYear } from '../core/commons.js';
 import {
-  setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, setRouteLegend, onJourneyStopClick, fitTo, relativePadding,
+  setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, onJourneyStopClick, fitTo, relativePadding,
   setCrossing, setJourneyTravel,
 } from '../map/map.js';
 import { arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing, fadeAt } from '../core/bridge.js';
@@ -11,12 +11,12 @@ import { isSchematicJourney } from '../core/schematic.js';
 import { el, refEl } from './dom.js';
 import { icon } from './icons.js';
 import { photoFigure } from './photo.js';
+import { routeKeyEl } from './routekey.js';
 import { mapPadding } from './layout.js';
 import { isMobile } from './sheet.js';
 
 const FIRST_MS = 2000; // pause on the first stop before autoplay moves on
 const DWELL_MS = 1800; // reading time at each stop after the travel animation ends
-const APPROX_NOTE = '경로는 대략적인 묘사입니다.';
 const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const PROBABLE_JOURNEY_NOTE = '교회가 공식적으로 정한 위치는 없습니다. 지도의 점은 학자들이 제안한 후보지입니다.';
 const NO_COORD_NOTE = '위치 미상 — 지도에는 표시되지 않습니다.';
@@ -51,7 +51,9 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   const photoSlot = el('div', { class: 'now__photo' });
   const text = el('div', { class: 'now__text' }, [warn, evTitle, noteEl, quoteEl, refsEl, certEl, cardBtn]);
   // Head (which stop, from where): on phones it is what the peeking sheet shows above the controls.
-  const head = el('div', { class: 'now__head sheet-drag', 'aria-live': 'polite' }, [kicker, el('h2', { class: 'now__h' }, [count, stopName])]);
+  // The route legend and note sit in the head too (on phones: visible at peek), not over the map.
+  const keySlot = el('div', { class: 'now__key' });
+  const head = el('div', { class: 'now__head sheet-drag' }, [el('div', { 'aria-live': 'polite' }, [kicker, el('h2', { class: 'now__h' }, [count, stopName])]), keySlot]);
   const now = el('div', { class: 'now' }, [el('div', { class: 'now__body' }, [text, photoSlot])]);
 
   // ---- stop strip + controls ----
@@ -62,9 +64,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   const playBtn = el('button', { class: 'pl-btn pl-play', type: 'button' }, [el('span', { class: 'pl-play__ic' }), playLabel]);
   const nextBtn = el('button', { class: 'pl-btn', type: 'button', 'aria-label': '다음 정거장' }, [el('span', { class: 'pl-btn__t', text: '다음' }), icon('next')]);
   const titleEl = el('b', { class: 'pl-title' });
-  const legend = el('span', { class: 'pl-legend' });
-  const approxEl = el('span', { class: 'pl-approx', text: APPROX_NOTE });
-  const info = el('div', { class: 'pl-info' }, [titleEl, legend, approxEl]);
+  const info = el('div', { class: 'pl-info' }, [titleEl]);
   const closeBtn = el('button', { class: 'pl-btn pl-close', type: 'button', 'aria-label': '재생 끝내기' }, [el('span', { class: 'pl-btn__t', text: '재생 끝내기' }), icon('close')]);
   // The way on over the sea (last stop of Lehi's journey) sits with the controls: never below the fold.
   const controls = el('div', { class: 'pl-controls peek-end' }, [el('div', { class: 'pl-btns' }, [prevBtn, playBtn, nextBtn]), bridgeBtn, info, closeBtn]);
@@ -84,7 +84,11 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   let bridgeSeq = IDLE; // core/bridge.js sequence: sail → zoom → arrive
   let sailRaf = 0;
   let crossingFor = null; // journey id whose crossing is drawn on the map
-  let legendNow = null; // route legend of the open journey (the crossing adds "경로 미상")
+  /** Route legend of the open journey in the head; the sea crossing adds "경로 미상". */
+  function showKey({ crossing = false } = {}) {
+    const k = journey ? routeKey(journey, segs, { crossing }) : null;
+    keySlot.replaceChildren(...(k ? [routeKeyEl(k, colorOf())] : []));
+  }
   const travel = createTravel(map, { reducedMotion });
 
   const lastStep = () => (journey ? journey.stops.length - 1 : 0);
@@ -160,7 +164,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const color = colorOf();
     crossingFor = journey.id;
     setJourneyTravel(map, undefined, null); // the ship leaves the port marker for the crossing
-    if (legendNow) setRouteLegend(map, { ...legendNow, unknown: true });
+    showKey({ crossing: true });
     certEl.textContent = a.crossingNote;
     certEl.hidden = false;
         map.easeTo({ center: coords[Math.floor(coords.length * 0.6)], zoom: Math.min(map.getZoom(), isMobile() ? 2.6 : 3.4), padding: mapPadding(), duration: SAIL_MS, essential: true });
@@ -363,16 +367,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     }));
   }
 
-  /** Free map area for a whole route: clear of the panels and of the route legend (top right). */
-  function routePadding() {
-    const pad = mapPadding(72);
-    const legendEl = map.getContainer().querySelector('.atl-legend:not([hidden])');
-    if (legendEl) {
-      const top = legendEl.getBoundingClientRect().bottom - map.getContainer().getBoundingClientRect().top;
-      pad.top = Math.max(pad.top, Math.round(top + 16));
-    }
-    return pad;
-  }
+  /** Free map area for a whole route: clear of the panels (the route legend is in the panel, not on the map). */
+  const routePadding = () => mapPadding(72);
 
   /** Keeps the animated leg in view: moves the camera only if the leg is not already inside the free area. */
   function frameLeg(legs) {
@@ -431,26 +427,15 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     journey = j;
     onSchematic = !!schematic && isSchematicJourney(j);
     segs = onSchematic ? [] : journeySegments(j, index.placeById);
-    const color = colorOf();
     titleEl.textContent = j.title;
     if (onSchematic) {
-      legend.replaceChildren(el('span', { class: 'dash', style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: '해석에 따라 다름' }));
-      approxEl.textContent = '개략도 · 본문 해석';
-      approxEl.hidden = false;
+      showKey();
       appliedPlayer = !!store.get().player;
       schematic.showJourney(j);
       applyStep(Math.min(store.get().step, lastStep()), { fly: false });
       return;
     }
-    approxEl.textContent = APPROX_NOTE;
-    const dashed = segs.some(s => s.dashed && s.mode === 'land');
-    const sea = segs.some(s => s.mode !== 'land');
-    const land = segs.some(s => s.mode === 'land' && !s.dashed);
-    const approx = j.stops.some(s => Array.isArray(s.via) && s.via.length);
-    legend.replaceChildren(...(dashed ? [el('span', { class: 'dash', style: `--c:${color}`, 'aria-hidden': 'true' }), el('span', { text: '불확실 구간' })] : []));
-    approxEl.hidden = !approx;
-    legendNow = segs.length ? { color, land, sea, dashed, approx } : null;
-    setRouteLegend(map, legendNow);
+    showKey();
     appliedPlayer = !!store.get().player;
     drawRoute(appliedPlayer);
     fitJourney();
@@ -474,8 +459,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     shownBadges = null;
     setJourneyBadges(map, null);
     setPlaceFocus(map, null);
-    setRouteLegend(map, null);
-    legendNow = null;
+    keySlot.replaceChildren();
   }
 
   // Numbered stop on the map (or the schematic): jump to that step (the next visit after the
@@ -526,7 +510,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       stopSailing();
       bridgeSeq = bridgeNext(bridgeSeq, { type: 'cancel' });
       clearCrossing();
-      if (legendNow) setRouteLegend(map, legendNow);
+      if (journey) showKey();
     }
     if (crossingFor && bridgeSeq.phase !== 'sail' && state.bridge !== crossingFor) {
       bridgeSeq = IDLE;

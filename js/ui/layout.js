@@ -34,7 +34,7 @@ export function mountResponsive(home, parts) {
   place();
 }
 
-const OVERLAYS = ['#index', '#drawer', '#ruler', '#player', '#sheet', '#topbar', '#map .atl-legend'];
+const OVERLAYS = ['#index', '#drawer', '#ruler', '#player', '#sheet', '#topbar'];
 
 /**
  * Padding (px) that keeps fitBounds/flyTo targets clear of the panels floating over the map

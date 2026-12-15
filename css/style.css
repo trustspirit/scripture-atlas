@@ -70,6 +70,13 @@ a { color: inherit; }
 .ln { display: inline-block; width: 24px; height: 0; border-top: 3px solid var(--c, var(--ink)); vertical-align: middle; }
 .ln--dashed { border-top-style: dashed; }
 .ln--sea { border-top: 4px dotted var(--c, var(--ink)); }
+/* route legend + note in the journey panel and player headers (js/ui/routekey.js) */
+.route-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 8px 0 0; font-size: 12.5px; line-height: 1.4; color: var(--grey); }
+.route-key__r { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); font-weight: 600; white-space: nowrap; }
+.route-key .ln { width: 22px; }
+.ln--faint { opacity: 0.55; }
+.route-key__note { white-space: nowrap; }
+.route-key__short { display: none; }
 .dash { display: inline-block; width: 22px; height: 0; border-top: 3px dashed var(--c, var(--ink)); vertical-align: middle; }
 .sec-label { display: flex; align-items: baseline; gap: 8px; margin: 0 0 8px; font-size: 15px; font-weight: 800; letter-spacing: -0.01em; }
 .sec-label__num { font-weight: 500; color: var(--grey); }
@@ -297,7 +304,6 @@ html:not([data-journey]) .jd { display: none; }
 .jd__title { margin: 4px 0 6px; font-size: 23px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 800; }
 .jd__sum { font-size: 14px; line-height: 1.6; color: #2B2F33; margin-bottom: 12px; }
 .jd__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 14px; color: var(--grey); margin-bottom: 14px; }
-.jd__legend { display: inline-flex; align-items: center; gap: 6px; }
 .jd__play { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 48px; background: var(--ink); color: var(--paper); font-size: 16px; font-weight: 700; }
 .jd__play:hover { background: #3A3F46; }
 .stops { padding: 14px 0 18px; }
@@ -528,9 +534,6 @@ html[data-player] #player { display: block; }
 .now__bridge:hover { background: var(--tint); }
 .pl-info { flex: 1; display: flex; align-items: center; gap: 14px; min-width: 0; font-size: 12.5px; color: var(--grey); }
 .pl-title { color: var(--ink); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.pl-legend { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
-.pl-approx { white-space: nowrap; }
-.pl-approx[hidden] { display: none; }
 /* with the way on over the sea shown, the journey title gives way (it is in the head and the index) */
 .pl-controls:has(.now__bridge:not([hidden])) .pl-title { display: none; }
 .pl-close { height: auto; padding: 0; border: 0; font-size: 13.5px; text-decoration: underline; text-underline-offset: 3px; }
@@ -560,12 +563,6 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 #map .maplibregl-ctrl-group .portal-key { width: auto; height: 36px; padding: 0 10px; font: inherit; font-size: 13px; font-weight: 700; color: #135A25; white-space: nowrap; }
 #map .portal-key:hover { background: var(--tint); }
 /* route legend (while a journey is selected) */
-.atl-legend { padding: 5px 10px; background: var(--paper); border: 1px solid var(--rule); font-size: 12.5px; line-height: 1.4; color: var(--ink); }
-.atl-legend[hidden] { display: none; }
-.atl-legend ul { display: flex; gap: 12px; margin: 0; padding: 0; list-style: none; }
-.atl-legend li { display: flex; align-items: center; gap: 6px; white-space: nowrap; font-weight: 600; }
-.atl-legend svg { color: var(--c, var(--ink)); flex: none; }
-.atl-legend p { margin: 3px 0 0; font-size: 11.5px; color: var(--grey); }
 /* credits: one slim line; "i" opens and folds them */
 .atl-attrib { display: flex; align-items: center; gap: 0; margin: 0 8px 8px 0 !important; max-width: min(860px, calc(100vw - var(--index-w) - 80px)); background: var(--paper); border: 1px solid var(--hair); }
 .atl-attrib__btn { flex: none; width: 22px; height: 22px; margin: 2px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--ink);
@@ -650,17 +647,17 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .atl-attrib__text { font-size: 10px; line-height: 1.4; padding: 3px 8px 3px 6px; white-space: normal; }
   .atl-attrib__short { font-size: 10.5px; }
   /* edge cue: a small tab (28px tall); an invisible margin keeps the touch target at 44px */
+  /* route key: one compact line in the sheet head (seen at peek) */
+  .route-key { flex-wrap: nowrap; gap: 8px; margin-top: 4px; font-size: 11.5px; overflow: hidden; }
+  .route-key__r { gap: 4px; }
+  .route-key .ln { width: 16px; }
+  .route-key__long { display: none; }
+  .route-key__short { display: inline; }
   #map .portal-cue { min-height: 28px; padding: 0 8px; gap: 4px; font-size: 12px; border-width: 1px; }
   #map .portal-cue::after { content: ''; position: absolute; inset: -8px -4px; }
   #map .portal-cue__long { display: none; }
   #map .portal-cue__short { display: inline; }
   #map .portal-cue__arrow { font-size: 9px; }
-  #map .atl-legend { padding: 3px 7px; font-size: 11.5px; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
-  #map .atl-legend[hidden] { display: none; }
-  .atl-legend ul { gap: 7px; }
-  .atl-legend li { gap: 4px; }
-  .atl-legend svg { width: 20px; }
-  .atl-legend p { margin: 0; font-size: 11px; }
 
   #sheet { display: flex; flex-direction: column; position: absolute; left: 0; right: 0; bottom: 0; z-index: 15; height: 50dvh; background: var(--paper);
     border-top: 1px solid var(--rule); box-shadow: 0 -4px 0 -1px var(--paper), 0 -5px 0 -1px var(--rule); will-change: height; }
