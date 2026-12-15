@@ -713,7 +713,7 @@
     ]
   },
   {
-    "id": "jesus-trial",
+    "id": "jesus-before-pilate",
     "placeId": "antonia-fortress",
     "collection": "nt",
     "year": [
@@ -722,10 +722,11 @@
     ],
     "circa": true,
     "title": "빌라도 앞에서 정죄받으심",
-    "text": "대제사장들이 예수 그리스도를 결박하여 총독 빌라도에게 넘겼고, 빌라도는 바라바를 놓아 주고 예수를 채찍질하여 십자가에 못 박히게 넘겨 주었다(마 27:2, 11–26). 요한복음은 빌라도가 돌을 깐 뜰(가바다)의 재판석에 앉았다고 기록한다(요 19:13). 교회 성경 지도는 이 일이 안토니아 요새에서 있었을 것으로 표시하지만, 헤롯 궁전이었다고 보는 학자도 있다.",
+    "text": "대제사장들이 예수 그리스도를 결박하여 총독 빌라도에게 넘겼다(마 27:2). 누가복음은 빌라도가 예수를 그때 예루살렘에 있던 헤롯에게 보냈고, 헤롯이 희롱한 뒤 도로 보냈다고 기록한다(눅 23:7–11). 빌라도는 결국 바라바를 놓아 주고 예수를 채찍질하여 십자가에 못 박히게 넘겨 주었다(마 27:11–26). 요한복음은 빌라도가 돌을 깐 뜰(가바다)의 재판석에 앉았다고 기록한다(요 19:13). 교회 성경 지도는 이 일이 안토니아 요새에서 있었을 것으로 표시하지만, 헤롯 궁전이었다고 보는 학자도 있다.",
     "refs": [
       "마 27:11–26",
-      "요 18:28–19:16"
+      "요 18:28–19:16",
+      "눅 23:7–11"
     ],
     "sources": [
       {
@@ -755,6 +756,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/23?lang=kor"
       }
     ],
     "videos": [
@@ -775,7 +780,7 @@
     ],
     "circa": true,
     "title": "십자가에 못 박히심",
-    "text": "예수 그리스도께서 골고다에서 십자가에 못 박혀 돌아가셨다. 성경 사전은 골고다가 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다(요 19:20; 막 15:29).",
+    "text": "예수 그리스도께서 골고다에서 십자가에 못 박혀 돌아가셨다. 성경 사전은 골고다가 성문 밖이지만 성에서 가깝고 큰길 가까이에 있었다고 설명한다(요 19:20; 막 15:29). 골고다의 자리는 성묘 교회와, 교회 성경 지도 12가 동산 묘지 곁에 표시한 성 북쪽의 두 전통이 있다.",
     "refs": [
       "마 27:33–50",
       "요 19:17–30"
@@ -796,6 +801,14 @@
       {
         "label": "교회 · 경전 안내서: 골고다",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/golgotha?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 13. 골고다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-13?lang=kor"
       }
     ],
     "videos": [
