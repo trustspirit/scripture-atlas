@@ -2854,5 +2854,94 @@
       "country": "레바논",
       "note": "좌표는 도심."
     }
+  },
+  {
+    "id": "palestine",
+    "nameKo": "팔레스타인",
+    "nameEn": "Palestine",
+    "kind": "region",
+    "coord": [
+      34.85,
+      30.9
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 이집트에 이어 방문한 지역.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 인도, 이집트, 팔레스타인, 시리아, 터키를 차례로 방문했다고 적는다. 본문은 방문한 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Palestine (region) (영문)",
+        "url": "https://en.wikipedia.org/wiki/Palestine_(region)"
+      }
+    ],
+    "modern": {
+      "nameKo": "팔레스타인",
+      "nameEn": "Palestine",
+      "country": "이스라엘·팔레스타인",
+      "note": "지역을 나타내는 대표점. 성경 장소 라벨과 겹치지 않게 네게브 북부에 둠"
+    }
+  },
+  {
+    "id": "syria",
+    "nameKo": "시리아",
+    "nameEn": "Syria",
+    "kind": "region",
+    "coord": [
+      38.58333,
+      35.21667
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 팔레스타인에 이어 방문한 나라.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 팔레스타인에 이어 시리아와 터키를 방문했다고 적는다. 같은 장에 따르면 터키 아인타브의 아르메니아 성도들은 그 뒤 남쪽으로 110킬로미터 넘게 떨어진 시리아 알레포로 피난해 그곳의 지부와 만났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Syria (영문)",
+        "url": "https://en.wikipedia.org/wiki/Syria"
+      }
+    ],
+    "modern": {
+      "nameKo": "시리아",
+      "nameEn": "Syria",
+      "country": "시리아",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "aintab",
+    "nameKo": "아인타브",
+    "nameEn": "Aintab",
+    "kind": "city",
+    "coord": [
+      37.37917,
+      37.06278
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 피난을 준비하던 아르메니아 후기 성도들을 만난 터키의 도시.",
+    "background": "「성도들」 3권 15장에 따르면 전쟁으로 피폐해진 터키 아인타브에서 맥케이 장로와 휴 캐넌은 집을 떠날 준비를 하던 아르메니아 후기 성도 약 30명을 만났다. 지난 10년 동안 이곳에서 많은 아르메니아인이 살해되었고, 선교부 회장 조셉 부스와 현지 지도자 모세스 힌도이안은 53명의 여권을 마련해 성도들을 시리아 알레포로 피난시켰다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Gaziantep (영문)",
+        "url": "https://en.wikipedia.org/wiki/Gaziantep"
+      }
+    ],
+    "modern": {
+      "nameKo": "가지안테프",
+      "nameEn": "Gaziantep",
+      "country": "튀르키예"
+    }
   }
 ]

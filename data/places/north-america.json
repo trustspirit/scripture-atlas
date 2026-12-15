@@ -2112,5 +2112,358 @@
       "country": "미국",
       "note": "추정 위치. 미주리주 루이지애나 맞은편."
     }
+  },
+  {
+    "id": "quincy-il",
+    "nameKo": "퀸시",
+    "nameEn": "Quincy, Illinois",
+    "kind": "city",
+    "coord": [
+      -91.38861,
+      39.93222
+    ],
+    "certainty": "known",
+    "summary": "1839년 미주리에서 추방된 성도들이 모여든 미시시피강 기슭의 일리노이주 도시.",
+    "background": "「성도들」 1권 32장은 퀸시를 강 유역에 발달한 활기찬 도시로 묘사한다. 많은 교회 회원이 이곳에 정착했고, 폭스 제도 성도들과 함께 일리노이에 온 윌포드와 피비 우드럽은 1839년 3월 중순 이곳에서 성도들과 합류했다. 퀸시 주민들은 지치고 굶주린 난민 성도들을 친절히 대했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Quincy, Illinois (영문)",
+        "url": "https://en.wikipedia.org/wiki/Quincy,_Illinois"
+      }
+    ],
+    "modern": {
+      "nameKo": "퀸시",
+      "nameEn": "Quincy",
+      "country": "미국",
+      "note": "일리노이주"
+    }
+  },
+  {
+    "id": "connecticut",
+    "nameKo": "코네티컷주",
+    "nameEn": "Connecticut",
+    "kind": "region",
+    "coord": [
+      -72.7,
+      41.6
+    ],
+    "certainty": "known",
+    "summary": "윌포드 우드럽의 부모와 가족이 살던 미국 북동부의 주.",
+    "background": "「성도들」 1권 25장에 따르면 윌포드 우드럽과 조너선 헤일은 1837년 커틀랜드를 떠나 코네티컷주에 있는 윌포드의 가족에게 복음을 전했지만, 그때 침례를 받은 사람은 삼촌과 숙모, 사촌뿐이었다. 1권 27장에서 윌포드는 1838년 7월 1일 집 근처 운하에서 아버지와 새어머니, 누이 등에게 침례를 주었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 27장 “우리에게 자유가 있음을 선포합니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Connecticut (영문)",
+        "url": "https://en.wikipedia.org/wiki/Connecticut"
+      }
+    ],
+    "modern": {
+      "nameKo": "코네티컷주",
+      "nameEn": "Connecticut",
+      "country": "미국",
+      "note": "주를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "maine",
+    "nameKo": "메인주",
+    "nameEn": "Maine",
+    "kind": "region",
+    "coord": [
+      -69,
+      45
+    ],
+    "certainty": "known",
+    "summary": "피비 우드럽의 부모가 살던 미국 북동부 끝의 주.",
+    "background": "「성도들」 1권 25장에 따르면 윌포드와 피비 우드럽, 조너선 헤일은 해안을 따라 피비의 부모가 사는 메인주로 갔고, 피비는 남편이 폭스 제도에서 선교하는 동안 그곳에 머물렀다. 1권 28장에서 부부는 1838년 여름 메인주에서 딸 세라 에머를 얻었고, 가을에 폭스 제도 성도들과 함께 시온으로 떠났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 28장 “할 만큼 했기에”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Maine (영문)",
+        "url": "https://en.wikipedia.org/wiki/Maine"
+      }
+    ],
+    "modern": {
+      "nameKo": "메인주",
+      "nameEn": "Maine",
+      "country": "미국",
+      "note": "주를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "fox-islands-me",
+    "nameKo": "폭스 제도",
+    "nameEn": "Fox Islands, Maine",
+    "kind": "region",
+    "coord": [
+      -68.83167,
+      44.04806
+    ],
+    "certainty": "known",
+    "summary": "1837–1838년 윌포드 우드럽이 어부와 고래잡이들에게 복음을 전해 지부를 세운 메인주 앞바다의 섬들.",
+    "background": "「성도들」 1권 23장은 폭스 제도를 메인주 해안에서 멀리 떨어진 섬들로 소개한다. 윌포드 우드럽과 조너선 헤일은 1837년 8월 마지막 주에 도착해 목사 기디언 뉴턴의 교회 등에서 가르쳤고, 저스터스와 벳시 에임스 부부가 섬에서 처음으로 침례를 받았다(1권 25장, 28장). 1838년 가을 약 50명의 폭스 제도 성도가 윌포드와 함께 시온으로 떠났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 23장 “어떠한 덫이 놓일지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 28장 “할 만큼 했기에”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Vinalhaven, Maine (영문)",
+        "url": "https://en.wikipedia.org/wiki/Vinalhaven,_Maine"
+      }
+    ],
+    "modern": {
+      "nameKo": "바이널헤이븐섬과 노스헤이븐섬",
+      "nameEn": "Vinalhaven and North Haven",
+      "country": "미국",
+      "note": "메인주 페놉스콧만. 점은 제도에서 가장 큰 바이널헤이븐섬"
+    }
+  },
+  {
+    "id": "ohio",
+    "nameKo": "오하이오주",
+    "nameEn": "Ohio",
+    "kind": "region",
+    "coord": [
+      -83,
+      40
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 \"오하이오 서부의 노변에 있는 여관\"이라고만 적는다. 점은 오하이오주의 대표점이다.",
+    "summary": "1838년 가을 시온으로 가던 피비 우드럽이 길가 여관에서 앓아누운 미국 중서부의 주.",
+    "background": "「성도들」 1권 32장에 따르면 피비와 윌포드 우드럽은 폭스 아일랜드 성도들과 함께 눈과 비를 뚫고 두 달 동안 서쪽으로 가던 중이었다. 짐마차가 흔들릴 때마다 극심한 고통을 느끼던 피비는 오하이오 서부의 노변 여관에서 고열에 시달리다 호흡이 멈추었으나, 생으로 돌아오기를 택해 다시 살아났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Ohio (영문)",
+        "url": "https://en.wikipedia.org/wiki/Ohio"
+      }
+    ],
+    "modern": {
+      "nameKo": "오하이오주",
+      "nameEn": "Ohio",
+      "country": "미국",
+      "note": "주를 나타내는 대표점. 본문은 여관이 오하이오 서부에 있었다고만 적는다"
+    }
+  },
+  {
+    "id": "niagara-falls",
+    "nameKo": "나이아가라 폭포",
+    "nameEn": "Niagara Falls",
+    "kind": "river",
+    "coord": [
+      -79.0747,
+      43.0799
+    ],
+    "certainty": "known",
+    "summary": "1836년 팔리 피 프랫이 캐나다로 들어간 미국과 캐나다 국경의 폭포.",
+    "background": "「성도들」 1권 22장에 따르면 팔리 프랫은 커틀랜드에서 역마차를 타고 진창길을 달려 북동쪽으로 향했고, 나이아가라 폭포에 도달해 캐나다로 들어간 뒤부터는 도보로 해밀턴까지 갔다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Niagara Falls (영문)",
+        "url": "https://en.wikipedia.org/wiki/Niagara_Falls"
+      }
+    ],
+    "modern": {
+      "nameKo": "나이아가라 폭포",
+      "nameEn": "Niagara Falls",
+      "country": "미국·캐나다",
+      "note": "나이아가라강의 국경"
+    }
+  },
+  {
+    "id": "hamilton-on",
+    "nameKo": "해밀턴",
+    "nameEn": "Hamilton, Ontario",
+    "kind": "city",
+    "coord": [
+      -79.98944,
+      43.24278
+    ],
+    "certainty": "known",
+    "summary": "1836년 팔리 피 프랫이 도보로 이른 캐나다 남부의 도시.",
+    "background": "「성도들」 1권 22장은 해밀턴을 커틀랜드에서 북쪽으로 320여 킬로미터 떨어진 캐나다 남부의 도시로 소개한다. 빈털터리로 이곳 외곽에 이른 팔리 프랫은 한 남성에게서 10달러와 토론토의 존 테일러에게 보내는 소개장을 받아 증기선 표를 샀다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Hamilton, Ontario (영문)",
+        "url": "https://en.wikipedia.org/wiki/Hamilton,_Ontario"
+      }
+    ],
+    "modern": {
+      "nameKo": "해밀턴",
+      "nameEn": "Hamilton",
+      "country": "캐나다",
+      "note": "온타리오주"
+    }
+  },
+  {
+    "id": "toronto",
+    "nameKo": "토론토",
+    "nameEn": "Toronto",
+    "kind": "city",
+    "coord": [
+      -79.38167,
+      43.6525
+    ],
+    "certainty": "known",
+    "summary": "1836년 팔리 피 프랫이 존과 레오노라 테일러를 가르쳐 지부를 세운 캐나다의 도시.",
+    "background": "「성도들」 1권 22장에 따르면 히버 시 킴볼은 팔리 프랫에게 토론토로 가면 복음을 받아들일 준비가 된 사람들을 찾을 것이라고 축복했다. 팔리는 증기선으로 토론토에 와서 영국 출신의 존과 레오노라 테일러를 만났고, 존과 함께 근처 농장 마을의 조셉, 머시, 메리 필딩도 가르쳤다. 그는 지부를 조직할 만큼 많은 사람에게 침례를 주었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Toronto (영문)",
+        "url": "https://en.wikipedia.org/wiki/Toronto"
+      }
+    ],
+    "modern": {
+      "nameKo": "토론토",
+      "nameEn": "Toronto",
+      "country": "캐나다",
+      "note": "온타리오주"
+    }
+  },
+  {
+    "id": "cedar-city-ut",
+    "nameKo": "시더시티",
+    "nameEn": "Cedar City, Utah",
+    "kind": "city",
+    "coord": [
+      -113.07444,
+      37.6825
+    ],
+    "certainty": "known",
+    "summary": "1854년 5월 하와이로 가는 선교사들이 브리검 영과 헤어진 유타 준주 최남단의 정착촌.",
+    "background": "「성도들」 2권 13장에 따르면 브리검 영은 교회 지도자와 선교사들과 함께 남쪽 정착촌들을 차례로 들르며 인디언에 관한 말씀을 전했고, 준주의 최남단 정착촌인 시더시티를 방문한 뒤 인디언 선교부와 하와이 선교부로 가는 선교사들과 헤어졌다. 1854년 5월 20일 밤, 열다섯 살 선교사 조셉 에프 스미스는 이곳의 맨땅에 담요를 깔고 누워 집을 그리워했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 13장 “가능한 모든 방법을 동원하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/13-by-every-possible-means?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Cedar City, Utah (영문)",
+        "url": "https://en.wikipedia.org/wiki/Cedar_City,_Utah"
+      }
+    ],
+    "modern": {
+      "nameKo": "시더시티",
+      "nameEn": "Cedar City",
+      "country": "미국",
+      "note": "유타주"
+    }
+  },
+  {
+    "id": "mormon-grove-ks",
+    "nameKo": "몰몬그로브",
+    "nameEn": "Mormon Grove",
+    "kind": "city",
+    "coord": [
+      -95.1283,
+      39.5625
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 위치를 \"분지에서 동쪽으로 약 1,600킬로미터 떨어진 평원\"이라고만 적는다. 점은 캔자스주 애치슨 시의 좌표로 근사한 것이다.",
+    "summary": "1855년 유럽에서 온 이민자 성도들이 우마차 부대를 꾸려 솔트레이크밸리로 떠난 평원의 정착촌.",
+    "background": "「성도들」 2권 14장은 몰몬그로브를 분지에서 동쪽으로 약 1,600킬로미터 떨어진 평원의 이민자 정착촌으로 소개한다. 이민자들은 이곳에서 황소와 우마차를 마련할 돈을 벌려고 임시로 일했고, 덴마크와 노르웨이에서 온 성도들은 제이컵 시크리스트가 이끄는 부대에 편성되어 1855년 6월 13일 출발했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 14장 “이별의 고통”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/14-hard-to-be-separated?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Atchison, Kansas (영문)",
+        "url": "https://en.wikipedia.org/wiki/Atchison,_Kansas"
+      }
+    ],
+    "modern": {
+      "nameKo": "애치슨 일대",
+      "nameEn": "Atchison, Kansas area",
+      "country": "미국",
+      "note": "캔자스주. 추정 위치"
+    }
+  },
+  {
+    "id": "mesa-az",
+    "nameKo": "메사",
+    "nameEn": "Mesa, Arizona",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      -111.83139,
+      33.415
+    ],
+    "certainty": "known",
+    "summary": "1951년 과테말라와 멕시코의 성도들이 스페인어 대회에 참석하고 엔다우먼트를 받은 성전이 있는 애리조나주의 도시.",
+    "background": "「성도들」 3권 36장에 따르면 메사에서는 해마다 멕시코, 중미, 미국 서부의 성도 수백 명이 스페인어 대회와 성전 사업을 위해 모였고, 애리조나의 세 스테이크가 행사를 주최했다. 1951년 10월 20일 도착한 과테말라 성도 클레멘시아 피바랄은 10월 23일 이곳 성전에서 엔다우먼트를 받았다. 애리조나 메사 성전은 1927년 10월 23일 헌납되었다(교회 성전 안내).",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 36장 “기도하는 마음으로 신중하게”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 애리조나 메사 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/mesa-arizona-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Mesa, Arizona (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mesa,_Arizona"
+      }
+    ],
+    "modern": {
+      "nameKo": "메사",
+      "nameEn": "Mesa",
+      "country": "미국",
+      "note": "애리조나주"
+    }
   }
 ]

@@ -300,5 +300,528 @@
       "country": "일본",
       "note": "가나가와현"
     }
+  },
+  {
+    "id": "maui",
+    "nameKo": "마우이섬",
+    "nameEn": "Maui",
+    "kind": "region",
+    "coord": [
+      -156.3,
+      20.8
+    ],
+    "certainty": "known",
+    "summary": "1854년 열다섯 살 선교사 조셉 에프 스미스가 프랜시스와 메리 제인 해먼드의 집에서 선교를 시작한 하와이의 섬.",
+    "background": "「성도들」 2권 13장에 따르면 1854년 9월 27일 호놀룰루에 도착한 조셉 에프 스미스는 마우이섬의 프랜시스와 메리 제인 해먼드 집으로 보내졌다. 그는 \"라하이나 열병\"을 앓다 메리 제인의 간호로 회복했고, 10월 8일 처음으로 성도들의 안식일 모임에 참석했다. 라나이를 방문한 뒤에는 조너선과 키티 나펠라가 사는 마우이로 돌아와 언어를 공부했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 13장 “가능한 모든 방법을 동원하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/13-by-every-possible-means?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Maui (영문)",
+        "url": "https://en.wikipedia.org/wiki/Maui"
+      }
+    ],
+    "modern": {
+      "nameKo": "마우이섬",
+      "nameEn": "Maui",
+      "country": "미국",
+      "note": "하와이주. 섬을 나타내는 대표점"
+    }
+  },
+  {
+    "id": "hawaiian-islands",
+    "nameKo": "하와이제도",
+    "nameEn": "Hawaiian Islands",
+    "kind": "region",
+    "coord": [
+      -157.5,
+      21
+    ],
+    "certainty": "known",
+    "summary": "1888년 조셉과 플로렌스 딘이 사모아로 떠난 태평양의 섬들.",
+    "background": "「성도들」 2권 36장에 따르면 사도 프랭클린 리차즈는 1887년 초 조셉 딘과 아내 플로렌스를 하와이 선교사로 부르며 사모아를 비롯한 태평양의 다른 섬들에도 복음을 전하라고 지시했다. 하와이에서 아들 재스퍼를 얻은 딘 부부는 1888년 6월 사모아로 떠났다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Hawaiian Islands (영문)",
+        "url": "https://en.wikipedia.org/wiki/Hawaiian_Islands"
+      }
+    ],
+    "modern": {
+      "nameKo": "하와이제도",
+      "nameEn": "Hawaiian Islands",
+      "country": "미국",
+      "note": "하와이주. 제도를 나타내는 대표점. 다른 섬의 장소와 겹치지 않게 오아후섬과 몰로카이섬 사이 카이위 해협에 둠"
+    }
+  },
+  {
+    "id": "tutuila",
+    "nameKo": "투투일라섬",
+    "nameEn": "Tutuila",
+    "kind": "region",
+    "coord": [
+      -170.7225,
+      -14.29972
+    ],
+    "certainty": "known",
+    "summary": "1888–1889년 조셉 딘이 선교 근거지로 삼은 사모아 동부의 섬.",
+    "background": "「성도들」 2권 36장에 따르면 1888년 조셉과 플로렌스 딘이 탄 증기선은 아우누우로 가지 않고 서쪽으로 약 32킬로미터 떨어진 투투일라 근처를 경유했고, 사무엘라 마노아가 보낸 타니힐리가 작은 배로 그들을 아우누우까지 데려갔다. 2권 38장에 따르면 1888년 말 딘 가족과 선교사들은 근거지를 투투일라로 옮겼다. 사무엘라가 범선의 뱃길을 안내하던 파고파고 항구가 이 섬에 있다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Tutuila (영문)",
+        "url": "https://en.wikipedia.org/wiki/Tutuila"
+      }
+    ],
+    "modern": {
+      "nameKo": "투투일라섬",
+      "nameEn": "Tutuila",
+      "country": "미국령 사모아",
+      "note": "섬을 나타내는 대표점"
+    }
+  },
+  {
+    "id": "aunuu",
+    "nameKo": "아우누우섬",
+    "nameEn": "Aunuʻu",
+    "kind": "region",
+    "coord": [
+      -170.5539,
+      -14.28365
+    ],
+    "certainty": "known",
+    "summary": "1888년 하와이인 성도 사무엘라 마노아가 조셉과 플로렌스 딘 가족을 맞이한 사모아의 작은 섬.",
+    "background": "「성도들」 2권 36장에 따르면 1850년대 하와이에서 침례를 받은 사무엘라 마노아는 1862년 키모 벨리오와 함께 사모아에 온 첫 후기 성도 선교사였고, 이웃한 아우누우섬에 살며 25년 동안 교회 소식을 기다렸다. 1888년 그는 아내 파소포와 함께 해변에서 딘 가족을 맞았고, 이튿날 조셉에게서 재침례를 받았다. 2권 38장에 따르면 섬에는 곧 주일학교와 상호부조회가 있는 지부가 세워졌다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Aunuʻu, American Samoa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Aunu%CA%BBu,_American_Samoa"
+      }
+    ],
+    "modern": {
+      "nameKo": "아우누우섬",
+      "nameEn": "Aunuʻu",
+      "country": "미국령 사모아",
+      "note": "투투일라섬 동쪽"
+    }
+  },
+  {
+    "id": "apia",
+    "nameKo": "아피아",
+    "nameEn": "Apia",
+    "kind": "city",
+    "coord": [
+      -171.75,
+      -13.83333
+    ],
+    "certainty": "known",
+    "summary": "1889년 조셉 딘과 동반자들이 배가 뒤집히는 사고 끝에 도착한 사모아 우폴루섬의 행정·무역 중심지.",
+    "background": "「성도들」 2권 38장에 따르면 조셉 딘은 에드워드 우드, 애들버트 비슬리와 함께 1889년 3월 11일 밤 작은 배로 우폴루까지 약 112킬로미터를 항해했고, 해변 가까이에서 돌풍에 배가 뒤집혔으나 다른 배에 구조되었다. 아피아에서 그들은 미국 부영사 윌리엄 블랙록을 만났고, 항구에 군함 일곱 척이 정박해 있던 때 폭풍을 겪었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Apia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Apia"
+      }
+    ],
+    "modern": {
+      "nameKo": "아피아",
+      "nameEn": "Apia",
+      "country": "사모아",
+      "note": "우폴루섬 북쪽 해안"
+    }
+  },
+  {
+    "id": "saleaaumua",
+    "nameKo": "살레아아우무아",
+    "nameEn": "Saleaaumua",
+    "kind": "city",
+    "coord": [
+      -171.44083,
+      -14.04528
+    ],
+    "certainty": "probable",
+    "certaintyNote": "교회 자료와 위키백과에서 마을 좌표를 찾지 못했다. 본문이 말하는 \"사모아의 동쪽 끝\"인 우폴루섬 동쪽 끝(랄로마누 마을)에 대표점을 두었다.",
+    "summary": "1889년 조셉 딘이 이포포를 찾아가 다시 침례를 준 사모아 동쪽 끝의 마을.",
+    "background": "「성도들」 2권 38장에 따르면 이포포는 약 25년 전 하와이인 선교사 키모 벨리오에게서 침례를 받고 20년 동안 간증에 충실하게 살아왔다. 폭풍이 지나간 뒤 조셉 딘과 동반자들은 배를 타고 이포포가 사는 사모아 동쪽 끝 마을 살레아아우무아로 갔고, 백 명이 모인 모임에서 가르쳤으며, 가까운 개울에서 이포포에게 다시 침례를 주었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 38장 “내가 정한 때, 내가 정한 방법으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Lalomanu (영문)",
+        "url": "https://en.wikipedia.org/wiki/Lalomanu"
+      }
+    ],
+    "modern": {
+      "nameKo": "살레아아우무아 (아투아 지구)",
+      "nameEn": "Saleaaumua, Atua",
+      "country": "사모아",
+      "note": "추정 위치. 점은 우폴루섬 동쪽 끝 알레이파타 지역의 랄로마누 마을 좌표"
+    }
+  },
+  {
+    "id": "japan",
+    "nameKo": "일본",
+    "nameEn": "Japan",
+    "kind": "region",
+    "coord": [
+      138,
+      36
+    ],
+    "certainty": "known",
+    "summary": "1920년 12월 데이비드 오 맥케이 장로가 세계 순방에서 처음 찾은 나라.",
+    "background": "「성도들」 3권 14장에 따르면 데이비드 오 맥케이 장로와 휴 캐넌은 1920년 12월 4일 솔트레이크시티를 떠나 먼저 약 130명의 성도가 있던 일본으로 갔다. 본문은 방문한 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Japan (영문)",
+        "url": "https://en.wikipedia.org/wiki/Japan"
+      }
+    ],
+    "modern": {
+      "nameKo": "일본",
+      "nameEn": "Japan",
+      "country": "일본",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "korea-peninsula",
+    "nameKo": "한반도",
+    "nameEn": "Korean Peninsula",
+    "kind": "region",
+    "coord": [
+      127.23333,
+      38.31667
+    ],
+    "certainty": "known",
+    "summary": "1921년 초 데이비드 오 맥케이 장로가 세계 순방 중 둘러본 곳.",
+    "background": "「성도들」 3권 14장은 맥케이 장로와 휴 캐넌이 일본에 이어 한반도를 둘러본 뒤 중국을 방문했다고 적는다. 본문은 방문한 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Korea (영문)",
+        "url": "https://en.wikipedia.org/wiki/Korea"
+      }
+    ],
+    "modern": {
+      "nameKo": "한반도",
+      "nameEn": "Korean Peninsula",
+      "country": "대한민국·북한",
+      "note": "반도를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "china",
+    "nameKo": "중국",
+    "nameEn": "China",
+    "kind": "region",
+    "coord": [
+      103.45194,
+      35.84472
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 미래의 선교 사업을 위해 헌납한 나라.",
+    "background": "「성도들」 3권 14장에 따르면 맥케이 장로는 한반도에 이어 중국을 방문해 미래의 선교 사업을 위해 중국 땅을 헌납했다. 본문은 헌납한 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: China (영문)",
+        "url": "https://en.wikipedia.org/wiki/China"
+      }
+    ],
+    "modern": {
+      "nameKo": "중국",
+      "nameEn": "China",
+      "country": "중국",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "tahiti",
+    "nameKo": "타히티",
+    "nameEn": "Tahiti",
+    "kind": "region",
+    "coord": [
+      -149.41667,
+      -17.66667
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 하와이에서 뉴질랜드로 가는 길에 들른 남태평양의 섬.",
+    "background": "「성도들」 3권 14장은 맥케이 장로와 휴 캐넌이 하와이에서 타히티로, 그다음에는 뉴질랜드로 향했다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Tahiti (영문)",
+        "url": "https://en.wikipedia.org/wiki/Tahiti"
+      }
+    ],
+    "modern": {
+      "nameKo": "타히티섬",
+      "nameEn": "Tahiti",
+      "country": "프랑스령 폴리네시아",
+      "note": "섬을 나타내는 대표점"
+    }
+  },
+  {
+    "id": "huntly-nz",
+    "nameKo": "헌틀리",
+    "nameEn": "Huntly, New Zealand",
+    "kind": "city",
+    "coord": [
+      175.15833,
+      -37.55833
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 마오리족 성도들의 연례 대회에서 말씀을 전한 뉴질랜드 북섬의 마을.",
+    "background": "「성도들」 3권 14장에 따르면 맥케이 장로와 휴 캐넌은 뉴질랜드의 북쪽 섬 테 이카-아-마우이에서 헌틀리 마을로 가는 기차를 탔다. 마을에서 멀지 않은 목초지에서 마오리족 성도들이 연례 교회 대회와 축제를 열고 있었고, 뉴질랜드를 처음 찾은 사도의 말씀을 들으려고 수백 명이 모였다. 맥케이 장로는 성도들이 성전을 갖게 될 것이라고 말했다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Huntly, New Zealand (영문)",
+        "url": "https://en.wikipedia.org/wiki/Huntly,_New_Zealand"
+      }
+    ],
+    "modern": {
+      "nameKo": "헌틀리",
+      "nameEn": "Huntly",
+      "country": "뉴질랜드",
+      "note": "와이카토 지방"
+    }
+  },
+  {
+    "id": "samoa",
+    "nameKo": "사모아",
+    "nameEn": "Samoa",
+    "kind": "region",
+    "coord": [
+      -172.2175,
+      -13.745
+    ],
+    "certainty": "known",
+    "summary": "1921년 5월 데이비드 오 맥케이 장로가 성도들을 만난 남태평양의 섬들.",
+    "background": "「성도들」 3권 15장에 따르면 맥케이 장로와 휴 캐넌은 1921년 5월 사모아에서 성도들을 만난 뒤 피지를 방문했다. 본문은 방문한 섬과 마을 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Samoa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Samoa"
+      }
+    ],
+    "modern": {
+      "nameKo": "사모아",
+      "nameEn": "Samoa",
+      "country": "사모아",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "fiji",
+    "nameKo": "피지",
+    "nameEn": "Fiji",
+    "kind": "region",
+    "coord": [
+      179,
+      -18
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 사모아에 이어 방문한 남태평양의 나라.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 사모아에서 성도들을 만난 뒤 피지를 방문하고 다시 뉴질랜드를 거쳐 오스트레일리아로 갔다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Fiji (영문)",
+        "url": "https://en.wikipedia.org/wiki/Fiji"
+      }
+    ],
+    "modern": {
+      "nameKo": "피지",
+      "nameEn": "Fiji",
+      "country": "피지",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "new-zealand",
+    "nameKo": "뉴질랜드",
+    "nameEn": "New Zealand",
+    "kind": "region",
+    "coord": [
+      174,
+      -41.2
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 두 번 들른 남태평양의 나라.",
+    "background": "「성도들」 3권 14장에 따르면 맥케이 장로는 뉴질랜드를 방문한 첫 사도였고, 북섬 헌틀리 근처에서 마오리족 성도들의 대회에 참석했다. 3권 15장은 그가 피지를 방문한 뒤 다시 뉴질랜드를 거쳐 오스트레일리아로 갔다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: New Zealand (영문)",
+        "url": "https://en.wikipedia.org/wiki/New_Zealand"
+      }
+    ],
+    "modern": {
+      "nameKo": "뉴질랜드",
+      "nameEn": "New Zealand",
+      "country": "뉴질랜드",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "australia",
+    "nameKo": "오스트레일리아",
+    "nameEn": "Australia",
+    "kind": "region",
+    "coord": [
+      133,
+      -25
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 뉴질랜드에 이어 방문한 나라.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 뉴질랜드를 거쳐 오스트레일리아를 방문한 뒤 동남아시아에 들렀다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Australia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Australia"
+      }
+    ],
+    "modern": {
+      "nameKo": "오스트레일리아",
+      "nameEn": "Australia",
+      "country": "오스트레일리아",
+      "note": "나라를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "southeast-asia",
+    "nameKo": "동남아시아",
+    "nameEn": "Southeast Asia",
+    "kind": "region",
+    "coord": [
+      105.1,
+      12
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 오스트레일리아에서 인도로 가는 길에 들른 지역.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 오스트레일리아에 이어 동남아시아에 들렀고 계속해서 인도로 갔다고 적는다. 본문은 나라와 도시 이름을 밝히지 않는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Southeast Asia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Southeast_Asia"
+      }
+    ],
+    "modern": {
+      "nameKo": "동남아시아",
+      "nameEn": "Southeast Asia",
+      "country": "동남아시아",
+      "note": "지역을 나타내는 대표점"
+    }
+  },
+  {
+    "id": "india",
+    "nameKo": "인도",
+    "nameEn": "India",
+    "kind": "region",
+    "coord": [
+      78,
+      21
+    ],
+    "certainty": "known",
+    "summary": "1921년 데이비드 오 맥케이 장로가 동남아시아에 이어 방문한 나라.",
+    "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 동남아시아에 들른 뒤 인도, 이집트, 팔레스타인, 시리아, 터키를 차례로 방문했다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: India (영문)",
+        "url": "https://en.wikipedia.org/wiki/India"
+      }
+    ],
+    "modern": {
+      "nameKo": "인도",
+      "nameEn": "India",
+      "country": "인도",
+      "note": "나라를 나타내는 대표점"
+    }
   }
 ]

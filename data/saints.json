@@ -470,7 +470,10 @@
     ],
     "placeIds": [
       "kirtland-oh",
-      "liberty-mo"
+      "liberty-mo",
+      "toronto",
+      "hamilton-on",
+      "niagara-falls"
     ],
     "summary": "성전 헌납 후 커틀랜드는 희망에 차지만, 클레이군의 성도들은 다시 떠나라는 압박을 받는다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor",
@@ -491,7 +494,8 @@
       1837
     ],
     "placeIds": [
-      "kirtland-oh"
+      "kirtland-oh",
+      "fox-islands-me"
     ],
     "summary": "커틀랜드 세이프티 소사이어티가 문을 열지만 경제 위기 속에 흔들리고, 교회 안에 불화가 번진다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/23-every-snare?lang=kor",
@@ -536,7 +540,10 @@
     "placeIds": [
       "preston",
       "kirtland-oh",
-      "far-west-mo"
+      "far-west-mo",
+      "fox-islands-me",
+      "connecticut",
+      "maine"
     ],
     "summary": "영국에서 개종자가 늘어나는 동안, 조셉과 시드니는 1838년 1월 커틀랜드를 떠나 파웨스트로 향한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor",
@@ -579,7 +586,9 @@
       1838
     ],
     "placeIds": [
-      "far-west-mo"
+      "far-west-mo",
+      "connecticut",
+      "maine"
     ],
     "summary": "파웨스트 성도들이 7월 4일 성전 기초를 기념하고, 십이사도는 이듬해 영국으로 떠나라는 지시를 받는다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor",
@@ -601,7 +610,9 @@
     ],
     "placeIds": [
       "adam-ondi-ahman",
-      "far-west-mo"
+      "far-west-mo",
+      "maine",
+      "fox-islands-me"
     ],
     "summary": "1838년 8월 갤러틴 선거일의 충돌을 계기로 성도들과 미주리 주민들 사이의 갈등이 격화된다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor",
@@ -689,7 +700,9 @@
     ],
     "placeIds": [
       "far-west-mo",
-      "liberty-mo"
+      "liberty-mo",
+      "ohio",
+      "quincy-il"
     ],
     "summary": "굶주림과 추위 속에 파웨스트 성도들이 미주리를 떠나 일리노이 퀸시로 피난한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor",
@@ -1221,6 +1234,54 @@
     ]
   },
   {
+    "id": "saints-2-13",
+    "volume": 2,
+    "chapter": 13,
+    "titleKo": "가능한 모든 방법을 동원하여",
+    "year": [
+      1853,
+      1854
+    ],
+    "placeIds": [
+      "salt-lake-valley",
+      "cedar-city-ut",
+      "honolulu-hi",
+      "maui"
+    ],
+    "summary": "1854년 브리검 영이 치킨크리크에서 와카라와 평화를 맺고, 열다섯 살 조셉 에프 스미스가 하와이 선교사로 떠나 마우이섬에서 선교를 시작한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/13-by-every-possible-means?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 13장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/13-by-every-possible-means?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-14",
+    "volume": 2,
+    "chapter": 14,
+    "titleKo": "이별의 고통",
+    "year": [
+      1855,
+      1855
+    ],
+    "placeIds": [
+      "copenhagen",
+      "new-orleans-la",
+      "mormon-grove-ks",
+      "salt-lake-valley"
+    ],
+    "summary": "1855년 니콜라이 도리우스가 코펜하겐을 떠나 뉴올리언스와 몰몬그로브를 거쳐 솔트레이크밸리에 오고, 조지 큐 캐넌 부부는 가족과 작별하고 길을 떠난다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/14-hard-to-be-separated?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 14장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/14-hard-to-be-separated?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-15",
     "volume": 2,
     "chapter": 15,
@@ -1354,6 +1415,54 @@
     ]
   },
   {
+    "id": "saints-2-36",
+    "volume": 2,
+    "chapter": 36,
+    "titleKo": "이 세상의 약한 자",
+    "year": [
+      1887,
+      1888
+    ],
+    "placeIds": [
+      "aunuu",
+      "tutuila",
+      "hawaiian-islands",
+      "salt-lake-valley"
+    ],
+    "summary": "사모아의 하와이인 성도 사무엘라 마노아가 교회 본부에 편지를 쓰고, 1888년 조셉과 플로렌스 딘이 하와이에서 와서 아우누우섬에 도착한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 36장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-2-38",
+    "volume": 2,
+    "chapter": 38,
+    "titleKo": "내가 정한 때, 내가 정한 방법으로",
+    "year": [
+      1888,
+      1889
+    ],
+    "placeIds": [
+      "tutuila",
+      "apia",
+      "saleaaumua",
+      "aunuu"
+    ],
+    "summary": "1889년 조셉 딘이 투투일라에서 우폴루섬 아피아로 항해하다 배가 뒤집히고, 폭풍 뒤 살레아아우무아에서 이포포에게 다시 침례를 준다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 2권 38장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-2-40",
     "volume": 2,
     "chapter": 40,
@@ -1469,7 +1578,10 @@
       1906
     ],
     "placeIds": [
-      "sharon-vt"
+      "sharon-vt",
+      "rotterdam",
+      "berlin",
+      "bern"
     ],
     "summary": "스무트 청문회가 이어지는 가운데, 1905년 12월 조셉 에프 스미스 회장이 버몬트주 샤론의 조셉 스미스 탄생지에 기념비를 헌납한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor",
@@ -1555,7 +1667,14 @@
       1921
     ],
     "placeIds": [
-      "salt-lake-valley"
+      "salt-lake-valley",
+      "japan",
+      "korea-peninsula",
+      "china",
+      "laie-hi",
+      "tahiti",
+      "huntly-nz",
+      "new-zealand"
     ],
     "summary": "1918년 11월 히버 제이 그랜트가 교회 회장으로 성별되고, 독감 유행 속에서 교회를 이끈다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor",
@@ -1563,6 +1682,37 @@
       {
         "label": "교회 · 「성도들」 3권 14장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-15",
+    "volume": 3,
+    "chapter": 15,
+    "titleKo": "더 큰 보상",
+    "year": [
+      1921,
+      1923
+    ],
+    "placeIds": [
+      "samoa",
+      "fiji",
+      "new-zealand",
+      "australia",
+      "southeast-asia",
+      "india",
+      "egypt",
+      "palestine",
+      "syria",
+      "aintab",
+      "salt-lake-valley"
+    ],
+    "summary": "1921년 데이비드 오 맥케이 장로와 휴 캐넌이 사모아에서 터키까지 순방하며 아인타브의 아르메니아 성도들을 만나고, 돌아와 제일회장단에 보고한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 15장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
       }
     ]
   },
@@ -1584,6 +1734,30 @@
       {
         "label": "교회 · 「성도들」 3권 16장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-3-26",
+    "volume": 3,
+    "chapter": 26,
+    "titleKo": "전쟁의 폐해",
+    "year": [
+      1939,
+      1941
+    ],
+    "placeIds": [
+      "frankfurt",
+      "cologne",
+      "emmerich",
+      "copenhagen"
+    ],
+    "summary": "1939년 8월 선교사 대피 지시가 내려지자 노먼 세이볼드가 프랑크푸르트에서 라인강을 따라 선교사들을 찾아 코펜하겐으로 데려간다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 3권 26장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/26-wars-foul-brood?lang=kor"
       }
     ]
   },
@@ -1661,7 +1835,10 @@
       1952
     ],
     "placeIds": [
-      "bern-ch"
+      "bern-ch",
+      "guatemala-city",
+      "mexico-city",
+      "mesa-az"
     ],
     "summary": "제일회장단이 영국과 함께 스위스에도 성전을 짓기로 결정하고, 1952년 맥케이 회장이 유럽을 순방한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor",
@@ -1690,6 +1867,32 @@
       {
         "label": "교회 · 「성도들」 3권 39장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/39-a-new-era?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saints-4-04",
+    "volume": 4,
+    "chapter": 4,
+    "titleKo": "교회의 사명",
+    "year": [
+      1958,
+      1960
+    ],
+    "placeIds": [
+      "rio-de-janeiro",
+      "argentina",
+      "chile",
+      "montevideo",
+      "joinville",
+      "sao-paulo"
+    ],
+    "summary": "1959년 스펜서 더블류 킴볼 장로 부부가 리우데자네이루에서 시작해 두 달 동안 남미 선교부들을 순방하고 상파울루에서 밀톤 카마르고를 축복한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 4장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor"
       }
     ]
   },
@@ -1891,6 +2094,29 @@
     ]
   },
   {
+    "id": "saints-4-28",
+    "volume": 4,
+    "chapter": 28,
+    "titleKo": "주님의 길",
+    "year": [
+      1995,
+      1996
+    ],
+    "placeIds": [
+      "luputa",
+      "kolwezi",
+      "kinshasa"
+    ],
+    "summary": "1995년 루푸타의 윌리 비넨이 피난한 성도들이 모아 둔 십일조를 들고 기차로 나흘을 가서 콜웨지에서 선교부 회장에게 전한다.",
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「성도들」 4권 28장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "saints-4-36",
     "volume": 4,
     "chapter": 36,
@@ -1900,7 +2126,11 @@
       2009
     ],
     "placeIds": [
-      "salt-lake-valley"
+      "salt-lake-valley",
+      "luputa",
+      "mbuji-mayi",
+      "kinshasa",
+      "johannesburg"
     ],
     "summary": "2008년 1월 고든 비 힝클리 회장이 세상을 떠나고, 토마스 에스 몬슨 회장이 교회를 이끈다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor",
