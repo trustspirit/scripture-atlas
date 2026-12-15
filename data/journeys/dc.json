@@ -237,6 +237,9 @@
   },
   {
     "id": "dc-zions-camp",
+    "videos": [
+      {"youtubeId": "A6ihwBvMFmw", "title": "Chapter 36: Zion’s Camp (February–June 1834)", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+    ],
     "collection": "dc",
     "title": "시온 진영 (커틀랜드에서 미주리 클레이 군으로)",
     "year": [
@@ -384,6 +387,9 @@
   },
   {
     "id": "dc-british-mission-1837",
+    "videos": [
+      {"youtubeId": "xyVzj8Kbr18", "title": "Chapter 49: Missionaries in Other Lands (June 1837–October 1841)", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+    ],
     "collection": "dc",
     "title": "영국 첫 선교 (1837)",
     "year": [
@@ -558,6 +564,9 @@
   },
   {
     "id": "dc-twelve-british-mission",
+    "videos": [
+      {"youtubeId": "xyVzj8Kbr18", "title": "Chapter 49: Missionaries in Other Lands (June 1837–October 1841)", "channel": "The Church of Jesus Christ of Latter-day Saints", "start": 48}
+    ],
     "collection": "dc",
     "title": "십이사도의 영국 선교 (1839~1840)",
     "year": [
@@ -777,6 +786,10 @@
   },
   {
     "id": "dc-pioneer-trek",
+    "videos": [
+      {"youtubeId": "9CMbEwNLB8w", "title": "Chapter 60: The Saints Leave Nauvoo: September 1845 - September 1846", "channel": "The Church of Jesus Christ of Latter-day Saints"},
+      {"youtubeId": "csJdqUDTja0", "title": "Chapter 63: The Pioneers Go to the Salt Lake Valley: April-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+    ],
     "collection": "dc",
     "title": "개척자 행렬 (나부에서 솔트레이크밸리로)",
     "year": [
@@ -995,6 +1008,9 @@
   },
   {
     "id": "dc-mormon-battalion",
+    "videos": [
+      {"youtubeId": "znKjml29Kio", "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+    ],
     "collection": "dc",
     "title": "몰몬 대대의 행군 (카운슬블러프스에서 샌디에이고로)",
     "year": [
@@ -1497,6 +1513,9 @@
   },
   {
     "id": "dc-orson-hyde-mission",
+    "videos": [
+      {"youtubeId": "LHrdJ08YBqs", "title": "Y Religion Episode 68 – Orson Hyde and the Church in Jerusalem (David Whitchurch)", "channel": "BYU Religious Education"}
+    ],
     "collection": "dc",
     "title": "올슨 하이드의 성지 헌납 여행 (나부에서 감람 산으로)",
     "year": [
@@ -2165,6 +2184,9 @@
   },
   {
     "id": "dc-lamanite-mission",
+    "videos": [
+      {"youtubeId": "D8Upvw3MrOA", "title": "Chapter 15: A Mission to the Lamanites: September 1830", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+    ],
     "collection": "dc",
     "title": "레이맨인 선교 (페이에트에서 델라웨어 정착지까지)",
     "year": [
@@ -2964,6 +2986,9 @@
   },
   {
     "id": "dc-danish-emigration-1855",
+    "videos": [
+      {"youtubeId": "aNY9sp8859Q", "title": "Y Religion Episode 123: The Sail before the Trail", "channel": "BYU Religious Education", "start": 428}
+    ],
     "collection": "dc",
     "title": "덴마크 성도들의 이주 (코펜하겐에서 솔트레이크밸리까지, 1855)",
     "year": [
