@@ -57,7 +57,7 @@ function schematicSection(sch, place, store) {
  * Opens with the Church's statement of neutrality (verbatim, linked); rows are model → location → sources,
  * never ranked (가나다순) and never drawn on the map.
  */
-function proposalsSection(place) {
+export function proposalsSection(place) {
   const groups = proposalGroups(place);
   if (!groups.length) return null;
   const row = (x) => el('li', { class: 'pc-prop' }, [
