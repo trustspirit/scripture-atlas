@@ -1,7 +1,7 @@
 // Collection rule (Task 38): `dc` holds only what the Doctrine and Covenants text records or directs, and
 // `pgp` only what the Pearl of Great Price text records; every other Church-history item is `history`
 // (교회 역사). An item's scripture grounding is its references: an event's own refs, or for a journey
-// the refs on its stops and on the events its stops point to. Pure, no DOM.
+// its own refs (e.g. the revelation that sent it), the refs on its stops and on the events its stops point to. Pure, no DOM.
 
 import { parseScriptureRef } from './refs.js';
 
@@ -15,11 +15,11 @@ export function refVolume(ref) {
   return r ? r.vol : null;
 }
 
-/** All scripture references an event or journey carries (journey: its stops' and stop events' refs). */
+/** All scripture references an event or journey carries (journey: its own refs, its stops' and stop events' refs). */
 export function itemRefs(item, eventById = new Map()) {
   if (!item) return [];
   if (!Array.isArray(item.stops)) return [...(item.refs || [])];
-  return item.stops.flatMap(s => [...(s.refs || []), ...((eventById.get(s.eventId) || {}).refs || [])]);
+  return [...(item.refs || []), ...item.stops.flatMap(s => [...(s.refs || []), ...((eventById.get(s.eventId) || {}).refs || [])])];
 }
 
 /** True when the item carries a reference into the volume its collection requires (or needs none). */

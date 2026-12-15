@@ -13,11 +13,13 @@ test('refVolume names the volume of a reference', () => {
   assert.equal(refVolume(''), null);
 });
 
-test('a journey carries its stops\' refs and its stop events\' refs', () => {
+test('a journey carries its own refs, its stops\' refs and its stop events\' refs', () => {
   const ev = new Map([['e1', { id: 'e1', refs: ['교성 105'] }]]);
   const j = { collection: 'dc', stops: [{ placeId: 'a', refs: ['교성 103'] }, { placeId: 'b', eventId: 'e1' }, { placeId: 'c', eventId: 'gone' }] };
   assert.deepEqual(itemRefs(j, ev), ['교성 103', '교성 105']);
   assert.deepEqual(itemRefs({ refs: ['조역 1:3'] }), ['조역 1:3']);
+  assert.deepEqual(itemRefs({ refs: ['교성 118'], stops: [{ placeId: 'a', refs: ['교성 103'] }] }), ['교성 118', '교성 103']);
+  assert.equal(isGrounded({ collection: 'dc', refs: ['교성 118'], stops: [{ placeId: 'nauvoo' }] }, new Map()), true);
 });
 
 test('dc and pgp items need a ref into their own book; other collections need none', () => {
