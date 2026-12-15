@@ -1,6 +1,10 @@
 [
   {
     "id": "jesus-childhood",
+    "videos": [
+      {"youtubeId": "Oe7Xn_qiJjE", "title": "[성경 이야기 비디오] 베들레헴으로 가는 마리아와 요셉 | 신약전서 누가복음 2:4~7", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "19c-iEhs42c", "title": "제 8 장: 사악한 헤롯 왕", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 2장; 누가복음 2장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/02?lang=kor"}
     ],
@@ -330,6 +334,9 @@
   },
   {
     "id": "jesus-last-week",
+    "videos": [
+      {"youtubeId": "JjPOhhjWh0I", "title": "제 4 4 장: 구주께서예루살렘으로 가심", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 21~23장; 마가복음 11장; 누가복음 19~20장; 요한복음 12장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/20?lang=kor"},
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 26장; 마가복음 14장; 요한복음 13장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/22?lang=kor"},
@@ -494,6 +501,9 @@
   },
   {
     "id": "philip-samaria-gaza",
+    "videos": [
+      {"youtubeId": "Un4OjuCgdus", "title": "제 5 8 장: 시몬과 신권", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=kor"}
     ],
@@ -575,6 +585,10 @@
   },
   {
     "id": "peter-lydda-joppa-caesarea",
+    "videos": [
+      {"youtubeId": "tCfoNLbaRAU", "title": "제 6 0 장: 베드로가다비다를 살림", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "g5JZuP1J-qA", "title": "[성경 이야기 비디오] 이방인에게 복음을 전하라는 베드로의 계시 | 신약전서", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=kor"},
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 10~15장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/29?lang=kor"}
@@ -1035,6 +1049,10 @@
   },
   {
     "id": "paul-journey-2",
+    "videos": [
+      {"youtubeId": "Ebl-Kb4Sh1A", "title": "제 6 1 장: 감옥에 갇힌바울과 실라", "channel": "예수 그리스도 교회"},
+      {"youtubeId": "Xmm3sWdr97c", "title": "[성경 이야기 비디오] 우리가 하나님의 소생이 되었은즉 | 신약전서", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 16~21장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/30?lang=kor"}
     ],
@@ -1385,6 +1403,9 @@
   },
   {
     "id": "paul-journey-3",
+    "videos": [
+      {"youtubeId": "IiWQvVB5ppk", "title": "제 6 2 장: 바울이 성신의인도에 순종함", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 16~21장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/30?lang=kor"}
     ],
@@ -1713,6 +1734,9 @@
   },
   {
     "id": "paul-to-rome",
+    "videos": [
+      {"youtubeId": "xr9axwBmtaY", "title": "제 6 3 장: 바울이 자신의임무를 마침", "channel": "예수 그리스도 교회"}
+    ],
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 22~28장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/31?lang=kor"}
     ],
