@@ -10,7 +10,7 @@ import { isMobile } from './sheet.js';
 import { relationsOf, nodeOf, unplacedOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
-import { revelationsAt } from '../core/revelations.js';
+import { revelationsAt, narrativeEvents } from '../core/revelations.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -177,30 +177,57 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   if (place.background) parts.push(section('역사적 배경', el('p', { class: 'pc-text', text: place.background }), 0, '배경'));
   parts.push(schematicSection(sch, place, store));
 
-  // "이곳에서 받은 계시": the D&C sections whose headings name this place (history filter respected).
+  // "이곳에서 받은 계시": the D&C sections whose headings name this place (history filter respected). Each row
+  // opens (<details>) to the section's own event — summary, refs, videos. Per-section events are listed only
+  // here, not again under 경전 사건; sections that are not revelations as such (회의록, 편지, 순교 기록 …) and
+  // the Official Declarations (date = the conference's acceptance) are listed apart under a neutral label.
   const revs = revelationsAt(items.events, placeId);
   if (revs.length) {
     const hist = colorOf.get('history');
-    const row = (r) => el('li', { class: 'pc-rev' }, [
-      r.url ? link(r.label, r.url, 'pc-rev__t') : el('span', { class: 'pc-rev__t', text: r.label }),
-      el('span', { class: 'pc-rev__d num', text: r.date }),
-    ]);
+    const row = (r) => {
+      const e = r.event;
+      const vids = r.own ? videoList(e.videos) : [];
+      return el('li', { class: 'pc-rev' }, [el('details', { class: 'pc-rev__x' }, [
+        el('summary', { class: 'pc-rev__s' }, [
+          el('span', { class: 'pc-rev__t', text: r.label }),
+          el('span', { class: 'pc-rev__d num', text: r.date }),
+          r.note ? el('span', { class: 'pc-rev__k', text: r.note }) : null,
+        ]),
+        el('div', { class: 'pc-rev__b' }, r.own ? [
+          el('p', { class: 'pc-rev__h', text: e.title.replace(/^교리와 성약 [^—]+— /, '') }),
+          e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
+          e.refs && e.refs.length > 1 ? el('div', { class: 'pc-refs' }, e.refs.map(x => refEl(x))) : null,
+          vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
+          r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-rev__gl') : null,
+        ] : [
+          el('p', { class: 'pc-rev__h', text: `경전 사건 「${e.title}」에 함께 실려 있습니다.` }),
+          r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-rev__gl') : null,
+        ]),
+      ])]);
+    };
+    const main = revs.filter(r => !r.note), other = revs.filter(r => r.note);
     const FIRST = 10;
-    const list = el('ol', { class: 'pc-revs' }, revs.slice(0, FIRST).map(row));
-    const more = revs.length > FIRST ? el('details', { class: 'src-more pc-revs__more' }, [
-      el('summary', { class: 'src-more__toggle', text: `나머지 ${revs.length - FIRST}편 더 보기` }),
-      el('ol', { class: 'pc-revs', start: String(FIRST + 1) }, revs.slice(FIRST).map(row)),
-    ]) : null;
-    const sec = section('이곳에서 받은 계시', [
-      el('p', { class: 'pc-revs__note', text: '교리와 성약 각 편의 머리말이 이곳을 받은 곳으로 적은 계시입니다. 날짜는 머리말 그대로입니다.' }),
-      list, more,
-    ], revs.length, '계시');
-    sec.style.setProperty('--c', hist ? hist.color : '#A8205E'); // link underline in the 교회 역사 colour
+    const kids = [el('p', { class: 'pc-revs__note', text: `교리와 성약 각 편의 머리말이 받은 곳 또는 기록된 곳으로 이곳을 적은 편입니다. 날짜는 머리말 그대로입니다${other.some(r => r.ref.startsWith('공식')) ? '. 공식 선언은 머리말이 없어, 본문 끝에 적힌 대회 날짜(대회에서 받아들인 날)입니다' : ''}. 편을 누르면 요약이 열립니다.` })];
+    if (main.length) kids.push(el('ol', { class: 'pc-revs' }, main.slice(0, FIRST).map(row)));
+    if (main.length > FIRST) {
+      kids.push(el('details', { class: 'src-more pc-revs__more' }, [
+        el('summary', { class: 'src-more__toggle', text: `나머지 ${main.length - FIRST}편 더 보기` }),
+        el('ol', { class: 'pc-revs' }, main.slice(FIRST).map(row)),
+      ]));
+    }
+    if (other.length) {
+      if (main.length) kids.push(el('h4', { class: 'pc-revs__sub', text: '그 밖에 이곳을 적은 편' }));
+      kids.push(el('ol', { class: 'pc-revs' }, other.map(row)));
+    }
+    // only non-revelation pieces here (e.g. 카테지: 135편 순교 기록): a neutral title
+    const sec = main.length ? section('이곳에서 받은 계시', kids, revs.length, '계시') : section('이곳을 적은 교리와 성약', kids, revs.length, '교리와 성약');
+    sec.style.setProperty('--c', hist ? hist.color : '#A8205E'); // underline in the 교회 역사 colour
     parts.push(sec);
   }
 
-  if (items.events.length) {
-    parts.push(section('경전 사건', items.events.map(e => {
+  const events = narrativeEvents(items.events);
+  if (events.length) {
+    parts.push(section('경전 사건', events.map(e => {
       const col = colorOf.get(e.collection);
       const vids = videoList(e.videos);
       return el('article', { class: 'pc-ev', style: `--c:${col ? col.color : '#1B1E23'}` }, [
@@ -214,7 +241,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
         e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
         vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
       ]);
-    }), items.events.length, '사건'));
+    }), events.length, '사건'));
   }
 
   if (items.journeys.length) {

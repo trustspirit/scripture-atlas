@@ -127,11 +127,11 @@
     "nameEn": "Sacred Grove",
     "kind": "city",
     "coord": [
-      -77.240893,
-      43.038234
+      -77.244404,
+      43.040669
     ],
     "certainty": "known",
-    "certaintyNote": "지도의 점은 위키백과가 밝힌 스미스 가족 농장 좌표이며 숲의 정확한 중심이 아닐 수 있다.",
+    "certaintyNote": "지도의 점은 위키백과가 밝힌 성스러운 숲의 좌표로, 스미스 가족 농장의 목조 집에서 북서쪽으로 약 380미터 떨어져 있다.",
     "summary": "1820년 이른 봄 소년 조셉 스미스가 기도하다 하나님 아버지와 아들을 본 숲.",
     "background": "조셉 스미스—역사는 조셉이 1820년 이른 봄 숲으로 들어가 기도했고, 하나님 아버지와 아들이 나타나셨다고 기록한다. 경전 안내서는 가족의 집에서 서쪽으로 가까운 곳에 큰 나무들이 있는 숲이 있었다고 설명한다. 교회는 1907년에 이 숲이 포함된 스미스 농장을 매입했고(BYU의 Boatright), 지금도 산책로로 개방되어 있다.",
     "photos": [
@@ -174,8 +174,8 @@
         "url": "https://rsc.byu.edu/joseph-smith-his-first-vision/sacred-grove"
       },
       {
-        "label": "좌표 · Wikipedia: Smith Family Farm (영문)",
-        "url": "https://en.wikipedia.org/wiki/Smith_Family_Farm"
+        "label": "좌표 · Wikipedia: Sacred Grove (Latter Day Saints) (영문)",
+        "url": "https://en.wikipedia.org/wiki/Sacred_Grove_(Latter_Day_Saints)"
       }
     ],
     "modern": {

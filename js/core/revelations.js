@@ -27,7 +27,10 @@ export function revelationLabel(ref) {
 
 /**
  * The sections received at `placeId` among `events`, in section order (each once):
- * [{ref, label, date, where, url, eventId}]. Events with no place never count.
+ * [{ref, label, date, where, note, url, eventId, event, own}]. Events with no place never count.
+ * `note` (data) marks a section that is not a revelation as such (회의록, 편지, 순교 기록 …) or, for the
+ * Official Declarations, that the date is the conference's acceptance; the card lists those apart.
+ * `own` = the event exists only for this section (see isSectionEvent), so the row carries its text.
  */
 export function revelationsAt(events, placeId) {
   if (!placeId) return [];
@@ -36,8 +39,25 @@ export function revelationsAt(events, placeId) {
     if (!e || e.placeId !== placeId || !Array.isArray(e.received)) continue;
     for (const r of e.received) {
       if (!r || !isReceivedRef(r.ref) || seen.has(r.ref)) continue;
-      seen.set(r.ref, { ref: r.ref, label: revelationLabel(r.ref), date: r.date || '', where: r.where || '', url: scriptureUrl(r.ref), eventId: e.id });
+      seen.set(r.ref, {
+        ref: r.ref, label: revelationLabel(r.ref), date: r.date || '', where: r.where || '', note: r.note || '',
+        url: scriptureUrl(r.ref), eventId: e.id, event: e, own: isSectionEvent(e),
+      });
     }
   }
   return [...seen.values()].sort((a, b) => order(a.ref) - order(b.ref));
+}
+
+/**
+ * A per-section event made only to record where a section was received ("dc-section-N" / "dc-sections-N-M",
+ * Task 31). On a place card it lives in "이곳에서 받은 계시", not in the event list; the older narrative
+ * events that also carry `received` (dc-liberty-jail, dc-kirtland-temple-keys …) stay in the event list.
+ */
+export function isSectionEvent(e) {
+  return !!e && Array.isArray(e.received) && /^dc-sections?-\d/.test(String(e.id));
+}
+
+/** The events for the "경전 사건" list: everything but the per-section events. */
+export function narrativeEvents(events) {
+  return (events || []).filter(e => !isSectionEvent(e));
 }
