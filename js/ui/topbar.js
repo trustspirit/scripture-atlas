@@ -115,7 +115,8 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
 
   const render = (s) => {
     if (search.value !== s.query) search.value = s.query;
-    search.setAttribute('aria-expanded', String(!!(s.query || '').trim() && !s.selectedJourneyId));
+    // results show unless a journey hides the list — on phones they are in the drawer, shown either way
+    search.setAttribute('aria-expanded', String(!!(s.query || '').trim() && (!s.selectedJourneyId || isMobile())));
     // (phones) a query keeps the bar open only while the box is in use: after a pick it folds back to the
     // mark and the box, the text kept (UI audit, UX 11)
     if ((s.query || '').trim() && document.activeElement === search) setOpen(true);

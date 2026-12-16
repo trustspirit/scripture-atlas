@@ -756,10 +756,23 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .ldr__sch { display: flex; align-items: center; gap: 4px; flex: none; min-height: 44px; padding: 0 16px; border-bottom: 1px solid var(--rule); font-size: 14.5px; font-weight: 700;
     text-decoration: underline; text-underline-offset: 3px; text-align: left; }
   html[data-surface="schematic"] .ldr__sch { display: none; }
+  .ldr__sch--head { display: none; }
+  /* every tap target in the drawer is at least 44px (a pick closes the drawer, so a near miss costs a reopen) */
+  .ldr .chip, .ldr .chip-all, .ldr .grp__link, .ldr .grp--toggle, .ldr .feat__b, .ldr .start__all { min-height: 44px; }
+  .ldr .filters { row-gap: 0; }
+  .ldr .grp__link { display: inline-flex; align-items: center; }
+  .ldr .prophet__chip { min-height: 44px; align-items: center; }
+  .ldr .prophet__stops { gap: 0; }
+  /* links inside running text keep their line; their hit area reaches 44px above and below the text */
+  .ldr .start__ex, .ldr .pc-ref--link { display: inline-block; padding: 12px 0; margin: -12px 0; background-clip: content-box; }
   /* held sideways (short screens): the chips stay one scrolling line so the list keeps most of the height */
   @media (max-height: 500px) {
-    .ldr .filters { flex-wrap: nowrap; overflow-x: auto; padding: 2px 16px; }
-    .ldr__sch { min-height: 44px; }
+    /* held sideways: the chips are one scrolling line and 몰몬경 개략도 joins the head row, so the list keeps
+       ~250 of the 340px */
+    .ldr .filters { flex-wrap: nowrap; overflow-x: auto; padding: 0 16px; }
+    .ldr .browse > .ldr__sch { display: none; }
+    .ldr__sch--head { display: flex; border-bottom: 0; padding: 0 12px; }
+    html[data-surface="schematic"] .ldr__sch--head { display: none; }
   }
 
   #map-tools { display: block; position: absolute; top: 60px; right: 10px; z-index: 9; }

@@ -53,11 +53,45 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
     button.setAttribute('aria-expanded', 'true');
     setInert(true);
     if (focus) drawer.focus({ preventScroll: true });
+    // one history entry for this layer (same URL): system Back closes the drawer
+    if (!entry) { history.pushState({ ...(history.state || {}), list: true }, '', location.href); entry = true; entryHref = location.href; }
   }
 
-  /** `restore`: put focus back where it was (default), or on 「목록」 when the drawer closed for a pick. */
-  function shut({ restore = true, pick = false } = {}) {
+  // ---- history: the drawer is one layer of the Back stack ----
+  // `entry`: the drawer's own entry is the current one. Closing by Back consumes it; closing otherwise steps
+  // back over it (that pop is swallowed), except for a pick: the entry then becomes the entry of what the
+  // pick opened (the card or journey writes its hash onto it), so Back from there returns to before.
+  let entry = false;
+  let entryHref = '';
+  let swallow = 0;
+  addEventListener('popstate', (e) => {
+    if (swallow) { swallow--; e.stopImmediatePropagation(); return; }
+    if (entry && !(e.state && e.state.list)) {
+      entry = false;
+      e.stopImmediatePropagation(); // the layer under it (selection, surface) is unchanged
+      shut({ fromHistory: true });
+    }
+  });
+  function leaveEntry(keep) {
+    if (!entry) return;
+    entry = false;
+    // the URL changed meanwhile (a search left the open journey): stepping back would bring the old one back
+    if (keep || location.href !== entryHref) {
+      const { list, ...st } = history.state || {};
+      history.replaceState(st, '', location.href);
+    } else { swallow++; history.back(); }
+  }
+
+  /**
+   * `restore`: put focus back where it was (default), or on 「목록」 when the drawer closed for a pick.
+   * `pick`: 'store' (the pick changed the selection: its history entry stays) or 'again' (a row already
+   * selected). A drawer the search box opened is dismissed (scrim, swipe, 닫기) without focusing the box
+   * again, which would bring the phone keyboard back: the bar folds and focus goes to 「목록」.
+   */
+  function shut({ restore = true, pick = false, fromHistory = false, dismiss = false } = {}) {
     if (!isOpen) return;
+    const bySearch = openedBy === 'search';
+    if (!fromHistory) leaveEntry(pick === 'store');
     isOpen = false;
     openedBy = null;
     delete document.documentElement.dataset.list;
@@ -66,7 +100,7 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
     setInert(false);
     const inside = drawer.contains(document.activeElement);
     drawer.inert = true;
-    if (pick) { button.focus({ preventScroll: true }); onPick(); }
+    if (pick || (dismiss && bySearch)) { onPick(); button.focus({ preventScroll: true }); }
     else if (restore || inside) {
       const to = returnTo && returnTo.isConnected && visible(returnTo) ? returnTo : button;
       to.focus({ preventScroll: true });
@@ -75,8 +109,8 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
   }
 
   button.addEventListener('click', () => (isOpen ? shut() : open()));
-  close.addEventListener('click', () => shut());
-  scrim.addEventListener('click', () => shut());
+  close.addEventListener('click', () => shut({ dismiss: true }));
+  scrim.addEventListener('click', () => shut({ dismiss: true }));
 
   // Tab stays in the top bar and the drawer while it is open.
   document.addEventListener('keydown', (e) => {
@@ -98,7 +132,7 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
   const PICKS = '.item, .sr__r, .prophet__chip, .feat__b, .ldr__sch';
   body.addEventListener('click', (e) => {
     if (!e.target.closest(PICKS)) return;
-    setTimeout(() => { if (isOpen) shut({ pick: true }); }, 0);
+    setTimeout(() => { if (isOpen) shut({ pick: 'again' }); }, 0);
   });
 
   // Swipe left closes; vertical drags stay the list's own scroll; sideways scrollers inside keep theirs.
@@ -139,7 +173,7 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
     drawer.classList.remove('is-dragging');
     const closes = swipeCloses({ dx, width: sw.width, velocity });
     sw = null;
-    if (closes) shut(); else drawer.style.transform = '';
+    if (closes) shut({ dismiss: true }); else drawer.style.transform = '';
   };
   drawer.addEventListener('touchend', touchEnd);
   drawer.addEventListener('touchcancel', touchEnd);
@@ -153,7 +187,7 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
     if (!isMobile()) return;
     const picked = (s.selectedPlaceId && s.selectedPlaceId !== p.selectedPlaceId) || (s.selectedJourneyId && s.selectedJourneyId !== p.selectedJourneyId)
       || (s.surface !== p.surface);
-    if (isOpen && picked) { shut({ pick: true }); return; }
+    if (isOpen && picked) { shut({ pick: 'store' }); return; }
     const q = (s.query || '').trim();
     if (q && q !== (p.query || '').trim() && !isOpen && document.activeElement === search) open({ by: 'search', focus: false });
     else if (!q && (p.query || '').trim() && isOpen && openedBy === 'search') shut({ restore: false });

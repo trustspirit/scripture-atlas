@@ -140,12 +140,19 @@ async function boot() {
 
   let browse = null;
   let enterSchematic = null;
+  // phones have no edge cue on the map: the schematic's permanent way in is this row in the drawer (owner,
+  // Task 43) — under the filters, or in the head row on a phone held sideways
+  const schRowEl = (cls) => {
+    const b = el('button', { class: cls, type: 'button' }, [el('span', { text: '몰몬경 개략도' }), el('span', { 'aria-hidden': 'true', text: '›' })]);
+    b.addEventListener('click', () => { if (enterSchematic) enterSchematic({}); });
+    return b;
+  };
   const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), isMobile });
   const { layersSlot } = top;
   // Phones: the list (tabs, filters, lists, search results) is a drawer from the left over the full map.
   const listDrawer = mountListDrawer({
     stage: $('stage'), topbar: $('topbar'), button: top.listBtn, search: top.search, store,
-    head: [modesEl(ds, index, store, 'modes--drawer')], onPick: top.fold,
+    head: [modesEl(ds, index, store, 'modes--drawer'), ...(sch ? [schRowEl('ldr__sch ldr__sch--head')] : [])], onPick: top.fold,
   });
   browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail, openList: () => listDrawer.open() });
   renderRuler($('ruler'), ds, index, store);
@@ -153,13 +160,15 @@ async function boot() {
     // the list part of the index moves into the drawer on phones, back above the journey detail elsewhere
     const browseEl = $('index').querySelector('.browse');
     const jdEl = $('index').querySelector('.jd');
-    // phones have no edge cue on the map: the schematic's permanent way in is this row (owner, Task 43)
     if (sch) {
-      const schRow = el('button', { class: 'ldr__sch', type: 'button' }, [el('span', { text: '몰몬경 개략도' }), el('span', { 'aria-hidden': 'true', text: '›' })]);
-      schRow.addEventListener('click', () => { if (enterSchematic) enterSchematic({}); });
-      browseEl.insertBefore(schRow, browseEl.querySelector('.list'));
+      browseEl.insertBefore(schRowEl('ldr__sch'), browseEl.querySelector('.list'));
     }
-    const placeList = () => { if (isMobile()) listDrawer.body.append(browseEl); else $('index').insertBefore(browseEl, jdEl); };
+    // (moved into the drawer, the list is drawn even behind an open journey: draw it now, not at the next change)
+    // on phones #index holds only the journey detail; the drawer is the list
+    const placeList = () => {
+      if (isMobile()) { listDrawer.body.append(browseEl); browse.refresh(); $('index').setAttribute('aria-label', '여정 상세'); }
+      else { $('index').insertBefore(browseEl, jdEl); $('index').setAttribute('aria-label', '여정과 장소 목록'); }
+    };
     onMobileChange(placeList);
     placeList();
   }

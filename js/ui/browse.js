@@ -576,11 +576,14 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   return {
     /** Keyboard from the search box: ↑↓ pick a result, Enter opens it. True when the key was used. */
     searchKey(e) {
-      if (!results.length || store.get().selectedJourneyId) return false;
+      // the results show behind an open journey only in the phone drawer
+      if (!results.length || (store.get().selectedJourneyId && !inDrawer())) return false;
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { active = stepActive(active, e.key === 'ArrowDown' ? 1 : -1, results.length); paintActive(); return true; }
       if (e.key === 'Enter' && active >= 0) { openResult(results[active]); return true; }
       return false;
     },
     hasResults: () => results.length > 0,
+    /** Draws the list again now (it just moved into the drawer, where it shows behind an open journey). */
+    refresh() { last = null; render(store.get()); },
   };
 }
