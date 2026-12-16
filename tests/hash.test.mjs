@@ -107,4 +107,18 @@ test('on-disk merge map: every survivor exists in its own kind, no retired id is
   for (const j of ds.journeys) for (const s of j.stops) assert.ok(!goneEvent.has(s.eventId) && !gonePlace.has(s.placeId), `${j.id} stop points at a merged id`);
   for (const e of ds.events) assert.ok(!gonePlace.has(e.placeId), `${e.id} points at a merged place`);
   for (const c of ds.saints) for (const p of c.placeIds || []) assert.ok(!gonePlace.has(p), `${c.id} points at a merged place`);
+  for (const s of ds.schematics) for (const a of s.arrivals || []) assert.ok(!gonePlace.has(a.origin), `schematic origin ${a.origin} is merged`);
+  const goneJourney = new Set(Object.keys(MERGED_IDS.journey));
+  for (const x of [...(ds.prophets || []), ...(ds.women || [])]) {
+    for (const id of x.eventIds || []) assert.ok(!goneEvent.has(id), `${x.id} names merged event ${id}`);
+    for (const id of x.journeyIds || []) assert.ok(!goneJourney.has(id), `${x.id} names merged journey ${id}`);
+  }
+  for (const j of ds.journeys) for (const id of j.related || []) assert.ok(!goneJourney.has(id), `${j.id} relates to merged ${id}`);
+});
+
+test('Task 44 links: 바벨 opens 바벨론, the 아브라함서 journey opens the merged 아브라함의 여정', () => {
+  assert.equal(parseHash('#place=babel').placeId, 'babylon');
+  assert.equal(parseHash('#journey=pgp-abraham').journeyId, 'ot-abraham');
+  assert.equal(resolveId('js-matthew-olivet', MERGED_IDS.event), 'olivet-discourse');
+  assert.equal(parseHash('#journey=babel').journeyId, 'babel');
 });

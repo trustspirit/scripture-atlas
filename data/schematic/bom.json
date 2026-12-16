@@ -277,7 +277,7 @@
       },
       {
         "journeyId": "bom-jaredites",
-        "origin": "babel",
+        "origin": "babylon",
         "area": [
           [16, -6],
           [50, -7],

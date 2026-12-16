@@ -6,6 +6,7 @@ import { womenErrors } from './women.js';
 import { parseJourneyDate } from './totals.js';
 import { proposalErrors } from './proposals.js';
 import { verseErrors } from './verses.js';
+import { collectionRuleErrors } from './collections.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
@@ -279,6 +280,8 @@ export function validate(ds) {
   if (ds.prophets !== undefined) errs.push(...prophetErrors(ds.prophets, { placeIds, eventIds, journeyIds }));
   // 여성들의 이야기 (Task 35): optional list; every id it names must exist.
   if (ds.women !== undefined) errs.push(...womenErrors(ds.women, { collectionIds, eventIds, journeyIds }));
+  // Collections by era (Task 44): no `pgp` / `dc` collection; PGP-grounded items sit in their era.
+  errs.push(...collectionRuleErrors({ collections, events, journeys }));
 
   return errs;
 }

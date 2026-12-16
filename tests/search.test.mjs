@@ -17,7 +17,7 @@ const ds = {
   saints: [{ id: 's1', volume: 4, chapter: 15, titleKo: '영원한 성약', year: [1840, 1841], placeIds: ['jerusalem'] }],
   hymns: [{ id: 'h1', titleKo: '예루살렘 찬가', titleEn: 'Jerusalem', numbers: { ko: 16 }, places: [{ placeId: 'jerusalem', kind: 'setting' }] }],
 };
-const all = new Set(['ot', 'nt', 'bom', 'pgp', 'history', 'saints', 'hymns']);
+const all = new Set(['ot', 'nt', 'bom', 'history', 'saints', 'hymns']);
 const st = (o = {}) => ({ collections: all, yearRange: null, query: '', ...o });
 
 test('results across types, places first, prefix matches first within a type', () => {
@@ -107,6 +107,41 @@ test('on disk: 교성 103 finds 시온 진영 and 교성 105 its Fishing River e
   const fr = q('교리와 성약 105편');
   assert.ok(fr.some(r => r.id === 'dc-fishing-river' && r.collection === 'history'));
   assert.ok(fr.some(r => r.id === 'dc-zions-camp'));
+});
+
+test('Pearl of Great Price books by name: 아브라함서, 모세서, 조셉 스미스—마태 / —역사, 값진 진주', async () => {
+  const { refQuery, refMatches, volumeQuery } = await import('../js/core/aliases.js');
+  assert.equal(refQuery('아브라함서'), '아브');
+  assert.equal(refQuery('아브라함서 2:20'), '아브 2:20');
+  assert.equal(refQuery('모세서 7'), '모세 7');
+  assert.equal(refQuery('조셉 스미스—마태'), '조마');
+  assert.equal(refQuery('조셉 스미스-역사 1:17'), '조역 1:17');
+  assert.equal(volumeQuery('값진 진주'), 'pgp');
+  assert.equal(volumeQuery('값진진주'), 'pgp');
+  assert.equal(volumeQuery('진주'), null);
+  assert.ok(refMatches('아브 2:18–19', '값진 진주'));
+  assert.ok(refMatches('조역 1:3', '값진 진주'));
+  assert.ok(!refMatches('창 12:4', '값진 진주'));
+  assert.ok(refMatches('모세 1:1–2', '모세서'));
+  assert.ok(!refMatches('모사 18:1', '모세서'));
+});
+
+test('on disk: the former 값진 진주 items are found by book name and sit in 구약, 신약 and 교회 역사', async () => {
+  const { loadAllFromDisk } = await import('./helpers.mjs');
+  const { withContent } = await import('../js/core/query.js');
+  const ds = withContent(loadAllFromDisk('.'));
+  const index = buildIndex(ds);
+  const q = (query) => searchResults(index, ds, { query, collections: new Set(ds.collections.map(c => c.id)), yearRange: null }, { limit: 200 });
+  const has = (query, id, collection) => assert.ok(q(query).some(r => r.id === id && r.collection === collection), `${query} → ${id}`);
+  has('아브라함서', 'abraham-shechem', 'ot');
+  has('아브라함서', 'ot-abraham', 'ot');
+  has('모세서', 'enoch-zion', 'ot');
+  has('조마', 'olivet-discourse', 'nt');
+  has('조셉 스미스—마태', 'olivet-discourse', 'nt');
+  has('조역', 'js-first-vision', 'history');
+  has('값진 진주', 'moses-vision-mountain', 'ot');
+  has('값진 진주', 'olivet-discourse', 'nt');
+  has('값진 진주', 'js-first-vision', 'history');
 });
 
 test('hymn numbers: 1985 Korean hymnbook "16장", Hymns—For Home and Church "1009번" (also found as "1009장")', () => {

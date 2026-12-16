@@ -13,11 +13,20 @@ const SURFACES = ['map', 'schematic'];
  * Add an entry whenever two items are merged; tests check every target exists and no old id is left.
  * The D&C → 교회 역사 move itself kept every id, so it needs no entry. Events are not deep-linked; their
  * map keeps the record for journey stops and future links.
+ * Task 44 (collections by era, no `pgp`): 바벨 is 바벨론; the 아브라함서 journey and its five same-story
+ * events are one with the 창세기 ones; 조셉 스미스—마태's Olivet event is one with 마 24.
  */
 export const MERGED_IDS = Object.freeze({
-  place: Object.freeze({}),
-  journey: Object.freeze({}),
-  event: Object.freeze({}),
+  place: Object.freeze({ babel: 'babylon' }),
+  journey: Object.freeze({ 'pgp-abraham': 'ot-abraham' }),
+  event: Object.freeze({
+    'abraham-ur-pgp': 'abraham-ur',
+    'abraham-haran-pgp': 'abraham-haran',
+    'abraham-shechem-pgp': 'abraham-shechem',
+    'abraham-bethel-pgp': 'abraham-bethel',
+    'abraham-egypt-pgp': 'abraham-egypt',
+    'js-matthew-olivet': 'olivet-discourse',
+  }),
 });
 
 /** The live id for `id` in one kind's map: its survivor when merged away (following chains), else `id`. */

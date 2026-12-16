@@ -1,3 +1,5 @@
+import { parseScriptureRef } from './refs.js';
+
 // Old or common spellings → the Church's official Korean form. Used only to match what people type
 // (search box); never shown, never written back to the data.
 export const ALIASES = [
@@ -35,12 +37,34 @@ export function normalizeQuery(query) {
   return q;
 }
 
+// Pearl of Great Price book names → the abbreviation the refs use (Task 44: its items now sit in 구약, 신약 and
+// 교회 역사, so "아브라함서" or "조셉 스미스—마태" finds them by their refs). Longest names first.
+const BOOK_NAMES = [
+  [/^조셉\s*스미스\s*[—–-]?\s*마태(?:복음)?/, '조마'],
+  [/^조셉\s*스미스\s*[—–-]?\s*역사/, '조역'],
+  [/^아브라함서/, '아브'],
+  [/^모세서/, '모세'],
+  [/^신앙\s*개조/, '신개'],
+];
+// A whole volume typed as the query: every ref into it matches ("값진 진주").
+const VOLUME_NAMES = [[/^값진\s*진주$/, 'pgp']];
+
 /**
- * A query naming a Doctrine and Covenants section in words ("교리와 성약 76편", "교리와성약 76") in the
- * abbreviated form the refs use ("교성 76"); any other query unchanged. Lower-cased like normalizeQuery.
+ * A query naming a Doctrine and Covenants section in words ("교리와 성약 76편", "교리와성약 76") or a Pearl of
+ * Great Price book ("아브라함서 2", "조셉 스미스—마태") in the abbreviated form the refs use ("교성 76",
+ * "아브 2", "조마"); any other query unchanged. Lower-cased like normalizeQuery.
  */
 export function refQuery(query) {
-  return normalizeQuery(query).replace(/^교리와\s*성약\s*(\d+)\s*편?/, '교성 $1').replace(/^교성\s*(\d+)\s*편?/, '교성 $1');
+  let q = normalizeQuery(query).replace(/^교리와\s*성약\s*(\d+)\s*편?/, '교성 $1').replace(/^교성\s*(\d+)\s*편?/, '교성 $1');
+  for (const [re, ab] of BOOK_NAMES) q = q.replace(re, ab);
+  return q;
+}
+
+/** The volume a query names as a whole ('pgp' for "값진 진주"), or null. */
+export function volumeQuery(query) {
+  const q = normalizeQuery(query);
+  const hit = VOLUME_NAMES.find(([re]) => re.test(q));
+  return hit ? hit[1] : null;
 }
 
 /**
@@ -48,6 +72,8 @@ export function refQuery(query) {
  * a longer number: "교성 10" is not "교성 105", and "5" is not "105".
  */
 export function refMatches(ref, query) {
+  const vol = volumeQuery(query);
+  if (vol) return (parseScriptureRef(ref) || {}).vol === vol;
   const q = refQuery(query);
   const s = String(ref || '').toLowerCase();
   if (!q) return false;

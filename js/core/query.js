@@ -1,5 +1,5 @@
 // Pure filtering/index helpers (no DOM).
-import { normalizeQuery } from './aliases.js';
+import { normalizeQuery, refMatches } from './aliases.js';
 
 function push(map, key, value) {
   if (!map.has(key)) map.set(key, []);
@@ -90,7 +90,9 @@ function matchesQuery(place, items, query) {
     ...items.saints.map(c => `${c.volume}권 ${c.chapter}장 ${c.titleKo}`),
     // Hymns linked here: Korean or English title, or the hymn number ("16장", "1009번").
     ...items.hymns.flatMap(h => [h.titleKo, h.titleEn, ...hymnNumberKeys(h)])];
-  return hay.some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q));
+  return hay.some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q))
+    // a book or volume by name ("아브라함서", "값진 진주") through the events' refs
+    || items.events.some(e => (e.refs || []).some(r => refMatches(r, query)));
 }
 
 /** `s` contains `q`; a query that starts with a digit must not start mid-number ("16장" is not in "116장"). */
@@ -130,7 +132,8 @@ export function placeCount(index, ds, state) {
 export function unplacedEvents(ds, state) {
   const q = normalizeQuery(state.query || '');
   return ds.events.filter(e => e.placeId === null && passes(e.collection, e.year, state)
-    && (!q || [e.title, ...(e.refs || [])].some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q))));
+    && (!q || [e.title, ...(e.refs || [])].some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q))
+      || (e.refs || []).some(r => refMatches(r, q))));
 }
 
 /** Journeys linked by `related`, in either direction (a journey lists the other, or the other lists it). */

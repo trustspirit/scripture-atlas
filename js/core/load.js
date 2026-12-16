@@ -3,7 +3,7 @@ import { LAZY_KEYS, mergeDetail, fileIndex } from './lazy.js';
 
 const REGIONS = ['levant', 'egypt-sinai', 'mesopotamia', 'arabia', 'mediterranean', 'north-america', 'latin-america', 'europe', 'africa', 'asia-pacific', 'unknown'];
 // Collections with their own events/journeys files (saints and hymns have their own data files).
-const ITEM_COLLECTIONS = ['ot', 'nt', 'bom', 'pgp', 'history'];
+const ITEM_COLLECTIONS = ['ot', 'nt', 'bom', 'history'];
 
 // Every data file the app reads, grouped by Dataset key.
 export const DATA_FILES = {

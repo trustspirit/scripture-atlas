@@ -1,5 +1,170 @@
 [
   {
+    "id": "js-birth-sharon",
+    "placeId": "sharon-vt",
+    "collection": "history",
+    "year": [
+      1805,
+      1805
+    ],
+    "title": "조셉 스미스의 출생",
+    "text": "조셉 스미스가 1805년 12월 23일 버몬트주 샤론에서 태어났다. BYU의 Holzapfel은 생가가 로열턴과 샤론의 경계에 걸쳐 있었다고 설명한다.",
+    "refs": [
+      "조역 1:3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GS86DE-PUGw",
+        "title": "Chapter 1: Joseph Smith and His Family: 1805-1820",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "js-palmyra-move",
+    "placeId": "palmyra-ny",
+    "collection": "history",
+    "year": [
+      1816,
+      1817
+    ],
+    "circa": true,
+    "title": "팔마이라로 이주",
+    "text": "조셉이 아홉 살 무렵 그의 부친이 가족과 함께 버몬트를 떠나 뉴욕주 팔마이라로 이사했다. 약 사 년 뒤 가족은 팔마이라 남쪽 맨체스터로 옮겼다. BYU의 Holzapfel은 부친이 1816년 여름에 먼저 떠나고 가족이 같은 해 뒤따랐다고 정리한다.",
+    "refs": [
+      "조역 1:3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 1장 “믿음으로 구하고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/01-ask-in-faith?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Holzapfel, \"The Early Years, 1805–19\" (영문)",
+        "url": "https://rsc.byu.edu/joseph-smith-prophet-seer/early-years-1805-19"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "GS86DE-PUGw",
+        "title": "Chapter 1: Joseph Smith and His Family: 1805-1820",
+        "channel": "The Church of Jesus Christ of Latter-day Saints",
+        "start": 94
+      }
+    ]
+  },
+  {
+    "id": "js-first-vision",
+    "placeId": "sacred-grove",
+    "collection": "history",
+    "year": [
+      1820,
+      1820
+    ],
+    "title": "첫번째 시현",
+    "text": "조셉이 1820년 이른 봄 숲으로 들어가 기도했고, 하나님 아버지와 아들이 나타나 그를 선지자로 부르셨다.",
+    "refs": [
+      "조역 1:14–17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 첫번째 시현",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/first-vision?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "-ylHvNW0cQ8",
+        "title": "하나님께 구하라",
+        "channel": "예수 그리스도 후기 성도 교회"
+      }
+    ]
+  },
+  {
+    "id": "js-cumorah-plates",
+    "placeId": "hill-cumorah-ny",
+    "collection": "history",
+    "year": [
+      1823,
+      1827
+    ],
+    "title": "쿠모라 산의 금판",
+    "text": "모로나이는 맨체스터 인근의 산에 판이 있다고 알렸고, 조셉은 해마다 그곳에서 모로나이를 만났다. 1827년 9월 22일 조셉이 판을 받았다. 경전 안내서는 이 산을 뉴욕 주 서부의 낮은 산으로 설명한다.",
+    "refs": [
+      "조역 1:51–54",
+      "조역 1:59"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 금판",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gold-plates?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 쿠모라 산",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/hill-cumorah?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 쿠모라 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cumorah-hill?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "uvR4QIquSr0",
+        "title": "제 1 장: 몰몬경이 나온 과정",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "YVIa8lnqejs",
+        "title": "Chapter 3: The Angel Moroni and the Gold Plates: 1823-1827",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "js-harmony-hale",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1825,
+      1827
+    ],
+    "circa": true,
+    "title": "하모니에서 에머 헤일을 만남",
+    "text": "조셉이 은광 일로 펜실베이니아주 하모니 인근에 머물며 아이잭 헤일의 집에 하숙했고, 그곳에서 에머 헤일을 처음 만났다. 두 사람은 1827년 1월 18일 결혼했다.",
+    "refs": [
+      "조역 1:56–57"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-harmony-revelations",
     "placeId": "harmony-pa",
     "collection": "history",

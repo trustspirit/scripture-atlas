@@ -12,13 +12,13 @@
       -1855
     ],
     "circa": true,
-    "summary": "갈대아인의 우르에서 하란, 가나안, 애굽을 거쳐 헤브론과 모리아 땅에 이르기까지 아브라함이 걸은 길. 연대는 대략값이다. 우르의 위치에는 이견이 있다(BYU의 Hoskisson은 시리아 북서부를 제안).",
+    "summary": "갈대아인의 우르에서 하란, 가나안, 애굽을 거쳐 헤브론과 모리아 땅에 이르기까지 아브라함이 걸은 길. 연대는 대략값이다. 우르의 위치에는 이견이 있다(BYU의 Hoskisson은 시리아 북서부를 제안). 아브라함서(아브 1–2장)도 우르에서 애굽까지의 같은 여정을 기록하며, 하란과 세겜 사이에서 옐손 땅을 지났다고 전한다. 옐손은 위치를 알 수 없다.",
     "certainty": "probable",
     "stops": [
       {
         "placeId": "ur",
         "eventId": "abraham-ur",
-        "note": "갈대아인의 우르 (창 11:28–31). 위치에는 이견이 있다.",
+        "note": "갈대아인의 우르 (창 11:28–31; 아브 1:1; 2:4). 위치에는 이견이 있다.",
         "certainty": "probable",
         "mode": "land",
         "via": [
@@ -40,7 +40,8 @@
       {
         "placeId": "haran",
         "eventId": "abraham-haran",
-        "note": "하란에 머묾 (창 11:31–32)",
+        "note": "하란에 머묾 (창 11:31–32). 아브라함서는 아브라함이 육십이 세에 하란을 떠났다고 기록한다 (아브 2:4–5, 14).",
+        "legNote": "옐손 땅에서 제단을 쌓음 (아브 2:16–17) · 옐손은 위치 미상",
         "mode": "land",
         "via": [
           [38.6, 36.8],
@@ -61,7 +62,7 @@
       {
         "placeId": "shechem",
         "eventId": "abraham-shechem",
-        "note": "세겜 땅 모레 상수리나무 (창 12:6–7)",
+        "note": "세겜 땅 모레 상수리나무 (창 12:6–7; 아브 2:18–19)",
         "mode": "land",
         "via": [
           [35.26, 32.06]
@@ -70,7 +71,7 @@
       {
         "placeId": "bethel",
         "eventId": "abraham-bethel",
-        "note": "벧엘 동쪽에 장막 (창 12:8)",
+        "note": "벧엘 동쪽에 장막 (창 12:8; 아브 2:20)",
         "mode": "land",
         "via": [
           [35.2, 31.75],
@@ -86,7 +87,7 @@
       {
         "placeId": "egypt",
         "eventId": "abraham-egypt",
-        "note": "기근을 피해 애굽으로 (창 12:10–20)",
+        "note": "기근을 피해 애굽으로 (창 12:10–20; 아브 2:21–25)",
         "certainty": "probable",
         "mode": "land",
         "via": [
@@ -206,7 +207,30 @@
       {
         "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서에서 옮겨온 사본 3",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/fac-3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 값진 진주 소개",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/introduction?lang=kor"
       }
+    ],
+    "videos": [
+      {"youtubeId": "juOavkIqNng", "title": "The Book of Abraham | Now You Know", "channel": "The Church of Jesus Christ of Latter-day Saints"}
     ]
   },
   {
