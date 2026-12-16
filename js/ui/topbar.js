@@ -70,11 +70,9 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   const cancel = el('button', { class: 'search__cancel', type: 'button', text: '취소' });
   search.addEventListener('input', () => {
     const query = search.value;
-    const s = store.get();
-    // A new search leaves the open journey (and, on phones where they share the sheet, the open card).
-    const patch = { query, queryLive: !!query.trim() };
-    if (query.trim() && s.selectedJourneyId && !s.player) Object.assign(patch, { selectedJourneyId: null, step: 0 });
-    store.set(patch);
+    // Typing keeps the open journey: the results show over it while the search is in use (queryLive,
+    // layout.js `search`), and picking a result or clearing the box returns to it (Task 47 re-review m-3).
+    store.set({ query, queryLive: !!query.trim() });
   });
   search.addEventListener('keydown', (e) => {
     if (e.isComposing) return;

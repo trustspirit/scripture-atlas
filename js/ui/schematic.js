@@ -517,7 +517,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // Tag positions chosen once per layout (see placeTags) and reused by every animation frame.
   let tagPos = new Map();
   const TAG_TRIES = [];
-  for (const gap of [8, 20, 34]) for (const f of [0.5, 0.36, 0.64, 0.24, 0.76]) for (const side of [1, -1]) TAG_TRIES.push({ f, side, gap });
+  for (const gap of [8, 20, 34, 50]) for (const f of [0.5, 0.36, 0.64, 0.24, 0.76, 0.12, 0.88]) for (const side of [1, -1]) TAG_TRIES.push({ f, side, gap });
+  const TAG_SLIDE = [0, -14, 14, -28, 28, -42, 42]; // px a tag may slide sideways when no spot beside its leg is clear
+  const TAG_SEA_K = 6; // a px² over a sea name costs this many over a place name (Task 47 re-review m-1)
 
   function durationTag(leg, stop, done) {
     if (!stop.duration) return null;
@@ -773,10 +775,11 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const obstacles = [];
     for (const n of svg.querySelectorAll('.sch-nodes text, .sch-badge, .sch-reg, .sch-sea')) { // seas too (Task 47 review m-2)
       const r = n.getBoundingClientRect();
-      if (r.width && r.height) obstacles.push(box(rel(r)));
+      // a sea name is lettered down the plate's edge, where a tag has room to step aside: it costs more
+      if (r.width && r.height) obstacles.push({ ...box(rel(r)), k: n.classList.contains('sch-sea') ? TAG_SEA_K : 1 });
     }
     obstacles.push(...overlayBoxes());
-    const hits = (b) => obstacles.reduce((sum, o) => sum + Math.max(0, Math.min(b.r, o.r) - Math.max(b.l, o.l)) * Math.max(0, Math.min(b.b, o.b) - Math.max(b.t, o.t)), 0);
+    const hits = (b) => obstacles.reduce((sum, o) => sum + (o.k || 1) * Math.max(0, Math.min(b.r, o.r) - Math.max(b.l, o.l)) * Math.max(0, Math.min(b.b, o.b) - Math.max(b.t, o.t)), 0);
     const items = [...svg.querySelectorAll('.sch-dur'), ...svg.querySelectorAll('.sch-dnote')];
     tagPos = new Map();
     for (const it of items) {
@@ -785,14 +788,15 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const isNote = it.classList.contains('sch-dnote');
       const w = Number(it.dataset.w), h = isNote ? 16 : 20;
       let best = null;
-      for (const tr of TAG_TRIES) {
-        const p = besideLeg(leg.ps, tr.f, tr.side, tr.gap, w, h);
+      // beside the leg first; on a small plate with no clear spot there, slid sideways along it
+      tries: for (const dx of TAG_SLIDE) for (const tr of TAG_TRIES) {
+        const p0 = besideLeg(leg.ps, tr.f, tr.side, tr.gap, w, h), p = { x: p0.x + dx, y: p0.y };
         const b = { l: p.x, t: p.y - h / 2, r: p.x + w, b: p.y + h / 2 };
         // inside the free area: not under the index, the card or the ruler
         const inside = b.l >= area.pad.left + 4 && b.r <= area.W - area.pad.right - 4 && b.t >= area.pad.top + 4 && b.b <= area.H - area.pad.bottom - 4;
-        const cost = hits(b) + (inside ? 0 : 1e6);
+        const cost = hits(b) + (inside ? 0 : 1e6) + Math.abs(dx) * 0.5;
         if (!best || cost < best.cost) best = { cost, p, b };
-        if (cost === 0) break;
+        if (cost === 0) break tries;
       }
       tagPos.set(isNote ? 'note' : leg.index, best.p);
       obstacles.push(best.b);
@@ -928,13 +932,17 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       .map(t => t.getBoundingClientRect()).filter(r => r.width && r.height)
       .map(r => ({ l: r.left - sb.left, t: r.top - sb.top, r: r.right - sb.left, b: r.bottom - sb.top }));
     const onText = (x, y) => texts.some(t => meets(box(x, y), t));
+    const textOver = (x, y) => { const b = box(x, y); return texts.reduce((a, t) => a + Math.max(0, Math.min(b.r, t.r) - Math.max(b.l, t.l)) * Math.max(0, Math.min(b.b, t.b) - Math.max(b.t, t.t)), 0); };
     const inside = ([x, y]) => x > 12 && y > 12 && x < area.W - 12 && y < area.H - 12;
     for (const m of ms) {
       if (bad(m.x, m.y) || onText(m.x, m.y)) {
-        const aside = [24, 36, 48].flatMap(r => Array.from({ length: 8 }, (_, i) => [m.x + r * Math.cos(i * Math.PI / 4), m.y + r * Math.sin(i * Math.PI / 4)]));
-        const along = m.line ? [0.7, 0.8, 0.9, 0.5, 0.4, 0.95].map(f => [m.line[0] + (m.line[2] - m.line[0]) * f, m.line[1] + (m.line[3] - m.line[1]) * f]) : [];
+        const aside = [24, 36, 48, 60, 72].flatMap(r => Array.from({ length: 16 }, (_, i) => [m.x + r * Math.cos(i * Math.PI / 8), m.y + r * Math.sin(i * Math.PI / 8)]));
+        const along = m.line ? [0.7, 0.8, 0.9, 0.5, 0.4, 0.95, 0.3, 0.2].map(f => [m.line[0] + (m.line[2] - m.line[0]) * f, m.line[1] + (m.line[3] - m.line[1]) * f]) : [];
         const spots = [[m.x, m.y], ...along, ...aside].filter(inside);
-        const spot = spots.find(([x, y]) => !bad(x, y) && !onText(x, y)) || spots.find(([x, y]) => !bad(x, y));
+        // no spot clear of all lettering (a tablet with the card open, Task 47 re-review m-2): the one that
+        // covers the least of it
+        const spot = spots.find(([x, y]) => !bad(x, y) && !onText(x, y))
+          || spots.filter(([x, y]) => !bad(x, y)).map(p => [p, textOver(...p)]).sort((a, b) => a[1] - b[1])[0]?.[0];
         if (spot) { [m.x, m.y] = spot; m.g.setAttribute('transform', `translate(${fmt(m.x)} ${fmt(m.y)})`); }
       }
       settled.push(m);

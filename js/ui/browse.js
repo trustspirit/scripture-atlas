@@ -343,8 +343,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const example = (q) => {
     const b = el('button', { class: 'start__ex', type: 'button', text: q });
     b.addEventListener('click', () => {
-      const s = store.get();
-      store.set({ query: q, queryLive: true, intro: false, ...(s.selectedJourneyId && !s.player ? { selectedJourneyId: null, step: 0 } : {}) });
+      store.set({ query: q, queryLive: true, intro: false });
       const i = document.querySelector('.search__input'); if (i) i.focus();
     });
     return b;
