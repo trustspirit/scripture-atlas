@@ -6853,7 +6853,7 @@
     ],
     "certainty": "known",
     "summary": "이스르엘 골짜기 북쪽의 잇사갈 성읍. 엘리사를 대접한 수넴 여인의 고향.",
-    "background": "열왕기하 4장은 엘리사가 수넴을 지날 때마다 한 귀한 여인의 집에 들러 음식을 먹었고, 여인과 남편이 담 위에 작은 방을 만들어 그를 머물게 했다고 기록한다. 아이가 죽자 여인은 갈멜 산으로 가서 엘리사를 찾았다(왕하 4:25). OpenBible은 수넴을 오늘날 이스라엘의 술람 마을로 본다.",
+    "background": "여호수아서는 수넴을 잇사갈 자손이 제비 뽑아 받은 땅의 성읍으로 기록한다(수 19:17–18). 사울 시대에 블레셋 사람들은 수넴에 진을 치고 사울은 길보아에 진을 쳤으며(삼상 28:4), 늙은 다윗 왕을 받들어 시중든 아비삭도 “수넴 여자”였다(왕상 1:3–4). OpenBible은 수넴을 오늘날 이스라엘의 술람 마을로 본다.",
     "photos": [
       {
         "file": "Sulam1.JPG",
@@ -6884,6 +6884,18 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 2~7장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/28?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/28?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/1?lang=kor"
       }
     ]
   },
@@ -6899,7 +6911,7 @@
     "certainty": "probable",
     "certaintyNote": "OpenBible의 최선 후보는 라스 엘-하루바 유적이고, 이름이 남은 아나타 마을이 그 북쪽 가까이에 있다.",
     "summary": "베냐민 땅의 제사장 성읍으로, 선지자 예레미야의 고향.",
-    "background": "예레미야서는 예레미야를 “베냐민 땅 아나돗의 제사장들 중 힐기야의 아들”로 소개한다(렘 1:1). 경전 안내서는 예레미야가 제사장의 가정에 태어나 주전 626~586년에 유다에서 예언했다고 설명한다. 바벨론 군대가 예루살렘을 에워싼 때에 예레미야는 아나돗에 있는 숙부의 아들 하나멜의 밭을 샀다(렘 32:6–15).",
+    "background": "아나돗은 베냐민 지파 가운데서 제사장 아론의 자손에게 준 성읍 가운데 하나였다(수 21:4, 17–18). 솔로몬 왕은 제사장 아비아달을 죽이지 않고 “네 고향 아나돗으로 가라”고 하며 돌려보냈다(왕상 2:26). 경전 안내서는 예레미야가 제사장의 가정에 태어나 주전 626~586년에 유다에서 예언했다고 설명한다.",
     "photos": [
       {
         "file": "Anata' Aerial photo.jpg",
@@ -6925,12 +6937,16 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/1?lang=kor"
       },
       {
-        "label": "교회 · 복음 자료실: 예레미야 32장",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/32?lang=kor"
-      },
-      {
         "label": "교회 · 경전 안내서: 예레미야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeremiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/2?lang=kor"
       }
     ]
   },
@@ -6946,7 +6962,7 @@
     "certainty": "probable",
     "certaintyNote": "민수기 13:21은 “하맛 어귀 르홉”이라 한다. OpenBible은 이 르홉을 벧르홉과 같은 곳으로 보고 레바논 베카 골짜기를 최선 후보로 들지만, 훌레 골짜기 위쪽도 후보다.",
     "summary": "열두 정탐꾼이 이른 가나안 땅의 북쪽 끝, 하맛 어귀의 성읍.",
-    "background": "민수기는 정탐꾼들이 신 광야에서부터 하맛 어귀 르홉에 이르기까지 땅을 정탐했다고 기록한다(민 13:21). 이 표현은 남쪽 끝에서 북쪽 끝까지 약속의 땅 전체를 둘러보았음을 보여 준다.",
+    "background": "민수기는 약속의 땅의 북쪽 경계가 호르 산에서 하맛 어귀에 이른다고 정한다(민 34:7–8). 르홉은 그 하맛 어귀에 있던 성읍이다. OpenBible이 같은 곳으로 보는 벧르홉은 단 자손이 차지한 라이스 가까운 골짜기에 있었고(삿 18:28), 다윗 시대에는 암몬 자손이 벧르홉 아람 사람의 보병을 고용했다(삼하 10:6).",
     "photos": [],
     "links": [],
     "modern": {
@@ -6963,6 +6979,18 @@
       {
         "label": "교회 · 복음 자료실: 민수기 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/34?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/10?lang=kor"
       }
     ]
   },

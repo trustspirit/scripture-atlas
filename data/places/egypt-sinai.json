@@ -797,7 +797,7 @@
     "certainty": "probable",
     "certaintyNote": "넓은 광야라 정해진 지점이 없다. 지도의 점은 OpenBible의 대표점이다.",
     "summary": "유대와 시내 사이의 광야. 모세가 이곳에서 열두 정탐꾼을 가나안으로 보냈다.",
-    "background": "성경 사전은 바란을 유대와 시내 사이의 사막으로, 시내 반도의 가운데를 이루는 땅이라고 설명한다. 모세는 바란 광야에서 정탐꾼들을 보냈고, 그들은 사십 일 뒤 바란 광야 가데스로 돌아와 보고했다(민 13:3, 25–26). 성경 지도 2에 바란 광야가 표시되어 있다.",
+    "background": "성경 사전은 바란을 유대와 시내 사이의 사막으로, 시내 반도의 가운데를 이루는 땅이라고 설명한다. 이스마엘이 거주한 곳도 바란 광야였고(창 21:21), 다윗은 사무엘이 죽은 뒤 바란 광야로 내려갔다(삼상 25:1). 성경 지도 2에 바란 광야가 표시되어 있다.",
     "photos": [],
     "links": [],
     "modern": {
@@ -822,6 +822,14 @@
       {
         "label": "교회 · 복음 자료실: 민수기 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/25?lang=kor"
       }
     ]
   },
@@ -837,7 +845,7 @@
     "certainty": "probable",
     "certaintyNote": "한국어 성경은 영문 Zin과 Sin을 모두 “신 광야”로 옮긴다. 이곳은 가데스가 있는 광야(Zin, 민 13:21; 20:1)이고, 만나를 받은 출애굽기 16장의 신 광야와는 다른 곳이다. 지도의 점은 OpenBible의 대표점이다.",
     "summary": "가나안 남쪽 경계의 광야. 가데스가 이 광야에 있었다.",
-    "background": "성경 사전은 가데스를 신 광야(Zin)에 있는 물이 많고 열매 맺는 곳으로 설명한다. 정탐꾼들은 이 광야에서부터 하맛 어귀 르홉까지 땅을 정탐했고(민 13:21), 출애굽 사십째 해 첫째 달에 온 회중이 이 광야에 이르러 가데스에 머물렀다(민 20:1). 성경 지도 2는 가데스바네아 가까이에 신 광야를 표시한다.",
+    "background": "성경 사전은 가데스를 신 광야(Zin)에 있는 물이 많고 열매 맺는 곳으로 설명한다. 민수기와 여호수아서는 신 광야를 약속의 땅과 유다 지파 땅의 남쪽 경계로 기록한다(민 34:3; 수 15:1–3). 성경 지도 2는 가데스바네아 가까이에 신 광야를 표시한다.",
     "photos": [
       {
         "file": "Avdat bei Ein Avdat 1.JPG",
@@ -875,8 +883,12 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
       },
       {
-        "label": "교회 · 복음 자료실: 민수기 20장",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=kor"
+        "label": "교회 · 복음 자료실: 민수기 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/34?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/15?lang=kor"
       }
     ]
   }
