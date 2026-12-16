@@ -6997,5 +6997,46 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
       }
     ]
+  },
+  {
+    "id": "machaerus",
+    "nameKo": "마게루스",
+    "nameEn": "Machaerus",
+    "kind": "site",
+    "coord": [
+      35.624167,
+      31.5675
+    ],
+    "certainty": "known",
+    "summary": "사해 북동쪽 베레아의 언덕 위 요새. 요세푸스는 침례 요한이 이곳에 갇혀 목 베임을 당했다고 기록한다.",
+    "background": "성경 사전은 마게루스를 사해 북동쪽 해안 위 베레아에 있던 요새로 설명한다. 신약전서에는 이름이 나오지 않지만, 요세푸스(『유대 고대사』 18.5.1–2)는 이곳을 침례 요한이 갇히고 목 베임을 당한 곳으로 언급한다. 성경 지도 11에 마게루스가 표시되어 있고, 지금도 유적이 남아 있다.",
+    "photos": [
+      {
+        "file": "02 Mukawir Mini Circuit - Seen From the Access Road - panoramio.jpg",
+        "author": "hikinginjordan",
+        "license": "CC BY-SA 3.0",
+        "caption": "진입로에서 본 무카위르(마게루스) 요새 언덕"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "무카위르",
+      "nameEn": "Mukawir",
+      "country": "요르단"
+    },
+    "sources": [
+      {
+        "label": "교회 · 성경 사전(영문): Machaerus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/machaerus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Machaerus (영문)",
+        "url": "https://en.wikipedia.org/wiki/Machaerus"
+      }
+    ]
   }
 ]
