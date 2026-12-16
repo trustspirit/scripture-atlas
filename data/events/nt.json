@@ -1000,13 +1000,6 @@
         "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
       }
-    ],
-    "videos": [
-      {
-        "youtubeId": "Un4OjuCgdus",
-        "title": "제 5 8 장: 시몬과 신권",
-        "channel": "예수 그리스도 교회"
-      }
     ]
   },
   {
@@ -4338,6 +4331,419 @@
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 10~15장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/29?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "first-disciples-bethabara",
+    "placeId": "bethany-beyond-jordan",
+    "collection": "nt",
+    "year": [
+      30,
+      30
+    ],
+    "circa": true,
+    "title": "요단 강 건너편 베다니의 첫 제자들",
+    "text": "침례 요한이 지나가시는 예수를 보고 “보라 하나님의 어린 양이로다”라고 하자, 그의 두 제자가 예수를 따랐다. 예수께서는 무엇을 구하느냐고 물으시고 “와서 보라”고 하셨다. 그 중 하나인 안드레는 형제 시몬을 데려왔고, 예수께서는 그를 장차 게바라 하리라 하셨다. 이튿날 갈릴리로 나가려 하시다가 빌립을 부르셨고, 빌립이 데려온 나다나엘은 나사렛에서 무슨 선한 것이 날 수 있느냐고 하다가 예수께서 무화과나무 아래 있던 자신을 보셨다는 말을 듣고 “당신은 하나님의 아들이시요 당신은 이스라엘의 임금이로소이다”라고 고백했다.",
+    "refs": [
+      "요 1:35–51"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/03?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "noblemans-son",
+    "placeId": "cana",
+    "collection": "nt",
+    "year": [
+      30,
+      31
+    ],
+    "circa": true,
+    "title": "왕의 신하의 아들",
+    "text": "예수께서 전에 물로 포도주를 만드신 갈릴리 가나에 다시 이르시자, 아들이 가버나움에서 죽게 된 왕의 신하가 와서 내려오셔서 고쳐 달라고 청했다. 예수께서는 “가라 네 아들이 살아 있다”고 하셨고, 그는 그 말씀을 믿고 갔다. 내려가는 길에 종들이 아이가 살아 있다고 알렸는데, 열기가 떨어진 때가 바로 예수께서 그 말씀을 하신 어제 일곱 시였다. 그와 온 집안이 믿었으며, 요한복음은 이것이 예수께서 유대에서 갈릴리로 오신 후 행하신 두 번째 표적이라고 적는다.",
+    "refs": [
+      "요 4:46–54"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한복음 2~4장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/06?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "WF2Iof213xY",
+        "title": "제 1 6 장: 왕의 신하의아들",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "centurions-servant",
+    "placeId": "capernaum",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "백부장의 종",
+    "text": "예수께서 가버나움에 들어가시자 한 백부장이 중풍병으로 몹시 괴로워하는 하인을 고쳐 주시기를 구했다. 누가복음은 그가 유대인의 장로들을 보내어 청했고, 장로들은 그가 민족을 사랑하여 회당을 지었다고 말했다고 기록한다. 백부장은 주께서 자기 집에 들어오시는 것을 감당하지 못하겠으니 말씀만 하시면 하인이 낫겠다고 했다. 예수께서는 놀랍게 여기시며 “이스라엘 중 아무에게서도 이만한 믿음을 보지 못하였노라”고 하셨고, 그 즉시 하인이 나았다.",
+    "refs": [
+      "마 8:5–13",
+      "눅 7:1–10"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 백부장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/centurion?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 8장; 마가복음 2~4장; 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/09?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-forgiven-simon",
+    "placeId": "galilee",
+    "collection": "nt",
+    "year": [
+      30,
+      32
+    ],
+    "circa": true,
+    "title": "바리새인 시몬의 집에서 용서받은 여인",
+    "text": "한 바리새인이 예수를 집에 청했을 때, 그 동네에서 죄를 지은 한 여자가 향유 담은 옥합을 가지고 와서 울며 눈물로 예수의 발을 적시고 머리털로 닦고 입맞추며 향유를 부었다. 속으로 예수를 의심한 시몬에게 예수께서는 오백 데나리온과 오십 데나리온을 탕감받은 두 사람의 비유를 들려주시고, “그의 많은 죄가 사하여졌도다 이는 그의 사랑함이 많음이라 사함을 받은 일이 적은 자는 적게 사랑하느니라”고 하셨다. 그리고 여자에게 “네 믿음이 너를 구원하였으니 평안히 가라”고 하셨다. 누가복음은 이 동네의 이름을 밝히지 않으나, 가버나움과 나인에 이어지는 갈릴리 사역 가운데 이 일을 기록한다.",
+    "refs": [
+      "눅 7:36–50"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/7?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 8장; 마가복음 2~4장; 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/09?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "fm_-3H8mJRM",
+        "title": "제 2 6 장: 예수님이 한 여인을용서하심",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bread-of-life",
+    "placeId": "capernaum",
+    "collection": "nt",
+    "year": [
+      31,
+      32
+    ],
+    "circa": true,
+    "title": "가버나움 회당의 생명의 떡 설교",
+    "text": "오천 명을 먹이신 이튿날, 무리가 배를 타고 가버나움으로 예수를 찾아왔다. 예수께서는 그들이 떡을 먹고 배부른 까닭에 찾는다고 하시며 썩을 양식이 아니라 영생하도록 있는 양식을 위하여 일하라고 하셨다. 광야의 만나를 말하는 그들에게 “나는 생명의 떡이니 내게 오는 자는 결코 주리지 아니할 터이요 나를 믿는 자는 영원히 목마르지 아니하리라”고 하셨다. 요한복음은 이 말씀을 예수께서 가버나움 회당에서 가르치셨다고 적는다. 이 말씀이 어렵다며 많은 제자가 떠나가자, 베드로는 “주여 영생의 말씀이 주께 있사오니 우리가 누구에게로 가오리이까”라고 대답했다(요 6:66–68).",
+    "refs": [
+      "요 6:24–59"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/6?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 14장; 마가복음 6장; 요한복음 5~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/13?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "UIaX1jTtk84",
+        "title": "[성경 이야기 비디오] 내가 곧 생명의 떡이니라 | 신약전서",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "yYitsYuWXXY",
+        "title": "제 3 0 장: 생명의 떡",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "feast-of-tabernacles",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      32,
+      32
+    ],
+    "circa": true,
+    "title": "초막절의 성전 가르침",
+    "text": "유대인들이 죽이려 하였으므로 예수께서는 초막절에 드러나지 않게 예루살렘에 올라가셨다가, 명절의 중간에 성전에 올라가 가르치셨다. 배우지 않았는데 어떻게 글을 아느냐고 놀라는 유대인들에게 “내 교훈은 내 것이 아니요 나를 보내신 이의 것이니라 사람이 하나님의 뜻을 행하려 하면 이 교훈이 하나님께로부터 왔는지 내가 스스로 말함인지 알리라”고 하셨다. 명절 끝날 큰 날에는 서서 “누구든지 목마르거든 내게로 와서 마시라”고 외치셨고, 요한복음은 이것이 믿는 자들이 받을 성령을 가리켜 하신 말씀이라고 설명한다.",
+    "refs": [
+      "요 7:14–39"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/7?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 요한복음 7~10장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "seventy-sent",
+    "placeId": null,
+    "collection": "nt",
+    "year": [
+      32,
+      33
+    ],
+    "circa": true,
+    "title": "칠십 인을 보내심",
+    "text": "주께서 따로 칠십 인을 세우사 친히 가시려는 각 동네와 지역으로 둘씩 앞서 보내시며 “추수할 것은 많되 일꾼이 적으니”라고 하셨다. 전대나 배낭이나 신발을 가지지 말고, 영접하는 집에 유하며 병자들을 고치고 하나님의 나라가 가까이 왔다고 전하라고 하셨다. 칠십 인은 기뻐하며 돌아와 주의 이름이면 귀신들도 항복한다고 보고했고, 예수께서는 “귀신들이 너희에게 항복하는 것으로 기뻐하지 말고 너희 이름이 하늘에 기록된 것으로 기뻐하라”고 하셨다. 누가복음은 그들을 보내신 곳과 돌아온 곳을 밝히지 않는다.",
+    "refs": [
+      "눅 10:1–12",
+      "눅 10:16–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/10?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 칠십인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/seventy?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 18장; 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "widows-mite",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "과부의 두 렙돈",
+    "text": "예수께서 성전의 헌금함을 대하여 앉으사 무리가 돈 넣는 것을 보셨다. 여러 부자는 많이 넣었으나, 한 가난한 과부는 두 렙돈 곧 한 고드란트를 넣었다. 예수께서 제자들을 불러 “이 가난한 과부는 헌금함에 넣는 모든 사람보다 많이 넣었도다”라고 하시고, 그들은 다 그 풍족한 중에서 넣었으나 이 과부는 그 가난한 중에서 자기의 모든 소유 곧 생활비 전부를 넣었다고 하셨다.",
+    "refs": [
+      "막 12:41–44",
+      "눅 21:1–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마가복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/21?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 조셉 스미스—마태 1장; 마태복음 24~25장; 마가복음 12~13장; 누가복음 21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/21?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "7KbYxjEGqQA",
+        "title": "[성경 이야기 비디오] 두 렙돈을 가진 과부의 헌금 | 신약전서",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "vvo7qQ4DWBk",
+        "title": "제 4 5 장: 과부의 두 렙돈",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "matthias-chosen",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "맛디아를 택함",
+    "text": "예수께서 승천하신 뒤 약 백이십 명이 모였을 때, 베드로가 일어나 유다가 버린 직무를 대신할 사람을 세워야 한다고 말했다. 그 사람은 요한의 침례로부터 주께서 올려져 가신 날까지 항상 함께 다니던 사람 중에서 예수께서 부활하심을 증언할 자여야 했다. 그들은 바사바라고도 하는 요셉과 맛디아 두 사람을 내세우고 “뭇 사람의 마음을 아시는 주여”라고 기도한 뒤 제비를 뽑았고, 맛디아가 열한 사도의 수에 들어갔다.",
+    "refs": [
+      "행 1:15–26"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 맛디아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/matthias?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Matthias",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/matthias?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ananias-sapphira",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      34
+    ],
+    "circa": true,
+    "title": "아나니아와 삽비라",
+    "text": "믿는 무리가 재산을 팔아 사도들의 발 앞에 두던 때에, 아나니아와 그의 아내 삽비라는 소유를 팔고 그 값에서 얼마를 감추었다. 베드로는 “네가 성령을 속이고 땅 값 얼마를 감추었느냐”고 묻고, 땅은 팔기 전에도 판 후에도 그의 것이었다며 사람에게 거짓말한 것이 아니요 하나님께 한 것이라고 말했다. 아나니아는 엎드러져 혼이 떠났고, 세 시간쯤 뒤 들어와 같은 거짓말을 한 삽비라도 그러했다. 온 교회와 이 일을 듣는 사람들이 다 크게 두려워했다.",
+    "refs": [
+      "행 5:1–11"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ananias",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ananias?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "apostles-freed-prison",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      34
+    ],
+    "circa": true,
+    "title": "천사가 사도들을 옥에서 풂",
+    "text": "대제사장과 사두개인의 당파가 시기하여 사도들을 옥에 가두었으나, 주의 사자가 밤에 옥문을 열고 그들을 끌어내어 성전에 서서 이 생명의 말씀을 다 백성에게 말하라고 했다. 공회는 옥이 든든하게 잠겼는데 아무도 없다는 보고를 받았고, 성전에서 가르치던 사도들을 다시 잡아왔다. 대제사장이 이 이름으로 가르치지 말라고 엄금하지 않았느냐고 하자 베드로와 사도들은 “사람보다 하나님께 순종하는 것이 마땅하니라”고 대답했다. 율법교사 가말리엘은 이 일이 사람에게서 났으면 무너질 것이요 하나님께로부터 났으면 무너뜨릴 수 없다며 버려 두라고 권했고, 사도들은 채찍질을 당하고 풀려나 그 이름을 위하여 능욕 받는 일에 합당한 자로 여기심을 기뻐했다.",
+    "refs": [
+      "행 5:17–42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/5?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "simon-magus",
+    "placeId": "samaria",
+    "collection": "nt",
+    "year": [
+      34,
+      35
+    ],
+    "circa": true,
+    "title": "사마리아의 마술사 시몬",
+    "text": "사마리아가 하나님의 말씀을 받았다는 소식을 들은 예루살렘의 사도들은 베드로와 요한을 보냈다. 그곳 사람들은 주 예수의 이름으로 침례만 받았을 뿐 아직 성령을 받지 못했으므로, 두 사도가 기도하고 안수하자 성령을 받았다. 빌립에게 침례를 받은 마술사 시몬이 이를 보고 돈을 드리며 그 권능을 달라고 하자, 베드로는 “네가 하나님의 선물을 돈 주고 살 줄로 생각하였으니 네 은과 네가 함께 망할지어다”라고 하고 이 악함을 회개하고 주께 기도하라고 했다.",
+    "refs": [
+      "행 8:14–24"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Simon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/simon?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "Un4OjuCgdus",
+        "title": "제 5 8 장: 시몬과 신권",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "apollos-ephesus",
+    "placeId": "ephesus",
+    "collection": "nt",
+    "year": [
+      52,
+      53
+    ],
+    "circa": true,
+    "title": "에베소의 아볼로",
+    "text": "알렉산드리아에서 난 유대인 아볼로가 에베소에 이르렀다. 그는 언변이 좋고 성경에 능통하여 예수에 관한 것을 자세히 가르쳤으나 요한의 침례만 알았다. 회당에서 담대히 말하는 그를 브리스길라와 아굴라가 데려다가 하나님의 도를 더 정확하게 풀어 주었다. 아볼로가 아가야로 건너가고자 하자 형제들이 편지를 써 주었고, 그는 성경으로써 예수는 그리스도라고 공중 앞에서 힘있게 증언했다. 바울은 뒤에 고린도 성도들에게 “나는 심었고 아볼로는 물을 주었으되 오직 하나님께서 자라나게 하셨나니”라고 썼다(고전 3:6).",
+    "refs": [
+      "행 18:24–28"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 고린도전서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Apollos",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/apollos?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/30?lang=kor"
       }
     ]
   }

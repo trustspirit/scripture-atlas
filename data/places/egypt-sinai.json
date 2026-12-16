@@ -40,6 +40,9 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/13?lang=kor"
       }
     ],
+    "seeAlso": [
+      "alexandria"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -1027,6 +1030,58 @@
       {
         "label": "교회 · 성경 지도 9. 구약의 세계",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "alexandria",
+    "nameKo": "알렉산드리아",
+    "nameEn": "Alexandria",
+    "kind": "city",
+    "coord": [
+      29.8965,
+      31.1825
+    ],
+    "certainty": "known",
+    "summary": "알렉산더 대왕이 세운 애굽의 항구 도시. 아볼로의 고향.",
+    "background": "성경 사전에 따르면 알렉산드리아는 주전 332년 알렉산더 대왕이 세운 애굽의 헬라 수도로, 곧 상업과 학문의 중심지가 되었고 그 도서관은 세상에서 가장 컸다. 유대인이 많이 정착했으며, 그들을 위해 구약전서의 헬라어 번역(칠십인역)이 만들어졌다. 예루살렘에는 알렉산드리아 사람들의 회당이 있었고(행 6:9), 바울은 로마로 가는 길에 무라에서 이 도시의 배를 탔다(행 27:6).",
+    "photos": [
+      {
+        "file": "A view of Alexandria from the Citadel of Qaitbay.jpg",
+        "author": "Slyronit",
+        "license": "CC BY-SA 4.0",
+        "caption": "카이트베이 성채에서 본 알렉산드리아 동항"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "알렉산드리아",
+      "nameEn": "Alexandria",
+      "country": "이집트"
+    },
+    "seeAlso": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Alexandria",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/alexandria?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
       }
     ]
   }

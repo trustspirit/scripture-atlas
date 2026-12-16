@@ -26,6 +26,9 @@
       }
     ],
     "links": [],
+    "seeAlso": [
+      "cilicia"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -327,6 +330,9 @@
     ],
     "photos": [],
     "links": [],
+    "seeAlso": [
+      "lycaonia"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -377,6 +383,9 @@
     ],
     "photos": [],
     "links": [],
+    "seeAlso": [
+      "lycaonia"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -466,6 +475,9 @@
       }
     ],
     "links": [],
+    "seeAlso": [
+      "mysia"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -729,6 +741,9 @@
       }
     ],
     "links": [],
+    "seeAlso": [
+      "achaia"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -792,6 +807,9 @@
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 16~21장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/30?lang=kor"
       }
+    ],
+    "seeAlso": [
+      "asia"
     ],
     "sources": [
       {
@@ -1963,5 +1981,243 @@
       "country": "이탈리아",
       "note": "추정 위치"
     }
+  },
+  {
+    "kind": "region",
+    "certainty": "known",
+    "links": [],
+    "id": "asia",
+    "nameKo": "아시아",
+    "nameEn": "Asia",
+    "coord": [
+      28.3,
+      38.4
+    ],
+    "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다. 신약의 아시아는 오늘날의 아시아 대륙이 아니라 로마의 한 속주다.",
+    "summary": "소아시아 서부의 로마 속주. 에베소가 그 중심 도시였다.",
+    "background": "성경 사전에 따르면 신약의 아시아는 무시아·루디아·가리아와 브루기아 일부, 그리고 가까운 섬들을 포함한 로마 속주로, 오늘날 튀르키예의 서부에 해당하며 에베소가 수도였다. 오순절에 예루살렘에 모인 사람들 가운데 아시아에서 온 이들도 있었다(행 2:9). 요한계시록의 일곱 교회도 모두 이 속주에 있었다(계 1:4, 11).",
+    "photos": [],
+    "modern": {
+      "nameKo": "튀르키예 서부 (에게 해 연안)",
+      "nameEn": "Western Anatolia",
+      "country": "튀르키예"
+    },
+    "seeAlso": [
+      "ephesus"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Asia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/asia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한계시록 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "kind": "region",
+    "certainty": "known",
+    "links": [],
+    "id": "achaia",
+    "nameKo": "아가야",
+    "nameEn": "Achaia",
+    "coord": [
+      22.54,
+      38.72
+    ],
+    "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다.",
+    "summary": "그리스 남부의 로마 속주. 고린도가 그 중심 도시였다.",
+    "background": "성경 사전은 아가야를 신약 시대에 그리스 남부를 이루던 로마 속주로 설명한다. 바울이 고린도에 있을 때 갈리오가 아가야 총독이었고(행 18:12), 고린도후서는 “온 아가야에 있는 모든 성도”에게도 보낸 편지다(고후 1:1). 마게도냐와 아가야의 성도들은 예루살렘의 가난한 성도들을 위하여 연보를 했다(롬 15:26).",
+    "photos": [],
+    "modern": {
+      "nameKo": "그리스 남부 (펠로폰네소스 일대)",
+      "nameEn": "Southern Greece",
+      "country": "그리스"
+    },
+    "seeAlso": [
+      "corinth"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Achaia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/achaia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 로마서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 고린도후서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "kind": "region",
+    "certainty": "known",
+    "links": [],
+    "id": "cilicia",
+    "nameKo": "길리기아",
+    "nameEn": "Cilicia",
+    "coord": [
+      35.3,
+      37
+    ],
+    "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치(추쿠로바 평야)다.",
+    "summary": "소아시아 남동부의 지방. 바울이 태어난 다소가 그 수도였다.",
+    "background": "성경 사전은 길리기아를 소아시아 남동부의 지방으로, 타우루스 산맥이 갑바도기아와 갈라놓았고 그 고개가 길리기아 관문으로 알려졌다고 설명한다. 그 수도 다소는 바울의 고향이었다(행 21:39). 길리기아에는 유대인이 많이 살았고(행 6:9), 바울은 회심 후 수리아와 길리기아 지방에 이르렀으며(갈 1:21), 2차 여행 때 다시 이곳의 교회들을 견고하게 했다(행 15:41).",
+    "photos": [
+      {
+        "file": "Tarsus 04 1988 tertiäres Hügelland.jpg",
+        "author": "Volker Höhfeld",
+        "license": "CC BY-SA 4.0",
+        "caption": "다소 평야(추쿠로바)를 내려다본 길리기아의 구릉지"
+      }
+    ],
+    "modern": {
+      "nameKo": "튀르키예 남부 (메르신·아다나 일대)",
+      "nameEn": "Mersin and Adana, southern Türkiye",
+      "country": "튀르키예"
+    },
+    "seeAlso": [
+      "tarsus"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Cilicia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cilicia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 갈라디아서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "kind": "region",
+    "certainty": "known",
+    "links": [],
+    "id": "mysia",
+    "nameKo": "무시아",
+    "nameEn": "Mysia",
+    "coord": [
+      28.5,
+      40
+    ],
+    "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다.",
+    "summary": "아시아 속주의 북부 지방. 바울 일행이 전도하지 않고 지나 드로아로 내려간 곳.",
+    "background": "성경 사전은 무시아를 로마의 아시아 속주 북부를 이루던 지방으로 설명한다. 2차 여행 때 바울과 실라와 디모데는 성령이 아시아에서 말씀을 전하지 못하게 하시자 비두니아로 가려 했으나 예수의 영이 허락하지 않아, 무시아를 지나 해안의 드로아로 내려갔다(행 16:6–8). 드로아에서 바울은 마게도냐 사람의 환상을 보았다.",
+    "photos": [],
+    "modern": {
+      "nameKo": "튀르키예 북서부 (발르케시르·브루사 일대)",
+      "nameEn": "Balıkesir and Bursa, northwestern Türkiye",
+      "country": "튀르키예"
+    },
+    "seeAlso": [
+      "troas"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mysia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mysia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "kind": "region",
+    "certainty": "known",
+    "links": [],
+    "id": "lycaonia",
+    "nameKo": "루가오니아",
+    "nameEn": "Lycaonia",
+    "coord": [
+      33,
+      38
+    ],
+    "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다.",
+    "summary": "소아시아 중남부의 지방. 루스드라와 더베가 이곳의 성이었다.",
+    "background": "성경 사전은 루가오니아를 이고니온·루스드라·더베가 있던 소아시아의 지방으로 설명한다. 바울과 바나바는 이고니온에서 쫓겨 “루가오니아의 두 성 루스드라와 더베와 그 근방”으로 갔다(행 14:6). 루스드라의 무리는 루가오니아 방언으로 소리 질렀는데, 성경 사전은 그들이 바울과 바나바가 말하는 헬라어도 알아들었다고 설명한다(행 14:11).",
+    "photos": [],
+    "modern": {
+      "nameKo": "튀르키예 중남부 (코니아 일대)",
+      "nameEn": "Konya region, south-central Türkiye",
+      "country": "튀르키예"
+    },
+    "seeAlso": [
+      "lystra",
+      "derbe"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Lycaonia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/lycaonia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      }
+    ]
   }
 ]

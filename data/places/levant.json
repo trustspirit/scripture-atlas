@@ -807,6 +807,9 @@
       }
     ],
     "links": [],
+    "seeAlso": [
+      "phoenicia"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -866,6 +869,9 @@
       }
     ],
     "links": [],
+    "seeAlso": [
+      "phoenicia"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -7507,6 +7513,60 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "kind": "region",
+    "certainty": "known",
+    "links": [],
+    "id": "phoenicia",
+    "nameKo": "베니게",
+    "nameEn": "Phoenicia",
+    "coord": [
+      35.45,
+      33.65
+    ],
+    "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치(레바논 해안 중부)다.",
+    "summary": "지중해 동쪽 해안 지방. 두로와 시돈이 그 큰 성들이었다.",
+    "background": "성경 사전은 베니게를 블레셋 땅에서 오론테스 강 어귀까지 이어진 해안 지방으로, 그 백성은 히브리어와 아주 가까운 말을 쓰는 큰 무역 민족이었다고 설명한다. 이스라엘은 이 땅을 정복하지 못했으나 다윗·솔로몬·아합 같은 왕들이 무역을 위해 그들과 동맹을 맺었다. 스데반의 일로 흩어진 제자들은 베니게까지 이르렀고(행 11:19), 바울과 바나바는 예루살렘 공회로 가는 길에 베니게와 사마리아를 지나며 이방인들이 돌아온 일을 전했다(행 15:3).",
+    "photos": [
+      {
+        "file": "Columns at Al Mina site, Tyre, Lebanon.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "caption": "두로 알미나 유적의 열주 거리"
+      }
+    ],
+    "modern": {
+      "nameKo": "레바논 해안",
+      "nameEn": "Lebanese coast",
+      "country": "레바논"
+    },
+    "seeAlso": [
+      "tyre",
+      "sidon"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Phoenicia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/phoenicia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
       }
     ]
   }
