@@ -810,6 +810,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
    */
   const LABEL_SIDES = ['r', 'l', 'b', 't'];
   const FOCUS_SIDES = [...LABEL_SIDES, 'bl', 'br', 'tl', 'tr'];
+  const FOCUS_NUDGE = [0, -6, 6, -12, 12]; // px up or down a side may shift for the chosen place's name
   const LABEL_SIDE_COST = 40; // px² of overlap a name would rather take than leave its own side
   const LABEL_QUIET_K = 1.6;
   function settleLabels() {
@@ -819,10 +820,11 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const rel = (r, p = 0) => ({ l: r.left - sb.left - p, t: r.top - sb.top - p, r: r.right - sb.left + p, b: r.bottom - sb.top + p });
     const mine = new Set(lbls);
     const fixed = [...overlayBoxes()];
+    const seas = []; // sea names (lettered down the plate's sides): a name keeps a clear gap from them
     for (const n of svg.querySelectorAll('text')) {
       if (mine.has(n)) continue;
       const r = n.getBoundingClientRect();
-      if (r.width && r.height) fixed.push(rel(r, 1));
+      if (r.width && r.height) (n.classList.contains('sch-sea') ? seas : fixed).push(rel(r, n.classList.contains('sch-sea') ? 5 : 1));
     }
     // numbered relation markers of the chosen place (their digits alone are smaller than the square)
     for (const m of svg.querySelectorAll('.sch-rel rect')) { const r = m.getBoundingClientRect(); if (r.width) fixed.push(rel(r, 2)); }
@@ -863,18 +865,22 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const crowd = (b) => {
         let c = 0;
         for (const o of placed) c += ov(b, o) * 3;
-        for (const o of fixed) c += ov(b, o) * 2;
+        // the chosen place's name has the most sides to try: it keeps off all plate lettering
+        for (const o of fixed) c += ov(b, o) * (it.focus ? 20 : 2);
+        for (const o of seas) c += ov(b, o) * 20;
         for (const o of glyphs) if (o.g !== g) c += ov(b, o) * 2;
         const out = Math.max(0, 4 - b.l) + Math.max(0, b.r - (area.W - 4)) + Math.max(0, 4 - b.t) + Math.max(0, b.b - (area.H - 4));
         return c + out * bb.height * 4;
       };
       const pick = (w) => {
         let best = null;
-        for (const side of [it.side, ...(it.focus ? FOCUS_SIDES : LABEL_SIDES).filter(x => x !== it.side)]) {
-          const p = at(side), b = boxAt(p, w), c = crowd(b);
-          const cost = c + (side === it.side ? 0 : LABEL_SIDE_COST);
-          if (!best || cost < best.cost) best = { cost, c, p, b };
-          if (cost === 0) break;
+        outer: for (const side of [it.side, ...(it.focus ? FOCUS_SIDES : LABEL_SIDES).filter(x => x !== it.side)]) {
+          for (const dy of it.focus ? FOCUS_NUDGE : [0]) {
+            const p0 = at(side), p = { ...p0, y: p0.y + dy }, b = boxAt(p, w), c = crowd(b);
+            const cost = c + (side === it.side ? 0 : LABEL_SIDE_COST) + Math.abs(dy);
+            if (!best || cost < best.cost) best = { cost, c, p, b };
+            if (c === 0) break outer;
+          }
         }
         return best;
       };
