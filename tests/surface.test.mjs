@@ -71,3 +71,18 @@ test('a deep link settles on the view its selection needs', () => {
   assert.equal(settleInitial(st({ surface: 'schematic', selectedPlaceId: 'tishbe' }), ctx), null);
   assert.equal(settleInitial(st({ surface: 'schematic', selectedPlaceId: 'zarahemla' }), ctx), null);
 });
+
+test('opening another journey closes the open place card unless the same update picks a place', () => {
+  const prev = { ...base, selectedPlaceId: 'jerusalem' };
+  assert.deepEqual(run(prev, { selectedJourneyId: 'paul-journey-1', step: 0, player: false }), { selectedPlaceId: null });
+  const during = { ...base, selectedJourneyId: 'paul-journey-1', selectedPlaceId: 'jerusalem' };
+  assert.deepEqual(run(during, { selectedJourneyId: 'bom-lehi-arabia', step: 0 }), { selectedPlaceId: null });
+  assert.deepEqual(run(prev, { selectedJourneyId: 'paul-journey-1', selectedPlaceId: 'jerusalem' }), {});
+});
+
+test('picking a place inside the open journey keeps the journey', () => {
+  const prev = { ...base, selectedJourneyId: 'paul-journey-1', step: 1 };
+  assert.deepEqual(run(prev, { selectedPlaceId: 'jerusalem', player: false }), {});
+  const again = { ...prev, selectedPlaceId: 'jerusalem' };
+  assert.deepEqual(run(again, { selectedJourneyId: 'paul-journey-1', step: 0 }), {});
+});
