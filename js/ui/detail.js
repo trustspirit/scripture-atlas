@@ -129,7 +129,7 @@ function copyLinkButton() {
 }
 
 /**
- * Drawer header (d1): kicker (colour square + "장소 · 신약전서"), 링크 복사 and a borderless × on one line.
+ * Drawer header (d1): kicker (colour square + "장소 · 신약"), 링크 복사 and a borderless × on one line.
  * On phones it is the sheet's drag handle area too.
  */
 export function drawerBar(kind, col, onClose, closeLabel, { copy = true } = {}) {

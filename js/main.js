@@ -132,7 +132,7 @@ async function boot() {
       // the plate title belongs to the plate: only while the Bible lands fill the view
       const c = map.getCenter();
       const onPlate = map.getZoom() >= 3.3 && c.lng > 12 && c.lng < 55 && c.lat > 22 && c.lat < 46;
-      return onPlate ? ['제1도', '지중해와 근동', '구약전서와 신약전서의 땅'] : null;
+      return onPlate ? ['제1도', '지중해와 근동', '구약과 신약의 땅'] : null;
     },
   });
   store.subscribe(() => chrome.update());

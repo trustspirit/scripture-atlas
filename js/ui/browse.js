@@ -340,7 +340,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     all.addEventListener('click', () => store.set({ intro: false, view: 'journeys' }));
     return [el('div', { class: 'start' }, [
       el('h2', { class: 'start__t', text: '경전의 장소와 여정을 지도에서 따라가 보세요' }),
-      el('p', { class: 'start__p', text: `구약전서부터 「성도들」까지, 장소 ${nPlaces}곳과 여정 ${ds.journeys.length}개를 담았습니다.` }),
+      el('p', { class: 'start__p', text: `구약부터 「성도들」까지, 장소 ${nPlaces}곳과 여정 ${ds.journeys.length}개를 담았습니다.` }),
       el('ol', { class: 'ways' }, [
         el('li', { class: 'way' }, [
           el('h3', { class: 'way__t', text: '여정 따라가기' }),
