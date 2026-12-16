@@ -540,10 +540,27 @@
         "certainty": "probable",
         "mode": "land",
         "via": [
-          [33.15, 29.1],
-          [33.45, 28.85],
-          [33.65, 28.7],
-          [33.85, 28.58]
+          [33.2, 29.2]
+        ]
+      },
+      {
+        "placeId": "wilderness-of-sin",
+        "eventId": "exodus-wilderness-of-sin",
+        "note": "만나와 메추라기 (출 16장; 민 33:11)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [33.7, 28.85]
+        ]
+      },
+      {
+        "placeId": "rephidim",
+        "eventId": "exodus-rephidim",
+        "note": "반석에서 물이 나옴, 아말렉과의 싸움 (출 17장)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [33.93, 28.58]
         ]
       },
       {
@@ -554,9 +571,20 @@
         "mode": "land",
         "via": [
           [34.25, 28.95],
-          [34.43, 29.35],
-          [34.45, 29.95],
-          [34.43, 30.35]
+          [34.5, 29.25],
+          [34.75, 29.42]
+        ]
+      },
+      {
+        "placeId": "ezion-geber",
+        "eventId": "exodus-ezion-geber",
+        "note": "에시온게벨 진영 (민 33:35–36; 신 2:8)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [34.75, 29.75],
+          [34.55, 30.2],
+          [34.45, 30.45]
         ]
       },
       {
@@ -581,8 +609,17 @@
         "via": [
           [35.85, 30.55],
           [36.0, 31.0],
-          [35.95, 31.4],
-          [35.85, 31.65]
+          [35.85, 31.38]
+        ]
+      },
+      {
+        "placeId": "arnon",
+        "eventId": "exodus-arnon",
+        "note": "아르논 강을 건넘 (민 21:13; 신 2:24)",
+        "certainty": "probable",
+        "mode": "land",
+        "via": [
+          [35.7, 31.6]
         ]
       },
       {
@@ -630,6 +667,14 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
       },
       {
+        "label": "교회 · 복음 자료실: 출애굽기 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/17?lang=kor"
+      },
+      {
         "label": "교회 · 복음 자료실: 출애굽기 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=kor"
       },
@@ -652,6 +697,14 @@
       {
         "label": "교회 · 복음 자료실: 민수기 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/33?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/2?lang=kor"
       },
       {
         "label": "교회 · 복음 자료실: 민수기 22장",
