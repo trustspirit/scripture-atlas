@@ -28,6 +28,11 @@ export const ALIASES = [
   ['워싱턴 dc', '워싱턴 d.c.'],
   ['스노우플레이크', '스노플레이크'],
   ['마운틴메도스', '마운틴 메도스'],
+  // other biblical names for a mapped place (Task 45 #40): the name a reader may know → the place the map uses.
+  // 시온 산 is left out: it already finds 다락방 and 다윗 성이 된 시온 산성, which a rewrite would lose.
+  ['긴네렛 바다', '갈릴리 바다'],
+  ['엘라 골짜기', '아세가'],
+  ['에스드랠론', '이스르엘'],
 ];
 
 /** A lower-cased query with every old spelling replaced by the official one. */

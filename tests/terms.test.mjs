@@ -58,6 +58,10 @@ test('aliases map old spellings to official forms and never to themselves', () =
   assert.equal(normalizeQuery('Global Histories'), '세계사');
   assert.equal(normalizeQuery('예루살렘'), '예루살렘');
   assert.equal(normalizeQuery(undefined), '');
+  // other biblical names for a mapped place (Task 45 #40)
+  assert.equal(normalizeQuery('긴네렛 바다'), '갈릴리 바다');
+  assert.equal(normalizeQuery('엘라 골짜기'), '아세가');
+  assert.equal(normalizeQuery('에스드랠론'), '이스르엘');
 });
 
 const ds = {
