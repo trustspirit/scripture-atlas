@@ -187,3 +187,11 @@ test('placeCount is the 장소 list size: places linked to nothing are not count
   assert.ok(placeCount(index, ds, s) < ds.places.length, 'some places are linked to nothing (M9)');
   assert.equal(placeCount(index, ds, { ...s, collections: new Set() }), 0);
 });
+
+test('map markers follow the query only while the search is in use (UI audit, UX 4)', async () => {
+  const { mapFilterState } = await import('../js/core/query.js');
+  const live = { query: '예루', queryLive: true };
+  assert.equal(mapFilterState(live), live);
+  assert.equal(mapFilterState({ query: '예루', queryLive: false }).query, '');
+  assert.equal(mapFilterState({ query: '', queryLive: false }).query, '');
+});
