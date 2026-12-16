@@ -42,6 +42,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   const warn = el('p', { class: 'now__warn' });
   const count = el('span', { class: 'now__num num' });
   const stopName = el('span', { class: 'now__name' });
+  // the stop list's certainty tag beside the name, so a stop with no map position says so at peek (UX 6)
+  const flagEl = el('small', { class: 'stop__flag now__flag', hidden: true });
   const evTitle = el('div', { class: 'now__ev' });
   const noteEl = el('p', { class: 'now__note' });
   const refsEl = el('div', { class: 'now__refs' });
@@ -55,7 +57,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   // Head (which stop, from where): on phones it is what the peeking sheet shows above the controls.
   // The route legend and note sit in the head too (on phones: visible at peek), not over the map.
   const keySlot = el('div', { class: 'now__key' });
-  const head = el('div', { class: 'now__head sheet-drag' }, [el('div', { 'aria-live': 'polite' }, [kicker, el('h2', { class: 'now__h' }, [count, stopName])]), keySlot]);
+  const head = el('div', { class: 'now__head sheet-drag' }, [el('div', { 'aria-live': 'polite' }, [kicker, el('h2', { class: 'now__h' }, [count, stopName, flagEl])]), keySlot]);
   const now = el('div', { class: 'now' }, [el('div', { class: 'now__body' }, [text, photoSlot])]);
 
   // ---- stop strip + controls ----
@@ -297,6 +299,12 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     }
     certEl.textContent = cert;
     certEl.hidden = !cert;
+    let flag = '';
+    if (onSchematic) flag = cert ? '위치 추정' : '';
+    else if (!place || !place.coord) flag = '위치 미상';
+    else if (stop.certainty === 'probable' || place.certainty !== 'known') flag = '추정';
+    flagEl.textContent = flag;
+    flagEl.hidden = !flag;
     cardBtn.hidden = !place;
     const photo = place && place.photos && place.photos[0];
     // the same stop drawn again (its detail arrived): keep the photo as it is

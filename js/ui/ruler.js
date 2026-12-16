@@ -7,10 +7,10 @@
 // Behind the lanes lie faint world-history bands (Egypt's New Kingdom … Rome, Task 32). Their names sit in
 // a label row at the top of the scrolling lane content, above the first lane, so no bar ever covers them.
 import {
-  ERAS, TICKS, WORLD_BANDS, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange,
+  ERAS, TICKS, WORLD_BANDS, fitTicks, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange,
 } from '../core/era.js';
 import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
-import { formatSingleYear, formatYear } from '../core/commons.js';
+import { formatSingleYear, formatYear, rangeLabel } from '../core/commons.js';
 import { el } from './dom.js';
 
 const pct = (f) => `${(f * 100).toFixed(3)}%`;
@@ -25,13 +25,7 @@ function eraLabel(era, px) {
   return '';
 }
 
-function rangeText(range) {
-  if (!range) return 'BC 2100 – 오늘날';
-  const [a, b] = range;
-  const lo = Number.isFinite(a) ? formatSingleYear(a) : '처음';
-  const hi = Number.isFinite(b) ? formatSingleYear(b) : '오늘날';
-  return `${lo} – ${hi}`;
-}
+const rangeText = rangeLabel;
 
 export function renderRuler(root, ds, index, store) {
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -178,11 +172,9 @@ export function renderRuler(root, ds, index, store) {
   const REACH_Y = 19;
   const inView = (r, box) => r.bottom > box.top && r.top < box.bottom;
   const selectBar = (bar) => store.set({ selectedJourneyId: bar.dataset.id, step: 0, player: false, view: 'journeys' });
-  track.addEventListener('click', (e) => {
-    if (e.target.closest('.r-handle')) return;
-    if (e.target === lanesBox && e.offsetX >= lanesBox.clientWidth) return; // a click on its scrollbar
-    const direct = e.target.closest('.r-bar');
-    if (direct) { selectBar(direct); return; }
+  function nearestBar(target, x, y) {
+    const direct = target.closest && target.closest('.r-bar');
+    if (direct) return direct;
     const box = lanesBox.getBoundingClientRect();
     let best = null;
     let bestD = Infinity;
@@ -190,14 +182,40 @@ export function renderRuler(root, ds, index, store) {
       if (bar.hidden) continue;
       const r = bar.getBoundingClientRect();
       if (!inView(r, box)) continue; // scrolled out of the lane box
-      const dx = Math.max(r.left - e.clientX, 0, e.clientX - r.right);
-      const dy = Math.max(r.top - e.clientY, 0, e.clientY - r.bottom);
+      const dx = Math.max(r.left - x, 0, x - r.right);
+      const dy = Math.max(r.top - y, 0, y - r.bottom);
       if (dx > REACH_X || dy > REACH_Y) continue;
       const d = Math.hypot(dx, dy);
       if (d < bestD) { best = bar; bestD = d; }
     }
-    if (best) selectBar(best);
+    return best;
+  }
+  track.addEventListener('click', (e) => {
+    preview = null;
+    if (e.target.closest('.r-handle')) return;
+    if (e.target === lanesBox && e.offsetX >= lanesBox.clientWidth) return; // a click on its scrollbar
+    const best = nearestBar(e.target, e.clientX, e.clientY);
+    if (best) selectBar(best); else placeCallout();
   });
+  // Touch: the callout names the bar a tap will pick as soon as the finger is down (the bars are 3px
+  // lines); lifting picks it (the click above), moving off scrolls and takes the name away (UX 10).
+  let preview = null;
+  let previewAt = null;
+  lanesBox.addEventListener('touchstart', (e) => {
+    if (e.touches.length !== 1) { preview = null; placeCallout(); return; }
+    const t = e.touches[0];
+    previewAt = [t.clientX, t.clientY];
+    preview = nearestBar(e.target, t.clientX, t.clientY);
+    placeCallout();
+  }, { passive: true });
+  lanesBox.addEventListener('touchmove', (e) => {
+    if (!preview || !previewAt) return;
+    const t = e.touches[0];
+    if (Math.hypot(t.clientX - previewAt[0], t.clientY - previewAt[1]) > 8) { preview = null; placeCallout(); }
+  }, { passive: true });
+  lanesBox.addEventListener('touchcancel', () => { preview = null; placeCallout(); });
+  // a tap that picks nothing new (the same bar) still clears the name shortly after
+  lanesBox.addEventListener('touchend', () => { setTimeout(() => { if (preview) { preview = null; placeCallout(); } }, 400); });
 
   function layoutEras() {
     const w = track.clientWidth || 1000;
@@ -247,7 +265,16 @@ export function renderRuler(root, ds, index, store) {
       return at ? [el('span', { class: 'r-wname', style: `left:${at.lo.toFixed(1)}px`, text: at.text })] : [];
     }));
   }
-  new ResizeObserver(() => { layoutEras(); layoutWorld(); layoutBars(); placeCallout(); }).observe(track);
+  // axis years: alternate ones give way where the labels would print over each other (a narrow ruler)
+  const tickEls = [...axis.children];
+  function layoutTicks() {
+    const w = track.clientWidth || 1000;
+    const font = getComputedStyle(tickEls[0]).fontSize || '11.5px';
+    measureCtx.font = `400 ${font} Pretendard, 'Apple SD Gothic Neo', sans-serif`;
+    const shown = fitTicks(TICKS.map((year, i) => ({ year, x: yearToFraction(year) * w, w: Math.ceil(measureCtx.measureText(tickEls[i].textContent).width) })));
+    TICKS.forEach((year, i) => { tickEls[i].hidden = !shown.has(year); });
+  }
+  new ResizeObserver(() => { layoutEras(); layoutWorld(); layoutBars(); layoutTicks(); placeCallout(); }).observe(track);
 
   // ---- range handles ----
   let frac = fractionsFromRange(store.get().yearRange);
@@ -260,6 +287,12 @@ export function renderRuler(root, ds, index, store) {
     const range = rangeFromFractions(frac[0], frac[1]);
     rangeEl.textContent = rangeText(range);
     reset.hidden = !range;
+    // phones and tablets hide the label column: a narrowed range brings it back as one line (UX 3)
+    if (root.classList.contains('has-range') !== !!range) {
+      root.classList.toggle('has-range', !!range);
+      window.dispatchEvent(new CustomEvent('sheet:remeasure'));
+      requestAnimationFrame(paintEdges); // the lane box moved down or up: the phone scroll indicator follows
+    }
     frac.forEach((f, i) => {
       const y = fractionToYear(f);
       handles[i].setAttribute('aria-valuenow', String(y));
@@ -310,7 +343,7 @@ export function renderRuler(root, ds, index, store) {
   // The callout sits on the track (outside the scroller, so it is never clipped) beside the selected
   // bar, following it as the lanes scroll and held inside the lane box.
   function placeCallout() {
-    const id = store.get().selectedJourneyId;
+    const id = preview ? preview.dataset.id : store.get().selectedJourneyId;
     const j = id && index.journeyById.get(id);
     const bar = barById.get(id);
     callout.hidden = !j || !bar || bar.hidden; // undated or filtered-out journeys have no bar

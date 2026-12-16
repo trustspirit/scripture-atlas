@@ -6,7 +6,7 @@
 // double-tap, the +/−/전체 보기 buttons and +/−/arrow keys. The plate is redrawn through the view
 // (core/zoom.js), so labels and strokes keep their screen size; minor labels come in when zoomed.
 // Leaving: the 「← 세계 지도로」 button, Escape (js/main.js), or zooming out past the fit.
-import { visiblePlaces } from '../core/query.js';
+import { visiblePlaces, mapFilterState } from '../core/query.js';
 import {
   schematicLegs, relationsOf, refUrl, planarPointAt, planarUpTo, planarFootprints, planarLength,
 } from '../core/schematic.js';
@@ -142,9 +142,14 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     let bannerH = banners.childElementCount ? banners.offsetHeight + 10 : 0;
     // phones: the origin chip of a landfall gets its own row under the banners
     if (m && arrival && bannerH) bannerH += 52;
+    let zoomRow = false;
     if (m) {
       // phones (parked d): the plate takes nearly the whole width; only the caption line is kept clear
       FL = 8; FR = W - 8; FT = Math.max(pad.top + 58, bannerH ? pad.top + 60 + bannerH : 0); FB = H - pad.bottom - Math.max(30, caption.offsetHeight + 14);
+      // the 전체 zoom box keeps off the plate (finding 10): a row under it when there is height to spare
+      // (portrait: the plate is width-bound), else a column beside it (held sideways)
+      const ZB = 44 + 10;
+      if ((FB - FT) - ZB >= (FR - FL) / ASPECT) { zoomRow = true; FB -= ZB; } else FR -= ZB;
     } else {
       const quietRight = cardOpen || !!s0.selectedJourneyId;
       FL = pad.left + Math.min(110, Math.max(70, (W - pad.left) * 0.09));
@@ -174,7 +179,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const k = view.k;
     return {
       L: k * base.L + view.tx, R: k * base.R + view.tx, T: k * base.T + view.ty, B: k * base.B + view.ty,
-      W, H, m, pad, k, base, free, zoomed: k > 1.01, lite: m && k < 2,
+      W, H, m, pad, k, base, free, zoomed: k > 1.01, lite: m && k < 2, zoomRow,
     };
   }
 
@@ -662,15 +667,21 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       search: for (const gap of [6, 16, 30]) for (const f of FS) for (const l of ls) for (const side of [1, -1]) {
         const p = besideLeg(l.ps, f, side, gap, w, h);
         const b = { l: p.x - 2, t: p.y - h / 2 - 2, r: p.x + w + 2, b: p.y + h / 2 + 2 };
-        const inside = b.l >= 4 && b.r <= area.W - 4 && b.t >= 4 && b.b <= area.H - 4;
+        // inside the free area: not under the index, the card or the ruler
+        const inside = b.l >= area.pad.left + 4 && b.r <= area.W - area.pad.right - 4 && b.t >= area.pad.top + 4 && b.b <= area.H - area.pad.bottom - 4;
         let cost = inside ? 0 : 1e7;
-        for (const o of placed) cost += ov(b, o) * 50;
-        for (const o of boxes) cost += ov(b, o) * 10;
+        let hard = 0; // over another title, a name or a panel (not just a route line)
+        for (const o of placed) { const a = ov(b, o); cost += a * 50; hard += a; }
+        for (const o of boxes) { const a = ov(b, o); cost += a * 10; hard += a; }
         for (const o of lines) cost += ov(b, o);
-        if (!best || cost < best.cost) best = { cost, p, b };
+        if (!best || cost < best.cost) best = { cost, p, b, hard, inside };
         if (cost === 0) break search;
       }
       if (!best) continue;
+      // no clear spot on a small plate (a tablet): the title waits for a closer zoom rather than cover
+      // place names or another title (UI audit, finding 11); the journey stays in the list and the trail
+      if (!best.inside || best.hard > 0.04 * w * h) { tag.setAttribute('display', 'none'); continue; }
+      tag.removeAttribute('display');
       placed.push(best.b);
       tag.setAttribute('transform', `translate(${fmt(best.p.x)} ${fmt(best.p.y)})`);
     }
@@ -686,7 +697,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     if (journey) journey.stops.forEach((x, i) => { if (!stopSteps.has(x.placeId)) stopSteps.set(x.placeId, []); stopSteps.get(x.placeId).push(i); });
     const focusRel = new Set(focus && !journeyShown ? relationsOf(sch, focus).map(r => r.other) : []);
     const quiet = journeyShown || (st.view === 'journeys' && !focus);
-    const { unmapped } = visiblePlaces(index, ds, st);
+    const { unmapped } = visiblePlaces(index, ds, mapFilterState(st));
     const visible = new Set(unmapped.map(p => p.id));
     const dim = (id) => {
       if (journeyShown) return !stopSteps.has(id);
@@ -758,7 +769,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       for (const tr of TAG_TRIES) {
         const p = besideLeg(leg.ps, tr.f, tr.side, tr.gap, w, h);
         const b = { l: p.x, t: p.y - h / 2, r: p.x + w, b: p.y + h / 2 };
-        const inside = b.l >= 4 && b.r <= area.W - 4 && b.t >= 4 && b.b <= area.H - 4;
+        // inside the free area: not under the index, the card or the ruler
+        const inside = b.l >= area.pad.left + 4 && b.r <= area.W - area.pad.right - 4 && b.t >= area.pad.top + 4 && b.b <= area.H - area.pad.bottom - 4;
         const cost = hits(b) + (inside ? 0 : 1e6);
         if (!best || cost < best.cost) best = { cost, p, b };
         if (cost === 0) break;
@@ -848,7 +860,10 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         if (lean.cost < best.cost) { est.remove(); best = lean; }
       }
       const area0 = (best.b.r - best.b.l) * (best.b.b - best.b.t);
-      if (it.pri <= 1 && !it.land && area.k < LABEL_QUIET_K && best.c > 0.3 * area0) { el.setAttribute('display', 'none'); continue; }
+      // phones: the overview has no room for two names in one place — any name still crowded there (not a
+      // stop or the chosen place) waits for a closer zoom too (UI audit, finding 10)
+      const quiet = (it.pri <= 1 && !it.land) || (area.m && it.pri <= 4);
+      if (quiet && area.k < LABEL_QUIET_K && best.c > (area.m ? 0.04 : 0.3) * area0) { el.setAttribute('display', 'none'); continue; }
       el.setAttribute('x', fmt(best.p.x));
       el.setAttribute('y', fmt(best.p.y + it.base));
       el.setAttribute('text-anchor', best.p.a);
@@ -935,15 +950,19 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       Object.assign(exitBtn.style, { left: '10px', top: `${A.pad.top + 8}px` });
       Object.assign(caption.style, { left: '10px', right: '10px', bottom: `${A.pad.bottom + 8}px`, top: 'auto' });
       Object.assign(heading.style, { left: `${10 + exitW}px`, top: `${A.pad.top + 8}px` });
+      zoomBox.classList.toggle('sch-zoom--row', !!A.zoomRow);
       Object.assign(zoomBox.style, { right: '10px', left: 'auto', top: 'auto', bottom: `${A.pad.bottom + 8 + caption.offsetHeight + 10}px` });
       // leave the north arrow ("본문 기준 북", top right) clear
-      Object.assign(banners.style, { left: '10px', right: '78px', top: `${A.pad.top + 60}px` });
+      Object.assign(banners.style, { left: '10px', right: '78px', top: `${A.pad.top + 60}px`, maxWidth: '' });
     } else {
       Object.assign(exitBtn.style, { left: `${A.pad.left + 16}px`, top: `${A.pad.top + 16}px` });
       Object.assign(caption.style, { left: `${A.pad.left + 16}px`, right: 'auto', bottom: `${A.pad.bottom + 16}px`, top: 'auto' });
       Object.assign(heading.style, { left: `${A.pad.left + 16 + exitW}px`, top: `${A.pad.top + 16}px` });
+      zoomBox.classList.remove('sch-zoom--row');
       Object.assign(zoomBox.style, { right: `${A.pad.right + 16}px`, left: 'auto', bottom: 'auto', top: `${A.pad.top + 16}px` });
-      Object.assign(banners.style, { left: `${A.pad.left + 16}px`, right: 'auto', top: `${A.pad.top + 60}px` });
+      // the banners end short of the zoom box (finding 8: on a tablet they ran under + / − / 전체)
+      const room = A.W - (A.pad.left + 16) - (A.pad.right + 16 + zoomBox.offsetWidth + 12);
+      Object.assign(banners.style, { left: `${A.pad.left + 16}px`, right: 'auto', top: `${A.pad.top + 60}px`, maxWidth: `${Math.max(240, Math.min(520, room))}px` });
     }
     // In narrow free areas (card open) the legend would cover the caption: lift it above.
     if (!legend.hidden) {

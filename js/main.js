@@ -1,6 +1,6 @@
 import { loadCore, createDetailLoader, DATA_FILES } from './core/load.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
-import { buildIndex, placeCollection, visiblePlaces, withContent } from './core/query.js';
+import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
 import { createMap, setPlaces, setSelectedPlace, setSatellite } from './map/map.js';
 import { createStore, initialState } from './ui/state.js';
 import { renderTopbar, modesEl } from './ui/topbar.js';
@@ -86,14 +86,22 @@ async function boot() {
     const key = paths.join('|');
     if (status === 'pending' && !inflight.has(key)) {
       inflight.add(key);
-      loader.ensure(paths).catch((err) => console.warn(err)).finally(() => { inflight.delete(key); bump(); });
+      // each file is drawn as it lands (the place's own text need not wait for a big events file), and a
+      // failed one does not keep the others from being drawn (fix-wave m1, m4)
+      const each = paths.map(p => loader.ensure([p]).then(bump, () => bump()));
+      loader.ensure(paths).catch((err) => console.warn(err)).finally(() => Promise.all(each).then(() => { inflight.delete(key); bump(); }));
     }
     return status;
   };
-  const detailOf = (paths) => ({ status: need(paths), retry: () => { loader.retry(paths).catch(() => {}); need(paths); bump(); } });
+  /** A view's key for its detail: the status, and how many files have landed (a late one redraws it). */
+  const detailKey = (paths) => `${loader.status(paths)}:${loader.doneCount(paths)}`;
+  const detailOf = (paths) => ({ status: need(paths), key: detailKey(paths), retry: () => { loader.retry(paths).catch(() => {}); need(paths); bump(); } });
   const journeyDetail = (j) => detailOf(journeyFiles(files, j));
   const LIST_FILES = [...DATA_FILES.prophets, ...DATA_FILES.women];
-  const listDetail = () => loader.status(LIST_FILES); // no fetch: that starts after the first frame
+  // {status, key} with no fetch: that starts after the first frame
+  const listDetail = () => ({ status: loader.status(LIST_FILES), key: detailKey(LIST_FILES) });
+  // the 선지자 / 여성 boxes' note: 다시 시도 fetches the list text again (fix-wave m2)
+  const listRetry = () => { loader.retry(LIST_FILES).catch(() => {}); need(LIST_FILES); bump(); };
   const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
   const colorFor = (placeId, state) =>
     colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
@@ -159,7 +167,7 @@ async function boot() {
   const back = mountBackStack({ store, index, sch, ctx: surfaceCtx });
   back.setList(listDrawer);
   listDrawer.setOnToggle(back.sync);
-  browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail, openList: () => listDrawer.open() });
+  browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open() });
   renderRuler($('ruler'), ds, index, store);
   {
     // the list part of the index moves into the drawer on phones, back above the journey detail elsewhere
@@ -180,15 +188,20 @@ async function boot() {
 
   // Phones: whenever the start panel shows (store.intro: nothing linked), it is the start screen — open the
   // drawer that holds it. Deep links (#place, #journey, #view) leave the map full-screen.
-  if (isMobile() && store.get().intro) requestAnimationFrame(() => { if (store.get().intro) listDrawer.open(); });
+  // The check runs again on that frame: a link that arrived meanwhile (a hash change while the page booted)
+  // has opened a card or a journey, and the drawer must not cover it — `intro` alone stays true for a card.
+  const startScreen = (s) => s.intro && !s.selectedPlaceId && !s.selectedJourneyId && s.surface === 'map' && !/[#&](place|journey|view)=/.test(location.hash);
+  if (isMobile() && startScreen(store.get())) requestAnimationFrame(() => { if (isMobile() && startScreen(store.get())) listDrawer.open(); });
 
   // ---------- mobile sheet: grab handle, then the same panels as desktop (the list is in the drawer) ----------
   const sheet = $('sheet');
   const grab = el('button', { class: 'sheet__grab', type: 'button' });
   const sheetBody = el('div', { class: 'sheet__body' });
   sheet.append(grab, sheetBody);
+  // Tab order on wide screens (UI audit, UX 15): the index (visually first), the map, then the card, the
+  // player and the ruler. On phones the sheet shows one of them at a time, so their order there is moot.
   mountResponsive($('stage'), [
-    [$('ruler'), sheetBody], [$('index'), sheetBody], [$('drawer'), sheetBody], [$('player'), sheetBody],
+    [$('index'), sheetBody, $('map')], [$('drawer'), sheetBody], [$('player'), sheetBody], [$('ruler'), sheetBody],
   ]);
   $('ruler').classList.add('peek-end');
   mountSheet({ sheet, grab, topbar: $('topbar') });
@@ -197,7 +210,7 @@ async function boot() {
   mountResponsive(layersSlot, [[layers, $('map-tools')]]);
 
   // ---------- map ----------
-  const FILTER_KEYS = ['collections', 'yearRange', 'query'];
+  const FILTER_KEYS = ['collections', 'yearRange', 'query', 'queryLive'];
   let lastFilters = null;
   function onPlaceClick(id) {
     const s = store.get();
@@ -207,7 +220,8 @@ async function boot() {
     const filters = FILTER_KEYS.map(k => state[k]);
     if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
     lastFilters = filters;
-    setPlaces(map, visiblePlaces(index, ds, state).mapped, (id) => colorFor(id, state), onPlaceClick, tierOf);
+    // after a search pick the query keeps filtering the list only: the picked place keeps its surroundings
+    setPlaces(map, visiblePlaces(index, ds, mapFilterState(state)).mapped, (id) => colorFor(id, state), onPlaceClick, tierOf);
   }
   store.subscribe(renderMap);
   renderMap(store.get());
@@ -223,6 +237,10 @@ async function boot() {
   setSelectedPlace(map, store.get().selectedPlaceId);
 
   // ---------- place drawer ----------
+  // a <details> row is known by its summary's text (the re-render builds new nodes)
+  const rowKey = (d) => { const s = d.querySelector(':scope > summary'); return s ? s.textContent.trim() : null; };
+  const openRows = (root) => new Set([...root.querySelectorAll('details[open]')].map(rowKey).filter(Boolean));
+  const reopenRows = (root, keys) => { if (keys && keys.size) for (const d of root.querySelectorAll('details')) if (keys.has(rowKey(d))) d.open = true; };
   const drawer = $('drawer');
   // 'detail': this card's own files' status, so detail arriving for anything else leaves the card (and its
   // video frames) alone
@@ -230,7 +248,7 @@ async function boot() {
   const cardFiles = (state) => (state.selectedPlaceId ? placeCardFiles(files, index, state.selectedPlaceId, state.selectedJourneyId) : []);
   let lastDetail = null;
   function renderDrawer(state) {
-    const keys = DETAIL_KEYS.map(k => (k === 'detail' ? loader.status(cardFiles(state)) : state[k]));
+    const keys = DETAIL_KEYS.map(k => (k === 'detail' ? detailKey(cardFiles(state)) : state[k]));
     if (lastDetail && keys.every((v, i) => v === lastDetail[i])) return;
     const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
     // only the detail arrived: the same card, filled in where the reader is
@@ -239,9 +257,14 @@ async function boot() {
     if (state.selectedPlaceId) {
       const was = onlyDetail ? drawer.querySelector('.drawer__card') : null;
       const top = was ? was.scrollTop : 0;
+      // rows the reader opened while the detail was on its way stay open when it lands (fix-wave m4)
+      const opened = was ? openRows(was) : null;
       const detail = detailOf(cardFiles(state));
       renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch, detail });
-      if (was) { const card = drawer.querySelector('.drawer__card'); if (card) card.scrollTop = top; }
+      if (was) {
+        const card = drawer.querySelector('.drawer__card');
+        if (card) { reopenRows(card, opened); card.scrollTop = top; }
+      }
       if (placeChanged) {
         const card = drawer.querySelector('.drawer__card');
         if (card) card.scrollTop = 0;
@@ -256,7 +279,7 @@ async function boot() {
   const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store }) : null;
   renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch, journeyDetail });
   if (schematicView) {
-    const SCH_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'view', 'collections', 'yearRange', 'query', 'bridge'];
+    const SCH_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'view', 'collections', 'yearRange', 'query', 'queryLive', 'bridge'];
     let lastSch = null;
     let pending = 0;
     // Panels move with the layout attributes first; measure the free area on the next frame.

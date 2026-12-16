@@ -179,6 +179,9 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   if (!mobile) top.push(photo);
 
   const intro = [];
+  // phones: the pending / failed note (with 다시 시도) leads the card, so the half snap shows it (fix-wave m3)
+  const pending = detailNote(detail);
+  if (mobile && pending) intro.push(pending);
   // Info table (d3 「박물관 도록」): 경전 · 사건 연대 · 오늘날 · 위치 — over every scripture, whatever is filtered.
   const all = placeItems(index, placeId, { collections: new Set(ds.collections.map(c => c.id)), yearRange: null });
   const facts = placeFacts(all, ds.collections.map(c => c.id));
@@ -232,8 +235,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
 
   if (place.summary) intro.push(el('p', { class: 'pc-summary', text: place.summary }));
 
-  const pending = detailNote(detail);
-  if (pending) intro.push(pending);
+  if (!mobile && pending) intro.push(pending);
 
   const parts = [el('div', { class: 'pc-intro', 'data-nav': '요약' }, intro)];
   if (place.background) parts.push(section('역사적 배경', el('p', { class: 'pc-text', text: place.background }), 0, '배경'));

@@ -107,6 +107,9 @@ class AttributionToggle {
     } });
     short.hidden = true;
     box.append(btn, short, panel);
+    // wide screens opened on a place or journey link: the reader came for that view, and the open credits
+    // would lie across the cartouche (UI audit, finding 9 / UX 14) — they start folded behind "i"
+    if (!window.matchMedia(MOBILE_MQ).matches && /[#&](place|journey)=/.test(location.hash)) { folded = true; clearTimeout(timer); show(false); }
     this.box = box;
     return box;
   }
@@ -322,6 +325,11 @@ const COVER_PX = 24; // a stop name stands for the selected place only beside it
  * journey open (place names off), a drawn stop name of that place alone beside its dot.
  */
 function refreshFallback(map) {
+  // the queries below read tiles that setData may be reloading right then; MapLibre can throw "feature index
+  // out of bounds" from such a tile (fix-wave m5): skip this pass, the next render tries again
+  try { refreshFallbackNow(map); } catch (err) { if (!/out of bounds/i.test(String(err && err.message))) throw err; }
+}
+function refreshFallbackNow(map) {
   const st = stateOf(map);
   const id = st.shownId;
   if (!id || !map.getLayer('places-label')) return;

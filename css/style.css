@@ -34,6 +34,10 @@ html, body { margin: 0; height: 100%; overflow: hidden; }
 .snav__chip:hover { color: var(--ink); }
 .snav__chip[aria-current="true"] { color: var(--ink); font-weight: 800; border-bottom-color: var(--ink); }
 .snav__n { font-weight: 500; color: var(--grey); }
+/* more chips to the right: a flat paper tab over the row's end, hairline rule, 「›」 */
+.snav__more { position: absolute; top: 0; right: 0; bottom: 1px; width: 32px; display: flex; align-items: center; justify-content: center;
+  background: var(--paper); border-left: 1px solid var(--hair); font-size: 20px; font-weight: 500; line-height: 1; color: var(--ink); }
+.snav__more:hover { background: var(--tint); }
 /* ================= related videos ================= */
 .vid { margin: 0; }
 .vid + .vid { margin-top: 18px; }
@@ -176,6 +180,10 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 .search__kbd { flex: none; font: inherit; font-size: 12px; line-height: 18px; border: 1px solid var(--hair); padding: 0 6px; color: var(--grey); }
 .search:focus-within .search__kbd { display: none; }
 .search__cancel { display: none; }
+/* 「×」: clears the box (every width); an ink cross, no circle */
+.search__clear { flex: none; display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; margin-right: -6px; font-size: 21px; font-weight: 400; line-height: 1; color: var(--ink); }
+.search__clear:hover { background: var(--tint); }
+#topbar.has-query .search__kbd { display: none; }
 /* phones only: 「목록」 and the list drawer (js/ui/listdrawer.js) */
 .list-btn, .ldr, .ldr-scrim, .ldr__sch { display: none; }
 .top__r { display: flex; align-items: center; gap: 12px; margin-left: auto; flex: none; }
@@ -269,6 +277,9 @@ html[data-sat] .gt { background: rgba(251, 251, 248, 0.88); }
 .browse, .jd { display: flex; flex-direction: column; flex: 1; min-height: 0; }
 html[data-journey] .browse { display: none; }
 html:not([data-journey]) .jd { display: none; }
+/* the search in use (layout.js data-search): its results show over an open journey (UI audit, UX 5) */
+html[data-journey][data-search] .browse { display: flex; }
+html[data-journey][data-search] .jd { display: none; }
 .rail { display: none; }
 
 .filters { display: flex; flex-wrap: wrap; gap: 2px 14px; padding: 10px 24px 8px; border-bottom: 1px solid var(--rule); flex: none; }
@@ -302,6 +313,10 @@ html:not([data-journey]) .jd { display: none; }
 .item__c { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-size: 14px; color: var(--grey); }
 .item[aria-current="true"] { background: var(--tint); box-shadow: inset 3px 0 0 var(--ink); }
 .empty { padding: 16px 20px; color: var(--grey); font-size: 15px; }
+/* no results: what else to try, with the start panel's examples */
+.sr__none .empty { padding-bottom: 4px; }
+.sr__try { padding: 0 20px 4px; font-size: 14px; line-height: 1.7; color: var(--grey); }
+.sr__ex { display: flex; flex-wrap: wrap; gap: 4px 14px; padding-bottom: 16px; }
 /* 후기의 선지자 (Task 34) */
 .prophet { border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
 .prophet__head { border-bottom: 0; }
@@ -399,6 +414,7 @@ html[data-place] #drawer { display: flex; }
 .pend { position: relative; margin: 14px 0 4px; padding: 0 0 8px; font-size: 14px; color: var(--grey); }
 .pend .ph__bar { background: var(--hair); }
 .pend--failed { padding-bottom: 0; }
+.pend--list { margin: 0 24px 8px; }
 .pend__retry { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .pc-photo .ph__frame { max-height: 240px; }
 .pc-photo .ph__cap { padding: 6px 2px 0; }
@@ -518,6 +534,10 @@ html[data-player] #ruler { display: none; }
 .r-range { font-size: 15px; font-weight: 800; }
 .r-reset { align-self: flex-start; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; min-height: 28px; }
 .r-hint { margin-top: auto; font-size: 12px; line-height: 1.4; color: var(--grey); }
+/* a narrowed range at the top of the list (browse.js rangeNote) */
+.yr-note { display: flex; align-items: center; gap: 8px; margin: 0; padding: 6px 24px; border-bottom: 1px solid var(--rule); font-size: 13.5px; font-weight: 700; background: var(--paper); }
+.yr-note__k { font-size: 12px; font-weight: 600; color: var(--grey); letter-spacing: 0.3em; }
+.yr-note__reset { margin-left: auto; min-height: 32px; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .r-scroll { position: relative; min-width: 0; }
 .r-body { --bars-top: 40px; position: absolute; inset: 12px 26px 0 26px; }
 .r-eras { position: absolute; left: 0; right: 0; top: 0; height: 30px; border-right: 1px solid var(--rule); }
@@ -581,6 +601,7 @@ html[data-player] #player { display: block; }
 .now__warn { display: inline-block; margin: 2px 0 2px; padding: 1px 6px; border: 1px solid var(--ink); font-size: 12.5px; font-weight: 700; line-height: 1.5; }
 .now__h { display: flex; align-items: baseline; gap: 10px; margin: 2px 0 2px; font-size: 25px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 800; }
 .now__num { font-size: 15px; font-weight: 600; color: var(--grey); letter-spacing: 0; }
+.now__flag { align-self: center; flex: none; letter-spacing: 0; white-space: nowrap; }
 .now__ev { font-size: 15px; font-weight: 700; margin: 2px 0 2px; }
 .now__note { font-size: 14px; line-height: 1.6; }
 .now__refs { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 4px; }
@@ -638,6 +659,11 @@ html[data-player] #player { display: block; }
 html[data-player] #index { width: var(--rail-w); bottom: 0; }
 html[data-player] #index > :not(.rail) { display: none; }
 html[data-player] .rail { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 8px; }
+/* typing while the player is up: the index opens over the player's left end with the results; a pick ends
+   the player (browse.js openResult), Esc or 「×」 folds it back to the rail */
+html[data-player][data-search] #index { width: var(--index-w); z-index: 8; }
+html[data-player][data-search] #index > .browse { display: flex; }
+html[data-player][data-search] .rail { display: none; }
 .rail__btn { width: 52px; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: 12px; font-weight: 700; }
 .rail__btn:first-child { background: var(--ink); color: var(--paper); }
 .rail__btn:hover:not(:first-child) { background: var(--tint); }
@@ -658,7 +684,9 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 #map .portal-key:hover { background: var(--tint); }
 /* route legend (while a journey is selected) */
 /* credits: one slim line; "i" opens and folds them */
-.atl-attrib { display: flex; align-items: center; gap: 0; margin: 0 8px 8px 0 !important; max-width: min(860px, calc(100vw - var(--index-w) - 80px)); background: var(--paper); border: 1px solid var(--hair); }
+/* (wide screens) never as far left as the cartouche at the free area's left (chrome.js, ~280px wide) */
+.atl-attrib { display: flex; align-items: center; gap: 0; margin: 0 8px 8px 0 !important; max-width: min(860px, calc(100vw - var(--index-w) - 320px)); background: var(--paper); border: 1px solid var(--hair); }
+html[data-place] .atl-attrib { max-width: max(200px, calc(100vw - var(--index-w) - var(--drawer-w) - 320px)); }
 .atl-attrib__btn { flex: none; width: 22px; height: 22px; margin: 2px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--ink);
   background: var(--paper); font-size: 11px; font-weight: 700; line-height: 1; }
 .atl-attrib__btn[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
@@ -673,6 +701,8 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 .sch-zoom { position: absolute; z-index: 6; display: flex; flex-direction: column; border: 1px solid var(--rule); background: var(--paper); }
 .sch-zoom__b { width: 36px; height: 36px; border: 0; font-size: 19px; font-weight: 500; line-height: 1; text-align: center; }
 .sch-zoom__b + .sch-zoom__b { border-top: 1px solid var(--rule); }
+.sch-zoom--row { flex-direction: row; }
+.sch-zoom--row .sch-zoom__b + .sch-zoom__b { border-top: 0; border-left: 1px solid var(--rule); }
 .sch-zoom__all { font-size: 11.5px; font-weight: 700; }
 .sch-zoom__b:disabled { color: #A3A7AA; cursor: default; }
 .sch-exithint { position: absolute; z-index: 7; left: 50%; top: 50%; transform: translate(-50%, -50%); margin: 0; padding: 10px 18px; background: var(--paper); border: 1px solid var(--ink);
@@ -692,10 +722,20 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .layers__t { display: none; }
   #ruler { grid-template-columns: 1fr; }
   .r-label { display: none; }
+  /* a narrowed range: a narrow label column comes back with the range and 「전체 기간」 (UX 3) */
+  #ruler.has-range { grid-template-columns: 128px 1fr; }
+  #ruler.has-range .r-label { display: flex; padding: 12px 8px 8px 16px; }
+  #ruler.has-range .r-hint { display: none; }
+  #ruler.has-range .r-range { font-size: 13.5px; line-height: 1.35; }
+  #ruler.has-range .r-reset { min-height: 44px; }
   /* the index gives way to the card: a rail while the drawer is open */
   html[data-place] #index { width: var(--rail-w); bottom: var(--ruler-h); }
   html[data-place] #index > :not(.rail) { display: none; }
   html[data-place] .rail { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 8px; }
+  /* typing with a card open: the results open the index again, beside the card */
+  html[data-place][data-search] #index { width: var(--index-w); }
+  html[data-place][data-search] #index > .browse { display: flex; }
+  html[data-place][data-search] .rail { display: none; }
   .player { grid-template-columns: minmax(260px, 320px) 1fr; }
   .now__photo { display: none; }
   .pl-info { display: none; }
@@ -731,6 +771,13 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .search__kbd { display: none; }
   .search__input { font-size: 16px; } /* no zoom on focus (iOS) */
   #topbar.is-searching .brand { display: none; }
+  /* 「×」 is 44px wide; its hit area reaches 44px tall over the 36px box */
+  .search__clear { position: relative; width: 44px; height: 36px; margin-right: -10px; }
+  .search__clear::after { content: ''; position: absolute; inset: -4px 0; }
+  /* the journey stays in the sheet: its results are in the drawer */
+  html[data-journey][data-search] .jd { display: flex; }
+  .sr__try { padding: 0 16px 4px; }
+  .sr__ex { padding-bottom: 14px; gap: 0 18px; }
   #topbar.is-searching .search__cancel { display: block; flex: none; min-height: 44px; padding: 0 4px; font-size: 15px; font-weight: 600; }
   @media (max-width: 379px) { .brand__title { display: none; } }
 
@@ -765,6 +812,10 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .ldr .prophet__stops { gap: 0; }
   /* links inside running text keep their line; their hit area reaches 44px above and below the text */
   .ldr .start__ex, .ldr .pc-ref--link { display: inline-block; padding: 12px 0; margin: -12px 0; background-clip: content-box; }
+  /* (the hit area's padding would push a border underline 12px below the text) */
+  .ldr .start__ex { border-bottom: 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  .pend__retry { display: inline-block; padding: 12px 0; margin: -12px 0; }
+  .pc-intro > .pend:first-child { margin-top: 0; }
   /* held sideways (short screens): the chips stay one scrolling line so the list keeps most of the height */
   @media (max-height: 500px) {
     /* held sideways: the chips are one scrolling line and 몰몬경 개략도 joins the head row, so the list keeps
@@ -821,7 +872,7 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 
   /* panels are moved inside the sheet; show one at a time */
   #index, #drawer, #ruler, #player { position: static; width: auto; height: auto; border: 0; box-shadow: none; display: none; }
-  html:not([data-journey]):not([data-place]):not([data-player]) #ruler { display: block; height: 112px; flex: none; border-bottom: 1px solid var(--rule); }
+  html:not([data-journey]):not([data-place]):not([data-player]) #ruler { display: block; height: auto; flex: none; border-bottom: 1px solid var(--rule); }
   html[data-journey]:not([data-place]):not([data-player]) #index { display: flex; flex: 1; min-height: 0; }
   html[data-place] #drawer { display: flex; flex: 1; min-height: 0; }
   html[data-player] #player { display: flex; flex: 1; min-height: 0; }
@@ -843,13 +894,22 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .stop { padding-right: 16px; }
   .jd__src { padding: 14px 16px 24px; }
   .jd .snav__row { padding: 0 16px; }
+  .snav__more { width: 44px; }
   .jd__sec { padding: 12px 16px 16px; }
 
   /* 112px: the lane box gets ~57px (8–9 lanes) between the era bands and a 20px axis */
   #ruler { position: relative; grid-template-columns: 1fr; box-shadow: none; }
   .r-label { display: none; }
+  /* a narrowed range: one line above the ruler, 「BC 1313 – 오늘날 · 전체 기간」 (UX 3) */
+  #ruler.has-range .r-label { display: flex; flex-direction: row; align-items: center; gap: 10px; min-height: 44px; padding: 0 8px 0 16px; border-bottom: 1px solid var(--hair); }
+  #ruler.has-range .r-hint { display: none; }
+  #ruler.has-range .r-range { font-size: 14px; }
+  #ruler.has-range .r-reset { min-height: 44px; padding: 0 8px; }
+  .ldr .yr-note { padding: 0 8px 0 16px; }
+  .ldr .yr-note__reset { min-height: 44px; padding: 0 8px; }
   .r-scroll { overflow-x: auto; overflow-y: hidden; height: 112px; }
-  .r-body { --bars-top: 34px; position: absolute; left: 14px; top: 4px; bottom: 0; width: 1100px; right: auto; }
+  /* 22px in: the whole 44px start handle (margin -22px) is on screen and can be touched (finding 15) */
+  .r-body { --bars-top: 34px; position: absolute; left: 22px; top: 4px; bottom: 0; width: 1100px; right: auto; }
   .r-axis { height: 20px; }
   .r-tick { padding-top: 4px; font-size: 11px; }
   .r-lanes { --axis-h: 20px; right: 0; scrollbar-width: none; }

@@ -72,21 +72,30 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
     const query = search.value;
     const s = store.get();
     // A new search leaves the open journey (and, on phones where they share the sheet, the open card).
-    const patch = { query };
+    const patch = { query, queryLive: !!query.trim() };
     if (query.trim() && s.selectedJourneyId && !s.player) Object.assign(patch, { selectedJourneyId: null, step: 0 });
     store.set(patch);
   });
   search.addEventListener('keydown', (e) => {
     if (e.isComposing) return;
     if (onSearchKey(e)) { e.preventDefault(); return; }
-    if (e.key === 'Escape' && search.value) { e.preventDefault(); e.stopPropagation(); search.value = ''; store.set({ query: '' }); }
+    if (e.key === 'Escape' && search.value) { e.preventDefault(); e.stopPropagation(); search.value = ''; store.set({ query: '', queryLive: false }); }
   });
-  const searchBox = el('label', { class: 'search' }, [SEARCH_ICON(), search, el('kbd', { class: 'search__kbd', 'aria-hidden': 'true', text: '/' })]);
+  // 「×」 inside the box whenever it holds text, at every width: the way to clear it by touch (UI audit, UX 4)
+  const clear = el('button', { class: 'search__clear', type: 'button', 'aria-label': '검색어 지우기', hidden: true }, [el('span', { 'aria-hidden': 'true', text: '×' })]);
+  clear.addEventListener('click', (e) => {
+    e.preventDefault(); // inside the label: no second click on the box
+    const had = document.activeElement === search;
+    search.value = '';
+    store.set({ query: '', queryLive: false });
+    if (had || !isMobile()) search.focus();
+  });
+  const searchBox = el('label', { class: 'search' }, [SEARCH_ICON(), search, clear, el('kbd', { class: 'search__kbd', 'aria-hidden': 'true', text: '/' })]);
   // Phones: the box takes the whole row while it is in use.
   const setOpen = (on) => root.classList.toggle('is-searching', on);
   search.addEventListener('focus', () => setOpen(true));
   search.addEventListener('blur', () => { setTimeout(() => { if (document.activeElement !== search && !search.value) setOpen(false); }, 0); });
-  cancel.addEventListener('click', () => { search.value = ''; store.set({ query: '' }); setOpen(false); search.blur(); });
+  cancel.addEventListener('click', () => { search.value = ''; store.set({ query: '', queryLive: false }); setOpen(false); search.blur(); });
   // Phones: 「목록」 opens the list drawer (js/ui/listdrawer.js), left of the mark
   const listBtn = el('button', { class: 'list-btn', type: 'button' }, [LIST_ICON(), el('span', { class: 'list-btn__t', text: '목록' })]);
   // "/" focuses the search box from anywhere (not while typing).
@@ -115,8 +124,11 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
 
   const render = (s) => {
     if (search.value !== s.query) search.value = s.query;
-    // results show unless a journey hides the list — on phones they are in the drawer, shown either way
-    search.setAttribute('aria-expanded', String(!!(s.query || '').trim() && (!s.selectedJourneyId || isMobile())));
+    clear.hidden = !s.query;
+    root.classList.toggle('has-query', !!s.query);
+    // results show unless a journey hides the list — not while the search is in use (they show over it), and
+    // on phones they are in the drawer, shown either way
+    search.setAttribute('aria-expanded', String(!!(s.query || '').trim() && (!s.selectedJourneyId || s.queryLive || isMobile())));
     // (phones) a query keeps the bar open only while the box is in use: after a pick it folds back to the
     // mark and the box, the text kept (UI audit, UX 11)
     if ((s.query || '').trim() && document.activeElement === search) setOpen(true);

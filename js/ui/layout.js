@@ -9,6 +9,8 @@ export function layoutOf(state) {
     journey: !!state.selectedJourneyId,
     player: !!(state.selectedJourneyId && state.player),
     place: !!(state.selectedPlaceId && !(state.selectedJourneyId && state.player)),
+    // the search is in use: its results show in the index over an open journey, player or card (wide screens)
+    search: !!(state.queryLive && (state.query || '').trim()),
   };
 }
 
@@ -16,7 +18,7 @@ export function applyLayout(state) {
   const l = layoutOf(state);
   const ds = document.documentElement.dataset;
   ds.view = l.view;
-  for (const k of ['journey', 'player', 'place']) {
+  for (const k of ['journey', 'player', 'place', 'search']) {
     if (l[k]) ds[k] = 'true'; else delete ds[k];
   }
   return l;
@@ -24,11 +26,16 @@ export function applyLayout(state) {
 
 /**
  * Panels live in #stage on desktop and inside the bottom sheet on phones. `parts` maps an element
- * to its mobile parent; desktop parent is `home`.
+ * to its mobile parent; desktop parent is `home`, appended in `parts` order (= Tab order), or put before
+ * the optional third entry.
  */
 export function mountResponsive(home, parts) {
   const place = () => {
-    for (const [node, mobileParent] of parts) (isMobile() ? mobileParent : home).append(node);
+    for (const [node, mobileParent, before] of parts) {
+      if (isMobile()) mobileParent.append(node);
+      else if (before && before.parentNode === home) home.insertBefore(node, before);
+      else home.append(node);
+    }
   };
   onMobileChange(place);
   place();

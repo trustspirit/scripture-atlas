@@ -44,9 +44,28 @@ export function mountPortal({ store, index, map, enter }) {
     const pad = mapPadding(0);
     const H = map.getContainer().clientHeight;
     const top = pad.top + (H - pad.top - pad.bottom) / 2 - cue.offsetHeight / 2;
-    cue.style.top = `${Math.round(Math.max(pad.top + 8, top))}px`;
-    cue.style.left = side === 'west' ? `${pad.left + 10}px` : '';
-    cue.style.right = side === 'east' ? `${pad.right + 10}px` : '';
+    const left = side === 'west' ? pad.left + 10 : null;
+    const right = side === 'east' ? pad.right + 10 : null;
+    let y = Math.round(Math.max(pad.top + 8, top));
+    // the selected place never sits under it (UI audit, finding 6): the cue moves to the top of the free
+    // area when the place's point falls inside its box (with a margin for the ring and the label)
+    const s = store.get();
+    const place = s.selectedPlaceId && index.placeById.get(s.selectedPlaceId);
+    if (place && Array.isArray(place.coord)) {
+      const p = map.project(place.coord);
+      const W = map.getContainer().clientWidth;
+      const w = cue.offsetWidth;
+      const x0 = left !== null ? left : W - right - w;
+      const M = 28;
+      const hits = (cy) => p.x > x0 - M && p.x < x0 + w + M && p.y > cy - M && p.y < cy + cue.offsetHeight + M;
+      if (hits(y)) {
+        const up = pad.top + 8;
+        y = hits(up) ? Math.round(H - pad.bottom - cue.offsetHeight - 8) : up;
+      }
+    }
+    cue.style.top = `${y}px`;
+    cue.style.left = left !== null ? `${left}px` : '';
+    cue.style.right = right !== null ? `${right}px` : '';
   }
   function update() {
     raf = 0;
@@ -56,7 +75,8 @@ export function mountPortal({ store, index, map, enter }) {
     const v = { west: b.getWest(), south: b.getSouth(), east: b.getEast(), north: b.getNorth() };
     const opts = { journeyCollection: j ? j.collection : null };
     // (kept on while the schematic is up: the plate unfolds from and folds back into it)
-    // not over a journey being played: its own last stop offers the way on (the bridge button)
+    // not over a journey being played: its own last stop offers the way on (the bridge button); it keeps
+    // clear of the selected place (placeCue)
     // phones (and phones held sideways): no floating cue at all — the list drawer's 「몰몬경 개략도 ›」 row is
     // the permanent way in there (owner, Task 43); the GL bracket beside the Americas stays
     placeCue(s.surface === 'map' && !s.player && !isMobile() ? portalCue(v, map.getZoom(), opts) : null);

@@ -22,7 +22,14 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
     b.addEventListener('click', () => go(i));
     return b;
   });
-  const nav = el('nav', { class: 'snav', 'aria-label': label }, [el('div', { class: 'snav__row' }, chips)]);
+  // more chips past the right edge: a paper tab with a hairline 「›」 says so, and a tap moves the row on
+  // (UI audit, UX 9 — 「관련 자료」 and 「출처」 were cut off unseen)
+  const more = el('button', { class: 'snav__more', type: 'button', tabindex: '-1', 'aria-hidden': 'true', hidden: true }, [el('span', { text: '›' })]);
+  const row = el('div', { class: 'snav__row' }, chips);
+  const nav = el('nav', { class: 'snav', 'aria-label': label }, [row, more]);
+  const paintMore = () => { more.hidden = !(row.scrollWidth > row.clientWidth + 2 && row.scrollLeft + row.clientWidth < row.scrollWidth - 2); };
+  more.addEventListener('click', () => row.scrollBy({ left: Math.round(row.clientWidth * 0.7), behavior: reduced() ? 'auto' : 'smooth' }));
+  row.addEventListener('scroll', paintMore, { passive: true });
 
   const topOf = (node) => node.getBoundingClientRect().top - scroller.getBoundingClientRect().top + scroller.scrollTop;
   // A tapped chip stays active once its section is scrolled to, even when the card cannot scroll far
@@ -47,6 +54,7 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
     if (!scroller.isConnected) return;
     const scrolls = scroller.scrollHeight > scroller.clientHeight + 2;
     nav.hidden = !scrolls && !nav.classList.contains('snav--always');
+    paintMore();
     // the first section owns the top of the card (title and chips sit above it)
     const p = sectionProgress(sections.map((n, i) => (i === 0 ? 0 : topOf(n))), {
       scrollTop: scroller.scrollTop, clientHeight: scroller.clientHeight, scrollHeight: scroller.scrollHeight,
@@ -58,7 +66,6 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
       active = a;
       chips.forEach((c, i) => c.setAttribute('aria-current', i === a ? 'true' : 'false'));
       // keep the active chip in view by scrolling the chip row only (never the card)
-      const row = nav.firstChild;
       const c = chips[a];
       if (c.offsetLeft < row.scrollLeft || c.offsetLeft + c.offsetWidth > row.scrollLeft + row.clientWidth) {
         row.scrollTo({ left: Math.max(0, c.offsetLeft - 16), behavior: reduced() ? 'auto' : 'smooth' });
@@ -74,6 +81,7 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
   // The scroller outlives the nav (journey detail re-renders into the same element): release its hooks.
   const destroy = () => {
     scroller.removeEventListener('scroll', schedule);
+    row.removeEventListener('scroll', paintMore);
     ro.disconnect();
     if (raf) cancelAnimationFrame(raf);
     raf = 0;

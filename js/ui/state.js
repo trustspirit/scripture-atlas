@@ -27,6 +27,9 @@ export function initialState(ds) {
     collections: new Set(ds.collections.map(c => c.id)),
     yearRange: null,
     query: '',
+    // the search is in use (typed, not yet picked from): its results show, over an open journey too, and it
+    // filters the map's markers; after a pick the text stays and filters only the list (UI audit, UX 4–5)
+    queryLive: false,
     selectedPlaceId: null,
     selectedJourneyId: null,
     step: 0,
