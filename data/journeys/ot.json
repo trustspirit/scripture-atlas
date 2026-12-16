@@ -2793,15 +2793,22 @@
             31.89
           ],
           [
-            35,
-            31.82
-          ],
+            35.02,
+            31.875
+          ]
+        ],
+        "note": "기브온에서 크게 이기고 벧호론 비탈로 추격 (수 10:10–11)"
+      },
+      {
+        "placeId": "valley-of-aijalon",
+        "mode": "land",
+        "via": [
           [
             34.96,
             31.75
           ]
         ],
-        "note": "기브온에서 크게 이기고 벧호론 비탈로 추격 (수 10:10–14)"
+        "note": "여호수아가 “태양아 너는 기브온 위에 머무르라 달아 너도 아얄론 골짜기에서 그리할지어다”라고 말함 (수 10:12–14)"
       },
       {
         "placeId": "azekah",
@@ -3260,6 +3267,165 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 민수기 11~14장; 20~24장; 27장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-abram-rescue-lot",
+    "collection": "ot",
+    "title": "아브람이 롯을 구출한 길",
+    "year": [
+      -1915,
+      -1900
+    ],
+    "circa": true,
+    "summary": "마므레에서 롯이 사로잡혔다는 소식을 들은 아브람이 훈련된 삼백십팔 명을 거느리고 북쪽 끝 단까지 쫓아가 밤에 적을 치고, 다메섹 왼편 호바까지 추격한 뒤 롯과 재물을 찾아 돌아온 길. 돌아오는 길에 살렘 왕 멜기세덱이 그를 맞아 축복했다. 창세기 14장은 지명만 주므로 경로는 대략적 도식이다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "hebron",
+        "mode": "land",
+        "via": [
+          [
+            35.15,
+            31.65
+          ],
+          [
+            35.22,
+            31.85
+          ],
+          [
+            35.27,
+            32.15
+          ],
+          [
+            35.35,
+            32.45
+          ],
+          [
+            35.5,
+            32.7
+          ],
+          [
+            35.57,
+            32.95
+          ],
+          [
+            35.6,
+            33.12
+          ]
+        ],
+        "note": "마므레의 상수리 수풀 근처에서 롯이 사로잡혔다는 소식을 듣고 집에서 길리고 훈련된 삼백십팔 명을 거느림 (창 14:13–14)"
+      },
+      {
+        "placeId": "dan",
+        "eventId": "abram-rescues-lot",
+        "mode": "land",
+        "via": [
+          [
+            35.8,
+            33.3
+          ],
+          [
+            36.05,
+            33.42
+          ],
+          [
+            36.3,
+            33.55
+          ],
+          [
+            36.6,
+            33.8
+          ],
+          [
+            36.85,
+            34.05
+          ]
+        ],
+        "note": "단까지 쫓아가 밤에 가신들을 나누어 적을 쳐부숨 (창 14:14–15)"
+      },
+      {
+        "placeId": "hobah",
+        "mode": "land",
+        "via": [
+          [
+            36.85,
+            34.05
+          ],
+          [
+            36.6,
+            33.8
+          ],
+          [
+            36.3,
+            33.55
+          ],
+          [
+            36.05,
+            33.42
+          ],
+          [
+            35.8,
+            33.3
+          ],
+          [
+            35.6,
+            33.12
+          ],
+          [
+            35.57,
+            32.95
+          ],
+          [
+            35.5,
+            32.7
+          ],
+          [
+            35.35,
+            32.45
+          ],
+          [
+            35.27,
+            32.15
+          ],
+          [
+            35.22,
+            31.9
+          ]
+        ],
+        "note": "다메섹 왼편 호바까지 추격하여 빼앗긴 재물과 롯을 찾음 (창 14:15–16)",
+        "legNote": "본문은 돌아온 길을 밝히지 않는다."
+      },
+      {
+        "placeId": "jerusalem",
+        "eventId": "melchizedek-salem",
+        "note": "사웨 골짜기 곧 왕의 골짜기에서 소돔 왕과 살렘 왕 멜기세덱을 만남 (창 14:17–20)"
+      }
+    ],
+    "related": [
+      "ot-abraham"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안 (경로 근거: 헤브론에서 단으로 이어지는 산지 길과 요단 골짜기의 지형)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 12~17장; 아브라함서 1~2장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/08?lang=kor"
       }
     ]
   }

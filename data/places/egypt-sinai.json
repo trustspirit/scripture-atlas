@@ -903,5 +903,131 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/15?lang=kor"
       }
     ]
+  },
+  {
+    "id": "kibroth-hattaavah",
+    "nameKo": "기브롯 핫다아와",
+    "nameEn": "Kibroth-hattaavah",
+    "kind": "site",
+    "coord": [
+      34.275439,
+      28.788667
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 시내 산 북동쪽의 에르웨이스 엘-에베이릭이다.",
+    "summary": "메추라기 고기를 먹다 재앙을 받은, 욕심을 낸 백성을 장사한 시내 광야의 진영.",
+    "background": "민수기는 이스라엘이 시내 산을 떠난 뒤 처음 진을 친 곳 가운데 하나로 이곳을 적고, 이어서 하세롯으로 갔다고 기록한다(민 11:35; 33:16–17). 모세는 뒤에 이곳을 다베라, 맛사와 함께 백성이 여호와를 노하시게 한 곳으로 상기시켰다(신 9:22).",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "에르웨이스 엘-에베이릭 (추정지)",
+      "nameEn": "Erweis el-Ebeirig",
+      "country": "이집트 (시나이반도)",
+      "note": "추정 위치"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/33?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hazeroth",
+    "nameKo": "하세롯",
+    "nameEn": "Hazeroth",
+    "kind": "site",
+    "coord": [
+      34.421667,
+      28.896944
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 시나이반도 동부의 아인 엘-하드라 오아시스다.",
+    "summary": "시내 광야에서 바란 광야로 가는 길의 진영. 미리암이 나병에 걸렸다가 이레 만에 돌아온 곳.",
+    "background": "이스라엘은 기브롯 핫다아와에서 하세롯으로 옮겨 그곳에 머물렀고, 미리암의 일이 끝난 뒤 바란 광야로 떠났다(민 11:35; 12:16; 33:17–18). 신명기 첫머리도 모세가 말씀을 전한 곳들 가운데 하세롯을 든다(신 1:1).",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "아인 엘-하드라",
+      "nameEn": "Ain el-Khadra",
+      "country": "이집트 (시나이반도)",
+      "note": "추정 위치"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/33?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nile",
+    "nameKo": "나일 강",
+    "nameEn": "Nile",
+    "kind": "river",
+    "coord": [
+      30.3667,
+      31.4653
+    ],
+    "certainty": "known",
+    "certaintyNote": "강 이름이므로 점은 OpenBible이 쓰는 대표 위치(나일 삼각주)다.",
+    "summary": "애굽을 남북으로 흐르는 큰 강. 애굽의 농사와 생활이 이 강에 기대었다.",
+    "background": "창세기와 출애굽기의 애굽 이야기는 이 강을 배경으로 한다. 바로는 나일 강 가에 서서 살진 소와 흉한 소의 꿈을 꾸었고(창 41:1–4), 모세와 아론이 지팡이로 나일 강을 치자 그 물이 다 피로 변했다(출 7:20–21). 이사야와 에스겔은 애굽에 대한 심판을 강이 마르는 것으로 예언했다(사 19:5–7; 겔 29:3–10).",
+    "photos": [
+      {
+        "file": "Nil 13.jpg",
+        "author": "René Hourdry",
+        "license": "CC BY-SA 4.0",
+        "caption": "나일 강의 강둑"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "나일 강",
+      "nameEn": "Nile",
+      "country": "이집트"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 41장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/41?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ]
   }
 ]

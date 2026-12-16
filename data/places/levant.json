@@ -3523,6 +3523,9 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/27?lang=kor"
       }
     ],
+    "seeAlso": [
+      "carmel-judah"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -4432,6 +4435,9 @@
       }
     ],
     "links": [],
+    "seeAlso": [
+      "mizpah-gilead"
+    ],
     "sources": [
       {
         "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
@@ -7083,6 +7089,424 @@
       {
         "label": "좌표 · Wikipedia: Machaerus (영문)",
         "url": "https://en.wikipedia.org/wiki/Machaerus"
+      }
+    ]
+  },
+  {
+    "id": "hobah",
+    "nameKo": "호바",
+    "nameEn": "Hobah",
+    "kind": "city",
+    "coord": [
+      37.066667,
+      34.25
+    ],
+    "certainty": "probable",
+    "certaintyNote": "창세기는 “다메섹 왼편 호바”라고만 한다. OpenBible은 다메섹 북쪽의 호바를 첫 후보로 들지만, 다메섹 일대를 가리키는 옛 지명 우푸와 같은 곳으로 보는 견해도 있다.",
+    "summary": "아브람이 롯을 사로잡아 간 왕들을 다메섹 북쪽까지 쫓아간 곳.",
+    "background": "창세기는 이곳을 “다메섹 왼편”이라고 부른다(창 14:15). 다메섹은 아람의 중심 도시였고, 호바는 그보다 더 북쪽에 있었던 것으로 보인다. 성경에서는 이 한 곳에만 나온다.",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "시리아 다마스쿠스 북쪽",
+      "nameEn": "north of Damascus",
+      "country": "시리아",
+      "note": "추정 위치"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mount-hor",
+    "nameKo": "호르 산",
+    "nameEn": "Mount Hor",
+    "kind": "mountain",
+    "coord": [
+      35.40654,
+      30.31678
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 사해에서 남쪽으로 약 60마일 떨어진 산으로, 이슬람 예배당이 아론의 무덤 터로 전해지는 곳이라고 설명한다(페트라 근처 제벨 하룬). OpenBible은 네게브의 하르 진 등 다른 후보도 든다.",
+    "summary": "에돔 땅 변경의 산. 대제사장 아론이 이 산 꼭대기에서 죽었다.",
+    "background": "민수기는 호르 산이 에돔 땅 변경에 있었다고 기록한다(민 20:23; 33:37). 이스라엘은 에돔이 자기 땅을 지나가지 못하게 하자 가데스를 떠나 이 산에 이르렀다(민 20:21–22). 성경 사전은 높이 약 4,580피트의 산으로, 이슬람 예배당이 아론의 무덤 터를 표시한다고 적는다.",
+    "photos": [
+      {
+        "file": "Aaron Monastery1.jpg",
+        "author": "Bocachete",
+        "license": "Public domain",
+        "caption": "아론의 무덤으로 전해지는 제벨 하룬 꼭대기의 이슬람 예배당"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "제벨 하룬",
+      "nameEn": "Jabal Harun",
+      "country": "요르단",
+      "note": "전통적 위치, 페트라 근처"
+    },
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Mount Hor (Q2915115)",
+        "url": "https://www.wikidata.org/wiki/Q2915115"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hor",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hor?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "endor",
+    "nameKo": "엔돌",
+    "nameEn": "Endor",
+    "kind": "city",
+    "coord": [
+      35.390222,
+      32.643614
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 다볼 산 남쪽의 히르벳 에스-삽사파 유적이다.",
+    "summary": "사울이 마지막 싸움 전날 밤 신접한 여인을 찾아간 성읍.",
+    "background": "성경 사전은 엔돌을 잇사갈 지파의 땅에 있었으나 므낫세가 차지한 성읍으로 설명한다(수 17:11). 시편은 이곳을 시스라를 이긴 싸움과 함께 언급한다(시 83:9–10). 블레셋은 이스르엘 골짜기 건너편 수넴에, 사울은 길보아에 진을 쳤으므로(삼상 28:4), 엔돌은 블레셋 진영 너머 북쪽에 있었다.",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "히르벳 에스-삽사파 (유적)",
+      "nameEn": "Khirbet es-Safsafa",
+      "country": "이스라엘",
+      "note": "추정 위치, 다볼 산 남쪽"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Endor",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/endor?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/28?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/17?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jabesh-gilead",
+    "nameKo": "길르앗 야베스",
+    "nameEn": "Jabesh-gilead",
+    "kind": "city",
+    "coord": [
+      35.6823,
+      32.40237
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 와디 야비스 가의 텔 엘-마끌룹이고, 요단 골짜기 가까운 텔 아부 엘-하라즈도 후보다.",
+    "summary": "요단 동편 길르앗의 성읍. 사울이 암몬에게서 구했고, 그 주민들이 사울의 시신을 거두어 장사했다.",
+    "background": "길르앗 야베스는 요단 강 동쪽 길르앗 땅의 성읍으로, 벧산에서 요단 강을 건너 동쪽에 있다. 사사 시대 말에는 미스바 총회에 나오지 않아 벌을 받았다(삿 21:8–14). 다윗은 뒤에 사울을 장사한 야베스 사람들에게 은혜를 갚겠다고 전했다(삼하 2:4–7).",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "텔 엘-마끌룹 (유적)",
+      "nameEn": "Tell el-Maqlub",
+      "country": "요르단",
+      "note": "추정 위치, 와디 야비스"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "carmel-judah",
+    "nameKo": "갈멜 (유다)",
+    "nameEn": "Carmel (in Judah)",
+    "kind": "city",
+    "coord": [
+      35.132952,
+      31.422876
+    ],
+    "certainty": "known",
+    "summary": "헤브론 남쪽 유다 산지의 성읍. 나발이 양 털을 깎던 곳이자 아비가일의 고향.",
+    "background": "성경 사전은 갈멜을 둘로 구분한다. 하나는 해안의 갈멜 산이고, 다른 하나는 유다 산지의 성읍이다(수 15:55). 사울은 아말렉을 치고 돌아오는 길에 이 갈멜에 자기를 위하여 기념비를 세웠다(삼상 15:12). 가까운 마온과 함께 십 광야와 마온 광야의 가장자리에 있었다.",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "히르벳 엘-키르밀 (유적)",
+      "nameEn": "Khirbet el-Kirmil",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "헤브론 남쪽"
+    },
+    "seeAlso": [
+      "mount-carmel"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Carmel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/carmel?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/25?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ramoth-gilead",
+    "nameKo": "길르앗 라못",
+    "nameEn": "Ramoth-gilead",
+    "kind": "city",
+    "coord": [
+      36.014988,
+      32.499852
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 텔 에르-루메이트 유적이다. 성경 사전은 오늘날의 에스-살트로 본다.",
+    "summary": "요단 동편 길르앗의 도피성. 아합 왕이 아람과 싸우다 죽은 곳.",
+    "background": "성경 사전은 라못이 도피성이자 솔로몬 때 한 지방 관장이 머문 곳이었다고 설명한다(왕상 4:13). 요단 동쪽에서 가장 중요한 이스라엘 성읍이었을 것이라고 한다. 이 성읍을 두고 이스라엘과 아람이 여러 번 싸웠다(왕하 8:28; 9:1–4).",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "텔 에르-루메이트 (유적)",
+      "nameEn": "Tell er-Rumeith",
+      "country": "요르단",
+      "note": "추정 위치. 성경 사전은 에스-살트로 본다."
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ramoth-gilead",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ramoth-gilead?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-achor",
+    "nameKo": "아골 골짜기",
+    "nameEn": "Valley of Achor",
+    "kind": "region",
+    "coord": [
+      35.38333,
+      31.71667
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 여리고 남서쪽 유대 광야의 부케아 평원이다.",
+    "summary": "여리고 근처의 골짜기. 아간이 돌에 맞은 곳.",
+    "background": "여호수아서는 이 골짜기가 유다 지파 땅의 북쪽 경계에 있었다고 기록한다(수 15:7). 호세아와 이사야는 뒤에 아골 골짜기를 소망의 문, 소 떼가 눕는 곳으로 말한다(호 2:15; 사 65:10).",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "부케아 평원",
+      "nameEn": "al-Buqei'a",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치, 유대 광야"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/15?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mizpah-gilead",
+    "nameKo": "길르앗 미스바",
+    "nameEn": "Mizpah of Gilead",
+    "kind": "city",
+    "coord": [
+      35.77702,
+      32.118511
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 젤아드 산지다. 베냐민 땅의 미스바와는 다른 곳이다.",
+    "summary": "요단 동편 길르앗의 성읍. 입다의 집이 있던 곳.",
+    "background": "성경 사전은 미스바를 “망대”라는 뜻으로 풀고, 야곱과 라반이 쌓은 돌무더기(창 31:49)와 사사기의 길르앗 미스바를 같은 곳으로 묶는다. 사사기는 길르앗 사람들이 이곳에서 암몬과 맞서 진을 쳤다고 기록한다(삿 10:17).",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "젤아드 산지",
+      "nameEn": "Jebel Jal'ad",
+      "country": "요르단",
+      "note": "추정 위치"
+    },
+    "seeAlso": [
+      "mizpeh"
+    ],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mizpah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mizpah?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "michmash",
+    "nameKo": "믹마스",
+    "nameEn": "Michmash",
+    "kind": "city",
+    "coord": [
+      35.276858,
+      31.872817
+    ],
+    "certainty": "known",
+    "summary": "베냐민 땅의 성읍. 요나단이 블레셋 부대를 친 곳.",
+    "background": "믹마스는 게바 북쪽, 깊은 골짜기 건너편에 있다. 사무엘상은 두 성 사이 어귀에 보세스와 세네라는 험한 바위가 있었다고 적는다(삼상 14:4–5). 이사야는 앗수르 군대가 예루살렘으로 오는 길에 이곳을 지나리라고 예언했고(사 10:28), 포로에서 돌아온 백성 가운데 믹마스 사람들도 있었다(스 2:27).",
+    "photos": [
+      {
+        "file": "Mukhmus93.jpg",
+        "author": "יעקב",
+        "license": "CC BY-SA 3.0",
+        "caption": "서쪽에서 본 오늘날의 무크마스 마을"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "무크마스",
+      "nameEn": "Mukhmas",
+      "country": "팔레스타인 (서안 지구)"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이사야 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-aijalon",
+    "nameKo": "아얄론 골짜기",
+    "nameEn": "Valley of Aijalon",
+    "kind": "region",
+    "coord": [
+      34.959444,
+      31.8675
+    ],
+    "certainty": "known",
+    "summary": "유다 산지에서 해안 평야로 내려가는 골짜기. 여호수아가 해와 달을 향해 외친 곳.",
+    "background": "아얄론 골짜기는 벧호론 비탈길 아래에서 서쪽 평야로 열리는 길목이다. 여호수아는 기브온을 친 아모리 다섯 왕과 싸우던 날 “태양아 너는 기브온 위에 머무르라 달아 너도 아얄론 골짜기에서 그리할지어다”라고 외쳤다(수 10:12). 사울과 요나단의 군대도 믹마스에서 이곳까지 블레셋을 쳤다(삼상 14:31).",
+    "photos": [
+      {
+        "file": "EmekAyalon.jpg",
+        "author": "Maglanist",
+        "license": "CC BY-SA 3.0",
+        "caption": "게셀에서 본 아얄론 골짜기"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "아얄론 골짜기",
+      "nameEn": "Ayalon Valley",
+      "country": "이스라엘"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/14?lang=kor"
       }
     ]
   }

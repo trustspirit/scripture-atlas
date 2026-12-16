@@ -722,5 +722,55 @@
       "country": "이라크",
       "note": "티그리스 강 서안."
     }
+  },
+  {
+    "id": "euphrates",
+    "nameKo": "유브라데 강",
+    "nameEn": "Euphrates",
+    "kind": "river",
+    "coord": [
+      47.442,
+      31.0043
+    ],
+    "certainty": "known",
+    "certaintyNote": "강 이름이므로 점은 OpenBible이 쓰는 대표 위치(이라크 남부의 강 하류)다.",
+    "summary": "메소포타미아 서쪽을 흐르는 큰 강. 성경은 “큰 강”이라고도 부른다.",
+    "background": "유브라데는 에덴에서 갈라진 네 강 가운데 하나로 기록된다(창 2:14). 여호와께서는 아브람의 자손에게 애굽 강에서부터 유브라데까지의 땅을 주리라 약속하셨다(창 15:18). 하란, 갈그미스, 바벨론 같은 성읍이 이 강을 따라 있었고, 바로 느고는 갈그미스에서 이 강 가에 이르렀다가 느부갓네살에게 졌다(렘 46:2).",
+    "photos": [
+      {
+        "file": "Ferat (Dîlok - Riha).jpg",
+        "author": "Ferrus",
+        "license": "Public domain",
+        "caption": "튀르키예 가지안테프와 샨르우르파 경계의 유프라테스 강"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "유프라테스 강",
+      "nameEn": "Euphrates",
+      "country": "튀르키예 · 시리아 · 이라크"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ]
   }
 ]
