@@ -331,3 +331,18 @@ test('alternates: name, two coords at least, sources', () => {
   assert.ok(has(jErrs({ alternates: [alt({ nameKo: '' })] }), 'invalid alternate: j1#0'));
   assert.ok(has(jErrs({ alternates: [alt({ sources: [] })] }), 'no sources: j1#alt0'));
 });
+
+test('a place background may not repeat a sentence of its own event (Task 46)', () => {
+  const text = '베드로가 이곳에서 예수께서 그리스도이심을 증거했다(마 16:16).';
+  const errs = validate(ds({
+    places: [place({ background: '분봉왕 빌립이 재건한 도시이다. 베드로가 이곳에서 예수께서 그리스도이심을 증거했다.' })],
+    events: [event({ text })],
+  }));
+  assert.ok(has(errs, 'background repeats an event sentence: p1'));
+  assert.deepEqual(validate(ds({ places: [place({ background: '분봉왕 빌립이 재건한 도시이다.' })], events: [event({ text })] })), []);
+  // Another place's event is not this card's story.
+  assert.deepEqual(validate(ds({
+    places: [place({ background: text }), place({ id: 'p2' })],
+    events: [event({ placeId: 'p2', text })],
+  })), []);
+});

@@ -86,6 +86,37 @@ function checkYears(errs, label, year) {
   }
 }
 
+/** The sentences of a Korean prose field, each without trailing citations "(…)" and spaces (Task 46). */
+export function proseSentences(text) {
+  if (typeof text !== 'string') return [];
+  return text.split(/(?<=[.!?])\s+/)
+    .map(x => x.replace(/(\s*\([^()]*\))+(?=[.!?]?$)/, '').replace(/[.!?]$/, '').trim())
+    .filter(x => x.length >= 10);
+}
+
+/**
+ * Task 46: a place's 역사적 배경 gives context only and never retells its events. Error when the background
+ * has a sentence identical (citations aside) to a sentence of an event at that place.
+ */
+export function backgroundEchoErrors(places, events) {
+  const byPlace = new Map();
+  for (const e of events) {
+    if (!e || typeof e.placeId !== 'string') continue;
+    const set = byPlace.get(e.placeId) || new Set();
+    for (const s of proseSentences(e.text)) set.add(s);
+    byPlace.set(e.placeId, set);
+  }
+  const errs = [];
+  for (const p of places) {
+    const set = byPlace.get(p.id);
+    if (!set) continue;
+    for (const s of proseSentences(p.background)) {
+      if (set.has(s)) errs.push(`background repeats an event sentence: ${p.id}: ${s}`);
+    }
+  }
+  return errs;
+}
+
 export function validate(ds) {
   const errs = [];
   if (!isObj(ds)) return ['invalid dataset'];
@@ -282,6 +313,8 @@ export function validate(ds) {
   if (ds.women !== undefined) errs.push(...womenErrors(ds.women, { collectionIds, eventIds, journeyIds }));
   // Collections by era (Task 44): no `pgp` / `dc` collection; PGP-grounded items sit in their era.
   errs.push(...collectionRuleErrors({ collections, events, journeys }));
+  // Task 46: the background is context; the story is told once, in the event.
+  errs.push(...backgroundEchoErrors(places, events));
 
   return errs;
 }
