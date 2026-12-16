@@ -10,7 +10,7 @@ import { renderDetail } from './ui/detail.js';
 import { renderPlayer } from './ui/player.js';
 import { applyLayout, mountResponsive, mapPadding } from './ui/layout.js';
 import { freeCamera } from './core/padding.js';
-import { getSheet, setSheet, isMobile, mountSheet } from './ui/sheet.js';
+import { getSheet, setSheet, isMobile, onMobileChange, mountSheet } from './ui/sheet.js';
 import { el } from './ui/dom.js';
 import { createLayers } from './ui/layers.js';
 import { mountChrome } from './map/chrome.js';
@@ -22,6 +22,7 @@ import { mountPortal } from './ui/portal.js';
 import { parseHash, placeCamera, linkedView } from './core/hash.js';
 import { importanceScores, placeTier } from './core/symbols.js';
 import { mountOfflineNote } from './ui/offline.js';
+import { mountListDrawer } from './ui/listdrawer.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -138,20 +139,40 @@ async function boot() {
   new ResizeObserver(() => chrome.update()).observe(document.getElementById('stage'));
 
   let browse = null;
-  const { layersSlot } = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), isMobile });
-  browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail });
+  let enterSchematic = null;
+  const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), isMobile });
+  const { layersSlot } = top;
+  // Phones: the list (tabs, filters, lists, search results) is a drawer from the left over the full map.
+  const listDrawer = mountListDrawer({
+    stage: $('stage'), topbar: $('topbar'), button: top.listBtn, search: top.search, store,
+    head: [modesEl(ds, index, store, 'modes--drawer')], onPick: top.fold,
+  });
+  browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail, openList: () => listDrawer.open() });
   renderRuler($('ruler'), ds, index, store);
+  {
+    // the list part of the index moves into the drawer on phones, back above the journey detail elsewhere
+    const browseEl = $('index').querySelector('.browse');
+    const jdEl = $('index').querySelector('.jd');
+    // phones have no edge cue on the map: the schematic's permanent way in is this row (owner, Task 43)
+    if (sch) {
+      const schRow = el('button', { class: 'ldr__sch', type: 'button' }, [el('span', { text: '몰몬경 개략도' }), el('span', { 'aria-hidden': 'true', text: '›' })]);
+      schRow.addEventListener('click', () => { if (enterSchematic) enterSchematic({}); });
+      browseEl.insertBefore(schRow, browseEl.querySelector('.list'));
+    }
+    const placeList = () => { if (isMobile()) listDrawer.body.append(browseEl); else $('index').insertBefore(browseEl, jdEl); };
+    onMobileChange(placeList);
+    placeList();
+  }
 
-  // ---------- mobile sheet: grab handle + view switch, then the same panels as desktop ----------
+  // ---------- mobile sheet: grab handle, then the same panels as desktop (the list is in the drawer) ----------
   const sheet = $('sheet');
   const grab = el('button', { class: 'sheet__grab', type: 'button' });
   const sheetBody = el('div', { class: 'sheet__body' });
-  const sheetModes = modesEl(ds, index, store, 'modes--sheet');
-  sheetModes.classList.add('peek-end');
-  sheet.append(grab, sheetModes, sheetBody);
+  sheet.append(grab, sheetBody);
   mountResponsive($('stage'), [
     [$('ruler'), sheetBody], [$('index'), sheetBody], [$('drawer'), sheetBody], [$('player'), sheetBody],
   ]);
+  $('ruler').classList.add('peek-end');
   mountSheet({ sheet, grab, topbar: $('topbar') });
   // The layers button sits in the top bar; on phones it floats over the map, top right.
   const layers = createLayers({ store, map, places: ds.places, index });
@@ -235,6 +256,7 @@ async function boot() {
     const surface = mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
     // Zoomed out over the Americas, a portal on the world map leads into the schematic.
     mountPortal({ store, index, map, enter: surface.enter });
+    enterSchematic = surface.enter;
   }
 
   // Phones: after the sheet settles on a snap, the selected place is re-centred in the map left free.
@@ -255,6 +277,7 @@ async function boot() {
     if (e.key !== 'Escape' || e.defaultPrevented) return;
     const t = e.target;
     if (t && ['INPUT', 'TEXTAREA'].includes(t.tagName) && t.value) return;
+    if (listDrawer.isOpen()) { listDrawer.close(); return; }
     if (isMobile() && getSheet() === 'full') { setSheet('half'); return; }
     const s = store.get();
     if (s.selectedPlaceId && !(s.selectedJourneyId && s.player)) store.set({ selectedPlaceId: null });

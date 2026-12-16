@@ -1,6 +1,6 @@
 /* Scripture Atlas — d1 「동판 지도책」 (copperplate atlas): full-bleed map, top bar, left index, right place
    drawer, bottom era ruler / journey player. Plate-white paper, blue-black engraving ink, hairline rules,
-   double rules where a plate would have them, flat colour. Phones (≤ 600px): map + one bottom sheet. */
+   double rules where a plate would have them, flat colour. Phones (≤ 600px, and short touch screens): map + one bottom sheet + the list drawer. */
 :root {
   --ink: #1B1E23;
   --paper: #FBFBF8;
@@ -176,6 +176,8 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 .search__kbd { flex: none; font: inherit; font-size: 12px; line-height: 18px; border: 1px solid var(--hair); padding: 0 6px; color: var(--grey); }
 .search:focus-within .search__kbd { display: none; }
 .search__cancel { display: none; }
+/* phones only: 「목록」 and the list drawer (js/ui/listdrawer.js) */
+.list-btn, .ldr, .ldr-scrim, .ldr__sch { display: none; }
 .top__r { display: flex; align-items: center; gap: 12px; margin-left: auto; flex: none; }
 /* layers button + popover (basemap, symbol legend, Google link) */
 .layers { position: relative; }
@@ -680,7 +682,7 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 .sch-svg:active { cursor: grabbing; }
 
 /* ================= tablets (601–1024px): the desktop layout, narrower ================= */
-@media (min-width: 601px) and (max-width: 1024px) {
+@media (min-width: 601px) and (max-width: 1024px) and (min-height: 501px), (min-width: 601px) and (max-width: 1024px) and (pointer: fine), (min-width: 601px) and (max-width: 1024px) and (pointer: none) {
   :root { --index-w: 300px; --drawer-w: 380px; --top-h: 56px; }
   .brand { width: auto; padding-right: 18px; }
   .brand__sub { display: none; }
@@ -703,21 +705,25 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 
 /* narrow tablets: the controls row is ~340px wide — 이전/다음 keep their arrows (and aria-labels) only, so
    「재생 끝내기」 stays whole at the right edge (final review M2) */
-@media (min-width: 601px) and (max-width: 860px) {
+@media (min-width: 601px) and (max-width: 860px) and (min-height: 501px), (min-width: 601px) and (max-width: 860px) and (pointer: fine), (min-width: 601px) and (max-width: 860px) and (pointer: none) {
   .pl-controls { gap: 12px; padding: 0 16px 14px; }
   .pl-btns .pl-btn:not(.pl-play) { padding: 0 12px; }
   .pl-btns .pl-btn:not(.pl-play) .pl-btn__t { display: none; }
   .pl-close { flex: none; margin-left: auto; }
 }
 
-/* ================= phones (≤ 600px): map + one bottom sheet ================= */
-@media (max-width: 600px) {
+/* ================= phones (≤ 600px, or ≤ 500px tall by touch — held sideways): map, bottom sheet, list drawer ================= */
+@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
   body { font-size: 15px; }
   #app { display: block; }
   #stage { position: fixed; inset: 0; }
-  /* one 50px row: mark, search, (cancel while searching) */
+  /* one 50px row: 목록, mark, search, (cancel while searching) */
   #topbar { position: absolute; left: 0; right: 0; top: 0; height: 50px; padding: 0 10px; gap: 8px; align-items: center; z-index: 20; box-shadow: none; }
   .brand { width: auto; padding: 0; gap: 0; }
+  .list-btn { display: flex; align-items: center; gap: 6px; flex: none; height: 44px; padding: 0 10px 0 8px; border: 1px solid var(--ink); background: var(--paper);
+    font-size: 15px; font-weight: 700; color: var(--ink); }
+  .list-btn__ic { flex: none; }
+  .list-btn[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
   .brand .mark { width: 26px; height: 26px; }
   .brand__title { font-size: 17px; margin-left: 8px; }
   .brand__sub, .modes--top, .top__r { display: none; }
@@ -726,7 +732,35 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .search__input { font-size: 16px; } /* no zoom on focus (iOS) */
   #topbar.is-searching .brand { display: none; }
   #topbar.is-searching .search__cancel { display: block; flex: none; min-height: 44px; padding: 0 4px; font-size: 15px; font-weight: 600; }
-  @media (max-width: 359px) { .brand__title { display: none; } }
+  @media (max-width: 379px) { .brand__title { display: none; } }
+
+  /* the list drawer: under the top bar, ~85% wide from the left, the map visible at its right */
+  .ldr { display: flex; flex-direction: column; position: absolute; left: 0; top: 50px; bottom: 0; z-index: 19; width: min(85%, 420px);
+    background: var(--paper); border-right: 1px solid var(--rule); box-shadow: 4px 0 0 -1px var(--paper), 5px 0 0 -1px var(--rule);
+    transform: translateX(calc(-100% - 8px)); visibility: hidden; transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s linear 0.22s; }
+  html[data-list] .ldr { transform: none; visibility: visible; transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s; }
+  .ldr.is-dragging { transition: none; }
+  .ldr:focus { outline: 0; }
+  .ldr:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .ldr-scrim { display: block; position: absolute; left: 0; right: 0; top: 50px; bottom: 0; z-index: 18; background: rgba(27, 30, 35, 0.28);
+    opacity: 0; visibility: hidden; transition: opacity 0.22s ease, visibility 0s linear 0.22s; }
+  html[data-list] .ldr-scrim { opacity: 1; visibility: visible; transition: opacity 0.22s ease, visibility 0s; }
+  @media (prefers-reduced-motion: reduce) { .ldr, .ldr-scrim, html[data-list] .ldr, html[data-list] .ldr-scrim { transition: none; } }
+  .ldr__head { display: flex; align-items: stretch; flex: none; border-bottom: 1px solid var(--rule); padding-left: 16px; }
+  .modes--drawer { flex: 1; gap: 22px; }
+  .modes--drawer .modes__btn { min-height: 44px; padding-top: 3px; }
+  .ldr__close { flex: none; min-width: 64px; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .ldr__body { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  html .ldr .browse { display: flex; }
+  .ldr .filters { flex-wrap: wrap; overflow: visible; padding: 4px 16px 6px; }
+  .ldr__sch { display: flex; align-items: center; gap: 4px; flex: none; min-height: 44px; padding: 0 16px; border-bottom: 1px solid var(--rule); font-size: 14.5px; font-weight: 700;
+    text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+  html[data-surface="schematic"] .ldr__sch { display: none; }
+  /* held sideways (short screens): the chips stay one scrolling line so the list keeps most of the height */
+  @media (max-height: 500px) {
+    .ldr .filters { flex-wrap: nowrap; overflow-x: auto; padding: 2px 16px; }
+    .ldr__sch { min-height: 44px; }
+  }
 
   #map-tools { display: block; position: absolute; top: 60px; right: 10px; z-index: 9; }
   .layers__btn { width: 44px; height: 44px; justify-content: center; padding: 0; }
@@ -768,15 +802,14 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .sheet__grab::before { content: ""; width: 36px; height: 3px; background: var(--ink); }
   .sheet__grab:focus-visible { outline-offset: -2px; }
   .sheet-drag { touch-action: none; }
-  .modes--sheet { display: flex; gap: 22px; padding: 0 16px; border-bottom: 1px solid var(--rule); flex: none; }
-  .modes--sheet .modes__btn { min-height: 44px; padding-top: 3px; }
-  html[data-journey] .modes--sheet, html[data-place] .modes--sheet, html[data-player] .modes--sheet { display: none; }
+  /* nothing open: the sheet is the era ruler alone, one fixed height (js/ui/sheet.js) */
+  html:not([data-journey]):not([data-place]):not([data-player]) .sheet__grab { display: none; }
   .sheet__body { display: flex; flex-direction: column; flex: 1; min-height: 0; }
 
   /* panels are moved inside the sheet; show one at a time */
   #index, #drawer, #ruler, #player { position: static; width: auto; height: auto; border: 0; box-shadow: none; display: none; }
   html:not([data-journey]):not([data-place]):not([data-player]) #ruler { display: block; height: 112px; flex: none; border-bottom: 1px solid var(--rule); }
-  html:not([data-place]):not([data-player]) #index { display: flex; flex: 1; min-height: 0; }
+  html[data-journey]:not([data-place]):not([data-player]) #index { display: flex; flex: 1; min-height: 0; }
   html[data-place] #drawer { display: flex; flex: 1; min-height: 0; }
   html[data-player] #player { display: flex; flex: 1; min-height: 0; }
 
@@ -899,7 +932,7 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
 .map-offline { position: absolute; z-index: 4; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto; padding: 6px 12px; pointer-events: none;
   background: var(--paper); border: 1px solid var(--ink); font-size: 13.5px; font-weight: 700; line-height: 1.4; }
 .map-offline[hidden] { display: none; }
-@media (max-width: 600px) {
+@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
   .update-bar { top: 60px; }
 }
 [data-surface="schematic"] .map-offline { display: none; }

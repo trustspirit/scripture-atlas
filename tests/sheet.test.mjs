@@ -56,6 +56,16 @@ test('each context remembers its snap', () => {
   assert.equal(snapFor('player', {}), 'peek');
   assert.equal(snapFor('place', { place: 'full', journey: 'peek' }), 'full');
   assert.equal(snapFor('journey', { journey: 'bogus' }), 'half');
+  // a phone held sideways: a journey opens at peek, a remembered snap still wins
+  assert.equal(snapFor('journey', {}, true), 'peek');
+  assert.equal(snapFor('place', {}, true), 'half');
+  assert.equal(snapFor('journey', { journey: 'half' }, true), 'half');
+});
+
+test('snap heights on a phone held sideways: half is half the screen', () => {
+  const L = snapHeights({ viewport: 390, top: 50, peek: 150 });
+  assert.deepEqual(L, { peek: 147, half: 195, full: 340 });
+  assert.ok(snapHeights({ viewport: 390, top: 50, peek: 90 }).half === 195);
 });
 
 test('map padding from the panels over the map', () => {

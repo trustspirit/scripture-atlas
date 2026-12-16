@@ -1,7 +1,16 @@
 // Phone bottom sheet: snap heights, where a drag ends, and who owns a drag (the sheet or the scrolling
 // content inside it). Pure, no DOM — js/ui/sheet.js measures and moves.
 
+/**
+ * Phone layout (map + bottom sheet + list drawer): narrow screens, and short touch screens — a phone held
+ * sideways is 844×390, where the desktop panels left an 80px strip of map (UI audit, finding 1). The CSS
+ * phone blocks use the same query (tests/drawer.test.mjs).
+ */
+export const MOBILE_MQ = '(max-width: 600px), (max-height: 500px) and (pointer: coarse)';
+
 export const SNAPS = ['peek', 'half', 'full'];
+/** Screens this short (px) are phones held sideways: the sheet keeps to half the screen at most by default. */
+export const SHORT_SCREEN = 500;
 export const SNAP_KO = { peek: '최소', half: '절반', full: '전체' };
 
 /**
@@ -10,7 +19,9 @@ export const SNAP_KO = { peek: '최소', half: '절반', full: '전체' };
  */
 export function snapHeights({ viewport, top = 0, peek = 96 }) {
   const full = Math.max(160, Math.round(viewport - top));
-  const half = Math.round(Math.min(full - 48, Math.max(viewport * 0.5, Math.min(peek + 120, full - 48))));
+  // a phone held sideways (≤ 500px tall): half is half the screen, never more — the map keeps the rest
+  const short = viewport <= SHORT_SCREEN;
+  const half = Math.round(Math.min(full - 48, short ? viewport * 0.5 : Math.max(viewport * 0.5, Math.min(peek + 120, full - 48))));
   const p = Math.round(Math.max(56, Math.min(peek, half - 48)));
   return { peek: p, half, full };
 }
@@ -59,8 +70,11 @@ export function dragOwner({ dy, dx = 0, scrollTop, snap, atEnd = false }) {
   return 'scroll';
 }
 
-/** Snap a context opens in: the one last used there this session, else its default. */
-export function snapFor(context, remembered) {
+/**
+ * Snap a context opens in: the one last used there this session, else its default. On a short screen
+ * (`short`, a phone held sideways) a journey opens at peek too, so its route stays on the map.
+ */
+export function snapFor(context, remembered, short = false) {
   if (remembered && SNAPS.includes(remembered[context])) return remembered[context];
-  return context === 'player' ? 'peek' : 'half';
+  return context === 'player' || (short && context === 'journey') ? 'peek' : 'half';
 }

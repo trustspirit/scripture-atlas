@@ -1,11 +1,10 @@
-// Phone bottom sheet (≤ 600px): drag the handle or the head to resize it freely; it settles on peek / half /
+// Phone bottom sheet (core/sheet.js MOBILE_MQ): drag the handle or the head to resize it freely; it settles on peek / half /
 // full (core/sheet.js decides which, from where and how fast it was let go). Dragging down on the content
 // at its top shrinks the sheet instead of scrolling. The handle is a button that cycles the snaps; Escape
 // on it folds the sheet to peek. Each context (list, journey, player, place card) keeps its last snap.
-import { SNAPS, SNAP_KO, snapHeights, dragHeight, resolveSnap, nextSnap, dragOwner, snapFor } from '../core/sheet.js';
+import { MOBILE_MQ, SHORT_SCREEN, SNAPS, SNAP_KO, snapHeights, dragHeight, resolveSnap, nextSnap, dragOwner, snapFor } from '../core/sheet.js';
 import { scrollEdges } from '../core/lanes.js';
 
-const MOBILE_MQ = '(max-width: 600px)';
 const html = document.documentElement;
 const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -63,8 +62,17 @@ export function mountSheet({ sheet, grab, topbar }) {
     const end = [...sheet.querySelectorAll('.peek-end')].find(n => n.offsetParent !== null && n.getClientRects().length);
     if (end) for (const p of scrollersOf(end)) p.scrollTop = 0;
   }
+  // With nothing open the sheet holds only the era ruler under the full-screen map (the list is in the
+  // drawer): one height, the ruler's, no handle and no resizing.
+  const fixed = () => ctx === 'index';
   function measure() {
     const topH = topbar.getBoundingClientRect().bottom;
+    if (fixed()) {
+      const end = sheet.querySelector('.peek-end');
+      const h = end && end.getClientRects().length ? Math.round(end.getBoundingClientRect().bottom - sheet.getBoundingClientRect().top) : 113;
+      heights = { peek: h, half: h, full: h };
+      return;
+    }
     heights = snapHeights({ viewport: window.innerHeight, top: Math.round(topH), peek: measurePeek() });
   }
   function apply(h, animate) {
@@ -119,7 +127,7 @@ export function mountSheet({ sheet, grab, topbar }) {
   // Head (handle, card bar and title): pointer drag; a short press stays a click.
   const isHead = (t) => t.closest('.sheet__grab, .sheet-drag') && !t.closest('a, input, button:not(.sheet__grab), [role="slider"]');
   sheet.addEventListener('pointerdown', (e) => {
-    if (!isMobile() || e.button > 0 || !isHead(e.target)) return;
+    if (!isMobile() || fixed() || e.button > 0 || !isHead(e.target)) return;
     begin(e.clientY, e.clientX, null);
     drag.pointerId = e.pointerId;
     drag.head = true;
@@ -152,7 +160,7 @@ export function mountSheet({ sheet, grab, topbar }) {
     return null;
   }
   sheet.addEventListener('touchstart', (e) => {
-    if (!isMobile() || e.touches.length !== 1 || isHead(e.target) || e.target.closest('[role="slider"], .strip-box, .snav__row')) return;
+    if (!isMobile() || fixed() || e.touches.length !== 1 || isHead(e.target) || e.target.closest('[role="slider"], .strip-box, .snav__row')) return;
     // anywhere on the ruler, vertical drags belong to its lane box (ruler.js scrolls it from the bands
     // and the axis); sideways drags still pan the ruler (dragOwner leaves them alone)
     const strip = e.target.closest('.r-scroll');
@@ -195,15 +203,15 @@ export function mountSheet({ sheet, grab, topbar }) {
     if (c === ctx) return;
     ctx = c;
     // the new content lays out first, then the peek is measured
-    requestAnimationFrame(() => snapTo(snapFor(ctx, memo), { remember: false }));
+    requestAnimationFrame(() => snapTo(snapFor(ctx, memo, window.innerHeight <= SHORT_SCREEN), { remember: false }));
   };
   new MutationObserver(onContext).observe(html, { attributes: true, attributeFilter: ['data-place', 'data-player', 'data-journey'] });
   window.addEventListener('resize', () => { if (isMobile()) snapTo(snap, { animate: false, remember: false }); });
   onMobileChange(() => {
-    if (isMobile()) requestAnimationFrame(() => snapTo(snapFor(ctx, memo), { animate: false, remember: false }));
+    if (isMobile()) requestAnimationFrame(() => snapTo(snapFor(ctx, memo, window.innerHeight <= SHORT_SCREEN), { animate: false, remember: false }));
     else { sheet.style.height = ''; html.style.removeProperty('--sheet-h'); }
   });
   label();
-  requestAnimationFrame(() => snapTo(snapFor(ctx, memo), { animate: false, remember: false }));
+  requestAnimationFrame(() => snapTo(snapFor(ctx, memo, window.innerHeight <= SHORT_SCREEN), { animate: false, remember: false }));
   return { snapTo, get snap() { return snap; }, measure };
 }

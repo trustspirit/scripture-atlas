@@ -27,7 +27,7 @@ function legText(stop, isLast) {
   return [legHowKo(stop, { open: isLast }), stop.duration, quote, stop.legNote].filter(Boolean).join(' · ');
 }
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => 'ready' }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => 'ready', openList = null }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -381,7 +381,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     if (r.type === 'journey') { store.set({ selectedJourneyId: r.journeyId, step: 0, player: false, view: 'journeys' }); return; }
     // a chapter or hymn tied to no place opens where it is published (복음 자료실)
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
-    store.set({ selectedPlaceId: r.placeId });
+    store.set({ selectedPlaceId: r.placeId, ...(store.get().player ? { player: false } : {}) });
     const p = index.placeById.get(r.placeId);
     if (p && p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
   }
@@ -457,7 +457,10 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const color = col ? col.color : '#111';
     const keepScroll = jdFor === j.id ? jd.scrollTop : 0;
     const back = el('button', { class: 'jd__back', type: 'button' }, [icon('back'), el('span', { text: '여정 목록' })]);
-    back.addEventListener('click', () => store.set({ selectedJourneyId: null, player: false, step: 0, view: 'journeys' }));
+    back.addEventListener('click', () => {
+      store.set({ selectedJourneyId: null, player: false, step: 0, view: 'journeys' });
+      if (inDrawer() && openList) openList(); // phones: the list is in the drawer, where it was left
+    });
     const play = el('button', { class: 'jd__play', type: 'button' }, [icon('play'), el('span', { text: '여정 재생' })]);
     play.addEventListener('click', () => store.set({ player: true }));
     const segs = journeySegments(j, index.placeById);
@@ -525,6 +528,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     jdFor = j.id;
   }
 
+  const inDrawer = () => !!browse.closest('#listdrawer');
+
   // ---------- render ----------
   const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail'];
   // 'detail' is what this panel shows of it: the open journey's files, else the list boxes' text — detail
@@ -547,21 +552,22 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     allBtn.textContent = state.collections.size === order.length ? '전체 해제' : '전체 선택';
     // `detail` (10): the 후기의 선지자 / 여성들의 이야기 text arrived after the first frame
     const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10].some(i => prev[i] !== keys[i]);
-    if (state.selectedJourneyId) {
-      renderJourneyDetail(state);
-    } else {
+    if (state.selectedJourneyId) renderJourneyDetail(state);
+    else {
       if (jdNav) { jdNav.destroy(); jdNav = null; }
       jd.replaceChildren(); jdFor = null;
-      if (listChanged) {
-        const top = list.scrollTop;
-        const searching = !!(state.query || '').trim();
-        list.replaceChildren(...(searching ? renderResults(state) : state.intro ? renderStart(state) : state.view === 'places' ? renderPlaces(state) : renderJourneys(state)));
-        if (searching) paintActive(); else { results = []; active = -1; paintActive(); }
-        list.scrollTop = prev && prev[3] === keys[3] ? top : 0;
-        // a pick in 후기의 선지자 scrolls to that row, not to the first list row on the same place
-        const sel = list.querySelector('.prophets [aria-current="true"], .women [aria-current="true"]') || list.querySelector('[aria-current="true"]');
-        if (sel && prev && prev[5] !== keys[5]) sel.scrollIntoView({ block: 'nearest' });
-      }
+    }
+    // the list is hidden behind an open journey on wide screens; on phones it stays in the drawer
+    if (listChanged && (!state.selectedJourneyId || inDrawer())) {
+      const top = list.scrollTop;
+      const searching = !!(state.query || '').trim();
+      list.replaceChildren(...(searching ? renderResults(state) : state.intro ? renderStart(state) : state.view === 'places' ? renderPlaces(state) : renderJourneys(state)));
+      if (searching) paintActive(); else { results = []; active = -1; paintActive(); }
+      // a new query (or the other tab) starts at the top; anything else keeps the reader's place
+      list.scrollTop = prev && prev[3] === keys[3] && prev[2] === keys[2] ? top : 0;
+      // a pick in 후기의 선지자 scrolls to that row, not to the first list row on the same place
+      const sel = list.querySelector('.prophets [aria-current="true"], .women [aria-current="true"]') || list.querySelector('[aria-current="true"]');
+      if (sel && prev && prev[5] !== keys[5]) sel.scrollIntoView({ block: 'nearest' });
     }
   }
   store.subscribe(render);

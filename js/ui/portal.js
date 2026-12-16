@@ -1,6 +1,6 @@
 // The world map's way into the Book of Mormon schematic: a GL bracket + label beside the Americas,
 // shown while zoomed out with the Americas in view (core/bridge.js), hidden while a journey from
-// another collection is open. While the Americas are off screen (the default view opens on the Bible
+// another collection is open. On wide screens, while the Americas are off screen (the default view opens on the Bible
 // lands) an edge cue — a map-control-style button, focusable — points the way and runs the same
 // zoom-through. While the portal itself is on screen, a map-control button (under the zoom buttons) is
 // its keyboard twin. There is no top-bar switch (Task 24, addendum 7): these, the Book of Mormon places
@@ -57,9 +57,9 @@ export function mountPortal({ store, index, map, enter }) {
     const opts = { journeyCollection: j ? j.collection : null };
     // (kept on while the schematic is up: the plate unfolds from and folds back into it)
     // not over a journey being played: its own last stop offers the way on (the bridge button)
-    // phones: no cue over an open journey's route (the journey's last stop offers the way over the sea)
-    const crowded = isMobile() && !!s.selectedJourneyId;
-    placeCue(s.surface === 'map' && !s.player && !crowded ? portalCue(v, map.getZoom(), opts) : null);
+    // phones (and phones held sideways): no floating cue at all — the list drawer's 「몰몬경 개략도 ›」 row is
+    // the permanent way in there (owner, Task 43); the GL bracket beside the Americas stays
+    placeCue(s.surface === 'map' && !s.player && !isMobile() ? portalCue(v, map.getZoom(), opts) : null);
     const on = portalVisible(v, map.getZoom(), opts);
     keyBox.hidden = !(on && s.surface === 'map' && !s.player);
     const compact = isMobile();

@@ -2,7 +2,7 @@
 // underlined tabs; the basemap and the symbol legend sit behind a small layers button (js/ui/layers.js).
 // The Book of Mormon schematic has no switch here: it is entered from the map (portal, edge cue, its places
 // and journeys) and left from the plate itself (js/ui/schematic.js). Phones (≤ 600px): one 50px row —
-// the atlas mark and the search box (it takes the whole row while in use, with 취소).
+// 「목록」 (the list drawer), the atlas mark and the search box (it takes the row while in use, with 취소).
 import { visibleJourneys, placeCount } from '../core/query.js';
 import { el } from './dom.js';
 
@@ -21,6 +21,10 @@ const SEARCH_ICON = () => svg(18, 18, '0 0 18 18', [
   ['circle', { cx: 7.5, cy: 7.5, r: 6, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.7 }],
   ['path', { d: 'M12 12l5 5', stroke: 'currentColor', 'stroke-width': 1.7 }],
 ], 'search__ic');
+/** 「목록」: three ruled lines, as an index page. */
+const LIST_ICON = () => svg(18, 18, '0 0 18 18', [
+  ['path', { d: 'M2 4.5h14M2 9h14M2 13.5h9', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.7 }],
+], 'list-btn__ic');
 /**
  * The atlas mark: the app icon's folded map with a dotted route and the red end dot (icons/favicon.svg),
  * without its paper tile, cropped to the map for 26–30px.
@@ -70,7 +74,6 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
     // A new search leaves the open journey (and, on phones where they share the sheet, the open card).
     const patch = { query };
     if (query.trim() && s.selectedJourneyId && !s.player) Object.assign(patch, { selectedJourneyId: null, step: 0 });
-    if (query.trim() && isMobile() && s.selectedPlaceId) patch.selectedPlaceId = null;
     store.set(patch);
   });
   search.addEventListener('keydown', (e) => {
@@ -84,6 +87,8 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   search.addEventListener('focus', () => setOpen(true));
   search.addEventListener('blur', () => { setTimeout(() => { if (document.activeElement !== search && !search.value) setOpen(false); }, 0); });
   cancel.addEventListener('click', () => { search.value = ''; store.set({ query: '' }); setOpen(false); search.blur(); });
+  // Phones: 「목록」 opens the list drawer (js/ui/listdrawer.js), left of the mark
+  const listBtn = el('button', { class: 'list-btn', type: 'button' }, [LIST_ICON(), el('span', { class: 'list-btn__t', text: '목록' })]);
   // "/" focuses the search box from anywhere (not while typing).
   document.addEventListener('keydown', (e) => {
     if (e.key !== '/' || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
@@ -96,6 +101,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   const layersSlot = el('div', { class: 'top__layers' });
 
   root.append(
+    listBtn,
     el('div', { class: 'brand' }, [
       MARK(),
       el('h1', { class: 'brand__title', text: '경전 지도' }),
@@ -110,9 +116,13 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   const render = (s) => {
     if (search.value !== s.query) search.value = s.query;
     search.setAttribute('aria-expanded', String(!!(s.query || '').trim() && !s.selectedJourneyId));
-    if ((s.query || '').trim()) setOpen(true);
+    // (phones) a query keeps the bar open only while the box is in use: after a pick it folds back to the
+    // mark and the box, the text kept (UI audit, UX 11)
+    if ((s.query || '').trim() && document.activeElement === search) setOpen(true);
   };
   store.subscribe(render);
   render(store.get());
-  return { search, layersSlot };
+  /** Folds the phone bar back to 목록 + mark + box (the query stays). */
+  const fold = () => { if (document.activeElement === search) search.blur(); setOpen(false); };
+  return { search, layersSlot, listBtn, fold };
 }
