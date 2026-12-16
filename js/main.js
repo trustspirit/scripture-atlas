@@ -164,6 +164,10 @@ async function boot() {
     placeList();
   }
 
+  // Phones: whenever the start panel shows (store.intro: nothing linked), it is the start screen — open the
+  // drawer that holds it. Deep links (#place, #journey, #view) leave the map full-screen.
+  if (isMobile() && store.get().intro) requestAnimationFrame(() => { if (store.get().intro) listDrawer.open(); });
+
   // ---------- mobile sheet: grab handle, then the same panels as desktop (the list is in the drawer) ----------
   const sheet = $('sheet');
   const grab = el('button', { class: 'sheet__grab', type: 'button' });
