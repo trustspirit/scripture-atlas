@@ -20,7 +20,7 @@ import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
 import { mountPortal } from './ui/portal.js';
 import { parseHash, placeCamera, linkedView } from './core/hash.js';
-import { importanceScores, importanceTier } from './core/symbols.js';
+import { importanceScores, placeTier } from './core/symbols.js';
 import { mountOfflineNote } from './ui/offline.js';
 
 async function fetchJson(p) {
@@ -97,7 +97,7 @@ async function boot() {
     colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
   const $ = (id) => document.getElementById(id);
   const scores = importanceScores(ds);
-  const tierOf = (id) => importanceTier(scores.get(id) || 0);
+  const tierOf = (id) => placeTier(scores, id);
 
   // The start panel is shown once: leaving it (or opening a journey) ends it for good.
   store.subscribe((s) => {

@@ -21,12 +21,35 @@ export function importanceScores(ds) {
   return out;
 }
 
-/** Size class 1 (small) – 3 (large). Thresholds keep tier 3 to the dozen busiest places. */
-export function importanceTier(score) {
-  if (score >= 6) return 3;
+/**
+ * The places lettered bold with the large symbol (tier 3): a fixed, curated list balanced across the
+ * collections (owner's choice, Task 43 option A), not the busiest by count — a count put six church-history
+ * farms in New York and Ohio above 로마 and 갈릴리 바다. Book of Mormon lands are drawn on the schematic
+ * and are styled there.
+ */
+export const MAJOR_PLACES = Object.freeze([
+  // 구약전서 (and the Pearl of Great Price's Abraham)
+  'jerusalem', 'egypt', 'mount-sinai', 'babylon', 'haran',
+  // 신약전서
+  'bethlehem', 'nazareth', 'sea-of-galilee', 'antioch-syria', 'rome',
+  // 교회 역사
+  'palmyra-ny', 'kirtland-oh', 'independence-mo', 'nauvoo-il', 'salt-lake-valley',
+]);
+const MAJOR = new Set(MAJOR_PLACES);
+export const isMajorPlace = (id) => MAJOR.has(id);
+
+/**
+ * Size class 1 (small) – 3 (large). Tier 3 only for the curated MAJOR_PLACES (pass `major`); every other
+ * place is tier 2 from a score of 3, else tier 1.
+ */
+export function importanceTier(score, major = false) {
+  if (major) return 3;
   if (score >= 3) return 2;
   return 1;
 }
+
+/** Tier of place `id` from the scores of importanceScores(). */
+export const placeTier = (scores, id) => importanceTier(scores.get(id) || 0, isMajorPlace(id));
 
 /** Image key for a place symbol: "<kind>-<tier>" plus "-t" for a temple badge (temples carry none). */
 export function symbolKey(place, tier) {

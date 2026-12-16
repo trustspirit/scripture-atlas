@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { importanceScores, importanceTier, symbolKey, parseSymbolKey, labelClass, legendRows, KINDS, minZoomOf } from '../js/core/symbols.js';
+import { importanceScores, importanceTier, placeTier, MAJOR_PLACES, isMajorPlace, symbolKey, parseSymbolKey, labelClass, legendRows, KINDS, minZoomOf } from '../js/core/symbols.js';
 import { PLACE_KINDS } from '../js/core/validate.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
@@ -17,8 +17,35 @@ test('importance counts events and every journey stop', () => {
   assert.equal(importanceScores({}).size, 0);
 });
 
-test('importance tiers', () => {
-  assert.deepEqual([0, 1, 2, 3, 5, 6, 37].map(importanceTier), [1, 1, 1, 2, 2, 3, 3]);
+test('importance tiers: 3 only for the curated major places, else 2 from a score of 3', () => {
+  assert.deepEqual([0, 1, 2, 3, 5, 6, 37].map(s => importanceTier(s)), [1, 1, 1, 2, 2, 2, 2]);
+  assert.equal(importanceTier(0, true), 3);
+  const scores = new Map([['jerusalem', 39], ['kirtland-oh', 63], ['harmony-pa', 19], ['rome', 2], ['x', 1]]);
+  assert.equal(placeTier(scores, 'jerusalem'), 3);
+  assert.equal(placeTier(scores, 'rome'), 3); // curated, though few events
+  assert.equal(placeTier(scores, 'harmony-pa'), 2); // busy, but not on the list
+  assert.equal(placeTier(scores, 'x'), 1);
+  assert.equal(placeTier(scores, 'nowhere'), 1);
+});
+
+test('data: the curated major places exist once, have a coordinate and span the collections', () => {
+  const ds = loadAllFromDisk(new URL('..', import.meta.url).pathname);
+  const byId = new Map(ds.places.map(p => [p.id, p]));
+  assert.equal(new Set(MAJOR_PLACES).size, MAJOR_PLACES.length);
+  assert.ok(MAJOR_PLACES.length >= 12 && MAJOR_PLACES.length <= 16, `${MAJOR_PLACES.length} major places`);
+  for (const id of MAJOR_PLACES) {
+    const p = byId.get(id);
+    assert.ok(p, `${id} is not a place`);
+    assert.ok(p.coord, `${id} has no coordinate (schematic places are styled on the plate)`);
+    assert.ok(isMajorPlace(id));
+  }
+  const named = ['예루살렘', '애굽', '시내 산', '바벨론', '베들레헴', '나사렛', '갈릴리 바다', '로마', '하란', '팔마이라', '커틀랜드', '나부', '솔트레이크밸리'];
+  const names = MAJOR_PLACES.map(id => byId.get(id).nameKo);
+  for (const n of named) assert.ok(names.some(x => x.startsWith(n)), `${n} is missing`);
+  // balanced: the Old and New Testament lands and church history each hold several
+  const cols = new Map();
+  for (const e of ds.events) if (MAJOR_PLACES.includes(e.placeId)) cols.set(e.collection, (cols.get(e.collection) || new Set()).add(e.placeId));
+  for (const c of ['ot', 'nt', 'history']) assert.ok((cols.get(c) || new Set()).size >= 4, `${c}: ${[...(cols.get(c) || [])]}`);
 });
 
 test('symbol keys: kind, tier, temple badge', () => {
