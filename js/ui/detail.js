@@ -320,8 +320,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         el('span', { class: 'pc-journey__t', text: j.title }),
         el('span', { class: 'pc-journey__y num', text: formatYear(j.year, j.circa) }),
       ]);
-      // On phones the card and the journey share one sheet: close the card so the journey shows.
-      btn.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false, view: 'journeys', ...(isMobile() ? { selectedPlaceId: null } : {}) }));
+      // Opening a journey closes the place card (also when it is the journey already open).
+      btn.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false, view: 'journeys', selectedPlaceId: null }));
       return btn;
     }), items.journeys.length, '여정'));
   }
