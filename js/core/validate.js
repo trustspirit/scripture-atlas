@@ -5,6 +5,7 @@ import { prophetErrors } from './prophets.js';
 import { womenErrors } from './women.js';
 import { parseJourneyDate } from './totals.js';
 import { proposalErrors } from './proposals.js';
+import { verseErrors } from './verses.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
@@ -132,6 +133,7 @@ export function validate(ds) {
     checkId(p.id);
     checkMedia(errs, p);
     checkPhotos(errs, p);
+    errs.push(...verseErrors(p)); // 핵심 구절 (Task 36): 1–2 verses, ≤ 200 chars, a verse ref
     checkSources(p.id, p.sources);
     checkEnum(p.certainty, CERTAINTIES, 'certainty', `place ${p.id}`);
     checkEnum(p.kind, PLACE_KINDS, 'kind', `place ${p.id}`);
