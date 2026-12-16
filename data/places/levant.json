@@ -6366,5 +6366,57 @@
       "country": "이스라엘",
       "note": "구시가 서쪽. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
     }
+  },
+  {
+    "id": "mount-of-beatitudes",
+    "nameKo": "수훈 산",
+    "nameEn": "Mount of Beatitudes",
+    "kind": "mountain",
+    "coord": [
+      35.55517,
+      32.88223
+    ],
+    "certainty": "probable",
+    "certaintyNote": "경전은 산의 이름을 밝히지 않는다(마 5:1). 성경 사진 23은 갈릴리 바다 북서쪽 언덕을 \"수훈 산이라고 전해 내려오는 곳\"으로 소개한다.",
+    "summary": "갈릴리 바다 북서쪽의 언덕. 구주께서 산상수훈을 전하셨다고 전해지는 곳.",
+    "background": "마태는 예수께서 무리를 보시고 산에 올라가 앉아 가르치셨다고만 기록한다(마 5:1–2; 8:1). 성경 사진 23은 갈릴리 바다의 북서 모퉁이를 바라본 사진에서 전경의 언덕을 수훈 산이라고 전해 내려오는 곳으로 설명하고, 디베랴는 먼 좌측 해변에, 가버나움은 왼쪽 사진 밖에 있다고 적는다. 성경 지도 11도 산상수훈을 갈릴리 지방의 사건으로 적는다.",
+    "photos": [
+      {
+        "file": "Berg der Seligpreisungen BW 5.JPG",
+        "author": "Berthold Werner",
+        "license": "Public domain",
+        "caption": "가버나움에서 바라본 수훈 산"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Mount of Beatitudes (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mount_of_Beatitudes"
+      },
+      {
+        "label": "교회 · 성경 사진 23. 갈릴리 바다와 수훈 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-23?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 산상수훈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sermon-on-the-mount?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "팔복 산",
+      "nameEn": "Mount of Beatitudes",
+      "country": "이스라엘",
+      "note": "전통적 위치"
+    }
   }
 ]

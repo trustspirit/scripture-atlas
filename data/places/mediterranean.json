@@ -1708,5 +1708,258 @@
       "country": "그리스",
       "note": "지방의 대표점 (옛 수도 펠라)."
     }
+  },
+  {
+    "id": "galatia",
+    "nameKo": "갈라디아",
+    "nameEn": "Galatia",
+    "kind": "region",
+    "coord": [
+      32.983333,
+      39.266667
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다. 성경 사전은 바울의 편지가 북부 갈라디아(수도 앙카라)의 교회들에 보낸 것인지, 1차 여행 때 찾은 남부의 성들에 보낸 것인지 학자들 사이에 의견이 갈린다고 설명한다.",
+    "summary": "소아시아 중앙의 지역이자 로마 속주. 바울이 2차·3차 여행 때 지나며 교회들을 굳게 한 곳.",
+    "background": "성경 사전에 따르면 갈라디아는 주전 3세기에 골(갈리아)에서 온 부족들이 정착한 소아시아 중앙의 지역이다. 바울은 2차 여행과 3차 여행 때 이곳을 지났다(행 16:6; 18:23). 안디옥(비시디아)·루스드라·더베는 로마의 갈라디아 속주에 속했기 때문에, 갈라디아서를 받은 교회가 이 남부의 성들이었다고 보는 학자들도 있다. 베드로전서도 갈라디아에 흩어진 성도들에게 보낸 편지다(벧전 1:1).",
+    "photos": [
+      {
+        "file": "AugustusAnkara2.jpg",
+        "author": "Klaus-Peter Simon",
+        "license": "CC BY-SA 3.0",
+        "caption": "갈라디아의 수도였던 앙키라(오늘의 앙카라)의 아우구스투스 신전"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Galatia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/galatia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 갈라디아서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "튀르키예 중부 (앙카라 일대)",
+      "nameEn": "Central Anatolia (around Ankara)",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "myra",
+    "nameKo": "무라",
+    "nameEn": "Myra",
+    "kind": "city",
+    "coord": [
+      29.985278,
+      36.259167
+    ],
+    "certainty": "known",
+    "summary": "루기아의 항구 도시. 바울을 태운 배가 이곳에서 이달리야로 가는 알렉산드리아 배로 갈아탔다.",
+    "background": "사도행전 27장은 바울 일행이 구브로 해안을 의지하고 길리기아와 밤빌리아 바다를 건너 루기아의 무라 시에 이르렀고, 백부장이 거기서 이달리야로 가는 알렉산드리아 배를 만나 그들을 태웠다고 기록한다(행 27:5–6). 성경 지도 13에 무라가 표시되어 있다. 오늘날 튀르키예 뎀레의 유적이다.",
+    "photos": [
+      {
+        "file": "Myra theatre.jpg",
+        "author": "Ingo Mehling",
+        "license": "CC BY-SA 3.0",
+        "caption": "뎀레에 남은 무라의 로마 극장"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "뎀레 (무라 유적)",
+      "nameEn": "Demre (ruins of Myra)",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "cnidus",
+    "nameKo": "니도",
+    "nameEn": "Cnidus",
+    "kind": "city",
+    "coord": [
+      27.375,
+      36.685833
+    ],
+    "certainty": "known",
+    "summary": "소아시아 남서쪽 곶의 항구 도시. 바울을 태운 배가 바람 때문에 그 맞은편에서 그레데 쪽으로 꺾었다.",
+    "background": "사도행전 27장은 배가 더디 가 여러 날 만에 간신히 니도 맞은편에 이르렀으나 풍세가 허락하지 않아 살모네 앞을 지나 그레데 해안을 바람막이로 항해했다고 기록한다(행 27:7). 배가 니도에 들어갔다는 기록은 없다. 성경 지도 13에 니도가 표시되어 있다. 오늘날 튀르키예 다차 반도 끝의 크니도스 유적이다.",
+    "photos": [
+      {
+        "file": "Knidos-Häfen.jpg",
+        "author": "Tischbeinahe",
+        "license": "CC BY-SA 3.0",
+        "caption": "크니도스(니도)의 두 항구"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "크니도스 (유적)",
+      "nameEn": "Knidos",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "rhegium",
+    "nameKo": "레기온",
+    "nameEn": "Rhegium",
+    "kind": "city",
+    "coord": [
+      15.64412,
+      38.1088
+    ],
+    "certainty": "known",
+    "summary": "이탈리아 반도 남쪽 끝의 항구. 바울을 태운 배가 하루를 지낸 곳.",
+    "background": "사도행전 28장은 배가 수라구사에서 둘러가서 레기온에 이르러 하루를 지낸 뒤 남풍이 일어나 이튿날 보디올에 이르렀다고 기록한다(행 28:13). 레기온은 시칠리아와 이탈리아 본토 사이의 해협에 있다. 오늘날의 레조칼라브리아이다.",
+    "photos": [
+      {
+        "file": "Reggio calabria.jpg",
+        "author": "Mimmo Zema",
+        "license": "Public domain",
+        "caption": "레조칼라브리아(옛 레기온)와 메시나 해협"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "레조칼라브리아",
+      "nameEn": "Reggio Calabria",
+      "country": "이탈리아"
+    }
+  },
+  {
+    "id": "appii-forum",
+    "nameKo": "압비오 광장",
+    "nameEn": "Appii Forum (Forum of Appius)",
+    "kind": "site",
+    "coord": [
+      12.9975,
+      41.46639
+    ],
+    "certainty": "known",
+    "summary": "로마에서 남쪽으로 아피아 가도를 따라 있던 장터. 로마의 형제들이 바울을 맞으러 나온 곳.",
+    "background": "사도행전 28장은 로마의 형제들이 바울 일행의 소식을 듣고 압비오 광장과 트레이스 타베르네까지 맞으러 나왔고, 바울이 그들을 보고 하나님께 감사하며 담대한 마음을 얻었다고 기록한다(행 28:15). 성경 사전은 압비오 광장을 아피아 가도 위, 로마에서 약 43마일 떨어진 곳으로 설명한다. 오늘날 이탈리아 라티나 주의 포로 아피오 마을 부근이다.",
+    "photos": [],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Appii Forum",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/appii-forum?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "포로 아피오",
+      "nameEn": "Foro Appio",
+      "country": "이탈리아"
+    }
+  },
+  {
+    "id": "three-taverns",
+    "nameKo": "트레이스 타베르네",
+    "nameEn": "Three Taverns",
+    "kind": "site",
+    "coord": [
+      12.873889,
+      41.561944
+    ],
+    "certainty": "probable",
+    "certaintyNote": "아피아 가도 위의 역참으로, 지도의 점은 OpenBible이 고른 위치(오늘날 치스테르나 디 라티나 부근)다.",
+    "summary": "아피아 가도의 역참. 로마의 형제들이 바울을 맞으러 나온 두 곳 가운데 로마에 더 가까운 곳.",
+    "background": "사도행전 28장은 로마의 형제들이 압비오 광장과 트레이스 타베르네까지 바울을 맞으러 나왔다고 기록한다(행 28:15). 트레이스 타베르네는 로마에서 남쪽으로 아피아 가도를 따라 압비오 광장보다 로마에 가까이 있던 쉼터다. 성경 지도 13에 표시되어 있다.",
+    "photos": [],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "치스테르나 디 라티나 부근",
+      "nameEn": "near Cisterna di Latina",
+      "country": "이탈리아",
+      "note": "추정 위치"
+    }
   }
 ]

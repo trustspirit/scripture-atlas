@@ -2814,5 +2814,925 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
       }
     ]
+  },
+  {
+    "id": "ascension",
+    "placeId": "mount-of-olives",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "감람 산에서 승천하심",
+    "text": "부활하신 주님은 제자들이 보는 앞에서 올려져 가셨고 구름이 그를 가리었다. 흰 옷 입은 두 사람이 나타나 하늘로 올려지신 예수께서 가심을 본 그대로 오시리라고 말했고, 제자들은 감람원이라 하는 산에서 예루살렘으로 돌아왔다. 누가복음은 같은 장면을 베다니 앞까지 나가 축복하시다가 떠나신 일로 기록한다. 성경 지도 12도 승천을 감람 산의 사건으로 적는다.",
+    "refs": [
+      "행 1:9–12",
+      "눅 24:50–53"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 승천",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ascension?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ascension",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ascension?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "day-of-pentecost",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "오순절에 성신이 임함",
+    "text": "오순절 날 제자들이 한 곳에 모였을 때 급하고 강한 바람 같은 소리가 온 집에 가득하고 불의 혀처럼 갈라지는 것들이 각 사람 위에 임했다. 그들은 성령의 충만함을 받고 다른 언어들로 말하기 시작했고, 천하 각국에서 와 예루살렘에 머물던 유대인들이 각자 자기 방언으로 듣고 놀랐다. 베드로가 열한 사도와 함께 서서 가르치자 그 말을 받은 사람들이 침례를 받아 그날 신도의 수가 삼천이나 더해졌다.",
+    "refs": [
+      "행 2:1–47"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 오순절",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pentecost?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pentecost",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pentecost?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lame-man-beautiful-gate",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "미문에서 걷지 못하는 사람을 고침",
+    "text": "제 구 시 기도 시간에 성전에 올라가던 베드로와 요한은 미문이라는 성전 문에서 구걸하던, 나면서 걷지 못하는 사람을 만났다. 베드로가 나사렛 예수 그리스도의 이름으로 그를 일으키자 그는 뛰어 서서 걸으며 하나님을 찬송했다. 놀란 백성이 솔로몬의 행각에 모이자 베드로는 그들에게 회개하고 돌이키라고 가르쳤다.",
+    "refs": [
+      "행 3:1–26"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Beautiful Gate",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beautiful-gate?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Solomon's Porch",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/solomons-porch?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/27?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HKDSzwkPt3w",
+        "title": "[성경 이야기 비디오] 태어났을 때부터 걷지 못하던 사람을 고친 베드로와 요한 | 신약전서 사도행전 3:1~8",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "stephen-martyred",
+    "placeId": "jerusalem",
+    "collection": "nt",
+    "year": [
+      34,
+      35
+    ],
+    "circa": true,
+    "title": "스데반의 순교",
+    "text": "사도들은 매일의 구제를 맡길 사람으로 스데반을 비롯한 일곱 사람을 택해 안수했다. 은혜와 권능이 충만한 스데반이 큰 기사와 표적을 행하자 반대하는 자들이 거짓 증인을 세워 그를 공회로 끌고 갔다. 스데반은 하늘이 열리고 인자가 하나님 우편에 서신 것을 본다고 증언했고, 무리는 그를 성 밖으로 내쳐 돌로 쳤다. 증인들은 옷을 사울이라는 청년의 발 앞에 두었다.",
+    "refs": [
+      "행 6:1–15",
+      "행 7:54–60",
+      "행 8:1–2"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 스데반",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/stephen?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 6~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/28?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "hOnd31pW32c",
+        "title": "[성경 이야기 비디오] 스데반의 순교 | 신약전서",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "Ye6T7sGvAtA",
+        "title": "Acts 6 | The Martyrdom of Stephen | The Bible",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "sermon-on-the-mount",
+    "placeId": "mount-of-beatitudes",
+    "collection": "nt",
+    "year": [
+      31,
+      31
+    ],
+    "circa": true,
+    "title": "산상수훈",
+    "text": "예수께서 무리를 보시고 산에 올라가 앉으시자 제자들이 나아왔고, 예수께서 그들을 가르치셨다. 마태복음 5–7장에 기록된 이 가르침이 끝나자 무리는 그 가르치심이 권위 있는 자와 같다며 놀랐다. 경전은 산의 이름을 밝히지 않으며, 지도의 점은 성경 사진 23이 전해 내려오는 곳으로 소개하는 언덕이다.",
+    "refs": [
+      "마 5:1–2",
+      "마 7:28–29",
+      "마 8:1"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 산상수훈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sermon-on-the-mount?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 23. 갈릴리 바다와 수훈 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-23?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 5장; 누가복음 6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/07?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "5WL99KcvDtQ",
+        "title": "[성경 이야기 비디오] 산상수훈: 팔복 | 신약전서 마태복음 5장 1~16절",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "9UsH2aS3s5w",
+        "title": "제 1 9 장: 산상수훈",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "lazarus-raised",
+    "placeId": "bethany",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "나사로를 일으키심",
+    "text": "마리아와 마르다의 오라버니 나사로가 병들자 자매들은 예수께 사람을 보냈다. 예수께서 베다니에 이르셨을 때 나사로는 무덤에 있은 지 이미 나흘이었다. 예수께서 돌을 옮겨 놓게 하시고 큰 소리로 부르시자 죽은 자가 베로 동인 채로 나왔고, 이 일을 본 많은 유대인이 예수를 믿었다. 요한은 베다니가 예루살렘에서 오 리쯤 떨어져 있다고 적는다.",
+    "refs": [
+      "요 11:1–45"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 나사로",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lazarus?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 베다니",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/bethany?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 누가복음 12~17장; 요한복음 11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/18?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "KRY0U6859QY",
+        "title": "[성경 이야기 비디오] 예수께서 죽은 나사로를 일으키시다 | 신약전서 요한복음 11:1~44",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "auFwIar9frY",
+        "title": "제 4 3 장: 예수님이나사로를 살리심",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "mary-and-martha",
+    "placeId": "bethany",
+    "collection": "nt",
+    "year": [
+      32,
+      33
+    ],
+    "circa": true,
+    "title": "마리아와 마르다의 집에서",
+    "text": "마르다가 예수를 자기 집으로 영접했을 때 동생 마리아는 주의 발치에 앉아 말씀을 들었고, 준비하는 일로 분주한 마르다는 동생이 돕게 해 달라고 청했다. 주께서는 마르다가 많은 일로 염려한다고 하시며 마리아가 좋은 편을 택했다고 말씀하셨다. 누가는 마을 이름을 밝히지 않지만 요한은 마리아와 마르다의 마을을 베다니라고 하며(요 11:1), 성경 지도 11도 이 일을 베다니에 적는다.",
+    "refs": [
+      "눅 10:38–42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/10?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 마르다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/martha?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 18장; 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/16?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "calming-the-storm",
+    "placeId": "sea-of-galilee",
+    "collection": "nt",
+    "year": [
+      31,
+      31
+    ],
+    "circa": true,
+    "title": "풍랑을 잔잔하게 하심",
+    "text": "예수께서 제자들과 함께 배를 타고 호수 저편으로 건너가실 때 잠이 드셨는데, 광풍이 호수로 내리쳐 배에 물이 가득하게 되었다. 제자들이 깨우자 예수께서 바람과 물결을 꾸짖으셨고 바다가 잔잔해졌다. 제자들은 두려워하며 그가 누구이기에 바람과 물도 순종하는가 하고 서로 말했다.",
+    "refs": [
+      "눅 8:22–25",
+      "마 8:23–27",
+      "막 4:35–41"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 누가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 23. 갈릴리 바다와 수훈 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-23?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 8장; 마가복음 2~4장; 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/09?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "E9_JcH649DY",
+        "title": "[성경 이야기 비디오] 예수께서 폭풍을 잠재우시다 | 신약전서 마가복음 4:37–40",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "hj0cVBYKaEg",
+        "title": "Mark 4 | Calming the Tempest | The Bible",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "walking-on-water",
+    "placeId": "sea-of-galilee",
+    "collection": "nt",
+    "year": [
+      32,
+      32
+    ],
+    "circa": true,
+    "title": "바다 위를 걸으심",
+    "text": "오천 명을 먹이신 뒤 예수께서 제자들을 배에 태워 먼저 건너편으로 보내시고 홀로 산에서 기도하셨다. 밤 사경에 바람을 거슬러 고난을 당하던 제자들에게 예수께서 바다 위로 걸어오셨다. 베드로도 배에서 내려 물 위로 걸어갔으나 바람을 보고 무서워 빠져 가자 예수께서 손을 내밀어 붙잡으셨고, 배에 오르시자 바람이 그쳤다.",
+    "refs": [
+      "마 14:22–33",
+      "막 6:45–52",
+      "요 6:16–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/6?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 14장; 마가복음 6장; 요한복음 5~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/13?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "5-kyMNzhiUo",
+        "title": "[성경 이야기 비디오] 물 위를 걷는 베드로, 그리고 예수님 | 왜 의심하였느냐? | 신약전서 마태복음 14:25~33",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "R_2rwbyPlGc",
+        "title": "제 2 9 장: 예수님이 물 위를걸으심",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "risen-lord-sea-of-tiberias",
+    "placeId": "sea-of-galilee",
+    "collection": "nt",
+    "year": [
+      33,
+      33
+    ],
+    "circa": true,
+    "title": "디베랴 호숫가에 나타나신 부활하신 주님",
+    "text": "부활하신 후 예수께서 디베랴 호수에서 다시 제자들에게 나타나셨다. 밤새 아무것도 잡지 못한 베드로와 제자들에게 그물을 배 오른편에 던지라 하시자 그물이 가득 찼고, 제자들은 호숫가에서 주님과 함께 조반을 먹었다. 조반 후 주님은 베드로에게 세 번 자신을 사랑하는지 물으시고 그의 양을 먹이라고 하셨다.",
+    "refs": [
+      "요 21:1–17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 28장; 마가복음 16장; 누가복음 24장; 요한복음 20~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/26?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "6cn4a7IB1eY",
+        "title": "[성경 이야기 비디오] 내 양을 먹이라 | 신약전서 요한복음 21:1~22",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "6zhAT-jaljY",
+        "title": "John 21 |Jesus Christ Implores Peter to \"Feed My Sheep\" | The Bible",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "john-preaches-wilderness",
+    "placeId": "wilderness-of-judea",
+    "collection": "nt",
+    "year": [
+      29,
+      30
+    ],
+    "circa": true,
+    "title": "유대 광야에서 전파한 침례 요한",
+    "text": "침례 요한은 유대 광야에서 회개하라 천국이 가까이 왔느니라 하고 전파했다. 그는 낙타털 옷을 입고 가죽 띠를 띠었으며 메뚜기와 석청을 먹었다. 예루살렘과 온 유대와 요단 강 사방에서 사람들이 나아와 죄를 자복하고 요단 강에서 그에게 침례를 받았다.",
+    "refs": [
+      "마 3:1–6",
+      "막 1:4–6",
+      "눅 3:2–6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 침례 요한",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/john-the-baptist?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 3장; 마가복음 1장; 누가복음 3장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/04?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "temptation-in-wilderness",
+    "placeId": "wilderness-of-judea",
+    "collection": "nt",
+    "year": [
+      30,
+      30
+    ],
+    "circa": true,
+    "title": "광야에서 시험을 받으심",
+    "text": "침례를 받으신 뒤 예수께서 성령에게 이끌리어 광야로 가셔서 사십 일을 밤낮으로 금식하시고 마귀에게 시험을 받으셨다. 시험이 끝나자 마귀는 떠나고 천사들이 나아와 수종들었다. 경전은 \"광야\"라고만 하며, 성경 지도 11은 이 일을 유대 광야의 사건으로 적는다.",
+    "refs": [
+      "마 4:1–11",
+      "막 1:12–13",
+      "눅 4:1–13"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 마태복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 4장; 누가복음 4~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/05?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "qwVPlLSHc_8",
+        "title": "제 1 1 장: 예수님이 시험을받으심",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "epistle-to-romans",
+    "placeId": "rome",
+    "collection": "nt",
+    "year": [
+      55,
+      57
+    ],
+    "circa": true,
+    "title": "로마서 — 로마의 성도들에게 보낸 편지",
+    "text": "바울은 로마에서 하나님의 사랑하심을 받는 모든 성도에게 편지했다. 성경 사전은 이 편지가 사도행전 20:3의 고린도 체류가 끝날 무렵 고린도에서 쓰였다고 설명한다. 그때 바울은 예루살렘에 연보를 가지고 가려 했고, 그 뒤 로마를 찾아가기를 바랐다(롬 15:25–28).",
+    "refs": [
+      "롬 1:7",
+      "롬 15:25–28"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 로마서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 로마서 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/32?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "epistles-to-corinthians",
+    "placeId": "corinth",
+    "collection": "nt",
+    "year": [
+      55,
+      57
+    ],
+    "circa": true,
+    "title": "고린도전서·후서 — 고린도 교회에 보낸 편지",
+    "text": "바울은 고린도에 있는 하나님의 교회와 온 아가야의 성도에게 두 편지를 보냈다. 성경 사전에 따르면 고린도전서는 에베소에 3년 머무는 끝 무렵에 썼고(고전 16:8), 고린도후서는 에베소를 떠나 마게도냐에서 디도를 만나 고린도의 소식을 들은 뒤 썼다(고후 2:12–13; 7:6).",
+    "refs": [
+      "고전 1:2",
+      "고전 16:8",
+      "고후 1:1",
+      "고후 7:5–7"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 고린도전서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-cor/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 고린도후서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 30. 고린도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-30?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 고린도전서 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "epistle-to-galatians",
+    "placeId": "galatia",
+    "collection": "nt",
+    "year": [
+      55,
+      57
+    ],
+    "circa": true,
+    "title": "갈라디아서 — 갈라디아 여러 교회에 보낸 편지",
+    "text": "바울은 함께 있는 형제들과 더불어 갈라디아 여러 교회에 편지했다. 성경 사전은 이 편지를 바울이 아마 마게도냐를 지나던 중에, 갈라디아의 성도들이 모세의 율법으로 돌아가려 한다는 소식을 듣고 썼다고 설명한다. 받는 교회가 북부 갈라디아인지 1차 여행 때 찾은 남부의 성들인지는 학자들 사이에 의견이 갈린다.",
+    "refs": [
+      "갈 1:1–2",
+      "갈 1:6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 갈라디아서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Galatia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/galatia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 갈라디아서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/39?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "epistle-to-ephesians",
+    "placeId": "ephesus",
+    "collection": "nt",
+    "year": [
+      60,
+      62
+    ],
+    "circa": true,
+    "title": "에베소서 — 에베소의 성도들에게 보낸 편지",
+    "text": "바울은 에베소에 있는 성도들에게 편지했다. 그는 이 편지에서 자신을 쇠사슬에 매인 사신이라 부르며 두기고를 보내 자기 사정을 알리겠다고 했다(엡 6:20–21). 성경 사전은 빌립보서·골로새서·에베소서·빌레몬서가 모두 바울이 로마에 갇혀 있을 때 쓰였다고 설명한다.",
+    "refs": [
+      "엡 1:1",
+      "엡 6:20–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 에베소서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/eph/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 에베소서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/40?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "epistle-to-philippians",
+    "placeId": "philippi",
+    "collection": "nt",
+    "year": [
+      60,
+      62
+    ],
+    "circa": true,
+    "title": "빌립보서 — 빌립보의 성도들에게 보낸 편지",
+    "text": "바울과 디모데는 빌립보에 사는 모든 성도와 감독들과 집사들에게 편지했다. 성경 사전에 따르면 빌립보 교회는 바울이 유럽에 처음 세운 교회로, 로마에 갇힌 바울에게 에바브로디도를 보내 섬기게 했고, 병들었던 에바브로디도가 돌아갈 때 이 편지를 가지고 갔다(빌 2:25–30).",
+    "refs": [
+      "빌 1:1",
+      "빌 2:25–30",
+      "빌 4:22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 빌립보서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/philip/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 빌립보서; 골로새서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/41?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "epistle-to-colossians",
+    "placeId": "colossae",
+    "collection": "nt",
+    "year": [
+      60,
+      62
+    ],
+    "circa": true,
+    "title": "골로새서와 빌레몬서 — 골로새에 보낸 편지",
+    "text": "바울은 골로새에 있는 성도들에게 편지하고, 이 편지를 라오디게아 교회에서도 읽게 하라고 했다(골 4:16). 성경 사전은 골로새 교회를 세운 에바브라가 교회의 잘못된 가르침을 알려 와 이 편지를 썼다고 설명한다. 같은 때 바울은 도망한 종 오네시모를 골로새의 주인 빌레몬에게 돌려보내며 그를 형제로 받아 달라는 편지를 두기고 편에 함께 보냈다.",
+    "refs": [
+      "골 1:2",
+      "골 4:7–9",
+      "골 4:16",
+      "몬 1:1–2",
+      "몬 1:10–16"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 골로새서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/col/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 빌레몬서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/philem/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 빌립보서; 골로새서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/41?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "epistles-to-thessalonians",
+    "placeId": "thessalonica",
+    "collection": "nt",
+    "year": [
+      50,
+      51
+    ],
+    "circa": true,
+    "title": "데살로니가전서·후서 — 데살로니가 교회에 보낸 편지",
+    "text": "바울과 실루아노와 디모데는 데살로니가인의 교회에 두 편지를 보냈다. 성경 사전은 두 편지가 바울의 첫 유럽 방문 때 고린도에서 쓰였다고 설명한다. 다시 가고 싶었으나 가지 못한 바울은 디모데를 보내 성도들을 위로했고, 디모데가 돌아와 전한 소식에 감사하여 첫 편지를 썼다(살전 2:17–3:6).",
+    "refs": [
+      "살전 1:1",
+      "살전 3:1–6",
+      "살후 1:1"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 데살로니가전서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-thes/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 데살로니가후서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-thes/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 데살로니가전서; 데살로니가후서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/42?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "first-epistle-to-timothy",
+    "placeId": "ephesus",
+    "collection": "nt",
+    "year": [
+      64,
+      65
+    ],
+    "circa": true,
+    "title": "디모데전서 — 에베소에 남은 디모데에게 보낸 편지",
+    "text": "바울은 마게도냐로 가면서 디모데에게 에베소에 머물러 다른 교훈을 가르치지 못하게 하라고 당부했다(딤전 1:3). 성경 사전은 바울이 로마의 첫 투옥에서 풀려난 뒤 이 편지를 아마 마게도냐에서 썼다고 설명한다. 교회의 질서와 감독·집사의 자격을 다룬 목회 서신이다.",
+    "refs": [
+      "딤전 1:2–3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 디모데전서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-tim/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 디모데전서; 디모데후서; 디도서; 빌레몬서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/43?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "epistle-to-titus",
+    "placeId": "caphtor",
+    "collection": "nt",
+    "year": [
+      64,
+      65
+    ],
+    "circa": true,
+    "title": "디도서 — 그레데에 남은 디도에게 보낸 편지",
+    "text": "바울은 디도를 그레데에 남겨 두어 남은 일을 정리하고 각 성에 장로들을 세우게 했다(딛 1:5). 성경 사전은 디모데전서와 함께 이 편지가 바울이 로마의 첫 투옥에서 풀려나 있던 동안 쓰였다고 설명한다.",
+    "refs": [
+      "딛 1:4–5"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 디도서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/titus/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바울 서신",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pauline-epistles?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pauline Epistles",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pauline-epistles?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Crete",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/crete?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 디모데전서; 디모데후서; 디도서; 빌레몬서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/43?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "first-epistle-of-peter",
+    "placeId": "galatia",
+    "collection": "nt",
+    "year": [
+      64,
+      64
+    ],
+    "circa": true,
+    "title": "베드로전서 — 소아시아에 흩어진 성도들에게 보낸 편지",
+    "text": "베드로는 본도, 갈라디아, 갑바도기아, 아시아와 비두니아에 흩어진 성도들에게 편지했다(벧전 1:1). 성경 사전은 이 편지가 네로의 박해가 시작된 직후인 주후 64년경 \"바벨론\"(아마 로마, 벧전 5:13)에서 쓰였으며, 주님을 부인하도록 위협받는 성도들을 격려하려는 편지라고 설명한다. 지도의 점은 수신지 다섯 지역 가운데 갈라디아이다.",
+    "refs": [
+      "벧전 1:1",
+      "벧전 5:13"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 베드로전서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 베드로",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/peter?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Peter, Epistles of",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/peter-epistles-of?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 베드로전서; 베드로후서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/47?lang=kor"
+      }
+    ]
   }
 ]
