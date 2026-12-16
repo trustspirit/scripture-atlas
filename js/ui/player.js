@@ -1,4 +1,4 @@
-import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey, legDetailZoom } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
 import { formatYear } from '../core/commons.js';
 import {
@@ -233,11 +233,11 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     // `every`-th is named (plus the current stop and both ends) — the rest on hover and in the list.
     const slot = (strip.clientWidth || 600) / Math.max(1, last);
     const every = Math.max(1, Math.ceil(92 / (2 * slot)));
+    const names = stripNames(n, step, every);
     strip.replaceChildren(...journey.stops.map((s, i) => {
       const p = index.placeById.get(s.placeId);
       const state = i < step ? 'done' : i === step ? 'cur' : 'todo';
-      const named = i % every === 0 || i === step || i === 0 || i === last;
-      const up = Math.floor(i / every) % 2 === 1;
+      const { named, up } = names[i];
       const b = el('button', {
         class: `st st--${state}${i === 0 ? ' st--start' : ''}${i === last ? ' st--end' : ''}${named ? '' : ' st--quiet'}${up ? ' st--up' : ''}`,
         type: 'button', style: `--c:${color};--i:${i}`, 'aria-current': i === step ? 'step' : 'false',

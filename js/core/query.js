@@ -115,6 +115,15 @@ export function visiblePlaces(index, ds, state) {
 }
 
 /**
+ * How many places the 장소 list holds under `state` (on the map and 위치 미상): the one number every place
+ * count shows (the start panel and the 장소 tab), never the places linked to nothing.
+ */
+export function placeCount(index, ds, state) {
+  const { mapped, unmapped } = visiblePlaces(index, ds, state);
+  return mapped.length + unmapped.length;
+}
+
+/**
  * Events the text records without naming a place (placeId null, e.g. 아브 3), passing the collection + era
  * filters and the search query (title or a ref). Listed with the 위치 미상 places, never drawn on the map.
  */

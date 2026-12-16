@@ -331,3 +331,36 @@ export function legDetailZoom(places, current) {
   for (const p of places || []) z = Math.max(z, minZoomOf(p));
   return z > 0 && z > current ? z : null;
 }
+
+/**
+ * Which stops the player strip names, and in which row (final review M1). Every `every`-th stop is named,
+ * alternating below/above the line, plus both ends and the current stop. A current stop between two named
+ * ones would sit in the row of one of them, a slot or two away, and the names would run into each other:
+ * it takes the row opposite its nearer named neighbour, and the named neighbour left in its row (the
+ * farther one) gives up its name, unless that one is an end, whose name always shows — then the nearer
+ * one gives it up instead. Returns [{named, up}] for stops 0..n-1.
+ */
+export function stripNames(n, step, every) {
+  const last = n - 1;
+  const e = Math.max(1, Math.floor(every) || 1);
+  const rowOf = (i) => Math.floor(i / e) % 2 === 1;
+  const out = Array.from({ length: n }, (_, i) => ({ named: i % e === 0 || i === 0 || i === last, up: rowOf(i) }));
+  // the last stop sits off the grid: never in the row of the grid stop just before it
+  const pl = last - (last % e);
+  if (n > 1 && pl !== last && pl !== 0) out[last].up = !out[pl].up;
+  if (n === 0 || step < 0 || step > last || out[step].named) return out;
+  const isEnd = (i) => i === 0 || i === last;
+  const left = step - (step % e);
+  const right = Math.min(left + e, last);
+  const [near, far] = step - left <= right - step ? [left, right] : [right, left];
+  const cur = out[step];
+  cur.named = true;
+  if (!isEnd(far) || isEnd(near)) {
+    cur.up = !out[near].up;
+    if (out[far].up === cur.up && !isEnd(far)) out[far].named = false;
+  } else {
+    cur.up = !out[far].up;
+    if (out[near].up === cur.up) out[near].named = false;
+  }
+  return out;
+}

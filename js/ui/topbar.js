@@ -3,7 +3,7 @@
 // The Book of Mormon schematic has no switch here: it is entered from the map (portal, edge cue, its places
 // and journeys) and left from the plate itself (js/ui/schematic.js). Phones (≤ 600px): one 50px row —
 // the atlas mark and the search box (it takes the whole row while in use, with 취소).
-import { visibleJourneys, visiblePlaces } from '../core/query.js';
+import { visibleJourneys, placeCount } from '../core/query.js';
 import { el } from './dom.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -41,8 +41,7 @@ export function modesEl(ds, index, store, cls) {
   const render = (s) => {
     for (const x of [j, p]) x.b.setAttribute('aria-pressed', String(!s.intro && s.view === x.b.dataset.view));
     j.count.textContent = visibleJourneys(index, ds, s).length;
-    const { mapped, unmapped } = visiblePlaces(index, ds, s);
-    p.count.textContent = mapped.length + unmapped.length;
+    p.count.textContent = placeCount(index, ds, s);
   };
   store.subscribe(render);
   render(store.get());

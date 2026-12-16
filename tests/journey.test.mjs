@@ -248,3 +248,28 @@ test('alternate routes: faint lines before the route, only with the whole route;
   assert.ok(kinds.includes('loose') && kinds.includes('alt'));
   assert.deepEqual(routeKey(J([{ placeId: 'a' }, { placeId: 'c' }]), journeySegments(J([{ placeId: 'a' }, { placeId: 'c' }]), placeById)).rows.map(r => r.kind), ['land']);
 });
+
+test('stripNames: the current stop never shares a row with a named neighbour (final review M1)', async () => {
+  const { stripNames } = await import('../js/core/journey.js');
+  // every 2nd named; ends always named
+  const base = stripNames(15, 0, 2);
+  assert.deepEqual(base.map(x => x.named), base.map((_, i) => i % 2 === 0 || i === 14));
+  // current stop 1, between the start (0) and stop 2: opposite row to the start, stop 2 loses its name
+  const a = stripNames(15, 1, 2);
+  assert.ok(a[1].named && a[0].named);
+  assert.notEqual(a[1].up, a[0].up);
+  assert.ok(!a[2].named || a[2].up !== a[1].up);
+  // anywhere: no named stop within `every` slots in the current stop's row
+  for (const [n, every] of [[15, 2], [15, 3], [40, 4], [9, 5], [3, 2]]) {
+    for (let step = 0; step < n; step++) {
+      const r = stripNames(n, step, every);
+      assert.ok(r[step].named, `${n}/${every}/${step} current named`);
+      assert.ok(r[0].named && r[n - 1].named, 'ends named');
+      for (let i = Math.max(0, step - every + 1); i < Math.min(n, step + every); i++) {
+        if (i === step || !r[i].named || r[i].up !== r[step].up) continue;
+        // only both ends of a journey too short to keep them apart may share the current stop's row
+        assert.ok(n <= every + 1, `${n}/${every}/${step}: ${i} collides`);
+      }
+    }
+  }
+});

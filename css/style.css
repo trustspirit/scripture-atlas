@@ -696,6 +696,15 @@ html[data-player] #map .maplibregl-ctrl-bottom-right { bottom: var(--player-h); 
   .cart__t { font-size: 20px; }
 }
 
+/* narrow tablets: the controls row is ~340px wide — 이전/다음 keep their arrows (and aria-labels) only, so
+   「재생 끝내기」 stays whole at the right edge (final review M2) */
+@media (min-width: 601px) and (max-width: 860px) {
+  .pl-controls { gap: 12px; padding: 0 16px 14px; }
+  .pl-btns .pl-btn:not(.pl-play) { padding: 0 12px; }
+  .pl-btns .pl-btn:not(.pl-play) .pl-btn__t { display: none; }
+  .pl-close { flex: none; margin-left: auto; }
+}
+
 /* ================= phones (≤ 600px): map + one bottom sheet ================= */
 @media (max-width: 600px) {
   body { font-size: 15px; }

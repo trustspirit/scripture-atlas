@@ -175,3 +175,15 @@ test('search matches hymn titles (Korean, English) and Korean hymn numbers of hy
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', yearRange: [-1000, -900] })).mapped), ['sinai']);
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', collections: new Set(['ot']) })).mapped), []);
 });
+
+test('placeCount is the 장소 list size: places linked to nothing are not counted (final review M4)', async () => {
+  const { placeCount, visiblePlaces, buildIndex, withContent } = await import('../js/core/query.js');
+  const { loadAllFromDisk } = await import('./helpers.mjs');
+  const ds = withContent(loadAllFromDisk('.'));
+  const index = buildIndex(ds);
+  const s = { collections: new Set(ds.collections.map(c => c.id)), yearRange: null, query: '' };
+  const { mapped, unmapped } = visiblePlaces(index, ds, s);
+  assert.equal(placeCount(index, ds, s), mapped.length + unmapped.length);
+  assert.ok(placeCount(index, ds, s) < ds.places.length, 'some places are linked to nothing (M9)');
+  assert.equal(placeCount(index, ds, { ...s, collections: new Set() }), 0);
+});

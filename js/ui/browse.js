@@ -1,6 +1,6 @@
 // Left index panel: collection chips + journey/place lists, or the selected journey's detail with
 // its ordered stop list. While the player is open (desktop) it collapses to a narrow rail.
-import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection, relatedJourneys } from '../core/query.js';
+import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection, relatedJourneys, placeCount } from '../core/query.js';
 import { formatYear, formatSingleYear } from '../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../core/journey.js';
 import { journeyTotals } from '../core/totals.js';
@@ -327,7 +327,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
   // ---------- first-visit start panel (d1): what you can do here ----------
   const FEATURED = ['paul-journey-2', 'ot-exodus', 'dc-pioneer-trek', 'bom-lehi-arabia'];
   function renderStart(state) {
-    const nPlaces = ds.places.length;
+    // the same count as the 장소 tab (M4): places some list shows, not every place in the data
+    const nPlaces = placeCount(index, ds, state);
     const feat = FEATURED.map(id => index.journeyById.get(id)).filter(j => j && state.collections.has(j.collection));
     const example = (q) => {
       const b = el('button', { class: 'start__ex', type: 'button', text: q });
