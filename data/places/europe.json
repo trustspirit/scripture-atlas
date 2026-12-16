@@ -1908,5 +1908,161 @@
       "country": "우크라이나",
       "note": "우크라이나의 수도."
     }
+  },
+  {
+    "id": "moscow",
+    "nameKo": "모스크바",
+    "nameEn": "Moscow",
+    "kind": "city",
+    "coord": [
+      37.6175,
+      55.75056
+    ],
+    "certainty": "known",
+    "summary": "러시아의 수도. 1991년 교회의 러시아 등록이 발표된 곳.",
+    "background": "「성도들」 4권 24장에 따르면 1987년 6월 러셀 엠 넬슨 장로와 한스 비 링거 장로가 모스크바에서 교회 설립 요건을 물었다. 4권 26장에서 1991년 태버내클 합창단 공연 뒤 만찬에서 러시아 부통령이 교회 등록 문서를 읽었다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 24장 “진리를 찾아서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/24-our-search-for-truth?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 26장 “봉사하고 싶습니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/26-i-want-to-serve?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Moscow (Q649)",
+        "url": "https://www.wikidata.org/wiki/Q649"
+      }
+    ],
+    "modern": {
+      "nameKo": "모스크바",
+      "nameEn": "Moscow",
+      "country": "러시아",
+      "note": "러시아의 수도."
+    }
+  },
+  {
+    "id": "gorlitz",
+    "nameKo": "괴를리츠",
+    "nameEn": "Görlitz",
+    "kind": "city",
+    "coord": [
+      14.99102,
+      51.15632
+    ],
+    "certainty": "known",
+    "summary": "독일 동쪽 국경의 도시. 1968년 토마스 에스 몬슨 장로가 동독 성도들의 대회를 찾은 곳.",
+    "background": "「성도들」 4권 11장에 따르면 1968년 11월 10일 헨리 부르크하트가 독일 민주 공화국 동쪽 국경 도시 괴를리츠에서 성도 약 230명과 지방부 대회를 열었고, 사도 토마스 에스 몬슨이 나타나 성도들을 놀라게 했다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 11장 “다른 나라에서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Görlitz (Q4077)",
+        "url": "https://www.wikidata.org/wiki/Q4077"
+      }
+    ],
+    "modern": {
+      "nameKo": "괴를리츠",
+      "nameEn": "Görlitz",
+      "country": "독일",
+      "note": "작센주. 나이세강 건너편은 폴란드 즈고젤레츠."
+    }
+  },
+  {
+    "id": "wales",
+    "nameKo": "웨일스",
+    "nameEn": "Wales",
+    "kind": "region",
+    "coord": [
+      -3.63333,
+      52.35
+    ],
+    "certainty": "known",
+    "summary": "1844년 댄 존스가 조셉 스미스의 예언을 따라 선교하러 돌아간 영국의 지방.",
+    "background": "「성도들」 1권 44장에 따르면 카테지 감옥에서 조셉 스미스는 웨일스 출신 댄 존스에게 그가 웨일스로 돌아가 사명을 이룰 것이라고 속삭였다. 1권 45장에서 댄과 제인 존스는 그 예언을 이루려고 웨일스로 향했다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 44장 “도살장으로 끌려가는 어린 양”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/44-a-lamb-to-the-slaughter?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 45장 “전능한 기초”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/45-an-almighty-foundation?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Wales (Q25)",
+        "url": "https://www.wikidata.org/wiki/Q25"
+      }
+    ],
+    "modern": {
+      "nameKo": "웨일스",
+      "nameEn": "Wales",
+      "country": "영국",
+      "note": "영국의 구성국."
+    }
+  },
+  {
+    "id": "france",
+    "nameKo": "프랑스",
+    "nameEn": "France",
+    "kind": "region",
+    "coord": [
+      2,
+      47
+    ],
+    "certainty": "known",
+    "summary": "1849년 사도 존 테일러가 선교하러 간 나라.",
+    "background": "「성도들」 2권 9장에 따르면 1849년 제일회장단은 경험 많은 사도 존 테일러를 프랑스로 보냈고, 2권 11장에서 그는 선교 사업을 마치고 귀환했다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 9장 “영이 지시하는 대로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/09-as-the-spirit-dictates?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 11장 “영광스러운 특권”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/11-a-glorious-privilege?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: France (Q142)",
+        "url": "https://www.wikidata.org/wiki/Q142"
+      }
+    ],
+    "modern": {
+      "nameKo": "프랑스",
+      "nameEn": "France",
+      "country": "프랑스"
+    }
+  },
+  {
+    "id": "scotland",
+    "nameKo": "스코틀랜드",
+    "nameEn": "Scotland",
+    "kind": "region",
+    "coord": [
+      -4.2,
+      56.8
+    ],
+    "certainty": "known",
+    "summary": "1897–99년 데이비드 오 맥케이가 선교사로 봉사한 곳.",
+    "background": "교회 역사 주제 「데이비드 오 맥케이」에 따르면 1897년 영국 제도로 떠난 맥케이는 곧 스코틀랜드로 지명받았고, 1899년 귀환해 웨버 스테이크 아카데미 교사가 되었다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 데이비드 오 맥케이",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/david-o-mckay?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Scotland (Q22)",
+        "url": "https://www.wikidata.org/wiki/Q22"
+      }
+    ],
+    "modern": {
+      "nameKo": "스코틀랜드",
+      "nameEn": "Scotland",
+      "country": "영국",
+      "note": "영국의 구성국."
+    }
   }
 ]

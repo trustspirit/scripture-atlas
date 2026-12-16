@@ -354,5 +354,29 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor"
       }
     ]
+  },
+  {
+    "id": "woman-emmeline-b-wells",
+    "nameKo": "에멀라인 비 웰스",
+    "nameEn": "Emmeline B. Wells",
+    "collection": "history",
+    "life": [
+      1828,
+      1921
+    ],
+    "summary": "『우먼스 익스포넌트』의 편집장이자 여성 참정권 운동가. 1910년부터 1921년까지 본부 상호부조회 제5대 회장으로 봉사했다.",
+    "eventIds": [
+      "dc-emmeline-nauvoo-1844",
+      "dc-emmeline-relief-society-1910",
+      "dc-women-vote-1870"
+    ],
+    "journeyIds": [],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      }
+    ]
   }
 ]

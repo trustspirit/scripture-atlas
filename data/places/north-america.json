@@ -6215,5 +6215,34 @@
       "country": "미국",
       "note": "인디애나주 플로이드군"
     }
+  },
+  {
+    "id": "promontory-ut",
+    "nameKo": "프로몬토리서밋",
+    "nameEn": "Promontory Summit",
+    "kind": "site",
+    "coord": [
+      -112.5483,
+      41.61854
+    ],
+    "certainty": "known",
+    "summary": "1869년 5월 10일 대륙 횡단 철도의 마지막 침목이 놓인 유타 북부의 고개.",
+    "background": "교회 역사 주제 「철도」에 따르면 브리검 영은 유니언 퍼시픽, 센트럴 퍼시픽과 계약을 맺고 철로 건설에 성도 인력을 보냈으며, 1869년 5월 10일 유타 북부 프로몬토리서밋에서 대륙 횡단 철도가 완공되었다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 철도",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/railroad?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Promontory Summit (Q96771787)",
+        "url": "https://www.wikidata.org/wiki/Q96771787"
+      }
+    ],
+    "modern": {
+      "nameKo": "프로몬토리서밋",
+      "nameEn": "Promontory Summit",
+      "country": "미국",
+      "note": "유타주 박스엘더 군. 골든 스파이크 국립 역사 공원."
+    }
   }
 ]

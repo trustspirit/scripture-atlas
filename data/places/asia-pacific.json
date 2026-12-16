@@ -2034,5 +2034,34 @@
       "country": "일본",
       "note": "일본의 수도."
     }
+  },
+  {
+    "id": "ulaanbaatar",
+    "nameKo": "울란바토르",
+    "nameEn": "Ulaanbaatar",
+    "kind": "city",
+    "coord": [
+      106.90552,
+      47.92136
+    ],
+    "certainty": "known",
+    "summary": "몽골의 수도. 1990년대 중반 젊은 몽골 성도들의 지부가 자라던 곳.",
+    "background": "「성도들」 4권 28장에 따르면 울란바토르의 한 지부에는 몇백 명의 회원이 있었고 대부분 십 대, 이십 대였다. 그곳에서 청녀들을 가르친 소욜마 우르트나산은 최초의 몽골 출신 선교사 중 한 명이 되었다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Ulaanbaatar (Q23430)",
+        "url": "https://www.wikidata.org/wiki/Q23430"
+      }
+    ],
+    "modern": {
+      "nameKo": "울란바토르",
+      "nameEn": "Ulaanbaatar",
+      "country": "몽골",
+      "note": "몽골의 수도."
+    }
   }
 ]
