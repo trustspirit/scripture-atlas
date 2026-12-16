@@ -30,6 +30,12 @@ export function groupRelated(links) {
   return RELATED_GROUPS.filter(g => buckets.get(g.id).length).map(g => ({ ...g, items: buckets.get(g.id) }));
 }
 
+/** Further-study links minus the pages already cited as sources (by url). */
+export function notCited(links, sources) {
+  const cited = new Set((sources || []).map(s => s && s.url).filter(Boolean));
+  return (links || []).filter(l => l && !cited.has(l.url));
+}
+
 /** Number of distinct related links (as shown by groupRelated). */
 export const relatedCount = (links) => groupRelated(links).reduce((n, g) => n + g.items.length, 0);
 
@@ -58,6 +64,26 @@ export function videoKind(channel) {
 }
 
 const startOf = (v) => (Number.isInteger(v.start) && v.start > 0 ? v.start : 0);
+
+/** One video as a card shows it: the same clip from the same second is the same video. */
+export const videoKey = (v) => `${v.youtubeId}@${startOf(v)}`;
+
+/**
+ * The videos not shown yet. `seen` is shared by everything one card renders, in render order, so a video
+ * stays where it first appears (the most specific event) and its repeats further down are dropped — many
+ * D&C sections at one place carry the same 「성도들」 chapter video. `seen` is filled as it goes.
+ */
+export function uniqueVideos(videos, seen = new Set()) {
+  const out = [];
+  for (const v of videos || []) {
+    if (!v || !v.youtubeId) continue;
+    const k = videoKey(v);
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(v);
+  }
+  return out;
+}
 
 /** Privacy-enhanced embed (no autoplay); related videos limited to the same channel. */
 export function videoEmbedUrl(v) {

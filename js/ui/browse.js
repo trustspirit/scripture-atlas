@@ -13,6 +13,7 @@ import { freeCamera } from '../core/padding.js';
 import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
+import { notCited } from '../core/related.js';
 import { sectionNav } from './sectionnav.js';
 import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
 import { prophetRows, spanLabel, prophetKey, isProphetCurrent } from '../core/prophets.js';
@@ -492,7 +493,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const key = routeKeyEl(routeKey(j, segs), color);
     const srcEl = sourceGroupsEl(j.sources, 'd-sources');
     const vids = videoList(j.videos);
-    const related = relatedEl(j.links);
+    const further = notCited(j.links, j.sources); // a page cited under 출처 is not listed twice
+    const related = relatedEl(further);
     // the same journey told by another book (아브라함서 ↔ 창세기), either way round
     const alsoTold = relatedJourneys(j, ds.journeys).map(o => {
       const oc = colById.get(o.collection);
@@ -519,7 +521,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       alts.length ? jsec('다른 학설 경로', '다른 학설', alts.length, alts) : null,
       alsoTold.length ? jsec('함께 보기', '함께 보기', alsoTold.length, alsoTold) : null,
       vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
-      related ? jsec('관련 자료', '관련 자료', relatedCount(j.links), [related]) : null,
+      related ? jsec('관련 자료', '관련 자료', relatedCount(further), [related]) : null,
       srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '여정 출처' }), srcEl]) : null,
     ].filter(Boolean);
     const head = el('header', { class: 'jd__head sheet-drag peek-end' }, [

@@ -9,6 +9,7 @@ import { icon } from './icons.js';
 import { isMobile } from './sheet.js';
 import { relationsOf, nodeOf, unplacedOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
+import { notCited } from '../core/related.js';
 import { sectionNav } from './sectionnav.js';
 import { revelationsAt, narrativeEvents } from '../core/revelations.js';
 import { proposalGroups, CHURCH_GEOGRAPHY, PROPOSALS_FRAME } from '../core/proposals.js';
@@ -246,12 +247,14 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   // opens (<details>) to the section's own event — summary, refs, videos. Per-section events are listed only
   // here, not again under 경전 사건; sections that are not revelations as such (회의록, 편지, 순교 기록 …) and
   // the Official Declarations (date = the conference's acceptance) are listed apart under a neutral label.
+  // one video once per card, where it first appears (render order below)
+  const seenVideos = new Set();
   const revs = revelationsAt(items.events, placeId);
   if (revs.length) {
     const hist = colorOf.get('history');
     const row = (r) => {
       const e = r.event;
-      const vids = r.own ? videoList(e.videos) : [];
+      const vids = r.own ? videoList(e.videos, seenVideos) : [];
       return el('li', { class: 'pc-rev' }, [el('details', { class: 'pc-rev__x' }, [
         el('summary', { class: 'pc-rev__s' }, [
           el('span', { class: 'pc-rev__t', text: r.label }),
@@ -294,7 +297,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   if (events.length) {
     parts.push(section('경전 사건', events.map(e => {
       const col = colorOf.get(e.collection);
-      const vids = videoList(e.videos);
+      const vids = videoList(e.videos, seenVideos);
       return el('article', { class: 'pc-ev', style: `--c:${col ? col.color : '#1B1E23'}` }, [
         el('div', { class: 'pc-ev__meta' }, [
           el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
@@ -323,7 +326,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
     }), items.journeys.length, '여정'));
   }
 
-  const vids = videoList(place.videos);
+  const vids = videoList(place.videos, seenVideos);
   if (vids.length) parts.push(section('관련 영상', vids, vids.length, '영상'));
 
   if (items.saints.length) {
@@ -343,24 +346,28 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         h.url ? link(title, h.url) : el('span', { class: 'pc-list__t', text: title }),
         here && (kind || here.note) ? el('span', { class: 'pc-list__m', text: [kind, here.note].filter(Boolean).join(' · ') }) : null,
         h.story ? el('span', { class: 'pc-list__m', text: h.story }) : null,
-        ...videoList(h.videos),
+        ...videoList(h.videos, seenVideos),
       ]);
     })), items.hymns.length));
   }
 
-  // Further study (not sources): 교회 / BYU / 독립 연구 단체, then the map links.
-  const related = relatedEl(place.links);
+  // Place sources + sources of the events and hymns shown above + the selected journey (when it passes here).
+  const journey = state.selectedJourneyId ? index.journeyById.get(state.selectedJourneyId) : null;
+  const shownJourney = journey && items.journeys.includes(journey) ? journey : null;
+  const sources = collectSources(place, [...items.events, ...items.hymns], shownJourney);
+
+  // Further study (not sources): 교회 / BYU / 독립 연구 단체, then the map links. A page the card already
+  // cites under 출처 is not offered again here: the citation stays, the repeat goes.
+  const furtherLinks = notCited(place.links, sources);
+  const related = relatedEl(furtherLinks);
   const mapLinks = place.coord ? el('div', { class: 'pc-maplinks' }, [
     link('Google 지도에서 보기 ↗', googleMapsUrl(place.coord), 'pc-maplink'),
     link('Google 위성 지도로 자세히 보기 ↗', googleSatelliteUrl(place.coord, place.certainty === 'known' ? 16 : 12), 'pc-maplink'),
   ]) : null;
-  if (related) parts.push(section('관련 자료', [related, mapLinks], relatedCount(place.links)));
+  if (related) parts.push(section('관련 자료', [related, mapLinks], relatedCount(furtherLinks)));
   else if (mapLinks) parts.push(el('div', { class: 'pc-sec' }, [mapLinks]));
 
-  // Place sources + sources of the events and hymns shown above + the selected journey (when it passes here).
-  const journey = state.selectedJourneyId ? index.journeyById.get(state.selectedJourneyId) : null;
-  const shownJourney = journey && items.journeys.includes(journey) ? journey : null;
-  const sourcesEl = sourceGroupsEl(collectSources(place, [...items.events, ...items.hymns], shownJourney));
+  const sourcesEl = sourceGroupsEl(sources);
   if (sourcesEl) parts.push(section('출처', sourcesEl));
 
   const card = el('div', { class: 'drawer__card' }, [...top.filter(Boolean)]);
