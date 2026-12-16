@@ -164,7 +164,7 @@
     ],
     "certainty": "known",
     "summary": "갈릴리에 있는 성읍. 요셉과 마리아가 살았고 예수 그리스도께서 자라신 곳.",
-    "background": "신약 시대 갈릴리 지방의 작은 마을이었다. 성경 사전은 갈릴리 구릉 사이 우묵한 곳, 에스드라엘론 평야 바로 위에 있어 그 지역의 여러 주요 도로 가까이에 있었다고 설명한다. BYU의 Pierce는 요한복음 1장 46절이 나사렛의 보잘것없는 이름을 보여 준다고 설명한다.",
+    "background": "신약 시대 갈릴리 지방의 작은 마을이었다. 성경 사전은 갈릴리 구릉 사이 우묵한 곳, 에스드라엘론 평야 바로 위에 있어 그 지역의 여러 주요 도로 가까이에 있었다고 설명한다. 나다나엘은 “나사렛에서 무슨 선한 것이 날 수 있느냐”고 물었다(요 1:46). BYU의 Pierce는 이 말이 당시 나사렛의 보잘것없는 평판을 보여 준다고 설명한다.",
     "verses": [
       {
         "ref": "눅 1:26",
@@ -213,6 +213,10 @@
       {
         "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
       }
     ],
     "modern": {
@@ -965,7 +969,7 @@
     ],
     "certainty": "known",
     "summary": "감람 산 동남쪽 비탈의 마을. 나사로, 마리아, 마르다의 집이 있던 곳.",
-    "background": "성경 사전은 베다니를 예루살렘에서 약 2마일 떨어진 마을로 설명한다. 예수 그리스도께서 마지막 주간에 이곳에 머무르셨다. BYU의 Griffin은 예수의 개선 입성이 감람 산 동쪽의 베다니·벳바게 일대에서 시작되었다고 소개한다.",
+    "background": "성경 사전은 베다니를 예루살렘에서 약 2마일 떨어진 마을로 설명한다. 예수 그리스도께서 마지막 주간에 이곳에 머무르셨다. 마가복음은 예수께서 “감람 산 벳바게와 베다니에 이르렀을 때에” 제자 둘을 보내어 예루살렘 입성을 준비하게 하셨다고 기록한다(막 11:1).",
     "photos": [
       {
         "file": "AlEizariyaMay232023.jpg",
@@ -1012,6 +1016,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/11?lang=kor"
       }
     ],
     "modern": {
@@ -1038,7 +1046,7 @@
     ],
     "certainty": "known",
     "summary": "예루살렘 동쪽의 산등성이. 겟세마네와 베다니가 이 산자락에 있다.",
-    "background": "성경 사전은 기드론 시내를 사이에 두고 예루살렘 동쪽에 있는 석회암 언덕이라고 설명한다. 서쪽 비탈에는 겟세마네 동산이, 동쪽에는 벳바게와 베다니가 있었다. 경전 안내서는 이 산이 성경의 많은 사건의 무대이며(마 24:3) 후일의 사건에서도 중요한 곳이 될 것이라고 한다(슥 14:3–5; 교성 45:48–54). BYU의 Griffin은 예수께서 자주 가신 곳이라고 소개한다.",
+    "background": "성경 사전은 기드론 시내를 사이에 두고 예루살렘 동쪽에 있는 석회암 언덕이라고 설명한다. 서쪽 비탈에는 겟세마네 동산이, 동쪽에는 벳바게와 베다니가 있었다. 경전 안내서는 이 산이 성경의 많은 사건의 무대이며(마 24:3) 후일의 사건에서도 중요한 곳이 될 것이라고 한다(슥 14:3–5; 교성 45:48–54). 누가복음은 예수께서 밤에는 “나가 감람원이라 하는 산에서 쉬시니”라고 기록하고(눅 21:37), 잡히시던 밤에도 “습관을 따라” 감람 산에 가셨다고 적는다(눅 22:39).",
     "verses": [
       {
         "ref": "마 24:3",
@@ -1087,6 +1095,14 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/22?lang=kor"
       }
     ],
     "modern": {
@@ -1647,7 +1663,7 @@
     ],
     "certainty": "known",
     "summary": "히스기야 왕이 기혼 샘의 물을 성 안 실로암 못으로 끌어들인 바위 수로.",
-    "background": "경전 안내서는 히스기야가 이사야의 시대에 이십구 년을 다스린 의로운 왕이라고 설명한다. BYU의 Griffin은 기혼 샘이 성경 시대 성의 유일한 샘이었고, 히스기야가 단단한 바위를 뚫어 이 물을 도시 가장 낮은 곳의 실로암 못과 이었다고 설명한다.",
+    "background": "경전 안내서는 히스기야가 이사야의 시대에 이십구 년을 다스린 의로운 왕이라고 설명한다. 역대하는 히스기야가 “기혼의 윗샘물을 막아 그 아래로부터 다윗 성 서쪽으로 곧게 끌어들였”다고 기록한다(대하 32:30). BYU의 Griffin은 기혼 샘이 성경 시대 성의 유일한 샘이었고 이 물길이 도시 가장 낮은 곳의 실로암 못에 닿았다고 설명한다.",
     "photos": [
       {
         "file": "Siloam22.jpg",
@@ -1881,7 +1897,7 @@
     ],
     "certainty": "known",
     "summary": "헤롯 대왕이 세운 지중해 항구 도시. 로마 총독의 관저가 있던 곳.",
-    "background": "성경 사전은 욥바 북쪽 약 33마일, 예루살렘에서 약 60마일 떨어진 항구라고 설명한다. 베드로가 이방인 백부장 고넬료에게 침례를 베풀었고 전도자 빌립이 활동했으며, 바울은 이곳에서 2년 동안 갇혀 있었다. BYU의 Frederick은 바울이 총독 벨릭스 아래서 이곳에 2년 동안 갇혀 있었다고 정리한다.",
+    "background": "성경 사전은 욥바 북쪽 약 33마일, 예루살렘에서 약 60마일 떨어진 항구라고 설명한다. 베드로가 이방인 백부장 고넬료에게 침례를 베풀었고 전도자 빌립이 활동했으며, 바울은 총독 벨릭스 때 이곳에 이태 동안 갇혀 있었다(행 24:27).",
     "verses": [
       {
         "ref": "행 10:1",
@@ -1930,6 +1946,10 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/24?lang=kor"
       }
     ],
     "modern": {
@@ -2129,7 +2149,7 @@
     ],
     "certainty": "known",
     "summary": "오론테스 강변의 큰 도시. 바울의 선교 여행이 시작된 교회가 있던 곳.",
-    "background": "성경 사전은 주전 300년경 셀레우코스가 세운 도시로, 신약 시대에는 로마 제국에서 세 번째로 큰 도시였고 동서가 만나는 길목이었다고 설명한다. 바울 시대 이방인 기독교의 중심지였다. BYU의 Frederick은 시리아 속주의 수도였고 이곳에서 제자들이 처음 그리스도인이라 불렸다고 소개한다(행 11:26).",
+    "background": "성경 사전은 주전 300년경 셀레우코스가 세운 도시로, 신약 시대에는 로마 제국에서 세 번째로 큰 도시였고 동서가 만나는 길목이었다고 설명한다. 바울 시대 이방인 기독교의 중심지였다. BYU의 Frederick은 시리아 속주의 수도였다고 소개한다. 사도행전은 “제자들이 안디옥에서 비로소 그리스도인이라 일컬음을 받게 되었더라”라고 기록한다(행 11:26).",
     "verses": [
       {
         "ref": "행 11:26",
@@ -2161,6 +2181,10 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=kor"
       }
     ],
     "modern": {
@@ -2359,7 +2383,7 @@
     ],
     "certainty": "probable",
     "certaintyNote": "OpenBible은 엣-텔(et-Tell)을 최선 후보로 보지만, 가까운 키르벳 엘-마카티르(Khirbet el-Maqatir) 등 다른 후보를 지지하는 학자도 있다.",
-    "summary": "벧엘 가까이의 성읍. 아브람의 장막 터 곁에 있었고, 여호수아 때 두 번 공격받은 곳.",
+    "summary": "벧엘 가까이의 성읍. 아브람의 장막 터 곁에 있었고, 여호수아 때 아간의 죄로 첫 공격에 패했다가 다시 쳐서 점령한 곳.",
     "background": "성경 사전은 아이를 벧엘 남동쪽 약 2마일 지점으로 설명한다. BYU의 Calabro는 전통적으로 엣-텔로 보지만 브라이언트 우드는 키르벳 엘-마크타르를 주장한다고 소개하며, 고고학 증거는 아직 여호수아서의 기록을 확증하거나 반박하기에 충분하지 않다고 한다.",
     "verses": [
       {
@@ -2504,7 +2528,7 @@
     ],
     "certainty": "known",
     "summary": "네게브 북쪽의 우물 성읍. 아브라함, 이삭, 야곱이 머물던 곳.",
-    "background": "성경 사전은 브엘세바를 '맹세의 우물'이라는 뜻으로 설명하며, 아브라함이 그랄 왕 아비멜렉과 언약을 맺은 데서 이름이 붙었다고 한다. 훗날 이스라엘의 남쪽 끝을 가리킬 때 쓰였다. 엘리야도 이세벨을 피해 이곳에 이르렀다. BYU의 Gee는 하나님이 아브라함에게 모리아로 가라고 명하셨을 때 그가 네게브의 이곳에 머물고 있었다고 설명한다.",
+    "background": "성경 사전은 브엘세바를 '맹세의 우물'이라는 뜻으로 설명하며, 아브라함이 그랄 왕 아비멜렉과 언약을 맺은 데서 이름이 붙었다고 한다. 훗날 이스라엘의 남쪽 끝을 가리킬 때 쓰였다. 엘리야도 이세벨을 피해 이곳에 이르렀다. 창세기는 아브라함이 모리아에서 돌아와 “브엘세바에 이르러 거기 거주하였더라”고 기록한다(창 22:19). BYU의 Gee는 이삭을 데리고 떠날 때에도 그가 이곳에 머물고 있었다고 본다.",
     "verses": [
       {
         "ref": "창 21:31",
@@ -2548,6 +2572,10 @@
       {
         "label": "BYU · RSC: Gee, \"The Wanderings of Abraham\" (영문)",
         "url": "https://rsc.byu.edu/creation-sinai/wanderings-abraham"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/22?lang=kor"
       }
     ],
     "modern": {
@@ -5424,7 +5452,7 @@
     ],
     "certainty": "known",
     "summary": "예수님이 날 때부터 맹인 된 사람을 보내어 씻게 하신 예루살렘의 못.",
-    "background": "BYU의 Griffin은 히스기야가 바위를 뚫어 기혼 샘의 물을 실로암 못으로 끌어왔고, 이 못이 도시의 가장 낮은 곳 남쪽 입구 가까이에 있는 공중 정결 못이었다고 설명한다.",
+    "background": "역대하는 히스기야가 “기혼의 윗샘물을 막아 그 아래로부터 다윗 성 서쪽으로 곧게 끌어들였”다고 기록한다(대하 32:30). BYU의 Griffin은 이 물이 닿은 실로암 못이 도시의 가장 낮은 곳 남쪽 입구 가까이에 있는 공중 정결 못이었다고 설명한다.",
     "photos": [
       {
         "file": "Siloam75.jpg",
@@ -5459,6 +5487,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/32?lang=kor"
       }
     ],
     "modern": {

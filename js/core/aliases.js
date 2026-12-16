@@ -22,6 +22,7 @@ export const ALIASES = [
   ['봉헌', '헌납'],
   ['더블유', '더블류'],
   ['히버 킴볼', '히버 시 킴볼'],
+  ['에마 스미스', '에머 스미스'],
   ['global histories', '세계사'],
   ['church history topics', '교회 역사 주제'],
   ['워싱턴 디시', '워싱턴 d.c.'],

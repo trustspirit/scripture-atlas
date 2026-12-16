@@ -22,6 +22,7 @@ const WRONG = [
   [/감람산/, '감람 산'],
   [/더블유/, '더블류'],
   [/[가-힣] F\. 스미스/, '조셉 에프 스미스'],
+  [/에마 스미스/, '에머 스미스'],
 ];
 
 // Exact strings allowed to contain a flagged form. Each needs a source comment; keep it tiny.
