@@ -9,6 +9,7 @@ import { renderRuler } from './ui/ruler.js';
 import { renderDetail } from './ui/detail.js';
 import { renderPlayer } from './ui/player.js';
 import { applyLayout, mountResponsive, mapPadding } from './ui/layout.js';
+import { freeCamera } from './core/padding.js';
 import { getSheet, setSheet, isMobile, mountSheet } from './ui/sheet.js';
 import { el } from './ui/dom.js';
 import { createLayers } from './ui/layers.js';
@@ -244,7 +245,7 @@ async function boot() {
       const s = store.get();
       if (!isMobile() || s.surface !== 'map' || s.selectedJourneyId || !s.selectedPlaceId) return;
       const p = index.placeById.get(s.selectedPlaceId);
-      if (p && p.coord) map.easeTo({ center: p.coord, padding: mapPadding(), duration: 400 });
+      if (p && p.coord) map.easeTo(freeCamera({ center: p.coord, duration: 400 }, mapPadding()));
     }, 120);
   });
 
@@ -267,7 +268,7 @@ async function boot() {
   let mapReady = false;
   function showLinkedPlace(id, duration) {
     const cam = store.get().surface === 'map' ? placeCamera(index.placeById.get(id), map.getZoom()) : null;
-    if (cam) map.easeTo({ ...cam, duration, padding: mapPadding() });
+    if (cam) map.easeTo(freeCamera({ ...cam, duration }, mapPadding()));
   }
   addEventListener('hashchange', () => {
     const { placeId, journeyId } = parseHash(location.hash);

@@ -9,6 +9,7 @@ import { routeKeyEl } from './routekey.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
+import { freeCamera } from '../core/padding.js';
 import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
@@ -105,7 +106,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     b.addEventListener('click', () => {
       store.set({ selectedPlaceId: p.id });
       // Centre in the area the panels leave free (the drawer has just opened).
-      if (p.coord) map.easeTo({ ...placeCamera(p, map.getZoom()), duration: 600, padding: mapPadding() });
+      if (p.coord) map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
     });
     return b;
   }
@@ -133,7 +134,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const openPlace = (p, key) => {
     prophetPick = key ? { key, placeId: p.id } : null;
     store.set({ selectedPlaceId: p.id });
-    if (p.coord && store.get().surface === 'map') map.easeTo({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600, padding: mapPadding() });
+    if (p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600 }, mapPadding()));
   };
   function prophetsBox(state) {
     const rows = prophetRows(ds, index, state);
@@ -382,7 +383,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
     store.set({ selectedPlaceId: r.placeId });
     const p = index.placeById.get(r.placeId);
-    if (p && p.coord && store.get().surface === 'map') map.easeTo({ ...placeCamera(p, map.getZoom()), duration: 600, padding: mapPadding() });
+    if (p && p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
   }
   function paintActive() {
     const rows = list.querySelectorAll('.sr__r');

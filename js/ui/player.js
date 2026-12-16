@@ -14,6 +14,7 @@ import { icon } from './icons.js';
 import { photoFigure } from './photo.js';
 import { routeKeyEl } from './routekey.js';
 import { mapPadding } from './layout.js';
+import { freeCamera } from '../core/padding.js';
 import { isMobile } from './sheet.js';
 
 const FIRST_MS = 2000; // pause on the first stop before autoplay moves on
@@ -168,7 +169,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     showKey({ crossing: true });
     certEl.textContent = a.crossingNote;
     certEl.hidden = false;
-        map.easeTo({ center: coords[Math.floor(coords.length * 0.6)], zoom: Math.min(map.getZoom(), isMobile() ? 2.6 : 3.4), padding: mapPadding(), duration: SAIL_MS, essential: true });
+        map.easeTo(freeCamera({ center: coords[Math.floor(coords.length * 0.6)], zoom: Math.min(map.getZoom(), isMobile() ? 2.6 : 3.4), duration: SAIL_MS, essential: true }, mapPadding()));
     const label = a.crossingLabel;
     const t0 = performance.now();
     const tick = (now) => {
@@ -433,7 +434,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const place = index.placeById.get(journey.stops[step].placeId);
     setJourneyCurrent(map, player && place && place.coord ? place.coord : null);
     if (fly && place && place.coord) {
-      map.flyTo({ ...placeCamera(place, map.getZoom()), padding: mapPadding(), essential: true });
+      map.flyTo(freeCamera({ ...placeCamera(place, map.getZoom()), essential: true }, mapPadding()));
     }
   }
 

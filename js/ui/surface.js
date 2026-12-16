@@ -6,6 +6,7 @@ import { settleInitial } from '../core/surface.js';
 import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf, bridgeFromHistory } from '../core/bridge.js';
 import { relativePadding } from '../map/map.js';
 import { mapPadding } from './layout.js';
+import { freeCamera, NO_PADDING } from '../core/padding.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
 
@@ -105,7 +106,7 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     html.classList.remove('surface-zoom-in', 'surface-zoom-out');
     plate.style.transformOrigin = '';
   }
-  const cameraNow = () => ({ center: map.getCenter().toArray(), zoom: map.getZoom(), bearing: map.getBearing(), pitch: map.getPitch(), padding: map.getPadding() });
+  const cameraNow = () => ({ center: map.getCenter().toArray(), zoom: map.getZoom(), bearing: map.getBearing(), pitch: map.getPitch(), padding: { ...NO_PADDING } });
 
   /** Camera framing both continents (and the portal) in the free map area. */
   function americasCamera() {
@@ -162,7 +163,7 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     if (s.selectedJourneyId) return null;
     const place = s.selectedPlaceId && index.placeById.get(s.selectedPlaceId);
     const pc = place && placeCamera(place, 0);
-    if (pc) return { ...pc, padding: mapPadding(), bearing: 0, pitch: 0 };
+    if (pc) return freeCamera({ ...pc, bearing: 0, pitch: 0 }, mapPadding());
     if (saved) return saved;
     if (reduced) return null; // the camera never moved
     const b = new maplibregl.LngLatBounds(HOME_VIEW[0], HOME_VIEW[1]);
@@ -177,7 +178,7 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     saved = null;
     if (tl.kind === 'fade') {
       zoomedIn = false;
-      if (target) map.jumpTo(target);
+      if (target) map.easeTo({ ...target, duration: 0 }); // jumpTo ignores `offset`
       return tl.total;
     }
     // Opened straight into the schematic (deep link): start from the portal as if we had zoomed in.

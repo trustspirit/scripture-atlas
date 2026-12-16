@@ -29,3 +29,20 @@ export function padFromRects(map, overlays, { extra = 32, min = 120 } = {}) {
   fix('top', 'bottom', map.height);
   return out;
 }
+
+export const NO_PADDING = Object.freeze({ top: 0, right: 0, bottom: 0, left: 0 });
+
+/**
+ * Camera options (easeTo / flyTo) that put the camera's `center` in the middle of the free area `pad`
+ * through a one-off `offset` instead of `padding`. MapLibre keeps an easeTo/flyTo `padding` on the map
+ * for good, and its pan limits ignore it: a phone sheet's tall bottom padding left behind shifts the
+ * world up by (bottom − top) / 2 — the north cannot be reached and, zoomed out, half the screen is empty —
+ * and later fits that pass only the difference (relativePadding) are framed in the stale area. So the
+ * map's own padding is always reset to zero here. `pad` defaults to the camera's own `padding`.
+ */
+export function freeCamera(camera, pad) {
+  const { padding, offset, ...rest } = camera || {};
+  const p = pad || padding || NO_PADDING;
+  const half = (a, b) => Math.round(((a || 0) - (b || 0)) / 2);
+  return { ...rest, padding: { ...NO_PADDING }, offset: [half(p.left, p.right), half(p.top, p.bottom)] };
+}
