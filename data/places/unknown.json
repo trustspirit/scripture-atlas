@@ -2086,5 +2086,67 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/03?lang=kor"
       }
     ]
+  },
+  {
+    "id": "land-of-morianton",
+    "nameKo": "모리앤톤 땅",
+    "nameEn": "Land of Morianton",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "리하이 땅과 경계를 맞댄 바닷가 변방의 땅. 모리앤톤이 이끈 백성이 살았다.",
+    "background": "앨마서는 모로나이 대장이 방비를 강화하던 무렵 니파이인들이 세운 성읍들 가운데 모리앤톤 성을 들고(앨 50:13–14), 모리앤톤 땅이 리하이 땅의 경계에 닿아 있으며 두 땅 모두 바닷가의 변방에 있었다고 적는다(앨 50:25). 개략도의 위치는 이 기록을 바탕으로 한 추정이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "narrow-pass",
+    "nameKo": "좁은 통로",
+    "nameEn": "Narrow Pass",
+    "kind": "site",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "황무 땅 경계에서 북방 땅으로 들어가는 바다 가까운 좁은 길.",
+    "background": "앨마서는 이 통로가 바다 가까이로 북방 땅에 이르는 길이며, 서쪽으로나 동쪽으로나 모두 바다에 가까운 곳이라고 적는다(앨 50:34). 모로나이는 뒤에 레이맨인들이 북방 땅을 차지하지 못하게 이 좁은 통로를 지키게 했고(앨 52:9), 몰몬서도 니파이인들이 레이맨인들에게 남방 땅을, 자기들은 북방 땅을 가지기로 한 경계로 이 통로를 언급한다(몰 2:29). 이 통로를 앨마서 22장의 작은 지협과 같은 곳으로 보는 것은 해석이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 52장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/52?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
   }
 ]

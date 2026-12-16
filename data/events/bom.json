@@ -2766,5 +2766,594 @@
         "channel": "예수 그리스도 교회"
       }
     ]
+  },
+  {
+    "id": "bom-sariah",
+    "placeId": "valley-of-lemuel",
+    "collection": "bom",
+    "year": [
+      -600,
+      -600
+    ],
+    "circa": true,
+    "title": "새라이아의 불평과 간증",
+    "text": "아들들이 놋쇠판을 구하러 예루살렘에 간 동안, 새라이아는 그들이 광야에서 죽었다고 생각하여 리하이에게 그가 환상의 사람이라며 불평했다. 리하이는 시현에서 하나님의 일을 보지 않았더라면 예루살렘에 머물러 멸망하였을 것이라며, 주께서 아들들을 라반의 손에서 구원하여 다시 데려다 주실 것을 안다고 위로했다. 아들들이 장막으로 돌아오자 새라이아는 “이제 나는 주께서 나의 남편에게 광야로 도망하도록 명하셨음을 분명히 아노라”고 간증했다.",
+    "refs": [
+      "니전 5:2–8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 새라이아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sariah?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이전서 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/02?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "WF1eOpzV9UI",
+        "title": "Sariah Rejoices in the Return of Her Sons | 1 Nephi 5:1–9",
+        "channel": "Book of Mormon: Another Testament of Jesus Christ"
+      }
+    ]
+  },
+  {
+    "id": "bom-jacob-temple-sermon",
+    "placeId": "land-of-nephi",
+    "collection": "bom",
+    "year": [
+      -544,
+      -421
+    ],
+    "circa": true,
+    "title": "니파이 땅 성전의 야곱 설교",
+    "text": "니파이는 니파이 땅에서 솔로몬 성전의 방식을 따라 성전을 지었다(니후 5:16). 니파이가 죽은 뒤 백성이 금과 은을 구하고 교만해지자, 니파이에게서 성별된 그의 동생 야곱은 “오늘 성전 안으로 올라와 하나님의 말씀을 너희에게 선포하려 하노라”며 성전에서 그들을 가르쳤다. 야곱은 부에 대한 사랑과 교만, 그리고 불순결을 꾸짖었고, 그리스도를 알기 전에 부를 구하지 말며 부를 구하려거든 헐벗은 자와 주린 자를 돕기 위해 구하라고 했다(야곱 2:18–19).",
+    "refs": [
+      "니후 5:16",
+      "야곱 1:17",
+      "야곱 2:2"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 야곱서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 야곱서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야곱, 리하이의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jacob-son-of-lehi?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 야곱서 1~4장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/14?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-sherem",
+    "placeId": "land-of-nephi",
+    "collection": "bom",
+    "year": [
+      -544,
+      -421
+    ],
+    "circa": true,
+    "title": "시렘과 야곱",
+    "text": "유식하고 언변이 좋은 시렘이 니파이 백성 가운데 와서 그리스도는 없을 것이라 전파하며 많은 이의 마음을 이끌어 냈다. 그는 야곱을 찾아와 장차 올 일을 아무도 말할 수 없다고 했으나, 야곱은 “이 그리스도에 관하여 말함이 없이, 기록하거나 예언을 한 선지자가 없느니라”고 대답했다. 시렘이 표적을 구하자 주의 권능이 그에게 임하여 그가 땅에 엎드러졌다. 그는 죽기 전 백성 앞에서 자기가 가르친 것을 부인하고 그리스도와 성신의 권능을 시인했으며, 백성 가운데 화평과 하나님의 사랑이 다시 회복되었다.",
+    "refs": [
+      "야곱 7:1–23"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 야곱서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sherem?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 야곱서 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/15?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HJuvwWTUYFM",
+        "title": "제 10 장: 야곱과 시렘",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "5E1xLryM1dE",
+        "title": "Sherem Denies Christ | Jacob 7",
+        "channel": "Book of Mormon: Another Testament of Jesus Christ"
+      }
+    ]
+  },
+  {
+    "id": "bom-noah-death",
+    "placeId": null,
+    "collection": "bom",
+    "year": [
+      -145,
+      -145
+    ],
+    "circa": true,
+    "title": "노아 왕이 불에 타 죽음",
+    "text": "레이맨인들이 침입하자 노아 왕은 백성에게 아내와 자녀를 버려두고 광야로 도망하라고 명했다. 도망한 사람들은 니파이 땅으로 돌아가 남겨 둔 가족의 원수를 갚거나 함께 죽기로 맹세했으나, 왕이 돌아가지 말라고 명하자 그에게 노하여 그를 불에 타 죽게 했다. 이는 아빈아다이가 노아의 생명이 불속의 의복같이 여겨지리라고 한 예언과 같았다(모사 12:3; 17:18). 왕의 제사들은 광야로 더 멀리 도망했고, 백성은 니파이 땅으로 돌아와 기드온에게 그 일을 고했다. 모사이야서는 이 일이 광야에서 일어났다고만 적는다.",
+    "refs": [
+      "모사 19:18–24"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/19?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 노아, 지니프의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/noah-son-of-zeniff?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 18~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-church-organized-zarahemla",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -120,
+      -120
+    ],
+    "circa": true,
+    "title": "제이라헤믈라의 교회 조직과 림하이의 침례",
+    "text": "모사이야 왕은 제이라헤믈라에 온 백성을 모으고 지니프 백성과 앨마 백성의 기록을 읽어 주었다. 이어 앨마가 회개와 주를 믿는 신앙을 전파하자 림하이 왕과 그의 모든 백성이 침례 받기를 원했고, 앨마는 몰몬의 물에서 침례를 주던 방식을 좇아 그들에게 침례를 주었다. 모사이야는 앨마에게 제이라헤믈라 온 땅에 교회를 세우고 제사와 교사를 성임할 권능을 주었다. 교회가 많았으나 모두 한 교회, 곧 하나님의 교회였으며, 제이라헤믈라 땅에 일곱 교회가 있었다.",
+    "refs": [
+      "모사 25:1–24"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/25?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 림하이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/limhi?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앨마 일세",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/alma-the-elder?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 25~28장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-reign-of-judges",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -92,
+      -91
+    ],
+    "circa": true,
+    "title": "판사 통치의 시작",
+    "text": "모사이야의 아들들이 모두 왕위를 거절하자, 모사이야 왕은 불의한 왕이 백성을 죄악으로 인도한다며 왕 대신 백성의 소리로 판사를 뽑자고 제안했다. 백성은 이를 받아들여 온 땅에 판사를 임명했고, 앨마의 아들 앨마가 초대 대판사가 되었으며 그는 또한 교회의 대제사였다. 모사이야서는 아버지 앨마가 팔십이 세에, 모사이야가 그의 치세 제삼십삼년에 육십삼 세로 죽어, 리하이가 예루살렘을 떠난 때로부터 오백구 년 만에 니파이 백성에 대한 왕들의 통치가 끝났다고 기록한다.",
+    "refs": [
+      "모사 29:1–47"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 29장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/29?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모사이야, 베냐민의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mosiah-son-of-benjamin?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 29장~앨마서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/23?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-nehor-gideon",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -91,
+      -91
+    ],
+    "circa": true,
+    "title": "니허가 기드온을 죽임",
+    "text": "앨마가 판사석에서 다스린 첫해에, 크고 힘센 니허가 모든 제사와 교사는 백성의 부양을 받아야 하고 모든 인류가 마지막 날에 구원받는다고 가르치며 자기 교회를 세웠다. 그는 하나님의 말씀으로 자기에게 맞선 교회의 교사 기드온, 곧 림하이 백성을 속박에서 건져낸 사람에게 노하여 나이 많은 그를 칼로 죽였다. 앨마는 사제술이 이 백성 가운데 도입된 것은 처음이며 그가 그것을 칼로 강제하려 했다고 하며, 모사이야가 준 법에 따라 그에게 사형을 언도했다. 니허는 맨타이 언덕 꼭대기에서 자기 가르침이 하나님의 말씀에 반하는 것임을 인정하고 죽었다.",
+    "refs": [
+      "앨 1:2–15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니허",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nehor?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 29장~앨마서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/23?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "t2zgh3-T3IA",
+        "title": "제 20 장: 앨마와 니허",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-ammonihah-destroyed",
+    "placeId": "ammonihah",
+    "collection": "bom",
+    "year": [
+      -81,
+      -81
+    ],
+    "circa": true,
+    "title": "앰몬아이하의 멸망과 니허인들의 황무지",
+    "text": "판사 치세 제십일년, 레이맨인들의 군대가 광야 쪽에서 들어와 앰몬아이하 성의 백성을 죽이고 성을 멸했다. 총대장 조램은 앨마에게 사로잡힌 자들을 어디서 찾을지 물었고, 앨마는 주께 여쭈어 시돈 강 동편 남편 광야에서 그들을 만나리라고 일러 주었다. 조램은 그 말대로 레이맨인들을 흩고 사로잡혔던 자들을 한 영혼도 잃지 않고 되찾았다. 그러나 너무 커서 하나님도 멸하실 수 없다던 앰몬아이하는 하루에 황폐해졌고, 죽임을 당한 자들이 니허의 신앙에 속하였으므로 그곳은 니허인들의 황무지라 일컬어졌다.",
+    "refs": [
+      "앨 16:1–11"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/16?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/26?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-morianton-stopped",
+    "placeId": "narrow-pass",
+    "collection": "bom",
+    "year": [
+      -68,
+      -68
+    ],
+    "circa": true,
+    "title": "모리앤톤의 도주와 티앤쿰의 저지",
+    "text": "판사 치세 제이십사년, 모리앤톤 땅의 백성이 이웃 리하이 땅의 일부를 자기 것이라 주장하며 리하이 백성을 치려 하자, 리하이 백성은 모로나이의 진영으로 도망했다. 모리앤톤은 큰 호수들로 뒤덮인 북방 땅으로 도망하여 그 땅을 차지하려 했으나, 그에게 맞은 한 여종이 모로나이에게 도망해 와서 그 계획을 알렸다. 그 일이 니파이인들의 자유를 무너뜨릴까 염려한 모로나이는 티앤쿰에게 군대를 주어 보냈고, 티앤쿰은 황무 땅 경계, 바다 가까이로 북방 땅에 이르는 좁은 통로에서 그들을 가로막아 모리앤톤을 죽였다. 사로잡힌 백성은 평화를 지키겠다는 언약을 하고 자기 땅으로 돌아갔다.",
+    "refs": [
+      "앨 50:25–36"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 티앤쿰",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/teancum?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 43~52장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-amalickiah-death",
+    "placeId": "land-of-bountiful",
+    "collection": "bom",
+    "year": [
+      -67,
+      -67
+    ],
+    "circa": true,
+    "title": "티앤쿰이 아맬리카이아를 죽임",
+    "text": "동쪽 바닷가의 성들을 차례로 점령한 아맬리카이아는 풍요 땅으로 진군하다가 티앤쿰의 군대에 막혔다. 날이 어둡기까지 싸운 뒤 티앤쿰은 풍요 땅의 경계에, 아맬리카이아는 바닷가 해안에 장막을 쳤다. 밤에 티앤쿰은 종 하나와 함께 몰래 아맬리카이아의 진중에 들어가 왕의 장막에서 그의 심장에 창을 꽂았고, 그는 종들을 깨우지도 못하고 즉사했다. 앨마서는 이같이 판사 치세 제이십오년이 끝났고 아맬리카이아의 생애가 끝났다고 기록한다.",
+    "refs": [
+      "앨 51:32–37"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 티앤쿰",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/teancum?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아맬리카이아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amalickiah?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 43~52장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-pahoran-letter",
+    "placeId": "valley-of-gideon",
+    "collection": "bom",
+    "year": [
+      -62,
+      -62
+    ],
+    "circa": true,
+    "title": "페이호랜의 편지와 왕당파",
+    "text": "니파이하 성이 함락되자 모로나이는 군대에 원군과 식량을 보내지 않는 정부를 책망하는 편지를 대판사 페이호랜에게 보냈고, 도움이 없으면 정부를 대적하여 싸우겠다고 했다. 그는 편지를 “나는 권력을 추구하지 아니하며, 오히려 그것을 끌어내리고자 하노라”는 말로 맺었다. 페이호랜은 왕당파가 일어나 자기를 몰아내고 제이라헤믈라를 차지하여 왕을 세우고 레이맨인의 왕과 동맹을 맺었으며, 자신은 기드온 땅으로 피하여 자유를 지키려는 사람들을 모으고 있다고 답했다. 그는 “내가 노하지도 아니하며, 오히려 그대의 고결한 마음을 기뻐하노라”고 쓰고 모로나이에게 도움을 청했다.",
+    "refs": [
+      "앨 59:1–13",
+      "앨 60:1–36",
+      "앨 61:1–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 59장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/59?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 60장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/60?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 61장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/61?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 페이호랜",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pahoran?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 53~63장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-coriantumr-zarahemla",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -51,
+      -51
+    ],
+    "circa": true,
+    "title": "코리앤투머가 제이라헤믈라를 점령함",
+    "text": "판사 치세 사십일 년, 니파이인들 가운데서 이반해 나간 제이라헤믈라의 후예 코리앤투머가 레이맨인 군대를 이끌고 내려왔다. 정부 안의 분쟁으로 제이라헤믈라에 수비대가 부족한 틈에 그는 성 입구의 파수꾼들을 베고 성을 점령했으며, 대판사 페이쿠메나이는 성벽에서 죽임을 당했다. 코리앤투머는 북편 지역을 차지하려고 풍요 성을 향하여 그 땅 중앙부를 지나 진군했으나, 모로나이하가 리하이를 보내 풍요 땅에 이르기 전에 가로막게 했다. 사방이 포위된 레이맨인들은 투항했고 코리앤투머는 죽임을 당했으며, 모로나이하는 제이라헤믈라를 다시 점유했다.",
+    "refs": [
+      "힐 1:14–33"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/1?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-kishkumen-gadianton",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -50,
+      -50
+    ],
+    "circa": true,
+    "title": "키시쿠멘과 개다이앤톤 도적단의 시작",
+    "text": "대판사 페이호랜 이세를 살해한 키시쿠멘은(힐 1:9) 그의 간악함을 아무도 알지 못하게 하기로 언약을 맺은 무리의 지지를 받고 있었다. 은밀한 살인과 약탈에 능한 개다이앤톤이 그 무리의 두목이 되어, 자기를 판사직에 앉혀 주면 무리에게 권세 있는 자리를 주겠다고 약속하자, 키시쿠멘은 새 대판사 힐라맨을 죽이려 판사석으로 향했다. 그러나 변장하여 그들의 계획을 알아낸 힐라맨의 종이 길에서 키시쿠멘을 찔러 죽였다. 개다이앤톤은 무리를 이끌고 비밀 통로로 광야로 도망했고, 힐라맨서는 이 개다이앤톤이 결국 니파이 백성을 거의 완전히 멸망시켰음을 보게 되리라고 적는다.",
+    "refs": [
+      "힐 2:1–14"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 키시쿠멘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/kishkumen?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 개다이앤톤 도적단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gadianton-robbers?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-lachoneus-gathering",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      17,
+      18
+    ],
+    "circa": true,
+    "title": "레이코니우스의 집결",
+    "text": "개다이앤톤 도적들의 우두머리 긷디안하이가 항복을 요구하는 서한을 보내자, 대판사 레이코니우스는 모든 백성에게 처자와 양 떼와 소 떼와 모든 소유를 한 곳으로 모으게 하고 주위에 방어 시설을 쌓게 했다. 그는 “너희가 너희의 모든 죄악을 회개하고 주께 부르짖지 아니하는 한” 건져냄을 입지 못하리라고 말했다. 선지자인 기드긷도나이가 총사령관이 되었고, 그는 산으로 올라가 도적을 치자는 요구를 주께서 금하신다며 거절했다. 제십칠년 말미에 백성은 수천, 수만 명씩 제이라헤믈라 땅과, 그 땅과 풍요 땅 사이의 땅으로 모여 죄를 회개하고 주께 기도했다.",
+    "refs": [
+      "3니 3:13–26"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 개다이앤톤 도적단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gadianton-robbers?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제 3 니파이 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/38?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-twelve-baptized",
+    "placeId": "temple-bountiful",
+    "collection": "bom",
+    "year": [
+      34,
+      34
+    ],
+    "circa": true,
+    "title": "열두 제자의 침례와 성신",
+    "text": "예수께서 처음 나타나신 이튿날, 그분이 다시 나타나실 곳에 무리가 모이자 열두 제자는 무리를 가르치고 기도한 뒤 물가로 내려갔다. 니파이가 먼저 물로 내려가 침례를 받고, 물에서 올라와 예수께서 택하신 자들 모두에게 침례를 주었다. 그들이 물에서 올라오자 성신이 그들 위에 내려와 그들이 성신과 불로 충만하게 되었으며, 하늘에서 내려온 불 같은 것에 둘러싸였고 천사들이 내려와 그들에게 성역을 베풀었다. 무리는 이를 보고 증거했다.",
+    "refs": [
+      "3니 19:10–14"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/19?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제 3 니파이 17~19장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/41?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "_5K2CkdCEqY",
+        "title": "The Disciples Minister to and Baptize the People | 3 Nephi 19:4–14",
+        "channel": "Book of Mormon: Another Testament of Jesus Christ"
+      }
+    ]
+  },
+  {
+    "id": "bom-three-nephites",
+    "placeId": null,
+    "collection": "bom",
+    "year": [
+      34,
+      35
+    ],
+    "circa": true,
+    "title": "세 니파이인",
+    "text": "예수께서 아버지께로 가시기 전 열두 제자에게 무엇을 원하는지 물으시자, 아홉은 사람의 수명에 이르도록 산 후 속히 주의 나라에 가기를 원했고, 예수께서는 그들이 칠십이 세가 된 후 그의 나라에 오리라고 약속하셨다. 나머지 세 사람은 감히 말하지 못했으나, 예수께서는 그들이 사랑하는 요한이 원하던 것을 원한다 하시며 “너희가 결코 죽음을 맛보지 아니하고” 그가 영광 중에 올 때까지 머물리라고 하셨다. 몰몬은 뒤에 주께 여쭈어, 그들이 죽음을 맛보지 않도록 몸에 변화가 이루어졌다고 기록했다(3니 28:37–39). 경전 안내서는 이런 이들을 변화된 존재라고 부른다. 제 3 니파이는 이 일이 있었던 곳을 밝히지 않는다.",
+    "refs": [
+      "3니 28:1–12"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/28?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 변화된 존재",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/translated-beings?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제 3 니파이 27장~제 4 니파이",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/43?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "QgY5SHCzuKg",
+        "title": "제 47 장: 예수 그리스도께서 제자들을 축복하심",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-moroni-alone",
+    "placeId": null,
+    "collection": "bom",
+    "year": [
+      400,
+      421
+    ],
+    "circa": true,
+    "title": "모로나이가 홀로 남아 기록을 끝맺음",
+    "text": "쿠모라의 대격전 뒤 남방 땅으로 도피한 니파이인들은 레이맨인들에게 수색당하여 모두 멸망했고, 몰몬도 죽임을 당했다. 모로나이는 “내가 다만 홀로 남아 나의 백성의 슬픈 멸망의 이야기를 기록하노라”고 쓰고, 판에 여백도 광석도 없으며 친구도 갈 곳도 없다고 했다. 레이맨인들은 그리스도를 부인하려 아니하는 니파이인을 모두 죽였으나, 모로나이는 그리스도를 부인하지 않고 생명을 지키려 갈 수 있는 곳으로 헤매며, 장차 레이맨인 형제들에게 가치 있기를 바라며 몇 가지를 더 기록했다. 몰몬서와 모로나이서는 그가 헤맨 곳을 밝히지 않는다.",
+    "refs": [
+      "몰 8:1–5",
+      "모로 1:1–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모로나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/moro/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모로나이, 몰몬의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-son-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 몰몬서 7~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/45?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-jaredite-last-war",
+    "placeId": null,
+    "collection": "bom",
+    "year": null,
+    "title": "코리앤투머와 시즈의 마지막 전쟁",
+    "text": "백성이 선지자 이더를 쫓아내자 그는 낮에는 바위굴에 숨고 밤에는 나와 백성에게 임하는 멸망을 살피며 기록을 만들었다. 주의 말씀대로 이더는 코리앤투머에게, 그와 그의 권속이 회개하지 않으면 그 자신을 제외한 모든 권속이 멸망하고 그는 다른 백성이 그 땅을 받는 것을 보기까지만 살리라고 예언했으나, 아무도 회개하지 않았다. 온 땅에 저주와 전쟁이 퍼져 코리앤투머는 길르앗, 리브, 시즈와 차례로 싸웠다. 이백만에 가까운 백성이 죽자 코리앤투머는 이더의 말을 기억하고 회개하기 시작하여 시즈에게 나라를 넘겨줄 테니 백성을 살려 달라는 서한을 보냈으나, 시즈는 코리앤투머가 스스로를 넘겨주어야 한다고 답했고 백성은 회개하지 않은 채 싸움을 계속했다. 이더서는 이 전쟁이 여러 골짜기와 평야와 산을 오가며 벌어졌다고 적지만, 그 땅들의 서로의 위치는 밝히지 않는다.",
+    "refs": [
+      "이더 13:13–31",
+      "이더 14:1–31",
+      "이더 15:1–7"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 코리앤투머",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/coriantumr?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시즈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/shiz?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 이더서 12~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/48?lang=kor"
+      }
+    ]
   }
 ]

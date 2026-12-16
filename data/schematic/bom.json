@@ -922,6 +922,31 @@
         ]
       },
       {
+        "placeId": "land-of-morianton",
+        "x": 92.5,
+        "y": 59.5,
+        "kind": "land",
+        "region": "zarahemla",
+        "side": "b",
+        "disputed": true,
+        "note": "리하이 땅의 경계에 닿은 바닷가 변방 · 위치 추정",
+        "refs": [
+          "앨 50:25"
+        ]
+      },
+      {
+        "placeId": "narrow-pass",
+        "x": 56,
+        "y": 29.8,
+        "kind": "way",
+        "region": "bountiful",
+        "disputed": true,
+        "note": "황무 땅 경계, 바다 가까이로 북방 땅에 이르는 좁은 통로 · 작은 지협과 같은 곳으로 보는 것은 해석",
+        "refs": [
+          "앨 50:34"
+        ]
+      },
+      {
         "placeId": "city-of-jerusalem-bom",
         "x": 80,
         "y": 85,
@@ -1562,6 +1587,7 @@
       }
     ],
     "trails": {
+      "bom-morianton-flight": [[[90, 50], [84, 40], [74, 33.5], [63, 31.2]]],
       "bom-zeniff-return": [
         [
           [41, 57],

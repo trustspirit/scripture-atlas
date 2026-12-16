@@ -2021,5 +2021,62 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
       }
     ]
+  },
+  {
+    "id": "bom-morianton-flight",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "모리앤톤의 도주",
+    "year": [
+      -68,
+      -68
+    ],
+    "circa": true,
+    "summary": "리하이 땅과 다투던 모리앤톤의 백성이 북방 땅으로 도망하다가, 모로나이가 보낸 티앤쿰의 군대에게 황무 땅 경계의 좁은 통로에서 가로막힌 길(앨 50:25–36). 본문은 출발한 땅과 저지된 곳만 밝히고 그 사이의 길은 밝히지 않는다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "land-of-morianton",
+        "note": "리하이 땅과의 분쟁 끝에 북방 땅으로 도망하기로 함",
+        "refs": [
+          "앨 50:25–29"
+        ],
+        "legQuote": "큰 호수들로 뒤덮인 북방 땅으로 도망하여",
+        "legRef": "앨 50:29",
+        "legDisputed": true
+      },
+      {
+        "placeId": "narrow-pass",
+        "eventId": "bom-morianton-stopped",
+        "note": "티앤쿰이 그들을 가로막고 모리앤톤을 죽임",
+        "refs": [
+          "앨 50:33–35"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 티앤쿰",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/teancum?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 43~52장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/33?lang=kor"
+      }
+    ]
   }
 ]
