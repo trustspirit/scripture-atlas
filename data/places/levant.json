@@ -6366,5 +6366,431 @@
       "country": "이스라엘",
       "note": "구시가 서쪽. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
     }
+  },
+  {
+    "id": "mount-of-beatitudes",
+    "nameKo": "수훈 산",
+    "nameEn": "Mount of Beatitudes",
+    "kind": "mountain",
+    "coord": [
+      35.55517,
+      32.88223
+    ],
+    "certainty": "probable",
+    "certaintyNote": "경전은 산의 이름을 밝히지 않는다(마 5:1). 성경 사진 23은 갈릴리 바다 북서쪽 언덕을 \"수훈 산이라고 전해 내려오는 곳\"으로 소개한다.",
+    "summary": "갈릴리 바다 북서쪽의 언덕. 구주께서 산상수훈을 전하셨다고 전해지는 곳.",
+    "background": "마태는 예수께서 무리를 보시고 산에 올라가 앉아 가르치셨다고만 기록한다(마 5:1–2; 8:1). 성경 사진 23은 갈릴리 바다의 북서 모퉁이를 바라본 사진에서 전경의 언덕을 수훈 산이라고 전해 내려오는 곳으로 설명하고, 디베랴는 먼 좌측 해변에, 가버나움은 왼쪽 사진 밖에 있다고 적는다. 성경 지도 11도 산상수훈을 갈릴리 지방의 사건으로 적는다.",
+    "photos": [
+      {
+        "file": "Berg der Seligpreisungen BW 5.JPG",
+        "author": "Berthold Werner",
+        "license": "Public domain",
+        "caption": "가버나움에서 바라본 수훈 산"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Mount of Beatitudes (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mount_of_Beatitudes"
+      },
+      {
+        "label": "교회 · 성경 사진 23. 갈릴리 바다와 수훈 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-23?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 산상수훈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sermon-on-the-mount?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "팔복 산",
+      "nameEn": "Mount of Beatitudes",
+      "country": "이스라엘",
+      "note": "전통적 위치"
+    }
+  },
+  {
+    "id": "dead-sea",
+    "nameKo": "사해(염해)",
+    "nameEn": "Dead Sea (Salt Sea)",
+    "kind": "sea",
+    "coord": [
+      35.5,
+      31.5
+    ],
+    "certainty": "known",
+    "summary": "요단 골짜기 남쪽 끝의 짠 호수. 경전은 염해라고도 부른다.",
+    "background": "성경 사전에 따르면 사해는 요단 골짜기 남쪽 끝에 있으며, 길이 약 53마일, 평균 너비 약 9마일이고 수면은 지중해보다 약 1,290피트 낮다. 요단 강과 몇몇 작은 시내가 흘러들지만 증발 말고는 나가는 곳이 없어 물이 몹시 짜다. 성경 사전은 사해 기슭을 소돔과 고모라 같은 들의 성읍들이 심판을 받은 무대로 설명하면서, 그 성읍들의 위치는 확실하지 않다고 적는다. 1947년 북서쪽 기슭의 쿰란 동굴에서 사해 두루마리가 발견되었다.",
+    "photos": [
+      {
+        "file": "Dead Sea Sunrise.jpg",
+        "author": "Grauesel",
+        "license": "CC BY-SA 3.0",
+        "caption": "마사다에서 바라본 아침의 사해"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dead Sea",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dead-sea?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 1. 성지 지도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "사해",
+      "nameEn": "Dead Sea",
+      "country": "이스라엘·요르단·서안 지구"
+    }
+  },
+  {
+    "id": "qumran",
+    "nameKo": "쿰란",
+    "nameEn": "Qumran (Khirbet Qumran)",
+    "kind": "site",
+    "coord": [
+      35.45861,
+      31.74083
+    ],
+    "certainty": "known",
+    "summary": "사해 북서쪽 기슭의 유적과 동굴. 1947년부터 사해 두루마리가 발견된 곳.",
+    "background": "성경 사전은 1947년 사해 북서쪽 모퉁이 가까이의 쿰란이라는 지역에서 염소 치는 사람들이 우연히 동굴 속 토기 항아리에 보존된 가죽 두루마리들을 찾았다고 설명한다. 이후 그 일대를 더 찾아 많은 문서가 발견되었다. 교회 경전과 지도는 쿰란의 한국어 공식 표기를 따로 두지 않는다.",
+    "photos": [
+      {
+        "file": "Qumran Caves.jpg",
+        "author": "Grauesel",
+        "license": "CC BY-SA 3.0",
+        "caption": "사해 두루마리가 발견된 쿰란의 동굴들"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Qumran (영문)",
+        "url": "https://en.wikipedia.org/wiki/Qumran"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dead Sea Scrolls",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dead-sea-scrolls?lang=eng"
+      },
+      {
+        "label": "기타 · 이스라엘 유물청(IAA): 레온 레비 사해 두루마리 디지털 도서관 (소장 기관, 영문)",
+        "url": "https://www.deadseascrolls.org.il/"
+      }
+    ],
+    "modern": {
+      "nameKo": "쿰란 국립공원",
+      "nameEn": "Qumran National Park",
+      "country": "서안 지구"
+    }
+  },
+  {
+    "id": "lachish",
+    "nameKo": "라기스",
+    "nameEn": "Lachish",
+    "kind": "city",
+    "coord": [
+      34.849167,
+      31.565278
+    ],
+    "certainty": "known",
+    "summary": "헤브론과 해안 사이의 유다 성읍. 여호수아가 점령했고, 앗수르 왕 산헤립이 포위해 함락했다.",
+    "background": "성경 사전에 따르면 라기스는 헤브론과 해안 사이의 아모리 족속의 성으로, 여호수아에게 점령된 뒤 유다에 속했고 르호보암이 견고하게 했다. 아마샤 왕이 이곳에서 죽임을 당했다(왕하 14:19). 앗수르 왕 산헤립이 이 성을 함락했고 히스기야는 라기스로 사람을 보내 항복의 뜻을 전했다(왕하 18:14, 17). 성경 사전은 이 포위가 지금도 남아 있는 앗수르 기념물에 새겨져 있다고 적는다. 포로에서 돌아온 뒤 유다 사람들이 다시 라기스에 살았다(느 11:30).",
+    "photos": [
+      {
+        "file": "LachishFrontGate.jpg",
+        "author": "Wilson44691",
+        "license": "CC BY-SA 3.0",
+        "caption": "텔 라기스 유적의 성문"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Lachish",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/lachish?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sennacherib",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sennacherib?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 라기스 (유적)",
+      "nameEn": "Tel Lachish",
+      "country": "이스라엘"
+    }
+  },
+  {
+    "id": "makkedah",
+    "nameKo": "막게다",
+    "nameEn": "Makkedah",
+    "kind": "city",
+    "coord": [
+      34.966564,
+      31.534716
+    ],
+    "certainty": "probable",
+    "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 키르벳 엘쿰이며, 키르벳 베이트 마크둠 등도 후보로 거론된다.",
+    "summary": "유다 평지의 성읍. 아모리 다섯 왕이 숨었던 굴이 있던 곳.",
+    "background": "여호수아 10장은 기브온에서 패한 아모리 다섯 왕이 도망하여 막게다의 굴에 숨었고, 여호수아가 굴 어귀를 큰 돌로 막아 두었다가 그들을 끌어내었으며, 그날 막게다를 취했다고 기록한다(수 10:16–28). 이스라엘은 이곳에서 남쪽 성읍들로 차례로 나아갔다.",
+    "photos": [],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키르벳 엘쿰 (유적)",
+      "nameEn": "Khirbet el-Qom",
+      "country": "서안 지구",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "libnah",
+    "nameKo": "립나",
+    "nameEn": "Libnah",
+    "kind": "city",
+    "coord": [
+      34.873472,
+      31.629897
+    ],
+    "certainty": "probable",
+    "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 텔 부르나(텔 보르나트)다.",
+    "summary": "유다 평지의 성읍. 여호수아가 막게다 다음에 친 곳이자, 산헤립이 라기스를 떠나 친 곳.",
+    "background": "여호수아는 막게다에서 립나로 나아가 그 성읍을 쳤다(수 10:29–30). 뒤에 앗수르 왕 산헤립이 라기스를 떠나 립나를 치고 있을 때 랍사게가 그에게로 돌아갔다(왕하 19:8).",
+    "photos": [
+      {
+        "file": "Aerial view of Tel Burna.jpg",
+        "author": "Joeuziel",
+        "license": "Public domain",
+        "caption": "립나의 후보지인 텔 부르나 항공 사진"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 부르나 (유적)",
+      "nameEn": "Tel Burna",
+      "country": "이스라엘",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "eglon",
+    "nameKo": "에글론",
+    "nameEn": "Eglon",
+    "kind": "city",
+    "coord": [
+      34.928055,
+      31.491813
+    ],
+    "certainty": "probable",
+    "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 텔 에톤이며, 텔 하시도 후보로 거론된다.",
+    "summary": "유다 평지의 아모리 성읍. 여호수아가 라기스 다음에 점령했다.",
+    "background": "에글론 왕 드빌은 예루살렘 왕 아도니세덱과 함께 기브온을 친 아모리 다섯 왕 가운데 하나였다(수 10:3–5). 여호수아는 라기스에서 에글론으로 나아가 그날 성읍을 취했다(수 10:34–35).",
+    "photos": [],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 에톤 (유적)",
+      "nameEn": "Tel Eton",
+      "country": "이스라엘",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "debir",
+    "nameKo": "드빌",
+    "nameEn": "Debir",
+    "kind": "city",
+    "coord": [
+      35.01485,
+      31.43209
+    ],
+    "certainty": "probable",
+    "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 키르벳 라부드이며, 텔 베이트 미르심도 후보로 거론된다.",
+    "summary": "헤브론 남서쪽 산지의 성읍. 여호수아의 남부 원정 마지막 성읍.",
+    "background": "여호수아는 헤브론을 친 뒤 돌아와 드빌을 쳐서 점령했다(수 10:38–39). 여호수아 15장은 드빌의 옛 이름이 기럇 세벨이며 옷니엘이 이 성을 쳐서 취했다고 기록한다(수 15:15–17).",
+    "photos": [
+      {
+        "file": "Rabud6192.JPG",
+        "author": "יעקב",
+        "license": "CC BY-SA 3.0",
+        "caption": "드빌의 후보지 키르벳 라부드 근처의 라부드 마을"
+      }
+    ],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/15?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키르벳 라부드 (유적)",
+      "nameEn": "Khirbet Rabud",
+      "country": "서안 지구",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "bahurim",
+    "nameKo": "바후림",
+    "nameEn": "Bahurim",
+    "kind": "city",
+    "coord": [
+      35.25694,
+      31.7912
+    ],
+    "certainty": "probable",
+    "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 라스 투메임(감람 산 동쪽 비탈)이다.",
+    "summary": "감람 산 동쪽 길의 마을. 압살롬을 피해 가던 다윗을 시므이가 저주한 곳.",
+    "background": "다윗이 압살롬을 피해 예루살렘을 떠나 감람 산을 넘어 바후림에 이르렀을 때, 사울의 친족 시므이가 나와 다윗을 저주하며 돌을 던졌다(삼하 16:5–13). 뒤에 다윗에게 소식을 전하러 가던 요나단과 아히마아스가 바후림의 한 집 우물에 숨었다(삼하 17:18–21).",
+    "photos": [],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/17?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "라스 투메임",
+      "nameEn": "Ras Tumeim",
+      "country": "서안 지구",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "mahanaim",
+    "nameKo": "마하나임",
+    "nameEn": "Mahanaim",
+    "kind": "city",
+    "coord": [
+      35.68667,
+      32.18575
+    ],
+    "certainty": "probable",
+    "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 얍복 강가의 텔 에드다하브 엘가르비이며, 텔 헤자즈 등도 후보로 거론된다.",
+    "summary": "요단 동편 얍복 강 근처의 성읍. 야곱이 하나님의 사자들을 만난 곳이자 다윗이 압살롬을 피해 머문 곳.",
+    "background": "야곱은 하란에서 돌아오는 길에 하나님의 사자들을 만나 그곳 이름을 마하나임이라 했다(창 32:1–2). 사울이 죽은 뒤 아브넬은 이스보셋을 마하나임에서 왕으로 세웠다(삼하 2:8). 압살롬이 반역하자 다윗은 요단을 건너 마하나임에 이르렀고, 그곳에서 소비와 마길과 바르실래가 다윗과 백성에게 먹을 것을 가져왔다(삼하 17:24–29). 성경 지도 10에 표시되어 있다.",
+    "photos": [],
+    "links": [],
+    "videos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/17?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 에드다하브 엘가르비 (유적)",
+      "nameEn": "Tell edh-Dhahab el-Gharbi",
+      "country": "요르단",
+      "note": "추정 위치"
+    }
   }
 ]

@@ -28,9 +28,9 @@ export function importanceScores(ds) {
  * and are styled there.
  */
 export const MAJOR_PLACES = Object.freeze([
-  // 구약전서 (and the Pearl of Great Price's Abraham)
+  // 구약
   'jerusalem', 'egypt', 'mount-sinai', 'babylon', 'haran',
-  // 신약전서
+  // 신약
   'bethlehem', 'nazareth', 'sea-of-galilee', 'antioch-syria', 'rome',
   // 교회 역사
   'palmyra-ny', 'kirtland-oh', 'independence-mo', 'nauvoo-il', 'salt-lake-valley',

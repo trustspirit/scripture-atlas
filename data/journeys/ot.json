@@ -12,13 +12,13 @@
       -1855
     ],
     "circa": true,
-    "summary": "갈대아인의 우르에서 하란, 가나안, 애굽을 거쳐 헤브론과 모리아 땅에 이르기까지 아브라함이 걸은 길. 연대는 대략값이다. 우르의 위치에는 이견이 있다(BYU의 Hoskisson은 시리아 북서부를 제안).",
+    "summary": "갈대아인의 우르에서 하란, 가나안, 애굽을 거쳐 헤브론과 모리아 땅에 이르기까지 아브라함이 걸은 길. 연대는 대략값이다. 우르의 위치에는 이견이 있다(BYU의 Hoskisson은 시리아 북서부를 제안). 아브라함서(아브 1–2장)도 우르에서 애굽까지의 같은 여정을 기록하며, 하란과 세겜 사이에서 옐손 땅을 지났다고 전한다. 옐손은 위치를 알 수 없다.",
     "certainty": "probable",
     "stops": [
       {
         "placeId": "ur",
         "eventId": "abraham-ur",
-        "note": "갈대아인의 우르 (창 11:28–31). 위치에는 이견이 있다.",
+        "note": "갈대아인의 우르 (창 11:28–31; 아브 1:1; 2:4). 위치에는 이견이 있다.",
         "certainty": "probable",
         "mode": "land",
         "via": [
@@ -40,7 +40,8 @@
       {
         "placeId": "haran",
         "eventId": "abraham-haran",
-        "note": "하란에 머묾 (창 11:31–32)",
+        "note": "하란에 머묾 (창 11:31–32). 아브라함서는 아브라함이 육십이 세에 하란을 떠났다고 기록한다 (아브 2:4–5, 14).",
+        "legNote": "옐손 땅에서 제단을 쌓음 (아브 2:16–17) · 옐손은 위치 미상",
         "mode": "land",
         "via": [
           [38.6, 36.8],
@@ -61,7 +62,7 @@
       {
         "placeId": "shechem",
         "eventId": "abraham-shechem",
-        "note": "세겜 땅 모레 상수리나무 (창 12:6–7)",
+        "note": "세겜 땅 모레 상수리나무 (창 12:6–7; 아브 2:18–19)",
         "mode": "land",
         "via": [
           [35.26, 32.06]
@@ -70,7 +71,7 @@
       {
         "placeId": "bethel",
         "eventId": "abraham-bethel",
-        "note": "벧엘 동쪽에 장막 (창 12:8)",
+        "note": "벧엘 동쪽에 장막 (창 12:8; 아브 2:20)",
         "mode": "land",
         "via": [
           [35.2, 31.75],
@@ -86,7 +87,7 @@
       {
         "placeId": "egypt",
         "eventId": "abraham-egypt",
-        "note": "기근을 피해 애굽으로 (창 12:10–20)",
+        "note": "기근을 피해 애굽으로 (창 12:10–20; 아브 2:21–25)",
         "certainty": "probable",
         "mode": "land",
         "via": [
@@ -206,7 +207,30 @@
       {
         "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서에서 옮겨온 사본 3",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/fac-3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 값진 진주 소개",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/introduction?lang=kor"
       }
+    ],
+    "videos": [
+      {"youtubeId": "juOavkIqNng", "title": "The Book of Abraham | Now You Know", "channel": "The Church of Jesus Christ of Latter-day Saints"}
     ]
   },
   {
@@ -759,7 +783,10 @@
   {
     "id": "ot-conquest",
     "links": [
-      {"label": "교회 · 와서 나를 따르라 2026 구약전서: 여호수아 1~8장; 23~24장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/21?lang=kor"}
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 여호수아 1~8장; 23~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/21?lang=kor"
+      }
     ],
     "collection": "ot",
     "title": "여호수아의 가나안 정복",
@@ -778,7 +805,10 @@
         "certainty": "probable",
         "mode": "land",
         "via": [
-          [35.56, 31.86]
+          [
+            35.56,
+            31.86
+          ]
         ]
       },
       {
@@ -794,8 +824,14 @@
         "note": "여리고 성 (수 6장)",
         "mode": "land",
         "via": [
-          [35.38, 31.88],
-          [35.31, 31.9]
+          [
+            35.38,
+            31.88
+          ],
+          [
+            35.31,
+            31.9
+          ]
         ]
       },
       {
@@ -805,8 +841,14 @@
         "certainty": "probable",
         "mode": "land",
         "via": [
-          [35.25, 32.0],
-          [35.26, 32.12]
+          [
+            35.25,
+            32
+          ],
+          [
+            35.26,
+            32.12
+          ]
         ]
       },
       {
@@ -815,8 +857,14 @@
         "note": "에발 산의 제단 (수 8:30–35)",
         "mode": "land",
         "via": [
-          [35.22, 32.05],
-          [35.2, 31.93]
+          [
+            35.22,
+            32.05
+          ],
+          [
+            35.2,
+            31.93
+          ]
         ]
       },
       {
@@ -825,11 +873,26 @@
         "note": "기브온 (수 9–10장)",
         "mode": "land",
         "via": [
-          [35.25, 32.1],
-          [35.3, 32.45],
-          [35.4, 32.7],
-          [35.45, 32.86],
-          [35.52, 32.95]
+          [
+            35.25,
+            32.1
+          ],
+          [
+            35.3,
+            32.45
+          ],
+          [
+            35.4,
+            32.7
+          ],
+          [
+            35.45,
+            32.86
+          ],
+          [
+            35.52,
+            32.95
+          ]
         ]
       },
       {
@@ -838,10 +901,22 @@
         "note": "하솔 (수 11장)",
         "mode": "land",
         "via": [
-          [35.4, 32.88],
-          [35.33, 32.6],
-          [35.28, 32.35],
-          [35.28, 32.15]
+          [
+            35.4,
+            32.88
+          ],
+          [
+            35.33,
+            32.6
+          ],
+          [
+            35.28,
+            32.35
+          ],
+          [
+            35.28,
+            32.15
+          ]
         ]
       },
       {
@@ -927,6 +1002,9 @@
         "label": "교회 · 성경 지도 1. 성지",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-1?lang=kor"
       }
+    ],
+    "related": [
+      "ot-joshua-south"
     ]
   },
   {
@@ -2666,6 +2744,344 @@
       {
         "label": "교회 · 구약전서 세미나리 교사 교재 2026: 창세기 42~50장 개요 (영문)",
         "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-manual-2026/12-genesis-42-50/120-overview?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-joshua-south",
+    "collection": "ot",
+    "title": "여호수아의 남부 정복",
+    "year": [
+      -1446,
+      -1445
+    ],
+    "circa": true,
+    "summary": "기브온을 친 아모리 다섯 왕을 물리친 여호수아가 길갈에서 올라가 기브온·막게다·립나·라기스·에글론·헤브론·드빌을 차례로 치고 길갈 진영으로 돌아온 원정. 여호수아 10장이 순서대로 성읍 이름을 준다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "gilgal",
+        "mode": "land",
+        "via": [
+          [
+            35.38,
+            31.86
+          ],
+          [
+            35.3,
+            31.85
+          ],
+          [
+            35.23,
+            31.85
+          ]
+        ],
+        "note": "길갈에서 밤새도록 올라감 (수 10:9)"
+      },
+      {
+        "placeId": "gibeon",
+        "eventId": "joshua-gibeon",
+        "mode": "land",
+        "via": [
+          [
+            35.11,
+            31.885
+          ],
+          [
+            35.08,
+            31.89
+          ],
+          [
+            35,
+            31.82
+          ],
+          [
+            34.96,
+            31.75
+          ]
+        ],
+        "note": "기브온에서 크게 이기고 벧호론 비탈로 추격 (수 10:10–14)"
+      },
+      {
+        "placeId": "azekah",
+        "mode": "land",
+        "via": [
+          [
+            34.95,
+            31.62
+          ]
+        ],
+        "note": "큰 우박 덩이가 아세가에 이르기까지 내림 (수 10:10–11)"
+      },
+      {
+        "placeId": "makkedah",
+        "mode": "land",
+        "via": [
+          [
+            34.92,
+            31.59
+          ]
+        ],
+        "note": "다섯 왕이 막게다의 굴에 숨음. 막게다를 취함 (수 10:16–28)"
+      },
+      {
+        "placeId": "libnah",
+        "mode": "land",
+        "via": [
+          [
+            34.86,
+            31.6
+          ]
+        ],
+        "note": "립나와 싸워 취함 (수 10:29–30)"
+      },
+      {
+        "placeId": "lachish",
+        "eventId": "joshua-lachish",
+        "mode": "land",
+        "via": [
+          [
+            34.89,
+            31.53
+          ]
+        ],
+        "note": "이튿날 라기스를 점령함 (수 10:31–33)"
+      },
+      {
+        "placeId": "eglon",
+        "mode": "land",
+        "via": [
+          [
+            34.99,
+            31.5
+          ],
+          [
+            35.05,
+            31.51
+          ]
+        ],
+        "note": "그날 에글론을 취함 (수 10:34–35)"
+      },
+      {
+        "placeId": "hebron",
+        "mode": "land",
+        "via": [
+          [
+            35.06,
+            31.48
+          ]
+        ],
+        "note": "헤브론으로 올라가 점령함 (수 10:36–37)"
+      },
+      {
+        "placeId": "debir",
+        "mode": "land",
+        "via": [
+          [
+            35.1,
+            31.53
+          ],
+          [
+            35.13,
+            31.65
+          ],
+          [
+            35.2,
+            31.77
+          ],
+          [
+            35.3,
+            31.84
+          ],
+          [
+            35.4,
+            31.87
+          ]
+        ],
+        "note": "돌아와 드빌을 점령함 (수 10:38–39)"
+      },
+      {
+        "placeId": "gilgal",
+        "note": "온 이스라엘과 더불어 길갈 진영으로 돌아옴 (수 10:43)"
+      }
+    ],
+    "related": [
+      "ot-conquest"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 여호수아 1~8장; 23~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/21?lang=kor"
+      },
+      {
+        "label": "기타 · 경로 근거: 성경 지도 10의 지형(벧호론 비탈·세벨라 평지)에 따른 대략적 도식",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-david-absalom",
+    "collection": "ot",
+    "title": "압살롬을 피한 다윗",
+    "year": [
+      -1047,
+      -1015
+    ],
+    "circa": true,
+    "summary": "아들 압살롬이 반역하자 다윗 왕이 예루살렘을 떠나 기드론 시내를 건너 감람 산 길로 올라가고, 바후림을 지나 요단을 건너 마하나임에 이른 피난길. 연대는 성경 연대표의 다윗 예루살렘 통치 기간이다.",
+    "certainty": "probable",
+    "stops": [
+      {
+        "placeId": "jerusalem",
+        "mode": "land",
+        "note": "왕이 나가고 모든 백성이 뒤따름 (삼하 15:13–17)"
+      },
+      {
+        "placeId": "kidron",
+        "eventId": "david-crosses-kidron",
+        "mode": "land",
+        "note": "모든 백성이 울며 앞서 건너가고 왕도 기드론 시내를 건넘 (삼하 15:23)"
+      },
+      {
+        "placeId": "mount-of-olives",
+        "mode": "land",
+        "note": "머리를 가리고 맨발로 울며 감람 산 길로 올라감 (삼하 15:30)"
+      },
+      {
+        "placeId": "bahurim",
+        "mode": "land",
+        "via": [
+          [
+            35.33,
+            31.81
+          ],
+          [
+            35.42,
+            31.84
+          ],
+          [
+            35.52,
+            31.84
+          ]
+        ],
+        "note": "바후림에서 시므이가 다윗을 저주함 (삼하 16:5–13)"
+      },
+      {
+        "placeId": "jordan-river",
+        "mode": "land",
+        "via": [
+          [
+            35.57,
+            31.95
+          ],
+          [
+            35.6,
+            32.1
+          ],
+          [
+            35.65,
+            32.17
+          ]
+        ],
+        "note": "밤사이 온 백성이 요단을 건넘 (삼하 17:22)"
+      },
+      {
+        "placeId": "mahanaim",
+        "note": "마하나임에 이름. 바르실래 등이 먹을 것을 가져옴 (삼하 17:24–29)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/17?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-enoch-ministry",
+    "collection": "ot",
+    "title": "에녹의 성역",
+    "year": null,
+    "summary": "부름을 받은 에녹이 게난 땅에서 나와 마후야에서 부르짖고, 시므온 산에 올라 주님을 뵙고, 의로운 백성과 함께 시온 성을 세우기까지의 성역. 모세서 6–7장이 순서를 주지만 어느 곳도 위치가 알려져 있지 않아 지도에 선을 그리지 않는다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "land-of-cainan",
+        "eventId": "cainan-land-of-promise",
+        "note": "조상의 땅 게난에서 나옴 (모세 6:41–42)"
+      },
+      {
+        "placeId": "mahujah",
+        "eventId": "enoch-mahujah",
+        "note": "마후야에서 부르짖음 (모세 7:2)"
+      },
+      {
+        "placeId": "mount-simeon",
+        "eventId": "enoch-mount-simeon",
+        "note": "시므온 산에 올라 주님을 뵘 (모세 7:3–4)"
+      },
+      {
+        "placeId": "zion-city-of-enoch",
+        "eventId": "enoch-zion",
+        "note": "의로운 백성과 함께 시온 성을 세움 (모세 7:18–21)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 5장; 모세서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/05?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/06?lang=kor"
       }
     ]
   }

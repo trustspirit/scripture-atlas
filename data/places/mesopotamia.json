@@ -159,8 +159,8 @@
       32.543333
     ],
     "certainty": "known",
-    "summary": "바벨론 제국의 수도. 유다 사람들이 포로로 끌려가 살던 곳.",
-    "background": "성경 사전은 바벨론이 아시리아가 쇠퇴한 뒤 느부갓네살의 수도가 되었고, 유프라테스 강이 도시 가운데로 흘렀다고 설명한다. 유다 사람들은 이곳으로 끌려갔다가, 고레스의 칙령 이후 돌아갔다. 에스라도 이곳에서 예루살렘으로 올라갔다. 경전 안내서는 바벨이 니므롯이 세운 시날 땅의 가장 오래된 도시 가운데 하나이며, 바벨론이 후에 세상의 사악함을 상징하게 되었다고 설명한다. BYU의 Lund는 에스겔이 느부갓네살의 두 번째 포로 무리와 함께 바벨론으로 끌려갔다고 본다.",
+    "summary": "바벨론 제국의 수도. 유다 사람들이 포로로 끌려가 살던 곳. 경전 안내서는 바벨탑의 바벨과 바벨론을 한 항목으로 다룬다.",
+    "background": "성경 사전은 바벨론이 아시리아가 쇠퇴한 뒤 느부갓네살의 수도가 되었고, 유프라테스 강이 도시 가운데로 흘렀다고 설명한다. 유다 사람들은 이곳으로 끌려갔다가, 고레스의 칙령 이후 돌아갔다. 에스라도 이곳에서 예루살렘으로 올라갔다. 경전 안내서는 바벨이 니므롯이 세운 시날 땅의 가장 오래된 도시 가운데 하나이며, 바벨론이 후에 세상의 사악함을 상징하게 되었다고 설명한다. BYU의 Lund는 에스겔이 느부갓네살의 두 번째 포로 무리와 함께 바벨론으로 끌려갔다고 본다. 성경 사전은 바벨을 바벨론의 다른 이름으로 설명하며, 창세기 11:1–9의 탑과 언어 혼잡 기사를 이더 1:3–5, 34–35와 연결한다. 창세기는 시날 평지에 거류하던 사람들이 성읍과 탑을 쌓으려 했고 여호와께서 언어를 혼잡하게 하여 흩으셨다고 기록하며, 탑이 시날 평지에 있었다고만 적는다. 경전 안내서는 야렛인이 하나님에 의해 바벨탑으로부터 약속의 땅으로 인도되었다고 설명한다.",
     "verses": [
       {
         "ref": "시 137:1",
@@ -173,6 +173,12 @@
         "author": "Matson Collection (Library of Congress)",
         "license": "Public domain",
         "caption": "바벨론 유적의 이스타르 문 (옛 사진)"
+      },
+      {
+        "file": "Ancient Remains in Babylon.jpg",
+        "author": "Osama Sarm",
+        "license": "CC BY-SA 4.0",
+        "caption": "바벨론 유적 (바벨 추정지)"
       }
     ],
     "links": [],
@@ -204,6 +210,18 @@
       {
         "label": "BYU · RSC: Lund, \"Ezekiel: Prophet of Judgment, Prophet of Promise\" (영문)",
         "url": "https://rsc.byu.edu/isaiah-prophets/ezekiel-prophet-judgment-prophet-promise"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/1?lang=kor"
       }
     ],
     "modern": {
@@ -391,57 +409,6 @@
       "nameEn": "Shush (Susa)",
       "country": "이란",
       "note": "이란 남서부 쿠제스탄 주."
-    }
-  },
-  {
-    "id": "babel",
-    "nameKo": "바벨",
-    "nameEn": "Babel",
-    "kind": "city",
-    "coord": [
-      44.422222,
-      32.543333
-    ],
-    "certainty": "probable",
-    "certaintyNote": "OpenBible.info는 바벨을 바벨론의 다른 이름으로 본다. 탑의 정확한 위치는 알려져 있지 않아 바벨론 유적 좌표를 쓴다. 바벨론과 같은 좌표다.",
-    "summary": "사람들이 탑을 쌓다가 언어가 혼잡하게 되어 온 땅에 흩어진 곳.",
-    "background": "성경 사전은 바벨을 바벨론의 다른 이름으로 설명하며, 창세기 11:1–9의 탑과 언어 혼잡 기사를 이더 1:3–5, 34–35와 연결한다. 창세기는 시날 평지에 거류하던 사람들이 성읍과 탑을 쌓으려 했고 여호와께서 언어를 혼잡하게 하여 흩으셨다고 기록한다. 경전 안내서는 야렛인이 하나님에 의해 바벨탑으로부터 약속의 땅으로 인도되었다고 설명한다.",
-    "photos": [
-      {
-        "file": "Ancient Remains in Babylon.jpg",
-        "author": "Osama Sarm",
-        "license": "CC BY-SA 4.0",
-        "caption": "바벨론 유적 (바벨 추정지)"
-      }
-    ],
-    "links": [],
-    "sources": [
-      {
-        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
-        "url": "https://www.openbible.info/geo/"
-      },
-      {
-        "label": "교회 · 성경 사전(영문): Babylon or Babel",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/babylon?lang=eng"
-      },
-      {
-        "label": "교회 · 경전 안내서: 야렛인",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
-      },
-      {
-        "label": "교회 · 복음 자료실: 창세기 11장",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/11?lang=kor"
-      },
-      {
-        "label": "교회 · 복음 자료실: 이더서 1장",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/1?lang=kor"
-      }
-    ],
-    "modern": {
-      "nameKo": "바벨론 유적",
-      "nameEn": "Babylon (ruins)",
-      "country": "이라크",
-      "note": "오늘날 힐라 인근. 바벨론과 같은 지점."
     }
   },
   {

@@ -277,7 +277,7 @@
       },
       {
         "journeyId": "bom-jaredites",
-        "origin": "babel",
+        "origin": "babylon",
         "area": [
           [16, -6],
           [50, -7],
@@ -893,6 +893,71 @@
         "refs": [
           "앨 27:14"
         ]
+      },
+      {
+        "placeId": "city-of-nephihah",
+        "x": 81,
+        "y": 60.5,
+        "kind": "city",
+        "region": "zarahemla",
+        "side": "b",
+        "disputed": true,
+        "note": "모로나이 성과 아론 성 사이 · 위치는 해석에 따라 다름",
+        "refs": [
+          "앨 50:14",
+          "앨 62:18"
+        ]
+      },
+      {
+        "placeId": "city-of-lehi",
+        "x": 86,
+        "y": 56.5,
+        "kind": "city",
+        "region": "zarahemla",
+        "side": "l",
+        "disputed": true,
+        "note": "바닷가에 가까운 동쪽 변방 · 위치는 해석에 따라 다름",
+        "refs": [
+          "앨 51:26"
+        ]
+      },
+      {
+        "placeId": "city-of-jerusalem-bom",
+        "x": 80,
+        "y": 85,
+        "kind": "city",
+        "region": "nephi",
+        "label": "예루살렘",
+        "disputed": true,
+        "note": "멀리 몰몬의 경계에 접한 땅 · 위치는 해석에 따라 다름",
+        "refs": [
+          "앨 21:1–2"
+        ]
+      },
+      {
+        "placeId": "ani-anti",
+        "x": 64,
+        "y": 81,
+        "kind": "spot",
+        "region": "nephi",
+        "disputed": true,
+        "note": "레이맨인 땅의 마을 · 방향 미상",
+        "refs": [
+          "앨 21:11"
+        ]
+      },
+      {
+        "placeId": "land-of-middoni",
+        "x": 31,
+        "y": 92.5,
+        "kind": "land",
+        "region": "nephi",
+        "disputed": true,
+        "note": "레이맨인의 땅 · 방향 미상",
+        "refs": [
+          "앨 20:2–7",
+          "앨 21:12"
+        ]
       }
     ],
     "relations": [
@@ -1453,6 +1518,47 @@
           "앨 27:14"
         ],
         "quote": "“니파이 땅과 제이라헤믈라 땅을 나누는 광야로 들어와서는”"
+      },
+      {
+        "from": "city-of-nephihah",
+        "to": "city-of-moroni",
+        "kind": "adjacent",
+        "text": "니파이하 성은 모로나이 성과 아론 성 사이, 아론과 모로나이의 경계를 잇는 곳에 세워졌다.",
+        "refs": [
+          "앨 50:14"
+        ],
+        "quote": "“모로나이 성과 아론 성 사이, 아론과 모로나이의 경계를 연결하는 곳에”"
+      },
+      {
+        "from": "city-of-lehi",
+        "to": "sea-east",
+        "kind": "adjacent",
+        "text": "리하이 성은 니파이하·모리앤톤·옴너·기드·뮬레크 성과 함께 바닷가에 가까운 동쪽 변방에 있다.",
+        "refs": [
+          "앨 51:26"
+        ]
+      },
+      {
+        "from": "city-of-jerusalem-bom",
+        "to": "waters-of-mormon",
+        "kind": "adjacent",
+        "text": "레이맨인들이 예루살렘이라 부른 땅은 멀리 몰몬의 경계에 접해 있었다.",
+        "refs": [
+          "앨 21:1"
+        ],
+        "quote": "“멀리 몰몬의 경계에 접한 곳이더라”",
+        "disputed": true
+      },
+      {
+        "from": "land-of-middoni",
+        "to": "land-of-ishmael",
+        "kind": "elevation",
+        "text": "라모나이는 이스마엘 땅에서 믿도나이 땅으로 \"내려가\"겠다고 말했다. 두 땅 사이의 방향과 거리는 본문에 없다.",
+        "refs": [
+          "앨 20:7"
+        ],
+        "quote": "“내가 당신과 함께 믿도나이 땅으로 내려가”",
+        "disputed": true
       }
     ],
     "trails": {
@@ -1745,7 +1851,9 @@
           [64, 42.5],
           [52, 47]
         ]
-      ]
+      ],
+      "bom-moroni-gideon-march": [[[57,49],[50,50.5]],[[52,54.5],[62,56.5],[72,58.5]],[[84,58.5]],[[88.5,60.5]],[[82,63.5],[70,62],[58,57.5],[50,54]]],
+      "bom-aaron-middoni": [[[45,80.5],[60,84.5],[72,86]],[[72,82.5]],[[54,84],[42,89.5]],[[40,94],[46,94]]]
     },
     "unplaced": [
       {
@@ -1753,6 +1861,13 @@
         "note": "힐라맨서는 북쪽 땅 전체를 뮬레크라 불렀다고만 기록한다. 개략도의 한 점으로 나타낼 수 없어 그리지 않는다.",
         "refs": [
           "힐 6:10"
+        ]
+      },
+      {
+        "placeId": "mount-shelem",
+        "note": "야렛인들이 바다를 건너기 전 구대륙의 산이다. 신대륙 개략도에 속하지 않아 그리지 않는다.",
+        "refs": [
+          "이더 3:1"
         ]
       }
     ],

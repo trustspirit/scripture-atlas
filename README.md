@@ -2,7 +2,7 @@
 
 An interactive map for following the places and journeys of the scriptures — the Old and New Testaments, the Book of Mormon, the Doctrine and Covenants, and the Pearl of Great Price — together with Church history and the chapters of *Saints*, and the history of the hymns. The interface is in Korean.
 
-The filters and colours follow seven collections: 구약전서, 신약전서, 몰몬경, 값진 진주, 교회 역사 (Church history), 성도들 (*Saints*) and 찬송가 (hymns). Doctrine and Covenants events and journeys are part of 교회 역사: their 교성 references still link to the section, and a search for "교성 76" or "교리와 성약 76편" finds them. The Pearl of Great Price holds only the events its own text records. When two items tell the same occurrence, they are merged into one, and the old id still opens it in a link (`MERGED_IDS` in js/core/hash.js).
+The filters and colours follow six collections, classified by era: 구약 (Old Testament), 신약 (New Testament), 몰몬경, 교회 역사 (Church history), 성도들 (*Saints*) and 찬송가 (hymns). The Pearl of Great Price has no collection of its own: Moses, Enoch and Abraham are in 구약, Joseph Smith—Matthew is in 신약, and Joseph Smith—History is in 교회 역사. Doctrine and Covenants events and journeys are part of 교회 역사 too. Their references still link to the book, and a search for "교성 76", "교리와 성약 76편", "아브라함서", "모세서", "조마" or "값진 진주" finds them. When two items tell the same occurrence, they are merged into one, and the old id still opens it in a link (`MERGED_IDS` in js/core/hash.js).
 
 It is a static website with no build step, written in plain ES modules and rendered with MapLibre GL JS.
 

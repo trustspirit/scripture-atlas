@@ -1,5 +1,124 @@
 [
   {
+    "id": "enoch-called",
+    "placeId": null,
+    "collection": "ot",
+    "year": null,
+    "title": "에녹이 부름을 받음",
+    "text": "에녹이 백성 가운데를 여행할 때 하나님의 영이 그에게 머물렀고, 그는 백성에게 회개를 외치라는 부르심을 받았다. 에녹은 자신이 말이 더딘 젊은이라고 아뢰었으나 부름을 받아들였다. 그는 작은 산과 높은 곳에 서서 백성에게 증언했다. 본문은 그가 부름을 받은 곳을 밝히지 않아 지도에 표시하지 않는다.",
+    "refs": [
+      "모세 6:26–37"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: \"Enoch in the Old Testament and Beyond\" (영문)",
+        "url": "https://rsc.byu.edu/creation-sinai/enoch-old-testament-beyond"
+      }
+    ]
+  },
+  {
+    "id": "cainan-land-of-promise",
+    "placeId": "land-of-cainan",
+    "collection": "ot",
+    "year": null,
+    "title": "약속의 땅 게난",
+    "text": "모세서는 이노스와 하나님의 백성의 나머지가 슐론이라 하는 땅에서 나와, 이노스가 아들 게난의 이름으로 일컬은 약속의 땅에서 살았다고 기록한다. 에녹은 백성에게 자신이 조상의 땅이자 오늘에 이르기까지 의의 땅인 게난 땅에서 나왔다고 말했고, 게난 땅에서 출발해 동쪽 바다 가까이를 지날 때 시현을 보았다고 증언했다.",
+    "refs": [
+      "모세 6:17",
+      "모세 6:41–42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "enoch-mahujah",
+    "placeId": "mahujah",
+    "collection": "ot",
+    "year": null,
+    "title": "마후야에서 부르짖음",
+    "text": "에녹이 여행할 때 마후야라 하는 곳에 서서 주께 부르짖자, 하늘에서 한 소리가 나서 “너는 돌이켜 시므온 산에 오르라” 하였다.",
+    "refs": [
+      "모세 7:2"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "enoch-mount-simeon",
+    "placeId": "mount-simeon",
+    "collection": "ot",
+    "year": null,
+    "title": "시므온 산의 시현",
+    "text": "마후야에서 하늘의 음성을 들은 에녹이 시므온 산에 오르자 하늘들이 열렸고, 그는 영광으로 옷 입고 주와 얼굴을 마주하여 말씀했다.",
+    "refs": [
+      "모세 7:3–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "enoch-zion",
+    "placeId": "zion-city-of-enoch",
+    "collection": "ot",
+    "year": null,
+    "title": "에녹이 시온 성을 세움",
+    "text": "백성이 한 마음 한 뜻이 되어 의롭게 살고 그들 가운데 가난한 자가 없었으므로 주께서 그 백성을 시온이라 부르셨다. 에녹은 시온이라 일컬어지는 거룩한 성을 세웠다. 에녹의 시대에 시온의 모든 날은 삼백육십오 년이었고, 하나님이 시온을 자기 품 안으로 받아들이셨다.",
+    "refs": [
+      "모세 7:18–21",
+      "모세 7:68–69"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시온",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zion?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: \"Moses 7: Enoch's Zion\" (영문)",
+        "url": "https://rsc.byu.edu/book-moses/moses-7-enochs-zion"
+      }
+    ]
+  },
+  {
     "id": "abraham-ur",
     "placeId": "ur",
     "collection": "ot",
@@ -9,9 +128,12 @@
     ],
     "circa": true,
     "title": "갈대아인의 우르",
-    "text": "아브람의 가족이 살던 곳. 데라가 아들 아브람과 손자 롯, 며느리 사래를 데리고 우르를 떠나 가나안 땅으로 가려 했다. BYU의 Hoskisson은 우르를 남부 메소포타미아가 아닌 시리아 북서부에서 찾는 견해를 제시한다.",
+    "text": "아브람의 가족이 살던 곳. 데라가 아들 아브람과 손자 롯, 며느리 사래를 데리고 우르를 떠나 가나안 땅으로 가려 했다. 아브라함서는 아브라함이 조상의 땅에서 박해를 받았고 주께서 그를 구하셨다고 전한다. 경전 안내서는 갈대아의 우르를 아브람의 원래 거주지로 설명하고, 성경 사전은 당시 우르가 번성한 항구 도시였다고 설명한다. BYU의 Hoskisson은 우르를 남부 메소포타미아가 아닌 시리아 북서부에서 찾는 견해를 제시한다.",
     "refs": [
-      "창 11:27–31"
+      "창 11:27–31",
+      "아브 1:1",
+      "아브 1:20",
+      "아브 2:3–4"
     ],
     "sources": [
       {
@@ -21,6 +143,33 @@
       {
         "label": "BYU · RSC: Hoskisson, \"Where Was Ur of the Chaldees?\" (영문)",
         "url": "https://rsc.byu.edu/pearl-great-price-revelations-god/where-was-ur-chaldees"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 우르",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ur?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ur",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ur?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "y1b00E9fwSw",
+        "title": "아브라함의 구출",
+        "channel": "예수 그리스도 교회"
       }
     ]
   },
@@ -34,10 +183,12 @@
     ],
     "circa": true,
     "title": "하란에 머묾",
-    "text": "데라의 가족이 하란에 이르러 거기 살았고, 데라가 하란에서 죽었다. 그 뒤 아브람이 하란을 떠나 가나안으로 갔다.",
+    "text": "데라의 가족이 하란에 이르러 거기 살았고, 데라가 하란에서 죽었다. 그 뒤 아브람이 하란을 떠나 가나안으로 갔다. 성경 사전은 하란을 아브라함이 우르를 떠나 처음 정착한 곳으로, 양 떼가 많던 곳이라 설명한다. 아브라함서 2:14는 하란을 떠날 때 육십이 세였다고 기록하고, 창세기 12:4는 칠십오 세였다고 기록해 두 기록의 나이가 다르다.",
     "refs": [
       "창 11:31–32",
-      "창 12:1–5"
+      "창 12:1–5",
+      "아브 2:4–5",
+      "아브 2:14–15"
     ],
     "sources": [
       {
@@ -47,6 +198,18 @@
       {
         "label": "교회 · 복음 자료실: 창세기 12장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Haran",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/haran?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
       }
     ]
   },
@@ -60,9 +223,10 @@
     ],
     "circa": true,
     "title": "세겜 모레 상수리나무",
-    "text": "아브람이 가나안 땅을 지나 세겜 땅 모레 상수리나무에 이르렀고, 거기서 제단을 쌓았다. BYU의 Gee는 근처에 흐르는 물이 있어 아브람이 이곳에 머물렀을 수 있다고 본다.",
+    "text": "아브람이 가나안 땅을 지나 세겜 땅 모레 상수리나무에 이르렀고, 거기서 제단을 쌓았다. BYU의 Gee는 근처에 흐르는 물이 있어 아브람이 이곳에 머물렀을 수 있다고 본다. 아브라함서는 아브라함 일행이 옐손을 떠나 모레 평지에 있는 세겜 지방에 이르렀을 때 이미 가나안인의 땅 경계 안에 들어와 있었다고 기록한다. 아브라함이 그곳에서 희생을 드리고 주의 이름을 부르자 주께서 나타나 “네 자손에게 내가 이 땅을 주리라” 하셨다.",
     "refs": [
-      "창 12:6–7"
+      "창 12:6–7",
+      "아브 2:18–19"
     ],
     "sources": [
       {
@@ -72,6 +236,14 @@
       {
         "label": "BYU · RSC: Gee, \"The Wanderings of Abraham\" (영문)",
         "url": "https://rsc.byu.edu/creation-sinai/wanderings-abraham"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
       }
     ]
   },
@@ -85,9 +257,10 @@
     ],
     "circa": true,
     "title": "벧엘 동쪽의 제단",
-    "text": "아브람이 벧엘 동쪽 산으로 옮겨 장막을 치고 제단을 쌓았다. BYU의 Gee는 벧엘이 당시 요새화된 도시였으며 아브람이 성안이 아닌 바깥에 살았다고 설명한다.",
+    "text": "아브람이 벧엘 동쪽 산으로 옮겨 장막을 치고 제단을 쌓았다. BYU의 Gee는 벧엘이 당시 요새화된 도시였으며 아브람이 성안이 아닌 바깥에 살았다고 설명한다. 아브라함서는 서쪽은 벧엘, 동쪽은 하이였다고 기록하며, 아브라함은 그곳에 또 다른 제단을 쌓고 다시 주의 이름을 불렀다.",
     "refs": [
-      "창 12:8"
+      "창 12:8",
+      "아브 2:20"
     ],
     "sources": [
       {
@@ -97,6 +270,14 @@
       {
         "label": "BYU · RSC: Gee, \"The Wanderings of Abraham\" (영문)",
         "url": "https://rsc.byu.edu/creation-sinai/wanderings-abraham"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
       }
     ]
   },
@@ -112,7 +293,8 @@
     "title": "기근을 피해 애굽으로",
     "text": "그 땅에 기근이 들자 아브람이 애굽으로 내려가 얼마 동안 머물렀다. BYU의 Gee는 아브람이 당시 이집트 수도로 갔다면 텔 엘-다바(아바리스)를 지났을 수 있다고 본다.",
     "refs": [
-      "창 12:10–20"
+      "창 12:10–20",
+      "아브 2:21"
     ],
     "sources": [
       {
@@ -122,6 +304,123 @@
       {
         "label": "BYU · RSC: Gee, \"The Wanderings of Abraham\" (영문)",
         "url": "https://rsc.byu.edu/creation-sinai/wanderings-abraham"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 애굽",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/egypt?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Egypt",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/egypt?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "abraham-elkenah-altar",
+    "placeId": "ur",
+    "collection": "ot",
+    "year": [
+      -1992,
+      -1920
+    ],
+    "circa": true,
+    "title": "우르의 제사장들과 엘케나의 제단",
+    "text": "아브라함서는 아브라함의 조상들이 이방 신들을 섬기게 되었고, 엘케나의 제사장이 갈대아 땅의 제단에서 사람을 제물로 바쳤다고 기록한다. 제단은 올리셈 평원 어귀의 보디발의 산 곁에 있었고, 본문은 이 산이 갈대아 우르 땅에 있었다고 밝힌다. 제사장들이 아브라함마저 바치려 하자 그가 주께 부르짖었고, 주의 천사가 그의 결박을 풀었다. 주께서 엘케나의 제단을 허시고 그 제사장을 치셨다. 연대는 구약 쪽 아브라함 연대에 맞춘 대략값이다.",
+    "refs": [
+      "아브 1:5–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-jershon-altar",
+    "placeId": "jershon-abraham",
+    "collection": "ot",
+    "year": [
+      -1917,
+      -1917
+    ],
+    "circa": true,
+    "title": "옐손 땅의 제단",
+    "text": "하란을 떠난 아브라함 일행은 가나안 땅에 이르려고 옐손의 길로 여행하며 천막에 거했다. 아브라함은 옐손 땅에서 제단을 쌓고 주께 제물을 드렸으며, 아버지의 집이 멸망하지 않도록 기근이 그들에게서 물러가기를 빌었다. 옐손의 위치는 알려져 있지 않다.",
+    "refs": [
+      "아브 2:15–17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-urim-stars",
+    "placeId": null,
+    "collection": "ot",
+    "year": null,
+    "title": "우림과 둠밈으로 본 해와 별",
+    "text": "아브라함은 갈대아인의 우르에서 주께 받은 우림과 둠밈을 가지고 있었고, 그것으로 별들을 보았다. 주께서는 하나님의 보좌에 가장 가까운 큰 별 콜롭과 그 시간의 계산에 관해 가르치셨다. 본문은 주께서 이것들을 아브라함이 애굽에 들어가기 전에 보여 주셨다고 기록하지만, 시현을 본 장소는 밝히지 않는다(아브 3:15). 그래서 지도에 표시하지 않는다.",
+    "refs": [
+      "아브 3:1–4",
+      "아브 3:15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 우림과 둠밈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/urim-and-thummim?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham-egypt-teaching",
+    "placeId": "egypt",
+    "collection": "ot",
+    "year": [
+      -1917,
+      -1915
+    ],
+    "circa": true,
+    "title": "애굽에서의 가르침",
+    "text": "아브라함서에서 옮겨온 사본 3의 설명은 아브라함이 왕의 호의로 바로의 보좌에 앉아 왕의 궁정에서 천문의 원리를 강론하는 모습이라고 밝힌다. 아브라함서 3장에서 주께서는 이 일들을 애굽에 들어가기 전에 보여 주어 그가 선포할 수 있게 하셨다고 기록한다. 연대는 애굽 체류의 대략값이다.",
+    "refs": [
+      "아브 3:15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 아브라함서에서 옮겨온 사본 3",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/fac-3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
       }
     ]
   },
@@ -2539,6 +2838,33 @@
     ]
   },
   {
+    "id": "moses-vision-mountain",
+    "placeId": "moses-high-mountain",
+    "collection": "ot",
+    "year": null,
+    "title": "심히 높은 산에서 하나님을 뵘",
+    "text": "모세가 심히 높은 산에 이끌려 올라가 얼굴을 마주하여 하나님을 보고 그와 대화했다. 하나님의 임재가 물러가자 사탄이 와서 자신을 경배하라고 했으나, 모세는 독생자의 이름으로 하나님을 불러 그를 물리쳤다. 그 뒤 모세는 다시 하나님의 영광을 보았고 땅과 그 주민을 보았다. 본문은 그 산의 이름이 알려지지 않으리라고 기록한다(모세 1:42). 이 장은 1830년 6월 조셉 스미스에게 계시되었다.",
+    "refs": [
+      "모세 1:1–2",
+      "모세 1:12–28",
+      "모세 1:42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모세서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모세 (모세서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moses?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 값진 진주 소개",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/introduction?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "moses-leaves-midian",
     "placeId": "midian",
     "collection": "ot",
@@ -3395,6 +3721,399 @@
         "youtubeId": "zUsztLROuBg",
         "title": "나아만과 엘리사",
         "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "fiery-furnace",
+    "placeId": "plain-of-dura",
+    "collection": "ot",
+    "year": [
+      -604,
+      -561
+    ],
+    "circa": true,
+    "title": "풀무불 속의 사드락과 메삭과 아벳느고",
+    "text": "느부갓네살 왕은 금 신상을 만들어 바벨론 지방의 두라 평지에 세우고 모두 절하게 했다. 사드락과 메삭과 아벳느고가 절하지 않자 왕은 풀무불을 평소보다 칠 배나 뜨겁게 하여 그들을 결박한 채 던졌다. 왕은 결박되지 않은 네 사람이 불 가운데로 다니는 것을 보았고, 불이 그들의 몸과 머리털과 옷을 해하지 못한 채 세 사람이 나왔다. 연대는 성경 연대표의 느부갓네살 통치 기간(BC 604–561년)이다.",
+    "refs": [
+      "단 3:1–30"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 다니엘 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 사드락",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/shadrach?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 다니엘 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/46?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "sodom-destroyed",
+    "placeId": "sodom-and-gomorrah",
+    "collection": "ot",
+    "year": null,
+    "title": "소돔과 고모라의 멸망",
+    "text": "두 천사가 소돔에 이르자 롯이 성문에서 그들을 영접했다. 동틀 때 천사들은 지체하는 롯과 아내와 두 딸의 손을 잡아 성 밖으로 이끌어 내고 산으로 도망하라고 했다. 하늘에서 유황과 불이 소돔과 고모라에 내려 그 성들과 온 들을 엎었고, 뒤를 돌아본 롯의 아내는 소금 기둥이 되었다. 성경 사전은 이 성읍들의 위치가 사해 북쪽 끝인지 남쪽 끝인지 확실하지 않다고 설명한다. 성경 연대표는 이 일의 연대를 정하지 않는다.",
+    "refs": [
+      "창 19:1–29"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/19?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 소돔",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sodom?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sodom",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sodom?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dead Sea",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dead-sea?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 18~23장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/09?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "shechem-covenant",
+    "placeId": "shechem",
+    "collection": "ot",
+    "year": null,
+    "title": "세겜에서 맺은 언약 — \"오늘 택하라\"",
+    "text": "여호수아는 이스라엘 모든 지파를 세겜에 모으고, 여호와를 섬기는 것이 좋지 않게 보이면 섬길 자를 오늘 택하라, \"오직 나와 내 집은 여호와를 섬기겠노라\"고 말했다. 백성이 여호와를 섬기겠다고 대답하자 여호수아는 그날 세겜에서 언약을 맺고 이 말씀을 율법책에 기록한 뒤 큰 돌을 성소 곁 상수리나무 아래에 세워 증거로 삼았다. 성경 지도 10은 이 일을 세겜의 사건으로 적는다.",
+    "refs": [
+      "수 24:1–28"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 여호수아 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Shechem",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shechem?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 여호수아 1~8장; 23~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "isaiah-called",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -740,
+      -740
+    ],
+    "circa": true,
+    "title": "성전에서 부름받은 이사야",
+    "text": "웃시야 왕이 죽던 해에 이사야는 주께서 높이 들린 보좌에 앉으시고 그 옷자락이 성전에 가득한 것을 보았다. 스랍 하나가 제단의 핀 숯을 그의 입술에 대어 죄가 사하여졌다고 했고, 주의 목소리를 들은 이사야는 \"내가 여기 있나이다 나를 보내소서\"라고 대답했다. 본문은 이 시현을 성전과 연결하며, 성경 연대표는 이사야가 예언을 시작한 해를 BC 740년경으로 둔다.",
+    "refs": [
+      "사 6:1–8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이사야 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 이사야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/isaiah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Isaiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/isaiah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "sennacherib-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -713,
+      -701
+    ],
+    "circa": true,
+    "title": "산헤립의 침공과 예루살렘의 구원",
+    "text": "히스기야 왕 제십사년에 앗수르 왕 산헤립이 유다의 견고한 성읍들을 점령했다. 히스기야는 라기스로 사람을 보내 조공을 바쳤으나 산헤립은 라기스에서 대군을 보내 예루살렘을 위협했다. 히스기야는 성전에서 기도하고 선지자 이사야에게 사람을 보냈으며, 그 밤에 여호와의 사자가 앗수르 진영에서 군사 십팔만 오천 명을 쳤고 산헤립은 니느웨로 돌아갔다. 성경 지도 9도 이 일을 적는다. 연대는 히스기야 즉위(성경 연대표 BC 726년)로부터 센 대략값이며, 학자들은 흔히 BC 701년으로 본다.",
+    "refs": [
+      "왕하 18:13–19:37",
+      "사 36:1–37:38",
+      "대하 32:1–23"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이사야 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/37?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 히스기야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hezekiah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sennacherib",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sennacherib?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 16~25장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/29?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "solomon-anointed-gihon",
+    "placeId": "gihon-spring",
+    "collection": "ot",
+    "year": [
+      -1015,
+      -1015
+    ],
+    "circa": true,
+    "title": "기혼에서 기름 부음을 받은 솔로몬",
+    "text": "다윗 왕의 명에 따라 제사장 사독과 선지자 나단과 브나야가 솔로몬을 다윗 왕의 노새에 태워 기혼으로 내려갔다. 사독이 성막에서 가져온 기름 담은 뿔로 솔로몬에게 기름을 붓자 뿔나팔을 불고 모든 백성이 솔로몬 왕의 만세를 외쳤다. 성경 지도 12도 이 일을 기혼 샘의 사건으로 적는다. 연대는 성경 연대표가 솔로몬의 즉위로 두는 BC 1015년이다.",
+    "refs": [
+      "왕상 1:32–40"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 솔로몬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/solomon?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gihon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gihon?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "solomon-dream-gibeon",
+    "placeId": "gibeon",
+    "collection": "ot",
+    "year": [
+      -1015,
+      -1012
+    ],
+    "circa": true,
+    "title": "기브온에서 솔로몬이 꾼 꿈",
+    "text": "솔로몬 왕은 산당이 큰 기브온에 가서 일천 번제를 드렸다. 그날 밤 여호와께서 꿈에 나타나 무엇을 줄지 구하라 하셨고, 솔로몬은 백성을 재판할 듣는 마음을 구했다. 깨어 보니 꿈이었고, 그는 예루살렘으로 돌아와 언약궤 앞에서 번제와 감사의 제물을 드렸다.",
+    "refs": [
+      "왕상 3:4–15",
+      "대하 1:3–13"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 솔로몬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/solomon?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gibeon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gibeon?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "temple-dedication-solomon",
+    "placeId": "mount-moriah",
+    "collection": "ot",
+    "year": [
+      -1005,
+      -1005
+    ],
+    "circa": true,
+    "title": "솔로몬 성전의 헌납",
+    "text": "성전이 완성되자 솔로몬은 이스라엘의 장로들을 모아 언약궤를 다윗 성 곧 시온에서 메어 올렸다. 제사장들이 성소에서 나올 때 구름이 성전에 가득했고, 솔로몬은 제단 앞에서 회중과 마주 서서 하늘을 향해 손을 펴고 기도했다. 왕과 백성은 많은 희생제물을 드려 성전을 헌납하고 십사 일간 절기를 지켰다. 연대는 성경 연대표가 성전 건축의 시작으로 두는 BC 1012년에 칠 년 공사(왕상 6:38)를 더한 대략값이다.",
+    "refs": [
+      "왕상 8:1–66",
+      "대하 5:1–7:10"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 성전, 주의 집",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/temple-house-of-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "elisha-dothan",
+    "placeId": "dothan",
+    "collection": "ot",
+    "year": [
+      -897,
+      -884
+    ],
+    "circa": true,
+    "title": "도단의 불말과 불병거",
+    "text": "아람 왕은 엘리사가 도단에 있다는 말을 듣고 밤에 말과 병거와 많은 군사를 보내 성읍을 에워쌌다. 아침에 이를 본 엘리사의 사환이 두려워하자, 엘리사는 우리와 함께한 자가 그들과 함께한 자보다 많다고 말하고 사환의 눈을 열어 달라고 기도했다. 사환이 보니 불말과 불병거가 산에 가득하여 엘리사를 둘렀다. 연대는 엘리사가 예언한 때(성경 연대표)를 따른 대략값이다.",
+    "refs": [
+      "왕하 6:8–23"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/6?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 엘리사",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisha?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dothan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dothan?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사진 18. 사마리아의 도단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-18?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 2~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-lachish",
+    "placeId": "lachish",
+    "collection": "ot",
+    "year": [
+      -1446,
+      -1445
+    ],
+    "circa": true,
+    "title": "여호수아가 라기스를 점령함",
+    "text": "여호수아는 온 이스라엘과 더불어 립나에서 라기스로 나아가 진을 치고 싸워 이튿날 성읍을 점령했다. 그때 게셀 왕 호람이 라기스를 도우러 올라왔으나 여호수아가 그와 그의 백성을 쳤다. 이스라엘은 라기스에서 에글론으로 나아갔다.",
+    "refs": [
+      "수 10:31–35"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Lachish",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/lachish?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dead-sea-scrolls",
+    "placeId": "qumran",
+    "collection": "ot",
+    "year": [
+      -200,
+      100
+    ],
+    "circa": true,
+    "title": "쿰란의 사해 두루마리",
+    "text": "성경 사전에 따르면 1947년 사해 북서쪽 모퉁이 가까이의 쿰란 동굴에서 토기 항아리에 보존된 가죽 두루마리들이 발견되었다. 히브리어와 아람어로 된 이 문서들은 이른 것은 BC 200년경, 늦은 것은 주후 1세기의 것이며, 에스더를 뺀 구약 모든 책의 사본이나 조각이 들어 있고 신명기·이사야·시편이 가장 많다. 성경 사전은 이 두루마리를 현대의 가장 중요한 고고학 발견 가운데 하나로 설명한다. 대부분은 이스라엘 유물청과 이스라엘 박물관이 소장한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성경 사전(영문): Dead Sea Scrolls",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dead-sea-scrolls?lang=eng"
+      },
+      {
+        "label": "기타 · 이스라엘 유물청(IAA): 레온 레비 사해 두루마리 디지털 도서관 (소장 기관, 영문)",
+        "url": "https://www.deadseascrolls.org.il/"
+      },
+      {
+        "label": "기타 · 이스라엘 박물관: 책의 전당 (사해 두루마리 소장, 영문)",
+        "url": "https://www.imj.org.il/en/wings/shrine-book"
       }
     ]
   }

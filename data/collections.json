@@ -1,8 +1,7 @@
 [
-  { "id": "ot", "nameKo": "구약전서", "color": "#C62F2F" },
-  { "id": "nt", "nameKo": "신약전서", "color": "#1F66D1" },
+  { "id": "ot", "nameKo": "구약", "color": "#C62F2F" },
+  { "id": "nt", "nameKo": "신약", "color": "#1F66D1" },
   { "id": "bom", "nameKo": "몰몬경", "color": "#23803A" },
-  { "id": "pgp", "nameKo": "값진 진주", "color": "#B5590B" },
   { "id": "history", "nameKo": "교회 역사", "color": "#A8205E" },
   { "id": "saints", "nameKo": "성도들", "color": "#111111" },
   { "id": "hymns", "nameKo": "찬송가", "color": "#00808F" }

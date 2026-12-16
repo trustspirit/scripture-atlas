@@ -12,8 +12,9 @@
     "certainty": "unknown",
     "stops": [
       {
-        "placeId": "babel",
+        "placeId": "babylon",
         "eventId": "jaredites-babel",
+        "certainty": "probable",
         "note": "야렛과 그의 형제, 가족과 친구들이 큰 탑에서 나옴 (이더 1:33)",
         "legNote": "북편의 골짜기로 내려감 · 경로 미상 (이더 2:1)"
       },
@@ -1803,6 +1804,221 @@
       {
         "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
         "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "bom-moroni-gideon-march",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "모로나이 대장의 기드온 행군과 동쪽 성들의 탈환",
+    "year": [
+      -62,
+      -61
+    ],
+    "circa": true,
+    "summary": "페이호랜의 서한을 받은 모로나이가 기드온 땅으로 행군해 페이호랜과 합류하고, 제이라헤믈라를 되찾은 뒤 니파이하·리하이·모로나이 땅의 레이맨인들을 몰아내고 제이라헤믈라로 돌아온 원정(앨 62). 본문이 모든 정거장의 이름을 주지만, 출발한 곳과 길은 밝히지 않는다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "valley-of-gideon",
+        "note": "기드온 땅에 이르러 페이호랜의 병력과 합함 (출발지는 본문에 없음)",
+        "refs": [
+          "앨 62:3–6"
+        ],
+        "legQuote": "제이라헤믈라 땅으로 내려가서",
+        "legRef": "앨 62:7",
+        "legDisputed": true
+      },
+      {
+        "placeId": "zarahemla",
+        "eventId": "bom-pachus-defeated",
+        "note": "페이쿠스가 죽고 페이호랜이 판사직에 회복됨",
+        "refs": [
+          "앨 62:7–8"
+        ],
+        "legQuote": "니파이하 땅을 향하여 진군하여 갔더라",
+        "legRef": "앨 62:14",
+        "legDisputed": true
+      },
+      {
+        "placeId": "city-of-nephihah",
+        "eventId": "bom-nephihah-retaken",
+        "note": "니파이하 평지에 진을 치고 밤에 성을 되찾음",
+        "refs": [
+          "앨 62:18–26"
+        ],
+        "legQuote": "모로나이가 니파이하 땅에서 리하이 땅으로 나아갔더라",
+        "legRef": "앨 62:30",
+        "legDisputed": true
+      },
+      {
+        "placeId": "city-of-lehi",
+        "note": "레이맨인들을 성읍에서 성읍으로 추격함",
+        "refs": [
+          "앨 62:30–32"
+        ],
+        "legQuote": "바닷가에 가까운 변경으로 내려가, 드디어 모로나이 땅에 이르렀더라",
+        "legRef": "앨 62:32",
+        "legDisputed": true
+      },
+      {
+        "placeId": "city-of-moroni",
+        "eventId": "bom-teancum-death",
+        "note": "티앤쿰이 죽고, 이튿날 레이맨인들을 그 땅에서 몰아냄",
+        "refs": [
+          "앨 62:33–38"
+        ],
+        "legQuote": "제이라헤믈라 성으로 돌아갔고",
+        "legRef": "앨 62:42",
+        "legDisputed": true
+      },
+      {
+        "placeId": "zarahemla",
+        "note": "방비를 굳게 한 뒤 제이라헤믈라 성으로 돌아감",
+        "refs": [
+          "앨 62:42"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 62장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/62?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모로나이, 대장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-captain?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 티앤쿰",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/teancum?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "1HEuOxel08Q",
+        "title": "제 35 장: 대장 모로나이와 페이호랜",
+        "channel": "예수 그리스도 교회"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 53~63장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-aaron-middoni",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "아론의 순회와 믿도나이의 옥",
+    "year": [
+      -91,
+      -90
+    ],
+    "circa": true,
+    "summary": "레이맨인들의 땅 경계에서 형제들과 헤어진 아론이 예루살렘 성과 애니-앤타이 마을을 거쳐 믿도나이에서 옥에 갇혔다가, 암몬과 라모나이에게 구출된 뒤 니파이 땅의 왕을 가르치러 간 여정(앨 21–22). 정거장의 이름은 본문에 있으나 방향과 거리는 없다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "lamanite-borders",
+        "note": "형제들과 헤어짐",
+        "refs": [
+          "앨 17:13",
+          "앨 21:1"
+        ],
+        "legQuote": "아론은 레이맨인들이 그들 조상들의 출생지를 따라 예루살렘이라 칭하는 땅을 향하여 여행하였으니",
+        "legRef": "앨 21:1",
+        "legDisputed": true
+      },
+      {
+        "placeId": "city-of-jerusalem-bom",
+        "note": "회당에서 가르쳤으나 백성이 듣지 않음",
+        "refs": [
+          "앨 21:2–11"
+        ],
+        "legQuote": "애니-앤타이라 하는 마을로 건너와서",
+        "legRef": "앨 21:11",
+        "legDisputed": true
+      },
+      {
+        "placeId": "ani-anti",
+        "note": "뮬로카이와 앰마를 만남",
+        "refs": [
+          "앨 21:11"
+        ],
+        "legQuote": "그들이 떠나 믿도나이 땅으로 넘어와서",
+        "legRef": "앨 21:12",
+        "legDisputed": true
+      },
+      {
+        "placeId": "land-of-middoni",
+        "eventId": "bom-middoni-prison",
+        "note": "옥에 갇혔다가 암몬과 라모나이에게 구출됨",
+        "refs": [
+          "앨 21:12–14",
+          "앨 20:28–30"
+        ],
+        "legQuote": "영에 이끌려 니파이 땅으로 가되",
+        "legRef": "앨 22:1",
+        "legDisputed": true
+      },
+      {
+        "placeId": "land-of-nephi",
+        "eventId": "bom-lamoni-father-converted",
+        "note": "라모나이의 부친을 가르침",
+        "refs": [
+          "앨 22:1–26"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아론, 모사이야의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaron-son-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "SmAVk-mqcKs",
+        "title": "제 25 장:라모나이 왕의 부친을 가르치는 아론",
+        "channel": "예수 그리스도 교회"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
       }
     ]
   }
