@@ -499,6 +499,7 @@
   },
   {
     "id": "ot-exodus",
+    "related": ["ot-twelve-spies"],
     "alternates": [{"nameKo": "북쪽 경로설 (헬랄 산을 시내 산으로 보는 견해)", "note": "BYU의 레이 엘 헌팅턴은 「엔사인」(1998년 4월)에서 시내 산의 후보지로 흔히 꼽히는 세 지역을 소개한다. 그중 시나이 반도 북서부설은 이스라엘이 홍해를 건넌 뒤 북쪽으로 가서 진을 친 르비딤(므리바)이 가데스 바네아 가까이에 있었다고 보며, 가데스 서쪽 약 25마일의 헬랄 산(제벨 헬랄)을 호렙으로 본다. 이 견해는 호렙에서 가데스 바네아까지 열하루 길이라는 신명기 1:2와 맞지 않는다는 반론을 받는다. 선은 이 견해의 지점들을 잇는 대략적인 도식이며 재생되지 않는다.", "coords": [[32.377778, 30.338333], [32.8, 30.5], [33.4, 30.6], [34.028861, 30.653], [34.422222, 30.648333]], "sources": [{"label": "교회 · 「엔사인」 1998년 4월: Huntington, \"I Have a Question\" — 시내 산의 위치 (영문)", "url": "https://www.churchofjesuschrist.org/study/ensign/1998/04/i-have-a-question/i-have-a-question?lang=eng"}, {"label": "기타 · Wikipedia: Mount Helal (좌표, 영문)", "url": "https://en.wikipedia.org/wiki/Mount_Helal"}]}],
     "videos": [
       {"youtubeId": "xVKsDKvMao8", "title": "유월절", "channel": "예수 그리스도 교회"}
@@ -3078,6 +3079,199 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 모세서 7장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/06?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ot-twelve-spies",
+    "collection": "ot",
+    "title": "열두 정탐꾼의 가나안 정탐",
+    "year": [
+      -1485,
+      -1485
+    ],
+    "circa": true,
+    "summary": "모세가 바란 광야에서 보낸 열두 지파의 지휘관들이 신 광야에서 하맛 어귀 르홉까지 땅을 정탐하고, 헤브론과 에스골 골짜기를 거쳐 사십 일 만에 바란 광야 가데스로 돌아온 길. 민수기 13장은 지명만 주므로 경로는 대략적 도식이다.",
+    "certainty": "probable",
+    "orderApproximate": true,
+    "stops": [
+      {
+        "placeId": "wilderness-of-paran",
+        "mode": "land",
+        "via": [
+          [
+            34.9,
+            30.45
+          ],
+          [
+            35.05,
+            30.65
+          ],
+          [
+            35.2,
+            30.85
+          ]
+        ],
+        "note": "모세가 바란 광야에서 정탐꾼을 보냄 (민 13:3, 17)"
+      },
+      {
+        "placeId": "wilderness-of-zin",
+        "mode": "land",
+        "via": [
+          [
+            35.2,
+            31.15
+          ],
+          [
+            35.1,
+            31.5
+          ],
+          [
+            35.22,
+            31.9
+          ],
+          [
+            35.26,
+            32.2
+          ],
+          [
+            35.3,
+            32.6
+          ],
+          [
+            35.45,
+            32.95
+          ],
+          [
+            35.6,
+            33.25
+          ],
+          [
+            35.8,
+            33.5
+          ],
+          [
+            35.95,
+            33.75
+          ]
+        ],
+        "note": "신 광야에서부터 정탐을 시작함 (민 13:21)"
+      },
+      {
+        "placeId": "rehob",
+        "mode": "land",
+        "via": [
+          [
+            35.95,
+            33.75
+          ],
+          [
+            35.8,
+            33.5
+          ],
+          [
+            35.6,
+            33.25
+          ],
+          [
+            35.45,
+            32.95
+          ],
+          [
+            35.3,
+            32.6
+          ],
+          [
+            35.26,
+            32.2
+          ],
+          [
+            35.22,
+            31.9
+          ],
+          [
+            35.15,
+            31.65
+          ]
+        ],
+        "note": "땅의 북쪽 끝, 하맛 어귀 르홉 (민 13:21)",
+        "legNote": "본문은 르홉까지 이른 것과 헤브론에 이른 것을 따로 적을 뿐 순서를 밝히지 않는다."
+      },
+      {
+        "placeId": "hebron",
+        "mode": "land",
+        "via": [
+          [
+            35.1,
+            31.52
+          ]
+        ],
+        "note": "네겝으로 올라가 헤브론에 이름. 아낙 자손이 있었음 (민 13:22)"
+      },
+      {
+        "placeId": "valley-of-eshcol",
+        "mode": "land",
+        "via": [
+          [
+            35.05,
+            31.3
+          ],
+          [
+            34.85,
+            31.1
+          ],
+          [
+            34.65,
+            30.85
+          ],
+          [
+            34.5,
+            30.7
+          ]
+        ],
+        "note": "포도송이를 베어 막대기에 꿰어 멤 (민 13:23–24)"
+      },
+      {
+        "placeId": "kadesh-barnea",
+        "eventId": "exodus-kadesh",
+        "note": "사십 일 만에 바란 광야 가데스로 돌아와 보고함 (민 13:25–33)"
+      }
+    ],
+    "related": [
+      "ot-exodus"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 민수기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입 (경로 근거: 바란 광야·신 광야·가데스바네아의 위치에 따른 대략적 도식)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안 (경로 근거: 헤브론에서 북쪽으로 이어지는 산지 길의 지형)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Kadesh",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/kadesh?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paran",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paran?lang=eng"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 민수기 11~14장; 20~24장; 27장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/19?lang=kor"
       }
     ]
   }

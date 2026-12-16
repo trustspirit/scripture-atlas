@@ -2052,5 +2052,39 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jared-brother-of?lang=kor"
       }
     ]
+  },
+  {
+    "id": "garden-of-eden",
+    "nameKo": "에덴 동산",
+    "nameEn": "Garden of Eden",
+    "kind": "site",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "경전 안내서는 후일의 계시가 이 동산이 지금의 북미 대륙에 있었다는 사실을 더해 준다고 설명한다(교성 116; 117:8). 교회 자료에 정확한 위치가 나와 있지 않아 지도에 표시하지 않는다.",
+    "summary": "하나님이 동방의 에덴에 창설하신 동산으로, 아담과 이브의 첫 거주지.",
+    "background": "경전 안내서는 에덴을 우리의 첫 번째 부모인 아담과 이브의 거주지로 설명한다(창 2:8–3:24; 모세 3–4; 아브 5). 아담과 이브는 금지된 열매를 먹고 필멸의 존재가 된 뒤 동산 밖으로 나가게 되었다(모세 4:29). 경전 안내서는 후일의 계시가 에덴동산에 관한 성경 기사를 확인해 준다고 덧붙인다.",
+    "photos": [],
+    "links": [],
+    "seeAlso": [
+      "adam-ondi-ahman"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모세서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에덴",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/eden?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 1~2장; 모세서 2~3장; 아브라함서 4~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/03?lang=kor"
+      }
+    ]
   }
 ]
