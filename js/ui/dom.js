@@ -19,3 +19,18 @@ export function refEl(ref, cls = 'pc-ref') {
     ? el('a', { class: `${cls} ${cls}--link`, href: url, target: '_blank', rel: 'noopener', text: ref, title: `${ref} 복음 자료실에서 읽기 (새 창)` })
     : el('span', { class: cls, text: ref });
 }
+
+/**
+ * The line a card shows while its detail (long text, sources, videos) is still on its way — a hairline
+ * loading bar under a quiet note — or, when it failed, the reason with 다시 시도. Null once it is there.
+ * `detail` = {status: 'ready' | 'pending' | 'failed', retry}.
+ */
+export function detailNote(detail) {
+  if (!detail || detail.status === 'ready') return null;
+  if (detail.status === 'failed') {
+    const retry = el('button', { class: 'pend__retry', type: 'button', text: '다시 시도' });
+    retry.addEventListener('click', () => detail.retry());
+    return el('p', { class: 'pend pend--failed', role: 'status' }, [el('span', { text: '자세한 내용을 불러오지 못했습니다. ' }), retry]);
+  }
+  return el('p', { class: 'pend', role: 'status' }, [el('span', { text: '자세한 내용을 불러오는 중입니다' }), el('span', { class: 'ph__bar', 'aria-hidden': 'true' })]);
+}

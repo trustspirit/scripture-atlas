@@ -38,6 +38,7 @@
        (kept in step with the imports by tests/preload.test.mjs). -->
   <link rel="modulepreload" href="js/core/load.js">
   <link rel="modulepreload" href="js/core/query.js">
+  <link rel="modulepreload" href="js/core/lazy.js">
   <link rel="modulepreload" href="js/core/aliases.js">
   <link rel="modulepreload" href="js/map/map.js">
   <link rel="modulepreload" href="js/core/journey.js">
@@ -93,33 +94,10 @@
   <link rel="modulepreload" href="js/core/hash.js">
   <link rel="modulepreload" href="js/ui/portal.js">
   <link rel="modulepreload" href="js/ui/offline.js">
-  <!-- The data boot() fetches (js/core/load.js DATA_FILES), requested alongside the modules instead of after them. -->
+  <!-- The data boot() fetches before the first frame (js/core/load.js BOOT_FILES), requested alongside the
+       modules instead of after them. The source files with each card's detail are fetched when shown. -->
   <link rel="preload" href="data/collections.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/levant.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/egypt-sinai.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/mesopotamia.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/arabia.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/mediterranean.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/north-america.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/latin-america.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/europe.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/africa.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/asia-pacific.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/places/unknown.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/events/ot.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/events/nt.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/events/bom.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/events/pgp.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/events/history.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/journeys/ot.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/journeys/nt.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/journeys/bom.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/journeys/pgp.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/journeys/history.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/hymns.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/saints.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/prophets.json" as="fetch" crossorigin>
-  <link rel="preload" href="data/women.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/core.json" as="fetch" crossorigin>
   <link rel="preload" href="data/schematic/bom.json" as="fetch" crossorigin>
 </head>
 <body>

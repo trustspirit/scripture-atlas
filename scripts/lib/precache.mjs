@@ -3,11 +3,13 @@
 // and data preload lists kept in step with the code by tests/preload.test.mjs, icons, manifest, the
 // service-worker bootstrap), the manifest's icons, and the version-pinned CDN files the page loads
 // (MapLibre from unpkg, the Pretendard stylesheet from jsDelivr), and the data fetched only on demand
-// (LAZY_DATA_DIRS: the era overlay, Task 32), so it works offline too once the app is installed.
+// (LAZY_DATA_DIRS: the era overlay, Task 32; LAZY_FILES: the source files that fill in a card's detail,
+// final review I1), so it works offline too once the app is installed.
 // Used by scripts/build-sw.mjs (writes them into sw.js) and tests/pwa.test.mjs (checks sw.js is current).
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
+import { LAZY_FILES } from '../../js/core/load.js';
 
 /** Every <link> and <script> tag in `html` as {tag, attrs}, attributes in any order and quoting. */
 export function headTags(html) {
@@ -40,7 +42,7 @@ export function precacheList(root) {
   const manifest = JSON.parse(readFileSync(join(root, 'manifest.webmanifest'), 'utf8'));
   const lazy = LAZY_DATA_DIRS.flatMap(d => (existsSync(join(root, d))
     ? readdirSync(join(root, d)).filter(f => f.endsWith('.json')).sort().map(f => `${d}/${f}`) : []));
-  const urls = [...pageUrls(html), ...manifest.icons.map(i => i.src), ...lazy];
+  const urls = [...pageUrls(html), ...manifest.icons.map(i => i.src), ...lazy, ...LAZY_FILES];
   const local = ['./', ...new Set(urls.filter(u => !isRemote(u)))];
   const remote = [...new Set(urls.filter(u => isRemote(u) && isPinned(u)))];
   return { local, remote };

@@ -1,4 +1,5 @@
 import { resolveSharedLegs } from './journey.js';
+import { LAZY_KEYS, mergeDetail, fileIndex } from './lazy.js';
 
 const REGIONS = ['levant', 'egypt-sinai', 'mesopotamia', 'arabia', 'mediterranean', 'north-america', 'latin-america', 'europe', 'africa', 'asia-pacific', 'unknown'];
 // Collections with their own events/journeys files (saints and hymns have their own data files).
@@ -20,6 +21,16 @@ export const DATA_FILES = {
   schematics: ['data/schematic/bom.json'],
 };
 
+// The core of every LAZY_KEYS file in one (js/core/lazy.js; written by `npm run sw`).
+export const CORE_FILE = 'data/core.json';
+
+// What boot() fetches before the first frame (index.html preloads exactly these).
+export const BOOT_FILES = [...DATA_FILES.collections, CORE_FILE, ...DATA_FILES.schematics];
+
+// The source files, fetched only for their detail once a card or list shows it (precached for offline).
+export const LAZY_FILES = LAZY_KEYS.flatMap(k => DATA_FILES[k]);
+
+/** The whole dataset from the source files (tests, scripts). */
 export async function loadAll(fetchJson) {
   const entries = await Promise.all(
     Object.entries(DATA_FILES).map(async ([key, paths]) => {
@@ -30,3 +41,54 @@ export async function loadAll(fetchJson) {
   const ds = Object.fromEntries(entries);
   return { ...ds, journeys: resolveSharedLegs(ds.journeys) };
 }
+
+/**
+ * The dataset the first frame needs: every item, without its detail fields (the same shape as loadAll,
+ * in the same order). `files` maps `${key}:${id}` → the source file that fills in its detail.
+ */
+export async function loadCore(fetchJson) {
+  const [collections, bundle, schematics] = await Promise.all([
+    fetchJson(DATA_FILES.collections[0]), fetchJson(CORE_FILE), Promise.all(DATA_FILES.schematics.map(p => fetchJson(p))),
+  ]);
+  const ds = { collections, schematics: schematics.flat() };
+  for (const key of LAZY_KEYS) ds[key] = DATA_FILES[key].flatMap(p => (bundle[key] && bundle[key][p]) || []);
+  ds.journeys = resolveSharedLegs(ds.journeys);
+  return { ds, files: fileIndex(bundle) };
+}
+
+/**
+ * Fetches source files on demand and copies their detail onto the dataset's own objects (so `ds` and every
+ * index built from it see it). Each file is fetched once; a failed one is fetched again only by retry().
+ * status(paths): 'ready' (all merged), 'failed' (one failed; nothing new is started) or 'pending'.
+ */
+export function createDetailLoader(ds, fetchJson) {
+  const keyOf = new Map(LAZY_KEYS.flatMap(k => DATA_FILES[k].map(p => [p, k])));
+  const byId = new Map(LAZY_KEYS.map(k => [k, new Map((ds[k] || []).map(x => [x.id, x]))]));
+  const done = new Set();
+  const failed = new Set();
+  const pending = new Map();
+  function load(path) {
+    if (done.has(path)) return Promise.resolve();
+    if (!pending.has(path)) {
+      const key = keyOf.get(path);
+      failed.delete(path);
+      pending.set(path, Promise.resolve()
+        .then(() => fetchJson(path))
+        .then((full) => { mergeDetail(key, byId.get(key), full); done.add(path); },
+          (err) => { failed.add(path); throw err; })
+        .finally(() => pending.delete(path)));
+    }
+    return pending.get(path);
+  }
+  const ensure = (paths) => Promise.all(paths.filter(p => keyOf.has(p)).map(load)).then(() => undefined);
+  return {
+    ensure,
+    retry: (paths) => { paths.forEach(p => failed.delete(p)); return ensure(paths); },
+    status(paths) {
+      const known = paths.filter(p => keyOf.has(p));
+      if (known.every(p => done.has(p))) return 'ready';
+      return known.some(p => failed.has(p)) ? 'failed' : 'pending';
+    },
+  };
+}
+

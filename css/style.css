@@ -393,6 +393,11 @@ html[data-place] #drawer { display: flex; }
   .ph__bar::after { animation: none; left: 0; width: 100%; background: #c4c4c4; }
 }
 .pc-photo { margin: 4px 0 6px; padding: 6px; border: 1px solid var(--ink); }
+/* card detail still on its way (I1): a quiet note over the same hairline bar as a loading photo */
+.pend { position: relative; margin: 14px 0 4px; padding: 0 0 8px; font-size: 14px; color: var(--grey); }
+.pend .ph__bar { background: var(--hair); }
+.pend--failed { padding-bottom: 0; }
+.pend__retry { font: inherit; color: var(--ink); background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .pc-photo .ph__frame { max-height: 240px; }
 .pc-photo .ph__cap { padding: 6px 2px 0; }
 

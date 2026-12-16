@@ -59,13 +59,16 @@ test('googleSatelliteUrl honours zoom and clamps/rounds it to 3-20', () => {
 
 import { photoWidth } from '../js/core/commons.js';
 
-test('photoWidth picks the smallest of 400/800/1200 covering panel px x dpr', () => {
-  assert.equal(photoWidth(392, 1), 400);
-  assert.equal(photoWidth(392, 2), 800);
-  assert.equal(photoWidth(440, 2), 1200);
-  assert.equal(photoWidth(440, 3), 1200);
-  assert.equal(photoWidth(0, 2), 400);
-  assert.equal(photoWidth(150, 0), 400);
+test('photoWidth picks the smallest Commons standard width covering panel px x dpr (dpr capped at 2)', () => {
+  assert.equal(photoWidth(392, 1), 500);
+  assert.equal(photoWidth(480, 1), 500);
+  assert.equal(photoWidth(392, 2), 960);
+  assert.equal(photoWidth(440, 2), 960);
+  assert.equal(photoWidth(390, 3), 960, '3x phones get the 2x width');
+  assert.equal(photoWidth(700, 2), 1280);
+  assert.equal(photoWidth(0, 2), 330);
+  assert.equal(photoWidth(150, 0), 330);
+  assert.equal(photoWidth(160, 2), 330);
 });
 
 test('commonsInfoUrl asks the imageinfo API for a CORS thumbnail of the file', async () => {
@@ -88,4 +91,17 @@ test('thumbFromInfo reads the thumbnail URL and rejects anything not on Wikimedi
   assert.equal(thumbFromInfo(answer({ thumburl: 'https://evil.example/x.jpg' })), null);
   assert.equal(thumbFromInfo({ query: { pages: [{ title: 'File:Missing.jpg', missing: true }] } }), null);
   assert.equal(thumbFromInfo(null), null);
+});
+
+import { commonsDirectThumb, thumbBucket } from '../js/core/commons.js';
+
+test('commonsDirectThumb builds the Commons thumbnail URL from the storage hash (JPEG/PNG only)', () => {
+  assert.equal(thumbBucket(400), 500);
+  assert.equal(thumbBucket(800), 960);
+  assert.equal(thumbBucket(1200), 1280);
+  assert.equal(commonsDirectThumb('Temple Mount (Aerial view, 2007) 07.jpg', '9/91', 800),
+    'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Temple_Mount_(Aerial_view%2C_2007)_07.jpg/960px-Temple_Mount_(Aerial_view%2C_2007)_07.jpg');
+  assert.equal(commonsDirectThumb('a.tif', '9/91', 800), null);
+  assert.equal(commonsDirectThumb('a.jpg', undefined, 800), null);
+  assert.equal(commonsDirectThumb('a.jpg', '../x', 800), null);
 });

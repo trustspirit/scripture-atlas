@@ -99,13 +99,13 @@ test('every local file index.html names in a <link> or <script> is precached, wh
   // independent of scripts/lib/precache.mjs: any tag, any attribute order
   const named = [...html.replace(/<!--[\s\S]*?-->/g, '').matchAll(/<(?:link|script)\b[^>]*?\b(?:href|src)="([^"]+)"/g)].map(m => m[1]);
   const local = named.filter(u => !/^https?:/.test(u));
-  assert.ok(local.length >= 80);
+  assert.ok(local.length >= 60); // every module + the boot data (the card detail is precached as lazy files)
   for (const f of local) assert.ok(PRECACHE.includes(f), `${f} precached`);
   for (const f of ['./', 'js/main.js', 'js/pwa.js', 'css/style.css', 'manifest.webmanifest',
     ...JSON.parse(read('manifest.webmanifest')).icons.map(i => i.src)]) assert.ok(PRECACHE.includes(f), `${f} precached`);
   // the modulepreload and data preload lists (tests/preload.test.mjs keeps them equal to the code)
   const preloads = [...html.matchAll(/<link rel="(?:modulepreload|preload)" href="([^"]+)"/g)].map(m => m[1]);
-  assert.ok(preloads.length > 70 && preloads.every(f => PRECACHE.includes(f)));
+  assert.ok(preloads.length > 50 && preloads.every(f => PRECACHE.includes(f)));
   assert.equal(new Set(PRECACHE).size, PRECACHE.length, 'no duplicates');
   for (const f of PRECACHE) assert.ok(f === './' || existsSync(root + f), `${f} exists`);
   // the pinned CDN files the page needs to open (MapLibre) and to look right (Pretendard CSS)

@@ -32,7 +32,7 @@ const isActivatable = (t) => !!t && (['BUTTON', 'A', 'SUMMARY'].includes(t.tagNa
  * route turns grey and the part reached so far is drawn in colour, the current stop ringed.
  * Driven by store.selectedJourneyId / step / player.
  */
-export function renderPlayer(root, ds, index, store, map, { schematic = null, sch = null } = {}) {
+export function renderPlayer(root, ds, index, store, map, { schematic = null, sch = null, journeyDetail = null } = {}) {
   const eventById = new Map(ds.events.map(e => [e.id, e]));
   const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
 
@@ -298,7 +298,11 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     certEl.hidden = !cert;
     cardBtn.hidden = !place;
     const photo = place && place.photos && place.photos[0];
-    photoSlot.replaceChildren(...[photoFigure(photo, { frameWidth: isMobile() ? 96 : 160, shape: 'square', caption: 'credit' })].filter(Boolean));
+    // the same stop drawn again (its detail arrived): keep the photo as it is
+    const shown = photoSlot.firstChild;
+    if (!(photo && shown && shown.dataset.file === photo.file)) {
+      photoSlot.replaceChildren(...[photoFigure(photo, { frameWidth: isMobile() ? 96 : 160, shape: 'square', caption: 'credit' })].filter(Boolean));
+    }
     photoSlot.hidden = !photo;
     prevBtn.disabled = step <= 0;
     nextBtn.disabled = step >= last;
@@ -435,6 +439,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
 
   function open(j) {
     journey = j;
+    if (journeyDetail) journeyDetail(j); // fetch what renderNow shows (event text, place notes)
     onSchematic = !!schematic && isSchematicJourney(j);
     segs = onSchematic ? [] : journeySegments(j, index.placeById);
     titleEl.textContent = j.title;
@@ -486,7 +491,13 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   if (schematic) schematic.onStopClick(onStop);
 
   let lastId = null;
+  let lastDetail = 0;
   function onState(state) {
+    // the stops' notes and place notes arrived (js/core/lazy.js): the current stop's text, drawn again
+    if (state.detail !== lastDetail) {
+      lastDetail = state.detail;
+      if (journey && appliedStep >= 0 && state.selectedJourneyId === lastId) renderNow(appliedStep);
+    }
     if (state.selectedJourneyId !== lastId) {
       lastId = state.selectedJourneyId;
       if (journey) close();

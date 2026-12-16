@@ -2,7 +2,7 @@ import { placeItems, placeCollection, hymnNumber } from '../core/query.js';
 import { googleMapsUrl, googleSatelliteUrl, formatYear } from '../core/commons.js';
 import { placeFacts, modernLabel, formatCoord } from '../core/placefacts.js';
 import { collectSources } from '../core/sources.js';
-import { el, refEl } from './dom.js';
+import { el, refEl, detailNote } from './dom.js';
 import { sourceGroupsEl } from './sources.js';
 import { photoFigure } from './photo.js';
 import { icon } from './icons.js';
@@ -153,8 +153,11 @@ export function drawerBar(kind, col, onClose, closeLabel, { copy = true } = {}) 
  * Phones put the title first (the photo follows the section chips) so the half-height sheet shows
  * what the card is and how much is below.
  */
-export function renderDetail(root, placeId, ds, index, store, { sch = null } = {}) {
+export function renderDetail(root, placeId, ds, index, store, { sch = null, detail = null } = {}) {
   const place = index.placeById.get(placeId);
+  // the same photo already shown (the card is filled in as its detail arrives): keep it, no second fade
+  const hero = place && place.photos && place.photos[0];
+  const kept = hero ? [...root.querySelectorAll('.pc-photo')].find(f => f.dataset.file === hero.file) : null;
   root.textContent = '';
   if (!place) return;
   const state = store.get();
@@ -166,7 +169,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   const bar = drawerBar('장소', mainCol, () => store.set({ selectedPlaceId: null }), '장소 카드 닫기');
 
   const frameWidth = root.clientWidth || (window.innerWidth <= 600 ? window.innerWidth : 440);
-  const photo = photoFigure(place.photos && place.photos[0], { frameWidth, cls: 'pc-photo' });
+  // the hero is what a #place link shows largest: fetched at once and first (final review I2)
+  const photo = kept || photoFigure(hero, { frameWidth, cls: 'pc-photo', priority: true });
   // d1: the name first, then the framed photo (phones: the photo follows the section strip)
   const top = [el('header', { class: 'pc-head sheet-drag peek-end' }, [
     el('h2', { class: 'pc-name', text: place.nameKo }),
@@ -227,6 +231,9 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   if (mobile && photo) intro.push(photo); // phones: the table first, so it shows at the half snap
 
   if (place.summary) intro.push(el('p', { class: 'pc-summary', text: place.summary }));
+
+  const pending = detailNote(detail);
+  if (pending) intro.push(pending);
 
   const parts = [el('div', { class: 'pc-intro', 'data-nav': '요약' }, intro)];
   if (place.background) parts.push(section('역사적 배경', el('p', { class: 'pc-text', text: place.background }), 0, '배경'));

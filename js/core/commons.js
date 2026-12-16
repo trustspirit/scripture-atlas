@@ -27,6 +27,26 @@ export function thumbFromInfo(json) {
   return typeof url === 'string' && /^https:\/\/(upload|thumb)\.wikimedia\.org\//.test(url) ? url : null;
 }
 
+// Widths Wikimedia renders thumbnails at (the API itself answers with these: 800 → 960px).
+export const THUMB_BUCKETS = [250, 330, 500, 960, 1280, 1920];
+
+/** The rendered thumbnail width for a wanted `width`: the smallest standard width that covers it. */
+export function thumbBucket(width) {
+  return THUMB_BUCKETS.find(b => b >= width) || THUMB_BUCKETS[THUMB_BUCKETS.length - 1];
+}
+
+/**
+ * The thumbnail URL without asking the API first (final review I2): Commons stores a file under the first
+ * one and two hex digits of the MD5 of its name (`hash`, "9/91", written into data/core.json by
+ * scripts/lib/core-data.mjs). Only for JPEG and PNG, whose thumbnails keep the name; null otherwise.
+ * A file narrower than the bucket has no such thumbnail: the caller falls back to commonsInfoUrl().
+ */
+export function commonsDirectThumb(file, hash, width) {
+  if (typeof file !== 'string' || !/^[0-9a-f]\/[0-9a-f]{2}$/.test(hash || '') || !/\.(jpe?g|png)$/i.test(file)) return null;
+  const name = encodeURIComponent(file.replace(/ /g, '_'));
+  return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${hash}/${name}/${thumbBucket(width)}px-${name}`;
+}
+
 export function commonsPageUrl(file) {
   return `${COMMONS}/File:${encodeURIComponent(file)}`;
 }
@@ -60,10 +80,16 @@ export function formatYear(year, circa = false) {
   return `${text}${circa ? '년경' : '년'}`;
 }
 
-const PHOTO_WIDTHS = [400, 800, 1200];
+// Widths Commons renders (THUMB_BUCKETS), from the 330 a player thumbnail needs to the 1280 a wide card
+// on a 2x screen needs: asking for another width only makes Commons send the next bucket up.
+const PHOTO_WIDTHS = [330, 500, 960, 1280];
 
-/** Commons thumbnail width for a frame `cssPx` wide at `dpr`: the smallest of 400/800/1200 that covers it. */
+/**
+ * Commons thumbnail width for a frame `cssPx` wide at `dpr`: the smallest standard width that covers it.
+ * Screens denser than 2x get the 2x width — on a phone, a 3x photo is three times the bytes for little
+ * that shows (and the card's photo is what a #place link waits for: final review I2).
+ */
 export function photoWidth(cssPx, dpr = 1) {
-  const need = Math.max(0, cssPx || 0) * (dpr > 0 ? dpr : 1);
+  const need = Math.max(0, cssPx || 0) * Math.min(2, dpr > 0 ? dpr : 1);
   return PHOTO_WIDTHS.find(w => w >= need) || PHOTO_WIDTHS[PHOTO_WIDTHS.length - 1];
 }

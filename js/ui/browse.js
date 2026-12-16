@@ -4,7 +4,7 @@ import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, plac
 import { formatYear, formatSingleYear } from '../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../core/journey.js';
 import { journeyTotals } from '../core/totals.js';
-import { el, refEl } from './dom.js';
+import { el, refEl, detailNote } from './dom.js';
 import { routeKeyEl } from './routekey.js';
 import { sourceGroupsEl } from './sources.js';
 import { icon } from './icons.js';
@@ -26,7 +26,7 @@ function legText(stop, isLast) {
   return [legHowKo(stop, { open: isLast }), stop.duration, quote, stop.legNote].filter(Boolean).join(' · ');
 }
 
-export function renderBrowse(root, ds, index, store, { map, sch = null }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => 'ready' }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -514,6 +514,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
         ...journeyTotals(j, segs).map(t => el('span', { class: 'num', text: t })),
       ]),
       play,
+      // sources, videos and links arrive with the journey's own file (js/core/lazy.js)
+      detailNote(journeyDetail && journeyDetail(j)),
     ]);
     if (jdNav) jdNav.destroy();
     const nav = jdNav = sectionNav(jd, [intro, ...body], { label: '여정 구역' });
@@ -523,11 +525,17 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
   }
 
   // ---------- render ----------
-  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro'];
+  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail'];
+  // 'detail' is what this panel shows of it: the open journey's files, else the list boxes' text — detail
+  // arriving for a place card leaves the list and the journey (and its video frames) alone
+  const detailKey = (state) => {
+    const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
+    return j && journeyDetail ? journeyDetail(j).status : listDetail();
+  };
   let last = null;
   function render(state) {
     if (prophetPick && prophetPick.placeId !== state.selectedPlaceId) prophetPick = null; // moved elsewhere: the pick is spent
-    const keys = KEYS.map(k => state[k]);
+    const keys = KEYS.map(k => (k === 'detail' ? detailKey(state) : state[k]));
     if (last && keys.every((v, i) => v === last[i])) return;
     const prev = last;
     last = keys;
@@ -536,7 +544,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       b.setAttribute('aria-pressed', String(on));
     }
     allBtn.textContent = state.collections.size === order.length ? '전체 해제' : '전체 선택';
-    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9].some(i => prev[i] !== keys[i]);
+    // `detail` (10): the 후기의 선지자 / 여성들의 이야기 text arrived after the first frame
+    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10].some(i => prev[i] !== keys[i]);
     if (state.selectedJourneyId) {
       renderJourneyDetail(state);
     } else {

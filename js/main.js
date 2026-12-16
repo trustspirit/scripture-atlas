@@ -1,4 +1,5 @@
-import { loadAll } from './core/load.js';
+import { loadCore, createDetailLoader, DATA_FILES } from './core/load.js';
+import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent } from './core/query.js';
 import { createMap, setPlaces, setSelectedPlace, setSatellite } from './map/map.js';
 import { createStore, initialState } from './ui/state.js';
@@ -21,12 +22,30 @@ import { parseHash, placeCamera, linkedView } from './core/hash.js';
 import { importanceScores, importanceTier } from './core/symbols.js';
 import { mountOfflineNote } from './ui/offline.js';
 
+async function fetchJson(p) {
+  const r = await fetch(p);
+  if (!r.ok) throw new Error(`failed to load ${p}: HTTP ${r.status}`);
+  return r.json();
+}
+
+/** The map, with a flag for its one `load` and its canvas kept to the container's size. */
+function startMap() {
+  const map = createMap('map');
+  map.once('load', () => { map.atlasLoaded = true; });
+  new ResizeObserver(() => map.resize()).observe(document.getElementById('map'));
+  return map;
+}
+const whenMapLoaded = (map, fn) => { if (map.atlasLoaded) fn(); else map.once('load', fn); };
+
 async function boot() {
-  const ds = withContent(await loadAll(async p => {
-    const r = await fetch(p);
-    if (!r.ok) throw new Error(`failed to load ${p}: HTTP ${r.status}`);
-    return r.json();
-  }));
+  // With nothing linked, the map (style, tiles) starts while the data loads: it needs none of it, and the
+  // start view is framed once both are there. A #place / #journey link waits, so its first frame is the link.
+  const linked = parseHash(location.hash);
+  const early = !linked.placeId && !linked.journeyId ? startMap() : null;
+  // The core: every item without its card-only detail (js/core/lazy.js); the detail is fetched when shown.
+  const { ds: core, files } = await loadCore(fetchJson);
+  const ds = withContent(core);
+  const loader = createDetailLoader(ds, fetchJson);
   console.log(
     `loaded: ${ds.places.length} places, ${ds.events.length} events, ${ds.journeys.length} journeys, ` +
     `${ds.hymns.length} hymns, ${ds.saints.length} saints`,
@@ -54,6 +73,24 @@ async function boot() {
     const fix = settleInitial(store.get(), surfaceCtx);
     if (fix) store.set(fix);
   }
+  // Card-only detail arrives per source file; the views that show it (place card, journey detail, player,
+  // the 후기의 선지자 / 여성들의 이야기 boxes) re-render on `detail`. A failed file is fetched again only
+  // when the reader asks (다시 시도), so an offline card never loops.
+  const inflight = new Set();
+  const bump = () => store.set({ detail: store.get().detail + 1 });
+  const need = (paths) => {
+    const status = loader.status(paths);
+    const key = paths.join('|');
+    if (status === 'pending' && !inflight.has(key)) {
+      inflight.add(key);
+      loader.ensure(paths).catch((err) => console.warn(err)).finally(() => { inflight.delete(key); bump(); });
+    }
+    return status;
+  };
+  const detailOf = (paths) => ({ status: need(paths), retry: () => { loader.retry(paths).catch(() => {}); need(paths); bump(); } });
+  const journeyDetail = (j) => detailOf(journeyFiles(files, j));
+  const LIST_FILES = [...DATA_FILES.prophets, ...DATA_FILES.women];
+  const listDetail = () => loader.status(LIST_FILES); // no fetch: that starts after the first frame
   const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
   const colorFor = (placeId, state) =>
     colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
@@ -71,7 +108,7 @@ async function boot() {
   store.subscribe(applyLayout);
   applyLayout(store.get());
 
-  const map = createMap('map');
+  const map = early || startMap();
   mountOfflineNote(map, $('stage'));
   {
     // A #place / #journey link shows its view from the first frame, not only once the style and the
@@ -101,7 +138,7 @@ async function boot() {
 
   let browse = null;
   const { layersSlot } = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), isMobile });
-  browse = renderBrowse($('index'), ds, index, store, { map, sch });
+  browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail });
   renderRuler($('ruler'), ds, index, store);
 
   // ---------- mobile sheet: grab handle + view switch, then the same panels as desktop ----------
@@ -147,15 +184,24 @@ async function boot() {
 
   // ---------- place drawer ----------
   const drawer = $('drawer');
-  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface'];
+  // 'detail': this card's own files' status, so detail arriving for anything else leaves the card (and its
+  // video frames) alone
+  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface', 'detail'];
+  const cardFiles = (state) => (state.selectedPlaceId ? placeCardFiles(files, index, state.selectedPlaceId, state.selectedJourneyId) : []);
   let lastDetail = null;
   function renderDrawer(state) {
-    const keys = DETAIL_KEYS.map(k => state[k]);
+    const keys = DETAIL_KEYS.map(k => (k === 'detail' ? loader.status(cardFiles(state)) : state[k]));
     if (lastDetail && keys.every((v, i) => v === lastDetail[i])) return;
     const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
+    // only the detail arrived: the same card, filled in where the reader is
+    const onlyDetail = !placeChanged && keys.every((v, i) => v === lastDetail[i] || DETAIL_KEYS[i] === 'detail');
     lastDetail = keys;
     if (state.selectedPlaceId) {
-      renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch });
+      const was = onlyDetail ? drawer.querySelector('.drawer__card') : null;
+      const top = was ? was.scrollTop : 0;
+      const detail = detailOf(cardFiles(state));
+      renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch, detail });
+      if (was) { const card = drawer.querySelector('.drawer__card'); if (card) card.scrollTop = top; }
       if (placeChanged) {
         const card = drawer.querySelector('.drawer__card');
         if (card) card.scrollTop = 0;
@@ -168,7 +214,7 @@ async function boot() {
 
   // ---------- Book of Mormon schematic (SVG, not a map) ----------
   const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store }) : null;
-  renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch });
+  renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch, journeyDetail });
   if (schematicView) {
     const SCH_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'view', 'collections', 'yearRange', 'query', 'bridge'];
     let lastSch = null;
@@ -232,7 +278,7 @@ async function boot() {
   });
 
   // First view: the Bible lands, framed inside the area the panels leave free.
-  map.once('load', () => {
+  whenMapLoaded(map, () => {
     mapReady = true;
     // A journey picked before the style finished loading has already framed the map.
     const s = store.get();
@@ -242,8 +288,9 @@ async function boot() {
     map.fitBounds([[20, 27.5], [48.5, 41.5]], { padding: mapPadding(16), duration: 0 });
   });
 
-  // Map container size changes with the layout only through CSS on the overlays; keep the canvas in sync.
-  new ResizeObserver(() => map.resize()).observe($('map'));
+  // The list boxes' text (후기의 선지자, 여성들의 이야기) once the first frame is drawn; their rows and counts
+  // come from the core.
+  requestAnimationFrame(() => setTimeout(() => need(LIST_FILES), 0));
 }
 
 function showFailure(message) {
