@@ -506,7 +506,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     // the section nav sits right under the title; the summary and 여정 재생 are its first section
     const intro = el('div', { class: 'jd__intro', 'data-nav': '요약' }, [
       j.summary ? el('p', { class: 'jd__sum', text: j.summary }) : null,
-      j.orderApproximate ? el('p', { class: 'jd__order', text: '자료마다 사건의 순서가 달라, 정거장의 순서는 대략적입니다.' }) : null,
+      j.orderApproximate ? el('p', { class: 'jd__order', text: '복음서마다 사건의 순서가 달라, 정거장의 순서는 대략적입니다.' }) : null,
       // stop count, then the approximate length of the drawn route and the documented duration
       el('div', { class: 'jd__meta' }, [
         el('span', { text: `${j.stops.length}곳` }),
