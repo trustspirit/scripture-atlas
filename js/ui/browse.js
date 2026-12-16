@@ -255,7 +255,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   function renderPlaces(state) {
     const { mapped, unmapped } = visiblePlaces(index, ds, state);
     const byName = (a, b) => a.nameKo.localeCompare(b.nameKo, 'ko');
-    const groups = groupByCollection(mapped.slice().sort(byName), order, p => placeCollection(index, ds, p.id, state));
+    const groups = groupByCollection(mapped.slice().sort(byName), order, p => placeCollection(index, p.id, state));
     const prophets = prophetsBox(state);
     const out = groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, g.id ? colById.get(g.id).nameKo : '기타', g.items.length),

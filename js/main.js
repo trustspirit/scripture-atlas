@@ -104,7 +104,7 @@ async function boot() {
   const listRetry = () => { loader.retry(LIST_FILES).catch(() => {}); need(LIST_FILES); bump(); };
   const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
   const colorFor = (placeId, state) =>
-    colorById.get(placeCollection(index, ds, placeId, state)) || '#111111';
+    colorById.get(placeCollection(index, placeId, state)) || '#111111';
   const $ = (id) => document.getElementById(id);
   const scores = importanceScores(ds);
   const tierOf = (id) => placeTier(scores, id);

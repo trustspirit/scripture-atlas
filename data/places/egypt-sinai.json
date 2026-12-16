@@ -400,7 +400,10 @@
       "nameEn": "Jebel Musa",
       "country": "이집트",
       "note": "전통적 위치. 시나이 반도 남부, 성 카타리나 수도원 인근."
-    }
+    },
+    "seeAlso": [
+      "wilderness-of-sinai"
+    ]
   },
   {
     "id": "kadesh-barnea",
@@ -499,7 +502,10 @@
       "nameEn": "Tell Defenneh",
       "country": "이집트",
       "note": "추정 위치. 수에즈 운하 서쪽."
-    }
+    },
+    "seeAlso": [
+      "pi-hahiroth"
+    ]
   },
   {
     "id": "goshen",
@@ -732,7 +738,10 @@
       "nameEn": "Tell Defenneh area",
       "country": "이집트",
       "note": "추정 위치이며 특정 유적이 아니다."
-    }
+    },
+    "seeAlso": [
+      "tahpanhes"
+    ]
   },
   {
     "id": "wilderness-of-sinai",
@@ -783,7 +792,10 @@
       "nameEn": "South Sinai",
       "country": "이집트",
       "note": "지역의 대표점이며 특정 유적이 아니다."
-    }
+    },
+    "seeAlso": [
+      "mount-sinai"
+    ]
   },
   {
     "id": "wilderness-of-paran",

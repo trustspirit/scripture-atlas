@@ -1630,6 +1630,7 @@
     "nameKo": "구브로",
     "nameEn": "Cyprus",
     "kind": "region",
+    "collection": "nt",
     "coord": [
       33,
       35
@@ -1671,6 +1672,7 @@
     "nameKo": "마게도냐",
     "nameEn": "Macedonia",
     "kind": "region",
+    "collection": "nt",
     "coord": [
       22.52105,
       40.754669

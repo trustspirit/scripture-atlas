@@ -8,13 +8,16 @@
  * - Selecting a place shows the view it can be seen in (unless the patch names the view).
  * - A journey that cannot be drawn in the resulting view is closed (the place card stays).
  * - The Lehi bridge state ends on the map or when a journey is selected.
- * - Opening a different journey closes the open place card, unless the same update picks a place;
- *   picking a place inside the open journey keeps the journey.
+ * - Picking a journey closes the open place card, unless the same update picks a place — also when it
+ *   is the journey already open (a stop's card, then the journey again from the list, ruler or search);
+ *   picking a place while a journey is open keeps the journey. Every non-null selectedJourneyId in a
+ *   patch is a pick: the history restore (ui/backstack.js) names the place in the same patch.
  */
 export function surfacePatch(next, patch, prev, ctx) {
   const out = {};
-  if ('selectedJourneyId' in patch && next.selectedJourneyId && next.selectedJourneyId !== prev.selectedJourneyId
-    && !('selectedPlaceId' in patch) && next.selectedPlaceId) out.selectedPlaceId = null;
+  if ('selectedJourneyId' in patch && next.selectedJourneyId && !('selectedPlaceId' in patch) && next.selectedPlaceId) {
+    out.selectedPlaceId = null;
+  }
   let surface = next.surface;
   if ('selectedJourneyId' in patch && next.selectedJourneyId) {
     const view = ctx.journeyView(next.selectedJourneyId);

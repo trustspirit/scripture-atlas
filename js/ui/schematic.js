@@ -108,6 +108,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // The plate is a fixed-shape drawing: one grid unit is ASPECT times wider than tall at every size,
   // so it is only ever scaled uniformly (never stretched to the free area).
   const ASPECT = 1.1;
+  const SIDE_PANEL_W = 230; // the legend's width beside the plate, with its margin
+  const LITE_PLATE_W = 480;
   const MAX_ZOOM = 2.2; // a played journey is fitted up to this zoom
   let view = { ...IDENTITY }; // zoom/pan over the 1× fit (core/zoom.js)
   let autoFit = false; // the view was set by a played journey (undone when it closes)
@@ -143,6 +145,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     // phones: the origin chip of a landfall gets its own row under the banners
     if (m && arrival && bannerH) bannerH += 52;
     let zoomRow = false;
+    let narrowSide = false;
     if (m) {
       // phones (parked d): the plate takes nearly the whole width; only the caption line is kept clear
       FL = 8; FR = W - 8; FT = Math.max(pad.top + 58, bannerH ? pad.top + 60 + bannerH : 0); FB = H - pad.bottom - Math.max(30, caption.offsetHeight + 14);
@@ -151,7 +154,10 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const ZB = 44 + 10;
       if ((FB - FT) - ZB >= (FR - FL) / ASPECT) { zoomRow = true; FB -= ZB; } else FR -= ZB;
     } else {
-      const quietRight = cardOpen || !!s0.selectedJourneyId;
+      // the legend and the 높낮이 inset need ~230px beside the plate: on a narrower map (a tablet held
+      // upright) they are left out rather than laid over the plate (review 43b M-3), and the plate takes the room
+      narrowSide = Math.min(290, (W - pad.left - pad.right) * 0.28) < SIDE_PANEL_W;
+      const quietRight = cardOpen || !!s0.selectedJourneyId || narrowSide;
       FL = pad.left + Math.min(110, Math.max(70, (W - pad.left) * 0.09));
       FR = W - pad.right - (quietRight ? 70 : Math.min(290, (W - pad.left - pad.right) * 0.28));
       FT = pad.top + 60 + bannerH; FB = H - pad.bottom - 64;
@@ -179,21 +185,26 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const k = view.k;
     return {
       L: k * base.L + view.tx, R: k * base.R + view.tx, T: k * base.T + view.ty, B: k * base.B + view.ty,
-      W, H, m, pad, k, base, free, zoomed: k > 1.01, lite: m && k < 2, zoomRow,
+      W, H, m, pad, k, base, free, zoomed: k > 1.01, zoomRow, narrowSide,
+      // compact: drawn as on a phone (its lettering positions, sizes and short names) — phones, and a plate
+      // fitted under ~480px wide (a tablet held upright, review 43b M-3: region names ran into each other).
+      // By the 1× fit, so zooming never moves the lettering. lite: fewer words, until zoomed in.
+      c: m || base.R - base.L < LITE_PLATE_W,
+      lite: (m || base.R - base.L < LITE_PLATE_W) && k < 2,
     };
   }
 
   const X = (x) => area.L + (x / 100) * (area.R - area.L);
   const Y = (y) => area.T + (y / 100) * (area.B - area.T);
   const P = ([x, y]) => [X(x), Y(y)];
-  const nodeXY = (n) => [X(area.m && n.mx != null ? n.mx : n.x), Y(area.m && n.my != null ? n.my : n.y)];
+  const nodeXY = (n) => [X(area.c && n.mx != null ? n.mx : n.x), Y(area.c && n.my != null ? n.my : n.y)];
 
   // ---------- static plate ----------
   function drawBase() {
     const A = area;
     const g = s('g', { class: 'sch-base', 'aria-hidden': 'true' });
-    const sc = A.m ? 0.8 : 1;
-    const rfs = A.m ? 11 : 13;
+    const sc = A.c ? 0.8 : 1;
+    const rfs = A.c ? 11 : 13;
     const landPts = closedCurve(sch.shapes.land).map(P);
     const landD = dOf(landPts, true);
     const defs = s('defs', {}, [
@@ -233,7 +244,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     for (const lb of sch.labels || []) {
       const refs = (lb.refs || []).join('; ');
       if (lb.kind === 'region') {
-        const x = X(A.m && lb.mx != null ? lb.mx : lb.x), y = Y(A.m && lb.my != null ? lb.my : lb.y);
+        const x = X(A.c && lb.mx != null ? lb.mx : lb.x), y = Y(A.c && lb.my != null ? lb.my : lb.y);
         const extra = A.lite ? '' : [lb.sub, refs].filter(Boolean).join(' · ');
         g.append(s('text', { x, y, class: 'sch-reg sch-lbl', 'font-size': rfs + 1, fill: '#555', 'letter-spacing': '.38em' }, [
           t(lb.text), extra ? tspan(extra, { 'font-weight': 500, fill: '#666', 'font-size': rfs - 2, 'letter-spacing': 0, dx: 8 }) : null,
@@ -247,11 +258,11 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         g.append(s('text', { transform: `translate(${X(lb.x)} ${Y(lb.y)}) rotate(-90)`, 'text-anchor': 'middle', 'font-size': rfs + 1, fill: SEA, 'font-weight': 700, 'letter-spacing': '.45em', class: 'sch-sea' }, [
           t(lb.text), A.lite ? null : tspan(refs, { 'font-weight': 500, 'letter-spacing': 0, 'font-size': rfs - 1, dx: 10 }),
         ]));
-      } else if (lb.kind === 'neck' && !(A.m && journey)) {
+      } else if (lb.kind === 'neck' && !(A.c && journey)) {
         const [fx, fy] = P(lb.from);
-        const tx = X(lb.x) - (A.m ? X(lb.x) - X(lb.from[0] + 4.5) : 0);
+        const tx = X(lb.x) - (A.c ? X(lb.x) - X(lb.from[0] + 4.5) : 0);
         g.append(s('path', { d: `M${fx} ${fy} H${tx}`, stroke: '#555' }));
-        if (A.m) {
+        if (A.c) {
           g.append(s('text', { x: tx + 4, y: fy + 4, class: 'sch-reg sch-lbl', 'font-size': rfs, fill: '#333' }, [t(`${lb.text} · ${refs}`)]));
         } else {
           g.append(s('text', { x: tx + 6, y: fy - 3, class: 'sch-reg sch-lbl', 'font-size': rfs, 'letter-spacing': '.2em', fill: '#333' }, [t(lb.text)]),
@@ -309,12 +320,12 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // ---------- place nodes ----------
   function drawNodes(ctx) {
     const A = area;
-    const fs = A.m ? 12 : 14;
+    const fs = A.c ? 12 : 14;
     const g = s('g', { class: 'sch-nodes' });
     for (const n of sch.nodes) {
       const id = n.placeId;
       const place = index.placeById.get(id);
-      const name = (A.m && n.mlabel) || n.label || (place ? place.nameKo : id);
+      const name = (A.c && n.mlabel) || n.label || (place ? place.nameKo : id);
       const stopSteps = ctx.stopSteps.get(id);
       const isStop = !!stopSteps;
       if (n.kind === 'way' && !isStop && !ctx.focusRel.has(id) && ctx.focus !== id) continue;
@@ -354,7 +365,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       if (showLabel) {
         const land = n.kind === 'land' && !isStop;
         const off = isStop ? 18 : isFocus ? 22 : land ? 0 : 13;
-        const side = (A.m && n.mside) || n.side || 'r';
+        const side = (A.c && n.mside) || n.side || 'r';
         let anchor = side === 'l' ? 'end' : side === 'b' ? 'middle' : 'start';
         let lx = side === 'l' ? cx - off : side === 'b' ? cx : cx + off;
         let ly = side === 'b' ? cy + off + 8 : cy;
@@ -371,12 +382,14 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         if (showRef) kids.push(tspan(n.refs.join('; '), { 'font-size': fs - 3, 'font-weight': 500, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
         const hasSub = !!n.sub && !A.lite && !isStop;
         // settleLabels() may move it to another side (or quiet it) when it lands on other lettering
-        const movable = !(A.m && isFocus) && !hasSub;
+        // the chosen place's name too: on a small plate its numbered relation markers and the region names
+        // crowd it (final review M7), so it takes the clearest side like any other name
+        const movable = !hasSub;
         const pri = isStop || isFocus ? 5 : n.kind === 'way' ? 0 : n.disputed ? 1 : land ? 2 : n.kind === 'city' ? 4 : 3;
         grp.append(s('text', {
           x: lx, y: ly + size * 0.36, class: 'sch-lbl', 'text-anchor': anchor, 'font-size': size, 'font-weight': weight, fill: colr,
           'letter-spacing': land ? '.22em' : null, opacity: dim ? 0.45 : 1,
-          'data-lbl': movable ? [fmt(cx), fmt(cy), off, land ? 1 : 0, side, pri, fmt(size * 0.36)].join(' ') : null,
+          'data-lbl': movable ? [fmt(cx), fmt(cy), off, land ? 1 : 0, A.m && isFocus ? 'b' : side, pri, fmt(size * 0.36), isFocus ? 1 : 0].join(' ') : null,
         }, kids));
         if (hasSub) {
           grp.append(s('text', { x: lx, y: ly + size * 0.36 + 15, class: 'sch-lbl', 'text-anchor': anchor, 'font-size': fs - 2, 'font-weight': 600, fill: '#555', 'letter-spacing': '.15em', opacity: dim ? 0.45 : 1 }, [t(n.sub)]));
@@ -458,7 +471,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         if (isFeature) { mx += 24; } else { const f = 0.6 - 0.1 * (k + 1); mx = fx + (ox - fx) * Math.max(0.25, f); my = fy + (oy - fy) * Math.max(0.25, f); }
       }
       markers.push([mx, my]);
-      g.append(s('g', { transform: `translate(${mx} ${my})` }, [
+      g.append(s('g', { transform: `translate(${mx} ${my})`, 'data-line': isFeature ? null : [fx, fy, ox, oy].map(fmt).join(' ') }, [
         s('rect', { x: -10, y: -10, width: 20, height: 20, fill: r.disputed ? '#fff' : '#111', stroke: '#111', 'stroke-dasharray': r.disputed ? '3 2' : null }),
         s('text', { y: 4.5, 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 700, fill: r.disputed ? '#111' : '#fff' }, [t(i + 1)]),
       ]));
@@ -741,6 +754,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     }
     placeOverlays(ctx);
     settleLabels();
+    if (layers.rel) settleMarkers();
     if (layers.journey) placeTags();
     if (layers.all) placeTitles();
     // A running leg animation keeps going: its next frame redraws the (new) journey layer.
@@ -757,7 +771,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const svgBox = svg.getBoundingClientRect();
     const rel = (r) => ({ x: r.left - svgBox.left, y: r.top - svgBox.top, width: r.width, height: r.height });
     const obstacles = [];
-    for (const n of svg.querySelectorAll('.sch-nodes text, .sch-badge, .sch-reg')) {
+    for (const n of svg.querySelectorAll('.sch-nodes text, .sch-badge, .sch-reg, .sch-sea')) { // seas too (Task 47 review m-2)
       const r = n.getBoundingClientRect();
       if (r.width && r.height) obstacles.push(box(rel(r)));
     }
@@ -795,6 +809,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
    * (estimated or a waypoint, with a symbol of its own) still crowded below LABEL_QUIET_K waits for a closer zoom.
    */
   const LABEL_SIDES = ['r', 'l', 'b', 't'];
+  const FOCUS_SIDES = [...LABEL_SIDES, 'bl', 'br', 'tl', 'tr'];
+  const FOCUS_NUDGE = [0, -6, 6, -12, 12]; // px up or down a side may shift for the chosen place's name
   const LABEL_SIDE_COST = 40; // px² of overlap a name would rather take than leave its own side
   const LABEL_QUIET_K = 1.6;
   function settleLabels() {
@@ -804,11 +820,14 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const rel = (r, p = 0) => ({ l: r.left - sb.left - p, t: r.top - sb.top - p, r: r.right - sb.left + p, b: r.bottom - sb.top + p });
     const mine = new Set(lbls);
     const fixed = [...overlayBoxes()];
+    const seas = []; // sea names (lettered down the plate's sides): a name keeps a clear gap from them
     for (const n of svg.querySelectorAll('text')) {
       if (mine.has(n)) continue;
       const r = n.getBoundingClientRect();
-      if (r.width && r.height) fixed.push(rel(r, 1));
+      if (r.width && r.height) (n.classList.contains('sch-sea') ? seas : fixed).push(rel(r, n.classList.contains('sch-sea') ? 5 : 1));
     }
+    // numbered relation markers of the chosen place (their digits alone are smaller than the square)
+    for (const m of svg.querySelectorAll('.sch-rel rect')) { const r = m.getBoundingClientRect(); if (r.width) fixed.push(rel(r, 2)); }
     const glyphs = []; // place symbols, each owned by its node
     for (const g of svg.querySelectorAll('.sch-nodes .sch-node')) {
       for (const c of g.children) {
@@ -819,8 +838,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     }
     const ov = (a, o) => Math.max(0, Math.min(a.r, o.r) - Math.max(a.l, o.l)) * Math.max(0, Math.min(a.b, o.b) - Math.max(a.t, o.t));
     const items = lbls.map((el, i) => {
-      const [cx, cy, off, land, side, pri, base] = el.dataset.lbl.split(' ');
-      return { el, i, cx: +cx, cy: +cy, off: +off, land: land === '1', side, pri: +pri, base: +base };
+      const [cx, cy, off, land, side, pri, base, focus] = el.dataset.lbl.split(' ');
+      return { el, i, cx: +cx, cy: +cy, off: +off, land: land === '1', side, pri: +pri, base: +base, focus: focus === '1' };
     }).sort((a, b) => b.pri - a.pri || a.i - b.i);
     const placed = [];
     for (const it of items) {
@@ -834,6 +853,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         const { cx, cy, off } = it;
         if (side === 'b') return { x: cx, y: cy + off + 8, a: 'middle' };
         if (side === 't') return { x: cx, y: cy - off - 8, a: 'middle' };
+        // corners (the chosen place only): below or above, beside the dot
+        if (side.length === 2) return { x: side[1] === 'l' ? cx - off * 0.6 : cx + off * 0.6, y: side[0] === 'b' ? cy + off + 4 : cy - off - 4, a: side[1] === 'l' ? 'end' : 'start' };
         const dx = it.land ? 0 : off; // land names are lettered at the point
         return side === 'l' ? { x: cx - dx, y: cy, a: 'end' } : { x: cx + dx, y: cy, a: 'start' };
       };
@@ -844,18 +865,22 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const crowd = (b) => {
         let c = 0;
         for (const o of placed) c += ov(b, o) * 3;
-        for (const o of fixed) c += ov(b, o) * 2;
+        // the chosen place's name has the most sides to try: it keeps off all plate lettering
+        for (const o of fixed) c += ov(b, o) * (it.focus ? 20 : 2);
+        for (const o of seas) c += ov(b, o) * 20;
         for (const o of glyphs) if (o.g !== g) c += ov(b, o) * 2;
         const out = Math.max(0, 4 - b.l) + Math.max(0, b.r - (area.W - 4)) + Math.max(0, 4 - b.t) + Math.max(0, b.b - (area.H - 4));
         return c + out * bb.height * 4;
       };
       const pick = (w) => {
         let best = null;
-        for (const side of [it.side, ...LABEL_SIDES.filter(x => x !== it.side)]) {
-          const p = at(side), b = boxAt(p, w), c = crowd(b);
-          const cost = c + (side === it.side ? 0 : LABEL_SIDE_COST);
-          if (!best || cost < best.cost) best = { cost, c, p, b };
-          if (cost === 0) break;
+        outer: for (const side of [it.side, ...(it.focus ? FOCUS_SIDES : LABEL_SIDES).filter(x => x !== it.side)]) {
+          for (const dy of it.focus ? FOCUS_NUDGE : [0]) {
+            const p0 = at(side), p = { ...p0, y: p0.y + dy }, b = boxAt(p, w), c = crowd(b);
+            const cost = c + (side === it.side ? 0 : LABEL_SIDE_COST) + Math.abs(dy);
+            if (!best || cost < best.cost) best = { cost, c, p, b };
+            if (c === 0) break outer;
+          }
         }
         return best;
       };
@@ -867,12 +892,52 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const area0 = (best.b.r - best.b.l) * (best.b.b - best.b.t);
       // phones: the overview has no room for two names in one place — any name still crowded there (not a
       // stop or the chosen place) waits for a closer zoom too (UI audit, finding 10)
-      const quiet = (it.pri <= 1 && !it.land) || (area.m && it.pri <= 4);
-      if (quiet && area.k < LABEL_QUIET_K && best.c > (area.m ? 0.04 : 0.3) * area0) { el.setAttribute('display', 'none'); continue; }
+      const quiet = (it.pri <= 1 && !it.land) || (area.c && it.pri <= 4);
+      if (quiet && area.k < LABEL_QUIET_K && best.c > (area.c ? 0.04 : 0.3) * area0) { el.setAttribute('display', 'none'); continue; }
       el.setAttribute('x', fmt(best.p.x));
       el.setAttribute('y', fmt(best.p.y + it.base));
       el.setAttribute('text-anchor', best.p.a);
       placed.push(best.b);
+    }
+  }
+
+  /**
+   * Numbered relation markers on a small plate: one lying on the chosen place's name, on its crosshair or
+   * on another marker slides along its line to a clear spot, or steps aside (final review M7: on a phone
+   * the markers sat close round the place, over its name and over each other).
+   */
+  function settleMarkers() {
+    const name = svg.querySelector('.sch-node.is-focus text');
+    const sb = svg.getBoundingClientRect();
+    const nb = name && name.getAttribute('display') !== 'none' ? name.getBoundingClientRect() : null;
+    const lab = nb ? { l: nb.left - sb.left - 3, t: nb.top - sb.top - 3, r: nb.right - sb.left + 3, b: nb.bottom - sb.top + 3 } : null;
+    const box = (x, y) => ({ l: x - 11, t: y - 11, r: x + 11, b: y + 11 });
+    const meets = (a, b) => !!b && a.l < b.r && b.l < a.r && a.t < b.b && b.t < a.b;
+    const ms = [...layers.rel.querySelectorAll('g[transform]')].map(g => {
+      const m = /translate\(([-\d.]+)[ ,]+([-\d.]+)\)/.exec(g.getAttribute('transform'));
+      return { g, x: +m[1], y: +m[2], line: g.dataset.line ? g.dataset.line.split(' ').map(Number) : null };
+    });
+    const withLine = ms.find(m => m.line);
+    const centre = withLine ? [withLine.line[0], withLine.line[1]] : null;
+    const RING = 22; // the crosshair (r 13, ticks to 19) and a marker's half width
+    const settled = [];
+    const bad = (x, y) => meets(box(x, y), lab) || (centre && Math.hypot(centre[0] - x, centre[1] - y) < RING + 4)
+      || settled.some(o => Math.hypot(o.x - x, o.y - y) < 23);
+    // other lettering on the plate (region names, the strip, seas): kept clear when there is a spot for it
+    const texts = [...svg.querySelectorAll('text')].filter(t => !layers.rel.contains(t) && t.getAttribute('display') !== 'none')
+      .map(t => t.getBoundingClientRect()).filter(r => r.width && r.height)
+      .map(r => ({ l: r.left - sb.left, t: r.top - sb.top, r: r.right - sb.left, b: r.bottom - sb.top }));
+    const onText = (x, y) => texts.some(t => meets(box(x, y), t));
+    const inside = ([x, y]) => x > 12 && y > 12 && x < area.W - 12 && y < area.H - 12;
+    for (const m of ms) {
+      if (bad(m.x, m.y) || onText(m.x, m.y)) {
+        const aside = [24, 36, 48].flatMap(r => Array.from({ length: 8 }, (_, i) => [m.x + r * Math.cos(i * Math.PI / 4), m.y + r * Math.sin(i * Math.PI / 4)]));
+        const along = m.line ? [0.7, 0.8, 0.9, 0.5, 0.4, 0.95].map(f => [m.line[0] + (m.line[2] - m.line[0]) * f, m.line[1] + (m.line[3] - m.line[1]) * f]) : [];
+        const spots = [[m.x, m.y], ...along, ...aside].filter(inside);
+        const spot = spots.find(([x, y]) => !bad(x, y) && !onText(x, y)) || spots.find(([x, y]) => !bad(x, y));
+        if (spot) { [m.x, m.y] = spot; m.g.setAttribute('transform', `translate(${fmt(m.x)} ${fmt(m.y)})`); }
+      }
+      settled.push(m);
     }
   }
 
@@ -942,7 +1007,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     placeOrigin();
     const A = area;
     // With the card open the free area is too narrow for the side panels: they would cover the plate.
-    const showSide = !A.m && !ctx.journeyShown && !ctx.focus && document.documentElement.dataset.place !== 'true';
+    const showSide = !A.m && !A.narrowSide && !ctx.journeyShown && !ctx.focus && document.documentElement.dataset.place !== 'true';
     legend.hidden = !showSide;
     inset.hidden = !(showSide && store.get().view !== 'journeys');
     Object.assign(legend.style, { right: `${A.pad.right + 16}px`, bottom: `${A.pad.bottom + 16}px` });

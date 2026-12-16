@@ -70,13 +70,32 @@ export function placeItems(index, placeId, state) {
   };
 }
 
-/** Collection id of the first passing linked item: events (by year) > journeys > hymns > saints. */
-export function placeCollection(index, ds, placeId, state) {
+const EVERYTHING = { collections: { has: () => true }, yearRange: null };
+export const linkedCount = (items) => items.events.length + items.journeys.length + items.hymns.length + items.saints.length;
+
+/**
+ * A place no item names, listed on its own (final review M9): a place an official Church map features
+ * (Task 20 B, e.g. 사해, 갈릴리, 마게도냐) carries the `collection` of that map. It shows while its collection is
+ * on and no era is chosen — it has no date of its own, so an era leaves it out. A place that names nothing and
+ * has no `collection` stays off the lists and the map (it is reached only through 함께 보기).
+ */
+export function listedOnItsOwn(index, place, state) {
+  if (!place || !place.collection || state.yearRange || !state.collections.has(place.collection)) return false;
+  return linkedCount(placeItems(index, place.id, EVERYTHING)) === 0;
+}
+
+/**
+ * Collection id of the first passing linked item: events (by year) > journeys > hymns > saints; for a place
+ * listed on its own, its `collection`.
+ */
+export function placeCollection(index, placeId, state) {
   const { events, journeys, hymns, saints } = placeItems(index, placeId, state);
   if (events.length) return events[0].collection;
   if (journeys.length) return journeys[0].collection;
   if (hymns.length) return 'hymns';
   if (saints.length) return 'saints';
+  const place = index.placeById.get(placeId);
+  if (listedOnItsOwn(index, place, state)) return place.collection;
   return null;
 }
 
@@ -114,8 +133,8 @@ export function visiblePlaces(index, ds, state) {
   const unmapped = [];
   for (const place of ds.places) {
     const items = placeItems(index, place.id, state);
-    const linked = items.events.length + items.journeys.length + items.hymns.length + items.saints.length;
-    if (!linked || !matchesQuery(place, items, state.query || '')) continue;
+    if (!linkedCount(items) && !listedOnItsOwn(index, place, state)) continue;
+    if (!matchesQuery(place, items, state.query || '')) continue;
     (place.coord ? mapped : unmapped).push(place);
   }
   return { mapped, unmapped };

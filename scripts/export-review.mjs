@@ -16,7 +16,9 @@ const placesByRegion = await Promise.all(DATA_FILES.places.map(async p => {
 }));
 ds.places = placesByRegion.flat();
 
-const md = buildReview(ds, ds.collections, { generated: new Date().toISOString().slice(0, 10) });
+// the date on the reader's own calendar (toISOString is UTC: a day behind in Korea until 9 a.m.)
+const localDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const md = buildReview(ds, ds.collections, { generated: localDate(new Date()) });
 const targets = [join(root, 'review.md'), join(root, '.superpowers/sdd/2026-12-13-scripture-atlas-v1/review.md')];
 for (const t of targets) { mkdirSync(dirname(t), { recursive: true }); writeFileSync(t, md); }
 console.log(`review.md: ${md.length} chars, ${md.split('\n').length} lines`);

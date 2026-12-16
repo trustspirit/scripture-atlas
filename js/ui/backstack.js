@@ -25,19 +25,52 @@ export function mountBackStack({ store, index, sch, ctx }) {
   let trail = [0];
   let cur = BASE_SNAP;
   let curBridge = null;
-  let pending = null; // {at, timer}: stepping back with history.go, waiting for its popstate
+  let curDup = false; // the current entry is a remade copy of the one below it (see remake)
+  let pending = null; // {at, timer, push?}: stepping back with history.go, waiting for its popstate
   let dirty = false;
   let applying = false;
+  // Forward entries left by a Back: the highest entry index this page wrote (review 43b M-2)
+  let top = 0;
+  // The entry under the current one, when the current one was pushed with no user activation (a deep link
+  // at boot, the start drawer opened by itself): Chrome lets Back skip such an entry and leave the app, so
+  // it is made again on the reader's first tap or key (review 43b M-4; see remake).
+  let unactivated = null;
 
   const now = () => snapOf(store.get(), list.isOpen());
+  const activeNow = () => !(typeof navigator !== 'undefined' && navigator.userActivation) || navigator.userActivation.isActive;
   function write(op, snap, nextTrail) {
     const s = store.get();
     const st = entry(snap, nextTrail, s);
-    if (op === 'push') history.pushState(st, '', urlFor(s));
-    else history.replaceState(st, '', urlFor(s));
+    if (op === 'push') {
+      unactivated = activeNow() ? null : { snap: cur, bridge: curBridge };
+      history.pushState(st, '', urlFor(s));
+    } else history.replaceState(st, '', urlFor(s));
     trail = nextTrail;
+    top = op === 'push' ? nextTrail.length - 1 : Math.max(top, nextTrail.length - 1);
     cur = snap;
     curBridge = s.bridge || null;
+    curDup = false;
+  }
+  const snapUrl = (snap) => hashFor({ surface: snap.surface, selectedJourneyId: snap.journey, selectedPlaceId: snap.place })
+    || `${location.pathname}${location.search}`;
+
+  /**
+   * The reader's first tap or key: an entry pushed with no user activation is pushed again, now with it.
+   * The entry it stood on is rewritten as a copy of the one below (`dup`), so the stack reads
+   * [below, below (copy), current]; Back from the copy steps over the original (popstate below).
+   */
+  function remake() {
+    if (!unactivated || pending || applying || !activeNow()) return;
+    const n = trail.length - 1;
+    const below = unactivated;
+    unactivated = null;
+    if (n < 1) return;
+    const s = store.get();
+    history.replaceState({ ...entry(below.snap, trail.slice(0, n), { bridge: below.bridge }), dup: true }, '', snapUrl(below.snap));
+    history.pushState(entry(cur, trail, s), '', urlFor(s));
+  }
+  for (const type of ['pointerup', 'touchend', 'keydown']) {
+    addEventListener(type, (e) => { if (e.isTrusted && !(type === 'keydown' && e.key === 'Escape')) remake(); }, { capture: true });
   }
 
   // ---- start: a linked layer sits over a bare-map entry; a reload keeps the trail it had ----
@@ -65,6 +98,14 @@ export function mountBackStack({ store, index, sch, ctx }) {
       if ((s.bridge || null) !== curBridge) write('replace', snap, trail);
       return;
     }
+    const n = trail.length - 1;
+    if (plan.op === 'replace' && n > 0 && n < top) {
+      // entries ahead (Forward) remember what this entry used to be: step back one and push over it instead,
+      // which drops them (review 43b M-2: Back, then another journey, then Forward reopened the old one)
+      pending = { at: n - 1, push: true, timer: setTimeout(settle, 800) };
+      history.go(-1);
+      return;
+    }
     if (plan.op !== 'go') { write(plan.op, snap, plan.trail); return; }
     // step back over the closed layers; the popstate it causes is ours (below), and `next` is written there
     pending = { at: plan.at, timer: setTimeout(settle, 800) };
@@ -75,11 +116,17 @@ export function mountBackStack({ store, index, sch, ctx }) {
     if (!pending) return;
     clearTimeout(pending.timer);
     const at = st && st.atlas ? st.n : pending.at;
+    const push = !!pending.push;
     pending = null;
     // no popstate in time (a slow device): the step went to `at` all the same (review M-5)
-    const base = st && st.atlas && Array.isArray(st.trail) ? st.trail.slice(0, at) : trail.slice(0, at);
+    const base = st && st.atlas && Array.isArray(st.trail) ? st.trail.slice(0, at + (push ? 1 : 0)) : trail.slice(0, at + (push ? 1 : 0));
     const snap = now();
-    write('replace', snap, [...base, depthOf(snap)]);
+    if (push) {
+      // back on the entry below: keep it, and put what is open now over it (Forward entries dropped)
+      if (st && st.atlas && st.snap) { cur = st.snap; curBridge = st.bridge || null; }
+      trail = base;
+      write('push', snap, [...base, depthOf(snap)]);
+    } else write('replace', snap, [...base, depthOf(snap)]);
     if (dirty) { dirty = false; sync(); }
   }
 
@@ -116,6 +163,11 @@ export function mountBackStack({ store, index, sch, ctx }) {
     }
     let snap;
     const fromN = trail.length - 1;
+    const leftDup = curDup;
+    curDup = !!(st && st.dup);
+    unactivated = null;
+    // Back from a remade copy onto the entry it copies (remake): nothing changes, so it is one Back more
+    if (leftDup && st && st.atlas && st.snap && st.n === fromN && sameSnap(st.snap, cur)) { history.back(); return; }
     if (st && st.atlas && st.snap) {
       snap = st.snap;
       if (st.load !== LOAD && st.n < fromN) {
@@ -138,6 +190,7 @@ export function mountBackStack({ store, index, sch, ctx }) {
     if (!sameSnap(real, snap) || !(st && st.atlas)) {
       write('replace', real, refitTrail(trail, depthOf(real)));
     } else { cur = real; curBridge = store.get().bridge || null; }
+    top = Math.max(top, fromN);
   });
 
   return {

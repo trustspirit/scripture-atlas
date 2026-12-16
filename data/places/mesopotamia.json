@@ -284,7 +284,10 @@
       "nameEn": "Nineveh (Tell Kuyunjik)",
       "country": "이라크",
       "note": "티그리스 강 건너 모술 맞은편."
-    }
+    },
+    "seeAlso": [
+      "assyria"
+    ]
   },
   {
     "id": "chebar",
@@ -672,13 +675,17 @@
       "nameEn": "Northern Iraq",
       "country": "이라크",
       "note": "지역의 대표점이며 특정 유적이 아니다."
-    }
+    },
+    "seeAlso": [
+      "nineveh"
+    ]
   },
   {
     "id": "ashur",
     "nameKo": "앗수르 (도성)",
     "nameEn": "Ashur (city)",
     "kind": "city",
+    "collection": "ot",
     "coord": [
       43.2625,
       35.456667

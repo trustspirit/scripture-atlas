@@ -5458,6 +5458,7 @@
     "nameKo": "탑스필드",
     "nameEn": "Topsfield, Massachusetts",
     "kind": "city",
+    "collection": "history",
     "coord": [
       -70.95,
       42.6375
@@ -5496,6 +5497,7 @@
     "nameKo": "길섬",
     "nameEn": "Gilsum, New Hampshire",
     "kind": "city",
+    "collection": "history",
     "coord": [
       -72.26277778,
       43.04833333
@@ -5531,9 +5533,10 @@
   },
   {
     "id": "tunbridge-vt",
-    "nameKo": "턴브릿지",
+    "nameKo": "턴브리지",
     "nameEn": "Tunbridge, Vermont",
     "kind": "city",
+    "collection": "history",
     "coord": [
       -72.51027778,
       43.88472222
@@ -5547,7 +5550,7 @@
         "file": "Tunbridge vermont town office 20040926.jpg",
         "author": "Redjar",
         "license": "CC BY-SA 2.0",
-        "caption": "턴브릿지 타운 사무소 (1904년 건축)"
+        "caption": "턴브리지 타운 사무소 (1904년 건축)"
       }
     ],
     "sources": [
@@ -5572,6 +5575,7 @@
     "nameKo": "사우스베인브릿지",
     "nameEn": "South Bainbridge, New York",
     "kind": "city",
+    "collection": "history",
     "coord": [
       -75.52583333,
       42.22888889
@@ -5614,6 +5618,7 @@
     "nameKo": "멘돈",
     "nameEn": "Mendon, New York",
     "kind": "city",
+    "collection": "history",
     "coord": [
       -77.50444444,
       42.99777778
@@ -5652,6 +5657,7 @@
     "nameKo": "몬트로즈",
     "nameEn": "Montrose, Iowa",
     "kind": "city",
+    "collection": "history",
     "coord": [
       -91.41583333,
       40.52583333
@@ -5807,7 +5813,7 @@
   },
   {
     "id": "dewitt-mo",
-    "nameKo": "디윗 (드윗)",
+    "nameKo": "드윗",
     "nameEn": "De Witt, Missouri",
     "kind": "city",
     "coord": [
@@ -5838,7 +5844,7 @@
       }
     ],
     "modern": {
-      "nameKo": "디윗",
+      "nameKo": "드윗",
       "nameEn": "De Witt",
       "country": "미국",
       "note": "미주리주 캐럴군"
@@ -6013,6 +6019,7 @@
     "nameKo": "포트 홀",
     "nameEn": "Fort Hall, Idaho",
     "kind": "city",
+    "collection": "history",
     "coord": [
       -112.6347,
       43.0201
@@ -6051,6 +6058,7 @@
     "nameKo": "샌버나디노",
     "nameEn": "San Bernardino, California",
     "kind": "city",
+    "collection": "history",
     "coord": [
       -117.29222222,
       34.10416667

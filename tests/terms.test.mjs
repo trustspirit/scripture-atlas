@@ -69,6 +69,11 @@ test('aliases map old spellings to official forms and never to themselves', () =
   assert.equal(normalizeQuery('긴네렛 바다'), '갈릴리 바다');
   assert.equal(normalizeQuery('엘라 골짜기'), '아세가');
   assert.equal(normalizeQuery('에스드랠론'), '이스르엘');
+  // other spellings in Church materials (Task 20 review M5 / §4, Task 45 review M9)
+  assert.equal(normalizeQuery('예르바부에나'), '여바부에나');
+  assert.equal(normalizeQuery('후안 페르난데스 제도'), '후안페르난데스 제도');
+  assert.equal(normalizeQuery('디윗'), '드윗');
+  assert.equal(normalizeQuery('턴브릿지'), '턴브리지');
 });
 
 const ds = {

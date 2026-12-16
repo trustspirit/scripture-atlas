@@ -209,12 +209,37 @@ const LABEL_COLOR = ['match', ['get', 'lab'], 'water', WATER, 'region', '#6B706F
 // drop out and fade back in and moved the selected name to another side.
 const SELECTED = ['boolean', ['feature-state', 'selected'], false];
 const FALLBACK = ['boolean', ['feature-state', 'fallback'], false];
+// A neighbour's name drawn inside the selected place's ring (final review M3: 「소라」 in Jerusalem's ring at
+// z7). The ring takes no part in collision (that would re-run it on every selection), so such a name is
+// faded by feature-state instead, and only while it sits in the ring.
+const IN_RING = ['boolean', ['feature-state', 'inRing'], false];
+const RING_PX = 14; // the crosshair's ring (glyphs.js 'focus': r13; its thin ticks reach 19 and may be crossed)
+// Ring samples: the centre, r 7 and r 14. A label's collision box is its glyphs plus text-padding, so a
+// box query over the ring's square also caught names beside it (Task 47 review I-1: 실로, 헤브론, 욥바 at
+// Jerusalem z6): only a name whose box holds a point inside the ring is faded.
+const RING_SAMPLES = [[0, 0], ...[7, 14].flatMap(r => Array.from({ length: r === 7 ? 8 : 16 }, (_, i) => {
+  const a = (i / (r === 7 ? 8 : 16)) * 2 * Math.PI;
+  return [r * Math.cos(a), r * Math.sin(a)];
+}))];
+/** Ids of other places whose drawn name lies over the selected place's ring at screen point p. */
+function namesInRing(map, p, id) {
+  const R = RING_PX;
+  const other = (g) => g.id !== undefined && g.id !== id;
+  // one box query first: most of the time no other name is near
+  if (!map.queryRenderedFeatures([[p.x - R, p.y - R], [p.x + R, p.y + R]], { layers: ['places-label'] }).some(other)) return [];
+  const ids = new Set();
+  for (const [dx, dy] of RING_SAMPLES) {
+    for (const g of map.queryRenderedFeatures([p.x + dx, p.y + dy], { layers: ['places-label'] })) if (other(g)) ids.add(g.id);
+  }
+  return [...ids];
+}
 // Selected name: ink on a paper-white, wider halo. Paint only, so its glyphs, size and side stay put.
 const LABEL_PAINT = {
   'text-color': ['case', SELECTED, INK, LABEL_COLOR],
   'text-halo-color': ['case', SELECTED, PAPER, SEA_HALO],
   'text-halo-width': ['case', SELECTED, 3.2, 2.2],
   'text-halo-blur': 0,
+  'text-opacity': ['case', IN_RING, 0, 1],
 };
 
 function addPlaceLayers(map) {
@@ -298,6 +323,14 @@ function addPlaceLayers(map) {
   });
 }
 
+/** Fades the names in `ids` (drawn inside the selected place's ring) and shows again the ones that left it. */
+function setRingClear(map, st, ids) {
+  const next = new Set(ids);
+  for (const n of st.inRing || []) if (!next.has(n)) map.setFeatureState({ source: 'places', id: n }, { inRing: false });
+  for (const n of next) if (!(st.inRing || new Set()).has(n)) map.setFeatureState({ source: 'places', id: n }, { inRing: true });
+  st.inRing = next;
+}
+
 /** Writes the selection into feature-state (ring, label emphasis, stop names) and settles the fallback name. */
 function applySelection(map) {
   const st = stateOf(map);
@@ -332,6 +365,7 @@ function refreshFallback(map) {
 function refreshFallbackNow(map) {
   const st = stateOf(map);
   const id = st.shownId;
+  if (!id && st.inRing && st.inRing.size && map.getSource('places')) setRingClear(map, st, []);
   if (!id || !map.getLayer('places-label')) return;
   const key = { source: 'places', id };
   const current = !!map.getFeatureState(key).fallback;
@@ -356,6 +390,7 @@ function refreshFallbackNow(map) {
     const coverId = cover ? cover.id : null;
     if (st.cover !== coverId) { st.cover = coverId; applyBadgeSelection(map); }
   }
+  setRingClear(map, st, journey || !onScreen ? [] : namesInRing(map, p, id));
   const belowMinzoom = !journey && map.getZoom() < (f.properties.mz || 0);
   const fallback = fallbackFor({ selected: true, namesHidden, placed, onScreen, current, belowMinzoom });
   if (fallback !== current) map.setFeatureState(key, { fallback });
@@ -363,7 +398,8 @@ function refreshFallbackNow(map) {
 
 const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
 // The fallback name layer holds an invisible name for every place; only a shown one is a hit.
-const shownHit = (f) => f.layer.id !== 'places-selected-label' || !!(f.state && f.state.selected && f.state.fallback);
+const shownHit = (f) => (f.layer.id !== 'places-selected-label' || !!(f.state && f.state.selected && f.state.fallback))
+  && !(f.layer.id === 'places-label' && f.state && f.state.inRing);
 const TOL_MOUSE = 12;
 const TOL_TOUCH = 22;
 const CLUSTER_ZOOM_STEP = 2;
@@ -762,8 +798,10 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
           ['get', 'name']],
         'text-font': FONT_BOLD,
         'text-size': ['interpolate', ['linear'], ['zoom'], 3, 13, 8, 14.5],
-        'text-variable-anchor': ['left', 'right', 'top', 'bottom', 'top-left', 'bottom-right'],
-        'text-radial-offset': ['+', 0.9, ['*', ['get', 'w'], 0.035]],
+        // sides tried in order, each at the badge's radial offset; a stop near a screen edge tries the side
+        // facing in first and the side facing out last (Task 47 review: on a phone 「샤론 … 외 2곳 출발」 and
+        // 「카테지 … 외 3곳 도착」 ran off the map)
+        'text-variable-anchor-offset': BADGE_LABEL_OFFSETS,
         'text-justify': 'auto',
         'text-allow-overlap': false,
         'text-padding': 2,
@@ -784,6 +822,38 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
 }
 const BADGE_SEL = ['boolean', ['feature-state', 'sel'], false];
 
+// Stop-name sides (text-variable-anchor-offset). The radial offset grows with the badge's pill width w
+// (0.9 + 0.035·w em), stepped every 8 px of w since an offset collection is a literal.
+const BADGE_SIDES = {
+  '': ['left', 'right', 'top', 'bottom', 'top-left', 'bottom-right'],
+  e: ['right', 'top', 'bottom', 'bottom-right', 'left', 'top-left'], // near the right edge: name to the west
+  w: ['left', 'top', 'bottom', 'top-left', 'right', 'bottom-right'], // near the left edge: name to the east
+};
+const SIDE_DIR = { left: [1, 0], right: [-1, 0], top: [0, 1], bottom: [0, -1], 'top-left': [Math.SQRT1_2, Math.SQRT1_2], 'bottom-right': [-Math.SQRT1_2, -Math.SQRT1_2] };
+const sideOffsets = (order, w) => {
+  const r = 0.9 + 0.035 * w;
+  return ['literal', order.flatMap(a => [a, SIDE_DIR[a].map(d => Math.round(d * r * 100) / 100)])];
+};
+const BADGE_W_STEPS = Array.from({ length: 14 }, (_, i) => 22 + i * 8); // 22 … 126 px
+const byWidth = (order) => ['step', ['get', 'w'], sideOffsets(order, BADGE_W_STEPS[0] + 4),
+  ...BADGE_W_STEPS.slice(1).flatMap(w => [w, sideOffsets(order, w + 4)])];
+const BADGE_LABEL_OFFSETS = ['match', ['get', 'edge'], 'e', byWidth(BADGE_SIDES.e), 'w', byWidth(BADGE_SIDES.w), byWidth(BADGE_SIDES[''])];
+const BADGE_TEXT_PX = 14.5;
+
+/**
+ * Which screen edge a stop name would run past from badge b at screen x (px): 'e' | 'w' | ''.
+ * The name's width is estimated (one em a Hangul letter; the 출발/도착 tag at 0.82).
+ */
+function edgeOf(x, b, tag, w, width) {
+  if (x === undefined || !width) return '';
+  const r = (0.9 + 0.035 * w) * BADGE_TEXT_PX;
+  const len = (String(b.name || '').length + (tag ? 2 + tag.length * 0.82 : 0)) * BADGE_TEXT_PX * 0.92;
+  const roomE = width - 4 - x - r, roomW = x - r - 4;
+  if (len <= roomE && (len <= roomW || x < width / 2)) return roomW >= len ? '' : 'w';
+  if (len <= roomW) return 'e';
+  return roomW > roomE ? 'e' : 'w'; // fits neither side: the roomier one
+}
+
 /**
  * Numbered stop markers. `badges`: [{coord, placeId, name, label, steps, role, state}] where role ∈
  * start | end | startend | mid and state ∈ all | done | cur | todo. null clears.
@@ -791,6 +861,7 @@ const BADGE_SEL = ['boolean', ['feature-state', 'sel'], false];
 export function setJourneyBadges(map, badges) {
   const st = stateOf(map);
   const color = st.journeyColor || INK;
+  const width = map.getCanvas().clientWidth;
   const fc = {
     type: 'FeatureCollection',
     features: (badges || []).map((b, i) => {
@@ -804,6 +875,7 @@ export function setJourneyBadges(map, badges) {
         geometry: { type: 'Point', coordinates: b.coord },
         properties: {
           placeId: b.placeId, members: `|${(b.members || [b.placeId]).join('|')}|`, name: b.name, label: b.label, steps: JSON.stringify(b.steps), state: b.state, tag, w,
+          edge: edgeOf(b.x, b, tag, w, width),
           icon: `atl:${square ? 'badge-sq' : 'badge'}:${fill}:${w}`,
           // Lower rank = placed first: current, then start/end, then the rest in order.
           rank: b.state === 'cur' ? -2 : square ? -1 : i,

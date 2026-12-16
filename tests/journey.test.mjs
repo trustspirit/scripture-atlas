@@ -201,12 +201,18 @@ test('legs after an antimeridian crossing continue from the unwrapped longitude'
   assert.equal(segs.at(-1).coords.at(-1)[0], 200);
 });
 
+test('legApproximate: a leg no source gives the way of is drawn dashed, the next leg is not (Task 45 review)', () => {
+  const placeById = new Map([['a', { id: 'a', coord: [0, 0], certainty: 'known' }], ['b', { id: 'b', coord: [1, 1], certainty: 'known' }], ['c', { id: 'c', coord: [2, 2], certainty: 'known' }]]);
+  const segs = journeySegments({ stops: [{ placeId: 'a', mode: 'land', legApproximate: true }, { placeId: 'b', mode: 'land' }, { placeId: 'c' }] }, placeById);
+  assert.deepEqual(segs.map(s => [s.index, s.dashed]), [[0, true], [1, false]]);
+});
+
 test('routeKey: the legend rows and note shown with a route (journey panel and player header)', () => {
   const segs = [
     { mode: 'land', dashed: false }, { mode: 'sea', dashed: false }, { mode: 'river', dashed: false }, { mode: 'land', dashed: true },
   ];
   assert.deepEqual(routeKey({ stops: [] }, segs), {
-    rows: [{ kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실' }],
+    rows: [{ kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실 · 길 미상' }],
     note: ROUTE_NOTE,
   });
   assert.deepEqual(routeKey({ stops: [] }, [{ mode: 'sea', dashed: false }], { crossing: true }).rows,

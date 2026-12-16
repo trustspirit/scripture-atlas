@@ -2955,7 +2955,10 @@
       "nameEn": "Tall el-Hammam",
       "country": "요르단",
       "note": "추정 위치. 사해 북동쪽 요단 골짜기."
-    }
+    },
+    "seeAlso": [
+      "plains-of-moab"
+    ]
   },
   {
     "id": "gilgal",
@@ -5598,8 +5601,7 @@
     "modern": {
       "nameKo": "요단 강",
       "nameEn": "Jordan River",
-      "country": "요르단 · 팔레스타인 (서안 지구)",
-      "note": "지도의 점은 여리고 맞은편 하류의 대표점이다."
+      "country": "요르단 · 팔레스타인 (서안 지구)"
     }
   },
   {
@@ -5791,13 +5793,17 @@
       "nameEn": "Jordan Valley, east bank",
       "country": "요르단",
       "note": "지역의 대표점이며 특정 유적이 아니다."
-    }
+    },
+    "seeAlso": [
+      "shittim"
+    ]
   },
   {
     "id": "carchemish",
     "nameKo": "갈그미스",
     "nameEn": "Carchemish",
     "kind": "city",
+    "collection": "ot",
     "coord": [
       38.015,
       36.829722
@@ -5844,6 +5850,7 @@
     "nameKo": "가나안",
     "nameEn": "Canaan",
     "kind": "region",
+    "collection": "ot",
     "coord": [
       35.333333,
       32.766667
@@ -5891,6 +5898,7 @@
     "nameKo": "벧산 (벧 스안)",
     "nameEn": "Beth-shan (Beth-shean)",
     "kind": "city",
+    "collection": "ot",
     "coord": [
       35.503056,
       32.503611
@@ -5936,6 +5944,7 @@
     "nameKo": "그리심 산",
     "nameEn": "Mount Gerizim",
     "kind": "mountain",
+    "collection": "ot",
     "coord": [
       35.272778,
       32.199444
@@ -5990,6 +5999,7 @@
     "nameKo": "그랄",
     "nameEn": "Gerar",
     "kind": "city",
+    "collection": "ot",
     "coord": [
       34.6065,
       31.3821
@@ -6083,6 +6093,7 @@
     "nameKo": "아스글론",
     "nameEn": "Ashkelon",
     "kind": "city",
+    "collection": "ot",
     "coord": [
       34.545833,
       31.663889
@@ -6179,10 +6190,12 @@
     "nameKo": "벳바게",
     "nameEn": "Bethphage",
     "kind": "city",
+    "collection": "nt",
     "coord": [
       35.250839,
       31.777619
     ],
+    "minzoom": 11,
     "certainty": "probable",
     "certaintyNote": "감람 산 동쪽 비탈의 마을. 지도의 점은 오늘날 벳바게 교회가 있는 전통적 위치다.",
     "summary": "예수님이 나귀를 타고 예루살렘에 들어가기 시작하신 마을.",
@@ -6222,6 +6235,7 @@
     "nameKo": "갈릴리 지방",
     "nameEn": "Galilee",
     "kind": "region",
+    "collection": "nt",
     "coord": [
       35.527,
       32.76
@@ -6315,10 +6329,12 @@
     "nameKo": "힌놈 계곡",
     "nameEn": "Valley of Hinnom",
     "kind": "site",
+    "collection": "ot",
     "coord": [
       35.228056,
       31.769167
     ],
+    "minzoom": 13,
     "certainty": "known",
     "summary": "예루살렘 서쪽과 남쪽을 두르는 골짜기. 몰렉 숭배가 행해진 곳.",
     "background": "성경 지도 12는 이 골짜기에서 어린이를 제물로 바치는 거짓 신 몰렉 예배가 행해졌다고 설명한다(왕하 23:10; 대하 28:3). 요시야 왕은 힌놈의 아들 골짜기의 도벳을 더럽게 하여 아무도 자녀를 몰렉에게 바치지 못하게 했다.",
@@ -6361,10 +6377,12 @@
     "nameKo": "헤롯의 궁전",
     "nameEn": "Herod's Palace",
     "kind": "site",
+    "collection": "nt",
     "coord": [
       35.228036,
       31.776083
     ],
+    "minzoom": 13,
     "certainty": "probable",
     "certaintyNote": "성경 지도 12는 예수께서 헤롯 앞으로 끌려오신 곳이 “아마” 이곳일 것이라고 설명한다.",
     "summary": "예루살렘 서쪽 언덕의 헤롯 대왕 궁전.",
@@ -6456,6 +6474,7 @@
     "nameKo": "사해(염해)",
     "nameEn": "Dead Sea (Salt Sea)",
     "kind": "sea",
+    "collection": "ot",
     "coord": [
       35.5,
       31.5
