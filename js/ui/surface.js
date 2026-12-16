@@ -1,9 +1,8 @@
 // Switching between the world map and the Book of Mormon schematic: zoom-through (cross-fade under
-// reduced motion), focus and announcement, URL hash + browser history, the one-time explainer and the
+// reduced motion), focus and announcement, the one-time explainer and the
 // Lehi bridge panel.
-import { parseHash, hashFor, placeCamera } from '../core/hash.js';
-import { settleInitial } from '../core/surface.js';
-import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf, bridgeFromHistory } from '../core/bridge.js';
+import { parseHash, placeCamera } from '../core/hash.js';
+import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf } from '../core/bridge.js';
 import { relativePadding } from '../map/map.js';
 import { mapPadding } from './layout.js';
 import { freeCamera, NO_PADDING } from '../core/padding.js';
@@ -89,7 +88,6 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   // where it was (or to the place/journey just chosen). Reduced motion: a plain cross-fade.
   const plate = view.root;
   let applied = null;
-  let fromHistory = false;
   let token = 0; // bumps on every switch: stale timers and animations stop
   let timers = [];
   let anim = null;
@@ -224,52 +222,17 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     if (s.surface === 'schematic' && s.bridge) later(ms, () => { const b = store.get().bridge; if (b) view.playArrival(b); });
   }
 
-  // ---------- URL hash + history ----------
-  function syncHash(s, surfaceChanged) {
-    const h = hashFor(s);
-    const cur = location.hash === '#' ? '' : location.hash;
-    if (h === cur) return;
-    const url = h || `${location.pathname}${location.search}`;
-    // the entry remembers a landfall on show, so Back/Forward bring it back (bridgeFromHistory)
-    const st = { surface: s.surface, bridge: s.bridge || null };
-    if (surfaceChanged && !fromHistory) history.pushState(st, '', url);
-    else history.replaceState(st, '', url);
-  }
-  addEventListener('popstate', (e) => {
-    const h = parseHash(location.hash);
-    fromHistory = true;
-    store.set({
-      surface: h.surface,
-      selectedPlaceId: h.placeId && index.placeById.has(h.placeId) ? h.placeId : null,
-      selectedJourneyId: h.journeyId && index.journeyById.has(h.journeyId) ? h.journeyId : null,
-      player: false, step: 0, bridge: bridgeFromHistory(e.state, h.surface, sch),
-    });
-    const fix = settleInitial(store.get(), ctx);
-    if (fix) store.set(fix);
-    fromHistory = false;
-  });
-
-  let lastKeys = null;
-  let lastBridge = store.get().bridge || null;
+  // (the URL hash and browser history: js/ui/backstack.js)
   store.subscribe((s) => {
     const changed = s.surface !== applied;
     // The Lehi landfall (ship + banner) lasts only while the bridge state is on the schematic.
     if (view.hasArrival() && (s.surface !== 'schematic' || !s.bridge)) view.endArrival();
     if (changed) applySurface(s);
     renderBanners(s);
-    const keys = [s.surface, s.selectedPlaceId, s.selectedJourneyId].join('|');
-    if (keys !== lastKeys) { syncHash(s, changed); lastKeys = keys; }
-    else if ((s.bridge || null) !== lastBridge && !fromHistory) {
-      // the landfall ended (or began) with the hash unchanged: this entry must not bring it back
-      history.replaceState({ ...(history.state || {}), surface: s.surface, bridge: s.bridge || null }, '', location.href);
-    }
-    lastBridge = s.bridge || null;
   });
   const s0 = store.get();
   applySurface(s0, { initial: true });
   renderBanners(s0);
-  lastKeys = [s0.surface, s0.selectedPlaceId, s0.selectedJourneyId].join('|');
-  history.replaceState({ surface: s0.surface }, '', hashFor(s0) || `${location.pathname}${location.search}`);
 
   return {
     /** Enter the schematic from the world map, unfolding from `lngLat` (the portal that was clicked). */

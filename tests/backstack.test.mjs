@@ -1,0 +1,55 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { snapOf, depthOf, sameSnap, planHistory, BASE_SNAP } from '../js/core/backstack.js';
+
+const S = (o = {}) => ({ surface: 'map', selectedJourneyId: null, selectedPlaceId: null, player: false, ...o });
+
+test('layers: one per open drawer, card, journey, player and the schematic', () => {
+  assert.equal(depthOf(snapOf(S())), 0);
+  assert.equal(depthOf(snapOf(S(), true)), 1);
+  assert.equal(depthOf(snapOf(S({ selectedPlaceId: 'jerusalem' }))), 1);
+  assert.equal(depthOf(snapOf(S({ selectedJourneyId: 'j' }))), 1);
+  assert.equal(depthOf(snapOf(S({ selectedJourneyId: 'j', player: true }))), 2);
+  assert.equal(depthOf(snapOf(S({ selectedJourneyId: 'j', selectedPlaceId: 'p' }))), 2);
+  assert.equal(depthOf(snapOf(S({ surface: 'schematic', selectedPlaceId: 'zarahemla' }))), 2);
+  // the player's stop is not a card
+  assert.equal(snapOf(S({ selectedJourneyId: 'j', player: true, selectedPlaceId: 'p' })).place, null);
+  // a player without a journey is nothing
+  assert.equal(depthOf(snapOf(S({ player: true }))), 0);
+  assert.ok(sameSnap(snapOf(S()), BASE_SNAP));
+});
+
+test('history plan: opening pushes, same depth replaces, closing steps back', () => {
+  const base = snapOf(S());
+  const card = snapOf(S({ selectedPlaceId: 'a' }));
+  assert.deepEqual(planHistory([0], base, base), { op: 'none' });
+  assert.deepEqual(planHistory([0], base, card), { op: 'push', trail: [0, 1] });
+  // place A → place B: the same entry
+  assert.deepEqual(planHistory([0, 1], card, snapOf(S({ selectedPlaceId: 'b' }))), { op: 'replace', trail: [0, 1] });
+  // card closed (✕, Esc): back to the bare map entry
+  assert.deepEqual(planHistory([0, 1], card, base), { op: 'go', delta: -1, at: 0, trail: [0] });
+  // journey → player → a stop's card (player gives way to the card): replaced, so Back goes to the journey
+  const pl = snapOf(S({ selectedJourneyId: 'j', player: true }));
+  const jc = snapOf(S({ selectedJourneyId: 'j', selectedPlaceId: 'p' }));
+  assert.deepEqual(planHistory([0, 1, 2], pl, jc), { op: 'replace', trail: [0, 1, 2] });
+});
+
+test('history plan: closing several layers at once steps back over all of them', () => {
+  const deep = snapOf(S({ selectedJourneyId: 'j', selectedPlaceId: 'p' }), true); // journey, card, drawer
+  // a pick in the drawer that leaves only a card: back to the first entry at least as deep (1)
+  assert.deepEqual(planHistory([0, 1, 2, 3], deep, snapOf(S({ selectedPlaceId: 'q' }))), { op: 'go', delta: -2, at: 1, trail: [0, 1] });
+  // everything closed: the bare map entry, never below it
+  assert.deepEqual(planHistory([0, 1, 2, 3], deep, snapOf(S())), { op: 'go', delta: -3, at: 0, trail: [0] });
+});
+
+test('history plan: a layered state never lands on the first entry', () => {
+  // the drawer's pick turns the drawer entry into the card's entry
+  assert.deepEqual(planHistory([0, 1], snapOf(S(), true), snapOf(S({ selectedPlaceId: 'a' }))), { op: 'replace', trail: [0, 1] });
+  // only one entry known (e.g. reloaded): a layered state is pushed over it
+  assert.deepEqual(planHistory([0], snapOf(S()), snapOf(S({ selectedJourneyId: 'j' }))), { op: 'push', trail: [0, 1] });
+  for (const trail of [[0, 1, 2], [0, 2, 3], [0, 1, 1, 3]]) {
+    const plan = planHistory(trail, snapOf(S({ selectedJourneyId: 'j', player: true, selectedPlaceId: null }), true), snapOf(S({ selectedPlaceId: 'x' })));
+    assert.ok(plan.op === 'push' || plan.trail.length >= 2, JSON.stringify({ trail, plan }));
+    assert.ok(plan.trail[0] === 0);
+  }
+});

@@ -13,10 +13,11 @@ const visible = (n) => n.getClientRects().length > 0 && getComputedStyle(n).visi
 
 /**
  * `stage` holds the drawer; `topbar` stays usable while it is open (search, 목록); `button` = 「목록」.
- * `head` = nodes for the drawer's head row (the 여정/장소 tabs); `onPick` runs after a pick closed it.
+ * `head` = nodes for the drawer's head row (the 여정/장소 tabs); `onPick` runs after a pick closed it;
+ * `onToggle` after it opened or closed (not by Back), for the Back stack (js/ui/backstack.js).
  * Returns {drawer, body, open, close, isOpen}.
  */
-export function mountListDrawer({ stage, topbar, button, head = [], store, search, onPick = () => {} }) {
+export function mountListDrawer({ stage, topbar, button, head = [], store, search, onPick = () => {}, onToggle = () => {} }) {
   const close = el('button', { class: 'ldr__close', type: 'button', 'aria-label': '목록 닫기' }, [el('span', { text: '닫기' })]);
   const body = el('div', { class: 'ldr__body' });
   const drawer = el('aside', { id: 'listdrawer', class: 'ldr', role: 'dialog', 'aria-label': '여정과 장소 목록', tabindex: '-1' }, [
@@ -41,7 +42,7 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
     for (const n of stage.children) if (n !== drawer && n !== scrim && !n.inert) { n.inert = true; inerted.push(n); }
   }
 
-  function open({ by = 'button', focus = true } = {}) {
+  function open({ by = 'button', focus = true, fromHistory = false } = {}) {
     if (!isMobile()) return;
     if (isOpen) { if (by === 'button') openedBy = 'button'; return; }
     isOpen = true;
@@ -53,45 +54,18 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
     button.setAttribute('aria-expanded', 'true');
     setInert(true);
     if (focus) drawer.focus({ preventScroll: true });
-    // one history entry for this layer (same URL): system Back closes the drawer
-    if (!entry) { history.pushState({ ...(history.state || {}), list: true }, '', location.href); entry = true; entryHref = location.href; }
-  }
-
-  // ---- history: the drawer is one layer of the Back stack ----
-  // `entry`: the drawer's own entry is the current one. Closing by Back consumes it; closing otherwise steps
-  // back over it (that pop is swallowed), except for a pick: the entry then becomes the entry of what the
-  // pick opened (the card or journey writes its hash onto it), so Back from there returns to before.
-  let entry = false;
-  let entryHref = '';
-  let swallow = 0;
-  addEventListener('popstate', (e) => {
-    if (swallow) { swallow--; e.stopImmediatePropagation(); return; }
-    if (entry && !(e.state && e.state.list)) {
-      entry = false;
-      e.stopImmediatePropagation(); // the layer under it (selection, surface) is unchanged
-      shut({ fromHistory: true });
-    }
-  });
-  function leaveEntry(keep) {
-    if (!entry) return;
-    entry = false;
-    // the URL changed meanwhile (a search left the open journey): stepping back would bring the old one back
-    if (keep || location.href !== entryHref) {
-      const { list, ...st } = history.state || {};
-      history.replaceState(st, '', location.href);
-    } else { swallow++; history.back(); }
+    if (!fromHistory) onToggle(); // one history entry for this layer (js/ui/backstack.js): system Back closes the drawer
   }
 
   /**
    * `restore`: put focus back where it was (default), or on 「목록」 when the drawer closed for a pick.
-   * `pick`: 'store' (the pick changed the selection: its history entry stays) or 'again' (a row already
-   * selected). A drawer the search box opened is dismissed (scrim, swipe, 닫기) without focusing the box
+   * `pick`: 'store' (the pick changed the selection) or 'again' (a row already selected). `fromHistory`:
+   * Back closed it (the Back stack already knows). A drawer the search box opened is dismissed (scrim, swipe, 닫기) without focusing the box
    * again, which would bring the phone keyboard back: the bar folds and focus goes to 「목록」.
    */
   function shut({ restore = true, pick = false, fromHistory = false, dismiss = false } = {}) {
     if (!isOpen) return;
     const bySearch = openedBy === 'search';
-    if (!fromHistory) leaveEntry(pick === 'store');
     isOpen = false;
     openedBy = null;
     delete document.documentElement.dataset.list;
@@ -106,6 +80,7 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
       to.focus({ preventScroll: true });
     }
     returnTo = null;
+    if (!fromHistory) onToggle();
   }
 
   button.addEventListener('click', () => (isOpen ? shut() : open()));
@@ -195,5 +170,5 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
 
   onMobileChange(() => { if (!isMobile()) shut({ restore: false }); });
 
-  return { drawer, body, open, close: shut, isOpen: () => isOpen };
+  return { drawer, body, open, close: shut, isOpen: () => isOpen, setOnToggle: (fn) => { onToggle = fn; } };
 }

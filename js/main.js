@@ -23,6 +23,7 @@ import { parseHash, placeCamera, linkedView } from './core/hash.js';
 import { importanceScores, placeTier } from './core/symbols.js';
 import { mountOfflineNote } from './ui/offline.js';
 import { mountListDrawer } from './ui/listdrawer.js';
+import { mountBackStack } from './ui/backstack.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -154,6 +155,10 @@ async function boot() {
     stage: $('stage'), topbar: $('topbar'), button: top.listBtn, search: top.search, store,
     head: [modesEl(ds, index, store, 'modes--drawer'), ...(sch ? [schRowEl('ldr__sch ldr__sch--head')] : [])], onPick: top.fold,
   });
+  // Back closes the innermost layer (drawer, card, player, journey, schematic), as Esc does
+  const back = mountBackStack({ store, index, sch, ctx: surfaceCtx });
+  back.setList(listDrawer);
+  listDrawer.setOnToggle(back.sync);
   browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail, openList: () => listDrawer.open() });
   renderRuler($('ruler'), ds, index, store);
   {
