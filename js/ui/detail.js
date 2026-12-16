@@ -212,14 +212,15 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
   }
   intro.push(el('dl', { class: 'pc-facts' }, rows));
   // 핵심 구절 (Task 36): the place's key verse(s), word for word from the Korean scriptures, as a pull-quote
-  // under the table; the reference links to the verse in 복음 자료실.
+  // under the table; the reference links to the verse in 복음 자료실. An excerpt (whole sentences of a longer
+  // verse) says so after the reference.
   const verses = keyVerses(place);
   if (verses.length) {
     intro.push(el('figure', { class: 'pc-verse' }, [
       el('figcaption', { class: 'pc-verse__k', text: '핵심 구절' }),
       ...verses.map(v => el('blockquote', { class: 'pc-verse__q', cite: v.url }, [
         el('p', { class: 'pc-verse__t', text: `“${v.text}”` }),
-        el('p', { class: 'pc-verse__r' }, [el('span', { text: '— ', 'aria-hidden': 'true' }), refEl(v.ref)]),
+        el('p', { class: 'pc-verse__r' }, [el('span', { text: '— ', 'aria-hidden': 'true' }), refEl(v.ref), v.excerpt ? el('span', { class: 'pc-verse__x', text: ' (절의 일부)' }) : null]),
       ])),
     ]));
   }

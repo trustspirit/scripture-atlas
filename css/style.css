@@ -415,6 +415,7 @@ html[data-place] #drawer { display: flex; }
 .pc-verse__q + .pc-verse__q { margin-top: 12px; }
 .pc-verse__t { margin: 0; font-size: 16.5px; font-weight: 500; line-height: 1.75; letter-spacing: -0.01em; text-indent: -0.45em; padding-left: 0.45em; word-break: keep-all; overflow-wrap: anywhere; }
 .pc-verse__r { margin: 4px 0 0; text-align: right; font-size: 14px; color: var(--grey); }
+.pc-verse__x { font-size: 13px; }
 .pc-verse__r .pc-ref--link { --c: var(--ink); border-bottom-width: 1px; }
 .pc-modern { display: grid; grid-template-columns: 52px 1fr; margin: 0 0 12px; padding: 12px 0; border-bottom: 1px dotted var(--hair); font-size: 14px; line-height: 1.55; }
 .pc-modern dt { font-weight: 700; color: var(--grey); font-size: 14px; padding-top: 1px; }

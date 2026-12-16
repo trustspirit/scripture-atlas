@@ -31,15 +31,23 @@ const decode = s => s.replace(/&(#x[0-9a-f]+|#\d+|\w+);/gi, (m, e) => {
   return ENTITIES[e.toLowerCase()] ?? m;
 });
 
-/** The plain text of verse `n` on a chapter page: verse number and footnote markers dropped, tags stripped. */
+/**
+ * The plain text of verse `n` on a chapter page: the verse number and the (empty) footnote markers
+ * `<sup class="marker">` dropped, other tags stripped with their text kept. Whitespace, &nbsp; included, is
+ * collapsed to single spaces, so a quote is compared by its words and their order, not by spacing runs (a
+ * missing space on the page, e.g. 대하 3:1 "예루살렘모리아", still shows as a difference). Throws when a
+ * marker carries text, so real superscript text is never silently dropped.
+ */
 export function verseFromHtml(html, n) {
   const m = new RegExp(`<p[^>]*\\bid="p${n}"[^>]*>([\\s\\S]*?)</p>`).exec(html);
   if (!m) return null;
-  return decode(m[1]
+  const body = m[1]
     .replace(/<span class="verse-number">[\s\S]*?<\/span>/g, '')
-    .replace(/<sup[^>]*>[\s\S]*?<\/sup>/g, '')
-    .replace(/<[^>]+>/g, ''))
-    .replace(/\s+/g, ' ').trim();
+    .replace(/<sup class="marker"[^>]*>([\s\S]*?)<\/sup>/g, (all, inner) => {
+      if (inner.replace(/<[^>]+>/g, '').trim()) throw new Error(`footnote marker with text in verse ${n}: ${inner}`);
+      return '';
+    });
+  return decode(body.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
 }
 
 /** The live Korean text of a reference of 1–2 verses in one chapter ("창 28:16–17"), verses joined by a space. */
