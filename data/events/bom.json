@@ -285,10 +285,11 @@
       34
     ],
     "circa": true,
-    "title": "제이라헤믈라가 불탐",
-    "text": "그리스도께서 십자가에 못 박히신 때 큰 폭풍이 일어나 제이라헤믈라 성에 불이 붙었다. 경전 안내서는 이를 3니파이 8:8, 24에 기록된 일로 정리한다.",
+    "title": "제이라헤믈라가 불타고 여러 성읍이 멸망함",
+    "text": "그리스도께서 십자가에 못 박히신 때, 제삼십사년 정월 사 일에 큰 폭풍과 태풍과 지진이 일어나 제이라헤믈라 성에 불이 붙었고, 모로나이 성은 깊은 바다로 가라앉았으며, 모로나이하 성이 있던 자리에는 큰 산이 생겼다. 이 일들은 대략 세 시간 동안 계속되었고, 이어 사흘 동안 온 지면에 캄캄한 어둠이 있었다. 어둠 속에서 들린 음성은 멸망한 성읍들을 하나하나 불렀으니, 불에 살라진 제이라헤믈라·예이코부갯·레이맨·야슈·갓·키시쿠멘, 가라앉은 모로나이·길갈·개디앤다이·개디옴나·야곱·김김노, 물이 올라와 덮은 오니하·모쿰·예루살렘, 흙으로 덮인 모로나이하이다. 이 성읍들은 지도에 따로 표시하지 않는다. 경전 안내서는 제이라헤믈라의 화재를 3니파이 8:8, 24에 기록된 일로 정리한다.",
     "refs": [
-      "3니 8:5–8"
+      "3니 8:5–23",
+      "3니 9:1–12"
     ],
     "sources": [
       {
@@ -296,14 +297,27 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/8?lang=kor"
       },
       {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
         "label": "교회 · 경전 안내서: 제이라헤믈라",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zarahemla?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제 3 니파이 8~11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/39?lang=kor"
       }
     ],
     "videos": [
       {
         "youtubeId": "Ivw8SfnkMTo",
         "title": "예수 그리스도께서 어둠 속에서 백성들에게 말씀하시다 | 제 3 니파이 8장 5절 ~ 10장 6절",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "naVjsVmlw40",
+        "title": "제 42 장: 그리스도께서 십자가에 달리실 때의 표적",
         "channel": "예수 그리스도 교회"
       }
     ]
@@ -2194,6 +2208,561 @@
       {
         "youtubeId": "SmAVk-mqcKs",
         "title": "제 25 장:라모나이 왕의 부친을 가르치는 아론",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-ship-built",
+    "placeId": "bountiful-arabia",
+    "collection": "bom",
+    "year": [
+      -592,
+      -591
+    ],
+    "circa": true,
+    "title": "풍요에서 배를 지음",
+    "text": "니파이가 풍요 땅에 여러 날 머문 뒤 주께서 그를 산으로 부르시어, 백성을 물 건너로 데려갈 배를 보여 주실 방식대로 지으라고 명하셨다. 니파이는 광석을 찾아 연장을 만들었고, 그가 배를 지을 수 있다고 믿지 않은 형들은 그를 바보라 하며 일하지 않으려 했다. 니파이가 하나님의 권능으로 충만하여 형들을 꾸짖은 뒤 그들도 함께 재목을 다듬었으며, 배는 사람들의 방식이 아닌 주께서 보여 주신 방식대로 완성되었다. 이튿날 일행은 식량과 씨앗을 싣고 약속의 땅을 향해 출항했다.",
+    "refs": [
+      "니전 17:7–18",
+      "니전 17:48–55",
+      "니전 18:1–8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/18?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 리하이의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-lehi?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 리하이, 니파이의 아버지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-father-of-nephi?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이전서 16~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/05?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "aoGnZLnBy-k",
+        "title": "[시즌1, 6편] 주께서 니파이에게 배를 지으라고 명하시다 | 니파이전서 17~18장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "h-Bmix1JzmI",
+        "title": "제 7 장: 배를 만듦",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-lehi-blessings-death",
+    "placeId": "land-of-first-inheritance",
+    "collection": "bom",
+    "year": [
+      -588,
+      -570
+    ],
+    "circa": true,
+    "title": "리하이의 마지막 축복과 죽음",
+    "text": "약속의 땅에서 노년에 이른 리하이는 아들들에게 주께서 그들을 예루살렘에서 인도해 내신 일과 물 위에서의 모반, 약속의 땅에 관해 말하고, 깨어나 티끌에서 일어나라고 권고했다. 그는 니파이의 음성에 귀 기울이라고 아들들에게 당부했고, 레이맨과 레뮤엘의 자녀들, 이스마엘의 아들들, 샘과 그 밖의 온 권속을 차례로 축복한 뒤 노쇠하여 죽어 장사되었다. 본문은 장소를 따로 밝히지 않으며, 일행이 처음 정착한 땅으로 표시한다.",
+    "refs": [
+      "니후 1:1–32",
+      "니후 4:3–12"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 리하이, 니파이의 아버지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-father-of-nephi?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이후서 1~2장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/06?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이후서 3~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/07?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "EN6GE1frsqk",
+        "title": "[시즌2, 1편] 리하이가 자신의 가족에게 마지막 축복을 주다 | 니파이후서 1~4장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-enos-prayer",
+    "placeId": null,
+    "collection": "bom",
+    "year": [
+      -420,
+      -420
+    ],
+    "circa": true,
+    "title": "이노스의 기도",
+    "text": "이노스는 숲에 짐승을 사냥하러 갔다가 아버지 야곱이 영생과 성도들의 기쁨에 관해 하던 말이 마음 깊이 스며들어, 무릎을 꿇고 온종일, 그리고 밤이 되어서도 자기 영혼을 위해 부르짖었다. 그의 죄가 사하여졌다는 음성을 듣고 어찌 그리 되었느냐고 묻자, 아직 보지 못한 그리스도를 믿는 신앙으로 말미암는다는 대답을 들었다. 그는 이어 니파이인과 레이맨인을 위해서도 간구했다. 본문은 숲의 위치를 밝히지 않는다.",
+    "refs": [
+      "이노 1:1–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이노스서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/enos/1?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 이노스서~몰몬의 말씀",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/16?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "siTnt-qKweA",
+        "title": "[시즌2, 7편] 이노스가 온 힘을 다해 기도하다 | 이노스서 1장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "coTcC4pvPzQ",
+        "title": "제 11 장: 이노스",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-burdens-light-helam",
+    "placeId": "land-of-helam",
+    "collection": "bom",
+    "year": [
+      -145,
+      -120
+    ],
+    "circa": true,
+    "title": "짐을 가볍게 하심과 앨마 백성의 탈출",
+    "text": "레이맨인 군대가 힐램 땅에 이르자 앨마는 백성에게 주를 기억하라고 권면했고, 그들은 레이맨인의 손에 스스로를 넘겼다. 레이맨인 왕은 노아 왕의 간악한 제사들의 지도자였던 앰율론에게 힐램 땅의 백성을 다스리게 했고, 앰율론은 앨마의 백성에게 부역을 지우며 기도하는 자를 죽이게 했다. 백성이 소리 내지 않고 마음을 쏟아 기도하자 주께서 그들의 짐을 가볍게 하시고 강하게 하셨으며, 마침내 레이맨인 감독자들을 깊이 잠들게 하여 그들을 광야로 이끌어 내셨다. 그들은 앨마의 골짜기를 거쳐 십이 일 만에 제이라헤믈라에 도착했다.",
+    "refs": [
+      "모사 23:25–39",
+      "모사 24:8–25"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/23?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/24?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앨마 일세",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/alma-the-elder?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 18~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/21?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "U8Uk9t6fBDw",
+        "title": "제 17 장: 앨마와 그의 백성들이 달아남",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "GucByHMeRn0",
+        "title": "주께서 림하이의 백성과 앨마의 백성을 구원하시다 | 모사이야서 21~24장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-alma-younger-converted",
+    "placeId": null,
+    "collection": "bom",
+    "year": [
+      -100,
+      -92
+    ],
+    "circa": true,
+    "title": "앨마 이세의 개심",
+    "text": "앨마의 아들 앨마는 모사이야의 아들들과 함께 은밀히 다니며 하나님의 교회를 무너뜨리려 했다. 주의 천사가 구름에 둘러싸인 듯 내려와 우레 같은 소리로 그를 부르고, 주께서 그 아버지의 기도를 들으셨다고 전했다. 말 못하게 되고 몸을 가누지 못한 앨마는 아버지 앞에 옮겨졌고, 제사들이 이틀 밤낮을 금식하며 기도한 뒤 일어나 자신이 영으로 났다고 증거했다. 그 뒤 앨마와 모사이야의 아들들은 그들이 교회에 입힌 피해를 보상하려 애쓰며 온 땅을 다니며 하나님의 말씀을 전했다. 본문은 천사가 나타난 곳을 밝히지 않는다.",
+    "refs": [
+      "모사 27:8–37",
+      "앨 36:6–27"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/27?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앨마, 앨마의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/alma-son-of-alma?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 암몬, 모사이야의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ammon-son-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 25~28장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/22?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "zBUW7RvH9bg",
+        "title": "[시즌3, 3편] 앨마 이세가 주께로 돌이키다 | 모사이야서 27장; 앨마서 36장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "FOnv_zq-xtY",
+        "title": "제 18 장: 앨마 이세가 회개함",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-lamoni-converted",
+    "placeId": "land-of-ishmael",
+    "collection": "bom",
+    "year": [
+      -90,
+      -90
+    ],
+    "circa": true,
+    "title": "라모나이 왕과 에이비시",
+    "text": "시부스 물가에서 왕의 양 떼를 지킨 암몬의 충실함을 전해 들은 라모나이 왕은 그를 위대한 영이라 생각했다. 암몬은 위대한 영이 곧 하나님이심을 밝히고 창조와 구속을 가르쳤고, 왕은 믿고 자비를 구하다가 죽은 듯 쓰러져 이틀 낮 이틀 밤을 누워 있었다. 일어난 왕은 구속주를 보았다고 증거했고 왕후와 암몬과 종들도 쓰러졌다. 부친의 시현으로 오래전에 주께 돌이켰던 레이맨인 여인 에이비시가 이를 백성에게 알렸고, 그녀가 왕후의 손을 잡자 왕후가 일어났다. 많은 백성이 믿고 침례를 받아 그들 가운데 교회가 세워졌다.",
+    "refs": [
+      "앨 18:1–43",
+      "앨 19:1–36"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 라모나이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lamoni?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 암몬, 모사이야의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ammon-son-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "Bm02q6gr2qg",
+        "title": "[시즌3, 6편] 암몬이 라모나이 왕을 섬기고 또한 가르치다 | 앨마서 17~19장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "7YZWGKkZOQQ",
+        "title": "제 23 장: 암몬, 위대한 종",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-ammonihah-martyrs",
+    "placeId": "ammonihah",
+    "collection": "bom",
+    "year": [
+      -82,
+      -81
+    ],
+    "circa": true,
+    "title": "앰몬아이하의 순교자들과 무너진 옥",
+    "text": "앰몬아이하 사람들은 하나님의 말씀을 믿는 자들의 아내와 자녀들과 거룩한 경전을 불에 던졌고, 앨마와 앰율레크를 끌어내 그 광경을 보게 했다. 앰율레크가 하나님의 권능으로 그들을 구하자고 하자 앨마는 영이 자신을 억제하신다며, 주께서 그들을 영광 중에 영접하신다고 말했다. 두 사람은 여러 날 결박되어 굶주리고 매를 맞았으나, 그리스도 안에 있는 신앙을 좇아 힘을 구하자 줄이 끊어지고 땅이 흔들려 감옥의 벽이 무너졌다. 그들을 친 대판사와 율법사들은 죽었고 앨마와 앰율레크는 상하지 않고 나왔다.",
+    "refs": [
+      "앨 14:8–29"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앰율레크",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amulek?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앨마, 앨마의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/alma-son-of-alma?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/26?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "lx24dz5Lu78",
+        "title": "[시즌3, 5편] 앨마와 앰율레크가 하나님의 권능으로 구출되다 | 앨마서 8~15장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-title-of-liberty",
+    "placeId": null,
+    "collection": "bom",
+    "year": [
+      -73,
+      -72
+    ],
+    "circa": true,
+    "title": "자유의 기치",
+    "text": "왕이 되려는 아맬리카이아와 그를 따르는 이반자들이 일어나자 니파이인 군대의 총사령관 모로나이는 자기 겉옷을 찢어 그 조각에 “우리의 하나님과 우리의 종교와 자유와 우리의 평화와 우리의 아내와 우리의 자녀를 기억하여”라고 쓰고 장대 끝에 매었으며, 이를 자유의 기치라 칭했다. 모로나이가 그것을 흔들며 기치를 지키기 원하는 자는 성약을 맺으라고 외치자, 백성들은 주를 저버리지 않겠다는 표시로 옷을 찢어 그의 발에 던졌다. 본문은 기치를 든 곳을 밝히지 않는다.",
+    "refs": [
+      "앨 46:1–28"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/46?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 자유의 기치",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/title-of-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모로나이, 대장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-captain?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아맬리카이아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amalickiah?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 43~52장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/33?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "PKjUDKuJqsk",
+        "title": "제 32 장: 모로나이 대장과 자유의 기치",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-sealing-power-nephi",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -21,
+      -20
+    ],
+    "circa": true,
+    "title": "니파이가 인봉 권능을 받음",
+    "text": "대판사의 죽음을 알린 뒤 백성이 흩어지자 힐라맨의 아들 니파이는 백성의 간악함을 깊이 생각하며 홀로 집으로 향했다. 그때 한 음성이 임하여, 지치지 않고 말씀을 전하며 자기 생명보다 주의 뜻을 구한 그를 축복하고, 땅에서 인봉하면 하늘에서도 인봉되는 권능을 그에게 주었다. 니파이는 집으로 가지 않고 흩어진 무리에게 돌아가 회개하지 않으면 멸망하리라고 외쳤으며, 사람들이 그를 옥에 던지려 하자 영이 그를 무리 가운데서 데려갔다. 니파이의 정원은 제이라헤믈라 성의 큰 시장으로 통하는 대로변에 있었다(힐 7:10).",
+    "refs": [
+      "힐 10:1–17",
+      "힐 7:10"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/10?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 인봉하다, 인봉",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/seal-sealing?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 힐라맨의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-helaman?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 힐라맨서 7~12장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/36?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "Dwl-fRN-wtI",
+        "title": "제 39 장: 니파이가 큰 권능을 얻음",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-sign-of-birth",
+    "placeId": null,
+    "collection": "bom",
+    "year": [
+      1,
+      1
+    ],
+    "circa": true,
+    "title": "그리스도 탄생의 표적 (밤이 없는 날)",
+    "text": "레이맨인 사무엘이 예언한 때가 지났다며 믿지 않는 자들이 정한 날까지 표적이 이루어지지 않으면 믿는 자들을 다 죽이기로 하자, 니파이의 아들 니파이는 온종일 땅에 엎드려 하나님께 부르짖었다. 주의 음성이 그에게 임했고, 그 말씀대로 해가 져도 어둡지 않아 밤새도록 한낮처럼 밝았다. 아침에 해가 다시 돋자 백성은 그날이 주가 나시는 날인 줄 알았고, 새 별이 나타났다. 본문은 이 일이 있던 곳을 밝히지 않는다.",
+    "refs": [
+      "3니 1:4–21",
+      "힐 14:2–5"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 니파이의 아들, 힐라맨의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-nephi-son-of-helaman?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 표적",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sign?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제 3 니파이 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/38?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "5AB66T1XdvY",
+        "title": "제 41 장: 그리스도 탄생의 징조",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-christ-appears-bountiful",
+    "placeId": "temple-bountiful",
+    "collection": "bom",
+    "year": [
+      34,
+      34
+    ],
+    "circa": true,
+    "title": "그리스도께서 풍요 땅 성전에 나타나심",
+    "text": "풍요 땅의 성전 주위에 모인 무리는 하늘에서 흰 옷을 입은 분이 내려와 그들 가운데 서시는 것을 보았고, 그분은 자신이 선지자들이 증거한 예수 그리스도라고 선포하셨다. 무리는 땅에 엎드렸다가 한 사람씩 나아가 그분의 옆구리와 손과 발의 못 자국을 만져 보았고, 모두 나아간 뒤 “호산나! 지극히 높으신 하나님의 이름에 복이 있도다!” 하고 외치며 그분의 발에 엎드려 경배했다. 그분은 니파이와 다른 이들을 불러 침례를 베풀 권능을 주시고 침례의 방식을 가르치셨다.",
+    "refs": [
+      "3니 11:8–41"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/11?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 니파이의 아들, 힐라맨의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-nephi-son-of-helaman?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제 3 니파이 8~11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/39?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "FPulNGOTGWE",
+        "title": "[시즌4, 1편] 예수 그리스도께서 고대 미대륙 백성들에게 나타나시다 | 제3 니파이 8장 ~ 11장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "K8bKORV5cTc",
+        "title": "제 43 장: 예수 그리스도께서 니파이인들에게 나타나심",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-children-blessed",
+    "placeId": "temple-bountiful",
+    "collection": "bom",
+    "year": [
+      34,
+      34
+    ],
+    "circa": true,
+    "title": "어린아이들을 축복하심",
+    "text": "예수께서는 병든 자들을 고치신 뒤 어린아이들을 데려오게 하셨고, 무리는 아이들을 그분 주위의 땅에 내려놓았다. 그분은 우시며 아이들을 하나씩 안아 축복하시고 그들을 위해 아버지께 기도하셨으며, 무리에게 어린 자들을 보라고 하셨다. 무리가 눈을 들어 보니 하늘이 열리고 천사들이 불 가운데 있는 것처럼 내려와 어린 자들을 둘러쌌고, 천사들이 그들에게 성역을 베풀었다.",
+    "refs": [
+      "3니 17:11–25"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/17?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제 3 니파이 17~19장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/41?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "bz_1i9VN5aw",
+        "title": "[시즌 4, 5편]예수 그리스도와 천사들이 연민을 가지고 성역을 베푸시다 | 제3 니파이 17장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "kxqjmgxtxzg",
+        "title": "제 44 장: 예수 그리스도께서 어린아이들을 축복하심",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-zion-society",
+    "placeId": null,
+    "collection": "bom",
+    "year": [
+      36,
+      110
+    ],
+    "circa": true,
+    "title": "그리스도 이후의 시온 사회",
+    "text": "제삼십육년에 니파이인과 레이맨인을 막론하고 온 땅의 백성이 주께로 돌이켰고, 다툼과 논쟁이 없이 모든 것을 공유하여 부한 자나 가난한 자, 매인 자나 자유로운 자가 없었다. 백성의 마음속에 거하는 하나님의 사랑으로 시기와 싸움과 거짓과 살인이 없었으며, “하나님의 손으로 창조된 모든 백성 중에서 이들보다 더 행복한 백성이 있을 수 없었더라.” 레이맨인이나 무슨무슨인이라는 구분도 없이 그들은 하나였고, 이 평화는 그리스도로부터 첫째 세대가 지나 백십 년에 이르기까지 이어졌다.",
+    "refs": [
+      "4니 1:1–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 4 니파이 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시온",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zion?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 제 3 니파이 27장~제 4 니파이",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/43?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "TX6GGBmmyiY",
+        "title": "제 48 장: 미대륙에 평화가 찾아옴",
         "channel": "예수 그리스도 교회"
       }
     ]
