@@ -83,6 +83,15 @@ test('opening another journey closes the open place card unless the same update 
 test('picking a place inside the open journey keeps the journey', () => {
   const prev = { ...base, selectedJourneyId: 'paul-journey-1', step: 1 };
   assert.deepEqual(run(prev, { selectedPlaceId: 'jerusalem', player: false }), {});
+  // steps and the player leave the card alone
   const again = { ...prev, selectedPlaceId: 'jerusalem' };
-  assert.deepEqual(run(again, { selectedJourneyId: 'paul-journey-1', step: 0 }), {});
+  assert.deepEqual(run(again, { step: 2 }), {});
+  assert.deepEqual(run(again, { player: true, step: 0 }), {});
+});
+
+test('picking the journey already open closes a stop card picked in it (owner rule, Task 47)', () => {
+  const again = { ...base, selectedJourneyId: 'paul-journey-1', step: 1, selectedPlaceId: 'jerusalem' };
+  assert.deepEqual(run(again, { selectedJourneyId: 'paul-journey-1', step: 0, player: false }), { selectedPlaceId: null });
+  // a history entry restoring both keeps both
+  assert.deepEqual(run(base, { selectedJourneyId: 'paul-journey-1', selectedPlaceId: 'jerusalem' }), {});
 });
