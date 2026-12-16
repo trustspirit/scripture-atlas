@@ -3,6 +3,7 @@ import { legOfError } from './journey.js';
 import { isReceivedRef } from './revelations.js';
 import { prophetErrors } from './prophets.js';
 import { womenErrors } from './women.js';
+import { parseJourneyDate } from './totals.js';
 import { proposalErrors } from './proposals.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
@@ -199,6 +200,29 @@ export function validate(ds) {
     // related: other journeys over the same ground (e.g. 아브라함서 and 창세기 tellings of Abraham's journey).
     if (j.related !== undefined && !(Array.isArray(j.related) && j.related.every(id => journeyIds.has(id) && id !== j.id))) {
       errs.push(`invalid related: journey ${j.id}`);
+    }
+    // dates (Task 17): [start, end] as "YYYY-MM-DD" or "YYYY-MM", within the journey's years; duration: a stated
+    // length ("약 6개월") shown as written. Either gives the header its duration.
+    if (j.dates !== undefined) {
+      const d = Array.isArray(j.dates) && j.dates.length === 2 ? j.dates.map(parseJourneyDate) : [];
+      const yearsOk = !Array.isArray(j.year) || d.every(x => x && x.y >= j.year[0] && x.y <= j.year[1]);
+      if (!(d.length === 2 && d.every(Boolean) && yearsOk && j.dates[0] <= j.dates[1])) errs.push(`invalid dates: journey ${j.id}`);
+    }
+    if (j.duration !== undefined && !isStr(j.duration)) errs.push(`invalid duration: journey ${j.id}`);
+    // distance: a length the text or sources state, shown as written instead of the drawn line's length;
+    // null: they state only part of the way, so no length is shown
+    if (j.distance !== undefined && j.distance !== null && !isStr(j.distance)) errs.push(`invalid distance: journey ${j.id}`);
+    // orderApproximate (Task 17): the sources do not fix the order of the stops (the Gospels differ).
+    if (j.orderApproximate !== undefined && j.orderApproximate !== true) errs.push(`invalid orderApproximate: journey ${j.id}`);
+    // alternates (Task 17): other routes scholars propose, drawn faint and never played.
+    if (j.alternates !== undefined) {
+      if (!Array.isArray(j.alternates) || !j.alternates.length) errs.push(`invalid alternates: journey ${j.id}`);
+      arr(j.alternates).forEach((a, k) => {
+        const ok = isObj(a) && isStr(a.nameKo) && Array.isArray(a.coords) && a.coords.length >= 2 && a.coords.every(isCoord)
+          && (a.note === undefined || isStr(a.note));
+        if (!ok) errs.push(`invalid alternate: ${j.id}#${k}`);
+        else checkSources(`${j.id}#alt${k}`, a.sources);
+      });
     }
     if (!Array.isArray(j.stops)) errs.push(`invalid stops in journey ${j.id}`);
     arr(j.stops).forEach((s, i) => {

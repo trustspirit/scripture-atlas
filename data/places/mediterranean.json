@@ -757,13 +757,21 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "기타 · Stock et al. 2016, Earth Surface Processes and Landforms: Roman harbour of Ephesus — 항구 분지·운하 시추 지점 좌표 (영문)",
+        "url": "https://doi.org/10.1002/esp.3914"
+      },
+      {
+        "label": "기타 · Wikipedia: Ephesus (항구의 퇴적, 영문)",
+        "url": "https://en.wikipedia.org/wiki/Ephesus"
       }
     ],
     "modern": {
       "nameKo": "에페소스 (유적)",
       "nameEn": "Ephesus",
       "country": "튀르키예",
-      "note": "셀추크 인근."
+      "note": "셀추크 인근. 바울 시대의 항구(도시 서쪽의 로마 항구 분지와 바다로 이어진 운하)는 카이스터 강(오늘날 작은 멘데레스 강)이 실어 온 토사로 메워져, 지금은 바다에서 약 5km 떨어진 내륙이다. 지도의 뱃길은 운하를 지나 이 옛 항구 분지에서 끝난다."
     }
   },
   {
@@ -803,12 +811,21 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "기타 · Pleiades: Delphinion (Miletos) (영문)",
+        "url": "https://pleiades.stoa.org/places/65156147"
+      },
+      {
+        "label": "기타 · Wikipedia: Miletus (항구와 퇴적, 델피니온은 사자 항구 동쪽 가장자리, 영문)",
+        "url": "https://en.wikipedia.org/wiki/Miletus"
       }
     ],
     "modern": {
       "nameKo": "밀레토스 (유적)",
       "nameEn": "Miletus",
-      "country": "튀르키예"
+      "country": "튀르키예",
+      "note": "바울 시대에는 만 남쪽 입구의 항구 도시였으나, 마이안드로스 강(오늘날 뷔윅 멘데레스 강)의 토사로 만이 메워져 유적은 지금 바다에서 약 10km 떨어진 내륙이다. 지도의 점은 옛 사자 항구 자리에 있다."
     }
   },
   {

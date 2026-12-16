@@ -105,6 +105,7 @@
   },
   {
     "id": "jesus-galilee-ministry",
+    "orderApproximate": true,
     "links": [
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 4장; 누가복음 4~5장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/05?lang=kor"},
       {"label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 8장; 마가복음 2~4장; 누가복음 7장", "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/09?lang=kor"},
@@ -309,6 +310,10 @@
       {
         "label": "교회 · 복음 자료실: 마가복음 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gospels (복음서의 순서는 저자마다 다름)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gospels?lang=eng"
       },
       {
         "label": "교회 · 경전 안내서: 갈릴리",
@@ -1354,7 +1359,9 @@
           "sea",
           "sea",
           "sea",
-          "sea"
+          "sea",
+          "sea",
+          "land"
         ],
         "legNote": "겐그레아에서 배를 탐 (행 18:18)",
         "via": [
@@ -1375,7 +1382,9 @@
           [26.1, 37.75],
           [26.6, 37.85],
           [27.0, 37.88],
-          [27.22, 37.94]
+          [27.22, 37.94],
+          [27.3248, 37.9466],
+          [27.3331, 37.9425]
         ]
       },
       {
@@ -1383,7 +1392,12 @@
         "eventId": "paul2-ephesus",
         "note": "에베소 회당에서 강론 (행 18:19–21)",
         "mode": "sea",
+        "modes": ["land", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea"],
         "via": [
+          [27.3331, 37.9425],
+          [27.3248, 37.9466],
+          [27.27, 37.93],
+          [27.25, 37.88],
           [27.12, 37.8],
           [27.1, 37.72],
           [27.07, 37.697],
@@ -1734,7 +1748,9 @@
         "note": "에베소 장로들에게 작별 설교 (행 20:15–38)",
         "mode": "sea",
         "via": [
-          [27.15, 37.45],
+          [27.19, 37.535],
+          [27.13, 37.52],
+          [27.1, 37.45],
           [27.12, 37.15],
           [27.18, 36.97],
           [27.4, 36.93],
@@ -2175,6 +2191,7 @@
         "eventId": "john-on-patmos",
         "note": "밧모 섬에서 계시를 받음 (계 1:9–11)",
         "mode": "sea",
+        "modes": ["sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "sea", "land"],
         "via": [
           [26.62, 37.45],
           [26.85, 37.6],
@@ -2183,7 +2200,9 @@
           [27.08, 37.72],
           [27.18, 37.8],
           [27.25, 37.88],
-          [27.27, 37.93]
+          [27.27, 37.93],
+          [27.3248, 37.9466],
+          [27.3331, 37.9425]
         ]
       },
       {

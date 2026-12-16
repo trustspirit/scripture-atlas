@@ -3,6 +3,7 @@
 import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection, relatedJourneys } from '../core/query.js';
 import { formatYear, formatSingleYear } from '../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../core/journey.js';
+import { journeyTotals } from '../core/totals.js';
 import { el, refEl } from './dom.js';
 import { routeKeyEl } from './routekey.js';
 import { sourceGroupsEl } from './sources.js';
@@ -478,8 +479,15 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
       el('h3', { class: 'sec-label' }, [el('span', { text: title }), count ? el('span', { class: 'sec-label__num num', text: String(count) }) : null]),
       ...kids,
     ]);
+    // other routes scholars propose (drawn faint on the map, never played), each with its note and sources
+    const alts = (j.alternates || []).map(a => el('div', { class: 'jd-alt', style: `--c:${color}` }, [
+      el('p', { class: 'jd-alt__h' }, [el('span', { class: 'ln ln--alt', 'aria-hidden': 'true' }), el('span', { text: a.nameKo })]),
+      a.note ? el('p', { class: 'jd-alt__nt', text: a.note }) : null,
+      sourceGroupsEl(a.sources, 'd-sources'),
+    ]));
     const body = [
       el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color))),
+      alts.length ? jsec('다른 학설 경로', '다른 학설', alts.length, alts) : null,
       alsoTold.length ? jsec('함께 보기', '함께 보기', alsoTold.length, alsoTold) : null,
       vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
       related ? jsec('관련 자료', '관련 자료', relatedCount(j.links), [related]) : null,
@@ -498,8 +506,11 @@ export function renderBrowse(root, ds, index, store, { map, sch = null }) {
     // the section nav sits right under the title; the summary and 여정 재생 are its first section
     const intro = el('div', { class: 'jd__intro', 'data-nav': '요약' }, [
       j.summary ? el('p', { class: 'jd__sum', text: j.summary }) : null,
+      j.orderApproximate ? el('p', { class: 'jd__order', text: '복음서마다 사건의 순서가 달라, 정거장의 순서는 대략적입니다.' }) : null,
+      // stop count, then the approximate length of the drawn route and the documented duration
       el('div', { class: 'jd__meta' }, [
         el('span', { text: `${j.stops.length}곳` }),
+        ...journeyTotals(j, segs).map(t => el('span', { class: 'num', text: t })),
       ]),
       play,
     ]);
