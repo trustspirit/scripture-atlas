@@ -8890,5 +8890,287 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/19-united-as-a-family?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-mesa-temple-1927",
+    "placeId": "mesa-az",
+    "collection": "history",
+    "year": [
+      1927,
+      1927
+    ],
+    "title": "애리조나 메사 성전 헌납",
+    "text": "1919년 10월 1일 건축 계획이 발표되고 1922년 4월 25일 기공식을 거친 애리조나 메사 성전이 1927년 10월 23일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 애리조나 메사 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/mesa-arizona-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-accra-temple-2004",
+    "placeId": "accra",
+    "collection": "history",
+    "year": [
+      2004,
+      2004
+    ],
+    "title": "가나 아크라 성전 헌납",
+    "text": "1998년 2월 16일 건축 계획이 발표되고 2001년 11월 16일 기공식을 거친 가나 아크라 성전이 2004년 1월 11일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 가나 아크라 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/accra-ghana-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 33장 “이 교회가 어떤 교회인가요?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/33-what-is-this-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-aba-temple-2005",
+    "placeId": "aba",
+    "collection": "history",
+    "year": [
+      2005,
+      2005
+    ],
+    "title": "나이지리아 아바 성전 헌납",
+    "text": "2000년 4월 2일 건축 계획이 발표되고 2002년 2월 23일 기공식을 거친 나이지리아 아바 성전이 2005년 8월 7일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 나이지리아 아바 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/aba-nigeria-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-tokyo-temple-1980",
+    "placeId": "tokyo",
+    "collection": "history",
+    "year": [
+      1980,
+      1980
+    ],
+    "title": "일본 도쿄 성전 헌납",
+    "text": "1975년 8월 9일 건축 계획이 발표되고 1978년 4월 10일 기공식을 거친 일본 도쿄 성전이 1980년 10월 27일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 일본 도쿄 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/tokyo-japan-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-mexico-city-temple-1983",
+    "placeId": "mexico-city",
+    "collection": "history",
+    "year": [
+      1983,
+      1983
+    ],
+    "title": "멕시코 멕시코시티 성전 헌납",
+    "text": "1976년 4월 3일 건축 계획이 발표되고 1979년 11월 25일 기공식을 거친 멕시코 멕시코시티 성전이 1983년 12월 2일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 멕시코 멕시코시티 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/mexico-city-mexico-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-manila-temple-1984",
+    "placeId": "manila-temple",
+    "collection": "history",
+    "year": [
+      1984,
+      1984
+    ],
+    "title": "필리핀 마닐라 성전 헌납",
+    "text": "1981년 4월 1일 건축 계획이 발표되고 1982년 8월 25일 기공식을 거친 필리핀 마닐라 성전이 1984년 9월 25일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 필리핀 마닐라 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/manila-philippines-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-johannesburg-temple-1985",
+    "placeId": "johannesburg",
+    "collection": "history",
+    "year": [
+      1985,
+      1985
+    ],
+    "title": "남아프리카공화국 요하네스버그 성전 헌납",
+    "text": "1981년 4월 1일 건축 계획이 발표되고 1982년 11월 27일 기공식을 거친 남아프리카공화국 요하네스버그 성전이 1985년 8월 24일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 남아프리카공화국 요하네스버그 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/johannesburg-south-africa-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 21장 “사랑의 씨앗”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/21-a-seed-of-love?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-hong-kong-temple-1996",
+    "placeId": "hong-kong",
+    "collection": "history",
+    "year": [
+      1996,
+      1996
+    ],
+    "title": "중국 홍콩 성전 헌납",
+    "text": "1992년 10월 3일 건축 계획이 발표되고 1994년 1월 22일 기공식을 거친 중국 홍콩 성전이 1996년 5월 26일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 중국 홍콩 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/hong-kong-china-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 29장 “하나의 대가족”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-palmyra-temple-2000",
+    "placeId": "sacred-grove",
+    "collection": "history",
+    "year": [
+      2000,
+      2000
+    ],
+    "title": "뉴욕 팔마이라 성전 헌납",
+    "text": "1999년 2월 21일 건축 계획이 발표되고 1999년 5월 25일 기공식을 거친 뉴욕 팔마이라 성전이 2000년 4월 6일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 뉴욕 팔마이라 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/palmyra-new-york-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-rome-temple-2019",
+    "placeId": "rome",
+    "collection": "history",
+    "year": [
+      2019,
+      2019
+    ],
+    "title": "이탈리아 로마 성전 헌납",
+    "text": "2008년 10월 4일 건축 계획이 발표되고 2010년 10월 23일 기공식을 거친 이탈리아 로마 성전이 2019년 3월 10일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 이탈리아 로마 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/rome-italy-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-new-zealand-temple-1958",
+    "placeId": "new-zealand-temple",
+    "collection": "history",
+    "year": [
+      1958,
+      1958
+    ],
+    "title": "뉴질랜드 해밀턴 성전 헌납",
+    "text": "1955년 2월 17일 건축 계획이 발표되고 1955년 12월 21일 기공식을 거친 뉴질랜드 해밀턴 성전이 1958년 4월 20일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 뉴질랜드 해밀턴 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/hamilton-new-zealand-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-london-temple-1958",
+    "placeId": "london",
+    "collection": "history",
+    "year": [
+      1958,
+      1958
+    ],
+    "title": "영국 런던 성전 헌납",
+    "text": "1953년 8월 10일 건축 계획이 발표되고 1955년 8월 27일 기공식을 거친 영국 런던 성전이 1958년 9월 7일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 영국 런던 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/london-england-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-nukualofa-temple-1983",
+    "placeId": "nukualofa",
+    "collection": "history",
+    "year": [
+      1983,
+      1983
+    ],
+    "title": "통가 누쿠알로파 성전 헌납",
+    "text": "1980년 4월 2일 건축 계획이 발표되고 1981년 2월 18일 기공식을 거친 통가 누쿠알로파 성전이 1983년 8월 9일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 통가 누쿠알로파 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/nuku'alofa-tonga-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kyiv-temple-2010",
+    "placeId": "kyiv",
+    "collection": "history",
+    "year": [
+      2010,
+      2010
+    ],
+    "title": "우크라이나 키이우 성전 헌납",
+    "text": "1998년 7월 20일 건축 계획이 발표되고 2007년 6월 23일 기공식을 거친 우크라이나 키이우 성전이 2010년 8월 29일 헌납되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 우크라이나 키이우 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/kyiv-ukraine-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-busan-temple-announced-2022",
+    "placeId": "busan-songdo",
+    "collection": "history",
+    "year": [
+      2022,
+      2022
+    ],
+    "title": "한국 부산 성전 건축 계획 발표",
+    "text": "2022년 10월 2일 한국 부산 성전 건축 계획이 발표되었다. 1952년 한국의 첫 침례가 이루어진 부산 송도 앞바다가 있는 도시다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 한국 부산 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/busan-korea-temple?lang=kor"
+      }
+    ]
   }
 ]

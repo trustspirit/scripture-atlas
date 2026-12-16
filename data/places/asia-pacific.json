@@ -2004,5 +2004,35 @@
       "country": "프랑스령 폴리네시아",
       "note": "소시에테 제도 리워드 제도"
     }
+  },
+  {
+    "id": "tokyo",
+    "nameKo": "도쿄",
+    "nameEn": "Tokyo",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      139.69167,
+      35.68944
+    ],
+    "certainty": "known",
+    "summary": "일본의 수도. 1980년 아시아의 첫 성전인 일본 도쿄 성전이 헌납된 곳.",
+    "background": "교회 성전 안내에 따르면 일본 도쿄 성전은 1975년 8월 9일 건축 계획이 발표되고 1978년 4월 10일 기공식을 거쳐 1980년 10월 27일 헌납되었으며, 2022년 7월 3일 재헌납되었다.",
+    "sources": [
+      {
+        "label": "교회 · 성전: 일본 도쿄 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/tokyo-japan-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Tokyo (Q1490)",
+        "url": "https://www.wikidata.org/wiki/Q1490"
+      }
+    ],
+    "modern": {
+      "nameKo": "도쿄",
+      "nameEn": "Tokyo",
+      "country": "일본",
+      "note": "일본의 수도."
+    }
   }
 ]

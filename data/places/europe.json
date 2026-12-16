@@ -1878,5 +1878,35 @@
       "country": "영국",
       "note": "잉글랜드 컴브리아주 (옛 웨스트모어랜드)."
     }
+  },
+  {
+    "id": "kyiv",
+    "nameKo": "키이우",
+    "nameEn": "Kyiv",
+    "kind": "city",
+    "temple": true,
+    "coord": [
+      30.52361,
+      50.45
+    ],
+    "certainty": "known",
+    "summary": "우크라이나의 수도. 2010년 우크라이나 키이우 성전이 헌납된 곳.",
+    "background": "교회 성전 안내에 따르면 우크라이나 키이우 성전은 1998년 7월 20일 건축 계획이 발표되고 2007년 6월 23일 기공식을 거쳐 2010년 8월 29일 헌납되었다.",
+    "sources": [
+      {
+        "label": "교회 · 성전: 우크라이나 키이우 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/kyiv-ukraine-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Kyiv (Q1899)",
+        "url": "https://www.wikidata.org/wiki/Q1899"
+      }
+    ],
+    "modern": {
+      "nameKo": "키이우",
+      "nameEn": "Kyiv",
+      "country": "우크라이나",
+      "note": "우크라이나의 수도."
+    }
   }
 ]
