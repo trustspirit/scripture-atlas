@@ -157,7 +157,7 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 #topbar { position: relative; display: flex; align-items: stretch; gap: 0; padding-right: 16px; background: var(--paper); z-index: 10; min-width: 0;
   border-bottom: 1px solid var(--rule); box-shadow: 0 3px 0 -2px var(--paper), 0 4px 0 -2px var(--rule); }
 .brand { display: flex; align-items: center; gap: 10px; flex: none; width: var(--index-w); padding-left: 18px; min-width: 0; }
-.mark { flex: none; fill: none; stroke: var(--ink); stroke-width: 1.2; }
+.mark { flex: none; display: block; }
 .brand__title { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; white-space: nowrap; }
 .brand__sub { font-size: 12px; color: var(--grey); letter-spacing: 0.04em; white-space: nowrap; }
 .modes { display: flex; }

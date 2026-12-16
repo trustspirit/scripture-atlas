@@ -21,10 +21,15 @@ const SEARCH_ICON = () => svg(18, 18, '0 0 18 18', [
   ['circle', { cx: 7.5, cy: 7.5, r: 6, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.7 }],
   ['path', { d: 'M12 12l5 5', stroke: 'currentColor', 'stroke-width': 1.7 }],
 ], 'search__ic');
-/** The atlas mark: a double-ruled plate with a graticule cross and a ring. */
-export const MARK = () => svg(28, 28, '0 0 28 28', [
-  ['rect', { x: 1.5, y: 1.5, width: 25, height: 25 }], ['rect', { x: 4.5, y: 4.5, width: 19, height: 19 }],
-  ['path', { d: 'M14 4.5V23.5M4.5 14H23.5M9 4.5v2M19 4.5v2M4.5 9h2M4.5 19h2' }], ['circle', { cx: 14, cy: 14, r: 3 }],
+/**
+ * The atlas mark: the app icon's folded map with a dotted route and the red end dot (icons/favicon.svg),
+ * without its paper tile, cropped to the map for 26–30px.
+ */
+export const MARK = (size = 28) => svg(size, size, '3 3 58 58', [
+  ['polygon', { points: '6,14 22,9 42,14 58,9 58,50 42,55 22,50 6,55', fill: '#FBFBF8', stroke: '#1B1E23', 'stroke-width': 4, 'stroke-linejoin': 'round' }],
+  ['path', { d: 'M14,44 C22,34 24,26 34,26 S46,22 50,16', fill: 'none', stroke: '#1B1E23', 'stroke-width': 4, 'stroke-dasharray': '1 7', 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }],
+  ['circle', { cx: 14, cy: 44, r: 5, fill: '#1B1E23', stroke: '#FBFBF8', 'stroke-width': 2 }],
+  ['circle', { cx: 50, cy: 16, r: 5.5, fill: '#b23a2e', stroke: '#FBFBF8', 'stroke-width': 2.2 }],
 ], 'mark');
 
 /** 여정 N / 장소 N view switch. Rendered once in the top bar and once in the mobile sheet. */
