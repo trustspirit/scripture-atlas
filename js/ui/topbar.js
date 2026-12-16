@@ -22,8 +22,8 @@ const SEARCH_ICON = () => svg(18, 18, '0 0 18 18', [
   ['path', { d: 'M12 12l5 5', stroke: 'currentColor', 'stroke-width': 1.7 }],
 ], 'search__ic');
 /** 「목록」: three ruled lines, as an index page. */
-const LIST_ICON = () => svg(18, 18, '0 0 18 18', [
-  ['path', { d: 'M2 4.5h14M2 9h14M2 13.5h9', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.7 }],
+const LIST_ICON = () => svg(22, 22, '0 0 22 22', [
+  ['path', { d: 'M3 6h16M3 11h16M3 16h16', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8 }],
 ], 'list-btn__ic');
 /**
  * The atlas mark: the app icon's folded map with a dotted route and the red end dot (icons/favicon.svg),
@@ -97,7 +97,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   search.addEventListener('blur', () => { setTimeout(() => { if (document.activeElement !== search && !search.value) setOpen(false); }, 0); });
   cancel.addEventListener('click', () => { search.value = ''; store.set({ query: '', queryLive: false }); setOpen(false); search.blur(); });
   // Phones: 「목록」 opens the list drawer (js/ui/listdrawer.js), left of the mark
-  const listBtn = el('button', { class: 'list-btn', type: 'button' }, [LIST_ICON(), el('span', { class: 'list-btn__t', text: '목록' })]);
+  const listBtn = el('button', { class: 'list-btn', type: 'button', 'aria-label': '목록', title: '목록' }, [LIST_ICON()]);
   // "/" focuses the search box from anywhere (not while typing).
   document.addEventListener('keydown', (e) => {
     if (e.key !== '/' || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;

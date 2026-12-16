@@ -764,10 +764,9 @@ html[data-place] .atl-attrib { max-width: max(200px, calc(100vw - var(--index-w)
   /* one 50px row: 목록, mark, search, (cancel while searching) */
   #topbar { position: absolute; left: 0; right: 0; top: 0; height: 50px; padding: 0 10px; gap: 8px; align-items: center; z-index: 20; box-shadow: none; }
   .brand { width: auto; padding: 0; gap: 0; }
-  .list-btn { display: flex; align-items: center; gap: 6px; flex: none; height: 44px; padding: 0 10px 0 8px; border: 1px solid var(--ink); background: var(--paper);
-    font-size: 15px; font-weight: 700; color: var(--ink); }
+  /* owner: the bare hamburger, no label and no frame (aria-label 「목록」 names it) */
+  .list-btn { display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; margin-left: -8px; padding: 0; border: 0; background: none; color: var(--ink); }
   .list-btn__ic { flex: none; }
-  .list-btn[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
   .brand .mark { width: 26px; height: 26px; }
   .brand__title { font-size: 17px; margin-left: 8px; }
   .brand__sub, .modes--top, .top__r { display: none; }
