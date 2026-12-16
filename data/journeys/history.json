@@ -619,6 +619,7 @@
   {
     "id": "dc-pioneer-trek",
     "dates": ["1846-02", "1847-07-24"],
+    "distance": "약 2,100km",
     "videos": [
       {"youtubeId": "9CMbEwNLB8w", "title": "Chapter 60: The Saints Leave Nauvoo: September 1845 - September 1846", "channel": "The Church of Jesus Christ of Latter-day Saints"},
       {"youtubeId": "csJdqUDTja0", "title": "Chapter 63: The Pioneers Go to the Salt Lake Valley: April-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
@@ -1176,7 +1177,7 @@
   {
     "id": "dc-mormon-battalion",
     "dates": ["1846-07-20", "1847-01-29"],
-    "distanceKm": 3200,
+    "distance": "약 3,200km",
     "videos": [
       {"youtubeId": "znKjml29Kio", "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
     ],
@@ -4372,6 +4373,7 @@
   {
     "id": "dc-hole-in-the-rock-1880",
     "duration": "약 6개월",
+    "distance": null,
     "collection": "history",
     "title": "홀인더록 원정 (에스칼란테에서 블러프까지, 1879~1880)",
     "year": [
@@ -4470,7 +4472,7 @@
   {
     "id": "dc-armenian-refuge-1921",
     "duration": "나흘",
-    "distanceKm": 110,
+    "distance": "110km 넘게",
     "collection": "history",
     "title": "아르메니아 성도들의 피난 (아인타브에서 알레포까지, 1921)",
     "year": [
