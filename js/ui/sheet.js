@@ -68,8 +68,8 @@ export function mountSheet({ sheet, grab, topbar }) {
   function measure() {
     const topH = topbar.getBoundingClientRect().bottom;
     if (fixed()) {
-      const end = sheet.querySelector('.peek-end');
-      const h = end && end.getClientRects().length ? Math.round(end.getBoundingClientRect().bottom - sheet.getBoundingClientRect().top) : 113;
+      const end = [...sheet.querySelectorAll('.peek-end')].find(n => n.getClientRects().length);
+      const h = end ? Math.round(end.getBoundingClientRect().bottom - sheet.getBoundingClientRect().top) : 113;
       heights = { peek: h, half: h, full: h };
       return;
     }
@@ -101,6 +101,8 @@ export function mountSheet({ sheet, grab, topbar }) {
     }, animate && !reduced() ? 260 : 0);
   }
   api = { snapTo };
+  // the ruler-only sheet grew or shrank (the range line, ruler.js): its one height follows
+  addEventListener('sheet:remeasure', () => { if (isMobile() && fixed()) requestAnimationFrame(() => snapTo(snap, { animate: false, remember: false })); });
 
   // ---- drag ----
   let drag = null; // {y0, h0, samples: [[t, y]], owner, scroller, pointerId}

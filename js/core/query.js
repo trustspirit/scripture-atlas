@@ -80,6 +80,11 @@ export function placeCollection(index, ds, placeId, state) {
   return null;
 }
 
+/** The state the map's markers follow: the query filters them only while the search is in use (queryLive). */
+export function mapFilterState(state) {
+  return state.queryLive || !state.query ? state : { ...state, query: '' };
+}
+
 function matchesQuery(place, items, query) {
   const q = normalizeQuery(query);
   if (!q) return true;

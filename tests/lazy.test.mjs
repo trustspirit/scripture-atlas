@@ -125,3 +125,20 @@ test('boot files are preloaded; every lazy source file is precached for offline'
   for (const f of [...BOOT_FILES, ...LAZY_FILES]) assert.ok(local.includes(f), f);
   assert.deepEqual([...LAZY_FILES].sort(), Object.entries(DATA_FILES).filter(([k]) => !['collections', 'schematics'].includes(k)).flatMap(([, v]) => v).sort());
 });
+
+test('a failed file does not keep the others of a card from landing (fix-wave m1)', async () => {
+  const { ds, files } = await loadCore(readJson);
+  const index = buildIndex(ds);
+  const paths = placeCardFiles(files, index, 'nauvoo-il');
+  const failing = paths.find(p => p.startsWith('data/events/'));
+  assert.ok(failing && paths.length > 1, JSON.stringify(paths));
+  const loader = createDetailLoader(ds, async (p) => {
+    if (p === failing) throw new Error('offline');
+    await new Promise(r => setTimeout(r, 20)); // the others arrive after the failure
+    return readJson(p);
+  });
+  await assert.rejects(loader.ensure(paths));
+  assert.equal(loader.status(paths), 'failed');
+  assert.equal(loader.doneCount(paths), paths.length - 1, 'every other file merged before ensure settles');
+  assert.ok(index.placeById.get('nauvoo-il').summary, 'the place text is there to draw');
+});

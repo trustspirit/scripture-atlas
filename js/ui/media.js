@@ -1,6 +1,6 @@
 // "관련 영상" (embedded YouTube, privacy-enhanced) and "관련 자료" (further-study links) blocks.
 import { el } from './dom.js';
-import { groupRelated, videoKind, videoEmbedUrl, videoWatchUrl, relatedCount } from '../core/related.js';
+import { groupRelated, videoKind, videoEmbedUrl, videoWatchUrl, relatedCount, uniqueVideos } from '../core/related.js';
 
 export { relatedCount };
 
@@ -38,8 +38,9 @@ export function videoFigure(v, { cls = '' } = {}) {
   ]);
 }
 
-export function videoList(videos) {
-  return (videos || []).filter(v => videoKind(v.channel)).map(v => videoFigure(v));
+/** `seen`: one Set per card, so a video shown higher up is not shown again (core/related.js uniqueVideos). */
+export function videoList(videos, seen = new Set()) {
+  return uniqueVideos((videos || []).filter(v => v && videoKind(v.channel)), seen).map(v => videoFigure(v));
 }
 
 /** "관련 자료" grouped 교회 / BYU / 독립 연구 단체 (last, with a note). Null when empty. */

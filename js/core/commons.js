@@ -68,6 +68,15 @@ export function formatSingleYear(y) {
   return y < 0 ? `BC ${-y}` : y < 1000 ? `AD ${y}` : String(y);
 }
 
+/** A ruler range [from, to] (either end may be open) as "BC 1313 – 오늘날"; the whole span when null. */
+export function rangeLabel(range) {
+  if (!range) return 'BC 2100 – 오늘날';
+  const [a, b] = range;
+  const lo = Number.isFinite(a) ? formatSingleYear(a) : '처음';
+  const hi = Number.isFinite(b) ? formatSingleYear(b) : '오늘날';
+  return `${lo} – ${hi}`;
+}
+
 /** Year range as "BC 1446년경", "30–33년", "BC 4–AD 30년". Years are integers, BC negative. */
 export function formatYear(year, circa = false) {
   if (!year) return '연대 미상';

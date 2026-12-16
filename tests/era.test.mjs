@@ -63,3 +63,16 @@ test('eras and ticks lie on the ruler in order', () => {
   for (let i = 1; i < ERAS.length; i++) assert.equal(ERAS[i].a, ERAS[i - 1].b);
   for (const t of TICKS) assert.ok(t >= MIN_YEAR && t <= MAX_YEAR && t !== 0);
 });
+
+test('axis years thin out on a narrow ruler, keeping the main ones (finding 7)', async () => {
+  const { fitTicks, TICKS, yearToFraction } = await import('../js/core/era.js');
+  const at = (w) => fitTicks(TICKS.map(year => ({ year, x: yearToFraction(year) * w, w: year < 0 ? 46 : 30 })));
+  const wide = at(2000);
+  assert.equal(wide.size, TICKS.length);
+  const narrow = at(380);
+  assert.ok(narrow.size < TICKS.length);
+  for (const y of [-2000, -1000, 1]) assert.ok(narrow.has(y), `keeps ${y}`);
+  // nothing shown overlaps
+  const boxes = TICKS.filter(y => narrow.has(y)).map(y => { const x = yearToFraction(y) * 380; const w = y < 0 ? 46 : 30; return [x - w / 2, x + w / 2]; });
+  for (let i = 1; i < boxes.length; i++) assert.ok(boxes[i][0] >= boxes[i - 1][1], JSON.stringify(boxes));
+});

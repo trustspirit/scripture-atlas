@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {
   relatedGroup, groupRelated, videoKind, videoEmbedUrl, videoWatchUrl, videoThumbUrl,
   sectionProgress,
+  uniqueVideos, videoKey,
 } from '../js/core/related.js';
 
 test('relatedGroup: church, BYU, everything else is independent', () => {
@@ -69,4 +70,24 @@ test('relatedCount counts distinct related links', async () => {
   const a = { label: '교회 · A', url: 'https://www.churchofjesuschrist.org/a' };
   assert.equal(relatedCount([a, { ...a }, { label: 'BYU · B', url: 'https://rsc.byu.edu/b' }]), 2);
   assert.equal(relatedCount(undefined), 0);
+});
+
+test('uniqueVideos keeps the first of each clip + start across one shared set', () => {
+  const a = { youtubeId: 'GqNWvQQDK4w', title: 'a' };
+  const a0 = { youtubeId: 'GqNWvQQDK4w', start: 0, title: 'a again' };
+  const a90 = { youtubeId: 'GqNWvQQDK4w', start: 90, title: 'a from 1:30' };
+  const b = { youtubeId: 'bbbbbbbbbbb', title: 'b' };
+  const seen = new Set();
+  assert.deepEqual(uniqueVideos([a, a0, a90], seen), [a, a90], 'no start = start 0');
+  assert.deepEqual(uniqueVideos([b, a], seen), [b], 'a later list drops what an earlier one showed');
+  assert.deepEqual(uniqueVideos([a90, null, {}], seen), []);
+  assert.deepEqual(uniqueVideos([a, a]), [a], 'a fresh set per call by default');
+  assert.equal(videoKey(a), videoKey(a0));
+});
+
+test('notCited drops further-study links the card already cites as sources', async () => {
+  const { notCited } = await import('../js/core/related.js');
+  const links = [{ url: 'https://a' }, { url: 'https://b' }, null];
+  assert.deepEqual(notCited(links, [{ url: 'https://b' }]), [{ url: 'https://a' }]);
+  assert.deepEqual(notCited(undefined, []), []);
 });

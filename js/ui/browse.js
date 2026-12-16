@@ -1,7 +1,7 @@
 // Left index panel: collection chips + journey/place lists, or the selected journey's detail with
 // its ordered stop list. While the player is open (desktop) it collapses to a narrow rail.
 import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection, relatedJourneys, placeCount } from '../core/query.js';
-import { formatYear, formatSingleYear } from '../core/commons.js';
+import { formatYear, formatSingleYear, rangeLabel } from '../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../core/journey.js';
 import { journeyTotals } from '../core/totals.js';
 import { el, refEl, detailNote } from './dom.js';
@@ -13,6 +13,7 @@ import { freeCamera } from '../core/padding.js';
 import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
+import { notCited } from '../core/related.js';
 import { sectionNav } from './sectionnav.js';
 import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
 import { prophetRows, spanLabel, prophetKey, isProphetCurrent } from '../core/prophets.js';
@@ -27,7 +28,7 @@ function legText(stop, isLast) {
   return [legHowKo(stop, { open: isLast }), stop.duration, quote, stop.legNote].filter(Boolean).join(' · ');
 }
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => 'ready', openList = null }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -177,12 +178,22 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
         el('span', { class: 'grp__num num', text: String(rows.length) }),
       ]),
       el('p', { class: 'unmapped__note', text: '조셉 스미스부터 오늘날까지 교회 회장의 순서입니다. 이름을 누르면 태어난 곳, 아래 항목을 누르면 그 장소가 열립니다.' }),
+      listNote(),
       ...items,
     ]);
     if (lastProphetsOpen) box.open = true;
     box.addEventListener('toggle', () => { lastProphetsOpen = box.open; });
     return box;
   }
+
+  // the boxes' text still on its way, or failed (with 다시 시도), said under their note (fix-wave m2)
+  const listNote = () => {
+    const d = listDetail();
+    if (d.status === 'ready') return null;
+    const n = detailNote({ status: d.status, retry: listRetry });
+    if (n) n.classList.add('pend--list');
+    return n;
+  };
 
   // ---------- 여성들의 이야기 (Task 35): women of scripture and Church history, from data/women.json ----------
   let lastWomenOpen = false;
@@ -222,7 +233,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       });
       return el('div', { class: 'prophet woman' }, [
         head,
-        el('p', { class: 'prophet__sum woman__sum', text: w.summary }),
+        w.summary ? el('p', { class: 'prophet__sum woman__sum', text: w.summary }) : null,
         el('ul', { class: 'prophet__stops woman__stops', 'aria-label': `${w.nameKo}의 장소` }, [...chips, ...journeys]),
       ]);
     });
@@ -233,6 +244,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
         el('span', { class: 'grp__num num', text: String(rows.length) }),
       ]),
       el('p', { class: 'unmapped__note', text: '경전과 교회 역사 속 여성들입니다. 이름을 누르면 첫 장소, 아래 항목을 누르면 그 장소나 여정이 열립니다.' }),
+      listNote(),
       ...items,
     ]);
     if (lastWomenOpen) box.open = true;
@@ -327,15 +339,20 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
 
   // ---------- first-visit start panel (d1): what you can do here ----------
   const FEATURED = ['paul-journey-2', 'ot-exodus', 'dc-pioneer-trek', 'bom-lehi-arabia'];
+  /** A search example (행 17, 나부, 시내 산): a link that runs it. */
+  const example = (q) => {
+    const b = el('button', { class: 'start__ex', type: 'button', text: q });
+    b.addEventListener('click', () => {
+      const s = store.get();
+      store.set({ query: q, queryLive: true, intro: false, ...(s.selectedJourneyId && !s.player ? { selectedJourneyId: null, step: 0 } : {}) });
+      const i = document.querySelector('.search__input'); if (i) i.focus();
+    });
+    return b;
+  };
   function renderStart(state) {
     // the same count as the 장소 tab (M4): places some list shows, not every place in the data
     const nPlaces = placeCount(index, ds, state);
     const feat = FEATURED.map(id => index.journeyById.get(id)).filter(j => j && state.collections.has(j.collection));
-    const example = (q) => {
-      const b = el('button', { class: 'start__ex', type: 'button', text: q });
-      b.addEventListener('click', () => { store.set({ query: q, intro: false }); const i = document.querySelector('.search__input'); if (i) i.focus(); });
-      return b;
-    };
     const all = el('button', { class: 'start__all', type: 'button', text: `여정 ${ds.journeys.length}개 모두 보기 →` });
     all.addEventListener('click', () => store.set({ intro: false, view: 'journeys' }));
     return [el('div', { class: 'start' }, [
@@ -378,10 +395,11 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   let active = -1;
   function openResult(r) {
     if (!r) return;
-    if (r.type === 'journey') { store.set({ selectedJourneyId: r.journeyId, step: 0, player: false, view: 'journeys' }); return; }
+    // a pick ends the search's use (the text stays, filtering the list only) and the player (UI audit, UX 4–5)
+    if (r.type === 'journey') { store.set({ selectedJourneyId: r.journeyId, step: 0, player: false, view: 'journeys', queryLive: false }); return; }
     // a chapter or hymn tied to no place opens where it is published (복음 자료실)
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
-    store.set({ selectedPlaceId: r.placeId, ...(store.get().player ? { player: false } : {}) });
+    store.set({ selectedPlaceId: r.placeId, queryLive: false, ...(store.get().player ? { player: false } : {}) });
     const p = index.placeById.get(r.placeId);
     if (p && p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
   }
@@ -400,9 +418,16 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const q = state.query.trim();
     const head = el('div', { class: 'sr__h' }, [
       el('span', { text: `「${q}」 결과 ${results.length}건` }),
-      el('span', { class: 'sr__kb', 'aria-hidden': 'true' }, [el('kbd', { text: '↑' }), el('kbd', { text: '↓' }), ' 고르기 ', el('kbd', { text: 'Enter' }), ' 열기']),
+      // keyboard hints only when there is something to pick (UI audit, finding 13)
+      results.length ? el('span', { class: 'sr__kb', 'aria-hidden': 'true' }, [el('kbd', { text: '↑' }), el('kbd', { text: '↓' }), ' 고르기 ', el('kbd', { text: 'Enter' }), ' 열기']) : null,
     ]);
-    if (!results.length) return [head, el('p', { class: 'empty', text: '검색 결과가 없습니다' })];
+    if (!results.length) {
+      return [head, el('div', { class: 'sr__none' }, [
+        el('p', { class: 'empty', text: '검색 결과가 없습니다' }),
+        el('p', { class: 'sr__try', text: '다른 이름으로 찾아 보세요: 오늘날 지명, 영어 이름, 성구(예: 행 17)' }),
+        el('p', { class: 'sr__try sr__ex' }, [example('행 17'), ' ', example('나부'), ' ', example('시내 산')]),
+      ])];
+    }
     const ul = el('ul', { class: 'sr', id: 'search-results', role: 'listbox', 'aria-label': '검색 결과' }, results.map((r, i) => {
       const col = colById.get(r.collection);
       const row = el('li', {
@@ -468,7 +493,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const key = routeKeyEl(routeKey(j, segs), color);
     const srcEl = sourceGroupsEl(j.sources, 'd-sources');
     const vids = videoList(j.videos);
-    const related = relatedEl(j.links);
+    const further = notCited(j.links, j.sources); // a page cited under 출처 is not listed twice
+    const related = relatedEl(further);
     // the same journey told by another book (아브라함서 ↔ 창세기), either way round
     const alsoTold = relatedJourneys(j, ds.journeys).map(o => {
       const oc = colById.get(o.collection);
@@ -495,7 +521,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       alts.length ? jsec('다른 학설 경로', '다른 학설', alts.length, alts) : null,
       alsoTold.length ? jsec('함께 보기', '함께 보기', alsoTold.length, alsoTold) : null,
       vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
-      related ? jsec('관련 자료', '관련 자료', relatedCount(j.links), [related]) : null,
+      related ? jsec('관련 자료', '관련 자료', relatedCount(further), [related]) : null,
       srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '여정 출처' }), srcEl]) : null,
     ].filter(Boolean);
     const head = el('header', { class: 'jd__head sheet-drag peek-end' }, [
@@ -528,15 +554,23 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     jdFor = j.id;
   }
 
+  // a narrowed ruler range, said at the top of the list so a shorter list explains itself (UI audit, UX 3)
+  function rangeNote(state) {
+    if (!state.yearRange) return null;
+    const reset = el('button', { class: 'yr-note__reset', type: 'button', text: '전체 기간' });
+    reset.addEventListener('click', () => store.set({ yearRange: null }));
+    return el('p', { class: 'yr-note' }, [el('span', { class: 'yr-note__k', text: '연대' }), el('span', { class: 'num', text: rangeLabel(state.yearRange) }), reset]);
+  }
   const inDrawer = () => !!browse.closest('#listdrawer');
+  const searchLive = (s) => !!(s.queryLive && (s.query || '').trim());
 
   // ---------- render ----------
-  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail'];
+  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive'];
   // 'detail' is what this panel shows of it: the open journey's files, else the list boxes' text — detail
   // arriving for a place card leaves the list and the journey (and its video frames) alone
   const detailKey = (state) => {
     const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
-    return j && journeyDetail ? journeyDetail(j).status : listDetail();
+    return j && journeyDetail ? journeyDetail(j).key : listDetail().key;
   };
   let last = null;
   function render(state) {
@@ -551,17 +585,20 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     }
     allBtn.textContent = state.collections.size === order.length ? '전체 해제' : '전체 선택';
     // `detail` (10): the 후기의 선지자 / 여성들의 이야기 text arrived after the first frame
-    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10].some(i => prev[i] !== keys[i]);
+    // `queryLive` (11): the results show over an open journey while the search is in use
+    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11].some(i => prev[i] !== keys[i]);
     if (state.selectedJourneyId) renderJourneyDetail(state);
     else {
       if (jdNav) { jdNav.destroy(); jdNav = null; }
       jd.replaceChildren(); jdFor = null;
     }
-    // the list is hidden behind an open journey on wide screens; on phones it stays in the drawer
-    if (listChanged && (!state.selectedJourneyId || inDrawer())) {
+    // the list is hidden behind an open journey on wide screens, except for results while the search is in
+    // use (layout.js data-search); on phones it stays in the drawer
+    if (listChanged && (!state.selectedJourneyId || inDrawer() || searchLive(state))) {
       const top = list.scrollTop;
       const searching = !!(state.query || '').trim();
-      list.replaceChildren(...(searching ? renderResults(state) : state.intro ? renderStart(state) : state.view === 'places' ? renderPlaces(state) : renderJourneys(state)));
+      list.replaceChildren(...(searching ? renderResults(state) : state.intro ? renderStart(state)
+        : [rangeNote(state), ...(state.view === 'places' ? renderPlaces(state) : renderJourneys(state))].filter(Boolean)));
       if (searching) paintActive(); else { results = []; active = -1; paintActive(); }
       // a new query (or the other tab) starts at the top; anything else keeps the reader's place
       list.scrollTop = prev && prev[3] === keys[3] && prev[2] === keys[2] ? top : 0;
@@ -577,7 +614,8 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     /** Keyboard from the search box: ↑↓ pick a result, Enter opens it. True when the key was used. */
     searchKey(e) {
       // the results show behind an open journey only in the phone drawer
-      if (!results.length || (store.get().selectedJourneyId && !inDrawer())) return false;
+      const s = store.get();
+      if (!results.length || (s.selectedJourneyId && !inDrawer() && !searchLive(s))) return false;
       if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { active = stepActive(active, e.key === 'ArrowDown' ? 1 : -1, results.length); paintActive(); return true; }
       if (e.key === 'Enter' && active >= 0) { openResult(results[active]); return true; }
       return false;

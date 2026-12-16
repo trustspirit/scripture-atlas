@@ -114,7 +114,10 @@ function eraSection({ store, map, index }) {
         keyText.textContent = `${e.title} · ${formatYear(e.year, e.circa)} · 대략적 경계`;
         note.textContent = `근거: ${e.sources.filter(x => x.label.startsWith('교회')).map(x => x.label.replace(/^교회 · /, '')).join(', ')}. 경계선은 옛 지도책을 따라 단순하게 그린 대략적인 것입니다.`;
       } else {
-        note.textContent = '지금 연대에는 맞는 경계가 없습니다. 여정을 고르거나 눈금자 양끝을 끌어 시대를 좁히거나, 위에서 시대를 고르세요.';
+        // the copy fits the state: with a journey open, it is that journey's years that no era covers (finding 14)
+        note.textContent = s.selectedJourneyId && index.journeyById.has(s.selectedJourneyId)
+          ? '이 여정의 연대에 맞는 경계가 아직 없습니다. 위에서 시대를 고르면 그 시대의 경계를 겹쳐 봅니다.'
+          : '지금 연대에는 맞는 경계가 없습니다. 여정을 고르거나 눈금자 양끝을 끌어 시대를 좁히거나, 위에서 시대를 고르세요.';
       }
     }
     const drawn = `${era}|${s.satellite}`;

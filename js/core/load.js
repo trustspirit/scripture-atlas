@@ -80,9 +80,15 @@ export function createDetailLoader(ds, fetchJson) {
     }
     return pending.get(path);
   }
-  const ensure = (paths) => Promise.all(paths.filter(p => keyOf.has(p)).map(load)).then(() => undefined);
+  // every file is waited for, even after one fails, so what did arrive is merged and drawn (fix-wave m1)
+  const ensure = (paths) => Promise.allSettled(paths.filter(p => keyOf.has(p)).map(load)).then((rs) => {
+    const bad = rs.find(r => r.status === 'rejected');
+    if (bad) throw bad.reason;
+  });
   return {
     ensure,
+    /** How many of `paths` are merged: a view keyed on status alone would miss a file arriving after another failed. */
+    doneCount: (paths) => paths.filter(p => done.has(p)).length,
     retry: (paths) => { paths.forEach(p => failed.delete(p)); return ensure(paths); },
     status(paths) {
       const known = paths.filter(p => keyOf.has(p));

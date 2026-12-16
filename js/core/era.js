@@ -48,6 +48,27 @@ export const WORLD_BANDS = [
 ];
 
 export const TICKS =[-2000, -1500, -1000, -500, 1, 30, 50, 1830, 1900, 2000];
+/** Which axis years give way first when the ruler is too narrow for all of them: these are kept first. */
+export const TICK_KEEP = [-2000, -1000, 1, 50, 1900, -1500, -500, 30, 1830, 2000];
+
+/**
+ * Axis labels that fit side by side (UI audit, finding 7): `ticks` = [{year, x, w}] (centre x and width,
+ * px); the years of TICK_KEEP are placed in that order and a label that would touch one already placed
+ * (closer than `gap`) is left out. Returns the set of years shown.
+ */
+export function fitTicks(ticks, gap = 6) {
+  const rank = (y) => { const i = TICK_KEEP.indexOf(y); return i < 0 ? TICK_KEEP.length : i; };
+  const placed = [];
+  const shown = new Set();
+  for (const t of [...ticks].sort((a, b) => rank(a.year) - rank(b.year))) {
+    const lo = t.x - t.w / 2;
+    const hi = t.x + t.w / 2;
+    if (placed.some(([a, b]) => lo < b + gap && hi > a - gap)) continue;
+    placed.push([lo, hi]);
+    shown.add(t.year);
+  }
+  return shown;
+}
 
 const TOTAL_W = SEGMENTS.reduce((s, x) => s + x.w, 0);
 
