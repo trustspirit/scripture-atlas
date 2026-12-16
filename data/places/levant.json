@@ -6967,38 +6967,6 @@
     ]
   },
   {
-    "id": "valley-of-eshcol",
-    "nameKo": "에스골 골짜기",
-    "nameEn": "Valley of Eshcol",
-    "kind": "site",
-    "coord": [
-      35.10222,
-      31.525087
-    ],
-    "certainty": "probable",
-    "certaintyNote": "OpenBible은 헤브론에서 5km 이내의 골짜기로 본다. 정확한 골짜기는 알려져 있지 않다.",
-    "summary": "정탐꾼들이 막대기에 꿰어 멜 만큼 큰 포도송이를 벤 헤브론 근처의 골짜기.",
-    "background": "민수기는 정탐꾼들이 헤브론에 이른 뒤 한 골짜기에서 포도송이가 달린 가지를 베어 둘이 막대기에 꿰어 메고 석류와 무화과도 땄으며, 그래서 그곳을 에스골 골짜기라 불렀다고 기록한다(민 13:22–24).",
-    "photos": [],
-    "links": [],
-    "modern": {
-      "nameKo": "헤브론 근교 (추정)",
-      "nameEn": "near Hebron",
-      "country": "팔레스타인 (서안 지구)",
-      "note": "추정 위치."
-    },
-    "sources": [
-      {
-        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
-        "url": "https://www.openbible.info/geo/"
-      },
-      {
-        "label": "교회 · 복음 자료실: 민수기 13장",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
-      }
-    ]
-  },
-  {
     "id": "machaerus",
     "nameKo": "마게루스",
     "nameEn": "Machaerus",
