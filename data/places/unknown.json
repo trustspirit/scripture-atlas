@@ -1739,5 +1739,102 @@
         "url": "https://rsc.byu.edu/book-moses/moses-7-enochs-zion"
       }
     ]
+  },
+  {
+    "id": "city-of-bountiful",
+    "nameKo": "풍요 성",
+    "nameEn": "City of Bountiful",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "풍요 땅의 성. 모로나이가 레이맨인 포로들로 성벽을 쌓게 한 요새.",
+    "background": "앨마서는 티앤쿰이 뮬레크 성을 칠 수 없자 풍요로 되돌아왔고(앨 52:17), 뒤에 바닷가 가까이 북쪽으로 퇴각하던 그를 레이맨인들이 풍요 성 가까이까지 추격했다고 기록한다(앨 52:23–27). 모로나이의 명령으로 레이맨인 포로들이 풍요 성 주위에 웅덩이를 파고 목재와 흙으로 높은 성벽을 쌓아, 이 성은 심히 견고한 요새가 되었다(앨 53:3–5). 힐라맨의 아들 니파이와 리하이는 이 성에서 가르치기 시작했다(힐 5:14).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 52장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/52?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 53장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/5?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-gid",
+    "nameKo": "기드 성",
+    "nameEn": "City of Gid",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "바닷가에 가까운 동쪽 변방의 성. 모로나이가 피 흘림 없이 되찾았다.",
+    "background": "앨마서는 아맬리카이아가 니파이하, 리하이, 모리앤톤, 옴너, 기드, 뮬레크 성을 점령했으며 이 성들이 모두 바닷가에 가까운 동쪽 변방에 있었다고 기록한다(앨 51:26). 니파이인 포로들이 기드 성에 갇혀 있을 때 모로나이는 레이맨인 파수꾼들을 술에 취하게 한 뒤 포로들에게 무기를 넣어 주어 피 흘림 없이 성을 되찾았다(앨 55:7–24). 니파이와 리하이는 풍요 성에서 기드 성으로, 기드 성에서 뮬레크 성으로 나아가며 가르쳤다(힐 5:15).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 55장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/55?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/5?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "wilderness-near-zarahemla",
+    "nameKo": "제이라헤믈라 경계의 광야",
+    "nameEn": "Wilderness by the borders of Zarahemla",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앤타이-니파이-리하이 백성이 장막을 치고 니파이인들의 대답을 기다린 광야.",
+    "background": "앨마서는 앤타이-니파이-리하이 백성이 니파이 땅과 제이라헤믈라 땅을 나누는 광야로 들어와 그 땅의 경계 가까이에 이르렀다고 기록한다(앨 27:14). 암몬과 형제들이 제이라헤믈라로 들어가 백성의 뜻을 묻는 동안 그들은 이곳에 장막을 치고 머물렀고, 암몬과 앨마가 돌아와 여어숀 땅을 받게 되었음을 알렸다(앨 27:15–25).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/27?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앤타이-니파이-리하이인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/anti-nephi-lehies?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
   }
 ]

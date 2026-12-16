@@ -3118,5 +3118,284 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
       }
     ]
+  },
+  {
+    "id": "exodus-wilderness-of-sin",
+    "placeId": "wilderness-of-sin",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1487
+    ],
+    "circa": true,
+    "title": "만나와 메추라기",
+    "text": "엘림을 떠난 이스라엘 자손이 신 광야에서 먹을 것이 없다고 원망하자, 저녁에는 메추라기가 진을 덮고 아침에는 만나가 내렸다. 이스라엘 자손은 사람이 사는 땅에 이르기까지 사십 년 동안 만나를 먹었다.",
+    "refs": [
+      "출 16:1–15",
+      "출 16:35"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/16?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-rephidim",
+    "placeId": "rephidim",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1487
+    ],
+    "circa": true,
+    "title": "르비딤의 반석과 아말렉과의 싸움",
+    "text": "르비딤에서 마실 물이 없어 백성이 다투자 모세가 반석을 쳐서 물을 냈다. 아말렉이 와서 싸울 때 모세가 손을 들면 이스라엘이 이겼고, 아론과 훌이 해가 지도록 모세의 손을 붙들어 올렸다.",
+    "refs": [
+      "출 17:1–16"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/17?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-ezion-geber",
+    "placeId": "ezion-geber",
+    "collection": "ot",
+    "year": [
+      -1487,
+      -1447
+    ],
+    "circa": true,
+    "title": "에시온게벨 진영",
+    "text": "광야 여정 중 이스라엘이 아브로나를 떠나 에시온게벨에 진을 쳤고, 그곳을 떠나 신 광야 곧 가데스에 진을 쳤다. 신명기는 이스라엘이 에서의 자손을 떠나 엘랏과 에시온 게벨 곁으로 지나갔다고 회고한다.",
+    "refs": [
+      "민 33:35–36",
+      "신 2:8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 민수기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/33?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "exodus-arnon",
+    "placeId": "arnon",
+    "collection": "ot",
+    "year": [
+      -1448,
+      -1447
+    ],
+    "circa": true,
+    "title": "아르논 강을 건넘",
+    "text": "이스라엘은 모압과 아모리의 경계인 아르논 강 건너편에 진을 쳤고, 헤스본 왕 시혼과 싸워 이긴 뒤 아르논에서부터 얍복까지 그 땅을 차지했다.",
+    "refs": [
+      "민 21:13",
+      "민 21:21–24",
+      "신 2:24–36"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-beersheba-sacrifice",
+    "placeId": "beersheba",
+    "collection": "ot",
+    "year": [
+      -1702,
+      -1702
+    ],
+    "circa": true,
+    "title": "브엘세바의 제사와 밤의 이상",
+    "text": "애굽으로 가던 이스라엘(야곱)이 브엘세바에 이르러 아버지 이삭의 하나님께 희생제사를 드렸다. 그 밤에 하나님이 이상 중에 나타나 애굽으로 내려가기를 두려워하지 말라고 하셨다.",
+    "refs": [
+      "창 46:1–7"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-goshen",
+    "placeId": "goshen",
+    "collection": "ot",
+    "year": [
+      -1702,
+      -1702
+    ],
+    "circa": true,
+    "title": "고센에서 요셉과 다시 만남",
+    "text": "야곱은 유다를 앞서 보내 고센으로 인도하게 했고, 요셉은 수레를 갖추고 고센으로 올라가 아버지의 목을 안고 울었다. 바로는 요셉의 가족을 고센 땅에 살게 했고, 이스라엘 족속은 그곳에서 생육하고 번성했다.",
+    "refs": [
+      "창 46:28–34",
+      "창 47:1–6",
+      "창 47:27"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 47장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/47?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah-elisha-gilgal",
+    "placeId": "gilgal-near-bethel",
+    "collection": "ot",
+    "year": [
+      -897,
+      -897
+    ],
+    "circa": true,
+    "title": "엘리야와 엘리사가 길갈에서 나감",
+    "text": "여호와께서 엘리야를 회오리 바람으로 하늘로 올리고자 하실 때, 엘리야가 엘리사와 함께 길갈에서 나갔다. 엘리사는 여기 머물라는 엘리야의 말에도 당신을 떠나지 않겠다고 맹세하며 따라갔다.",
+    "refs": [
+      "왕하 2:1–2"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gilgal",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilgal?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "elijah-translated",
+    "placeId": "jordan-river",
+    "collection": "ot",
+    "year": [
+      -897,
+      -897
+    ],
+    "circa": true,
+    "title": "엘리야가 하늘로 올라감",
+    "text": "엘리야가 겉옷으로 요단 물을 치자 물이 갈라져 두 사람이 마른 땅으로 건넜다. 엘리사는 엘리야의 성령이 하시는 역사가 갑절이나 있기를 구했고, 불수레와 불말들이 두 사람을 갈라놓으며 엘리야가 회오리 바람으로 하늘로 올라갔다. 엘리사는 떨어진 겉옷으로 다시 물을 쳐서 건너왔다.",
+    "refs": [
+      "왕하 2:6–14"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 엘리사",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisha?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elisha",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elisha?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "elisha-jericho-waters",
+    "placeId": "jericho-ot",
+    "collection": "ot",
+    "year": [
+      -897,
+      -897
+    ],
+    "circa": true,
+    "title": "엘리사가 여리고의 물을 고침",
+    "text": "여리고 사람들이 성읍의 물이 나쁘다고 하자 엘리사가 새 그릇에 소금을 담아 오게 하여 물 근원에 던졌고, 물이 고쳐졌다.",
+    "refs": [
+      "왕하 2:15–22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "naaman-healed",
+    "placeId": "jordan-river",
+    "collection": "ot",
+    "year": [
+      -897,
+      -884
+    ],
+    "circa": true,
+    "title": "나아만이 요단 강에서 고침받음",
+    "text": "아람 왕의 군대 장관 나아만은 나병 환자였다. 이스라엘에서 잡혀 온 소녀의 말을 듣고 선지자 엘리사를 찾아왔고, 엘리사가 일러 준 대로 요단 강에 일곱 번 몸을 잠그자 살이 어린아이의 살 같이 회복되었다. 본문은 아람에서 출발한 성읍이나 엘리사의 집, 요단의 지점을 밝히지 않는다. 연대는 엘리사가 예언한 때(성경 연대표, BC 897년경 이후)를 따른 대략값이다.",
+    "refs": [
+      "왕하 5:1–19"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 나아만",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/naaman?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Naaman",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/naaman?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 2~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/28?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "zUsztLROuBg",
+        "title": "나아만과 엘리사",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
   }
 ]

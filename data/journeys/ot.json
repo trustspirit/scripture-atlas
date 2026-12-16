@@ -2348,5 +2348,272 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-6?lang=kor"
       }
     ]
+  },
+  {
+    "id": "ot-elijah-ascension",
+    "collection": "ot",
+    "title": "엘리야의 승천과 엘리사의 귀환",
+    "year": [
+      -897,
+      -897
+    ],
+    "circa": true,
+    "certainty": "probable",
+    "summary": "여호와께서 엘리야를 하늘로 올리고자 하실 때, 엘리야와 엘리사가 길갈에서 벧엘과 여리고를 거쳐 요단에 이르렀다. 엘리야는 요단을 건넌 뒤 회오리 바람으로 하늘로 올라갔고, 엘리사는 그의 겉옷으로 다시 요단을 건너 여리고와 벧엘을 지나 갈멜 산으로, 거기서 사마리아로 돌아왔다(왕하 2장). 성경 사전은 이 길갈을 벧엘 근처의 곳으로 본다. 연대는 성경 연대표에서 엘리사가 예언한 때(BC 897년경)를 따랐고, 길은 대략적으로 그렸다.",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 2~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/28?lang=kor"
+      }
+    ],
+    "related": [
+      "ot-elijah"
+    ],
+    "stops": [
+      {
+        "placeId": "gilgal-near-bethel",
+        "eventId": "elijah-elisha-gilgal",
+        "certainty": "probable",
+        "note": "엘리야가 엘리사와 함께 길갈에서 나감 (왕하 2:1–2)",
+        "mode": "land",
+        "via": [
+          [
+            35.23,
+            31.98
+          ]
+        ]
+      },
+      {
+        "placeId": "bethel",
+        "note": "벧엘의 선지자의 제자들이 엘리사에게 나아옴 (왕하 2:2–3)",
+        "mode": "land",
+        "via": [
+          [
+            35.3,
+            31.9
+          ],
+          [
+            35.38,
+            31.88
+          ]
+        ]
+      },
+      {
+        "placeId": "jericho-ot",
+        "note": "여리고의 선지자의 제자들 (왕하 2:4–5)",
+        "mode": "land",
+        "via": [
+          [
+            35.5,
+            31.82
+          ]
+        ]
+      },
+      {
+        "placeId": "jordan-river",
+        "eventId": "elijah-translated",
+        "note": "엘리야가 겉옷으로 물을 쳐서 건넌 뒤 하늘로 올라감. 엘리사가 그 겉옷으로 다시 물을 쳐서 건너옴 (왕하 2:6–14)",
+        "mode": "land",
+        "via": [
+          [
+            35.5,
+            31.82
+          ]
+        ]
+      },
+      {
+        "placeId": "jericho-ot",
+        "eventId": "elisha-jericho-waters",
+        "note": "여리고에 머물며 성읍의 물을 고침 (왕하 2:15–22)",
+        "mode": "land",
+        "via": [
+          [
+            35.38,
+            31.88
+          ],
+          [
+            35.3,
+            31.9
+          ]
+        ]
+      },
+      {
+        "placeId": "bethel",
+        "note": "벧엘로 올라감 (왕하 2:23–24)",
+        "mode": "land",
+        "via": [
+          [
+            35.25,
+            32.05
+          ],
+          [
+            35.25,
+            32.2
+          ],
+          [
+            35.2,
+            32.4
+          ],
+          [
+            35.12,
+            32.55
+          ]
+        ]
+      },
+      {
+        "placeId": "mount-carmel",
+        "note": "거기서부터 갈멜 산으로 감 (왕하 2:25)",
+        "mode": "land",
+        "via": [
+          [
+            35.1,
+            32.5
+          ],
+          [
+            35.17,
+            32.35
+          ]
+        ]
+      },
+      {
+        "placeId": "samaria",
+        "note": "거기서 사마리아로 돌아옴 (왕하 2:25)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 엘리사",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisha?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 엘리야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elijah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elisha",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elisha?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gilgal",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilgal?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 구약전서 세미나리 교사 교재 2026: 열왕기하 2~4장 (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-manual-2026/27-2-kings-2-7/271-2-kings-2-4?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-jacob-to-egypt",
+    "collection": "ot",
+    "title": "야곱 가족의 애굽 이주",
+    "year": [
+      -1702,
+      -1702
+    ],
+    "circa": true,
+    "certainty": "probable",
+    "summary": "요셉이 살아 있다는 소식을 들은 이스라엘(야곱)이 모든 소유를 이끌고 떠나 브엘세바에서 희생제사를 드리고, 바로가 보낸 수레를 타고 온 가족과 함께 애굽의 고센 땅으로 내려가 요셉과 다시 만났다(창 46–47장). 출발지는 46장에 적혀 있지 않아 야곱이 살던 헤브론 골짜기(창 37:14)로 두었다. 연대는 요셉의 나이(창 41:46; 45:6)로 계산한 대략값이고, 길은 해안 쪽 옛길로 대략 그렸다.",
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 42~50장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/12?lang=kor"
+      }
+    ],
+    "related": [
+      "ot-joseph",
+      "ot-jacob"
+    ],
+    "stops": [
+      {
+        "placeId": "hebron",
+        "certainty": "probable",
+        "note": "야곱이 살던 헤브론 골짜기에서 모든 소유를 이끌고 떠남 (창 37:14; 46:1)",
+        "mode": "land",
+        "via": [
+          [
+            35,
+            31.4
+          ]
+        ]
+      },
+      {
+        "placeId": "beersheba",
+        "eventId": "jacob-beersheba-sacrifice",
+        "note": "이삭의 하나님께 희생제사를 드리고 밤에 이상을 봄. 바로가 보낸 수레를 타고 떠남 (창 46:1–7)",
+        "mode": "land",
+        "via": [
+          [
+            34.6,
+            31.15
+          ],
+          [
+            34.25,
+            31.1
+          ],
+          [
+            33.8,
+            31.05
+          ],
+          [
+            33.2,
+            30.95
+          ],
+          [
+            32.5,
+            30.85
+          ],
+          [
+            32.2,
+            30.82
+          ]
+        ],
+        "legNote": "애굽으로 간 길은 기록되지 않음 (선은 대략적)"
+      },
+      {
+        "placeId": "goshen",
+        "eventId": "jacob-goshen",
+        "certainty": "probable",
+        "note": "유다가 앞서 가서 길을 인도함. 요셉이 고센으로 올라와 아버지를 맞음 (창 46:28–29; 47:1–6)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 47장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/47?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 45장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/45?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야곱, 이삭의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jacob-son-of-isaac?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Goshen",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/goshen?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 구약전서 세미나리 교사 교재 2026: 창세기 42~50장 개요 (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/old-testament-seminary-manual-2026/12-genesis-42-50/120-overview?lang=eng"
+      }
+    ]
   }
 ]
