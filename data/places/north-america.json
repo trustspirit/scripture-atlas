@@ -6118,5 +6118,91 @@
       "country": "미국",
       "note": "캘리포니아주 오션사이드"
     }
+  },
+  {
+    "id": "jefferson-city-mo",
+    "nameKo": "제퍼슨시티",
+    "nameEn": "Jefferson City, Missouri",
+    "kind": "city",
+    "coord": [
+      -92.17583333,
+      38.56777778
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "미주리주의 주도. 1838년 10월 27일 릴번 더블류 보그스 주지사가 근절령에 서명한 곳.",
+    "background": "교회 역사 주제 「근절령」은 1838년 10월 27일 미주리 주지사 릴번 더블류 보그스가 서명한 행정 명령을 다루며, 성도들과 충돌이 벌어진 곳이 주도에서 160킬로미터도 더 떨어져 있어 상황이 제대로 전달되지 못했다고 설명한다. 「성도들」 1권 29장은 이 명령을 미주리주 기록 보관소(제퍼슨시티)의 「몰몬 전쟁 문서」에서 인용한다.",
+    "photos": [
+      {
+        "file": "Jefferson City Missouri River 1850.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "caption": "미주리강가의 제퍼슨시티 (1853년 판화)"
+      },
+      {
+        "file": "MissouriCapitol.jpg",
+        "author": "RebelAt of English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "caption": "제퍼슨시티의 오늘날 미주리주 의사당"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Jefferson City, Missouri (영문)",
+        "url": "https://en.wikipedia.org/wiki/Jefferson_City,_Missouri"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 근절령",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/extermination-order?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "제퍼슨시티",
+      "nameEn": "Jefferson City",
+      "country": "미국",
+      "note": "미주리주의 주도, 콜군"
+    }
+  },
+  {
+    "id": "greenville-in",
+    "nameKo": "그린빌 (인디애나주)",
+    "nameEn": "Greenville, Indiana",
+    "kind": "city",
+    "coord": [
+      -85.98861111,
+      38.37277778
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "1832년 미주리에서 돌아오던 조셉 스미스가 다리를 다친 뉴얼 케이 휘트니를 돌보며 약 4주를 머문 인디애나의 마을.",
+    "background": "조셉 스미스 페이퍼스는 1832년 5월 인디애나주 뉴올버니 근처에서 역마차 사고로 휘트니의 발목과 다리가 부러졌고, 시드니 리그돈이 커틀랜드로 먼저 가는 동안 조셉은 뉴올버니에서 서쪽으로 약 12마일 떨어진 그린빌의 포터 씨 여관에서 휘트니와 함께 머물렀다고 설명한다. 조셉은 6월 6일 이곳에서 에머에게 편지를 썼다.",
+    "photos": [
+      {
+        "file": "GreenvilleFarmland.jpg",
+        "author": "Stumbledwalker",
+        "license": "CC BY-SA 4.0",
+        "caption": "그린빌의 목초지 (오늘날)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Greenville, Indiana (영문)",
+        "url": "https://en.wikipedia.org/wiki/Greenville,_Indiana"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 6 June 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-6-june-1832/1"
+      }
+    ],
+    "modern": {
+      "nameKo": "그린빌",
+      "nameEn": "Greenville",
+      "country": "미국",
+      "note": "인디애나주 플로이드군"
+    }
   }
 ]

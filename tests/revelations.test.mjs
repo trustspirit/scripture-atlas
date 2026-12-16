@@ -76,12 +76,12 @@ test('per-section events leave the event list; narrative events with received st
   assert.ok(!isSectionEvent({ id: 'dc-section-4' })); // no received: not one of ours
   const ds = loadAllFromDisk('.');
   const at = (id) => ds.events.filter(e => e.placeId === id);
-  // Kirtland's 경전 사건 is back to its narrative events (7, + the Twelve's 1835 organization from Task 34, + Emma's hymnbook, Eliza R. Snow and Mary Fielding's marriage from Task 35); Harmony 3 (+ Emma's birth, Task 35), Hiram 2, Fayette 4
+  // Kirtland's 경전 사건 is back to its narrative events (7, + the Twelve's 1835 organization from Task 34, + Emma's hymnbook, Eliza R. Snow and Mary Fielding's marriage from Task 35, + the 1835 papyri and the 2024 temple transfer from Task 45); Harmony 3 (+ Emma's birth, Task 35, + the Melchizedek Priesthood, Task 45), Hiram 2, Fayette 4 (+ the Three Witnesses, Task 45)
   assert.deepEqual(narrativeEvents(at('kirtland-oh')).map(e => e.id).sort(), [
-    'dc-kirtland-headquarters', 'dc-kirtland-safety-society', 'dc-kirtland-temple-dedication', 'dc-kirtland-temple-keys',
-    'dc-kirtland-temple-vision-137', 'dc-lamanite-kirtland', 'dc-school-of-prophets', 'eliza-kirtland', 'emma-hymnbook-kirtland',
+    'dc-abraham-papyri-1835', 'dc-kirtland-headquarters', 'dc-kirtland-safety-society', 'dc-kirtland-temple-dedication', 'dc-kirtland-temple-keys',
+    'dc-kirtland-temple-transfer-2024', 'dc-kirtland-temple-vision-137', 'dc-lamanite-kirtland', 'dc-school-of-prophets', 'eliza-kirtland', 'emma-hymnbook-kirtland',
     'mfs-kirtland-marriage', 'twelve-organized-1835']);
-  for (const [id, n] of [['harmony-pa', 4], ['hiram-oh', 2], ['fayette-ny', 4]]) assert.equal(narrativeEvents(at(id)).length, n, id);
+  for (const [id, n] of [['harmony-pa', 5], ['hiram-oh', 2], ['fayette-ny', 5]]) assert.equal(narrativeEvents(at(id)).length, n, id);
   // every per-section event is the `own` event of each row it records, and nowhere else
   const sectionEvents = ds.events.filter(isSectionEvent);
   assert.equal(sectionEvents.length, 103);

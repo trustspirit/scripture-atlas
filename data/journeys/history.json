@@ -618,11 +618,22 @@
   },
   {
     "id": "dc-pioneer-trek",
-    "dates": ["1846-02", "1847-07-24"],
+    "dates": [
+      "1846-02",
+      "1847-07-24"
+    ],
     "distance": "약 2,100km",
     "videos": [
-      {"youtubeId": "9CMbEwNLB8w", "title": "Chapter 60: The Saints Leave Nauvoo: September 1845 - September 1846", "channel": "The Church of Jesus Christ of Latter-day Saints"},
-      {"youtubeId": "csJdqUDTja0", "title": "Chapter 63: The Pioneers Go to the Salt Lake Valley: April-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+      {
+        "youtubeId": "9CMbEwNLB8w",
+        "title": "Chapter 60: The Saints Leave Nauvoo: September 1845 - September 1846",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "csJdqUDTja0",
+        "title": "Chapter 63: The Pioneers Go to the Salt Lake Valley: April-July 1847",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
     ],
     "collection": "history",
     "title": "개척자 행렬 (나부에서 솔트레이크밸리로)",
@@ -654,27 +665,20 @@
         "mode": "land",
         "modes": [
           "river",
-          "land",
-          "land",
-          "land",
-          "land",
-          "land",
-          "land",
-          "land",
-          "land",
-          "land",
-          "land",
-          "river"
+          "land"
         ],
         "via": [
           [
             -91.42,
             40.525
-          ],
-          [
-            -91.47,
-            40.56
-          ],
+          ]
+        ]
+      },
+      {
+        "placeId": "sugar-creek-ia",
+        "note": "1846년 2월 강에서 약 11km 안쪽 슈거크리크에 모여 야영",
+        "mode": "land",
+        "via": [
           [
             -91.5,
             40.63
@@ -690,29 +694,41 @@
           [
             -93.12,
             40.63
-          ],
+          ]
+        ],
+        "legNote": "리처드슨스 포인트 · 로커스트 크리크"
+      },
+      {
+        "placeId": "garden-grove-ia",
+        "note": "4월 24일~5월 12일 머물며 첫 임시 정착지를 세움",
+        "mode": "land"
+      },
+      {
+        "placeId": "mount-pisgah-ia",
+        "note": "5월 18일~6월 1일 머물며 두 번째 임시 정착지를 세움",
+        "mode": "land",
+        "via": [
           [
-            -93.607,
-            40.827
-          ],
-          [
-            -94.113,
-            41.039
-          ],
-          [
-            -95.0,
+            -95,
             41.2
-          ],
-          [
-            -95.852,
-            41.237
-          ],
+          ]
+        ]
+      },
+      {
+        "placeId": "council-bluffs-ia",
+        "eventId": "dc-battalion-muster",
+        "note": "6월 13일 선두 마차들이 미주리강에 이름 · 7월 몰몬 대대 소집",
+        "mode": "land",
+        "modes": [
+          "land",
+          "river"
+        ],
+        "via": [
           [
             -95.925,
             41.335
           ]
-        ],
-        "legNote": "슈거크리크 · 리처드슨스 포인트 · 로커스트 크리크 · 가든 그로브 · 마운트 피스가 · 카운슬블러프스"
+        ]
       },
       {
         "placeId": "winter-quarters-ne",
@@ -778,7 +794,7 @@
             42.494
           ],
           [
-            -108.0,
+            -108,
             42.45
           ],
           [
@@ -788,11 +804,15 @@
           [
             -109.75,
             41.95
-          ],
-          [
-            -110.392,
-            41.318
-          ],
+          ]
+        ],
+        "legNote": "인디펜던스 록 · 사우스 패스"
+      },
+      {
+        "placeId": "fort-bridger-wy",
+        "note": "1847년 7월 초 지남 · 몰몬 트레일이 남서쪽으로 갈라짐",
+        "mode": "land",
+        "via": [
           [
             -111.44,
             40.97
@@ -802,7 +822,7 @@
             40.77
           ]
         ],
-        "legNote": "인디펜던스 록 · 사우스 패스 · 포트브리저 · 에코 캐니언"
+        "legNote": "에코 캐니언"
       },
       {
         "placeId": "salt-lake-valley",
@@ -1176,10 +1196,17 @@
   },
   {
     "id": "dc-mormon-battalion",
-    "dates": ["1846-07-20", "1847-01-29"],
+    "dates": [
+      "1846-07-20",
+      "1847-01-29"
+    ],
     "distance": "약 3,200km",
     "videos": [
-      {"youtubeId": "znKjml29Kio", "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847", "channel": "The Church of Jesus Christ of Latter-day Saints"}
+      {
+        "youtubeId": "znKjml29Kio",
+        "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
     ],
     "collection": "history",
     "title": "몰몬 대대의 행군 (카운슬블러프스에서 샌디에이고로)",
@@ -1266,8 +1293,8 @@
             37.45
           ],
           [
-            -102.0,
-            37.0
+            -102,
+            37
           ],
           [
             -102.9,
@@ -1401,7 +1428,7 @@
           ],
           [
             -116.42,
-            33.0
+            33
           ],
           [
             -116.66,
@@ -1457,6 +1484,10 @@
         "label": "교회 · 교회 역사 주제: 멕시코-미국 전쟁",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/mexican-american-war?lang=kor"
       }
+    ],
+    "related": [
+      "dc-battalion-sick-detachment-1846",
+      "dc-battalion-veterans-1847"
     ]
   },
   {
@@ -4368,6 +4399,9 @@
         "label": "교회 · 복음 자료실: 「성도들」 1권 15장 “거룩한 곳”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor"
       }
+    ],
+    "related": [
+      "dc-missouri-1832"
     ]
   },
   {
@@ -5578,7 +5612,8 @@
     "summary": "1831년 6월 7일 커틀랜드에서 받은 계시(교성 52)에 따라 조셉 스미스와 여러 장로가 미주리로 갔다. 7월 20일 인디펜던스가 시온 성과 성전의 장소로 밝혀졌고(교성 57), 8월 3일 성전 부지가 헌납되었다. 돌아오는 길에는 미주리 강에 카누를 띄워 내려가다 8월 12일 매킬웨인스 벤드(교성 61), 13일 채리턴(교성 62)에서 계시를 받았고, 8월 27일 커틀랜드에 도착했다(교성 63). 가는 길과 돌아오는 길의 나머지는 기록되지 않아 대략적으로 그렸다.",
     "links": [],
     "related": [
-      "dc-lamanite-mission"
+      "dc-lamanite-mission",
+      "dc-missouri-1832"
     ],
     "videos": [
       {
@@ -6071,6 +6106,402 @@
       {
         "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-missouri-1832",
+    "collection": "history",
+    "title": "조셉 스미스의 두 번째 미주리 여행 (1832)",
+    "year": [
+      1832,
+      1832
+    ],
+    "certainty": "known",
+    "summary": "1832년 4월 1일 조셉 스미스는 하이럼의 폭도 습격 뒤 시드니 리그돈, 뉴얼 케이 휘트니와 함께 미주리로 떠났다. 마차로 스튜벤빌까지 가서 증기선으로 휠링, 신시내티, 루이빌을 거쳐 세인트루이스에 닿았고, 역마차로 4월 24일 인디펜던스에 도착했다. 4월 26일 총평의회에서 교성 82편, 30일에 83편을 받았다. 5월 6일 역마차로 돌아오다 뉴올버니 근처에서 휘트니가 다리를 다쳐 그린빌에서 약 4주를 머문 뒤, 오하이오강을 거슬러 웰스빌에서 역마차를 타고 6월에 커틀랜드에 돌아왔다. 돌아오는 역마차 길은 기록되지 않아 대략적으로 그렸다.",
+    "links": [],
+    "related": [
+      "dc-missouri-1831",
+      "dc-whitney-east-1832"
+    ],
+    "videos": [
+      {
+        "youtubeId": "m0rT9avbnvI",
+        "title": "Chapter 28: The Prophet Joseph Goes to Missouri Again (March–May 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "hiram-oh",
+        "eventId": "dc-hiram-mob-attack",
+        "note": "4월 1일 시드니 리그돈, 뉴얼 케이 휘트니와 함께 출발",
+        "modes": [
+          "land",
+          "land",
+          "land",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river"
+        ],
+        "via": [
+          [
+            -80.818,
+            41.238
+          ],
+          [
+            -80.649,
+            40.603
+          ],
+          [
+            -80.634,
+            40.37
+          ],
+          [
+            -80.72,
+            40.064
+          ],
+          [
+            -81.45,
+            39.415
+          ],
+          [
+            -81.56,
+            39.27
+          ],
+          [
+            -82.998,
+            38.732
+          ],
+          [
+            -84.512,
+            39.103
+          ],
+          [
+            -85.758,
+            38.253
+          ],
+          [
+            -87.571,
+            37.975
+          ],
+          [
+            -88.6,
+            37.083
+          ],
+          [
+            -89.176,
+            37
+          ],
+          [
+            -89.52,
+            37.306
+          ]
+        ],
+        "legNote": "워런 · 웰스빌 · 스튜벤빌 (마차) · 휠링 · 신시내티 · 루이빌 (증기선)"
+      },
+      {
+        "placeId": "st-louis-mo",
+        "note": "증기선 찰스턴호로 도착, 역마차로 약 300마일",
+        "mode": "land",
+        "via": [
+          [
+            -90.497,
+            38.789
+          ],
+          [
+            -92.334,
+            38.951
+          ],
+          [
+            -92.743,
+            38.973
+          ],
+          [
+            -93.879,
+            39.185
+          ]
+        ]
+      },
+      {
+        "placeId": "independence-mo",
+        "eventId": "dc-section-82",
+        "note": "4월 24일 도착 · 26일 총평의회 (교성 82) · 30일 교성 83",
+        "mode": "land",
+        "via": [
+          [
+            -92.743,
+            38.973
+          ],
+          [
+            -90.2,
+            38.63
+          ],
+          [
+            -87.528,
+            38.677
+          ]
+        ],
+        "legNote": "5월 6일 역마차로 출발 · 경로는 기록되지 않음"
+      },
+      {
+        "placeId": "greenville-in",
+        "eventId": "dc-greenville-1832",
+        "note": "뉴올버니 근처에서 휘트니가 다리를 다쳐 약 4주 머묾 · 6월 6일 에머에게 편지",
+        "modes": [
+          "land",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "land"
+        ],
+        "via": [
+          [
+            -85.824,
+            38.285
+          ],
+          [
+            -85.758,
+            38.253
+          ],
+          [
+            -84.512,
+            39.103
+          ],
+          [
+            -82.998,
+            38.732
+          ],
+          [
+            -81.56,
+            39.27
+          ],
+          [
+            -81.45,
+            39.415
+          ],
+          [
+            -80.72,
+            40.064
+          ],
+          [
+            -80.634,
+            40.37
+          ],
+          [
+            -80.649,
+            40.603
+          ]
+        ],
+        "legNote": "마차로 강까지 · 증기선으로 오하이오강을 거슬러 웰스빌 · 역마차로 차든을 거쳐"
+      },
+      {
+        "placeId": "kirtland-oh",
+        "note": "6월 어느 때 커틀랜드에 도착 (조셉 스미스 역사)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: History, 1838–1856, volume A-1, p. 209 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/215"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: History, 1838–1856, volume A-1, p. 210 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/216"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: History, 1838–1856, volume A-1, p. 215 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/221"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 6 June 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-6-june-1832/1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 82편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/82?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 83편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/83?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 14장 “시현과 악몽들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/14-visions-and-nightmares?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 81~83편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/30-doctrine-and-covenants-81-83?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-battalion-sick-detachment-1846",
+    "collection": "history",
+    "title": "몰몬 대대의 분견대 (산타페에서 푸에블로로)",
+    "year": [
+      1846,
+      1847
+    ],
+    "certainty": "probable",
+    "summary": "1846년 10월 18일 브라운 대위의 분견대는 병자와 대부분의 여성·어린이를 데리고 산타페를 떠나 11월 17일 콜로라도 푸에블로 요새에 이르렀다. 앞서 아칸소 강가에서 보낸 히긴스 분견대와 뒤에 리오그란데 강가에서 보낸 윌리스 분견대까지 세 분견대가 그곳에서 겨울을 났고, 뒤에 솔트레이크밸리로 갔다. 푸에블로에서 솔트레이크밸리로 간 길은 확인한 자료에 없어 대략적으로 그렸다.",
+    "links": [],
+    "related": [
+      "dc-mormon-battalion"
+    ],
+    "videos": [
+      {
+        "youtubeId": "znKjml29Kio",
+        "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "santa-fe-nm",
+        "eventId": "dc-battalion-santa-fe",
+        "note": "10월 18일 브라운 대위의 분견대 출발 (128명, 여성 20명 포함)",
+        "mode": "land"
+      },
+      {
+        "placeId": "pueblo-co",
+        "eventId": "dc-battalion-pueblo-winter",
+        "note": "11월 17일 도착 · 히긴스, 윌리스 분견대와 함께 겨울을 남",
+        "legNote": "경로는 확인한 자료에 없음"
+      },
+      {
+        "placeId": "salt-lake-valley",
+        "note": "뒤에 솔트레이크밸리로 감 (교회 사적지 글)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-battalion-veterans-1847",
+    "collection": "history",
+    "title": "몰몬 대대 퇴역 군인의 귀환과 금 발견",
+    "year": [
+      1847,
+      1848
+    ],
+    "certainty": "probable",
+    "summary": "샌디에이고에 도착한 대대는 1847년 2월 3일부터 3월 19일까지 샌루이스레이 선교원에 주둔했고, 1847년 7월 복무를 마쳤다. 퇴역 군인 일부는 솔트레이크밸리에 식량이 부족하다는 말을 듣고 서터 제재소에서 일하다 1848년 1월 금이 발견되는 자리에 있었으며, 많은 이가 그해 여름 시에라 네바다를 넘는 새 길을 닦으며 솔트레이크밸리로 떠났다. 가는 길은 기록된 지점만 잇는 대략적인 도식이다.",
+    "links": [],
+    "related": [
+      "dc-mormon-battalion"
+    ],
+    "videos": [
+      {
+        "youtubeId": "znKjml29Kio",
+        "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ],
+    "stops": [
+      {
+        "placeId": "mission-san-luis-rey",
+        "note": "1847년 2월 3일~3월 19일 대대 전체가 주둔",
+        "mode": "land",
+        "via": [
+          [
+            -118.243,
+            34.052
+          ],
+          [
+            -119.698,
+            34.42
+          ],
+          [
+            -121.886,
+            37.338
+          ]
+        ],
+        "legNote": "대대원들은 샌디에이고, 샌루이스레이, 로스앤젤레스에 배치되었다가 7월에 제대 · 북쪽으로 간 길은 대략"
+      },
+      {
+        "placeId": "sacramento-ca",
+        "eventId": "dc-gold-discovery-1848",
+        "note": "서터 제재소와 몰몬 아일랜드 · 1848년 1월 금 발견",
+        "mode": "land",
+        "via": [
+          [
+            -120,
+            38.69
+          ],
+          [
+            -119.77,
+            39.53
+          ],
+          [
+            -117.73,
+            40.97
+          ],
+          [
+            -115.76,
+            40.83
+          ],
+          [
+            -113,
+            41.5
+          ],
+          [
+            -112.2,
+            41.2
+          ]
+        ],
+        "legNote": "시에라 네바다를 넘는 새 길 · 이후 길은 대략"
+      },
+      {
+        "placeId": "salt-lake-valley",
+        "note": "1848년 여름부터 솔트레이크밸리에 도착"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 캘리포니아 골드러시",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/california-gold-rush?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 7장 “용기를 내어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/07-keep-up-good-courage?lang=kor"
       }
     ]
   }

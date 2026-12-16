@@ -8078,5 +8078,638 @@
         "channel": "The Church of Jesus Christ of Latter-day Saints"
       }
     ]
+  },
+  {
+    "id": "dc-melchizedek-priesthood-restored",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "circa": true,
+    "title": "멜기세덱 신권의 회복",
+    "text": "1829년 5월 15일 침례 요한은 조셉 스미스와 올리버 카우드리에게 아론 신권을 주면서, 자신은 베드로, 야고보, 요한의 지시 아래 행한다고 말했다. 그 뒤 베드로, 야고보, 요한이 그들에게 나타나 멜기세덱 신권을 주었다. 교회 역사 주제는 그 정확한 날짜를 기존 출처에서 찾을 수 없으며, 조셉이 장소를 직접 밝힌 유일한 기록은 하모니와 콜스빌 사이의 사스케하나 강가 광야를 말하는 1842년 편지(교성 128편)라고 설명한다.",
+    "refs": [
+      "교성 128:20",
+      "교성 27:12"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 멜기세덱 신권의 회복",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/restoration-of-the-melchizedek-priesthood?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 128편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/128?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to the Church, 7 September 1842 [D&C 128] (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-the-church-7-september-1842-dc-128/1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 12~17편; 조셉 스미스—역사 1:66~75",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/08-doctrine-and-covenants-12-17?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HbEdH9OMZwQ",
+        "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-three-witnesses",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "세 증인이 금판을 봄",
+    "text": "1829년 6월 번역이 마무리되어 갈 무렵, 마틴 해리스와 올리버 카우드리와 데이비드 휘트머는 몰몬경이 약속한 세 증인이 되기를 간청했다. 그들은 페이에트의 피터 휘트머 일세 집 근처 숲에서 조셉과 함께 기도했고, 천사가 나타나 판을 보여 주었다. 세 증인의 증언은 1830년 몰몬경 초판에 실렸다.",
+    "refs": [
+      "교성 17:1–5",
+      "교성 128:20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/witnesses-of-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: The Testimony of Three Witnesses, Book of Mormon 1830 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/595"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 17편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 7장 “동역자 된 종들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/08a-voices-of-the-restoration-witnesses?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "0d2EX0POX-g",
+        "title": "Chapter 7: Witnesses See the Gold Plates: 1829-1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "IZHsYATJNFA",
+        "title": "Witnesses of the Book of Mormon Gold Plates | Now You Know",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-eight-witnesses",
+    "placeId": "manchester-ny",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "여덟 증인이 금판을 봄",
+    "text": "세 증인이 판을 보고 며칠 뒤, 휘트머 가족이 맨체스터의 스미스 가족 농장을 찾아왔다. 조셉은 아버지 조셉 일세, 하이럼, 새뮤얼, 휘트머 형제 크리스찬, 제이콥, 피터 이세, 존, 그리고 하이럼 페이지와 함께 스미스 가족이 기도하던 숲으로 가서 판을 보여 주었다. 그들은 천사를 보지는 않았지만 판을 들고 낱장을 넘겨 보았다. 여덟 증인의 증언도 1830년 초판에 실렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/witnesses-of-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: The Testimony of Eight Witnesses, Book of Mormon 1830 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/book-of-mormon-1830/596"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 7장 “동역자 된 종들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/08a-voices-of-the-restoration-witnesses?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "0d2EX0POX-g",
+        "title": "Chapter 7: Witnesses See the Gold Plates: 1829-1830",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "IZHsYATJNFA",
+        "title": "Witnesses of the Book of Mormon Gold Plates | Now You Know",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-gallatin-election-1838",
+    "placeId": "gallatin-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "갤러틴 선거일의 싸움",
+    "text": "1838년 8월 6일 미주리주 선거일에 데이비스 군청 소재지 갤러틴의 투표소에서, 후기 성도들의 투표를 막으려는 군중과 성도들 사이에 싸움이 벌어졌다. 사망자가 났다는 소문이 미주리 북부에 빠르게 퍼졌고, 조셉 스미스는 무장한 자원자들과 함께 아담-온다이-아만으로 가서 죽은 사람이 없음을 확인했다. 이 일은 그해 가을 미주리 전쟁으로 번지는 충돌의 시작이 되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 28장 “할 만큼 했기에”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 121~123편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/43-doctrine-and-covenants-121-123?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "trZd4tKfjcE",
+        "title": "Chapter 45: More Mobs in Missouri (1838–1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-dewitt-siege-1838",
+    "placeId": "dewitt-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "드윗 포위",
+    "text": "1838년 가을 미주리 강가의 드윗에는 약 400명의 성도가 살았고, 주민들은 10월 1일까지 떠나라고 압박했다. 폭도는 정착지를 둘러싸고 보급로를 끊었으며, 성도들은 보그스 주지사에게 보호를 요청했으나 도움을 받지 못했다. 10월 6일 몰래 들어온 조셉 스미스는 굶주림과 질병의 위험을 보고 평화로운 해결을 택했고, 10월 11일 성도들은 드윗을 버리고 파웨스트로 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 28장 “할 만큼 했기에”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "trZd4tKfjcE",
+        "title": "Chapter 45: More Mobs in Missouri (1838–1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-extermination-order-1838",
+    "placeId": "jefferson-city-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "보그스 주지사의 근절령",
+    "text": "1838년 10월 27일 미주리 주지사 릴번 더블류 보그스는 몰몬들을 “필요한 경우, 미주리주에서 근절하거나 쫓아내서” 분쟁을 끝내라는 행정 명령에 서명했다. 10월 30일 명령을 받은 루카스 장군의 민병대는 파웨스트를 둘러쌌고, 성도들은 재산을 내놓고 미주리를 떠나야 했다. 1976년 미주리 주지사 크리스토퍼 에스 본드가 이 명령을 공식 철회했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 근절령",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/extermination-order?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 30장 “천사처럼 싸우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/30-fight-like-angels?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 121~123편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/43-doctrine-and-covenants-121-123?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "trZd4tKfjcE",
+        "title": "Chapter 45: More Mobs in Missouri (1838–1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-richmond-hearing-1838",
+    "placeId": "richmond-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "리치몬드 감옥과 심리",
+    "text": "파웨스트에서 붙잡힌 조셉 스미스와 지도자들은 잭슨군을 거쳐 리치몬드로 보내져, 발목에 족쇄를 찬 채 통나무 집에 갇혔다. 1838년 11월 12일 60명이 넘는 성도들이 리치몬드 법정으로 호송되어 오스틴 킹 판사 앞에서 2주가 넘는 심리를 받았다. 심리 뒤 조셉과 하이럼 등은 리버티 감옥으로 보내졌고, 팔리 프랫을 비롯한 다섯 명은 리치몬드 감옥에 남았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 31장 “어찌해야 이 상황이 끝이 날까요?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/31-how-will-this-end?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 1838년 몰몬 미주리 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-missouri-war-of-1838?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "trZd4tKfjcE",
+        "title": "Chapter 45: More Mobs in Missouri (1838–1839)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-first-baptisms-for-dead-1840",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1840,
+      1840
+    ],
+    "title": "죽은 자를 위한 첫 침례",
+    "text": "1840년 8월 15일 조셉 스미스는 세이모어 브런슨의 장례식에서 성도들이 침례를 받지 못하고 죽은 이들을 대신해 침례를 받을 수 있다고 처음 가르쳤다. 성도들은 미시시피강과 근처 개울에서 친척과 친구를 위한 침례를 행하기 시작했고, 처음 기록된 침례는 하비 올름스테드가 제인 네이만에게 그녀의 죽은 아들을 대신해 준 것이다. 1841년 계시는 이 의식이 성전에 속한다고 밝혔다.",
+    "refs": [
+      "교성 124:29–36",
+      "교성 128:1–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 죽은 자를 위한 침례",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/baptism-for-the-dead?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 35장 “아름다운 곳”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/35-a-beautiful-place?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 124편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/124?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 128편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/128?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 우리 조상을 위한 침례",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/45a-voices-of-the-restoration-baptism-for-our-ancestors?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "c77vzBiY0zg",
+        "title": "Baptism for the Dead | Now You Know",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-abraham-papyri-1835",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1835,
+      1835
+    ],
+    "title": "이집트 파피루스를 사들임",
+    "text": "1835년 7월 마이클 챈들러가 이집트 미라와 파피루스 두루마리를 가지고 커틀랜드에 왔다. 두루마리를 살펴본 조셉 스미스는 거기에 아브라함의 가르침이 기록되어 있음을 깨달았고, 성도들은 미라와 함께 2,400달러에 그것을 사들였다. 이 파피루스에서 나온 번역이 오늘날 값진 진주의 아브라함서이다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 20장 “나를 버리지 말아 줘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/20-do-not-cast-me-off?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 주제 관련 글: 아브라함서의 번역과 역사성",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아브라함서 복사본 1번",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/abr/fac-1?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "HlAauLaJw1o",
+        "title": "Chapter 38: The Pearl of Great Price",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      },
+      {
+        "youtubeId": "juOavkIqNng",
+        "title": "The Book of Abraham | Now You Know",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-papyri-rediscovered-1966",
+    "placeId": "new-york-city",
+    "collection": "history",
+    "year": [
+      1966,
+      1967
+    ],
+    "title": "메트로폴리탄 미술관에서 다시 찾은 파피루스",
+    "text": "1966년 봄 유타 대학교 교수 아지즈 아티야는 뉴욕시 메트로폴리탄 미술관의 문서 창고에서 아브라함서 복사본 1번의 그림이 담긴 파피루스 조각을 알아보았다. 제일회장단의 엔 엘돈 태너 회장은 아티야와 미술관과 함께 일해 미술관이 조셉 스미스의 파피루스 조각들을 교회에 기증하게 했고, 교회는 기자 회견을 열어 그 이미지를 공개했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 10장 “중요한 건 시간”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/10-time-is-crucial?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 주제 관련 글: 아브라함서의 번역과 역사성",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "juOavkIqNng",
+        "title": "The Book of Abraham | Now You Know",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-first-primary-1878",
+    "placeId": "farmington-ut",
+    "collection": "history",
+    "year": [
+      1878,
+      1878
+    ],
+    "title": "첫 초등회",
+    "text": "1878년 유타주 파밍턴의 오릴리아 스펜서 로저스는 마을 소년들을 걱정해 어린이를 위한 모임을 제안했고, 엘리자 알 스노우를 거쳐 존 테일러 회장의 지지를 받았다. 그해 8월 감독이 로저스를 첫 초등회 회장으로 성별했고, 6세에서 14세 사이 어린이 200여 명이 파밍턴의 락 예배당에서 열린 첫 모임에 참석했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 초등회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/primary?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 30장 “부단히 앞으로 나아가며”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-first-institute-moscow",
+    "placeId": "moscow-id",
+    "collection": "history",
+    "year": [
+      1926,
+      1927
+    ],
+    "circa": true,
+    "title": "첫 종교 교육원",
+    "text": "1920년대 아이다호 대학교의 후기 성도 학생들에게는 교회 모임을 할 시설이 없었다. 교회 교육 위원회는 세미나리를 대학 수준으로 넓히기로 하고, 제일회장단은 남아프리카 선교부에서 막 돌아온 제이 와일리 세션스를 모스코로 보내 종교 수업을 맡기고 종교 교육원 건물의 건축을 감독하게 했다. 20년이 안 되어 여러 주의 대학 곁에 종교 교육원이 생겼다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 세미나리 및 종교 교육원",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/seminaries-and-institutes?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 17장 “서로를 위해 목숨이 붙어 있기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/17-spared-for-each-other?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-retrenchment-young-ladies-1870",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1870,
+      1870
+    ],
+    "title": "여성 협동 검약회 젊은 여성부",
+    "text": "브리검 영은 메리 이사벨라 혼에게 여성들이 식생활과 옷차림을 검소하게 하도록 이끄는 “검약” 운동을 맡겼고, 1870년 2월 10일 엘리자 알 스노우와 함께 여성 협동 검약회가 창설되었다. 그해 5월 라이언 하우스에서 브리검이 딸들에게 검약 협회를 시작하라고 권하자, 딸들은 며칠 뒤 첫 젊은 여성부를 조직했다. 이 모임은 뒤에 교회 전체의 청녀를 위한 젊은 여성 상호 향상회로 이어졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 검약",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/retrenchment?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 25장 “우리가 받은 부름의 존엄성”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/25-the-dignity-of-our-calling?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "0sEN8TudWew",
+        "title": "Young Women Celebrate 150 Years With Face to Face Broadcast",
+        "channel": "Church Newsroom"
+      }
+    ]
+  },
+  {
+    "id": "dc-kirtland-temple-transfer-2024",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      2024,
+      2024
+    ],
+    "title": "커틀랜드 성전이 교회로 넘어옴",
+    "text": "2024년 3월 5일 커틀랜드 성전과 나부의 여러 역사적 건물, 조셉 스미스 성경 번역 원고 등의 책임과 소유권이 그리스도 공동체에서 예수 그리스도 후기 성도 교회로 이전되었다. 두 교회는 공동 성명에서 2021년 6월부터 논의해 왔다고 밝혔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 뉴스룸: “Responsibility and Ownership of Sacred Sites and Historic Documents Transfer to Church of Jesus Christ” (영문)",
+        "url": "https://newsroom.churchofjesuschrist.org/article/sacred-sites-and-historic-documents-transfer-to-church-of-jesus-christ"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-temple?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "ek1BEdnbiOY",
+        "title": "Elder McKay Explains Why the Church Purchased the Kirtland Temple",
+        "channel": "Church Newsroom"
+      }
+    ]
+  },
+  {
+    "id": "dc-freiberg-temple-1985",
+    "placeId": "freiberg",
+    "collection": "history",
+    "year": [
+      1985,
+      1985
+    ],
+    "title": "프라이베르크 성전 헌납",
+    "text": "독일 민주 공화국 관리들이 성전 건립을 제안하자, 드레스덴 선교부 회장 헨리 부르크하트와 보좌들은 금식하고 기도한 끝에 프라이베르크를 택했다. 1985년 6월 29일 성전이 헌납되었다. 헌납식에서는 고든 비 힝클리 회장이 먼저 말씀했고, 성전 회장이 된 헨리는 동독 성도들이 주님의 집에 갈 수 있기를 30년 넘게 소망해 왔다고 말했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 21장 “사랑의 씨앗”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/21-a-seed-of-love?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 22장 “좀 더 주님과 같이”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/22-more-like-our-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 프라이베르크 독일 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/freiberg-germany-temple?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-kinshasa-temple-2019",
+    "placeId": "kinshasa",
+    "collection": "history",
+    "year": [
+      2019,
+      2019
+    ],
+    "title": "킨샤사 성전 헌납",
+    "text": "2011년 10월 발표되고 2016년 2월 기공된 콩고 민주 공화국 킨샤사 성전이 2019년 4월 14일 헌납되었다. 십이사도 정원회의 데일 지 렌런드 장로가 헌납했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 성전: 콩고 민주 공화국 킨샤사 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/kinshasa-democratic-republic-of-the-congo-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 39장 “항상 키를 잡고 계십니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/39-ever-at-the-helm?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "wji_fyrj9vg",
+        "title": "Elder Renlund Dedicates Kinshasa Temple in a Historic Occasion for Latter-day Saints",
+        "channel": "Church Newsroom"
+      }
+    ]
+  },
+  {
+    "id": "dc-battalion-pueblo-winter",
+    "placeId": "pueblo-co",
+    "collection": "history",
+    "year": [
+      1846,
+      1847
+    ],
+    "title": "푸에블로에서 겨울을 난 대대 분견대",
+    "text": "몰몬 대대가 행군하는 동안 병자와 대부분의 여성·어린이는 세 분견대로 나뉘어 콜로라도의 푸에블로 요새로 보내졌다. 히긴스 분견대는 1846년 9월 16일 아칸소 강가에서 떠나 10월에, 브라운 대위의 분견대는 10월 18일 산타페를 떠나 11월 17일에, 윌리스 분견대는 12월 20일에 도착했다. 그곳에는 미시시피에서 온 성도들도 겨울을 나고 있었으며, 분견대는 뒤에 솔트레이크밸리로 갔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "BYU · RSC: Porter, “The Church and the Mexican-American War” (영문)",
+        "url": "https://rsc.byu.edu/nineteenth-century-saints-war/church-mexican-american-war"
+      },
+      {
+        "label": "교회 · 교회 사적지: “Four Things to Know about the Journey of the Mormon Battalion” (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/history/sites/california/discover/four-things-to-know-about-the-journey-of-the-mormon-battalion?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "znKjml29Kio",
+        "title": "Chapter 61: The Mormon Battalion: June 1846-July 1847",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "dc-gold-discovery-1848",
+    "placeId": "sacramento-ca",
+    "collection": "history",
+    "year": [
+      1848,
+      1848
+    ],
+    "title": "서터 제재소의 금 발견",
+    "text": "솔트레이크밸리에 식량이 부족하니 캘리포니아에서 일자리를 찾으라는 브리검 영의 말을 들은 몰몬 대대 퇴역 군인들은 아메리칸강 남쪽 지류 콜로마의 존 서터 제재소 공사에서 일했다. 1848년 1월 제임스 마셜이 방수로에서 금 알갱이를 발견했고, 퇴역 군인 헨리 비글러가 이를 일지에 기록했다. 새크라멘토 근처 성도들이 일하던 곳은 “몰몬 아일랜드”로 불렸고, 많은 퇴역 군인은 그해 여름 솔트레이크밸리로 떠났다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 캘리포니아 골드러시",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/california-gold-rush?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬 대대",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/mormon-battalion?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 7장 “용기를 내어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/07-keep-up-good-courage?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-greenville-1832",
+    "placeId": "greenville-in",
+    "collection": "history",
+    "year": [
+      1832,
+      1832
+    ],
+    "title": "그린빌에서 휘트니를 돌봄",
+    "text": "1832년 5월 6일 인디펜던스를 떠나 역마차로 돌아오던 중 인디애나주 뉴올버니 근처에서 뉴얼 케이 휘트니의 발목과 다리가 부러졌다. 시드니 리그돈이 먼저 커틀랜드로 간 동안 조셉 스미스는 그린빌의 포터 씨 여관에서 약 4주 동안 휘트니를 돌보았고, 6월 6일 이곳에서 에머에게 편지를 썼다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "기타 · Joseph Smith Papers: Letter to Emma Smith, 6 June 1832 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-emma-smith-6-june-1832/1"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: History, 1838–1856, volume A-1, p. 215 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/history-1838-1856-volume-a-1-23-december-1805-30-august-1834/221"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "m0rT9avbnvI",
+        "title": "Chapter 28: The Prophet Joseph Goes to Missouri Again (March–May 1832)",
+        "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
   }
 ]
