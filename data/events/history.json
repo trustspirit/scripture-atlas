@@ -8,32 +8,21 @@
       1829
     ],
     "title": "하모니에서 받은 계시들",
-    "text": "교리와 성약 3편은 1828년 7월 펜실베이니아 주 하모니에서 몰몬경 원고 116장 분실에 관해 받은 계시이다. 이어 하모니에서 번역이 계속되는 동안 여러 계시가 주어졌고, 13편 머리말은 1829년 5월 15일 하모니 근처 사스케하나 강둑에서 조셉 스미스와 올리버 카우드리가 아론 신권에 성임되었다고 기록한다.",
+    "text": "교리와 성약 3편은 1828년 7월 펜실베이니아 주 하모니에서 몰몬경 원고 116장 분실에 관해 받은 계시이다. 이어 하모니에서 번역이 계속되는 동안 여러 계시가 주어졌다.",
     "refs": [
-      "교성 3",
-      "교성 13"
+      "교성 3"
     ],
     "received": [
       {
         "ref": "교성 3",
         "date": "1828년 7월",
         "where": "펜실베이니아 주 하모니"
-      },
-      {
-        "ref": "교성 13",
-        "date": "1829년 5월 15일",
-        "where": "펜실베이니아 주 하모니 근처 사스케하나 강둑",
-        "note": "성임 기록"
       }
     ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 교리와 성약 3편",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/3?lang=kor"
-      },
-      {
-        "label": "교회 · 복음 자료실: 교리와 성약 13편",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/13?lang=kor"
       },
       {
         "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
@@ -45,7 +34,62 @@
         "youtubeId": "IYMg6xWsj-g",
         "title": "Chapter 4: Martin Harris and the Lost Pages: 1827-1828",
         "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "js-aaronic-priesthood",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "아론 신권의 회복",
+    "text": "1829년 5월 15일 조셉과 올리버 카우드리가 침례에 관해 기도할 때 침례 요한이 와서 두 사람에게 아론 신권을 부여했다. 두 사람은 서로에게 침례를 주었다. 교리와 성약 13편 머리말은 이 성임이 하모니 근처 사스케하나 강둑에서 있었다고 기록한다. BYU의 Barney는 이 일이 하모니에서 있었고 조셉이 천사를 침례 요한으로 밝혔다고 정리한다.",
+    "refs": [
+      "조역 1:68–72",
+      "교성 13"
+    ],
+    "received": [
+      {
+        "ref": "교성 13",
+        "date": "1829년 5월 15일",
+        "where": "펜실베이니아 주 하모니 근처 사스케하나 강둑",
+        "note": "성임 기록"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
       },
+      {
+        "label": "교회 · 경전 안내서: 아론 신권",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaronic-priesthood?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Aaronic Priesthood",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/aaronic-priesthood?lang=eng"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 신권 회복 유적지",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/priesthood-restoration-site?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Barney, \"The Restoration of the Priesthoods\" (영문)",
+        "url": "https://rsc.byu.edu/raising-standard-truth/restoration-priesthoods"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 13편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/13?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ],
+    "videos": [
       {
         "youtubeId": "HbEdH9OMZwQ",
         "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",

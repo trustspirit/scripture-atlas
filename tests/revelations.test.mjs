@@ -145,3 +145,29 @@ test('search: "교성 76" and "교리와 성약 76편" find the Hiram event', ()
   const od = searchResults(index, ds, state('공식 선언 2')).filter(r => r.type === 'event').map(r => r.id);
   assert.ok(od.includes('dc-priesthood-revelation-1978'));
 });
+
+test('on disk: the Aaronic Priesthood restoration is one Church-history event carrying D&C 13 (Task 41)', () => {
+  const ds = loadAllFromDisk('.');
+  const ev = new Map(ds.events.map(e => [e.id, e]));
+  const ap = ev.get('js-aaronic-priesthood');
+  assert.equal(ap.collection, 'history');
+  assert.equal(ap.placeId, 'harmony-pa');
+  assert.deepEqual(ap.refs, ['조역 1:68–72', '교성 13']);
+  assert.deepEqual(ap.received.map(r => r.ref), ['교성 13']);
+  assert.equal(ds.events.filter(e => e.title === '아론 신권의 회복').length, 1);
+  // the Harmony revelations event keeps its other part only
+  const hr = ev.get('dc-harmony-revelations');
+  assert.deepEqual(hr.refs, ['교성 3']);
+  assert.deepEqual(hr.received.map(r => r.ref), ['교성 3']);
+  // the card's "이곳에서 받은 계시" row for 13편 belongs to the merged event
+  const row = revelationsAt(ds.events, 'harmony-pa').find(r => r.ref === '교성 13');
+  assert.equal(row.eventId, 'js-aaronic-priesthood');
+  assert.equal(row.date, '1829년 5월 15일');
+  // search finds it by either scripture
+  const index = buildIndex(ds);
+  const state = (query) => ({ query, collections: new Set(ds.collections.map(c => c.id)), yearRange: null });
+  for (const q of ['교성 13', '교리와 성약 13편', '조역 1:68']) {
+    const hit = searchResults(index, ds, state(q)).find(r => r.id === 'js-aaronic-priesthood');
+    assert.equal(hit && hit.collection, 'history', q);
+  }
+});

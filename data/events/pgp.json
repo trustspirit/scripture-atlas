@@ -275,49 +275,6 @@
     ]
   },
   {
-    "id": "js-aaronic-priesthood",
-    "placeId": "harmony-pa",
-    "collection": "pgp",
-    "year": [
-      1829,
-      1829
-    ],
-    "title": "아론 신권의 회복",
-    "text": "1829년 5월 15일 조셉과 올리버 카우드리가 침례에 관해 기도할 때 침례 요한이 와서 두 사람에게 아론 신권을 부여했다. 두 사람은 서로에게 침례를 주었다. BYU의 Barney는 이 일이 하모니에서 있었고 조셉이 천사를 침례 요한으로 밝혔다고 정리한다.",
-    "refs": [
-      "조역 1:68–72"
-    ],
-    "sources": [
-      {
-        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
-      },
-      {
-        "label": "교회 · 경전 안내서: 아론 신권",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaronic-priesthood?lang=kor"
-      },
-      {
-        "label": "교회 · 성경 사전(영문): Aaronic Priesthood",
-        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/aaronic-priesthood?lang=eng"
-      },
-      {
-        "label": "교회 · 교회 장소 안내: 신권 회복 유적지",
-        "url": "https://www.churchofjesuschrist.org/learn/locations/priesthood-restoration-site?lang=kor"
-      },
-      {
-        "label": "BYU · RSC: Barney, \"The Restoration of the Priesthoods\" (영문)",
-        "url": "https://rsc.byu.edu/raising-standard-truth/restoration-priesthoods"
-      }
-    ],
-    "videos": [
-      {
-        "youtubeId": "HbEdH9OMZwQ",
-        "title": "Chapter 6: Joseph and Oliver Are Given the Priesthood: May 1829",
-        "channel": "The Church of Jesus Christ of Latter-day Saints"
-      }
-    ]
-  },
-  {
     "id": "abraham-elkenah-altar",
     "placeId": "ur",
     "collection": "pgp",
