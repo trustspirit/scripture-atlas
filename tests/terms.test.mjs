@@ -23,6 +23,8 @@ const WRONG = [
   [/더블유/, '더블류'],
   [/[가-힣] F\. 스미스/, '조셉 에프 스미스'],
   [/에마 스미스/, '에머 스미스'],
+  [/히버 킴볼/, '히버 시 킴볼'],
+  [/뉴얼 휘트니/, '뉴얼 케이 휘트니'],
 ];
 
 // Exact strings allowed to contain a flagged form. Each needs a source comment; keep it tiny.
