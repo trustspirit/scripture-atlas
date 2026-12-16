@@ -45,6 +45,13 @@ html, body { margin: 0; height: 100%; overflow: hidden; }
 .vid__iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; }
 .vid__frame:not([data-state="loading"]) .ph__bar { display: none; }
 .vid__frame .ph__bar { z-index: 1; }
+/* poster (final review M12): the thumbnail under a flat ink play tab, the player loads on press */
+.vid__poster { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: var(--tint); cursor: pointer; }
+.vid__thumb { display: block; width: 100%; height: 100%; object-fit: cover; }
+.vid__play { position: absolute; left: 12px; bottom: 12px; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px;
+  background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 700; }
+.vid__tri { width: 0; height: 0; border-style: solid; border-width: 7px 0 7px 12px; border-color: transparent transparent transparent var(--paper); }
+.vid__poster:hover .vid__play, .vid__poster:focus-visible .vid__play { background: #000; text-decoration: underline; }
 .vid__cap { display: flex; flex-direction: column; gap: 1px; padding-top: 8px; font-size: 14px; line-height: 1.5; }
 .vid__t { font-weight: 700; }
 .vid__m { color: var(--grey); font-size: 13px; }
@@ -564,8 +571,9 @@ html[data-player] #ruler { display: none; }
 .r-wband--b { background: rgba(27, 30, 35, 0.03); }
 .r-wnames { position: relative; height: 12px; }
 .r-wname { position: absolute; top: 0; font-size: 10.5px; font-weight: 500; line-height: 12px; letter-spacing: 0.02em; color: var(--grey-2); white-space: nowrap; }
-.r-fade { position: absolute; left: 0; right: 0; bottom: 26px; height: 12px; z-index: 1; pointer-events: none; visibility: hidden;
-  background: linear-gradient(to bottom, rgba(251, 251, 248, 0), var(--paper)); }
+/* more lanes below: a flat paper band under a dotted hairline (d1 bans gradients, final review M11) */
+.r-fade { position: absolute; left: 0; right: 0; bottom: 26px; height: 7px; z-index: 1; pointer-events: none; visibility: hidden;
+  background: var(--paper); border-top: 1px dotted var(--grey-2); }
 .r-body.has-more-below .r-fade { visibility: visible; }
 .r-vbar { display: none; }
 .r-bar { position: absolute; height: 3px; min-width: 4px; margin-top: 1px; background: var(--c); }
@@ -982,6 +990,9 @@ html[data-place] .atl-attrib { max-width: max(200px, calc(100vw - var(--index-w)
   .sch-banner__short { flex: 1; min-width: 0; }
   .sch-banner__toggle { flex: none; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
   .sch-banner--intro .sch-banner__full { display: none; order: 3; flex-basis: 100%; padding: 0 10px 8px 0; font-size: 12.5px; }
+  /* a place card open over the plate (sheet up): the explainer steps aside so the plate keeps its height; the
+     caption below still says what the plate is (final review M7) */
+  html[data-place="true"] .sch-banner--intro { display: none; }
   .sch-banner--intro.is-open .sch-banner__full { display: block; }
   .sch-banner--intro.is-open .sch-banner__short { visibility: hidden; }
   .sch-bridge p > span { display: none; } /* the refs stay in the card and the player */

@@ -209,12 +209,18 @@ const LABEL_COLOR = ['match', ['get', 'lab'], 'water', WATER, 'region', '#6B706F
 // drop out and fade back in and moved the selected name to another side.
 const SELECTED = ['boolean', ['feature-state', 'selected'], false];
 const FALLBACK = ['boolean', ['feature-state', 'fallback'], false];
+// A neighbour's name drawn inside the selected place's ring (final review M3: 「소라」 in Jerusalem's ring at
+// z7). The ring takes no part in collision (that would re-run it on every selection), so such a name is
+// faded by feature-state instead, and only while it sits in the ring.
+const IN_RING = ['boolean', ['feature-state', 'inRing'], false];
+const RING_PX = 19; // the crosshair's reach from the dot (glyphs.js 'focus': ring r13 + ticks to 19)
 // Selected name: ink on a paper-white, wider halo. Paint only, so its glyphs, size and side stay put.
 const LABEL_PAINT = {
   'text-color': ['case', SELECTED, INK, LABEL_COLOR],
   'text-halo-color': ['case', SELECTED, PAPER, SEA_HALO],
   'text-halo-width': ['case', SELECTED, 3.2, 2.2],
   'text-halo-blur': 0,
+  'text-opacity': ['case', IN_RING, 0, 1],
 };
 
 function addPlaceLayers(map) {
@@ -298,6 +304,14 @@ function addPlaceLayers(map) {
   });
 }
 
+/** Fades the names in `ids` (drawn inside the selected place's ring) and shows again the ones that left it. */
+function setRingClear(map, st, ids) {
+  const next = new Set(ids);
+  for (const n of st.inRing || []) if (!next.has(n)) map.setFeatureState({ source: 'places', id: n }, { inRing: false });
+  for (const n of next) if (!(st.inRing || new Set()).has(n)) map.setFeatureState({ source: 'places', id: n }, { inRing: true });
+  st.inRing = next;
+}
+
 /** Writes the selection into feature-state (ring, label emphasis, stop names) and settles the fallback name. */
 function applySelection(map) {
   const st = stateOf(map);
@@ -332,6 +346,7 @@ function refreshFallback(map) {
 function refreshFallbackNow(map) {
   const st = stateOf(map);
   const id = st.shownId;
+  if (!id && st.inRing && st.inRing.size && map.getSource('places')) setRingClear(map, st, []);
   if (!id || !map.getLayer('places-label')) return;
   const key = { source: 'places', id };
   const current = !!map.getFeatureState(key).fallback;
@@ -356,6 +371,9 @@ function refreshFallbackNow(map) {
     const coverId = cover ? cover.id : null;
     if (st.cover !== coverId) { st.cover = coverId; applyBadgeSelection(map); }
   }
+  setRingClear(map, st, journey || !onScreen ? [] : map.queryRenderedFeatures(
+    [[p.x - RING_PX, p.y - RING_PX], [p.x + RING_PX, p.y + RING_PX]], { layers: ['places-label'] },
+  ).map(g => g.id).filter(n => n !== undefined && n !== id));
   const belowMinzoom = !journey && map.getZoom() < (f.properties.mz || 0);
   const fallback = fallbackFor({ selected: true, namesHidden, placed, onScreen, current, belowMinzoom });
   if (fallback !== current) map.setFeatureState(key, { fallback });
@@ -363,7 +381,8 @@ function refreshFallbackNow(map) {
 
 const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
 // The fallback name layer holds an invisible name for every place; only a shown one is a hit.
-const shownHit = (f) => f.layer.id !== 'places-selected-label' || !!(f.state && f.state.selected && f.state.fallback);
+const shownHit = (f) => (f.layer.id !== 'places-selected-label' || !!(f.state && f.state.selected && f.state.fallback))
+  && !(f.layer.id === 'places-label' && f.state && f.state.inRing);
 const TOL_MOUSE = 12;
 const TOL_TOUCH = 22;
 const CLUSTER_ZOOM_STEP = 2;

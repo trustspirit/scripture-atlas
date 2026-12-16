@@ -108,6 +108,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // The plate is a fixed-shape drawing: one grid unit is ASPECT times wider than tall at every size,
   // so it is only ever scaled uniformly (never stretched to the free area).
   const ASPECT = 1.1;
+  const SIDE_PANEL_W = 230; // the legend's width beside the plate, with its margin
+  const LITE_PLATE_W = 480;
   const MAX_ZOOM = 2.2; // a played journey is fitted up to this zoom
   let view = { ...IDENTITY }; // zoom/pan over the 1× fit (core/zoom.js)
   let autoFit = false; // the view was set by a played journey (undone when it closes)
@@ -143,6 +145,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     // phones: the origin chip of a landfall gets its own row under the banners
     if (m && arrival && bannerH) bannerH += 52;
     let zoomRow = false;
+    let narrowSide = false;
     if (m) {
       // phones (parked d): the plate takes nearly the whole width; only the caption line is kept clear
       FL = 8; FR = W - 8; FT = Math.max(pad.top + 58, bannerH ? pad.top + 60 + bannerH : 0); FB = H - pad.bottom - Math.max(30, caption.offsetHeight + 14);
@@ -151,7 +154,10 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const ZB = 44 + 10;
       if ((FB - FT) - ZB >= (FR - FL) / ASPECT) { zoomRow = true; FB -= ZB; } else FR -= ZB;
     } else {
-      const quietRight = cardOpen || !!s0.selectedJourneyId;
+      // the legend and the 높낮이 inset need ~230px beside the plate: on a narrower map (a tablet held
+      // upright) they are left out rather than laid over the plate (review 43b M-3), and the plate takes the room
+      narrowSide = Math.min(290, (W - pad.left - pad.right) * 0.28) < SIDE_PANEL_W;
+      const quietRight = cardOpen || !!s0.selectedJourneyId || narrowSide;
       FL = pad.left + Math.min(110, Math.max(70, (W - pad.left) * 0.09));
       FR = W - pad.right - (quietRight ? 70 : Math.min(290, (W - pad.left - pad.right) * 0.28));
       FT = pad.top + 60 + bannerH; FB = H - pad.bottom - 64;
@@ -179,21 +185,26 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     const k = view.k;
     return {
       L: k * base.L + view.tx, R: k * base.R + view.tx, T: k * base.T + view.ty, B: k * base.B + view.ty,
-      W, H, m, pad, k, base, free, zoomed: k > 1.01, lite: m && k < 2, zoomRow,
+      W, H, m, pad, k, base, free, zoomed: k > 1.01, zoomRow, narrowSide,
+      // compact: drawn as on a phone (its lettering positions, sizes and short names) — phones, and a plate
+      // fitted under ~480px wide (a tablet held upright, review 43b M-3: region names ran into each other).
+      // By the 1× fit, so zooming never moves the lettering. lite: fewer words, until zoomed in.
+      c: m || base.R - base.L < LITE_PLATE_W,
+      lite: (m || base.R - base.L < LITE_PLATE_W) && k < 2,
     };
   }
 
   const X = (x) => area.L + (x / 100) * (area.R - area.L);
   const Y = (y) => area.T + (y / 100) * (area.B - area.T);
   const P = ([x, y]) => [X(x), Y(y)];
-  const nodeXY = (n) => [X(area.m && n.mx != null ? n.mx : n.x), Y(area.m && n.my != null ? n.my : n.y)];
+  const nodeXY = (n) => [X(area.c && n.mx != null ? n.mx : n.x), Y(area.c && n.my != null ? n.my : n.y)];
 
   // ---------- static plate ----------
   function drawBase() {
     const A = area;
     const g = s('g', { class: 'sch-base', 'aria-hidden': 'true' });
-    const sc = A.m ? 0.8 : 1;
-    const rfs = A.m ? 11 : 13;
+    const sc = A.c ? 0.8 : 1;
+    const rfs = A.c ? 11 : 13;
     const landPts = closedCurve(sch.shapes.land).map(P);
     const landD = dOf(landPts, true);
     const defs = s('defs', {}, [
@@ -233,7 +244,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     for (const lb of sch.labels || []) {
       const refs = (lb.refs || []).join('; ');
       if (lb.kind === 'region') {
-        const x = X(A.m && lb.mx != null ? lb.mx : lb.x), y = Y(A.m && lb.my != null ? lb.my : lb.y);
+        const x = X(A.c && lb.mx != null ? lb.mx : lb.x), y = Y(A.c && lb.my != null ? lb.my : lb.y);
         const extra = A.lite ? '' : [lb.sub, refs].filter(Boolean).join(' · ');
         g.append(s('text', { x, y, class: 'sch-reg sch-lbl', 'font-size': rfs + 1, fill: '#555', 'letter-spacing': '.38em' }, [
           t(lb.text), extra ? tspan(extra, { 'font-weight': 500, fill: '#666', 'font-size': rfs - 2, 'letter-spacing': 0, dx: 8 }) : null,
@@ -247,11 +258,11 @@ export function createSchematicView(root, { ds, index, sch, store }) {
         g.append(s('text', { transform: `translate(${X(lb.x)} ${Y(lb.y)}) rotate(-90)`, 'text-anchor': 'middle', 'font-size': rfs + 1, fill: SEA, 'font-weight': 700, 'letter-spacing': '.45em', class: 'sch-sea' }, [
           t(lb.text), A.lite ? null : tspan(refs, { 'font-weight': 500, 'letter-spacing': 0, 'font-size': rfs - 1, dx: 10 }),
         ]));
-      } else if (lb.kind === 'neck' && !(A.m && journey)) {
+      } else if (lb.kind === 'neck' && !(A.c && journey)) {
         const [fx, fy] = P(lb.from);
-        const tx = X(lb.x) - (A.m ? X(lb.x) - X(lb.from[0] + 4.5) : 0);
+        const tx = X(lb.x) - (A.c ? X(lb.x) - X(lb.from[0] + 4.5) : 0);
         g.append(s('path', { d: `M${fx} ${fy} H${tx}`, stroke: '#555' }));
-        if (A.m) {
+        if (A.c) {
           g.append(s('text', { x: tx + 4, y: fy + 4, class: 'sch-reg sch-lbl', 'font-size': rfs, fill: '#333' }, [t(`${lb.text} · ${refs}`)]));
         } else {
           g.append(s('text', { x: tx + 6, y: fy - 3, class: 'sch-reg sch-lbl', 'font-size': rfs, 'letter-spacing': '.2em', fill: '#333' }, [t(lb.text)]),
@@ -309,12 +320,12 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // ---------- place nodes ----------
   function drawNodes(ctx) {
     const A = area;
-    const fs = A.m ? 12 : 14;
+    const fs = A.c ? 12 : 14;
     const g = s('g', { class: 'sch-nodes' });
     for (const n of sch.nodes) {
       const id = n.placeId;
       const place = index.placeById.get(id);
-      const name = (A.m && n.mlabel) || n.label || (place ? place.nameKo : id);
+      const name = (A.c && n.mlabel) || n.label || (place ? place.nameKo : id);
       const stopSteps = ctx.stopSteps.get(id);
       const isStop = !!stopSteps;
       if (n.kind === 'way' && !isStop && !ctx.focusRel.has(id) && ctx.focus !== id) continue;
@@ -354,7 +365,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       if (showLabel) {
         const land = n.kind === 'land' && !isStop;
         const off = isStop ? 18 : isFocus ? 22 : land ? 0 : 13;
-        const side = (A.m && n.mside) || n.side || 'r';
+        const side = (A.c && n.mside) || n.side || 'r';
         let anchor = side === 'l' ? 'end' : side === 'b' ? 'middle' : 'start';
         let lx = side === 'l' ? cx - off : side === 'b' ? cx : cx + off;
         let ly = side === 'b' ? cy + off + 8 : cy;
@@ -867,8 +878,8 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       const area0 = (best.b.r - best.b.l) * (best.b.b - best.b.t);
       // phones: the overview has no room for two names in one place — any name still crowded there (not a
       // stop or the chosen place) waits for a closer zoom too (UI audit, finding 10)
-      const quiet = (it.pri <= 1 && !it.land) || (area.m && it.pri <= 4);
-      if (quiet && area.k < LABEL_QUIET_K && best.c > (area.m ? 0.04 : 0.3) * area0) { el.setAttribute('display', 'none'); continue; }
+      const quiet = (it.pri <= 1 && !it.land) || (area.c && it.pri <= 4);
+      if (quiet && area.k < LABEL_QUIET_K && best.c > (area.c ? 0.04 : 0.3) * area0) { el.setAttribute('display', 'none'); continue; }
       el.setAttribute('x', fmt(best.p.x));
       el.setAttribute('y', fmt(best.p.y + it.base));
       el.setAttribute('text-anchor', best.p.a);
@@ -942,7 +953,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     placeOrigin();
     const A = area;
     // With the card open the free area is too narrow for the side panels: they would cover the plate.
-    const showSide = !A.m && !ctx.journeyShown && !ctx.focus && document.documentElement.dataset.place !== 'true';
+    const showSide = !A.m && !A.narrowSide && !ctx.journeyShown && !ctx.focus && document.documentElement.dataset.place !== 'true';
     legend.hidden = !showSide;
     inset.hidden = !(showSide && store.get().view !== 'journeys');
     Object.assign(legend.style, { right: `${A.pad.right + 16}px`, bottom: `${A.pad.bottom + 16}px` });

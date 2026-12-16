@@ -255,7 +255,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   function renderPlaces(state) {
     const { mapped, unmapped } = visiblePlaces(index, ds, state);
     const byName = (a, b) => a.nameKo.localeCompare(b.nameKo, 'ko');
-    const groups = groupByCollection(mapped.slice().sort(byName), order, p => placeCollection(index, ds, p.id, state));
+    const groups = groupByCollection(mapped.slice().sort(byName), order, p => placeCollection(index, p.id, state));
     const prophets = prophetsBox(state);
     const out = groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, g.id ? colById.get(g.id).nameKo : '기타', g.items.length),
@@ -396,7 +396,14 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   function openResult(r) {
     if (!r) return;
     // a pick ends the search's use (the text stays, filtering the list only) and the player (UI audit, UX 4–5)
-    if (r.type === 'journey') { store.set({ selectedJourneyId: r.journeyId, step: 0, player: false, view: 'journeys', queryLive: false }); return; }
+    if (r.type === 'journey') {
+      // an open card the picked journey does not pass through is closed with it (review 43b note)
+      const j = index.journeyById.get(r.journeyId);
+      const pid = store.get().selectedPlaceId;
+      const offRoute = pid && !(j && j.stops.some(st => st.placeId === pid));
+      store.set({ selectedJourneyId: r.journeyId, step: 0, player: false, view: 'journeys', queryLive: false, ...(offRoute ? { selectedPlaceId: null } : {}) });
+      return;
+    }
     // a chapter or hymn tied to no place opens where it is published (복음 자료실)
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
     store.set({ selectedPlaceId: r.placeId, queryLive: false, ...(store.get().player ? { player: false } : {}) });

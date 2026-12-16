@@ -164,7 +164,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const state = store.get();
   const items = placeItems(index, placeId, state);
   const colorOf = new Map(ds.collections.map(c => [c.id, c]));
-  const mainCol = colorOf.get(placeCollection(index, ds, placeId, state));
+  const mainCol = colorOf.get(placeCollection(index, placeId, state));
   const mobile = isMobile();
 
   const bar = drawerBar('장소', mainCol, () => store.set({ selectedPlaceId: null }), '장소 카드 닫기');
@@ -210,7 +210,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
     // the note (e.g. "학자들의 제안 위치이며 교회 공식 위치가 아닙니다.") stays visible, never collapsed
     place.certaintyNote ? el('span', { class: 'pc-note', text: place.certaintyNote }) : null,
   ]));
-  // 함께 보기: other candidate sites of the same event (골고다 ↔ 동산 묘지), opened like a #place link
+  // 함께 보기: other candidate sites of the same event (골고다 ↔ 동산 묘지), or a place drawn at the very same
+  // point (시내 산 ↔ 시내 광야, final review M8), opened like a #place link
   const also = (place.seeAlso || []).map(id => index.placeById.get(id)).filter(Boolean);
   if (also.length) {
     rows.push(...row('함께 보기', also.flatMap((p, i) => [
@@ -360,8 +361,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   // cites under 출처 is not offered again here: the citation stays, the repeat goes.
   const furtherLinks = notCited(place.links, sources);
   const related = relatedEl(furtherLinks);
+  // the plain Google 지도 link is in the 위치 row already (Task 43b review N-2: one URL once per card)
   const mapLinks = place.coord ? el('div', { class: 'pc-maplinks' }, [
-    link('Google 지도에서 보기 ↗', googleMapsUrl(place.coord), 'pc-maplink'),
     link('Google 위성 지도로 자세히 보기 ↗', googleSatelliteUrl(place.coord, place.certainty === 'known' ? 16 : 12), 'pc-maplink'),
   ]) : null;
   if (related) parts.push(section('관련 자료', [related, mapLinks], relatedCount(furtherLinks)));
