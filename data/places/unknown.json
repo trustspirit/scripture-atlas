@@ -1878,5 +1878,179 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
       }
     ]
+  },
+  {
+    "id": "city-of-nephihah",
+    "nameKo": "니파이하 성",
+    "nameEn": "City of Nephihah",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "모로나이 성과 아론 성 사이에 세운 성. 레이맨인들에게 빼앗겼다가 모로나이와 페이호랜이 되찾았다.",
+    "background": "앨마서는 니파이인들이 모로나이 성과 아론 성 사이, 아론과 모로나이의 경계를 잇는 곳에 성을 세우고 그 성과 땅을 니파이하라 했다고 기록한다(앨 50:14). 아맬리카이아는 바닷가에 가까운 동쪽 변방의 니파이하 성을 점령했다(앨 51:26). 뒤에 레이맨인들이 다시 니파이하 성을 취했고(앨 59:5–11), 모로나이와 페이호랜이 니파이하 평지에 진을 친 뒤 밤에 성벽을 넘어 들어가 한 명도 잃지 않고 성을 되찾았다(앨 62:18–26).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 59장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/59?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 62장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/62?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-lehi",
+    "nameKo": "리하이 성",
+    "nameEn": "City of Lehi",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "바닷가에 가까운 동쪽 변방의 성. 모로나이가 니파이하를 되찾은 뒤 이곳으로 나아갔다.",
+    "background": "앨마서는 아맬리카이아가 점령한 성들 가운데 리하이 성을 들며, 이 성들이 모두 바닷가에 가까운 동쪽 변방에 있었다고 기록한다(앨 51:26). 니파이하를 되찾은 모로나이는 니파이하 땅에서 리하이 땅으로 나아가 레이맨인들을 성읍에서 성읍으로 추격했다(앨 62:30–32).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 62장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/62?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "land-of-middoni",
+    "nameKo": "믿도나이 땅",
+    "nameEn": "Land of Middoni",
+    "kind": "region",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "아론과 그의 형제들이 옥에 갇혔던 레이맨인의 땅. 암몬과 라모나이 왕이 그들을 구해 냈다.",
+    "background": "앨마서에 따르면 아론과 형제들은 애니-앤타이에서 믿도나이 땅으로 넘어와 말씀을 전했으나 잡혀 옥에 던져졌다(앨 21:11–13). 주의 음성을 들은 암몬은 라모나이 왕과 함께 믿도나이 땅으로 내려갔고, 믿도나이 땅의 왕 앤티옴노가 라모나이의 친구였으므로 그들은 옥에서 풀려났다(앨 20:2–7, 28). 본문은 믿도나이의 방향이나 거리를 밝히지 않는다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/21?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "city-of-jerusalem-bom",
+    "nameKo": "예루살렘 (레이맨인의 성)",
+    "nameEn": "Jerusalem (Lamanite city)",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "레이맨인과 아맬레카이인과 앰율론 백성이 조상들의 출생지 이름을 따서 세운 큰 성. 아론이 처음 찾아간 곳.",
+    "background": "앨마서는 레이맨인들이 조상들의 출생지를 따라 예루살렘이라 부른 땅이 멀리 몰몬의 경계에 접해 있었고, 레이맨인과 아맬레카이인과 앰율론 백성이 그곳에 큰 성을 건축했다고 기록한다(앨 21:1–2). 아론은 이곳 회당에서 가르쳤으나 백성이 듣지 않았다(앨 21:4–11).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/21?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "ani-anti",
+    "nameKo": "애니-앤타이",
+    "nameEn": "Ani-Anti",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "레이맨인 땅의 마을. 아론이 뮬로카이와 앰마를 다시 만난 곳.",
+    "background": "앨마서에 따르면 예루살렘 성에서 쫓겨난 아론은 애니-앤타이라 하는 마을로 건너가 그곳에서 말씀을 전하던 뮬로카이와 앰마와 그 형제들을 만났다. 백성이 마음을 완악하게 하자 그들은 믿도나이 땅으로 넘어갔다(앨 21:11–12).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/21?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "mount-shelem",
+    "nameKo": "셀렘 산",
+    "nameEn": "Mount Shelem",
+    "kind": "mountain",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이더서는 야렛인들이 바다를 건너기 전 구대륙의 산이라고만 기록한다. 위치는 알려져 있지 않아 지도에 표시하지 않는다.",
+    "summary": "야렛의 형제가 돌 열여섯 개를 가지고 올라가 주의 손가락을 본 산. 바다를 건너기 전 구대륙에 있었다.",
+    "background": "이더서는 배 여덟 척이 예비되었을 때 야렛의 형제가 심히 높으므로 사람들이 셀렘이라 일컫는 산에 올라 바위에서 투명한 작은 돌 열여섯 개를 녹여 내고 산꼭대기에서 주께 부르짖었다고 기록한다(이더 3:1). 그곳은 야렛인들이 바다를 건너기 전 머문 모리안쿠머 근처로 보이며, 본문은 위치를 밝히지 않는다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛의 형제",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jared-brother-of?lang=kor"
+      }
+    ]
   }
 ]

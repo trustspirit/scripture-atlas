@@ -1676,5 +1676,526 @@
         "channel": "예수 그리스도 교회"
       }
     ]
+  },
+  {
+    "id": "bom-king-benjamin-address",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -124,
+      -124
+    ],
+    "circa": true,
+    "title": "베냐민 왕의 연설",
+    "text": "모사이야의 포고에 따라 백성이 온 땅에서 모여 성전에 올라왔다. 무리가 너무 많아 그들은 가족마다 장막 문을 성전으로 향하게 하여 성전을 둘러 장막을 쳤고, 베냐민 왕은 대를 세우게 하여 그 위에서 가르쳤다. 말씀을 들은 백성은 땅에 엎드려 그리스도의 속죄의 피를 적용해 달라고 부르짖었고, 주의 영이 임해 죄 사함을 받았다. 백성은 하나님과 성약을 맺어 그리스도의 자녀라 일컬음을 받았다.",
+    "refs": [
+      "모사 2:1–8",
+      "모사 4:1–3",
+      "모사 5:1–8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 베냐민, 모사이야의 아버지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/benjamin-father-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 1~3장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/17?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 4~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/18?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "jZ-12D0txzY",
+        "title": "[시즌3, 1편] 베냐민 왕이 백성들에게 말하다 | 모사이야서 1~5장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "D_ffhvQbvLw",
+        "title": "제 12 장: 베냐민 왕",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-abinadi",
+    "placeId": "land-of-nephi",
+    "collection": "bom",
+    "year": [
+      -150,
+      -148
+    ],
+    "circa": true,
+    "title": "노아 왕 앞의 아빈아다이",
+    "text": "아빈아다이는 노아 왕의 백성 가운데 나아가 회개를 외쳤고, 이 년 뒤 변장하고 다시 와서 예언했다. 노아 왕은 그를 옥에 가두고 제사들과 함께 심문했으며, 아빈아다이는 그들에게 계명과 그리스도의 구속을 가르쳤다. 그의 말을 믿은 젊은 제사 앨마가 그를 놓아 달라고 간청하다 쫓겨났고, 숨어서 아빈아다이의 말을 기록했다. 아빈아다이는 하나님의 명령을 부인하지 않아 불에 타 죽었다.",
+    "refs": [
+      "모사 11:20–25",
+      "모사 12:1–17",
+      "모사 17:1–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아빈아다이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abinadi?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 모사이야서 11~17장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/20?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "2We4uU2Padw",
+        "title": "[시즌3, 2편] 아빈아다이가 예수 그리스도를 증거하다 | 모사이야서 11~18장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "PlKN-bVY9ec",
+        "title": "제 14 장: 아빈아다이와 노아 왕",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-samuel-on-the-wall",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -6,
+      -6
+    ],
+    "circa": true,
+    "title": "성벽 위의 레이맨인 사무엘",
+    "text": "사무엘이라는 레이맨인이 제이라헤믈라 땅에 와서 회개를 전파하다 쫓겨났으나, 주의 음성을 듣고 돌아왔다. 성 안에 들어오지 못하게 하자 그는 성벽 위에 올라 손을 내뻗고 큰 소리로 예언했다. 그의 말을 믿은 많은 이가 니파이를 찾아가 침례를 받았고, 믿지 않는 자들이 돌과 화살을 쏘았으나 그를 맞히지 못했다. 그를 잡으려 하자 사무엘은 성벽에서 뛰어내려 자기 나라로 돌아갔다.",
+    "refs": [
+      "힐 13:2–4",
+      "힐 16:1–8"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/16?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 레이맨인 사무엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samuel-the-lamanite?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 힐라맨서 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/37?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "UvDPeLcJ6ms",
+        "title": "제 40 장: 레이맨인 사무엘이 예수 그리스도에 관해 이야기함",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-nephi-garden-tower",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -23,
+      -21
+    ],
+    "circa": true,
+    "title": "정원 망대 위의 니파이와 대판사의 죽음",
+    "text": "북방 땅에서 돌아온 니파이는 제이라헤믈라성의 큰 시장으로 통하는 대로변, 자기 정원의 망대 위에 엎드려 백성의 죄악을 슬퍼했다. 모여든 무리에게 그는 회개를 외치고 대판사가 자기 형제에게 살해되어 판사석에 누워 있다고 말했다. 다섯 사람이 판사석으로 달려가 보니 그 말대로였다.",
+    "refs": [
+      "힐 7:10–14",
+      "힐 8:27",
+      "힐 9:1–5"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/9?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 니파이, 힐라맨의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-helaman?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 힐라맨서 7~12장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/36?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "6TL5MMV_qZM",
+        "title": "제 38 장: 대판사의 암살",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-ammon-waters-of-sebus",
+    "placeId": "land-of-ishmael",
+    "collection": "bom",
+    "year": [
+      -91,
+      -90
+    ],
+    "circa": true,
+    "title": "시부스 물가에서 왕의 양 떼를 지킨 암몬",
+    "text": "라모나이 왕을 섬긴 지 사흘 뒤 암몬은 왕의 종들과 함께 양 떼를 몰고 시부스 물로 나아갔다. 레이맨인 몇몇이 양 떼를 흩자 암몬은 종들에게 양 떼를 모으게 하고, 물매로 돌을 던지고 칼로 그들의 팔을 쳐서 그들을 쫓아냈다. 종들은 그 팔들을 증거로 가지고 왕에게 갔다. 본문은 시부스 물이 레이맨인들이 양 떼에게 물을 먹이러 오는 곳이라고만 한다.",
+    "refs": [
+      "앨 17:25–39"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 암몬, 모사이야의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ammon-son-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "LvCJO0oPU3c",
+        "title": "암몬이 라모나이 왕의 종이 되다 | 앨마서 17장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "7YZWGKkZOQQ",
+        "title": "제 23 장: 암몬, 위대한 종",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-weapons-buried",
+    "placeId": "land-of-nephi",
+    "collection": "bom",
+    "year": [
+      -90,
+      -77
+    ],
+    "circa": true,
+    "title": "앤타이-니파이-리하이 백성이 무기를 묻음",
+    "text": "돌이키지 않은 레이맨인들이 앤타이-니파이-리하이 백성을 치려 하자, 왕은 형제들의 피에 칼을 더럽히지 않겠다는 증거로 칼을 땅속 깊이 묻자고 말했다. 백성은 모두 모여 칼과 피를 흘리는 데 쓰는 모든 무기를 땅속에 묻었다. 레이맨인들이 니파이 땅으로 올라와 치자 그들은 땅에 엎드려 주의 이름을 불렀고, 천다섯 명이 죽임을 당했다. 본문은 무기를 묻은 곳을 따로 밝히지 않는다.",
+    "refs": [
+      "앨 24:1–6",
+      "앨 24:15–22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/24?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 앤타이-니파이-리하이인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/anti-nephi-lehies?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 23~29장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/28?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "UiY7yZv5Qbo",
+        "title": "제 26 장: 암몬 백성",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-lehi-dream",
+    "placeId": "valley-of-lemuel",
+    "collection": "bom",
+    "year": [
+      -600,
+      -592
+    ],
+    "circa": true,
+    "title": "리하이의 꿈과 니파이의 시현",
+    "text": "리하이는 광야에 머무는 동안 한 꿈, 곧 시현을 보았다고 가족에게 말했다. 아버지가 본 것을 알기 원한 니파이는 주의 영에 이끌려 심히 높은 산에서 같은 시현을 보았고, 그리스도의 탄생과 성역, 그의 후손의 미래를 보았다. 니파이는 이 모든 일이 아버지가 레뮤엘이라 부른 골짜기에서 장막에 거할 때 이루어졌다고 적는다.",
+    "refs": [
+      "니전 8:2–35",
+      "니전 11:1–36",
+      "니전 16:6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 생명나무",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/tree-of-life?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이전서 6~10장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/03?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이전서 11~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/04?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "0Y8P4sksk8A",
+        "title": "[시즌1, 4편] 리하이가 생명나무의 시현을 보다 | 니파이전서 8장",
+        "channel": "예수 그리스도 교회"
+      },
+      {
+        "youtubeId": "k3jREnIGRiY",
+        "title": "[몰몬경 비디오 시즌1]니파이가 미래에 일어날 일들의 시현을 보다 | 니파이전서 10 ~ 15장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-mount-shelem",
+    "placeId": "mount-shelem",
+    "collection": "bom",
+    "year": null,
+    "title": "셀렘 산에서 주의 손가락을 본 야렛의 형제",
+    "text": "배 여덟 척이 예비되자 야렛의 형제는 셀렘 산에 올라 바위에서 투명한 작은 돌 열여섯 개를 녹여 내고, 배 안에서 빛을 내도록 그 돌들을 만져 달라고 주께 간구했다. 주께서 손을 내밀어 손가락으로 돌을 하나씩 만지시자 야렛의 형제의 눈에서 휘장이 걷혔고, 그는 주의 손가락을 보았다.",
+    "refs": [
+      "이더 3:1–6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛의 형제",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jared-brother-of?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 이더서 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/46?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "KNS2ELWEynE",
+        "title": "주께서 야렛의 형제에게 나타나시다 | 이더서 1~6, 12~13장",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-pachus-defeated",
+    "placeId": "zarahemla",
+    "collection": "bom",
+    "year": [
+      -62,
+      -62
+    ],
+    "circa": true,
+    "title": "모로나이와 페이호랜이 제이라헤믈라를 되찾음",
+    "text": "모로나이는 페이호랜의 서한을 받고 기드온 땅으로 행군하며 지나는 동리마다 자유의 기를 세워 군사를 모았다. 기드온 땅에서 페이호랜의 군대와 합한 그들은 제이라헤믈라 땅으로 내려가 왕당파의 왕 페이쿠스의 군사들과 싸웠고, 페이쿠스는 죽임을 당하고 페이호랜이 판사직에 회복되었다.",
+    "refs": [
+      "앨 62:1–11"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 62장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/62?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모로나이, 대장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-captain?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 53~63장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/34?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "1HEuOxel08Q",
+        "title": "제 35 장: 대장 모로나이와 페이호랜",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-nephihah-retaken",
+    "placeId": "city-of-nephihah",
+    "collection": "bom",
+    "year": [
+      -62,
+      -61
+    ],
+    "circa": true,
+    "title": "니파이하 성을 되찾음",
+    "text": "모로나이와 페이호랜은 니파이하 성에 가까운 니파이하 평지에 장막을 쳤다. 레이맨인들이 나와 싸우지 않자 모로나이는 밤에 성벽 꼭대기에 올라 적의 진을 살핀 뒤, 군사들에게 줄과 사다리를 준비하게 하여 레이맨인들이 진 치지 않은 서편으로 성 안에 내려가게 했다. 놀란 레이맨인들은 도망했고, 모로나이와 페이호랜은 한 명도 잃지 않고 성을 점령했다.",
+    "refs": [
+      "앨 62:14–26"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 62장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/62?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 모로나이, 대장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-captain?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 53~63장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-teancum-death",
+    "placeId": "city-of-moroni",
+    "collection": "bom",
+    "year": [
+      -61,
+      -61
+    ],
+    "circa": true,
+    "title": "티앤쿰이 앰모론을 죽이고 죽임을 당함",
+    "text": "모로나이와 리하이와 티앤쿰에게 쫓긴 레이맨인들은 바닷가에 가까운 변경으로 내려가 모로나이 땅에 모였다. 그 밤에 티앤쿰은 레이맨인들의 진에 들어가 왕 앰모론에게 창을 던졌으나 깨어난 종들에게 쫓겨 죽임을 당했다. 모로나이와 리하이는 그를 위해 심히 슬퍼했고, 이튿날 레이맨인들을 그 땅에서 몰아냈다.",
+    "refs": [
+      "앨 62:32–38"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 62장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/62?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 티앤쿰",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/teancum?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 53~63장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-middoni-prison",
+    "placeId": "land-of-middoni",
+    "collection": "bom",
+    "year": [
+      -90,
+      -90
+    ],
+    "circa": true,
+    "title": "믿도나이의 옥에서 풀려난 아론과 형제들",
+    "text": "아론과 형제들은 믿도나이 땅에서 잡혀 단단한 줄에 결박된 채 여러 날 옥에 갇혀 있었다. 주의 음성을 들은 암몬은 라모나이 왕과 함께 믿도나이로 가다가 길에서 라모나이의 부친을 만났고, 그 부친은 암몬의 힘과 아들을 향한 사랑에 놀라 형제들을 놓아 주기로 했다. 믿도나이 땅의 왕 앤티옴노가 라모나이의 친구였으므로 그들은 옥에서 나왔다.",
+    "refs": [
+      "앨 20:1–30",
+      "앨 21:12–14"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/21?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아론, 모사이야의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaron-son-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 라모나이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lamoni?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "AQFoafOGYhA",
+        "title": "제 24 장: 암몬이 라모나이 왕의 아버지를 만남",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "bom-lamoni-father-converted",
+    "placeId": "land-of-nephi",
+    "collection": "bom",
+    "year": [
+      -90,
+      -90
+    ],
+    "circa": true,
+    "title": "라모나이의 부친이 개종함",
+    "text": "믿도나이를 떠난 아론은 영에 이끌려 니파이 땅에 있는 왕의 집으로 갔다. 아론의 가르침을 들은 왕은 영생을 얻기 위해 자기 왕국이라도 버리겠다고 하며 무릎을 꿇고 하나님께 부르짖었고, 죽은 것같이 쓰러졌다가 일어나 왕후와 종들을 가르쳤으며 온 권속이 주께로 돌이켰다.",
+    "refs": [
+      "앨 22:1–26"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아론, 모사이야의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaron-son-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
+      }
+    ],
+    "videos": [
+      {
+        "youtubeId": "SmAVk-mqcKs",
+        "title": "제 25 장:라모나이 왕의 부친을 가르치는 아론",
+        "channel": "예수 그리스도 교회"
+      }
+    ]
   }
 ]
