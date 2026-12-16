@@ -486,9 +486,19 @@ function footOffset(size) {
 }
 const EMPTY = { type: 'FeatureCollection', features: [] };
 
+// GeoJSON sources the app draws into are added once and then only emptied or refilled, never removed:
+// a source removed while its data is still being sent to the map's worker leaves that request unanswered,
+// and MapLibre keeps the request's abort listener (and what it holds) for good — a dozen per journey played
+// when every journey re-created its six sources (final review M6).
+function putSource(map, id, data) {
+  const src = map.getSource(id);
+  if (src) src.setData(data);
+  else map.addSource(id, { type: 'geojson', data });
+}
+
 function clearJourney(map) {
   for (const id of JOURNEY_LAYERS) if (map.getLayer(id)) map.removeLayer(id);
-  for (const id of JOURNEY_SOURCES) if (map.getSource(id)) map.removeSource(id);
+  for (const id of JOURNEY_SOURCES) if (map.getSource(id)) map.getSource(id).setData(EMPTY);
 }
 
 function addJourneyLayers(map, source, prefix, color, width) {
@@ -652,13 +662,13 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
     if (!fc) return;
     if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
     const playing = !!progressFc;
-    map.addSource('journey', { type: 'geojson', data: fc });
+    putSource(map, 'journey', fc);
     addAltLayers(map, color);
     addJourneyLayers(map, 'journey', 'journey', playing ? TODO_GREY : color, playing ? 2.5 : 3.5);
-    map.addSource('journey-progress', { type: 'geojson', data: progressFc || EMPTY });
+    putSource(map, 'journey-progress', progressFc || EMPTY);
     addJourneyLayers(map, 'journey-progress', 'journey-progress', color, 2.5);
     const below = map.getLayer('places-symbol') ? 'places-symbol' : undefined;
-    map.addSource('journey-foot', { type: 'geojson', data: EMPTY });
+    putSource(map, 'journey-foot', EMPTY);
     map.addLayer({
       id: 'journey-foot', type: 'symbol', source: 'journey-foot',
       layout: {
@@ -686,7 +696,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
         'icon-padding': 0,
       },
     }, below);
-    map.addSource('journey-traveler', { type: 'geojson', data: EMPTY });
+    putSource(map, 'journey-traveler', EMPTY);
     map.addLayer({
       id: 'journey-traveler', type: 'symbol', source: 'journey-traveler',
       layout: {
@@ -701,7 +711,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
         'icon-ignore-placement': true,
       },
     });
-    map.addSource('journey-current', { type: 'geojson', data: EMPTY });
+    putSource(map, 'journey-current', EMPTY);
     map.addLayer({
       id: 'journey-current', type: 'circle', source: 'journey-current',
       paint: {
@@ -709,7 +719,7 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
         'circle-stroke-color': INK, 'circle-stroke-width': 3,
       },
     });
-    map.addSource('journey-badges', { type: 'geojson', data: st.badges || EMPTY });
+    putSource(map, 'journey-badges', st.badges || EMPTY);
     map.addLayer({
       id: 'journey-badge', type: 'symbol', source: 'journey-badges',
       layout: {
@@ -934,7 +944,7 @@ export function setCrossing(map, crossing) {
   whenReady(map, () => {
     if (!crossing) {
       for (const id of ['crossing-ship', 'crossing-label', 'crossing-line']) if (map.getLayer(id)) map.removeLayer(id);
-      if (map.getSource('bridge-crossing')) map.removeSource('bridge-crossing');
+      if (map.getSource('bridge-crossing')) map.getSource('bridge-crossing').setData(EMPTY); // kept: see putSource
       return;
     }
     if (!st.imagesBound) { st.imagesBound = true; map.on('styleimagemissing', onImageMissing(map)); }
@@ -955,9 +965,8 @@ export function setCrossing(map, crossing) {
         }] : []),
       ],
     };
-    const src = map.getSource('bridge-crossing');
-    if (src) { src.setData(fc); return; }
-    map.addSource('bridge-crossing', { type: 'geojson', data: fc });
+    putSource(map, 'bridge-crossing', fc);
+    if (map.getLayer('crossing-line')) return;
     map.addLayer({
       id: 'crossing-line', type: 'line', source: 'bridge-crossing', filter: ['==', ['get', 'part'], 'line'],
       layout: { 'line-cap': 'round', 'line-join': 'round' },
