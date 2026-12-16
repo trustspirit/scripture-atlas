@@ -7,7 +7,10 @@
 import { parseHash, hashFor } from '../core/hash.js';
 import { settleInitial } from '../core/surface.js';
 import { bridgeFromHistory } from '../core/bridge.js';
-import { snapOf, depthOf, sameSnap, planHistory, BASE_SNAP } from '../core/backstack.js';
+import { snapOf, depthOf, sameSnap, planHistory, refitTrail, clampBack, BASE_SNAP } from '../core/backstack.js';
+
+// this page load: entries stamped with another one were made before a reload
+const LOAD = Math.random().toString(36).slice(2, 10);
 
 /**
  * `list`: {isOpen(), open({fromHistory}), close({fromHistory})} — the phone drawer (may be set later through
@@ -17,7 +20,7 @@ import { snapOf, depthOf, sameSnap, planHistory, BASE_SNAP } from '../core/backs
 export function mountBackStack({ store, index, sch, ctx }) {
   let list = { isOpen: () => false, open() {}, close() {} };
   const urlFor = (s) => hashFor(s) || `${location.pathname}${location.search}`;
-  const entry = (snap, trail, s) => ({ atlas: 1, n: trail.length - 1, trail, snap, surface: snap.surface, bridge: s.bridge || null });
+  const entry = (snap, trail, s) => ({ atlas: 1, load: LOAD, n: trail.length - 1, trail, snap, surface: snap.surface, bridge: s.bridge || null });
 
   let trail = [0];
   let cur = BASE_SNAP;
@@ -42,9 +45,8 @@ export function mountBackStack({ store, index, sch, ctx }) {
     const snap = now();
     const st = history.state;
     if (st && st.atlas && Array.isArray(st.trail) && st.trail.length) {
-      const t = st.trail.slice();
-      t[t.length - 1] = depthOf(snap);
-      write('replace', snap, t);
+      // rebuilt from what the reload actually restored, not from what the old entries remember
+      write('replace', snap, refitTrail(st.trail, depthOf(snap)));
     } else if (depthOf(snap) === 0) write('replace', snap, [0]);
     else {
       history.replaceState(entry(BASE_SNAP, [0], { bridge: null }), '', `${location.pathname}${location.search}`);
@@ -72,9 +74,10 @@ export function mountBackStack({ store, index, sch, ctx }) {
   function settle(st) {
     if (!pending) return;
     clearTimeout(pending.timer);
-    const at = st && st.atlas ? st.n : trail.length - 1;
+    const at = st && st.atlas ? st.n : pending.at;
     pending = null;
-    const base = st && st.atlas && Array.isArray(st.trail) ? st.trail.slice(0, at) : trail.slice(0, -1);
+    // no popstate in time (a slow device): the step went to `at` all the same (review M-5)
+    const base = st && st.atlas && Array.isArray(st.trail) ? st.trail.slice(0, at) : trail.slice(0, at);
     const snap = now();
     write('replace', snap, [...base, depthOf(snap)]);
     if (dirty) { dirty = false; sync(); }
@@ -112,8 +115,16 @@ export function mountBackStack({ store, index, sch, ctx }) {
       pending = null;
     }
     let snap;
+    const fromN = trail.length - 1;
     if (st && st.atlas && st.snap) {
       snap = st.snap;
+      if (st.load !== LOAD && st.n < fromN) {
+        // Back onto an entry from before a reload: open nothing that is closed now; if that closes nothing
+        // either, keep stepping back
+        const was = now();
+        snap = clampBack(snap, was);
+        if (sameSnap(snap, was) && st.n > 0) { trail = st.trail.slice(); history.back(); return; }
+      }
       trail = Array.isArray(st.trail) ? st.trail.slice() : [0];
     } else {
       // a hash typed into the address bar, or an entry from before this page: a new entry over ours
@@ -125,9 +136,7 @@ export function mountBackStack({ store, index, sch, ctx }) {
     // what actually opened (unknown ids dropped, the view settled): written back when it differs
     const real = now();
     if (!sameSnap(real, snap) || !(st && st.atlas)) {
-      const t = trail.slice();
-      t[t.length - 1] = depthOf(real);
-      write('replace', real, t);
+      write('replace', real, refitTrail(trail, depthOf(real)));
     } else { cur = real; curBridge = store.get().bridge || null; }
   });
 

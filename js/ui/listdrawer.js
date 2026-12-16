@@ -74,7 +74,8 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
     setInert(false);
     const inside = drawer.contains(document.activeElement);
     drawer.inert = true;
-    if (pick || (dismiss && bySearch)) { onPick(); button.focus({ preventScroll: true }); }
+    // Back on a drawer the search opened is a dismissal too: no keyboard coming back (review M-1)
+    if (pick || ((dismiss || fromHistory) && bySearch)) { onPick(); button.focus({ preventScroll: true }); }
     else if (restore || inside) {
       const to = returnTo && returnTo.isConnected && visible(returnTo) ? returnTo : button;
       to.focus({ preventScroll: true });

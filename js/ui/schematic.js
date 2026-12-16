@@ -244,7 +244,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
           t(lb.text), tspan(sub, { 'font-weight': 500, fill: '#666', 'letter-spacing': 0, dx: 6 }),
         ]));
       } else if (lb.kind === 'sea') {
-        g.append(s('text', { transform: `translate(${X(lb.x)} ${Y(lb.y)}) rotate(-90)`, 'text-anchor': 'middle', 'font-size': rfs + 1, fill: SEA, 'font-weight': 700, 'letter-spacing': '.45em' }, [
+        g.append(s('text', { transform: `translate(${X(lb.x)} ${Y(lb.y)}) rotate(-90)`, 'text-anchor': 'middle', 'font-size': rfs + 1, fill: SEA, 'font-weight': 700, 'letter-spacing': '.45em', class: 'sch-sea' }, [
           t(lb.text), A.lite ? null : tspan(refs, { 'font-weight': 500, 'letter-spacing': 0, 'font-size': rfs - 1, dx: 10 }),
         ]));
       } else if (lb.kind === 'neck' && !(A.m && journey)) {
@@ -642,12 +642,17 @@ export function createSchematicView(root, { ds, index, sch, store }) {
    * Journey titles on the overview: each goes to the first spot beside one of its legs that
    * overlaps no other title, region lettering, visible label, route line or overlay panel.
    */
+  const TITLE_MIN_PLATE = 400;
   function placeTitles() {
     const tags = [...svg.querySelectorAll('.sch-jtag')];
     if (!tags.length) return;
+    // a plate this small (a tablet at the overview) has no room for titles beside the trails without
+    // covering the places: they come back with a closer zoom (review M-3, finding 11)
+    if (area.R - area.L < TITLE_MIN_PLATE) { for (const t of tags) t.setAttribute('display', 'none'); return; }
     const sb = svg.getBoundingClientRect();
     const boxes = [...overlayBoxes()];
-    for (const n of svg.querySelectorAll('.sch-reg, .sch-nodes text, .sch-arrival text, .sch-river text')) {
+    for (const n of svg.querySelectorAll('.sch-reg, .sch-lbl, .sch-sea, .sch-nodes text, .sch-arrival text, .sch-river text')) {
+      if (n.closest('[display="none"]')) continue;
       const r = n.getBoundingClientRect();
       if (r.width && r.height) boxes.push({ l: r.left - sb.left - 2, t: r.top - sb.top - 2, r: r.right - sb.left + 2, b: r.bottom - sb.top + 2 });
     }
@@ -680,7 +685,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       if (!best) continue;
       // no clear spot on a small plate (a tablet): the title waits for a closer zoom rather than cover
       // place names or another title (UI audit, finding 11); the journey stays in the list and the trail
-      if (!best.inside || best.hard > 0.04 * w * h) { tag.setAttribute('display', 'none'); continue; }
+      if (!best.inside || best.hard > 0.01 * w * h) { tag.setAttribute('display', 'none'); continue; }
       tag.removeAttribute('display');
       placed.push(best.b);
       tag.setAttribute('transform', `translate(${fmt(best.p.x)} ${fmt(best.p.y)})`);

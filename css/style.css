@@ -778,6 +778,7 @@ html[data-place] .atl-attrib { max-width: max(200px, calc(100vw - var(--index-w)
   html[data-journey][data-search] .jd { display: flex; }
   .sr__try { padding: 0 16px 4px; }
   .sr__ex { padding-bottom: 14px; gap: 0 18px; }
+  .ldr .sr__ex .start__ex { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 4px; margin: 0; }
   #topbar.is-searching .search__cancel { display: block; flex: none; min-height: 44px; padding: 0 4px; font-size: 15px; font-weight: 600; }
   @media (max-width: 379px) { .brand__title { display: none; } }
 
@@ -894,7 +895,9 @@ html[data-place] .atl-attrib { max-width: max(200px, calc(100vw - var(--index-w)
   .stop { padding-right: 16px; }
   .jd__src { padding: 14px 16px 24px; }
   .jd .snav__row { padding: 0 16px; }
-  .snav__more { width: 44px; }
+  /* 44px targets (review I-2): the chips set the row's height, the 「›」 tab fills it */
+  .snav__chip { min-height: 45px; min-width: 44px; justify-content: center; }
+  .snav__more { width: 44px; min-height: 44px; }
   .jd__sec { padding: 12px 16px 16px; }
 
   /* 112px: the lane box gets ~57px (8–9 lanes) between the era bands and a 20px axis */

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { snapOf, depthOf, sameSnap, planHistory, BASE_SNAP } from '../js/core/backstack.js';
+import { snapOf, depthOf, sameSnap, planHistory, BASE_SNAP, refitTrail, clampBack } from '../js/core/backstack.js';
 
 const S = (o = {}) => ({ surface: 'map', selectedJourneyId: null, selectedPlaceId: null, player: false, ...o });
 
@@ -52,4 +52,20 @@ test('history plan: a layered state never lands on the first entry', () => {
     assert.ok(plan.op === 'push' || plan.trail.length >= 2, JSON.stringify({ trail, plan }));
     assert.ok(plan.trail[0] === 0);
   }
+});
+
+test('a reload refits the trail to what came back, and Back onto older entries opens nothing (review I-1)', () => {
+  assert.deepEqual(refitTrail([0, 1, 2, 3], 1), [0, 0, 0, 1]);
+  assert.deepEqual(refitTrail([0, 1, 1], 1), [0, 0, 1]);
+  assert.deepEqual(refitTrail([0, 1, 2], 2), [0, 1, 2], 'a full restore keeps the trail');
+  assert.deepEqual(refitTrail([0, 2], 0), [0, 0]);
+  // closing the restored journey steps back to the bare map in one go
+  const cur = { ...BASE_SNAP, journey: 'j' };
+  const plan = planHistory([0, 0, 0, 1], cur, BASE_SNAP);
+  assert.deepEqual([plan.op, plan.delta], ['go', -3]);
+  // the entry below remembers the player: Back drops it, and it equals what is open, so Back goes on
+  const below = clampBack({ ...BASE_SNAP, journey: 'j', player: true }, cur);
+  assert.ok(sameSnap(below, cur));
+  assert.deepEqual(clampBack({ ...BASE_SNAP, journey: 'j', list: true }, { ...cur, place: 'p' }), cur);
+  assert.deepEqual(clampBack({ ...BASE_SNAP, surface: 'schematic' }, cur), BASE_SNAP);
 });

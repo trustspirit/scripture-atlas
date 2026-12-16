@@ -33,6 +33,34 @@ export function sameSnap(a, b) {
 }
 
 /**
+ * After a reload only some layers come back (not the player, not the drawer), but the entries the page
+ * made before it still remember them. `trail` is lowered so it rises to `depth` at its top again: entries
+ * left deeper than the ones above them read as the floor, so closing a layer steps back past them.
+ */
+export function refitTrail(trail, depth) {
+  const t = trail.length ? trail.slice() : [0];
+  t[t.length - 1] = depth;
+  for (let i = t.length - 2; i >= 0; i--) t[i] = Math.max(0, Math.min(t[i], t[i + 1] - 1));
+  t[0] = 0;
+  return t;
+}
+
+/**
+ * Back onto an entry from an earlier page load (before a reload): it may remember a layer that is no
+ * longer open — the player, the drawer. Back never opens anything, so such layers are dropped; the result
+ * equal to `cur` means the entry closes nothing, and the caller steps back once more.
+ */
+export function clampBack(target, cur) {
+  return {
+    surface: cur.surface === 'schematic' ? target.surface : 'map',
+    journey: cur.journey ? target.journey : null,
+    player: !!(cur.player && target.player),
+    place: cur.place ? target.place : null,
+    list: !!(cur.list && target.list),
+  };
+}
+
+/**
  * What to do with history when the open layers change from `cur` (the current entry, index trail.length-1)
  * to `next`:
  * - {op: 'none'} nothing changed;
