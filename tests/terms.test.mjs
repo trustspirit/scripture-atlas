@@ -28,6 +28,9 @@ const WRONG = [
 const ALLOWED = [
   // Official title of a gospel-topics essay (churchofjesuschrist.org/study/manual/gospel-topics-essays/first-vision-accounts)
   '첫 번째 시현 기록',
+  // Exact YouTube titles on the Church's Korean channel (@MormonMessagesKOR), checked by oEmbed: FPulNGOTGWE, bz_1i9VN5aw
+  '[시즌4, 1편] 예수 그리스도께서 고대 미대륙 백성들에게 나타나시다 | 제3 니파이 8장 ~ 11장',
+  '[시즌 4, 5편]예수 그리스도와 천사들이 연민을 가지고 성역을 베푸시다 | 제3 니파이 17장',
 ];
 
 function* files(dir) {

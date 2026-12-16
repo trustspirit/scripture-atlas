@@ -95,7 +95,7 @@ export function proseSentences(text) {
 }
 
 /**
- * Task 46: a place's 역사적 배경 gives context only and never retells its events. Error when the background
+ * Task 46: a place's 역사적 배경 should give context, not retell its events; this check catches only exact-sentence re-entry. Error when the background
  * has a sentence identical (citations aside) to a sentence of an event at that place.
  */
 export function backgroundEchoErrors(places, events) {

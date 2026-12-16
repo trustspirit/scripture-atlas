@@ -2180,7 +2180,7 @@
     ],
     "certainty": "known",
     "summary": "안디옥의 항구. 바울과 바나바가 구브로로 배를 탄 곳.",
-    "background": "수리아 안디옥의 지중해 항구로, 오론테스 강 어귀 가까이에 있었다.",
+    "background": "수리아 안디옥의 지중해 항구로, 오론테스 강 어귀 바로 북쪽에 있었다. 위키백과는 이곳을 셀레우코스 왕조의 수도 안디옥의 항구 구실을 한 헬레니즘 도시로 설명한다.",
     "photos": [
       {
         "file": "Column plinths, Seleucia Pieria.jpg",
@@ -3600,6 +3600,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기하 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/19?lang=kor"
       },
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
@@ -6807,5 +6811,251 @@
       "country": "요르단",
       "note": "추정 위치"
     }
+  },
+  {
+    "id": "rabbah",
+    "nameKo": "랍바",
+    "nameEn": "Rabbah (of the Ammonites)",
+    "kind": "city",
+    "coord": [
+      35.9343,
+      31.9547
+    ],
+    "certainty": "known",
+    "summary": "암몬 자손의 왕성. 다윗의 군대가 에워싸 점령했고, 오늘날의 요르단 암만이다.",
+    "background": "성경 사전은 랍바를 얍복 강 상류의 깊고 비옥한 골짜기에 있던 암몬 족속의 으뜸 성으로 설명한다. 뒤에 빌라델비아라 불렸고 로마 시대에는 데가볼리 성읍 가운데 하나였으며, 지금의 암만에 넓은 유적이 남아 있다. 성경 지도 10은 이곳을 “랍바(암만)”로 표시한다.",
+    "photos": [
+      {
+        "file": "Amman_BW_5.JPG",
+        "author": "Berthold Werner",
+        "license": "CC BY-SA 3.0",
+        "caption": "암만 성채의 헤라클레스 신전 유적"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "암만",
+      "nameEn": "Amman",
+      "country": "요르단"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Rabbah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rabbah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "shunem",
+    "nameKo": "수넴",
+    "nameEn": "Shunem",
+    "kind": "city",
+    "coord": [
+      35.334306,
+      32.605633
+    ],
+    "certainty": "known",
+    "summary": "이스르엘 골짜기 북쪽의 잇사갈 성읍. 엘리사를 대접한 수넴 여인의 고향.",
+    "background": "열왕기하 4장은 엘리사가 수넴을 지날 때마다 한 귀한 여인의 집에 들러 음식을 먹었고, 여인과 남편이 담 위에 작은 방을 만들어 그를 머물게 했다고 기록한다. 아이가 죽자 여인은 갈멜 산으로 가서 엘리사를 찾았다(왕하 4:25). OpenBible은 수넴을 오늘날 이스라엘의 술람 마을로 본다.",
+    "photos": [
+      {
+        "file": "Sulam1.JPG",
+        "author": "NaVisitor",
+        "license": "CC0",
+        "caption": "갈릴리의 술람 마을"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "술람",
+      "nameEn": "Sulam",
+      "country": "이스라엘"
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 엘리사",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisha?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 2~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "anathoth",
+    "nameKo": "아나돗",
+    "nameEn": "Anathoth",
+    "kind": "city",
+    "coord": [
+      35.25758,
+      31.80752
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 라스 엘-하루바 유적이고, 이름이 남은 아나타 마을이 그 북쪽 가까이에 있다.",
+    "summary": "베냐민 땅의 제사장 성읍으로, 선지자 예레미야의 고향.",
+    "background": "예레미야서는 예레미야를 “베냐민 땅 아나돗의 제사장들 중 힐기야의 아들”로 소개한다(렘 1:1). 경전 안내서는 예레미야가 제사장의 가정에 태어나 주전 626~586년에 유다에서 예언했다고 설명한다. 바벨론 군대가 예루살렘을 에워싼 때에 예레미야는 아나돗에 있는 숙부의 아들 하나멜의 밭을 샀다(렘 32:6–15).",
+    "photos": [
+      {
+        "file": "Anata' Aerial photo.jpg",
+        "author": "Nizzan Cohen",
+        "license": "CC BY 4.0",
+        "caption": "아나돗의 이름이 남은 아나타 마을 (항공 사진)"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "라스 엘-하루바 (유적)",
+      "nameEn": "Ras el-Kharruba",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치. 아나타 마을 남쪽."
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/32?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 예레미야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeremiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "rehob",
+    "nameKo": "르홉",
+    "nameEn": "Rehob (Beth-rehob)",
+    "kind": "city",
+    "coord": [
+      36.145278,
+      34.008889
+    ],
+    "certainty": "probable",
+    "certaintyNote": "민수기 13:21은 “하맛 어귀 르홉”이라 한다. OpenBible은 이 르홉을 벧르홉과 같은 곳으로 보고 레바논 베카 골짜기를 최선 후보로 들지만, 훌레 골짜기 위쪽도 후보다.",
+    "summary": "열두 정탐꾼이 이른 가나안 땅의 북쪽 끝, 하맛 어귀의 성읍.",
+    "background": "민수기는 정탐꾼들이 신 광야에서부터 하맛 어귀 르홉에 이르기까지 땅을 정탐했다고 기록한다(민 13:21). 이 표현은 남쪽 끝에서 북쪽 끝까지 약속의 땅 전체를 둘러보았음을 보여 준다.",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "베카 골짜기 (추정)",
+      "nameEn": "Beqaa Valley",
+      "country": "레바논",
+      "note": "추정 위치."
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-eshcol",
+    "nameKo": "에스골 골짜기",
+    "nameEn": "Valley of Eshcol",
+    "kind": "site",
+    "coord": [
+      35.10222,
+      31.525087
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 헤브론에서 5km 이내의 골짜기로 본다. 정확한 골짜기는 알려져 있지 않다.",
+    "summary": "정탐꾼들이 막대기에 꿰어 멜 만큼 큰 포도송이를 벤 헤브론 근처의 골짜기.",
+    "background": "민수기는 정탐꾼들이 헤브론에 이른 뒤 한 골짜기에서 포도송이가 달린 가지를 베어 둘이 막대기에 꿰어 메고 석류와 무화과도 땄으며, 그래서 그곳을 에스골 골짜기라 불렀다고 기록한다(민 13:22–24).",
+    "photos": [],
+    "links": [],
+    "modern": {
+      "nameKo": "헤브론 근교 (추정)",
+      "nameEn": "near Hebron",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치."
+    },
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "machaerus",
+    "nameKo": "마게루스",
+    "nameEn": "Machaerus",
+    "kind": "site",
+    "coord": [
+      35.624167,
+      31.5675
+    ],
+    "certainty": "known",
+    "summary": "사해 북동쪽 베레아의 언덕 위 요새. 요세푸스는 침례 요한이 이곳에 갇혀 목 베임을 당했다고 기록한다.",
+    "background": "성경 사전은 마게루스를 사해 북동쪽 해안 위 베레아에 있던 요새로 설명한다. 신약전서에는 이름이 나오지 않지만, 요세푸스(『유대 고대사』 18.5.1–2)는 이곳을 침례 요한이 갇히고 목 베임을 당한 곳으로 언급한다. 성경 지도 11에 마게루스가 표시되어 있고, 지금도 유적이 남아 있다.",
+    "photos": [
+      {
+        "file": "02 Mukawir Mini Circuit - Seen From the Access Road - panoramio.jpg",
+        "author": "hikinginjordan",
+        "license": "CC BY-SA 3.0",
+        "caption": "진입로에서 본 무카위르(마게루스) 요새 언덕"
+      }
+    ],
+    "links": [],
+    "modern": {
+      "nameKo": "무카위르",
+      "nameEn": "Mukawir",
+      "country": "요르단"
+    },
+    "sources": [
+      {
+        "label": "교회 · 성경 사전(영문): Machaerus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/machaerus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Machaerus (영문)",
+        "url": "https://en.wikipedia.org/wiki/Machaerus"
+      }
+    ]
   }
 ]

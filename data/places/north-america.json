@@ -820,6 +820,9 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-10?lang=kor"
       }
     ],
+    "seeAlso": [
+      "garden-of-eden"
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 교리와 성약 116편",
@@ -1495,7 +1498,7 @@
     ],
     "certainty": "known",
     "summary": "몰몬 대대가 장비를 받고 산타페로 출발한 미주리 강가의 미군 요새.",
-    "background": "오늘날 캔자스주의 미주리 강 서쪽 기슭에 있는 미군 요새로, 몰몬 대대가 군 장비를 받은 곳이다.",
+    "background": "오늘날 캔자스주의 미주리 강 서쪽 기슭에 있는 미군 요새로, 몰몬 대대가 군 장비를 받은 곳이다. 1827년에 세워졌으며, 캔자스에서 가장 오래된 영구 정착지다(위키백과).",
     "photos": [
       {
         "file": "Clocktower-Sherman-Grant-SheridanHalls Nov-2002 0056.jpg",
@@ -1577,7 +1580,7 @@
     ],
     "certainty": "known",
     "summary": "몰몬 대대가 전투 없이 들어간 멕시코령 요새 마을, 현재 애리조나주.",
-    "background": "오늘날 애리조나주의 도시로, 몰몬 대대가 출발할 무렵에는 멕시코령 요새 마을이었다.",
+    "background": "오늘날 애리조나주의 도시로, 몰몬 대대가 출발할 무렵에는 멕시코령 요새 마을이었다. 지금은 애리조나에서 두 번째로 인구가 많은 도시이며, 멕시코 국경에서 북쪽으로 약 97킬로미터 떨어져 있다(위키백과).",
     "photos": [
       {
         "file": "TucsonDowntownView1.jpg",
@@ -1667,7 +1670,7 @@
     ],
     "certainty": "known",
     "summary": "1856년 손수레 부대가 서부로 여정을 시작한 철도 종착지.",
-    "background": "아이오와주의 도시로, 1856년 당시 동부에서 오는 철도의 종착지였다. 영국에서 온 이주자들에게는 이곳이 서부로 가는 여정의 출발점이었다(「성도들」 2권 15장).",
+    "background": "아이오와주의 도시로, 영국에서 온 이주자들에게는 이곳이 서부로 가는 여정의 출발점이었다(「성도들」 2권 15장).",
     "photos": [],
     "sources": [
       {
@@ -4996,7 +4999,7 @@
     ],
     "certainty": "known",
     "summary": "1833년 10월 12일 선지자와 시드니 리그돈이 교리와 성약 100편을 받은 뉴욕주 서부의 마을.",
-    "background": "뉴욕주 서부의 마을로, 교회 역사 지도 3에 표시되어 있다.",
+    "background": "뉴욕주 서부의 마을로, 교회 역사 지도 3에 표시되어 있다. 캐터로거스군 북서쪽 모퉁이에 있으며, 이름은 해군 제독 올리버 해저드 페리에게서 따왔다(위키백과).",
     "photos": [
       {
         "file": "Amish buggy on NY 39, Perrysburg, New York, October 2012 (01).jpg",
@@ -5037,7 +5040,7 @@
     ],
     "certainty": "known",
     "summary": "1836년 8월 6일 교리와 성약 111편이 주어진 매사추세츠주의 항구 도시.",
-    "background": "매사추세츠주의 항구 도시로, 교회 역사 지도 1에 표시되어 있다.",
+    "background": "매사추세츠주의 항구 도시로, 교회 역사 지도 1에 표시되어 있다. 1626년부터 잉글랜드 이주민이 정착했고, 초기 미국 역사에서 손꼽히는 교역 항구였다(위키백과).",
     "photos": [
       {
         "file": "Salem Common.JPG",
@@ -5276,7 +5279,7 @@
     ],
     "certainty": "known",
     "summary": "해롤드 비 리가 1899년 3월 28일에 태어난 아이다호주 남동부의 마을.",
-    "background": "아이다호주 남동부의 마을이다.",
+    "background": "아이다호주 남동부의 마을이다. 프랭클린 군에 속하며, 유타주 로건을 중심으로 한 대도시권의 일부다(위키백과).",
     "sources": [
       {
         "label": "교회 · 교회 회장: 해롤드 비 리",
@@ -5623,7 +5626,7 @@
     "certainty": "known",
     "links": [],
     "summary": "브리검 영과 히버 시 킴볼의 초기 거주지.",
-    "background": "뉴욕주 먼로군의 마을로, 교회 역사 지도 3에 표시되어 있다.",
+    "background": "뉴욕주 먼로군의 마을로, 교회 역사 지도 3에 표시되어 있다. 오늘날 로체스터의 교외 도시로, 먼로군 남쪽 경계에 있다(위키백과).",
     "photos": [
       {
         "file": "Mendon, New York town hall.jpg",
@@ -5859,7 +5862,7 @@
     "certainty": "known",
     "links": [],
     "summary": "1838년 조셉 스미스와 성도들이 심리를 받은 레이 군의 군청 소재지.",
-    "background": "미주리주 레이 군의 군청 소재지로, 교회 역사 지도 5에 표시되어 있다.",
+    "background": "미주리주 레이 군의 군청 소재지로, 교회 역사 지도 5에 표시되어 있다. 오늘날 캔자스시티 대도시권에 속한다(위키백과).",
     "photos": [
       {
         "file": "RAY COUNTY COURTHOUSE.jpg",
