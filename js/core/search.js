@@ -1,6 +1,6 @@
 // Search results across kinds (장소, 여정, 사건, 「성도들」, 찬송가) for the search box: one ordered list with a
 // type badge per row, opened with ↑↓ and Enter. Pure, no DOM. Respects the scripture and era filters.
-import { placeItems, includesAtBoundary, hymnNumber, hymnNumberKeys, listedOnItsOwn } from './query.js';
+import { placeItems, includesAtBoundary, hymnNumber, hymnNumberKeys, listedOnItsOwn, linkedCount, placeCollection } from './query.js';
 import { formatYear } from './commons.js';
 import { normalizeQuery, refMatches } from './aliases.js';
 import { scriptureUrl } from './refs.js';
@@ -26,17 +26,23 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
   const eventById = new Map(ds.events.map(e => [e.id, e]));
   const journeyRefs = (j) => [...(j.refs || []), ...j.stops.flatMap(s => [...(s.refs || []), ...((eventById.get(s.eventId) || {}).refs || [])])];
 
+  // a place the 장소 list shows under these filters
+  const shown = (id) => { const t = index.placeById.get(id); if (!t) return false; const it = placeItems(index, id, state); return linkedCount(it) > 0 || listedOnItsOwn(index, t, state); };
   for (const p of ds.places) {
     const m = p.modern || {};
     if (![p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q))) continue;
     const items = placeItems(index, p.id, state);
     const own = listedOnItsOwn(index, p, state);
-    if (!(items.events.length + items.journeys.length + items.hymns.length + items.saints.length) && !own) continue;
+    const linked = items.events.length + items.journeys.length + items.hymns.length + items.saints.length;
+    // a place reached only by 함께 보기 (it shares its point with the place it names) is found by its own
+    // name too, under that place's collection (Task 47 review m-1)
+    const via = !linked && !own ? (p.seeAlso || []).find(id => shown(id)) : null;
+    if (!linked && !own && !via) continue;
     const first = items.events[0] || items.journeys[0];
     out.place.push({
       type: 'place', id: p.id, placeId: p.id, title: p.nameKo,
       meta: [p.nameEn, m.nameKo ? `오늘날 ${m.nameKo}` : null].filter(Boolean).join(' · '),
-      collection: first ? first.collection : items.hymns.length ? 'hymns' : items.saints.length ? 'saints' : p.collection,
+      collection: first ? first.collection : items.hymns.length ? 'hymns' : items.saints.length ? 'saints' : via ? placeCollection(index, via, state) : p.collection,
     });
   }
   for (const j of ds.journeys) {

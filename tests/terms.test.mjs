@@ -69,6 +69,7 @@ test('aliases map old spellings to official forms and never to themselves', () =
   assert.equal(normalizeQuery('예르바부에나'), '여바부에나');
   assert.equal(normalizeQuery('후안 페르난데스 제도'), '후안페르난데스 제도');
   assert.equal(normalizeQuery('디윗'), '드윗');
+  assert.equal(normalizeQuery('턴브릿지'), '턴브리지');
 });
 
 const ds = {

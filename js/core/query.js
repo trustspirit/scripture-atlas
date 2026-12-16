@@ -71,7 +71,7 @@ export function placeItems(index, placeId, state) {
 }
 
 const EVERYTHING = { collections: { has: () => true }, yearRange: null };
-const linkedCount = (items) => items.events.length + items.journeys.length + items.hymns.length + items.saints.length;
+export const linkedCount = (items) => items.events.length + items.journeys.length + items.hymns.length + items.saints.length;
 
 /**
  * A place no item names, listed on its own (final review M9): a place an official Church map features

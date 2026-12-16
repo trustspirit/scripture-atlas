@@ -38,6 +38,7 @@ export const ALIASES = [
   ['예르바부에나', '여바부에나'],
   ['후안 페르난데스', '후안페르난데스'],
   ['디윗', '드윗'],
+  ['턴브릿지', '턴브리지'], // 교회 역사 지도 1; 교회 역사 주제 「조셉 스미스 일세」 writes 턴브리지
 ];
 
 /** A lower-cased query with every old spelling replaced by the official one. */
@@ -72,7 +73,9 @@ const BOOK_NAMES = [
     ['니파이전서', '니전'], ['니파이후서', '니후'], ['야곱서', '야곱'], ['이노스서', '이노'], ['예이롬서', '예이'],
     ['옴나이서', '옴'], ['몰몬의 말씀', '몰말'], ['모사이야서', '모사'], ['앨마서', '앨'], ['힐라맨서', '힐'],
     ['제 3 니파이', '3니'], ['제 4 니파이', '4니'], ['몰몬서', '몰'], ['이더서', '이더'], ['모로나이서', '모로'],
-  ].map(([name, ab]) => [new RegExp(`^${name.replace(/ /g, '\\s*')}(?=\\s|\\d|$)`), ab]),
+    // any spacing inside a name is accepted ("예레미야 애가", "고린도 전서", "제3니파이"): spaces are dropped
+    // from the name and a space may stand between any two of its letters
+  ].map(([name, ab]) => [new RegExp(`^${[...name.replace(/ /g, '')].join('\\s*')}(?=\\s|\\d|$)`), ab]),
 ];
 // A whole volume typed as the query: every ref into it matches ("값진 진주").
 const VOLUME_NAMES = [[/^값진\s*진주$/, 'pgp']];
@@ -84,8 +87,9 @@ const VOLUME_NAMES = [[/^값진\s*진주$/, 'pgp']];
  */
 export function refQuery(query) {
   let q = normalizeQuery(query).replace(/^교리와\s*성약\s*(\d+)\s*편?/, '교성 $1').replace(/^교성\s*(\d+)\s*편?/, '교성 $1');
-  for (const [re, ab] of BOOK_NAMES) q = q.replace(re, ab);
-  return q;
+  // one book name at most: the first (longest) that matches, so "예레미야 애가" is not read as 예레미야
+  const hit = BOOK_NAMES.find(([re]) => re.test(q));
+  return hit ? q.replace(hit[0], hit[1]) : q;
 }
 
 /** The volume a query names as a whole ('pgp' for "값진 진주"), or null. */

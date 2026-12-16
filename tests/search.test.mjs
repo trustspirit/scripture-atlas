@@ -134,6 +134,11 @@ test('every scripture book by its full name finds what its abbreviation finds (f
   assert.equal(refQuery('창세기 12:1'), '창 12:1');
   assert.equal(refQuery('몰몬의 말씀'), '몰말');
   assert.equal(refQuery('예레미야애가 1'), '애 1');
+  // any spacing inside a name (Task 47 review m-5): 예레미야 애가 is not read as 예레미야
+  assert.equal(refQuery('예레미야 애가 1'), '애 1');
+  assert.equal(refQuery('예레미야 1'), '렘 1');
+  assert.equal(refQuery('고린도 전서 13'), '고전 13');
+  assert.equal(refQuery('요한 복음 3'), '요 3');
   assert.equal(refQuery('요한일서 1'), '요일 1');
   assert.equal(refQuery('요나'), '욘');
   assert.equal(refQuery('요나단'), '요나단'); // a name that starts like a book is not the book
@@ -177,4 +182,15 @@ test('hymn numbers: 1985 Korean hymnbook "16장", Hymns—For Home and Church "1
   assert.deepEqual(find('1009장'), ['h9']);
   assert.deepEqual(find('009'), []);
   assert.equal(searchResults(idx, d, st({ query: '1009' })).find(x => x.id === 'h9').meta, '1009번 · Gethsemane');
+});
+
+test('on disk: a place reached only by 함께 보기 is found by its name (Task 47 review m-1)', async () => {
+  const { loadAllFromDisk } = await import('./helpers.mjs');
+  const d = loadAllFromDisk('.');
+  const idx = buildIndex(d);
+  const state = { query: '', collections: new Set(d.collections.map(c => c.id)), yearRange: null };
+  for (const [q, id] of [['시내 광야', 'wilderness-of-sinai'], ['앗시리아', 'assyria'], ['모압 평지', 'plains-of-moab'], ['비하히롯', 'pi-hahiroth']]) {
+    const hits = searchResults(idx, d, { ...state, query: q }).filter(r => r.type === 'place').map(r => r.placeId);
+    assert.ok(hits.includes(id), `${q} → ${id}`);
+  }
 });
