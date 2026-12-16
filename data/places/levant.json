@@ -2180,7 +2180,7 @@
     ],
     "certainty": "known",
     "summary": "안디옥의 항구. 바울과 바나바가 구브로로 배를 탄 곳.",
-    "background": "수리아 안디옥의 지중해 항구로, 오론테스 강 어귀 가까이에 있었다.",
+    "background": "수리아 안디옥의 지중해 항구로, 오론테스 강 어귀 바로 북쪽에 있었다. 위키백과는 이곳을 셀레우코스 왕조의 수도 안디옥의 항구 구실을 한 헬레니즘 도시로 설명한다.",
     "photos": [
       {
         "file": "Column plinths, Seleucia Pieria.jpg",
@@ -3597,6 +3597,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기하 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/19?lang=kor"
       },
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
