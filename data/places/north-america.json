@@ -5397,5 +5397,674 @@
       "country": "미국",
       "note": "미주리주 데이비스군"
     }
+  },
+  {
+    "id": "topsfield-ma",
+    "nameKo": "탑스필드",
+    "nameEn": "Topsfield, Massachusetts",
+    "kind": "city",
+    "coord": [
+      -70.95,
+      42.6375
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "조셉 스미스 일세의 출생지.",
+    "background": "교회 역사 지도 1은 조셉 스미스 일세가 1771년 7월 12일 이곳에서 태어났다고 설명한다.",
+    "photos": [
+      {
+        "file": "Topsfield Town Hall.JPG",
+        "author": "Fletcher6",
+        "license": "CC BY-SA 3.0",
+        "caption": "탑스필드 타운홀"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Topsfield, Massachusetts (영문)",
+        "url": "https://en.wikipedia.org/wiki/Topsfield,_Massachusetts"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "탑스필드",
+      "nameEn": "Topsfield",
+      "country": "미국",
+      "note": "매사추세츠주 에식스군"
+    }
+  },
+  {
+    "id": "gilsum-nh",
+    "nameKo": "길섬",
+    "nameEn": "Gilsum, New Hampshire",
+    "kind": "city",
+    "coord": [
+      -72.26277778,
+      43.04833333
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "루시 맥 스미스의 출생지.",
+    "background": "교회 역사 지도 1은 루시 맥이 1776년 7월 8일 이곳에서 태어났다고 설명한다.",
+    "photos": [
+      {
+        "file": "Bird's-eye View of Gilsum, NH.jpg",
+        "author": "Unknown photographer",
+        "license": "Public domain",
+        "caption": "길섬 전경 (옛 사진)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Gilsum, New Hampshire (영문)",
+        "url": "https://en.wikipedia.org/wiki/Gilsum,_New_Hampshire"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "길섬",
+      "nameEn": "Gilsum",
+      "country": "미국",
+      "note": "뉴햄프셔주 체셔군"
+    }
+  },
+  {
+    "id": "tunbridge-vt",
+    "nameKo": "턴브릿지",
+    "nameEn": "Tunbridge, Vermont",
+    "kind": "city",
+    "coord": [
+      -72.51027778,
+      43.88472222
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "조셉 스미스 일세와 루시 맥이 결혼한 곳.",
+    "background": "교회 역사 지도 1은 1796년 1월 24일 조셉 스미스 일세와 루시 맥이 이곳에서 결혼했다고 설명한다.",
+    "photos": [
+      {
+        "file": "Tunbridge vermont town office 20040926.jpg",
+        "author": "Redjar",
+        "license": "CC BY-SA 2.0",
+        "caption": "턴브릿지 타운 사무소 (1904년 건축)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Tunbridge, Vermont (영문)",
+        "url": "https://en.wikipedia.org/wiki/Tunbridge,_Vermont"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "턴브리지",
+      "nameEn": "Tunbridge",
+      "country": "미국",
+      "note": "버몬트주 오렌지군"
+    }
+  },
+  {
+    "id": "south-bainbridge-ny",
+    "nameKo": "사우스베인브릿지",
+    "nameEn": "South Bainbridge, New York",
+    "kind": "city",
+    "coord": [
+      -75.52583333,
+      42.22888889
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "조셉 스미스 이세와 에머 헤일이 결혼한 곳.",
+    "background": "교회 역사 지도 3은 1827년 1월 18일 조셉 스미스 이세와 에머 헤일이 이곳에서 결혼했다고 설명한다(조역 1:57 참조). 이 일대는 1857년 베인브릿지에서 갈라져 애프턴이 되었다.",
+    "photos": [
+      {
+        "file": "Aerial - Afton, NY from SW 01 - white balanced & 50pct equalized (9638429287).jpg",
+        "author": "Joe Mabel",
+        "license": "CC BY-SA 3.0",
+        "caption": "남서쪽 하늘에서 본 애프턴 (옛 사우스베인브릿지)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Afton, New York (영문)",
+        "url": "https://en.wikipedia.org/wiki/Afton,_New_York"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 조셉 스미스—역사 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "애프턴",
+      "nameEn": "Afton",
+      "country": "미국",
+      "note": "뉴욕주 셰낭고군. 옛 사우스베인브릿지"
+    }
+  },
+  {
+    "id": "mendon-ny",
+    "nameKo": "멘돈",
+    "nameEn": "Mendon, New York",
+    "kind": "city",
+    "coord": [
+      -77.50444444,
+      42.99777778
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "브리검 영과 히버 시 킴볼의 초기 거주지.",
+    "background": "교회 역사 지도 3은 멘돈을 브리검 영과 히버 시 킴볼의 초기 거주지로 설명한다.",
+    "photos": [
+      {
+        "file": "Mendon, New York town hall.jpg",
+        "author": "DanielPenfield",
+        "license": "CC BY-SA 3.0",
+        "caption": "멘돈 타운홀"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Mendon, New York (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mendon,_New_York"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "멘던",
+      "nameEn": "Mendon",
+      "country": "미국",
+      "note": "뉴욕주 먼로군"
+    }
+  },
+  {
+    "id": "montrose-ia",
+    "nameKo": "몬트로즈",
+    "nameEn": "Montrose, Iowa",
+    "kind": "city",
+    "coord": [
+      -91.41583333,
+      40.52583333
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "나부 맞은편 미시시피 강 서쪽 기슭의 마을.",
+    "background": "「성도들」 1권 34장에 따르면 1839년 교회는 커머스(뒤의 나부) 맞은편 아이오와 준주의 몬트로즈 인근에서도 땅을 살 수 있었고, 그곳에는 군대가 버리고 간 막사가 남아 있었다. 그해 봄 윌포드와 피비 우드럽, 브리검과 메리 앤 영, 올슨과 세라 프랫이 몬트로즈의 막사로 옮겨 왔다. 교회 역사 지도 5에도 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Montrose iowa.jpg",
+        "author": "Billwhittaker",
+        "license": "CC BY-SA 3.0",
+        "caption": "몬트로즈 거리"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Montrose, Iowa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Montrose,_Iowa"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "몬트로즈",
+      "nameEn": "Montrose",
+      "country": "미국",
+      "note": "아이오와주 리군"
+    }
+  },
+  {
+    "id": "sugar-creek-ia",
+    "nameKo": "슈거 크리크",
+    "nameEn": "Sugar Creek, Iowa",
+    "kind": "site",
+    "coord": [
+      -91.5058388,
+      40.4963503
+    ],
+    "certainty": "probable",
+    "certaintyNote": "야영지의 정확한 지점은 확인되지 않았다. 지도의 점은 OpenStreetMap의 슈거 크리크 개울 한 지점으로, 나부에서 서쪽으로 약 11킬로미터 떨어져 있다.",
+    "summary": "1846년 나부를 떠난 성도들이 처음 모인 아이오와의 야영지.",
+    "background": "「성도들」 2권 2장에 따르면 브리검 영은 1846년 2월 15일 저녁 슈거 크리크에 이르렀다. 수백 명의 성도들이 차디찬 개울 근처 눈 덮인 숲에 흩어져 떨고 있었고, 2월에 미시시피 강이 얼어붙어 건너기가 쉬워지자 이곳의 야영 인원은 곧 2천여 명으로 불어났다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenStreetMap: Sugar Creek (Lee County, Iowa)",
+        "url": "https://www.openstreetmap.org/way/50510969"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 2장 “충분한 영광”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/02-glory-enough?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "슈거 크리크",
+      "nameEn": "Sugar Creek",
+      "country": "미국",
+      "note": "아이오와주 리군"
+    }
+  },
+  {
+    "id": "garden-grove-ia",
+    "nameKo": "가든 그로브",
+    "nameEn": "Garden Grove, Iowa",
+    "kind": "city",
+    "coord": [
+      -93.60694444,
+      40.82666667
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "아이오와 이동로에 성도들이 세운 중간 기착지.",
+    "background": "교회 역사 지도 5는 나부에서 마운트피스가로 가는 아이오와 이동로 위에 가든 그로브를 표시한다. 1846년 4월 24일 브리검 영의 지시로 성도들이 이곳에 중간 기착지를 세웠고, 본대가 5월 12일 떠난 뒤에도 준비가 덜 된 이들이 남아 농사를 지었다.",
+    "photos": [
+      {
+        "file": "GardenGroveTownCenter.JPG",
+        "author": "Kafka Liz",
+        "license": "Public domain",
+        "caption": "가든 그로브 마을 중심"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Garden Grove, Iowa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Garden_Grove,_Iowa"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "가든 그로브",
+      "nameEn": "Garden Grove",
+      "country": "미국",
+      "note": "아이오와주 디케이터군"
+    }
+  },
+  {
+    "id": "mount-pisgah-ia",
+    "nameKo": "마운트피스가",
+    "nameEn": "Mount Pisgah, Iowa",
+    "kind": "city",
+    "coord": [
+      -94.113028,
+      41.038586
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "아이오와 이동로의 큰 중간 기착지.",
+    "background": "「성도들」 2권 2장은 마운트피스가를 성도들이 아이오와 이동로에 세운 대규모 중간 기착지 두 곳 가운데 하나로, 참나무 숲 언덕 아래 막사들이 늘어서 있었고 나중에 올 성도들을 위해 작물을 길렀다고 설명한다. 3장은 1846년 여름 물이 나빠 질병이 퍼지고 많은 성도가 목숨을 잃었다고 전한다. 교회 역사 지도 5는 “마운트 피스가”로 표기한다.",
+    "photos": [
+      {
+        "file": "US-IA(1891) p259 MORMON MONUMENT AT MOUNT PISGAH.jpg",
+        "author": "Unknown author (1891년 아이오와 화보집)",
+        "license": "Public domain",
+        "caption": "마운트피스가의 몰몬 기념비 (1891년 판화)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Mount Pisgah, Iowa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mount_Pisgah,_Iowa"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 2장 “충분한 영광”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/02-glory-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 3장 “주의 말씀과 뜻”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/03-word-and-will-of-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "마운트피스가 묘지 공원",
+      "nameEn": "Mount Pisgah",
+      "country": "미국",
+      "note": "아이오와주 유니언군"
+    }
+  },
+  {
+    "id": "dewitt-mo",
+    "nameKo": "디윗 (드윗)",
+    "nameEn": "De Witt, Missouri",
+    "kind": "city",
+    "coord": [
+      -93.22,
+      39.385
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "1838년 포위 공격을 받은 미주리 강가의 성도 정착지.",
+    "background": "「성도들」 1권 28장에 따르면 드윗은 파웨스트에서 남동쪽으로 110킬로미터쯤 떨어진, 콜드웰 군으로 가는 길목의 마을로, 1838년 9월 말 캐나다 성도 일행이 이곳에 도착했다. 29장은 드윗이 포위 공격 끝에 함락되었다고 전한다. 교회 역사 지도 5는 “디윗”, 「성도들」은 “드윗”으로 표기한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: De Witt, Missouri (영문)",
+        "url": "https://en.wikipedia.org/wiki/De_Witt,_Missouri"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 28장 “할 만큼 했기에”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/28-tried-long-enough?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "디윗",
+      "nameEn": "De Witt",
+      "country": "미국",
+      "note": "미주리주 캐럴군"
+    }
+  },
+  {
+    "id": "richmond-mo",
+    "nameKo": "리치몬드",
+    "nameEn": "Richmond, Missouri",
+    "kind": "city",
+    "coord": [
+      -93.97583333,
+      39.2775
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "1838년 조셉 스미스와 성도들이 심리를 받은 레이 군의 군청 소재지.",
+    "background": "「성도들」 1권 31장에 따르면 1838년 11월 포로가 된 조셉 스미스와 지도자들은 리치몬드의 한 통나무 집에 갇혔고, 11월 12일 60명 넘는 성도들이 리치몬드 법정으로 호송되어 오스틴 킹 판사 앞에서 심리를 받았다. 교회 역사 지도 5에도 표시되어 있다.",
+    "photos": [
+      {
+        "file": "RAY COUNTY COURTHOUSE.jpg",
+        "author": "Jerrye & Roy Klotz MD",
+        "license": "CC BY-SA 3.0",
+        "caption": "리치몬드의 레이 군 법원 (1914년 건축)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Richmond, Missouri (영문)",
+        "url": "https://en.wikipedia.org/wiki/Richmond,_Missouri"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 31장 “어찌해야 이 상황이 끝이 날까요?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/31-how-will-this-end?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "리치먼드",
+      "nameEn": "Richmond",
+      "country": "미국",
+      "note": "미주리주 레이군"
+    }
+  },
+  {
+    "id": "pueblo-co",
+    "nameKo": "푸에블로",
+    "nameEn": "Pueblo, Colorado",
+    "kind": "city",
+    "coord": [
+      -104.61388889,
+      38.25555556
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "몰몬 대대의 병든 분견대가 1846~1847년 겨울을 난 곳.",
+    "background": "교회 역사 지도 6은 병에 걸린 몰몬 대대의 세 분견대가 푸에블로에서 요양하며 1846~1847년 겨울을 미시시피에서 온 성도들과 함께 보냈고, 이 일행이 1847년 7월 솔트레이크밸리에 들어왔다고 설명한다.",
+    "photos": [
+      {
+        "file": "Pueblo, Colorado.jpg",
+        "author": "Quintin Soloviev",
+        "license": "CC BY 4.0",
+        "caption": "푸에블로 시내와 아칸소 강변"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Pueblo, Colorado (영문)",
+        "url": "https://en.wikipedia.org/wiki/Pueblo,_Colorado"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "푸에블로",
+      "nameEn": "Pueblo",
+      "country": "미국",
+      "note": "콜로라도주"
+    }
+  },
+  {
+    "id": "sacramento-ca",
+    "nameKo": "새크라멘토",
+    "nameEn": "Sacramento, California",
+    "kind": "city",
+    "coord": [
+      -121.49388889,
+      38.58111111
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "몰몬 대대의 퇴역 대원들이 일하며 금 발견을 도운 지역.",
+    "background": "교회 역사 지도 6은 해산된 몰몬 대대 대원 일부가 이곳에서 일했고, 더 동쪽 아메리칸 강의 서터 제재소에서 일하면서 금 발견을 도왔다고 설명한다. 「성도들」 2권 7장은 금이 발견될 때 현장에 있던 몰몬 대대 퇴역 군인들을 언급한다.",
+    "photos": [
+      {
+        "file": "Sacramento, CA skyline (cropped).jpg",
+        "author": "Quintin Soloviev",
+        "license": "CC BY 4.0",
+        "caption": "오늘날의 새크라멘토"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Sacramento, California (영문)",
+        "url": "https://en.wikipedia.org/wiki/Sacramento,_California"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 7장 “용기를 내어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/07-keep-up-good-courage?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "새크라멘토",
+      "nameEn": "Sacramento",
+      "country": "미국",
+      "note": "캘리포니아주"
+    }
+  },
+  {
+    "id": "fort-bridger-wy",
+    "nameKo": "포트 브리저",
+    "nameEn": "Fort Bridger, Wyoming",
+    "kind": "city",
+    "coord": [
+      -110.39194444,
+      41.31777778
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "몰몬 이동로 위의 교역소.",
+    "background": "교회 역사 지도 6은 성도들의 서부 이동로 위에 포트 브리저를 표시한다. 이 교역소는 1842년 산사람 짐 브리저와 루이스 바스케스가 그린 강 지류 블랙스 포크에 세웠고, 오리건·캘리포니아·몰몬 이동로의 마차 행렬이 보급을 받는 곳이었다. 「성도들」 2권 4장은 1847년 선발대가 짐 브리저를 만나 솔트레이크밸리에 관한 이야기를 들었다고 전한다.",
+    "photos": [
+      {
+        "file": "Fortbridger.JPG",
+        "author": "Napa",
+        "license": "CC BY-SA 3.0",
+        "caption": "포트 브리저 주립 사적지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Fort Bridger (영문)",
+        "url": "https://en.wikipedia.org/wiki/Fort_Bridger"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 4장 “열방을 향해 기를 들어 올리고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/04-an-ensign-to-the-nations?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "포트 브리저 주립 사적지",
+      "nameEn": "Fort Bridger State Historic Site",
+      "country": "미국",
+      "note": "와이오밍주 유인타군"
+    }
+  },
+  {
+    "id": "fort-hall-id",
+    "nameKo": "포트 홀",
+    "nameEn": "Fort Hall, Idaho",
+    "kind": "city",
+    "coord": [
+      -112.6347,
+      43.0201
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "스네이크 강가의 교역소.",
+    "background": "교회 역사 지도 6은 스네이크 강가에 포트 홀을 표시한다. 이 교역소는 1834년 너새니얼 와이어스가 세웠고, 오리건·캘리포니아 이동로의 주요 거점이었다.",
+    "photos": [
+      {
+        "file": "FortHallMarker.jpg",
+        "author": "National Park Service photographer",
+        "license": "Public domain",
+        "caption": "첫 포트 홀 자리의 표지석"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Fort Hall (영문)",
+        "url": "https://en.wikipedia.org/wiki/Fort_Hall"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "포트 홀 유적",
+      "nameEn": "Fort Hall site",
+      "country": "미국",
+      "note": "아이다호주 빙엄군"
+    }
+  },
+  {
+    "id": "san-bernardino-ca",
+    "nameKo": "샌버나디노",
+    "nameEn": "San Bernardino, California",
+    "kind": "city",
+    "coord": [
+      -117.29222222,
+      34.10416667
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "1851년 후기 성도 이주민이 세운 남부 캘리포니아의 정착지.",
+    "background": "교회 역사 지도 6은 남부 캘리포니아에 샌버나디노를 표시한다. 1851년 후기 성도 개척자들이 이곳의 목장을 사서 정착지를 세웠고, 대부분 1857년에 떠났다.",
+    "photos": [
+      {
+        "file": "SanBernardinoStationStreetside (cropped).jpg",
+        "author": "Oakshade",
+        "license": "CC BY 2.5",
+        "caption": "샌버나디노 산타페 역"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: San Bernardino, California (영문)",
+        "url": "https://en.wikipedia.org/wiki/San_Bernardino,_California"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "샌버나디노",
+      "nameEn": "San Bernardino",
+      "country": "미국",
+      "note": "캘리포니아주"
+    }
+  },
+  {
+    "id": "mission-san-luis-rey",
+    "nameKo": "미션 샌루이스레이",
+    "nameEn": "Mission San Luis Rey de Francia",
+    "kind": "city",
+    "coord": [
+      -117.32027778,
+      33.2325
+    ],
+    "certainty": "known",
+    "links": [],
+    "summary": "샌디에이고 북쪽의 스페인 선교원.",
+    "background": "교회 역사 지도 6은 샌디에이고 북쪽에 미션 샌루이스레이를 표시한다. 1847년 캘리포니아 군정 장관은 이 선교원에 인디언 담당 지부를 두고, 막 도착한 몰몬 대대의 제시 헌터를 담당관으로 임명했다.",
+    "photos": [
+      {
+        "file": "Misión San Luis Rey de Francia-7839.jpg",
+        "author": "Frank Schulenburg",
+        "license": "CC BY-SA 4.0",
+        "caption": "미션 샌루이스레이 성당 정면"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Mission San Luis Rey de Francia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mission_San_Luis_Rey_de_Francia"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 6. 교회의 서부 이동",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "미션 샌루이스레이",
+      "nameEn": "Mission San Luis Rey",
+      "country": "미국",
+      "note": "캘리포니아주 오션사이드"
+    }
   }
 ]

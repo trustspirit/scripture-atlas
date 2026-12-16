@@ -675,5 +675,96 @@
       "country": "이집트",
       "note": "추정 위치. 타바 앞바다의 섬."
     }
+  },
+  {
+    "id": "pi-hahiroth",
+    "nameKo": "비하히롯",
+    "nameEn": "Pi-hahiroth",
+    "kind": "site",
+    "coord": [
+      32.171389,
+      30.860556
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 지도 2는 이 이름에 물음표를 붙인다. 지도의 점은 OpenBible의 최선 후보(바알스본 근처, 텔 데펜네)이며, 수에즈 만 쪽에 두는 학자도 있다.",
+    "summary": "이스라엘이 홍해를 건너기 전에 진을 친 곳.",
+    "background": "민수기는 이스라엘이 에담을 떠나 바알스본 앞 비하히롯으로 돌아가 믹돌 앞에 진을 쳤다가, 그곳을 떠나 바다 가운데를 지나 광야로 들어갔다고 기록한다(민 33:7–8). 출애굽기는 애굽 군대가 바알스본 맞은편 비하히롯 곁 해변, 이스라엘이 장막 친 곳에 이르렀다고 적는다(출 14:9). 성경 지도 2는 이곳을 이스라엘이 홍해를 통과한 곳으로 표시한다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/33?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "수에즈 운하 북부 일대 (추정)",
+      "nameEn": "Tell Defenneh area",
+      "country": "이집트",
+      "note": "추정 위치이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "wilderness-of-sinai",
+    "nameKo": "시내 광야",
+    "nameEn": "Wilderness of Sinai",
+    "kind": "region",
+    "coord": [
+      33.973333,
+      28.539722
+    ],
+    "certainty": "probable",
+    "certaintyNote": "시내 산의 위치가 확정되지 않았으므로 시내 광야의 범위도 추정이다. 지도의 점은 OpenBible이 시내 산(예벨 무사) 둘레에 둔 대표점이다.",
+    "summary": "시내 산 아래의 광야. 이스라엘이 진을 치고 성막을 지은 곳.",
+    "background": "출애굽기는 이스라엘 자손이 애굽에서 나온 지 셋째 달에 르비딤을 떠나 시내 광야에 이르러 산 앞에 장막을 쳤다고 기록한다(출 19:1–2). 성경 지도 2는 이스라엘이 이곳에서 성막을 지었다고 설명한다(출 25–30). 민수기는 둘째 해 둘째 달에 구름이 성막에서 떠오르자 이스라엘이 시내 광야를 떠났다고 적는다(민 10:11–12).",
+    "photos": [
+      {
+        "file": "Sinai Desert, Egypt, Lunar landscape.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "caption": "시내 반도 남부의 광야"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 2. 시내(호렙) 산과 시내 광야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "남부 시나이",
+      "nameEn": "South Sinai",
+      "country": "이집트",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
   }
 ]

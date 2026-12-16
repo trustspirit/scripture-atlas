@@ -611,5 +611,126 @@
       "country": "튀르키예",
       "note": "전통적 위치. 아르메니아·이란 국경 부근."
     }
+  },
+  {
+    "id": "plain-of-dura",
+    "nameKo": "두라 평지",
+    "nameEn": "Plain of Dura",
+    "kind": "region",
+    "coord": [
+      44.501667,
+      32.32
+    ],
+    "certainty": "probable",
+    "certaintyNote": "다니엘서는 바벨론 지방에 있었다고만 한다. 지도의 점은 OpenBible의 최선 후보다.",
+    "summary": "느부갓네살이 금 신상을 세운 바벨론 지방의 평지.",
+    "background": "다니엘서는 느부갓네살 왕이 바벨론 지방 두라 평지에 금 신상을 세웠다고 기록한다(단 3:1). 성경 지도 9는 사드락과 메삭과 아벳느고가 그 신상에 절하기를 거절하여 맹렬히 타는 풀무불에 던져졌으나 상한 데 없이 나왔다고 설명한다(단 3).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 다니엘 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "바빌론 유적 남쪽 일대 (추정)",
+      "nameEn": "south of Babylon",
+      "country": "이라크",
+      "note": "추정 위치이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "assyria",
+    "nameKo": "앗시리아",
+    "nameEn": "Assyria",
+    "kind": "region",
+    "coord": [
+      43.1528,
+      36.3594
+    ],
+    "certainty": "known",
+    "certaintyNote": "티그리스 강 상류의 나라. 지도의 점은 OpenBible이 둔 지역의 대표점이다.",
+    "summary": "북 이스라엘 왕국을 무너뜨리고 열 지파를 사로잡아 간 제국.",
+    "background": "성경 지도 9는 앗시리아의 첫 수도가 앗수르였고 그다음이 니느웨였다고 설명한다. 앗시리아의 살만에셀 5세와 사르곤 2세는 주전 721년에 북 이스라엘 왕국을 정복하고 열 지파를 포로로 잡아갔으며(왕하 17), 앗시리아는 주전 612년 바벨론에 정복당하기까지 유다를 위협했다.",
+    "photos": [
+      {
+        "file": "Ashurbanipal II in a chariot, wall relief, 7th century BC, from Nineveh, the British Museum.jpg",
+        "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+        "license": "CC BY-SA 4.0",
+        "caption": "니느웨 북궁의 앗시리아 왕 사냥 부조 (영국 박물관)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/17?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "이라크 북부",
+      "nameEn": "Northern Iraq",
+      "country": "이라크",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "ashur",
+    "nameKo": "앗수르 (도성)",
+    "nameEn": "Ashur (city)",
+    "kind": "city",
+    "coord": [
+      43.2625,
+      35.456667
+    ],
+    "certainty": "known",
+    "summary": "티그리스 강가의 앗시리아 첫 수도.",
+    "background": "성경 지도 9는 앗시리아의 첫 번째 수도가 앗수르였고, 그다음 수도가 니느웨였다고 설명한다. 한국어 성경의 “앗수르”는 흔히 나라 앗시리아를 가리키므로, 이 장소는 도성 앗수르다.",
+    "photos": [
+      {
+        "file": "Ziqqurat Ashur and Ashur city walls.jpg",
+        "author": "Fakhri Mahmood",
+        "license": "CC BY-SA 4.0",
+        "caption": "앗수르의 지구라트와 성벽"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Assur (영문)",
+        "url": "https://en.wikipedia.org/wiki/Assur"
+      }
+    ],
+    "modern": {
+      "nameKo": "칼라트 셰르가트 (아슈르 유적)",
+      "nameEn": "Qal'at Sherqat",
+      "country": "이라크",
+      "note": "티그리스 강 서안."
+    }
   }
 ]

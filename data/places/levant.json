@@ -5535,5 +5535,662 @@
       "nameEn": "Wadi Mujib",
       "country": "요르단"
     }
+  },
+  {
+    "id": "plains-of-moab",
+    "nameKo": "모압 평지",
+    "nameEn": "Plains of Moab",
+    "kind": "region",
+    "coord": [
+      35.67368,
+      31.84018
+    ],
+    "certainty": "probable",
+    "certaintyNote": "요단 강 동편 여리고 맞은편의 평지. 지도의 점은 OpenBible이 이 지역의 대표점으로 둔 텔 엘-함맘이다.",
+    "summary": "요단 건너편 여리고 맞은편의 평지. 이스라엘이 가나안에 들어가기 전 마지막으로 진을 친 곳.",
+    "background": "민수기는 이스라엘 자손이 모압 평지에 진을 쳤으며 그곳이 요단 건너편 곧 여리고 맞은편이었다고 기록한다(민 22:1; 33:48–50). 성경 지도 2는 땅의 분배와 그 주민을 쫓아내는 일에 관한 계명이 이곳에서 주어졌다고 설명한다(민 33:50–56). 모세는 모압 평지에서 느보 산에 올라 약속의 땅을 바라보았다(신 34:1).",
+    "photos": [
+      {
+        "file": "Tall el-Hammam overlooking the Jordan Valley 2007.jpg",
+        "author": "Deg777",
+        "license": "CC BY-SA 4.0",
+        "caption": "요단 골짜기를 내려다보는 텔 엘-함맘 (모압 평지)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/33?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "요르단 계곡 동부 (텔 엘-함맘 일대)",
+      "nameEn": "Jordan Valley, east bank",
+      "country": "요르단",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "carchemish",
+    "nameKo": "갈그미스",
+    "nameEn": "Carchemish",
+    "kind": "city",
+    "coord": [
+      38.015,
+      36.829722
+    ],
+    "certainty": "known",
+    "summary": "유브라데 강가의 성읍. 애굽 왕 느고가 바벨론 왕 느부갓네살에게 패한 곳.",
+    "background": "성경 지도 9는 바로 느고가 이곳에서 느부갓네살에게 패하여 가나안에서 애굽의 세력이 끝났다고 설명한다(대하 35:20–36:6). 예레미야서도 유브라데 강가 갈그미스에서 바벨론 왕 느부갓네살에게 패한 애굽 왕 바로 느고의 군대를 말한다(렘 46:2).",
+    "photos": [
+      {
+        "file": "Museum of Anatolian Civilizations091.jpg",
+        "author": "Georges Jansoone (JoJan)",
+        "license": "CC BY-SA 3.0",
+        "caption": "갈그미스에서 나온 전차 부조 (앙카라 아나톨리아 문명 박물관)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/35?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "카르카미시 유적",
+      "nameEn": "Karkamış",
+      "country": "튀르키예",
+      "note": "시리아 국경, 유프라테스 강 서안."
+    }
+  },
+  {
+    "id": "canaan",
+    "nameKo": "가나안",
+    "nameEn": "Canaan",
+    "kind": "region",
+    "coord": [
+      35.333333,
+      32.766667
+    ],
+    "certainty": "known",
+    "certaintyNote": "지중해와 요단 강 사이의 땅. 지도의 점은 OpenBible이 둔 지역의 대표점이다.",
+    "summary": "아브라함과 그 자손에게 약속된 땅.",
+    "background": "성경 지도 9는 가나안을 아브라함과 그 자손에게 영원한 기업으로 약속된 땅으로 설명한다(창 17:8). 이스라엘은 출애굽 후 요단 강을 건너 이 땅에 들어갔다(수 3–5).",
+    "photos": [
+      {
+        "file": "View from Mount Tabor panorama, 2019 (02).jpg",
+        "author": "Bahnfrend",
+        "license": "CC BY-SA 4.0",
+        "caption": "다볼 산에서 바라본 갈릴리 아래 지역"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/17?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "이스라엘과 팔레스타인 일대",
+      "nameEn": "Israel and Palestine",
+      "country": "이스라엘·팔레스타인",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "beth-shan",
+    "nameKo": "벧산 (벧 스안)",
+    "nameEn": "Beth-shan (Beth-shean)",
+    "kind": "city",
+    "coord": [
+      35.503056,
+      32.503611
+    ],
+    "certainty": "known",
+    "summary": "이스르엘 골짜기 동쪽 끝의 요새 성읍. 사울의 시체가 성벽에 못 박힌 곳.",
+    "background": "성경 지도 10은 이스라엘이 이곳에서 가나안 족속과 마주쳤고(수 17:12–16), 블레셋 사람들이 사울의 시체를 이 성벽에 못 박았다고 설명한다(삼상 31:10–13). 길르앗 야베스 사람들이 밤에 와서 사울과 그 아들들의 시체를 거두어 갔다.",
+    "photos": [
+      {
+        "file": "BetShe'an - view of archeological park from entry.jpg",
+        "author": "A.Sobkowski",
+        "license": "CC BY-SA 3.0",
+        "caption": "벳셰안 국립공원의 유적 (뒤쪽 언덕이 옛 텔)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/17?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "벳셰안",
+      "nameEn": "Beit She'an",
+      "country": "이스라엘"
+    }
+  },
+  {
+    "id": "mount-gerizim",
+    "nameKo": "그리심 산",
+    "nameEn": "Mount Gerizim",
+    "kind": "mountain",
+    "coord": [
+      35.272778,
+      32.199444
+    ],
+    "certainty": "known",
+    "summary": "세겜 남쪽의 산. 율법의 축복이 선포된 산.",
+    "background": "성경 지도 10은 여호수아가 이스라엘을 그리심 산과 에발 산 위에 나누어, 율법의 축복은 그리심 산에서 선포하고 저주는 에발 산에서 선포하게 했다고 설명한다(수 8:33). 뒤에 사마리아 사람들이 그리심 산에 신전을 세웠다. 우물가의 사마리아 여인은 예수님께 “우리 조상들은 이 산에서 예배하였는데”라고 말했다(요 4:20).",
+    "photos": [
+      {
+        "file": "רכס הר גריזים.jpg",
+        "author": "יאיר דב",
+        "license": "CC BY-SA 4.0",
+        "caption": "에발 산에서 본 그리심 산과 나블루스"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 17. 그리심 산과 에발 산",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "그리심 산 (자발 알-투르)",
+      "nameEn": "Mount Gerizim",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "나블루스 남쪽."
+    }
+  },
+  {
+    "id": "gerar",
+    "nameKo": "그랄",
+    "nameEn": "Gerar",
+    "kind": "city",
+    "coord": [
+      34.6065,
+      31.3821
+    ],
+    "certainty": "probable",
+    "certaintyNote": "정확한 위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 텔 하로르다.",
+    "summary": "가사 남쪽의 성읍. 아브라함과 이삭이 잠시 산 곳.",
+    "background": "성경 지도 10은 아브라함과 이삭이 잠시 이곳에서 살았다고 설명한다(창 20–22; 26). 이삭은 기근 때 그랄의 블레셋 왕 아비멜렉에게 가서 그 땅에 거주했고, 그랄 골짜기에서 우물을 다시 팠다(창 26:1, 6, 17–18).",
+    "photos": [
+      {
+        "file": "תל הרור1.jpg",
+        "author": "Aaadir",
+        "license": "CC0",
+        "caption": "그랄의 후보지인 텔 하로르"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/26?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 하로르",
+      "nameEn": "Tel Haror",
+      "country": "이스라엘"
+    }
+  },
+  {
+    "id": "sodom-and-gomorrah",
+    "nameKo": "소돔과 고모라 지역",
+    "nameEn": "Sodom and Gomorrah",
+    "kind": "region",
+    "coord": [
+      35.449223,
+      31.20849
+    ],
+    "certainty": "probable",
+    "certaintyNote": "두 도시의 위치는 알려져 있지 않다. 성경 지도 10은 사해 남쪽에 “소돔과 고모라 지역”을 표시하며, 지도의 점은 OpenBible이 싯딤 골짜기(사해 남부)에 둔 점이다. 사해 북쪽에 두는 학자도 있다.",
+    "summary": "롯이 살기로 택한 들의 도시들. 사악함으로 멸망한 곳.",
+    "background": "성경 지도 10은 롯이 소돔에 살기로 선택했고(창 13:11–12; 14:12), 소돔과 고모라가 사악하므로 하나님께서 멸망시키셨으며(창 19:24–26), 예수께서 뒤에 이 두 도시를 사악의 상징으로 쓰셨다고 설명한다(마 10:15).",
+    "photos": [
+      {
+        "file": "Ghawr Almazra'a Sub-District, Jordan - panoramio (1).jpg",
+        "author": "Adeeb Atwan",
+        "license": "CC BY 3.0",
+        "caption": "사해 남동쪽 고르 알마즈라아 평야"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/19?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "사해 남부 일대 (추정)",
+      "nameEn": "Southern Dead Sea area",
+      "country": "요르단·이스라엘",
+      "note": "추정 위치이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "ashkelon",
+    "nameKo": "아스글론",
+    "nameEn": "Ashkelon",
+    "kind": "city",
+    "coord": [
+      34.545833,
+      31.663889
+    ],
+    "certainty": "known",
+    "summary": "지중해 해안의 블레셋 다섯 성읍 가운데 하나.",
+    "background": "사무엘상은 블레셋 사람들이 언약궤를 돌려보낼 때 아스돗, 가사, 아스글론, 가드, 에그론을 위해 속건제물을 드렸다고 기록한다(삼상 6:17). 삼손은 아스글론에 내려가 그곳 사람 삼십 명을 쳤다(삿 14:19). 성경 지도 10은 “아스겔론”, 지도 11은 “아스글론”으로 표기한다.",
+    "photos": [
+      {
+        "file": "93439 marina ashkelon PikiWiki Israel.jpg",
+        "author": "דוידי ורדי",
+        "license": "CC BY 2.5",
+        "caption": "오늘날 아스글론의 해안"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 열두 지파의 분할; 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/14?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아슈켈론",
+      "nameEn": "Ashkelon",
+      "country": "이스라엘"
+    }
+  },
+  {
+    "id": "wilderness-of-judea",
+    "nameKo": "유대 광야",
+    "nameEn": "Wilderness of Judea",
+    "kind": "region",
+    "coord": [
+      35.3,
+      31.7
+    ],
+    "certainty": "known",
+    "certaintyNote": "예루살렘 동쪽에서 사해에 이르는 메마른 땅. 지도의 점은 지역의 대표점이다.",
+    "summary": "침례 요한이 전도하고 예수님이 금식하며 시험을 받으신 광야.",
+    "background": "성경 지도 11은 침례 요한이 이 광야에서 전도했고(마 3:1–4), 예수께서 이곳에서 40일을 금식하시고 시험을 받으셨다고 설명한다(마 4:1–11).",
+    "photos": [
+      {
+        "file": "Judea 2 by David Shankbone.jpg",
+        "author": "David Shankbone",
+        "license": "CC BY-SA 3.0",
+        "caption": "유대 광야의 언덕"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Judaean Desert (영문)",
+        "url": "https://en.wikipedia.org/wiki/Judaean_Desert"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "유대 사막",
+      "nameEn": "Judaean Desert",
+      "country": "이스라엘·팔레스타인 (서안 지구)",
+      "note": "사해 서쪽. 지역의 대표점이다."
+    }
+  },
+  {
+    "id": "bethphage",
+    "nameKo": "벳바게",
+    "nameEn": "Bethphage",
+    "kind": "city",
+    "coord": [
+      35.250839,
+      31.777619
+    ],
+    "certainty": "probable",
+    "certaintyNote": "감람 산 동쪽 비탈의 마을. 지도의 점은 오늘날 벳바게 교회가 있는 전통적 위치다.",
+    "summary": "예수님이 나귀를 타고 예루살렘에 들어가기 시작하신 마을.",
+    "background": "성경 지도 11은 두 제자가 어린 나귀를 예수께 데려왔고, 예수께서 그 나귀를 타시고 예루살렘으로 승리의 입성을 시작하셨다고 설명한다(마 21:1–11).",
+    "photos": [
+      {
+        "file": "Jerusalem Church of Bethphage.jpg",
+        "author": "Djampa",
+        "license": "CC BY-SA 4.0",
+        "caption": "벳바게 교회 (전통적 위치)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/21?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "벳바게 (감람 산 동쪽 비탈)",
+      "nameEn": "Bethphage",
+      "country": "이스라엘",
+      "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
+  },
+  {
+    "id": "galilee",
+    "nameKo": "갈릴리 지방",
+    "nameEn": "Galilee",
+    "kind": "region",
+    "coord": [
+      35.527,
+      32.76
+    ],
+    "certainty": "known",
+    "certaintyNote": "지도의 점은 OpenBible이 둔 지방의 대표점이다.",
+    "summary": "예수님이 생애와 성역의 대부분을 보내신 북쪽 지방.",
+    "background": "성경 지도 11은 예수께서 자기 생애와 성역의 대부분을 갈릴리에서 보내셨고(마 4:23–25), 이곳에서 산상수훈을 주시고(마 5–7) 십이사도를 택하여 파송하셨으며(막 3:13–19), 부활하신 뒤 갈릴리에서 사도들에게 나타나셨다고 설명한다(마 28:16–20).",
+    "photos": [
+      {
+        "file": "PikiWiki Israel 29562 Givaat Ravid.JPG",
+        "author": "מלאק אבו גוש",
+        "license": "CC BY 2.5",
+        "caption": "갈릴리 호수 서쪽 언덕 기바트 라비드"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/28?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "갈릴리",
+      "nameEn": "Galilee",
+      "country": "이스라엘",
+      "note": "지역의 대표점이며 특정 유적이 아니다."
+    }
+  },
+  {
+    "id": "gihon-spring",
+    "nameKo": "기혼 샘",
+    "nameEn": "Gihon Spring",
+    "kind": "site",
+    "coord": [
+      35.236383,
+      31.772919
+    ],
+    "certainty": "known",
+    "summary": "다윗 성 동쪽 기드론 골짜기의 샘. 솔로몬이 왕으로 기름 부음을 받은 곳.",
+    "background": "성경 지도 12는 솔로몬이 이곳에서 왕으로 기름 부음을 받았고(왕상 1:38–39), 히스기야가 굴을 파서 이 샘의 물을 성 안으로 끌어들였다고 설명한다(대하 32:30).",
+    "photos": [
+      {
+        "file": "Gihon Spring IMG 5895.JPG",
+        "author": "Deror_avi",
+        "license": "CC BY-SA 3.0",
+        "caption": "다윗 성 유적 안의 기혼 샘"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/32?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "기혼 샘 (다윗 성 유적)",
+      "nameEn": "Gihon Spring (City of David)",
+      "country": "이스라엘",
+      "note": "구시가 남쪽 실완. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
+  },
+  {
+    "id": "hinnom-valley",
+    "nameKo": "힌놈 계곡",
+    "nameEn": "Valley of Hinnom",
+    "kind": "site",
+    "coord": [
+      35.228056,
+      31.769167
+    ],
+    "certainty": "known",
+    "summary": "예루살렘 서쪽과 남쪽을 두르는 골짜기. 몰렉 숭배가 행해진 곳.",
+    "background": "성경 지도 12는 이 골짜기에서 어린이를 제물로 바치는 거짓 신 몰렉 예배가 행해졌다고 설명한다(왕하 23:10; 대하 28:3). 요시야 왕은 힌놈의 아들 골짜기의 도벳을 더럽게 하여 아무도 자녀를 몰렉에게 바치지 못하게 했다.",
+    "photos": [
+      {
+        "file": "PikiWiki Israel 33018 Valley of Hinnom.JPG",
+        "author": "Dror Feitelson",
+        "license": "CC BY 2.5",
+        "caption": "힌놈 계곡"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/28?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "벤 힌놈 골짜기",
+      "nameEn": "Ben Hinnom Valley",
+      "country": "이스라엘",
+      "note": "구시가 서쪽과 남쪽. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
+  },
+  {
+    "id": "herods-palace",
+    "nameKo": "헤롯의 궁전",
+    "nameEn": "Herod's Palace",
+    "kind": "site",
+    "coord": [
+      35.228036,
+      31.776083
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 지도 12는 예수께서 헤롯 앞으로 끌려오신 곳이 “아마” 이곳일 것이라고 설명한다.",
+    "summary": "예루살렘 서쪽 언덕의 헤롯 대왕 궁전.",
+    "background": "성경 지도 12는 그리스도께서 헤롯 앞으로 끌려오신 곳이 아마 이곳일 것이라고 설명한다(눅 23:7–11). 누가복음은 빌라도가 예수님이 헤롯의 관할에 속한 것을 알고 그때 예루살렘에 있던 헤롯에게 보냈다고 기록한다.",
+    "photos": [
+      {
+        "file": "Jerusalem Modell BW 10.JPG",
+        "author": "Berthold Werner",
+        "license": "Public domain",
+        "caption": "예루살렘 모형 속 헤롯 궁전의 세 탑"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 12. 예수 시대의 예루살렘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/23?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "다윗 탑 (욥바 문 곁)",
+      "nameEn": "Tower of David",
+      "country": "이스라엘",
+      "note": "구시가 서쪽. 동예루살렘의 지위에 대해서는 국제적 이견이 있다."
+    }
   }
 ]

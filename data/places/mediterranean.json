@@ -1459,5 +1459,177 @@
       "country": "튀르키예",
       "note": "데니즐리 북쪽."
     }
+  },
+  {
+    "id": "caphtor",
+    "nameKo": "갑돌 (그레데)",
+    "nameEn": "Caphtor (Crete)",
+    "kind": "region",
+    "coord": [
+      24.893333,
+      35.309722
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 지도 9는 갑돌을 그레데(크레타)로 본다. 지도의 점은 OpenBible이 둔 섬의 대표점이다.",
+    "summary": "블레셋 사람이 나온 섬. 고대 미노아인의 땅.",
+    "background": "성경 지도 9는 갑돌(그레데)을 고대 미노아인의 땅으로 설명한다. 신명기는 갑돌에서 나온 갑돌 사람이 가사까지 각 촌에 살던 아위 사람을 멸하고 그곳에 살았다고 기록한다(신 2:23).",
+    "photos": [
+      {
+        "file": "Island of Crete, Greece.JPG",
+        "author": "ISS Expedition 28 crew",
+        "license": "Public domain",
+        "caption": "국제우주정거장에서 본 크레타 섬"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/2?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "크레타 섬",
+      "nameEn": "Crete",
+      "country": "그리스"
+    }
+  },
+  {
+    "id": "colossae",
+    "nameKo": "골로새",
+    "nameEn": "Colossae",
+    "kind": "city",
+    "coord": [
+      29.25994,
+      37.78664
+    ],
+    "certainty": "known",
+    "summary": "라오디게아 동쪽의 성읍. 바울이 편지를 보낸 성도들이 살던 곳.",
+    "background": "성경 지도 13은 골로새가 라오디게아 동쪽으로 18킬로미터 떨어져 있고, 바울이 이곳에 사는 성도들에게 편지를 썼다고 설명한다(골 1:2). 바울은 골로새 교회에게 이 편지를 읽은 뒤 라오디게아 교회에서도 읽게 하라고 했다(골 4:16).",
+    "photos": [
+      {
+        "file": "Colossae'den Honaz görünüm.jpg",
+        "author": "Gülhan Nurhan",
+        "license": "CC BY-SA 4.0",
+        "caption": "골로새 유적에서 바라본 호나즈 산"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 골로새서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/col/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 골로새서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/col/4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "골로새 유적 (호나즈 근처)",
+      "nameEn": "Colossae",
+      "country": "튀르키예",
+      "note": "데니즐리 동쪽."
+    }
+  },
+  {
+    "id": "cyprus",
+    "nameKo": "구브로",
+    "nameEn": "Cyprus",
+    "kind": "region",
+    "coord": [
+      33,
+      35
+    ],
+    "certainty": "known",
+    "summary": "지중해 동쪽의 섬. 바울과 바나바가 1차 선교 여행에서 거쳐간 곳.",
+    "background": "성경 지도 13은 박해를 받은 몇몇 성도들이 이 섬으로 피했고(행 11:19), 바울이 1차 선교 여행 때 구브로를 거쳐갔으며(행 13:4–5), 뒤에 바나바와 마가도 거쳐갔다고 설명한다(행 15:39).",
+    "photos": [
+      {
+        "file": "Entrance to Akamas Peninsula, Cyprus (40181935903).jpg",
+        "author": "Deensel",
+        "license": "CC BY 2.0",
+        "caption": "키프로스 서쪽 아카마스 반도"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키프로스 섬",
+      "nameEn": "Cyprus",
+      "country": "키프로스"
+    }
+  },
+  {
+    "id": "macedonia",
+    "nameKo": "마게도냐",
+    "nameEn": "Macedonia",
+    "kind": "region",
+    "coord": [
+      22.52105,
+      40.754669
+    ],
+    "certainty": "known",
+    "certaintyNote": "에게 해 북쪽의 로마 속주. 지도의 점은 지방의 대표점으로 옛 수도 펠라에 두었다.",
+    "summary": "바울이 2차와 3차 선교 여행에서 가르친 지방.",
+    "background": "성경 지도 13은 바울이 2차와 3차 여행 때 이곳에서 가르쳤고(행 16:9–40; 19:21), 자기와 예루살렘의 가난한 성도들에게 물질을 베푼 마게도냐 성도들의 후한 인심을 칭찬했다고 설명한다(롬 15:26; 고후 8:1–5).",
+    "photos": [
+      {
+        "file": "Facade of Philip II tomb Vergina Greece.jpg",
+        "author": "Sarah Murray",
+        "license": "Public domain",
+        "caption": "베르기나의 필리포스 2세 무덤 정면"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikipedia: Pella (영문)",
+        "url": "https://en.wikipedia.org/wiki/Pella"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "마케도니아 (그리스 북부)",
+      "nameEn": "Macedonia",
+      "country": "그리스",
+      "note": "지방의 대표점 (옛 수도 펠라)."
+    }
   }
 ]
