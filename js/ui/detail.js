@@ -12,6 +12,7 @@ import { videoList, relatedEl, relatedCount } from './media.js';
 import { sectionNav } from './sectionnav.js';
 import { revelationsAt, narrativeEvents } from '../core/revelations.js';
 import { proposalGroups, CHURCH_GEOGRAPHY, PROPOSALS_FRAME } from '../core/proposals.js';
+import { keyVerses } from '../core/verses.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -210,6 +211,18 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null } = {
     ])));
   }
   intro.push(el('dl', { class: 'pc-facts' }, rows));
+  // 핵심 구절 (Task 36): the place's key verse(s), word for word from the Korean scriptures, as a pull-quote
+  // under the table; the reference links to the verse in 복음 자료실.
+  const verses = keyVerses(place);
+  if (verses.length) {
+    intro.push(el('figure', { class: 'pc-verse' }, [
+      el('figcaption', { class: 'pc-verse__k', text: '핵심 구절' }),
+      ...verses.map(v => el('blockquote', { class: 'pc-verse__q', cite: v.url }, [
+        el('p', { class: 'pc-verse__t', text: `“${v.text}”` }),
+        el('p', { class: 'pc-verse__r' }, [el('span', { text: '— ', 'aria-hidden': 'true' }), refEl(v.ref)]),
+      ])),
+    ]));
+  }
   if (mobile && photo) intro.push(photo); // phones: the table first, so it shows at the half snap
 
   if (place.summary) intro.push(el('p', { class: 'pc-summary', text: place.summary }));
