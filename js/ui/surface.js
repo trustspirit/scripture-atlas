@@ -178,7 +178,9 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     saved = null;
     if (tl.kind === 'fade') {
       zoomedIn = false;
-      if (target) map.easeTo({ ...target, duration: 0 }); // jumpTo ignores `offset`
+      // jumpTo ignores `offset`, so an instant easeTo: unlike jumpTo it fires movestart/move/moveend (once
+      // each, synchronously) and honours `essential` — listeners see an ordinary, finished camera move
+      if (target) map.easeTo({ ...target, duration: 0 });
       return tl.total;
     }
     // Opened straight into the schematic (deep link): start from the portal as if we had zoomed in.

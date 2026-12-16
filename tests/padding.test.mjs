@@ -40,3 +40,35 @@ test('freeCamera: side panels (desktop index / card) shift the target sideways',
   assert.deepEqual(cam.offset, [-30, -30]);
   assert.ok(!Object.isFrozen(cam.padding), 'MapLibre may write to it');
 });
+
+// Guard (offset review, Minor 1): a call site that hands easeTo/flyTo a `padding` of its own leaves it on
+// the map for good. Every one must go through freeCamera, and nothing may set the map's padding directly.
+test('every easeTo / flyTo in js/ passes padding only through freeCamera', async () => {
+  const { readdirSync, readFileSync, statSync } = await import('node:fs');
+  const { join } = await import('node:path');
+  const root = new URL('../js/', import.meta.url).pathname;
+  const files = [];
+  const walk = (d) => { for (const f of readdirSync(d)) { const p = join(d, f); if (statSync(p).isDirectory()) walk(p); else if (p.endsWith('.js')) files.push(p); } };
+  walk(root);
+  /** The text between the call's own parentheses. */
+  const argsAt = (src, open) => {
+    let depth = 0;
+    for (let i = open; i < src.length; i++) {
+      if (src[i] === '(') depth++;
+      else if (src[i] === ')' && --depth === 0) return src.slice(open + 1, i);
+    }
+    return src.slice(open + 1);
+  };
+  let calls = 0;
+  for (const f of files) {
+    const src = readFileSync(f, 'utf8');
+    assert.ok(!/\.setPadding\(/.test(src), `${f} sets the map's padding`);
+    for (const m of src.matchAll(/\.(easeTo|flyTo)\(/g)) {
+      calls++;
+      const args = argsAt(src, m.index + m[0].length - 1).trim();
+      if (args.startsWith('freeCamera(')) continue;
+      assert.ok(!/\bpadding\b/.test(args), `${f}: ${m[1]}(${args.slice(0, 80)}…) passes padding without freeCamera`);
+    }
+  }
+  assert.ok(calls >= 10, `only ${calls} camera calls found`);
+});

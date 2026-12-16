@@ -911,8 +911,10 @@ export function setPlaceFocus(map, focus) {
 }
 
 /**
- * Fit padding on top of the map's own padding. flyTo/easeTo with `padding` leave it set on the map,
- * and fitBounds/cameraForBounds add their padding to it, so pass the difference to get `pad`.
+ * Fit padding on top of the map's own padding: fitBounds/cameraForBounds add their padding to the map's,
+ * so the difference gives `pad`. The map's own padding is kept at zero (every easeTo/flyTo goes through
+ * core/padding.js freeCamera, guarded by tests/padding.test.mjs), so today this returns `pad` itself; it
+ * stays as a safety net should anything leave padding on the map again.
  */
 export function relativePadding(map, pad) {
   const cur = map.getPadding();

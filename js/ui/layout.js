@@ -37,8 +37,10 @@ export function mountResponsive(home, parts) {
 const OVERLAYS = ['#index', '#drawer', '#ruler', '#player', '#sheet', '#topbar'];
 
 /**
- * Padding (px) that keeps fitBounds/flyTo targets clear of the panels floating over the map
- * (core/padding.js): each visible overlay that intersects the map counts against the side it hugs.
+ * The free area (px from each edge) the panels floating over the map leave (core/padding.js): each visible
+ * overlay that intersects the map counts against the side it hugs. fitBounds/cameraForBounds take it as
+ * `padding`; easeTo/flyTo only through freeCamera (a one-off offset — padding there would stay on the map).
+ * The phone list drawer is not counted: it is a passing overlay and never moves the camera.
  */
 export function mapPadding(extra = 32) {
   const m = document.getElementById('map').getBoundingClientRect();
