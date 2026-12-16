@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildIndex, visiblePlaces, placeItems, placeCollection } from '../js/core/query.js';
+import { buildIndex, visiblePlaces, placeItems, placeCollection, placeCount, listedOnItsOwn } from '../js/core/query.js';
+import { loadAllFromDisk } from './helpers.mjs';
 
 const place = (id, coord, extra = {}) => ({ id, nameKo: id, nameEn: id, coord, certainty: coord ? 'known' : 'unknown', ...extra });
 const ds = {
@@ -81,11 +82,36 @@ test('placeItems sorts events ascending and includes journeys/hymns/saints', () 
 
 test('placeCollection priority and null', () => {
   const idx = buildIndex(ds);
-  assert.equal(placeCollection(idx, ds, 'jerusalem', st()), 'ot');
-  assert.equal(placeCollection(idx, ds, 'jerusalem', st({ collections: new Set(['nt']) })), 'nt');
-  assert.equal(placeCollection(idx, ds, 'rome', st({ collections: new Set(['hymns']) })), 'hymns');
-  assert.equal(placeCollection(idx, ds, 'zarahemla', st({ collections: new Set(['saints']) })), 'saints');
-  assert.equal(placeCollection(idx, ds, 'lonely', st()), null);
+  assert.equal(placeCollection(idx, 'jerusalem', st()), 'ot');
+  assert.equal(placeCollection(idx, 'jerusalem', st({ collections: new Set(['nt']) })), 'nt');
+  assert.equal(placeCollection(idx, 'rome', st({ collections: new Set(['hymns']) })), 'hymns');
+  assert.equal(placeCollection(idx, 'zarahemla', st({ collections: new Set(['saints']) })), 'saints');
+  assert.equal(placeCollection(idx, 'lonely', st()), null);
+});
+
+test('a place no item names is listed on its own under its `collection`, with no era chosen (final review M9)', () => {
+  const d = { ...ds, places: [...ds.places, place('dead-sea', [35.5, 31.5], { collection: 'ot' })] };
+  const idx = buildIndex(d);
+  assert.ok(ids(visiblePlaces(idx, d, st()).mapped).includes('dead-sea'));
+  assert.equal(placeCollection(idx, 'dead-sea', st()), 'ot');
+  assert.ok(!ids(visiblePlaces(idx, d, st({ collections: new Set(['nt']) })).mapped).includes('dead-sea'));
+  assert.ok(!ids(visiblePlaces(idx, d, st({ yearRange: [-1000, -900] })).mapped).includes('dead-sea'));
+  assert.equal(placeCollection(idx, 'dead-sea', st({ yearRange: [-1000, -900] })), null);
+  // no collection: still off the lists (lonely)
+  assert.ok(!ids(visiblePlaces(idx, d, st()).mapped).includes('lonely'));
+  // a `collection` on a place that items name changes nothing: its items decide
+  const idx2 = buildIndex({ ...ds, places: ds.places.map(p => (p.id === 'sinai' ? { ...p, collection: 'nt' } : p)) });
+  assert.equal(listedOnItsOwn(idx2, { ...ds.places[1], collection: 'nt' }, st()), false);
+  assert.equal(placeCollection(idx2, 'sinai', st()), 'ot');
+});
+
+test('on disk: every place is listed somewhere — named by an item, listed on its own, or reached by 함께 보기', () => {
+  const d = loadAllFromDisk('.');
+  const idx = buildIndex(d);
+  const shown = new Set(visiblePlaces(idx, d, st()).mapped.concat(visiblePlaces(idx, d, st()).unmapped).map(p => p.id));
+  const reached = new Set(d.places.filter(p => shown.has(p.id)).flatMap(p => p.seeAlso || []));
+  assert.deepEqual(d.places.filter(p => !shown.has(p.id) && !reached.has(p.id)).map(p => p.id), []);
+  assert.equal(placeCount(idx, d, st()), shown.size);
 });
 
 test('search matches modern names', () => {

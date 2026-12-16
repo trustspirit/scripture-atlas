@@ -47,6 +47,19 @@ test('year zero', () => {
   assert.ok(validate(ds({ events: [event({ year: [0, 1] })] })).length > 0);
 });
 
+test('a place listed on its own names an event or journey collection that exists (final review M9)', () => {
+  assert.deepEqual(validate(ds({ places: [place({ collection: 'nt' })] })), []);
+  assert.ok(validate(ds({ places: [place({ collection: 'ot' })] })).includes('invalid place collection: p1')); // not in this dataset
+  assert.ok(validate(ds({ places: [place({ collection: 'hymns' })] })).includes('invalid place collection: p1'));
+});
+
+test('legApproximate is true on a stop that has a next stop', () => {
+  const j = (stops) => ({ id: 'j1', collection: 'nt', title: 't', year: [30, 31], summary: '', certainty: 'known', stops, sources: src });
+  assert.deepEqual(validate(ds({ journeys: [j([{ placeId: 'p1', note: '', legApproximate: true }, { placeId: 'p1', note: '' }])] })), []);
+  assert.ok(validate(ds({ journeys: [j([{ placeId: 'p1', note: '', legApproximate: 'yes' }, { placeId: 'p1', note: '' }])] })).includes('invalid legApproximate: j1#0'));
+  assert.ok(validate(ds({ journeys: [j([{ placeId: 'p1', note: '' }, { placeId: 'p1', note: '', legApproximate: true }])] })).includes('invalid legApproximate: j1#1'));
+});
+
 test('unknown collection', () => {
   assert.ok(validate(ds({ events: [event({ collection: 'zzz' })] })).length > 0);
 });

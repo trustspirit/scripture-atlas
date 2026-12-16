@@ -33,6 +33,11 @@ export const ALIASES = [
   ['긴네렛 바다', '갈릴리 바다'],
   ['엘라 골짜기', '아세가'],
   ['에스드랠론', '이스르엘'],
+  // other Korean spellings of a place in the Church's own materials (Task 20 review §4, M5; Task 45 review M9)
+  ['예르바 부에나', '여바부에나'],
+  ['예르바부에나', '여바부에나'],
+  ['후안 페르난데스', '후안페르난데스'],
+  ['디윗', '드윗'],
 ];
 
 /** A lower-cased query with every old spelling replaced by the official one. */
@@ -42,14 +47,32 @@ export function normalizeQuery(query) {
   return q;
 }
 
-// Pearl of Great Price book names → the abbreviation the refs use (Task 44: its items now sit in 구약, 신약 and
-// 교회 역사, so "아브라함서" or "조셉 스미스—마태" finds them by their refs). Longest names first.
+// Book names → the abbreviation the refs use (js/core/refs.js), so "사도행전 17", "제 3 니파이 11" or
+// "아브라함서 2" find what "행 17", "3니 11" or "아브 2" find (final review M5). Pearl of Great Price names
+// since Task 44 (its items sit in 구약, 신약 and 교회 역사). A whole word only, longest names first.
 const BOOK_NAMES = [
   [/^조셉\s*스미스\s*[—–-]?\s*마태(?:복음)?/, '조마'],
   [/^조셉\s*스미스\s*[—–-]?\s*역사/, '조역'],
   [/^아브라함서/, '아브'],
   [/^모세서/, '모세'],
   [/^신앙\s*개조/, '신개'],
+  ...[
+    ['창세기', '창'], ['출애굽기', '출'], ['레위기', '레'], ['민수기', '민'], ['신명기', '신'], ['여호수아', '수'],
+    ['사사기', '삿'], ['룻기', '룻'], ['사무엘상', '삼상'], ['사무엘하', '삼하'], ['열왕기상', '왕상'], ['열왕기하', '왕하'],
+    ['역대상', '대상'], ['역대하', '대하'], ['에스라', '스'], ['느헤미야', '느'], ['에스더', '에'], ['욥기', '욥'],
+    ['시편', '시'], ['잠언', '잠'], ['전도서', '전'], ['아가', '아'], ['이사야', '사'], ['예레미야애가', '애'],
+    ['예레미야', '렘'], ['에스겔', '겔'], ['다니엘', '단'], ['호세아', '호'], ['요엘', '욜'], ['아모스', '암'],
+    ['오바댜', '옵'], ['요나', '욘'], ['미가', '미'], ['나훔', '나'], ['하박국', '합'], ['스바냐', '습'], ['학개', '학'],
+    ['스가랴', '슥'], ['말라기', '말'],
+    ['마태복음', '마'], ['마가복음', '막'], ['누가복음', '눅'], ['요한복음', '요'], ['사도행전', '행'], ['로마서', '롬'],
+    ['고린도전서', '고전'], ['고린도후서', '고후'], ['갈라디아서', '갈'], ['에베소서', '엡'], ['빌립보서', '빌'],
+    ['골로새서', '골'], ['데살로니가전서', '살전'], ['데살로니가후서', '살후'], ['디모데전서', '딤전'], ['디모데후서', '딤후'],
+    ['디도서', '딛'], ['빌레몬서', '몬'], ['히브리서', '히'], ['야고보서', '약'], ['베드로전서', '벧전'], ['베드로후서', '벧후'],
+    ['요한일서', '요일'], ['요한이서', '요이'], ['요한삼서', '요삼'], ['유다서', '유'], ['요한계시록', '계'],
+    ['니파이전서', '니전'], ['니파이후서', '니후'], ['야곱서', '야곱'], ['이노스서', '이노'], ['예이롬서', '예이'],
+    ['옴나이서', '옴'], ['몰몬의 말씀', '몰말'], ['모사이야서', '모사'], ['앨마서', '앨'], ['힐라맨서', '힐'],
+    ['제 3 니파이', '3니'], ['제 4 니파이', '4니'], ['몰몬서', '몰'], ['이더서', '이더'], ['모로나이서', '모로'],
+  ].map(([name, ab]) => [new RegExp(`^${name.replace(/ /g, '\\s*')}(?=\\s|\\d|$)`), ab]),
 ];
 // A whole volume typed as the query: every ref into it matches ("값진 진주").
 const VOLUME_NAMES = [[/^값진\s*진주$/, 'pgp']];
@@ -73,8 +96,8 @@ export function volumeQuery(query) {
 }
 
 /**
- * `ref` ("교성 105:25") matches a reference query ("교성 105", "교리와 성약 105편") without running into
- * a longer number: "교성 10" is not "교성 105", and "5" is not "105".
+ * `ref` ("교성 105:25") matches a reference query ("교성 105", "교리와 성약 105편", "사도행전 17") without
+ * running into a longer number or book: "교성 10" is not "교성 105", "5" is not "105", "요" is not "요일".
  */
 export function refMatches(ref, query) {
   const vol = volumeQuery(query);
@@ -87,6 +110,9 @@ export function refMatches(ref, query) {
     const after = s[i + q.length] || '';
     if (/\d/.test(q[0]) && /\d/.test(before)) continue;
     if (/\d/.test(q[q.length - 1]) && /\d/.test(after)) continue;
+    // nor into a longer book abbreviation: "요" (요한복음) is not "요일", "전" (전도서) is not "고전"
+    if (/[가-힣]/.test(q[0]) && /[가-힣]/.test(before)) continue;
+    if (/[가-힣]/.test(q[q.length - 1]) && /[가-힣]/.test(after)) continue;
     return true;
   }
   return false;

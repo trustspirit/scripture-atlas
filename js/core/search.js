@@ -1,6 +1,6 @@
 // Search results across kinds (장소, 여정, 사건, 「성도들」, 찬송가) for the search box: one ordered list with a
 // type badge per row, opened with ↑↓ and Enter. Pure, no DOM. Respects the scripture and era filters.
-import { placeItems, includesAtBoundary, hymnNumber, hymnNumberKeys } from './query.js';
+import { placeItems, includesAtBoundary, hymnNumber, hymnNumberKeys, listedOnItsOwn } from './query.js';
 import { formatYear } from './commons.js';
 import { normalizeQuery, refMatches } from './aliases.js';
 import { scriptureUrl } from './refs.js';
@@ -30,12 +30,13 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
     const m = p.modern || {};
     if (![p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q))) continue;
     const items = placeItems(index, p.id, state);
-    if (!(items.events.length + items.journeys.length + items.hymns.length + items.saints.length)) continue;
+    const own = listedOnItsOwn(index, p, state);
+    if (!(items.events.length + items.journeys.length + items.hymns.length + items.saints.length) && !own) continue;
     const first = items.events[0] || items.journeys[0];
     out.place.push({
       type: 'place', id: p.id, placeId: p.id, title: p.nameKo,
       meta: [p.nameEn, m.nameKo ? `오늘날 ${m.nameKo}` : null].filter(Boolean).join(' · '),
-      collection: first ? first.collection : items.hymns.length ? 'hymns' : 'saints',
+      collection: first ? first.collection : items.hymns.length ? 'hymns' : items.saints.length ? 'saints' : p.collection,
     });
   }
   for (const j of ds.journeys) {

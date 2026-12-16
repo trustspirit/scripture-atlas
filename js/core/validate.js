@@ -174,6 +174,9 @@ export function validate(ds) {
     if (p.minzoom !== undefined && p.coord === null) errs.push(`minzoom on unmapped place: ${p.id}`);
     // seeAlso: other places for the same thing (two traditional sites of one event), shown as 함께 보기
     if (p.seeAlso !== undefined && !(Array.isArray(p.seeAlso) && p.seeAlso.every(id => typeof id === 'string' && id !== p.id))) errs.push(`invalid seeAlso: ${p.id}`);
+    // collection: a place no item names yet, listed under the scripture whose official map features it
+    // (query.js listedOnItsOwn) — an event or journey collection, as on the place cards' 경전 row
+    if (p.collection !== undefined && !(['ot', 'nt', 'bom', 'history'].includes(p.collection) && collectionIds.has(p.collection))) errs.push(`invalid place collection: ${p.id}`);
     if (p.temple === true && p.kind === 'temple') errs.push(`temple badge on a temple: ${p.id}`);
     if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);
@@ -276,6 +279,8 @@ export function validate(ds) {
         if (s[k] !== undefined && !isStr(s[k])) errs.push(`invalid ${k}: ${j.id}#${i}`);
       }
       if (s.legDisputed !== undefined && typeof s.legDisputed !== 'boolean') errs.push(`invalid legDisputed: ${j.id}#${i}`);
+      // legApproximate: the way to the next stop is not in the sources; drawn dashed (no last stop: no leg)
+      if (s.legApproximate !== undefined && (s.legApproximate !== true || i === arr(j.stops).length - 1)) errs.push(`invalid legApproximate: ${j.id}#${i}`);
       if (s.refs !== undefined && !(Array.isArray(s.refs) && s.refs.every(isStr))) errs.push(`invalid refs: ${j.id}#${i}`);
       if (s.modes !== undefined) {
         // One mode per span: [stop, ...via, next stop], or [stop, ...via] for the last stop's open leg.

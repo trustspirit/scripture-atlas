@@ -104,7 +104,8 @@ export function journeySegments(journey, placeById) {
     const points = unwrap([from.coord, ...viaOf(stops[i]), to.coord]);
     legs.push({
       from, to, index: i, toIndex: i + 1, open: false,
-      dashed: unsure(from, stops[i]) || unsure(to, stops[i + 1]),
+      // legApproximate: no source gives the way, so the line is only a rough guess (Task 45 review)
+      dashed: unsure(from, stops[i]) || unsure(to, stops[i + 1]) || stops[i].legApproximate === true,
       parts: legParts(points, spanModes(stops[i], points.length - 1)),
     });
   }
@@ -265,7 +266,7 @@ export function routeKey(journey, segs, { crossing = false } = {}) {
   const rows = [
     [segs.some(s => s.mode === 'land' && !s.dashed), 'land', '육로'],
     [segs.some(s => s.mode !== 'land'), 'sea', '뱃길'],
-    [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실'],
+    [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실 · 길 미상'],
     [crossing, 'unknown', '경로 미상 (그림으로만)'],
     [journey.orderApproximate === true, 'loose', '순서는 대략적'],
     [alternateFeatures(journey).length > 0, 'alt', '다른 학설 경로'],
