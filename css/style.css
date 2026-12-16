@@ -361,7 +361,7 @@ li:only-child .stop__rail::before { display: none; }
 #drawer { position: absolute; top: 0; right: 0; bottom: 0; width: var(--drawer-w); z-index: 6; display: none; flex-direction: column;
   background: var(--paper); border-left: 1px solid var(--rule); }
 html[data-place] #drawer { display: flex; }
-/* header: kicker (colour square + "장소 · 신약전서") left, a borderless 44×44 × right; no rules */
+/* header: kicker (colour square + "장소 · 신약") left, a borderless 44×44 × right; no rules */
 .drawer__bar { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 4px 8px 0 24px; flex: none; font-size: 13px; }
 .drawer__sp { flex: 1; }
 .drawer__col { color: var(--grey); }

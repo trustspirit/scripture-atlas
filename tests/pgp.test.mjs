@@ -135,12 +135,12 @@ test('on disk: Moses and Enoch places are in 위치 미상; the Abraham 3 vision
   for (const id of ['abraham-urim-stars', 'enoch-called']) assert.ok(unplaced.includes(id), id);
 });
 
-test('on disk: 바벨 is 바벨론; the tower event says the tower\'s place is not known', () => {
+test('on disk: 바벨 is 바벨론; the tower event says only what its sources say', () => {
   const d = loadAllFromDisk('.');
   assert.equal(d.places.some(p => p.id === 'babel'), false);
   const tower = d.events.find(e => e.id === 'jaredites-babel');
   assert.equal(tower.placeId, 'babylon');
-  assert.match(tower.text, /성경의 바벨은 바벨론과 같은 이름\(히브리어 바벨\)이며 탑의 정확한 자리는 알려지지 않았다/);
+  assert.match(tower.text, /경전 안내서는 바벨과 바벨론을 한 항목으로 다룬다\. 창세기 11장은 탑이 시날 평지에 있었다고만 적는다/);
   assert.ok(tower.sources.some(s => s.url === 'https://www.churchofjesuschrist.org/study/scriptures/gs/babel-babylon?lang=kor'));
   const stop = d.journeys.find(j => j.id === 'bom-jaredites').stops[0];
   assert.deepEqual([stop.placeId, stop.certainty], ['babylon', 'probable']);
