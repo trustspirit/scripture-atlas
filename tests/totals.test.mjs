@@ -58,11 +58,13 @@ test('journeyDuration: a stated duration wins; nothing when unknown or reversed'
 
 test('journeyTotals formats the header facts', () => {
   const j = J([{ placeId: 'a' }, { placeId: 'c' }], { dates: ['1837-06-13', '1837-07-30'] });
-  assert.deepEqual(journeyTotals(j, journeySegments(j, placeById)), ['약 220km', '47일']);
+  assert.deepEqual(journeyTotals(j, journeySegments(j, placeById)), ['경로선 약 220km', '47일']);
   assert.deepEqual(journeyTotals(J([{ placeId: 'a' }, { placeId: 'u' }]), []), []);
   // a stated distance wins over the drawn length, even when part of the route is not drawn
-  assert.deepEqual(journeyTotals({ ...j, distanceKm: 3200 }, journeySegments(j, placeById)), ['약 3,200km', '47일']);
-  assert.deepEqual(journeyTotals(J([{ placeId: 'a' }, { placeId: 'u' }], { distanceKm: 110 }), []), ['약 110km']);
+  assert.deepEqual(journeyTotals({ ...j, distance: '약 3,200km' }, journeySegments(j, placeById)), ['약 3,200km', '47일']);
+  assert.deepEqual(journeyTotals(J([{ placeId: 'a' }, { placeId: 'u' }], { distance: '110km 넘게' }), []), ['110km 넘게']);
+  // null: the sources state only part of the way, so neither a stated nor a drawn length
+  assert.deepEqual(journeyTotals({ ...j, distance: null }, journeySegments(j, placeById)), ['47일']);
 });
 
 test('real data: every dated journey gives a duration, and 몰몬 대대 is near its stated 3,200 km', () => {

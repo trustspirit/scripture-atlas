@@ -209,8 +209,9 @@ export function validate(ds) {
       if (!(d.length === 2 && d.every(Boolean) && yearsOk && j.dates[0] <= j.dates[1])) errs.push(`invalid dates: journey ${j.id}`);
     }
     if (j.duration !== undefined && !isStr(j.duration)) errs.push(`invalid duration: journey ${j.id}`);
-    // distanceKm: a length the sources state, shown instead of the drawn route's length
-    if (j.distanceKm !== undefined && !(Number.isFinite(j.distanceKm) && j.distanceKm > 0)) errs.push(`invalid distanceKm: journey ${j.id}`);
+    // distance: a length the text or sources state, shown as written instead of the drawn line's length;
+    // null: they state only part of the way, so no length is shown
+    if (j.distance !== undefined && j.distance !== null && !isStr(j.distance)) errs.push(`invalid distance: journey ${j.id}`);
     // orderApproximate (Task 17): the sources do not fix the order of the stops (the Gospels differ).
     if (j.orderApproximate !== undefined && j.orderApproximate !== true) errs.push(`invalid orderApproximate: journey ${j.id}`);
     // alternates (Task 17): other routes scholars propose, drawn faint and never played.

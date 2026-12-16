@@ -64,16 +64,23 @@ export function journeyDuration(journey) {
   return `약 ${y}년${r ? ` ${r}개월` : ''}`;
 }
 
+/** Header label for the drawn route's length: a line length, not a travelled distance. */
+export const LINE_KM_PREFIX = '경로선 약 ';
+
 /**
- * Header facts for a journey: ["약 1,200km", "약 6개월"] (each only when known). A distance the sources
- * state (`distanceKm`, e.g. 몰몬 대대 "약 3,200km") is shown instead of the drawn route's length, so the
- * header never contradicts the summary.
+ * Header facts for a journey: ["경로선 약 1,200km", "약 6개월"] (each only when known).
+ * `distance` is what the journey's text or sources state, shown as written ("약 3,200km", "110km 넘게"),
+ * in place of the drawn length. `distance: null` means the sources state only part of the way, so a drawn
+ * length could contradict them: no distance is shown. Without `distance` the drawn length is shown, labelled
+ * as the line's length.
  */
 export function journeyTotals(journey, segs) {
-  const stated = Number.isFinite(journey.distanceKm) && journey.distanceKm > 0 ? journey.distanceKm : null;
-  const km = stated !== null ? stated : routeKm(journey, segs);
   const out = [];
-  if (km !== null && km >= 1) out.push(`약 ${(stated !== null ? stated : roundKm(km)).toLocaleString('en-US')}km`);
+  if (typeof journey.distance === 'string' && journey.distance.trim()) out.push(journey.distance);
+  else if (journey.distance === undefined) {
+    const km = routeKm(journey, segs);
+    if (km !== null && km >= 1) out.push(`${LINE_KM_PREFIX}${roundKm(km).toLocaleString('en-US')}km`);
+  }
   const dur = journeyDuration(journey);
   if (dur) out.push(dur);
   return out;
