@@ -1,5 +1,5 @@
 // Map symbols for places: what a place is (`kind`) decides the shape, how much happens there decides the
-// size. Pure, no DOM — the map draws the images (js/map/map.js) from the keys made here.
+// size. Pure, no DOM — the map draws the images (js/map/icons.js) from the keys made here.
 
 export const KINDS = ['city', 'mountain', 'river', 'sea', 'region', 'temple', 'site'];
 

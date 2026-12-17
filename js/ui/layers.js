@@ -41,7 +41,7 @@ export function symbolSvg(key, color = '#1B1E23') {
   return s;
 }
 
-// The legend swatch for era boundaries: a wash with the dash-dot engraved border (as js/map/map.js draws it).
+// The legend swatch for era boundaries: a wash with the dash-dot engraved border (as js/map/eras.js draws it).
 const ERA_SWATCH = () => {
   const s = document.createElementNS(NS, 'svg');
   for (const [k, v] of Object.entries({ width: 26, height: 14, viewBox: '0 0 26 14', 'aria-hidden': 'true', class: 'era-sw' })) s.setAttribute(k, v);
