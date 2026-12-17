@@ -3869,8 +3869,8 @@
       41.8461
     ],
     "certainty": "known",
-    "summary": "일리노이주 북부의 마을. 1843년 6월 조셉 스미스가 에머의 언니를 방문했다가 체포된 곳.",
-    "background": "「성도들」 1권 41장에 따르면 1843년 6월 조셉의 가족은 나부에서 북쪽으로 며칠 거리인 일리노이주 딕슨에 있는 에머의 언니 집을 찾았다. 6월 21일 윌리엄 클레이튼과 스티븐 마크햄이 위급한 소식을 가지고 왔고, 곧 일리노이주와 미주리주에서 온 경관들이 조셉을 체포했다. 조셉은 인신보호영장을 요구했고, 뒤에 나부 법원은 그 체포를 불법으로 판결했다.",
+    "summary": "일리노이주 북부 록강 가의 마을.",
+    "background": "「성도들」 1권 41장에 따르면 딕슨은 나부에서 북쪽으로 며칠 거리에 있었고, 에머 스미스의 언니가 그곳에 살았다.",
     "photos": [
       {
         "file": "Dixon Panorama-2.jpg",
@@ -6243,6 +6243,265 @@
       "nameEn": "Promontory Summit",
       "country": "미국",
       "note": "유타주 박스엘더 군. 골든 스파이크 국립 역사 공원."
+    }
+  },
+  {
+    "id": "springfield-il",
+    "nameKo": "스프링필드",
+    "nameEn": "Springfield, Illinois",
+    "kind": "city",
+    "coord": [
+      -89.645,
+      39.7975
+    ],
+    "certainty": "known",
+    "summary": "일리노이주의 주도.",
+    "background": "「성도들」 1권 39장은 스프링필드를 일리노이주의 주도로 소개하며, 1843년 무렵 그곳에 새 의사당 건물이 있었다고 적는다. 교회 역사 지도 5에 나부 남동쪽의 도시로 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Illinois State Capitol, Springfield, IL.jpg",
+        "author": "Carol M. Highsmith",
+        "license": "Public domain",
+        "caption": "오늘날의 일리노이주 의사당 (스프링필드)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Springfield, Illinois (Q28515)",
+        "url": "https://www.wikidata.org/wiki/Q28515"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 39장 “일곱 번째 난관”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/39-the-seventh-trouble?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "스프링필드",
+      "nameEn": "Springfield, Illinois",
+      "country": "미국",
+      "note": "일리노이주 상가몬군."
+    }
+  },
+  {
+    "id": "rochester-ny",
+    "nameKo": "로체스터",
+    "nameEn": "Rochester, New York",
+    "kind": "city",
+    "coord": [
+      -77.61139,
+      43.16556
+    ],
+    "certainty": "known",
+    "summary": "뉴욕주 서부 온타리오 호 가까이의 도시. 팔마이라 서쪽.",
+    "background": "교회 역사 지도 3에 팔마이라 서쪽, 온타리오 호와 이리 운하 가까이의 도시로 표시되어 있다. 교회 역사 주제 「몰몬경의 인쇄와 출판」은 1829년 무렵 이 지역에 인쇄업자들이 있었다고 소개한다.",
+    "photos": [
+      {
+        "file": "Downtown Rochester, NY HDR by patrickashley.jpg",
+        "author": "Patrick Ashley",
+        "license": "CC BY 2.0",
+        "caption": "오늘날의 로체스터 시내"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Rochester, New York (Q49218)",
+        "url": "https://www.wikidata.org/wiki/Q49218"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 인쇄와 출판",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/printing-and-publishing-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "로체스터",
+      "nameEn": "Rochester, New York",
+      "country": "미국",
+      "note": "뉴욕주 먼로군."
+    }
+  },
+  {
+    "id": "freedom-ny",
+    "nameKo": "프리덤",
+    "nameEn": "Freedom, New York",
+    "kind": "city",
+    "collection": "history",
+    "coord": [
+      -78.33111,
+      42.48472
+    ],
+    "certainty": "known",
+    "summary": "뉴욕주 서부 커터로거스군의 마을. 초기 교회의 지부가 있던 곳.",
+    "background": "교회 역사 지도 3에 뉴욕주 서부의 마을로 표시되어 있다. 주님은 교리와 성약 106편에서 워렌 에이 카우드리를 \"프리덤 땅과 그 주변 지역에 있는 나의 교회를 관할하는 감리 대제사\"로 지명하셨다(교성 106:1). 그 계시는 오하이오주 커틀랜드에서 받았다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Freedom, New York (Q2405302)",
+        "url": "https://www.wikidata.org/wiki/Q2405302"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 106편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/106?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "프리덤",
+      "nameEn": "Freedom, New York",
+      "country": "미국",
+      "note": "뉴욕주 커터로거스군."
+    }
+  },
+  {
+    "id": "cleveland-oh",
+    "nameKo": "클리블랜드",
+    "nameEn": "Cleveland, Ohio",
+    "kind": "city",
+    "collection": "history",
+    "coord": [
+      -81.69472,
+      41.49917
+    ],
+    "certainty": "known",
+    "summary": "이리 호 남쪽 기슭의 도시. 커틀랜드 서쪽.",
+    "background": "교회 역사 지도 3에 커틀랜드 서쪽, 이리 호 기슭의 도시로 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Cleveland skyline from Lakewood Park, January 2026.jpg",
+        "author": "Erik Drost",
+        "license": "CC BY 4.0",
+        "caption": "이리 호 너머로 본 오늘날의 클리블랜드"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Cleveland (Q37320)",
+        "url": "https://www.wikidata.org/wiki/Q37320"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 3. 미국 뉴욕 주, 펜실베이니아 주 및 오하이오 주 지역",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "클리블랜드",
+      "nameEn": "Cleveland, Ohio",
+      "country": "미국",
+      "note": "오하이오주 쿠야호가군."
+    }
+  },
+  {
+    "id": "idaho-falls-temple",
+    "nameKo": "아이다호폴스 성전",
+    "nameEn": "Idaho Falls Idaho Temple",
+    "kind": "temple",
+    "coord": [
+      -112.041,
+      43.4998
+    ],
+    "certainty": "known",
+    "summary": "아이다호 남동부 아이다호폴스의 성전.",
+    "background": "아이다호 남동부 스네이크 강 가의 도시 아이다호폴스에 있다.",
+    "photos": [
+      {
+        "file": "Idaho Falls Temple.jpg",
+        "author": "Merrill Humberg",
+        "license": "CC BY 2.5",
+        "caption": "아이다호폴스 아이다호 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Idaho Falls Idaho Temple (Q845150)",
+        "url": "https://www.wikidata.org/wiki/Q845150"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 31장 “올바른 방향”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/31-the-right-track?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아이다호폴스",
+      "nameEn": "Idaho Falls, Idaho",
+      "country": "미국"
+    }
+  },
+  {
+    "id": "orderville-ut",
+    "nameKo": "오더빌",
+    "nameEn": "Orderville, Utah",
+    "kind": "city",
+    "coord": [
+      -112.63771,
+      37.27582
+    ],
+    "certainty": "known",
+    "summary": "유타 남부 케인군의 마을. 이름이 협동교단(United Order)에서 왔다.",
+    "background": "유타 남부 롱밸리의 작은 마을이다. 교회 역사 주제 「협동교단」에는 1875년의 오더빌 지도가 실려 있다.",
+    "photos": [
+      {
+        "file": "Orderville Utah DUP museum.jpg",
+        "author": "Ken Lund",
+        "license": "CC BY-SA 2.0",
+        "caption": "오더빌의 개척자 박물관"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Orderville, Utah (Q483345)",
+        "url": "https://www.wikidata.org/wiki/Q483345"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 협동교단",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/united-orders?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "오더빌",
+      "nameEn": "Orderville, Utah",
+      "country": "미국",
+      "note": "유타주 케인군."
+    }
+  },
+  {
+    "id": "arkansas",
+    "nameKo": "아칸소",
+    "nameEn": "Arkansas",
+    "kind": "region",
+    "coord": [
+      -92.2,
+      34.8
+    ],
+    "certainty": "probable",
+    "certaintyNote": "교회 자료는 아칸소라고만 밝힌다. 지도의 점은 Wikidata가 아칸소주의 대표점으로 둔 좌표이며 정확한 장소가 아니다.",
+    "summary": "미국 남부, 미시시피 강 서쪽의 주.",
+    "background": "미국 남부, 미주리주 남쪽에 있는 주다. 「성도들」 2권 18장은 1857년 유타를 지나 캘리포니아로 가던 이주민 부대 가운데 아칸소주 출신이 많았다고 적는다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Arkansas (Q1612)",
+        "url": "https://www.wikidata.org/wiki/Q1612"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아칸소주",
+      "nameEn": "Arkansas",
+      "country": "미국",
+      "note": "주의 대표점이며 특정 장소가 아니다."
     }
   }
 ]
