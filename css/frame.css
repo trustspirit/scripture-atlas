@@ -1,0 +1,91 @@
+/* Scripture Atlas — d1 「동판 지도책」 (copperplate atlas): full-bleed map, top bar, left index, right place
+   drawer, bottom era ruler / journey player. Plate-white paper, blue-black engraving ink, hairline rules,
+   double rules where a plate would have them, flat colour. Phones (≤ 600px, and short touch screens): map + one bottom sheet + the list drawer. */
+/* The stylesheets, in the order index.html links them — the cascade depends on it: frame, topbar, map, list,
+   cards, ruler, player, schematic, sheet (the phone sheet resets every panel, so it follows their rules), pwa.
+   Each file keeps its own tablet / phone blocks (tests/css.test.mjs). */
+:root {
+  --ink: #1B1E23;
+  --paper: #FBFBF8;
+  --grey: #595E63;   /* meta text: 6.5:1 on paper */
+  --grey-2: #6B7075; /* secondary / not-yet text: 4.9:1 on paper */
+  --rule: #1B1E23;
+  --hair: #CDD2D2;
+  --tint: #EEF1F2;
+  --water: #3F6E8A;
+  --todo: #8E9396;   /* non-text: unreached strip lines */
+  --mark: #C62F2F;   /* "this event" line (F1 strip): 구약's red */
+  --top-h: 60px;
+  --index-w: 352px;
+  --drawer-w: 456px;
+  --ruler-h: 124px;
+  --player-h: 252px;
+  --rail-w: 64px;
+  --lane-h: 6px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+body {
+  font-family: Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  font-size: 15px; line-height: 1.6; color: var(--ink); background: var(--paper);
+  -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word;
+}
+button, input { font: inherit; color: inherit; border-radius: 0; }
+button { cursor: pointer; background: none; border: 0; padding: 0; text-align: inherit; }
+button:disabled { cursor: default; }
+h1, h2, h3, h4, p { margin: 0; }
+ol, ul { list-style: none; margin: 0; padding: 0; }
+a { color: inherit; }
+.num { font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.link { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; overflow-wrap: anywhere; }
+.sw { display: inline-block; flex: none; width: 10px; height: 10px; background: var(--c, var(--ink)); }
+.ln { display: inline-block; width: 24px; height: 0; border-top: 3px solid var(--c, var(--ink)); vertical-align: middle; }
+.ln--dashed { border-top-style: dashed; }
+.ln--sea { border-top: 4px dotted var(--c, var(--ink)); }
+/* route legend + note in the journey panel and player headers (js/ui/routekey.js) */
+.route-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 8px 0 0; font-size: 12.5px; line-height: 1.4; color: var(--grey); }
+.route-key__r { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); font-weight: 600; white-space: nowrap; }
+.route-key .ln { width: 22px; }
+.ln--faint { opacity: 0.55; }
+/* Task 17: alternate route (thin faint dots) */
+.ln--alt { border-top: 2px dotted var(--c, var(--ink)); opacity: 0.6; }
+.route-key__note { white-space: nowrap; }
+.route-key__short { display: none; }
+.dash { display: inline-block; width: 22px; height: 0; border-top: 3px dashed var(--c, var(--ink)); vertical-align: middle; }
+.sec-label { display: flex; align-items: baseline; gap: 8px; margin: 0 0 8px; font-size: 15px; font-weight: 800; letter-spacing: -0.01em; }
+.sec-label__num { font-weight: 500; color: var(--grey); }
+[hidden] { display: none !important; }
+.sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.dtag { display: inline-block; margin-left: 7px; padding: 0 4px; border: 1px dashed currentColor; font-size: 11.5px; font-weight: 700; line-height: 17px; vertical-align: 2px; white-space: nowrap; }
+.disp { display: inline-block; padding: 0 5px; border: 1px dashed var(--ink); font-size: 12px; font-weight: 700; line-height: 18px; white-space: nowrap; }
+
+/* ================= frame ================= */
+/* Home-screen app on iOS draws under the status bar and home indicator (viewport-fit=cover): keep that strip
+   solid paper so the status bar never blurs map content through it (owner, iOS 26 standalone). */
+:root { --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); }
+#app { display: grid; grid-template-rows: calc(var(--top-h) + var(--sat)) 1fr; height: 100%; padding-bottom: var(--sab); }
+/* the top bar itself fills the status-bar strip (padding-top: var(--sat) below): iOS 26 standalone treats a
+   fixed/top element as the bar and tints the status area with its colour instead of blurring what lies beneath */
+#stage { position: relative; overflow: hidden; min-height: 0; }
+#map { position: absolute; inset: 0; }
+#sheet, #map-tools { display: none; }
+
+/* ================= tablets (601–1024px): the desktop layout, narrower ================= */
+@media (min-width: 601px) and (max-width: 1024px) and (min-height: 501px), (min-width: 601px) and (max-width: 1024px) and (pointer: fine), (min-width: 601px) and (max-width: 1024px) and (pointer: none) {
+  :root { --index-w: 300px; --drawer-w: 380px; --top-h: 56px; }
+}
+
+/* ================= phones (≤ 600px, or ≤ 500px tall by touch — held sideways): map, bottom sheet, list drawer ================= */
+@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
+  body { font-size: 15px; }
+  #app { display: block; }
+  #app { padding: 0; }
+  #stage { position: fixed; inset: var(--sat) 0 var(--sab) 0; }
+  /* route key: one compact line in the sheet head (seen at peek) */
+  .route-key { flex-wrap: nowrap; gap: 8px; margin-top: 4px; font-size: 11.5px; overflow: hidden; }
+  .route-key__r { gap: 4px; }
+  .route-key .ln { width: 16px; }
+  .route-key__long { display: none; }
+  .route-key__short { display: inline; }
+}

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { swipeOwner, swipeShift, swipeCloses, trapStep } from '../js/core/drawer.js';
 import { MOBILE_MQ } from '../js/core/sheet.js';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 
 test('drawer swipe: left is the drawer, vertical stays the list scroll', () => {
   assert.equal(swipeOwner({ dx: -4, dy: 2 }), null);
@@ -34,7 +34,8 @@ test('focus trap wraps at the ends only', () => {
 
 test('phone layout: one breakpoint in JS and CSS, narrow screens and short touch screens (landscape)', () => {
   assert.equal(MOBILE_MQ, '(max-width: 600px), (max-height: 500px) and (pointer: coarse)');
-  const css = readFileSync(new URL('../css/style.css', import.meta.url), 'utf8');
+  const dir = new URL('../css/', import.meta.url);
+  const css = readdirSync(dir).filter(f => f.endsWith('.css')).map(f => readFileSync(new URL(f, dir), 'utf8')).join('\n');
   assert.ok(!/@media \(max-width: 600px\)\s*\{/.test(css), 'a phone block without the short-screen rule');
   assert.ok(css.split(`@media ${MOBILE_MQ} {`).length - 1 >= 2);
   for (const f of ['js/env.js', 'js/ui/sheet.js', 'js/map/map.js', 'js/map/credits.js']) {

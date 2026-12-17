@@ -1,0 +1,56 @@
+/* Scripture Atlas — Phones: the list drawer and the bottom sheet that hosts the panels (js/ui/sheet.js, js/ui/listdrawer.js).
+   One of the stylesheets index.html links in cascade order (frame … pwa); see css/frame.css. */
+/* ---------- phones (≤ 600px, or ≤ 500px tall by touch) ---------- */
+@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
+  /* the list drawer: under the top bar, ~85% wide from the left, the map visible at its right */
+  .ldr { display: flex; flex-direction: column; position: absolute; left: 0; top: 50px; bottom: 0; z-index: 19; width: min(85%, 420px);
+    background: var(--paper); border-right: 1px solid var(--rule); box-shadow: 4px 0 0 -1px var(--paper), 5px 0 0 -1px var(--rule);
+    transform: translateX(calc(-100% - 8px)); visibility: hidden; transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s linear 0.22s; }
+  html[data-list] .ldr { transform: none; visibility: visible; transition: transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1), visibility 0s; }
+  .ldr.is-dragging { transition: none; }
+  .ldr:focus { outline: 0; }
+  .ldr:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .ldr-scrim { display: block; position: absolute; left: 0; right: 0; top: 50px; bottom: 0; z-index: 18; background: rgba(27, 30, 35, 0.28);
+    opacity: 0; visibility: hidden; transition: opacity 0.22s ease, visibility 0s linear 0.22s; }
+  html[data-list] .ldr-scrim { opacity: 1; visibility: visible; transition: opacity 0.22s ease, visibility 0s; }
+  @media (prefers-reduced-motion: reduce) { .ldr, .ldr-scrim, html[data-list] .ldr, html[data-list] .ldr-scrim { transition: none; } }
+  .ldr__head { display: flex; align-items: stretch; flex: none; border-bottom: 1px solid var(--rule); padding-left: 16px; }
+  .ldr__close { flex: none; min-width: 64px; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .ldr__body { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+  html .ldr .browse { display: flex; }
+  .ldr__sch { display: flex; align-items: center; gap: 4px; flex: none; min-height: 44px; padding: 0 16px; border-bottom: 1px solid var(--rule); font-size: 14.5px; font-weight: 700;
+    text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+  html[data-surface="schematic"] .ldr__sch { display: none; }
+  .ldr__sch--head { display: none; }
+  /* held sideways (short screens): the chips stay one scrolling line so the list keeps most of the height */
+  @media (max-height: 500px) {
+    /* held sideways: the chips are one scrolling line and 몰몬경 개략도 joins the head row, so the list keeps
+       ~250 of the 340px */
+    .ldr .filters { flex-wrap: nowrap; overflow-x: auto; padding: 0 16px; }
+    .ldr .browse > .ldr__sch { display: none; }
+    .ldr__sch--head { display: flex; border-bottom: 0; padding: 0 12px; }
+    html[data-surface="schematic"] .ldr__sch--head { display: none; }
+  }
+
+  #sheet { display: flex; flex-direction: column; position: absolute; left: 0; right: 0; bottom: 0; z-index: 15; height: 50dvh; background: var(--paper);
+    border-top: 1px solid var(--rule); box-shadow: 0 -4px 0 -1px var(--paper), 0 -5px 0 -1px var(--rule); will-change: height; }
+  #sheet.is-snapping { transition: height 0.24s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  @media (prefers-reduced-motion: reduce) { #sheet.is-snapping { transition: none; } }
+  .sheet__grab { display: flex; align-items: center; justify-content: center; height: 24px; width: 100%; flex: none; touch-action: none; }
+  .sheet__grab::before { content: ""; width: 36px; height: 3px; background: var(--ink); }
+  .sheet__grab:focus-visible { outline-offset: -2px; }
+  .sheet-drag { touch-action: none; }
+  /* nothing open: the sheet is the era ruler alone, one fixed height (js/ui/sheet.js) */
+  html:not([data-journey]):not([data-place]):not([data-player]) .sheet__grab { display: none; }
+  .sheet__body { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+
+  /* panels are moved inside the sheet; show one at a time */
+  #index, #drawer, #ruler, #player { position: static; width: auto; height: auto; border: 0; box-shadow: none; display: none; }
+  html:not([data-journey]):not([data-place]):not([data-player]) #ruler { display: block; height: auto; flex: none; border-bottom: 1px solid var(--rule); }
+  html[data-journey]:not([data-place]):not([data-player]) #index { display: flex; flex: 1; min-height: 0; }
+  html[data-place] #drawer { display: flex; flex: 1; min-height: 0; }
+  html[data-player] #player { display: flex; flex: 1; min-height: 0; }
+
+  /* 112px: the lane box gets ~57px (8–9 lanes) between the era bands and a 20px axis */
+  #ruler { position: relative; grid-template-columns: 1fr; box-shadow: none; }
+}
