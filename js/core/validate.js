@@ -119,19 +119,26 @@ export function backgroundEchoErrors(places, events) {
 
 /**
  * Task 52: a 「성도들」 chapter summary must let a reader with no background follow it — who (with a role), what happened and why it
- * mattered, in at most four sentences (the card is small). Flags a missing summary, more than four sentences, and the bare scene list
- * the owner reported: the whole summary one sentence chaining three or more scenes with "…고, …며, …" (e.g. "A 가족이 교회를 세워
- * 가고, B 지진이 덮치며, C에는 송수관이 놓인다."), which names people and places without context. Sentences are counted by the
- * narrative ending "다." so quoted sentences inside “…” are not counted.
+ * mattered — in two to four sentences (the card is small). Quoted words (“…”) are taken out before counting, so a quoted sentence
+ * ending in "다." is not counted as one of the summary's own. Then this flags:
+ * - a missing summary, fewer than two or more than four sentences (counted by the narrative ending "다.");
+ * - a clause chain: one sentence that strings three or more clauses together with "…고, …며, …" — the scene list the owner
+ *   reported (old 4-37: "A 가족이 교회를 세워 가고, B 지진이 덮치며, C에는 송수관이 놓인다."), whatever the sentence count.
+ * A heuristic: it cannot tell whether two clauses are one scene or two, so it only flags the chain, not the subject switch.
  */
+const QUOTED = /“[^”]*”/g;
+const SENTENCE_END = /다\.(?=\s|$)/g;
+const CLAUSE_LINK = /[고며],\s/g;
 export function saintsSummaryErrors(saints) {
   const errs = [];
   for (const c of saints || []) {
     const s = c && c.summary;
     if (typeof s !== 'string' || !s.trim()) { errs.push(`missing summary in saints ${c && c.id}`); continue; }
-    const sentences = (s.match(/다\.(?=\s|$)/g) || []).length;
-    if (sentences > 4) errs.push(`saints ${c.id}: summary has ${sentences} sentences (max 4)`);
-    if (sentences <= 1 && (s.match(/[고며],\s/g) || []).length >= 2) errs.push(`saints ${c.id}: summary is a bare list of scenes — give each who, what and why`);
+    const own = s.replace(QUOTED, '“…”');
+    const sentences = (own.match(SENTENCE_END) || []).length;
+    if (sentences < 2 || sentences > 4) errs.push(`saints ${c.id}: summary has ${sentences} sentences (2–4)`);
+    const chained = own.split(/(?<=다\.)\s+/).some(t => (t.match(CLAUSE_LINK) || []).length >= 3);
+    if (chained) errs.push(`saints ${c.id}: summary chains 3+ clauses in one sentence — a scene list; give each who, what and why`);
   }
   return errs;
 }
