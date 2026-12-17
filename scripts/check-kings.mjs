@@ -5,6 +5,7 @@
 //   3. Old Testament kings: the first year is the Bible Chronology table's first column for that king;
 //   4. Book of Mormon entries: the years fall inside the dates of the chapter headings of their refs
 //      (fuzzy entries may run to the neighbour's date; they are listed, not failed).
+//   5. per-event overrides: the first ref names the person pinned as current (or the override's `match`).
 //   node scripts/check-kings.mjs
 // Exits 1 when a check fails.
 import { readFileSync } from 'node:fs';
@@ -115,6 +116,17 @@ for (const set of data.sets) {
       const inside = e.from >= lo && e.to <= hi;
       if (!inside && !e.fuzzy) fail(`bom/${e.id}: ${e.from}–${e.to} outside the headings ${lo}–${hi} of ${e.refs.join(', ')}`);
       else if (!inside) fuzzyNotes.push(`bom/${e.id}: ${e.from}–${e.to} (headings ${lo}–${hi}, fuzzy)`);
+    }
+  }
+}
+// 5. per-event overrides (same-year successions): the first ref names who is pinned as current
+for (const set of data.sets) {
+  for (const o of set.overrides || []) {
+    const ch = await chapter(o.refs[0]);
+    const words = o.match || (o.current || []).map(id => set.entries.find(e => e.id === id).nameKo);
+    for (const w of words) {
+      names++;
+      if (!ch.verses.includes(w)) fail(`${set.id}/override ${o.event}: "${w}" not in ${o.refs[0]} (${chapterUrl(o.refs[0])})`);
     }
   }
 }
