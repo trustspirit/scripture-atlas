@@ -1,0 +1,2174 @@
+{
+  "note": "F1 「그때의 왕과 선지자」: 사건 카드의 연대 띠. 연도는 모두 대략이며 음수는 주전(BC). fuzzy: 경계를 장 머리말의 연대 범위나 다음 사람의 시작으로 어림한 항목.",
+  "sets": [
+    {
+      "id": "ot",
+      "collection": "ot",
+      "mode": "time",
+      "titleKo": "그때의 왕과 선지자",
+      "basisKo": "성경 사전 연대표 기준 · 연도는 대략",
+      "rows": [
+        {
+          "id": "israel",
+          "labelKo": "이스라엘",
+          "kind": "king"
+        },
+        {
+          "id": "judah",
+          "labelKo": "유다",
+          "kind": "king"
+        },
+        {
+          "id": "prophets",
+          "labelKo": "선지자",
+          "kind": "prophet"
+        }
+      ],
+      "sources": [
+        {
+          "label": "교회 · 성경 연대표(영문): Old Testament",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+        },
+        {
+          "label": "교회 · 성경 사전(영문): Chronology",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/chronology?lang=eng"
+        }
+      ],
+      "entries": [
+        {
+          "id": "jeroboam",
+          "row": "israel",
+          "nameKo": "여로보암",
+          "from": -975,
+          "to": -954,
+          "refs": [
+            "왕상 12:20"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "nadab",
+          "row": "israel",
+          "nameKo": "나답",
+          "from": -954,
+          "to": -953,
+          "refs": [
+            "왕상 15:25"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "baasha",
+          "row": "israel",
+          "nameKo": "바아사",
+          "from": -953,
+          "to": -930,
+          "refs": [
+            "왕상 15:33"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "elah",
+          "row": "israel",
+          "nameKo": "엘라",
+          "from": -930,
+          "to": -929,
+          "refs": [
+            "왕상 16:8"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "zimri",
+          "row": "israel",
+          "nameKo": "시므리",
+          "from": -929,
+          "to": -929,
+          "refs": [
+            "왕상 16:15"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "omri",
+          "row": "israel",
+          "nameKo": "오므리",
+          "from": -929,
+          "to": -918,
+          "refs": [
+            "왕상 16:21–23"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "ahab",
+          "row": "israel",
+          "nameKo": "아합",
+          "from": -918,
+          "to": -898,
+          "refs": [
+            "왕상 16:29"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "ahaziah-israel",
+          "row": "israel",
+          "nameKo": "아하시야",
+          "from": -898,
+          "to": -897,
+          "refs": [
+            "왕상 22:51"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehoram-israel",
+          "row": "israel",
+          "nameKo": "여호람",
+          "noteKo": "요람이라고도 함 (왕하 8:16)",
+          "from": -897,
+          "to": -884,
+          "refs": [
+            "왕하 3:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehu",
+          "row": "israel",
+          "nameKo": "예후",
+          "from": -884,
+          "to": -856,
+          "refs": [
+            "왕하 9:6",
+            "왕하 10:36"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehoahaz-israel",
+          "row": "israel",
+          "nameKo": "여호아하스",
+          "from": -856,
+          "to": -842,
+          "refs": [
+            "왕하 13:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehoash-israel",
+          "row": "israel",
+          "nameKo": "요아스",
+          "from": -842,
+          "to": -826,
+          "refs": [
+            "왕하 13:10"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jeroboam-2",
+          "row": "israel",
+          "nameKo": "여로보암",
+          "noteKo": "요아스의 아들",
+          "from": -826,
+          "to": -773,
+          "refs": [
+            "왕하 14:23"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "zechariah-israel",
+          "row": "israel",
+          "nameKo": "스가랴",
+          "from": -773,
+          "to": -772,
+          "refs": [
+            "왕하 15:8"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "shallum",
+          "row": "israel",
+          "nameKo": "살룸",
+          "from": -772,
+          "to": -772,
+          "refs": [
+            "왕하 15:13"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "menahem",
+          "row": "israel",
+          "nameKo": "므나헴",
+          "from": -772,
+          "to": -761,
+          "refs": [
+            "왕하 15:17"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "pekahiah",
+          "row": "israel",
+          "nameKo": "브가히야",
+          "from": -761,
+          "to": -759,
+          "refs": [
+            "왕하 15:23"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "pekah",
+          "row": "israel",
+          "nameKo": "베가",
+          "from": -759,
+          "to": -730,
+          "refs": [
+            "왕하 15:27"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "hoshea-king",
+          "row": "israel",
+          "nameKo": "호세아",
+          "noteKo": "북 왕국의 마지막 왕",
+          "from": -730,
+          "to": -721,
+          "refs": [
+            "왕하 17:1",
+            "왕하 17:6"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "rehoboam",
+          "row": "judah",
+          "nameKo": "르호보암",
+          "from": -975,
+          "to": -957,
+          "refs": [
+            "왕상 14:21"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "abijam",
+          "row": "judah",
+          "nameKo": "아비얌",
+          "from": -957,
+          "to": -955,
+          "refs": [
+            "왕상 15:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "asa",
+          "row": "judah",
+          "nameKo": "아사",
+          "from": -955,
+          "to": -914,
+          "refs": [
+            "왕상 15:9"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehoshaphat",
+          "row": "judah",
+          "nameKo": "여호사밧",
+          "from": -914,
+          "to": -893,
+          "refs": [
+            "왕상 22:41"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehoram-judah",
+          "row": "judah",
+          "nameKo": "여호람",
+          "from": -893,
+          "to": -885,
+          "refs": [
+            "왕하 8:16"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "ahaziah-judah",
+          "row": "judah",
+          "nameKo": "아하시야",
+          "from": -885,
+          "to": -884,
+          "refs": [
+            "왕하 8:25"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "athaliah",
+          "row": "judah",
+          "nameKo": "아달랴",
+          "from": -884,
+          "to": -878,
+          "refs": [
+            "왕하 11:3"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "joash-judah",
+          "row": "judah",
+          "nameKo": "요아스",
+          "from": -878,
+          "to": -841,
+          "refs": [
+            "왕하 12:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "amaziah",
+          "row": "judah",
+          "nameKo": "아마샤",
+          "from": -841,
+          "to": -811,
+          "refs": [
+            "왕하 14:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "uzziah",
+          "row": "judah",
+          "nameKo": "웃시야",
+          "noteKo": "아사랴라고도 함 (왕하 15:1)",
+          "from": -811,
+          "to": -758,
+          "refs": [
+            "왕하 15:1",
+            "대하 26:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jotham",
+          "row": "judah",
+          "nameKo": "요담",
+          "from": -758,
+          "to": -742,
+          "refs": [
+            "왕하 15:32"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "ahaz",
+          "row": "judah",
+          "nameKo": "아하스",
+          "from": -742,
+          "to": -726,
+          "refs": [
+            "왕하 16:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "hezekiah",
+          "row": "judah",
+          "nameKo": "히스기야",
+          "from": -726,
+          "to": -697,
+          "refs": [
+            "왕하 18:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "manasseh",
+          "row": "judah",
+          "nameKo": "므낫세",
+          "from": -697,
+          "to": -642,
+          "refs": [
+            "왕하 21:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "amon",
+          "row": "judah",
+          "nameKo": "아몬",
+          "from": -642,
+          "to": -640,
+          "refs": [
+            "왕하 21:19"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "josiah",
+          "row": "judah",
+          "nameKo": "요시야",
+          "from": -640,
+          "to": -609,
+          "refs": [
+            "왕하 22:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehoahaz-judah",
+          "row": "judah",
+          "nameKo": "여호아하스",
+          "from": -609,
+          "to": -609,
+          "refs": [
+            "왕하 23:31"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehoiakim",
+          "row": "judah",
+          "nameKo": "여호야김",
+          "from": -609,
+          "to": -598,
+          "refs": [
+            "왕하 23:36"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehoiachin",
+          "row": "judah",
+          "nameKo": "여호야긴",
+          "from": -598,
+          "to": -598,
+          "refs": [
+            "왕하 24:8"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "zedekiah",
+          "row": "judah",
+          "nameKo": "시드기야",
+          "noteKo": "예루살렘 함락 (BC 587)까지",
+          "from": -598,
+          "to": -587,
+          "refs": [
+            "왕하 24:18",
+            "왕하 25:7"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "ahijah",
+          "row": "prophets",
+          "nameKo": "아히야",
+          "from": -975,
+          "to": -975,
+          "refs": [
+            "왕상 11:29",
+            "왕상 14:2"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "shemaiah",
+          "row": "prophets",
+          "nameKo": "스마야",
+          "from": -975,
+          "to": -975,
+          "refs": [
+            "왕상 12:22"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "azariah-oded",
+          "row": "prophets",
+          "nameKo": "아사랴",
+          "noteKo": "오뎃의 아들",
+          "from": -954,
+          "to": -954,
+          "refs": [
+            "대하 15:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "hanani",
+          "row": "prophets",
+          "nameKo": "하나니",
+          "from": -953,
+          "to": -953,
+          "refs": [
+            "대하 16:7"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jehu-hanani",
+          "row": "prophets",
+          "nameKo": "예후",
+          "noteKo": "하나니의 아들",
+          "from": -953,
+          "to": -953,
+          "refs": [
+            "왕상 16:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "elijah",
+          "row": "prophets",
+          "nameKo": "엘리야",
+          "from": -914,
+          "to": -897,
+          "refs": [
+            "왕상 17:1",
+            "왕하 2:11"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "micaiah",
+          "row": "prophets",
+          "nameKo": "미가야",
+          "from": -914,
+          "to": -914,
+          "refs": [
+            "왕상 22:8"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jahaziel",
+          "row": "prophets",
+          "nameKo": "야하시엘",
+          "from": -898,
+          "to": -898,
+          "refs": [
+            "대하 20:14"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "eliezer",
+          "row": "prophets",
+          "nameKo": "엘리에셀",
+          "from": -898,
+          "to": -898,
+          "refs": [
+            "대하 20:37"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "elisha",
+          "row": "prophets",
+          "nameKo": "엘리사",
+          "from": -897,
+          "to": -842,
+          "fuzzy": true,
+          "refs": [
+            "왕하 2:15",
+            "왕하 13:14–20"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jonah",
+          "row": "prophets",
+          "nameKo": "요나",
+          "from": -826,
+          "to": -826,
+          "refs": [
+            "왕하 14:25"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "hosea",
+          "row": "prophets",
+          "nameKo": "호세아",
+          "from": -826,
+          "to": -726,
+          "fuzzy": true,
+          "refs": [
+            "호 1:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "amos",
+          "row": "prophets",
+          "nameKo": "아모스",
+          "from": -811,
+          "to": -773,
+          "fuzzy": true,
+          "refs": [
+            "암 1:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "isaiah",
+          "row": "prophets",
+          "nameKo": "이사야",
+          "noteKo": "웃시야 왕이 죽던 해에 부름 받음 (사 6:1)",
+          "from": -758,
+          "to": -697,
+          "fuzzy": true,
+          "refs": [
+            "사 1:1",
+            "사 6:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "micah",
+          "row": "prophets",
+          "nameKo": "미가",
+          "from": -758,
+          "to": -697,
+          "fuzzy": true,
+          "refs": [
+            "미 1:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "zephaniah",
+          "row": "prophets",
+          "nameKo": "스바냐",
+          "from": -640,
+          "to": -609,
+          "fuzzy": true,
+          "refs": [
+            "습 1:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "huldah",
+          "row": "prophets",
+          "nameKo": "훌다",
+          "noteKo": "여선지자, 요시야 왕 제18년",
+          "from": -623,
+          "to": -623,
+          "refs": [
+            "왕하 22:3",
+            "왕하 22:14"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "jeremiah",
+          "row": "prophets",
+          "nameKo": "예레미야",
+          "from": -628,
+          "to": -586,
+          "fuzzy": true,
+          "refs": [
+            "렘 1:2–3"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "daniel",
+          "row": "prophets",
+          "nameKo": "다니엘",
+          "from": -606,
+          "to": -537,
+          "fuzzy": true,
+          "refs": [
+            "단 1:1–6",
+            "단 1:21"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "habakkuk",
+          "row": "prophets",
+          "nameKo": "하박국",
+          "from": -598,
+          "to": -598,
+          "refs": [
+            "합 1:1"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        },
+        {
+          "id": "ezekiel",
+          "row": "prophets",
+          "nameKo": "에스겔",
+          "noteKo": "여호야긴 왕이 사로잡힌 지 5년째부터 (겔 1:2)",
+          "from": -593,
+          "to": -571,
+          "fuzzy": true,
+          "refs": [
+            "겔 1:2–3",
+            "겔 29:17"
+          ],
+          "source": {
+            "label": "교회 · 성경 연대표(영문): Old Testament",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+          }
+        }
+      ]
+    },
+    {
+      "id": "bom",
+      "collection": "bom",
+      "mode": "time",
+      "titleKo": "그때의 통치자와 선지자",
+      "basisKo": "몰몬경 장 머리말의 연대 기준 · 연도는 대략",
+      "rows": [
+        {
+          "id": "rulers",
+          "labelKo": "니파이인 통치자",
+          "kind": "king"
+        },
+        {
+          "id": "prophets",
+          "labelKo": "선지자",
+          "kind": "prophet"
+        },
+        {
+          "id": "keepers",
+          "labelKo": "기록 전수자",
+          "kind": "keeper"
+        }
+      ],
+      "sources": [
+        {
+          "label": "교회 · 복음 자료실: 몰몬경",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm?lang=kor"
+        }
+      ],
+      "entries": [
+        {
+          "id": "nephi-king",
+          "row": "rulers",
+          "nameKo": "니파이",
+          "from": -570,
+          "to": -544,
+          "fuzzy": true,
+          "refs": [
+            "니후 5:18",
+            "야곱 1:9"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 니파이후서 5장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
+          }
+        },
+        {
+          "id": "later-nephis",
+          "row": "rulers",
+          "nameKo": "이 대 니파이, 삼 대 니파이 …",
+          "noteKo": "니파이의 뒤를 이은 왕들. 이름과 연대는 기록되지 않음",
+          "from": -544,
+          "to": -323,
+          "fuzzy": true,
+          "refs": [
+            "야곱 1:9–11"
+          ],
+          "match": [
+            "이 대 니파이"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 야곱서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/1?lang=kor"
+          }
+        },
+        {
+          "id": "mosiah-1",
+          "row": "rulers",
+          "nameKo": "모사이야",
+          "noteKo": "제이라헤믈라 땅의 왕, 베냐민 왕의 부친",
+          "from": -323,
+          "to": -130,
+          "fuzzy": true,
+          "refs": [
+            "옴 1:12–19"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 옴나이서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+          }
+        },
+        {
+          "id": "benjamin-king",
+          "row": "rulers",
+          "nameKo": "베냐민 왕",
+          "from": -130,
+          "to": -124,
+          "fuzzy": true,
+          "refs": [
+            "옴 1:23–25",
+            "모사 6:5"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 옴나이서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+          }
+        },
+        {
+          "id": "mosiah-2",
+          "row": "rulers",
+          "nameKo": "모사이야",
+          "noteKo": "베냐민 왕의 아들, 마지막 왕",
+          "from": -124,
+          "to": -91,
+          "refs": [
+            "모사 6:4",
+            "모사 29:44–47"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 모사이야서 6장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/6?lang=kor"
+          }
+        },
+        {
+          "id": "alma-judge",
+          "row": "rulers",
+          "nameKo": "앨마",
+          "noteKo": "첫 번째 대판사 (앨마 이세)",
+          "from": -91,
+          "to": -83,
+          "refs": [
+            "모사 29:44",
+            "앨 4:20"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 모사이야서 29장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/29?lang=kor"
+          }
+        },
+        {
+          "id": "nephihah",
+          "row": "rulers",
+          "nameKo": "니파이하",
+          "from": -83,
+          "to": -67,
+          "refs": [
+            "앨 4:17",
+            "앨 50:37"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 앨마서 4장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/4?lang=kor"
+          }
+        },
+        {
+          "id": "pahoran",
+          "row": "rulers",
+          "nameKo": "페이호랜",
+          "from": -67,
+          "to": -52,
+          "refs": [
+            "앨 50:40",
+            "힐 1:2"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 앨마서 50장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+          }
+        },
+        {
+          "id": "pahoran-2",
+          "row": "rulers",
+          "nameKo": "페이호랜",
+          "noteKo": "페이호랜의 아들",
+          "from": -52,
+          "to": -52,
+          "refs": [
+            "힐 1:5–9"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/1?lang=kor"
+          }
+        },
+        {
+          "id": "pacumeni",
+          "row": "rulers",
+          "nameKo": "페이쿠메나이",
+          "from": -52,
+          "to": -51,
+          "refs": [
+            "힐 1:13",
+            "힐 1:21"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/1?lang=kor"
+          }
+        },
+        {
+          "id": "helaman-judge",
+          "row": "rulers",
+          "nameKo": "힐라맨",
+          "noteKo": "힐라맨의 아들",
+          "from": -50,
+          "to": -39,
+          "refs": [
+            "힐 2:2",
+            "힐 3:37"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 2장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/2?lang=kor"
+          }
+        },
+        {
+          "id": "nephi-judge",
+          "row": "rulers",
+          "nameKo": "니파이",
+          "noteKo": "힐라맨의 아들",
+          "from": -39,
+          "to": -30,
+          "refs": [
+            "힐 3:37",
+            "힐 5:1"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 3장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/3?lang=kor"
+          }
+        },
+        {
+          "id": "cezoram",
+          "row": "rulers",
+          "nameKo": "시조램",
+          "from": -30,
+          "to": -26,
+          "refs": [
+            "힐 5:1",
+            "힐 6:15"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 5장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/5?lang=kor"
+          }
+        },
+        {
+          "id": "cezoram-son",
+          "row": "rulers",
+          "nameKo": "시조램의 아들",
+          "from": -26,
+          "to": -26,
+          "refs": [
+            "힐 6:15"
+          ],
+          "match": [
+            "시조램"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 6장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/6?lang=kor"
+          }
+        },
+        {
+          "id": "seezoram",
+          "row": "rulers",
+          "nameKo": "시에조램",
+          "from": -23,
+          "to": -21,
+          "fuzzy": true,
+          "refs": [
+            "힐 9:23"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 9장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/9?lang=kor"
+          }
+        },
+        {
+          "id": "lachoneus",
+          "row": "rulers",
+          "nameKo": "레이코니우스",
+          "from": 1,
+          "to": 26,
+          "fuzzy": true,
+          "refs": [
+            "3니 1:1",
+            "3니 3:1"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 제 3 니파이 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "lachoneus-2",
+          "row": "rulers",
+          "nameKo": "레이코니우스",
+          "noteKo": "레이코니우스의 아들. 정부가 무너지기까지 (3니 7:2)",
+          "from": 26,
+          "to": 30,
+          "fuzzy": true,
+          "refs": [
+            "3니 6:19",
+            "3니 7:2"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 제 3 니파이 6장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/6?lang=kor"
+          }
+        },
+        {
+          "id": "lehi",
+          "row": "prophets",
+          "nameKo": "리하이",
+          "from": -600,
+          "to": -570,
+          "fuzzy": true,
+          "refs": [
+            "니전 1:5–6",
+            "니후 4:12"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 니파이전서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "nephi",
+          "row": "prophets",
+          "nameKo": "니파이",
+          "from": -600,
+          "to": -544,
+          "refs": [
+            "니전 1:1",
+            "야곱 1:12"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 니파이전서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "jacob",
+          "row": "prophets",
+          "nameKo": "야곱",
+          "from": -544,
+          "to": -421,
+          "fuzzy": true,
+          "refs": [
+            "야곱 1:1–2",
+            "야곱 7:27"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 야곱서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/1?lang=kor"
+          }
+        },
+        {
+          "id": "enos",
+          "row": "prophets",
+          "nameKo": "이노스",
+          "from": -420,
+          "to": -420,
+          "refs": [
+            "이노 1:25–26"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 이노스서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/enos/1?lang=kor"
+          }
+        },
+        {
+          "id": "abinadi",
+          "row": "prophets",
+          "nameKo": "아빈아다이",
+          "from": -150,
+          "to": -148,
+          "refs": [
+            "모사 11:20",
+            "모사 17:20"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 모사이야서 11장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/11?lang=kor"
+          }
+        },
+        {
+          "id": "alma-elder",
+          "row": "prophets",
+          "nameKo": "앨마",
+          "noteKo": "아빈아다이의 말을 믿은 제사",
+          "from": -148,
+          "to": -91,
+          "refs": [
+            "모사 17:2",
+            "모사 29:45"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 모사이야서 17장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/17?lang=kor"
+          }
+        },
+        {
+          "id": "alma-younger",
+          "row": "prophets",
+          "nameKo": "앨마 이세",
+          "from": -100,
+          "to": -73,
+          "fuzzy": true,
+          "refs": [
+            "모사 27:8",
+            "앨 45:18"
+          ],
+          "match": [
+            "앨마"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 모사이야서 27장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/27?lang=kor"
+          }
+        },
+        {
+          "id": "ammon",
+          "row": "prophets",
+          "nameKo": "암몬",
+          "noteKo": "모사이야의 아들. 레이맨인 가운데 십사 년",
+          "from": -91,
+          "to": -77,
+          "refs": [
+            "앨 17:1–4",
+            "앨 26:1"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 앨마서 17장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/17?lang=kor"
+          }
+        },
+        {
+          "id": "amulek",
+          "row": "prophets",
+          "nameKo": "앰율레크",
+          "from": -82,
+          "to": -74,
+          "refs": [
+            "앨 8:21",
+            "앨 34:1"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 앨마서 8장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/8?lang=kor"
+          }
+        },
+        {
+          "id": "helaman",
+          "row": "prophets",
+          "nameKo": "힐라맨",
+          "noteKo": "앨마 이세의 아들",
+          "from": -74,
+          "to": -57,
+          "refs": [
+            "앨 37:1",
+            "앨 62:52"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 앨마서 37장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=kor"
+          }
+        },
+        {
+          "id": "nephi-helaman",
+          "row": "prophets",
+          "nameKo": "니파이",
+          "noteKo": "힐라맨의 아들",
+          "from": -39,
+          "to": 1,
+          "refs": [
+            "힐 3:37",
+            "3니 1:2–3"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 3장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/3?lang=kor"
+          }
+        },
+        {
+          "id": "samuel",
+          "row": "prophets",
+          "nameKo": "레이맨인 사무엘",
+          "from": -6,
+          "to": -6,
+          "refs": [
+            "힐 13:2"
+          ],
+          "match": [
+            "사무엘"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 13장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/13?lang=kor"
+          }
+        },
+        {
+          "id": "nephi-nephi",
+          "row": "prophets",
+          "nameKo": "니파이",
+          "noteKo": "힐라맨의 아들 니파이의 아들",
+          "from": 1,
+          "to": 35,
+          "fuzzy": true,
+          "refs": [
+            "3니 1:2–3",
+            "3니 19:4"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 제 3 니파이 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "mormon",
+          "row": "prophets",
+          "nameKo": "몰몬",
+          "from": 326,
+          "to": 400,
+          "fuzzy": true,
+          "refs": [
+            "몰 1:15",
+            "몰 8:3"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 몰몬서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/1?lang=kor"
+          }
+        },
+        {
+          "id": "moroni",
+          "row": "prophets",
+          "nameKo": "모로나이",
+          "from": 400,
+          "to": 421,
+          "fuzzy": true,
+          "refs": [
+            "몰 8:1–3",
+            "모로 10:1"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 몰몬서 8장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/8?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-nephi",
+          "row": "keepers",
+          "nameKo": "니파이",
+          "from": -600,
+          "to": -544,
+          "refs": [
+            "니전 1:1–3",
+            "야곱 1:1–2"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 니파이전서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-jacob",
+          "row": "keepers",
+          "nameKo": "야곱",
+          "from": -544,
+          "to": -421,
+          "fuzzy": true,
+          "refs": [
+            "야곱 1:1–2",
+            "야곱 7:27"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 야곱서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-enos",
+          "row": "keepers",
+          "nameKo": "이노스",
+          "from": -421,
+          "to": -399,
+          "fuzzy": true,
+          "refs": [
+            "야곱 7:27",
+            "이노 1:25"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 야곱서 7장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/7?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-jarom",
+          "row": "keepers",
+          "nameKo": "예이롬",
+          "from": -399,
+          "to": -323,
+          "fuzzy": true,
+          "refs": [
+            "예이 1:1",
+            "예이 1:13–15"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 예이롬서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jarom/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-omni",
+          "row": "keepers",
+          "nameKo": "옴나이",
+          "from": -323,
+          "to": -318,
+          "refs": [
+            "옴 1:1–3"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 옴나이서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-amaron",
+          "row": "keepers",
+          "nameKo": "애메이론",
+          "from": -318,
+          "to": -280,
+          "refs": [
+            "옴 1:3–8"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 옴나이서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-chemish-amaleki",
+          "row": "keepers",
+          "nameKo": "케미시 → 아빈아돔 → 아맬레카이",
+          "noteKo": "세 사람이 차례로 맡았으나 각자의 연대는 기록되지 않음",
+          "from": -280,
+          "to": -130,
+          "fuzzy": true,
+          "refs": [
+            "옴 1:8–12",
+            "옴 1:25"
+          ],
+          "match": [
+            "케미시",
+            "아빈아돔",
+            "아맬레카이"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 옴나이서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-benjamin",
+          "row": "keepers",
+          "nameKo": "베냐민 왕",
+          "from": -130,
+          "to": -124,
+          "fuzzy": true,
+          "refs": [
+            "옴 1:25",
+            "모사 1:16"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 옴나이서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-mosiah",
+          "row": "keepers",
+          "nameKo": "모사이야",
+          "from": -124,
+          "to": -92,
+          "refs": [
+            "모사 1:16",
+            "모사 28:20"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 모사이야서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-alma",
+          "row": "keepers",
+          "nameKo": "앨마 이세",
+          "from": -92,
+          "to": -74,
+          "refs": [
+            "모사 28:20",
+            "앨 37:1"
+          ],
+          "match": [
+            "앨마"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 모사이야서 28장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/28?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-helaman",
+          "row": "keepers",
+          "nameKo": "힐라맨",
+          "from": -74,
+          "to": -56,
+          "refs": [
+            "앨 37:1",
+            "앨 63:1"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 앨마서 37장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/37?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-shiblon",
+          "row": "keepers",
+          "nameKo": "시블론",
+          "from": -56,
+          "to": -53,
+          "refs": [
+            "앨 63:1",
+            "앨 63:11"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 앨마서 63장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/63?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-helaman-2",
+          "row": "keepers",
+          "nameKo": "힐라맨",
+          "noteKo": "힐라맨의 아들",
+          "from": -53,
+          "to": -39,
+          "refs": [
+            "앨 63:11",
+            "힐 3:37"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 앨마서 63장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/63?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-nephi-helaman",
+          "row": "keepers",
+          "nameKo": "니파이",
+          "noteKo": "힐라맨의 아들",
+          "from": -39,
+          "to": 1,
+          "refs": [
+            "힐 3:37",
+            "3니 1:2"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 힐라맨서 3장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/3?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-nephi-nephi",
+          "row": "keepers",
+          "nameKo": "니파이",
+          "noteKo": "니파이의 아들",
+          "from": 1,
+          "to": 35,
+          "fuzzy": true,
+          "refs": [
+            "3니 1:2–3"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 제 3 니파이 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-nephi-4",
+          "row": "keepers",
+          "nameKo": "니파이",
+          "noteKo": "제 4 니파이의 기록자",
+          "from": 35,
+          "to": 110,
+          "fuzzy": true,
+          "refs": [
+            "4니 1:18–19"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 제 4 니파이 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-amos",
+          "row": "keepers",
+          "nameKo": "아모스",
+          "from": 110,
+          "to": 194,
+          "refs": [
+            "4니 1:19–21"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 제 4 니파이 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-amos-2",
+          "row": "keepers",
+          "nameKo": "아모스",
+          "noteKo": "아모스의 아들",
+          "from": 194,
+          "to": 305,
+          "refs": [
+            "4니 1:21",
+            "4니 1:47"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 제 4 니파이 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-ammaron",
+          "row": "keepers",
+          "nameKo": "앰마론",
+          "from": 305,
+          "to": 321,
+          "refs": [
+            "4니 1:47–48",
+            "몰 1:2"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 제 4 니파이 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/4-ne/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-mormon",
+          "row": "keepers",
+          "nameKo": "몰몬",
+          "from": 321,
+          "to": 385,
+          "refs": [
+            "몰 1:2–4",
+            "몰 6:6"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 몰몬서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/1?lang=kor"
+          }
+        },
+        {
+          "id": "keeper-moroni",
+          "row": "keepers",
+          "nameKo": "모로나이",
+          "from": 385,
+          "to": 421,
+          "refs": [
+            "몰 6:6",
+            "모로 10:1"
+          ],
+          "source": {
+            "label": "교회 · 복음 자료실: 몰몬서 6장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/6?lang=kor"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jaredite",
+      "collection": "bom",
+      "mode": "sequence",
+      "titleKo": "그때의 야렛인 왕",
+      "basisKo": "이더서의 차례 · 연대는 기록되지 않음",
+      "rows": [
+        {
+          "id": "kings",
+          "labelKo": "야렛인의 왕",
+          "kind": "king"
+        }
+      ],
+      "sources": [
+        {
+          "label": "교회 · 복음 자료실: 이더서 1장",
+          "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/1?lang=kor"
+        }
+      ],
+      "entries": [
+        {
+          "id": "jared",
+          "nameKo": "야렛과 야렛의 형제",
+          "noteKo": "큰 탑에서 백성을 이끌어 낸 지도자 (왕이 아님)",
+          "at": "이더 1:33",
+          "refs": [
+            "이더 1:33"
+          ],
+          "match": [
+            "야렛"
+          ],
+          "query": "야렛",
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 1장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/1?lang=kor"
+          }
+        },
+        {
+          "id": "orihah",
+          "nameKo": "오라이하",
+          "at": "이더 6:27",
+          "refs": [
+            "이더 6:27"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 6장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/6?lang=kor"
+          }
+        },
+        {
+          "id": "kib",
+          "nameKo": "키브",
+          "at": "이더 7:3",
+          "refs": [
+            "이더 7:3"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 7장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/7?lang=kor"
+          }
+        },
+        {
+          "id": "shule",
+          "nameKo": "슐",
+          "at": "이더 7:10",
+          "refs": [
+            "이더 7:10"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 7장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/7?lang=kor"
+          }
+        },
+        {
+          "id": "omer",
+          "nameKo": "오머",
+          "at": "이더 8:1",
+          "refs": [
+            "이더 8:1"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 8장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/8?lang=kor"
+          }
+        },
+        {
+          "id": "jared-2",
+          "nameKo": "야렛",
+          "noteKo": "오머의 아들, 부친의 나라를 빼앗음",
+          "at": "이더 9:4",
+          "refs": [
+            "이더 9:4"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 9장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+          }
+        },
+        {
+          "id": "akish",
+          "nameKo": "에이키시",
+          "at": "이더 9:6",
+          "refs": [
+            "이더 9:6"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 9장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+          }
+        },
+        {
+          "id": "omer-2",
+          "nameKo": "오머",
+          "noteKo": "나라를 되찾음",
+          "at": "이더 9:13",
+          "refs": [
+            "이더 9:13"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 9장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+          }
+        },
+        {
+          "id": "emer",
+          "nameKo": "이머",
+          "at": "이더 9:14",
+          "refs": [
+            "이더 9:14"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 9장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+          }
+        },
+        {
+          "id": "coriantum",
+          "nameKo": "코리앤툼",
+          "at": "이더 9:21",
+          "refs": [
+            "이더 9:21"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 9장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+          }
+        },
+        {
+          "id": "com",
+          "nameKo": "콤",
+          "at": "이더 9:25",
+          "refs": [
+            "이더 9:25"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 9장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+          }
+        },
+        {
+          "id": "heth",
+          "nameKo": "헷",
+          "at": "이더 9:27",
+          "refs": [
+            "이더 9:27"
+          ],
+          "match": [
+            "헷"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 9장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+          }
+        },
+        {
+          "id": "shez",
+          "nameKo": "세즈",
+          "at": "이더 10:1",
+          "refs": [
+            "이더 10:1"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "riplakish",
+          "nameKo": "리플레이키시",
+          "at": "이더 10:4",
+          "refs": [
+            "이더 10:4"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "morianton",
+          "nameKo": "모리앤톤",
+          "at": "이더 10:9",
+          "refs": [
+            "이더 10:9"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "kim",
+          "nameKo": "킴",
+          "at": "이더 10:13",
+          "refs": [
+            "이더 10:13"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "levi",
+          "nameKo": "레위",
+          "at": "이더 10:15",
+          "refs": [
+            "이더 10:15"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "corom",
+          "nameKo": "코롬",
+          "at": "이더 10:16",
+          "refs": [
+            "이더 10:16"
+          ],
+          "match": [
+            "코롬"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "kish",
+          "nameKo": "키시",
+          "at": "이더 10:17",
+          "refs": [
+            "이더 10:17"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "lib",
+          "nameKo": "리브",
+          "at": "이더 10:18",
+          "refs": [
+            "이더 10:18"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "hearthom",
+          "nameKo": "히아아돔",
+          "at": "이더 10:30",
+          "refs": [
+            "이더 10:30"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "com-2",
+          "nameKo": "콤",
+          "noteKo": "앰기드 왕을 이기고 온 나라를 얻음",
+          "at": "이더 10:32",
+          "refs": [
+            "이더 10:32"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 10장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+          }
+        },
+        {
+          "id": "shiblom",
+          "nameKo": "시블롬",
+          "at": "이더 11:4",
+          "refs": [
+            "이더 11:4"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 11장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/11?lang=kor"
+          }
+        },
+        {
+          "id": "ahah",
+          "nameKo": "에이하",
+          "at": "이더 11:10",
+          "refs": [
+            "이더 11:10"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 11장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/11?lang=kor"
+          }
+        },
+        {
+          "id": "ethem",
+          "nameKo": "이뎀",
+          "at": "이더 11:11",
+          "refs": [
+            "이더 11:11"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 11장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/11?lang=kor"
+          }
+        },
+        {
+          "id": "moron",
+          "nameKo": "모론",
+          "at": "이더 11:14",
+          "refs": [
+            "이더 11:14"
+          ],
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 11장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/11?lang=kor"
+          }
+        },
+        {
+          "id": "coriantumr",
+          "nameKo": "코리앤투머",
+          "noteKo": "야렛인의 마지막 왕. 이더가 그의 시대에 예언함",
+          "at": "이더 12:1",
+          "refs": [
+            "이더 12:1"
+          ],
+          "query": "코리앤투머",
+          "row": "kings",
+          "source": {
+            "label": "교회 · 복음 자료실: 이더서 12장",
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/12?lang=kor"
+          }
+        }
+      ]
+    }
+  ]
+}
