@@ -24,6 +24,7 @@ import { importanceScores, placeTier } from './core/symbols.js';
 import { mountOfflineNote } from './ui/offline.js';
 import { mountListDrawer } from './ui/listdrawer.js';
 import { mountBackStack } from './ui/backstack.js';
+import { kingsLayer } from './ui/kings.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -166,6 +167,7 @@ async function boot() {
   // Back closes the innermost layer (drawer, card, player, journey, schematic), as Esc does
   const back = mountBackStack({ store, index, sch, ctx: surfaceCtx });
   back.setList(listDrawer);
+  back.setPop(kingsLayer(back.sync)); // F1: a name's popover in a card is one Back entry
   listDrawer.setOnToggle(back.sync);
   browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open() });
   renderRuler($('ruler'), ds, index, store);

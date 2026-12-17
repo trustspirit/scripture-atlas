@@ -14,6 +14,7 @@ import { sectionNav } from './sectionnav.js';
 import { revelationsAt, narrativeEvents } from '../core/revelations.js';
 import { proposalGroups, CHURCH_GEOGRAPHY, PROPOSALS_FRAME } from '../core/proposals.js';
 import { keyVerses } from '../core/verses.js';
+import { kingsStrip } from './kings.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -307,6 +308,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         ]),
         el('h4', { class: 'pc-ev__title', text: e.title }),
         e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
+        kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
         e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
         vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
       ]);

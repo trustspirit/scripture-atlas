@@ -11,6 +11,7 @@
   --tint: #EEF1F2;
   --water: #3F6E8A;
   --todo: #8E9396;   /* non-text: unreached strip lines */
+  --mark: #C62F2F;   /* "this event" line (F1 strip): 구약's red */
   --top-h: 60px;
   --index-w: 352px;
   --drawer-w: 456px;
@@ -467,6 +468,94 @@ html[data-place] #drawer { display: flex; }
 .pc-ev__title { margin: 4px 0 2px; font-size: 15.5px; font-weight: 800; line-height: 1.4; }
 .pc-refs { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 8px; }
 .pc-ref { font-size: 14px; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+/* F1 「그때의 왕과 선지자」 strip (event cards): label column + tracks; one red line through every row at the
+   event's year; who reigned / prophesied then filled with ink, the rest pale; prophets' names above thin bars */
+.kg { --lblw: 64px; position: relative; z-index: 2; /* its layers (and the popover) over the card below, under its sticky chips (z 3) */ margin: 14px 0 2px; padding-top: 12px; border-top: 1px solid var(--hair); max-width: 38em; }
+.kg--pending { display: none; }
+.kg__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 10px; margin-bottom: 8px; }
+.kg__t { margin: 0; font-size: 14px; font-weight: 800; letter-spacing: -0.01em; }
+.kg__basis { font-size: 12px; color: var(--grey); }
+.kg__plot { position: relative; }
+.kg__row { display: grid; grid-template-columns: var(--lblw) 1fr; }
+.kg__lbl { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; padding-right: 8px; border-right: 1px solid var(--hair);
+  font-size: 12.5px; line-height: 1.2; color: var(--grey); word-break: keep-all; }
+.kg__more { min-width: 32px; min-height: 24px; padding: 0 6px; border: 1px solid var(--ink); background: var(--paper); font: inherit; font-size: 12px; font-weight: 700; color: var(--ink); cursor: pointer; }
+.kg__more:hover, .kg__more[aria-expanded="true"] { background: var(--tint); }
+.kg__track { position: relative; height: 34px; overflow-x: clip; overflow-y: visible; }
+.kg__row--prophet .kg__track { height: calc(var(--lanes, 1) * 27px + 4px); }
+/* the event's year: under the prophets' names (they have a paper backing), over the reigns' bars */
+.kg__row:not(.kg__row--axis) .kg__track::after { content: ''; position: absolute; top: 0; bottom: 0; left: calc(var(--now) * 100%); border-left: 1.5px solid var(--mark); z-index: 2; pointer-events: none; }
+.kg__seg { position: absolute; top: 5px; height: 24px; min-width: 3px; margin: 0; padding: 0 4px; border: 1px solid var(--hair); background: var(--paper); color: var(--grey);
+  font: inherit; font-size: 12px; line-height: 22px; text-align: left; white-space: nowrap; overflow: hidden; cursor: pointer; }
+.kg__name { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kg__seg.is-cur { z-index: 1; border-color: var(--ink); background: var(--ink); color: var(--paper); font-weight: 700; }
+.kg__seg.is-fuzzy:not(.is-cur) { border-style: dashed; border-color: var(--todo); }
+.kg__seg.is-clip-s { border-left-width: 0; }
+.kg__seg.is-clip-e { border-right-width: 0; }
+.kg__seg.is-drawn { cursor: default; }
+/* a short bar's own tap target (24px, centred on js/core/kings.js `hit`) */
+.kg__hit { position: absolute; top: 5px; width: 24px; height: 24px; margin: 0 0 0 -12px; padding: 0; border: 0; background: none; z-index: 2; cursor: pointer; }
+.kg__hit:hover, .kg__hit[aria-expanded="true"] { outline: 2px solid var(--ink); outline-offset: 0; }
+.kg__hit:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; z-index: 3; }
+.kg__seg.is-narrow { padding: 0; }
+.kg__seg.is-narrow .kg__name { display: none; }
+.kg__seg:hover .kg__name, .kg__seg[aria-expanded="true"] .kg__name { text-decoration: underline; text-underline-offset: 2px; }
+.kg__seg:focus-visible, .kg__more:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; z-index: 3; }
+.kg__seg[aria-expanded="true"] { outline: 2px solid var(--ink); outline-offset: 1px; z-index: 3; }
+/* prophets: the name (paper-backed, over the red line) above a 5px bar, one lane per overlap */
+.kg__seg--prophet, .kg__seg--prophet.is-cur { z-index: auto; top: calc(var(--lane, 0) * 27px + 2px); height: 25px; padding: 0; border: 0; background: none; overflow: visible; }
+.kg__seg--prophet::before { content: ''; position: absolute; left: 0; right: 0; bottom: 1px; height: 5px; background: var(--hair); }
+.kg__seg--prophet.is-fuzzy:not(.is-cur)::before { background: none; border: 1px dashed var(--todo); }
+.kg__seg--prophet.is-cur { color: var(--ink); }
+.kg__seg--prophet.is-cur::before { background: var(--ink); }
+.kg__seg--prophet .kg__name { position: absolute; left: 0; top: 0; z-index: 3; padding-right: 2px; overflow: visible; line-height: 15px; color: var(--grey); background: var(--paper); }
+.kg__seg--prophet.is-name-end .kg__name { left: auto; right: 0; padding: 0 0 0 2px; }
+.kg__seg--prophet.is-cur .kg__name { color: var(--ink); font-weight: 800; }
+/* a reign of a year or less: a dot on a 24px target (kept apart from its neighbours); its name is in the popover */
+.kg__seg--dot, .kg__seg--dot.is-cur { width: 24px; min-width: 0; height: 24px; top: 5px; margin-left: -12px; padding: 0; border: 0; background: none; overflow: visible; z-index: 2; }
+.kg__seg--dot::before { content: ''; position: absolute; left: 8px; top: 8px; width: 8px; height: 8px; border: 1.5px solid var(--grey-2); border-radius: 50%; background: var(--paper); box-sizing: border-box; }
+.kg__seg--dot.is-cur::before { border-color: var(--ink); background: var(--ink); }
+.kg__seg--dot .kg__name { display: none; }
+.kg__seg--prophet.kg__seg--dot { top: calc(var(--lane, 0) * 27px + 2px); height: 25px; }
+.kg__seg--prophet.kg__seg--dot::before { left: 8px; top: auto; bottom: 0; right: auto; width: 8px; height: 8px; }
+.kg__seg--prophet.kg__seg--dot .kg__name { display: block; left: 8px; }
+.kg__seg--prophet.kg__seg--dot.is-name-end .kg__name { left: auto; right: 8px; }
+.kg__row--axis .kg__track { height: 22px; }
+.kg__row--seq .kg__track { height: 46px; }
+.kg__row.kg__row--seq .kg__track::after { z-index: 0; }
+.kg__row--seq .kg__seg { top: 6px; height: 34px; padding: 1px 3px; display: flex; align-items: center; justify-content: center; text-align: center;
+  white-space: normal; word-break: keep-all; line-height: 1.2; font-size: 11.5px; }
+.kg__row--seq .kg__name { white-space: normal; overflow: visible; }
+.kg__tick { position: absolute; top: 5px; transform: translateX(-50%); font-size: 12px; line-height: 14px; color: var(--grey); white-space: nowrap; }
+.kg__tick.is-first { transform: none; }
+.kg__tick.is-last { transform: translateX(-100%); }
+.kg__seqaxis { display: flex; justify-content: space-between; align-items: flex-end; font-size: 12px; color: var(--grey); }
+.kg__cap { margin: 6px 0 0; font-size: 12.5px; line-height: 1.55; color: var(--grey); }
+.kg__mark { display: inline-block; height: 12px; margin-right: 6px; vertical-align: -1px; border-left: 1.5px solid var(--mark); }
+.kg__now { color: var(--ink); font-weight: 700; white-space: nowrap; }
+/* a name's events: a small sheet of paper anchored under the name */
+.kgp { position: absolute; z-index: 6; scroll-margin: 96px 0 12px; width: min(320px, 100%); max-height: 300px; display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--ink); box-shadow: 3px 3px 0 var(--hair); }
+.kgp__head { display: flex; align-items: flex-start; gap: 8px; padding: 8px 0 6px 12px; border-bottom: 1px solid var(--hair); }
+.kgp__t { flex: 1; margin: 2px 0 0; font-size: 14px; font-weight: 800; line-height: 1.35; }
+.kgp__m { display: block; font-size: 12px; font-weight: 500; color: var(--grey); }
+.kgp__x { flex: none; width: 36px; height: 32px; margin: -4px 0 0; border: 0; background: none; font: inherit; font-size: 20px; line-height: 1; color: var(--ink); cursor: pointer; }
+.kgp__x:hover { background: var(--tint); }
+.kgp__body { overflow-y: auto; padding: 4px 0 6px; overscroll-behavior: contain; }
+.kgp__g { margin: 6px 12px 0; padding-top: 6px; border-top: 1px solid var(--hair); font-size: 13px; }
+.kgp__g:first-child { border-top: 0; padding-top: 0; }
+.kgp__gn { font-weight: 800; }
+.kgp__gm { color: var(--grey); }
+.kgp__g.is-here .kgp__gn { border-bottom: 2px solid var(--ink); }
+.kgp__l { margin: 0; padding: 0; list-style: none; }
+.kgp__ev { display: grid; grid-template-columns: 76px 1fr; gap: 0 8px; width: 100%; min-height: 36px; padding: 6px 12px; border: 0; background: none; font: inherit; font-size: 13.5px; line-height: 1.4; text-align: left; color: var(--ink); cursor: pointer; }
+a.kgp__ev { box-sizing: border-box; text-decoration: none; }
+a.kgp__ev:hover, a.kgp__ev:focus-visible { background: var(--tint); }
+a.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.kgp__ev.is-quiet { cursor: default; }
+.kgp__y { color: var(--grey); font-size: 12.5px; }
+.kgp__et { font-weight: 700; }
+.kgp__out { grid-column: 2; font-size: 12px; color: var(--grey); }
+.kgp__empty { margin: 8px 12px; font-size: 13px; color: var(--grey); }
 .pc-ref--link { color: var(--ink); text-decoration: none; border-bottom: 1.5px solid var(--c, #23803A); }
 .pc-ref--link:hover { background: var(--tint); border-bottom-width: 2.5px; }
 .pc-schbtn { display: flex; align-items: center; min-height: 44px; margin: 0 0 8px; padding: 0 14px; border: 1px solid var(--ink); font-size: 15px; font-weight: 700; }

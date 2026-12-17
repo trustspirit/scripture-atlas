@@ -14,11 +14,13 @@ const LOAD = Math.random().toString(36).slice(2, 10);
 
 /**
  * `list`: {isOpen(), open({fromHistory}), close({fromHistory})} — the phone drawer (may be set later through
- * the returned `setList`). Returns {sync, setList}: call sync() whenever a layer outside the store opened or
+ * the returned `setList`); a popover the same way through `setPop` ({isOpen(), close({fromHistory})}). Returns {sync, setList, setPop}: call sync() whenever a layer outside the store opened or
  * closed (the drawer); store changes are followed on their own.
  */
 export function mountBackStack({ store, index, sch, ctx }) {
   let list = { isOpen: () => false, open() {}, close() {} };
+  // a popover over a card (F1 「그때의 왕과 선지자」): one entry, closed by Back, never reopened by Forward
+  let pop = { isOpen: () => false, close() {} };
   const urlFor = (s) => hashFor(s) || `${location.pathname}${location.search}`;
   const entry = (snap, trail, s) => ({ atlas: 1, load: LOAD, n: trail.length - 1, trail, snap, surface: snap.surface, bridge: s.bridge || null });
 
@@ -36,7 +38,7 @@ export function mountBackStack({ store, index, sch, ctx }) {
   // it is made again on the reader's first tap or key (review 43b M-4; see remake).
   let unactivated = null;
 
-  const now = () => snapOf(store.get(), list.isOpen());
+  const now = () => snapOf(store.get(), list.isOpen(), pop.isOpen());
   const activeNow = () => !(typeof navigator !== 'undefined' && navigator.userActivation) || navigator.userActivation.isActive;
   function write(op, snap, nextTrail) {
     const s = store.get();
@@ -138,6 +140,7 @@ export function mountBackStack({ store, index, sch, ctx }) {
   function apply(snap, st) {
     applying = true;
     try {
+      if (pop.isOpen() && !snap.pop) pop.close({ fromHistory: true });
       if (list.isOpen() && !snap.list) list.close({ fromHistory: true });
       const s = store.get();
       store.set({
@@ -196,5 +199,6 @@ export function mountBackStack({ store, index, sch, ctx }) {
   return {
     sync: schedule,
     setList(l) { list = l; },
+    setPop(p) { pop = p; },
   };
 }

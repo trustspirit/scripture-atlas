@@ -6,8 +6,8 @@
 // Each entry carries the depths of the entries below it (`trail`, entry 0 = the bare map). The trail
 // only ever rises, so stepping back always closes something, and the first entry is always the bare map.
 
-/** What is open, as one entry remembers it. `list`: the phone list drawer. */
-export function snapOf(state, list = false) {
+/** What is open, as one entry remembers it. `list`: the phone list drawer; `pop`: a popover over a card (F1). */
+export function snapOf(state, list = false, pop = false) {
   const journey = state.selectedJourneyId || null;
   const player = !!(journey && state.player);
   return {
@@ -17,19 +17,20 @@ export function snapOf(state, list = false) {
     // while the player is up a selected place is its stop, not a card (layout.js layoutOf)
     place: player ? null : state.selectedPlaceId || null,
     list: !!list,
+    pop: !!pop,
   };
 }
 
-export const BASE_SNAP = Object.freeze({ surface: 'map', journey: null, player: false, place: null, list: false });
+export const BASE_SNAP = Object.freeze({ surface: 'map', journey: null, player: false, place: null, list: false, pop: false });
 
-/** How many layers are open: the schematic, a journey, its player, a card, the drawer — one each. */
+/** How many layers are open: the schematic, a journey, its player, a card, the drawer, a popover — one each. */
 export function depthOf(snap) {
   if (!snap) return 0;
-  return (snap.surface === 'schematic' ? 1 : 0) + (snap.journey ? 1 : 0) + (snap.player ? 1 : 0) + (snap.place ? 1 : 0) + (snap.list ? 1 : 0);
+  return (snap.surface === 'schematic' ? 1 : 0) + (snap.journey ? 1 : 0) + (snap.player ? 1 : 0) + (snap.place ? 1 : 0) + (snap.list ? 1 : 0) + (snap.pop ? 1 : 0);
 }
 
 export function sameSnap(a, b) {
-  return !!a && !!b && a.surface === b.surface && a.journey === b.journey && a.player === b.player && a.place === b.place && a.list === b.list;
+  return !!a && !!b && a.surface === b.surface && a.journey === b.journey && a.player === b.player && a.place === b.place && a.list === b.list && !!a.pop === !!b.pop;
 }
 
 /**
@@ -57,6 +58,7 @@ export function clampBack(target, cur) {
     player: !!(cur.player && target.player),
     place: cur.place ? target.place : null,
     list: !!(cur.list && target.list),
+    pop: !!(cur.pop && target.pop),
   };
 }
 

@@ -18,6 +18,7 @@ import { sectionNav } from './sectionnav.js';
 import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
 import { prophetRows, spanLabel, prophetKey, isProphetCurrent } from '../core/prophets.js';
 import { womenRows, lifeLabel } from '../core/women.js';
+import { kingsStrip } from './kings.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
@@ -331,6 +332,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       ]),
       el('h4', { class: 'pc-ev__title', text: e.title }),
       e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
+      kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
       e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
     ]);
   }
