@@ -3463,5 +3463,161 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/08?lang=kor"
       }
     ]
+  },
+  {
+    "id": "ot-sennacherib-invasion",
+    "collection": "ot",
+    "title": "산헤립의 유다 침공",
+    "year": [-713, -701],
+    "circa": true,
+    "summary": "앗수르 왕 산헤립이 유다의 견고한 성읍들을 치고 라기스에 머물며 신하들을 예루살렘으로 보낸 뒤, 립나와 싸우다가 군대가 여호와의 사자에게 치임을 당하고 니느웨로 돌아간 일(왕하 18:13–19:36). 니느웨에서 유다까지의 길은 본문에 없는 대략적 도식이다.",
+    "certainty": "probable",
+    "links": [],
+    "stops": [
+      {
+        "placeId": "nineveh",
+        "note": "앗수르의 도성",
+        "mode": "land",
+        "legNote": "경로는 대략적",
+        "via": [
+          [42.3, 36.5],
+          [41, 36.7],
+          [39.9, 36.8],
+          [39, 36.85],
+          [37.95, 36.78],
+          [37.15, 36.2],
+          [36.75, 35.15],
+          [36.72, 34.75],
+          [36.5, 34],
+          [36.3, 33.5],
+          [35.63, 32.95],
+          [35.2, 32.55],
+          [34.95, 32.2],
+          [34.85, 31.8]
+        ]
+      },
+      {
+        "placeId": "lachish",
+        "note": "라기스를 치며 히스기야의 항복을 받고, 다르단과 랍사리스와 랍사게를 예루살렘으로 보냄 (왕하 18:14, 17; 대하 32:9)",
+        "mode": "land"
+      },
+      {
+        "placeId": "libnah",
+        "note": "라기스를 떠나 립나와 싸움 (왕하 19:8)",
+        "mode": "land",
+        "legNote": "여호와의 사자가 앗수르 진영을 친 뒤 돌아감 (왕하 19:35–36) · 경로는 대략적",
+        "via": [
+          [34.95, 32.2],
+          [35.2, 32.55],
+          [35.63, 32.95],
+          [36.3, 33.5],
+          [36.5, 34],
+          [36.72, 34.75],
+          [36.75, 35.15],
+          [37.15, 36.2],
+          [37.95, 36.78],
+          [39, 36.85],
+          [39.9, 36.8],
+          [41, 36.7],
+          [42.3, 36.5]
+        ]
+      },
+      {
+        "placeId": "nineveh",
+        "note": "산헤립이 돌아가 니느웨에 거주함 (왕하 19:36)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/32?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sennacherib",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sennacherib?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Lachish",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/lachish?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "ot-necho-campaign",
+    "collection": "ot",
+    "title": "바로 느고의 원정",
+    "year": [-609, -605],
+    "circa": true,
+    "summary": "애굽 왕 바로 느고가 유브라데 강 가의 갈그미스로 올라가다 므깃도에서 유다 왕 요시야를 죽이고(왕하 23:29; 대하 35:20–24), 여호야김 넷째 해에 갈그미스에서 바벨론 왕 느부갓네살에게 패한 일(렘 46:2). 해안 길을 따른 선은 대략적 도식이다.",
+    "certainty": "probable",
+    "links": [],
+    "stops": [
+      {
+        "placeId": "egypt",
+        "note": "애굽에서 올라감 (대하 35:20)",
+        "mode": "land",
+        "legNote": "경로는 대략적",
+        "via": [
+          [32.3, 30.9],
+          [32.8, 31.1],
+          [33.6, 31.15],
+          [34.3, 31.4],
+          [34.7, 31.85],
+          [34.9, 32.3]
+        ]
+      },
+      {
+        "placeId": "megiddo",
+        "eventId": "josiah-megiddo",
+        "note": "므깃도 골짜기에서 요시야가 죽음 (왕하 23:29; 대하 35:22–24)",
+        "mode": "land",
+        "legNote": "경로는 대략적",
+        "via": [
+          [35.63, 32.95],
+          [36, 33.25],
+          [36.3, 33.5],
+          [36.5, 34],
+          [36.72, 34.75],
+          [36.75, 35.15],
+          [37.15, 36.2],
+          [37.7, 36.7]
+        ]
+      },
+      {
+        "placeId": "carchemish",
+        "eventId": "necho-carchemish",
+        "note": "갈그미스에서 느부갓네살에게 패함 (렘 46:2)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/35?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
   }
 ]

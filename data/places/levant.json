@@ -8031,5 +8031,173 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
       }
     ]
+  },
+  {
+    "id": "tekoa",
+    "nameKo": "드고아",
+    "nameEn": "Tekoa",
+    "kind": "city",
+    "coord": [
+      35.21048,
+      31.63247
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 베들레헴 남쪽의 키르벳 테쿠아로 본다.",
+    "summary": "베들레헴 남쪽 유다 산지의 성읍. 선지자 아모스의 고향.",
+    "background": "르호보암은 베들레헴과 에담과 드고아를 견고한 성읍으로 건축했다(대하 11:6). 선지자 아모스는 \"드고아 목자 중\" 한 사람이었다(암 1:1). 교회 성경 지도 10에 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Tell Tekoa.jpg",
+        "author": "שועל",
+        "license": "CC BY-SA 4.0",
+        "caption": "드고아 일대. 가운데 멀리 보이는 언덕이 키르벳 테쿠아"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 아모스 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/amos/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키르벳 테쿠아 (유적)",
+      "nameEn": "Khirbet Tequ’a",
+      "country": "팔레스타인 (서안 지구)"
+    }
+  },
+  {
+    "id": "dibon",
+    "nameKo": "디본",
+    "nameEn": "Dibon",
+    "kind": "city",
+    "collection": "ot",
+    "coord": [
+      35.776574,
+      31.502236
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 아르논 강 북쪽의 텔 디반으로 본다.",
+    "summary": "아르논 강 북쪽 모압 땅의 성읍. 모압 비석이 발견된 곳.",
+    "background": "이스라엘이 아모리 왕 시혼을 쳤을 때 부른 노래에 \"헤스본을 디본까지 멸하였고\"라는 구절이 있고(민 21:30), 그 뒤 갓 자손이 디본을 건축했다(민 32:34). 이사야는 모압이 \"디본 산당에 올라가서 울며\"라고 예언했다(사 15:2). 성경 사전은 1869년 디본 폐허에서 현무암 비석이 발견되었다고 설명한다. 모압 왕 메사(왕하 3:4)가 이스라엘 왕 아합에 맞선 업적을 새긴 이 \"모압 비석\"은 성경 사전에 따르면 구약의 히브리어와 거의 같은 언어로 쓰였으며, 지금은 파리 루브르 박물관에 있다. 교회 성경 지도 2에 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Dhiban (Close Up of Ruins).jpg",
+        "author": "Bashar Tabbah",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 디반의 폐허"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이사야 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Moabite Stone",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/moabite-stone?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mesha",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mesha?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "디반 (텔 디반 유적)",
+      "nameEn": "Dhiban",
+      "country": "요르단"
+    }
+  },
+  {
+    "id": "gezer",
+    "nameKo": "게셀",
+    "nameEn": "Gezer",
+    "kind": "city",
+    "collection": "ot",
+    "coord": [
+      34.919167,
+      31.859167
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 텔 게셀로 본다.",
+    "summary": "해안 평야와 유다 산지 사이의 성읍. 솔로몬이 건축한 성읍 중 하나.",
+    "background": "열왕기상은 솔로몬이 역군을 일으켜 예루살렘 성과 하솔과 므깃도와 게셀을 건축했다고 적는다. 전에 애굽 왕 바로가 게셀을 탈취하여 불사르고 그 성읍을 솔로몬의 아내가 된 자기 딸에게 예물로 주었고, 솔로몬은 게셀과 아래 벧호론을 건축했다(왕상 9:15–17). 교회 성경 지도 4에 표시되어 있다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 게셀 (유적)",
+      "nameEn": "Tel Gezer",
+      "country": "이스라엘"
+    }
+  },
+  {
+    "id": "aphek-aram",
+    "nameKo": "아벡 (아람 전쟁)",
+    "nameEn": "Aphek (of the Aramean wars)",
+    "kind": "city",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "본문은 벤하닷이 아벡으로 올라와 골짜기에서 싸웠다고만 적는다(왕상 20:26–30). OpenBible은 갈릴리 바다 동쪽의 텔 에인 게브 등을 후보로 들지만 확신도가 낮아 지도에 표시하지 않는다.",
+    "summary": "아람 왕 벤하닷이 이스라엘과 싸운 아벡. 위치는 알 수 없다.",
+    "background": "엘리사는 죽기 전 이스라엘 왕 요아스에게 \"왕이 아람 사람을 멸절하도록 아벡에서 치리이다\"라고 말했다(왕하 13:17).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/13?lang=kor"
+      }
+    ]
   }
 ]

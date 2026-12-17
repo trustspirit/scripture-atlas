@@ -1124,5 +1124,143 @@
       "country": "이집트 (시나이반도)",
       "note": "추정 위치. 가데스 바네아 서쪽."
     }
+  },
+  {
+    "id": "pithom",
+    "nameKo": "비돔",
+    "nameEn": "Pithom",
+    "kind": "city",
+    "collection": "ot",
+    "coord": [
+      31.963611,
+      30.5475
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 와디 투밀라트의 텔 에르-레타바를 가장 유력하게 본다. 성경 사전은 1880년 나빌이 비돔을 발견했다고 소개한다.",
+    "summary": "애굽 동쪽 삼각주의 국고성. 이스라엘 자손이 강제 노역으로 건축했다.",
+    "background": "애굽은 이스라엘 자손 위에 감독들을 세우고 무거운 짐을 지워 \"바로를 위하여 국고성 비돔과 라암셋을 건축하게\" 했다(출 1:11). 성경 사전은 그곳의 창고가 짚을 넣은 벽돌과 갈대나 그루터기를 넣은 벽돌과 나일 강 진흙만으로 만든 벽돌, 세 가지로 지어졌다고 설명한다. 교회 성경 지도 2에 표시되어 있다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pithom",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pithom?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 에르-레타바 (유적)",
+      "nameEn": "Tell er-Retaba",
+      "country": "이집트",
+      "note": "추정 위치. 와디 투밀라트."
+    }
+  },
+  {
+    "id": "memphis",
+    "nameKo": "놉 (멤피스)",
+    "nameEn": "Noph (Memphis)",
+    "kind": "city",
+    "collection": "ot",
+    "coord": [
+      31.253,
+      29.8488
+    ],
+    "certainty": "known",
+    "summary": "나일 강 삼각주 남쪽 끝의 옛 애굽 수도.",
+    "background": "성경 사전은 놉을 옛 애굽의 수도 멤피스로 설명한다. 예루살렘이 무너진 뒤 애굽 땅의 \"믹돌과 다바네스와 놉과 바드로스 지방\"에 사는 유다 사람들에 대한 말씀이 예레미야에게 임했다(렘 44:1). 교회 성경 지도 2에 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Temple d'Hathor pano.jpg",
+        "author": "Neithsabes",
+        "license": "Public domain",
+        "caption": "멤피스 유적의 하토르 신전 터"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Noph",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/noph?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 44장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/44?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 2. 이스라엘의 출애굽",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "미트 라히나 (멤피스 유적)",
+      "nameEn": "Mit Rahina (Memphis)",
+      "country": "이집트",
+      "note": "카이로 남쪽."
+    }
+  },
+  {
+    "id": "thebes",
+    "nameKo": "데베 (노)",
+    "nameEn": "Thebes (No)",
+    "kind": "city",
+    "collection": "ot",
+    "coord": [
+      32.610278,
+      25.720556
+    ],
+    "certainty": "known",
+    "summary": "나일 강 상류 상(上)애굽의 수도. 성경에는 \"노\" 또는 \"노아몬\"으로 나온다.",
+    "background": "성경 사전은 노를 상애굽의 수도 데베로 설명하며, 앗수르 왕 앗수르바니팔이 BC 660년경 함락했다고 적는다. 나훔은 니느웨에게 \"네가 어찌 노아몬보다 낫겠느냐\"고 물었고(나 3:8), 예레미야는 여호와께서 \"노의 아몬과 바로와 애굽\"을 벌하실 것이라고 전했다(렘 46:25). 교회 성경 지도 5–8에 \"데베\"로 표시되어 있다.",
+    "photos": [
+      {
+        "file": "Pylons and obelisk Luxor temple.JPG",
+        "author": "Ad Meskens",
+        "license": "CC BY-SA 3.0",
+        "caption": "데베(오늘의 룩소르)의 룩소르 신전 탑문과 오벨리스크"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): No",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/no?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 나훔 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/nahum/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 6. 신 바빌로니아 제국 (느부갓네살)과 애굽 왕국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-6?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "룩소르",
+      "nameEn": "Luxor",
+      "country": "이집트"
+    }
   }
 ]

@@ -3165,7 +3165,7 @@
     ],
     "circa": true,
     "title": "히스기야가 기혼의 물을 성 안으로 끌어들임",
-    "text": "앗수르 왕 산헤립이 예루살렘을 치러 오자 히스기야는 성 밖의 물 근원을 막고, 기혼의 윗샘물을 막아 그 아래로부터 다윗 성 서쪽으로 곧게 끌어들였다(대하 32:2–4, 30). 열왕기하도 그가 저수지와 수도를 만들어 물을 성 안으로 끌어들였다고 기록한다(왕하 20:20). 연대는 성경 연대표의 히스기야 통치 기간이다.",
+    "text": "앗수르 왕 산헤립이 예루살렘을 치러 오자 히스기야는 성 밖의 물 근원을 막고, 기혼의 윗샘물을 막아 그 아래로부터 다윗 성 서쪽으로 곧게 끌어들였다(대하 32:2–4, 30). 열왕기하도 그가 저수지와 수도를 만들어 물을 성 안으로 끌어들였다고 기록한다(왕하 20:20). 성경 사전은 일꾼들이 양쪽 끝에서 파 들어가 만났으며, 실로암 쪽 끝 가까이 돌에 새겨진 비문이 그 만남을 전한다고 설명한다. 연대는 성경 연대표의 히스기야 통치 기간이다.",
     "refs": [
       "대하 32:2–4",
       "대하 32:30",
@@ -3195,6 +3195,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hezekiah's Tunnel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hezekiahs-tunnel?lang=eng"
       }
     ]
   },
@@ -3387,9 +3391,10 @@
     ],
     "circa": true,
     "title": "므깃도에서 죽은 요시야 왕",
-    "text": "애굽 왕 바로 느고가 앗수르 왕을 치려고 유브라데 강으로 올라가자 요시야 왕이 맞서 나갔다가 므깃도에서 죽었다. 신복들이 그의 시체를 예루살렘으로 옮겨 장사했다. 성경 연대표는 여호아하스의 즉위를 BC 609년으로 둔다.",
+    "text": "애굽 왕 바로 느고가 앗수르 왕을 치려고 유브라데 강으로 올라가자 요시야 왕이 맞서 나갔다가 므깃도에서 죽었다. 역대하는 느고가 유브라데 강 가의 갈그미스를 치러 올라왔고, 요시야가 변장하고 므깃도 골짜기에서 싸우다가 활 쏘는 자에게 맞았다고 전한다(대하 35:20–23). 신복들이 그의 시체를 예루살렘으로 옮겨 장사했다. 성경 연대표는 여호아하스의 즉위를 BC 609년으로 둔다.",
     "refs": [
-      "왕하 23:29–30"
+      "왕하 23:29–30",
+      "대하 35:20–24"
     ],
     "sources": [
       {
@@ -3403,6 +3408,10 @@
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/35?lang=kor"
       }
     ]
   },
@@ -7313,6 +7322,639 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hiram-cedars",
+    "placeId": "tyre",
+    "collection": "ot",
+    "year": [
+      -1015,
+      -1012
+    ],
+    "circa": true,
+    "title": "두로 왕 히람과 레바논의 백향목",
+    "text": "솔로몬이 왕이 되었다는 말을 들은 두로 왕 히람은 평생 다윗을 사랑했으므로 신하들을 보냈다. 솔로몬은 아버지 다윗이 사방의 전쟁 때문에 성전을 건축하지 못했으니 이제 자기가 여호와의 이름을 위하여 성전을 건축하겠다며, 레바논에서 백향목을 베어 달라고 청했다(왕상 5:1–6). 히람은 백향목과 잣나무 재목을 바다로 운반해 뗏목으로 엮어 보냈고, 솔로몬은 해마다 밀과 맑은 기름을 주었다. 두 사람은 함께 약조를 맺었다(왕상 5:7–12). 성경 연대표는 솔로몬 즉위를 BC 1015년, 성전 착공을 BC 1012년으로 둔다.",
+    "refs": [
+      "왕상 5:1–12"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘하 11~12장; 열왕기상 3장; 6~9장; 11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/26?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ezion-geber-fleet",
+    "placeId": "ezion-geber",
+    "collection": "ot",
+    "year": [
+      -1015,
+      -975
+    ],
+    "circa": true,
+    "title": "에시온게벨의 솔로몬 선단",
+    "text": "솔로몬 왕은 에돔 땅 홍해 물 가의 엘롯 근처 에시온게벨에서 배들을 지었다. 두로 왕 히람이 바다에 익숙한 사공들을 보내 솔로몬의 종과 함께 가게 했고, 그들은 오빌에 이르러 금 사백이십 달란트를 얻어 솔로몬에게 가져왔다(왕상 9:26–28). 오빌의 위치는 알려져 있지 않다. 연대는 성경 연대표의 솔로몬 통치 기간이다.",
+    "refs": [
+      "왕상 9:26–28"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘하 11~12장; 열왕기상 3장; 6~9장; 11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/26?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "man-of-god-bethel",
+    "placeId": "bethel",
+    "collection": "ot",
+    "year": [
+      -975,
+      -975
+    ],
+    "circa": true,
+    "title": "벧엘 제단을 향해 외친 유다의 하나님의 사람",
+    "text": "여로보암이 벧엘 제단 곁에서 분향할 때 유다에서 온 하나님의 사람이 여호와의 말씀으로 외쳤다. “제단아 제단아 여호와께서 이와 같이 말씀하시기를 다윗의 집에 요시야라 이름하는 아들을 낳으리니 그가 네 위에 분향하는 산당 제사장을 네 위에서 제물로 바칠 것이요”(왕상 13:2). 그를 잡으라고 편 왕의 손이 말랐고 제단이 갈라졌다(왕상 13:4–5). 그러나 그는 떡도 먹지 말고 물도 마시지 말라는 명령을 받고도 거짓을 말한 벧엘의 늙은 선지자를 따라 돌아가 먹고 마셨고, 돌아가는 길에 사자에게 죽임을 당했다(왕상 13:18–24). 여로보암은 이 일 후에도 악한 길에서 돌이키지 않았다(왕상 13:33).",
+    "refs": [
+      "왕상 13:1–34"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/13?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "shishak-invasion",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -971,
+      -970
+    ],
+    "circa": true,
+    "title": "애굽 왕 시삭의 예루살렘 침공",
+    "text": "르호보암의 나라가 견고해지자 그가 여호와의 율법을 버렸고, 르호보암 왕 제오년에 애굽 왕 시삭이 예루살렘을 치러 올라왔다(대하 12:1–2). 선지자 스마야가 “여호와께서 이같이 말씀하시기를 너희가 나를 버렸으므로 나도 너희를 버려 시삭의 손에 넘겼노라 하셨다”(대하 12:5)고 전하자 왕과 방백들이 스스로 겸비했고, 여호와께서는 그들을 멸하지 않으셨다(대하 12:6–7). 시삭은 여호와의 성전과 왕궁의 보물과 솔로몬이 만든 금 방패를 빼앗아 갔고, 르호보암은 그 대신 놋 방패를 만들었다(왕상 14:25–28; 대하 12:9–10). 성경 연대표는 르호보암 즉위를 BC 975년으로 둔다.",
+    "refs": [
+      "왕상 14:25–28",
+      "대하 12:1–12"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "aphek-ben-hadad",
+    "placeId": "aphek-aram",
+    "collection": "ot",
+    "year": [
+      -918,
+      -898
+    ],
+    "circa": true,
+    "title": "아벡에서 벤하닷을 이김",
+    "text": "해가 바뀌자 아람 왕 벤하닷이 아벡으로 올라와 이스라엘과 싸우려 했다. 이스라엘 자손은 \"두 무리의 적은 염소 떼와 같고\" 아람 사람은 그 땅에 가득했다(왕상 20:26–27). 하나님의 사람이 이스라엘 왕에게 와서 전했다. “여호와의 말씀에 아람 사람이 말하기를 여호와는 산의 신이요 골짜기의 신은 아니라 하는도다 그러므로 내가 이 큰 군대를 다 네 손에 넘기리니 너희는 내가 여호와인 줄을 알리라 하셨나이다”(왕상 20:28). 이스라엘은 칠 일째 되는 날 아람 보병을 쳤고, 아벡 성으로 도망한 남은 자들 위에 성벽이 무너졌다(왕상 20:29–30). 연대는 성경 연대표의 아합 통치 기간이다.",
+    "refs": [
+      "왕상 20:26–30"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/20?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-berachah",
+    "placeId": "tekoa",
+    "collection": "ot",
+    "year": [
+      -898,
+      -898
+    ],
+    "circa": true,
+    "title": "드고아 들의 찬송과 브라가 골짜기",
+    "text": "모압과 암몬 자손이 여호사밧을 치러 오자 그는 여호와께 간구하며 온 유다에 금식을 공포했다(대하 20:1–4). 여호와의 영이 레위 사람 야하시엘에게 임하자 그가 전했다. “여호와께서 이같이 너희에게 말씀하시기를 너희는 이 큰 무리로 말미암아 두려워하거나 놀라지 말라 이 전쟁은 너희에게 속한 것이 아니요 하나님께 속한 것이니라”(대하 20:15). 백성이 드고아 들로 나갈 때 여호사밧은 “너희 하나님 여호와를 신뢰하라 그리하면 견고히 서리라 그의 선지자들을 신뢰하라 그리하면 형통하리라”(대하 20:20)고 말하고 노래하는 자들을 군대 앞에 세웠다. 찬송이 시작될 때 적군이 서로 쳐서 무너졌고, 넷째 날 무리가 브라가 골짜기에 모여 여호와를 송축했다(대하 20:21–26). 성경 연대표는 야하시엘의 예언을 BC 898년 항목에 둔다.",
+    "refs": [
+      "대하 20:1–30"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 역대하 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/20?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "elijah-ahaziah-captains",
+    "placeId": "samaria",
+    "collection": "ot",
+    "year": [
+      -898,
+      -897
+    ],
+    "circa": true,
+    "title": "아하시야의 사자들과 오십부장들",
+    "text": "이스라엘 왕 아하시야가 사마리아에서 다락 난간에서 떨어져 병들자, 에그론의 신 바알세붑에게 물으러 사자를 보냈다(왕하 1:2). 여호와의 사자가 디셉 사람 엘리야에게 일러 그 사자들을 만나 “이스라엘에 하나님이 없어서 너희가 에그론의 신 바알세붑에게 물으러 가느냐”(왕하 1:3)고 전하게 했다. 왕이 산 꼭대기에 앉은 엘리야에게 오십부장과 군사 오십 명을 두 번 보냈으나 불이 하늘에서 내려와 그들을 살랐고, 세 번째 오십부장이 무릎을 꿇고 간구하자 여호와의 사자가 엘리야에게 “너는 그를 두려워하지 말고 함께 내려가라”(왕하 1:15)고 했다. 왕은 엘리야가 전한 여호와의 말씀대로 죽었다(왕하 1:17). 성경 연대표는 아하시야의 즉위를 BC 898년으로 둔다.",
+    "refs": [
+      "왕하 1:1–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "jehu-anointed",
+    "placeId": "ramoth-gilead",
+    "collection": "ot",
+    "year": [
+      -884,
+      -884
+    ],
+    "circa": true,
+    "title": "길르앗 라못에서 예후가 기름 부음을 받음",
+    "text": "선지자 엘리사가 선지자의 제자 하나에게 기름병을 주어 길르앗 라못으로 보냈다(왕하 9:1). 청년은 군대 장관들 가운데 앉은 예후를 골방으로 데려가 머리에 기름을 부으며 이르렀다. “이스라엘 하나님 여호와의 말씀이 내가 네게 기름을 부어 여호와의 백성 곧 이스라엘의 왕으로 삼노니 너는 네 주 아합의 집을 치라”(왕하 9:6–7). 청년이 문을 열고 도망한 뒤 예후가 이 말을 전하자, 무리가 각각 옷을 섬돌 위에 깔고 나팔을 불며 “예후는 왕이라”(왕하 9:13) 외쳤다. 성경 연대표는 예후의 즉위를 BC 884년으로 둔다.",
+    "refs": [
+      "왕하 9:1–13"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "athaliah-joash",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -884,
+      -878
+    ],
+    "circa": true,
+    "title": "아달랴와 성전에 숨은 요아스",
+    "text": "유다 왕 아하시야가 죽자 그의 어머니 아달랴가 왕의 자손을 모두 멸절했으나, 아하시야의 누이 여호세바가 어린 요아스를 빼내어 숨겼다. 요아스는 여호와의 성전에 육 년을 숨어 있었다(왕하 11:1–3). 일곱째 해에 제사장 여호야다가 백부장들과 언약을 맺고 왕자를 내어 왕관을 씌우며 율법책을 주고 기름을 부었다. 아달랴는 “반역이로다 반역이로다”(왕하 11:14) 외쳤으나 성전 밖으로 끌려나가 죽임을 당했다(왕하 11:4–16). 요아스가 왕이 될 때 나이는 칠 세였다(왕하 11:21). 성경 연대표는 아달랴의 통치를 BC 884년에, 요아스의 즉위를 BC 878년에 둔다.",
+    "refs": [
+      "왕하 11:1–21",
+      "대하 22:10–12",
+      "대하 23:1–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/23?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "zechariah-stoned",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -878,
+      -841
+    ],
+    "circa": true,
+    "title": "성전 뜰에서 돌에 맞은 스가랴",
+    "text": "제사장 여호야다가 죽은 뒤 요아스 왕과 유다 방백들은 여호와의 전을 버리고 아세라 목상과 우상을 섬겼다(대하 24:17–18). 하나님의 영이 여호야다의 아들 스가랴를 감동시키시매 그가 백성 앞에 서서 전했다. “하나님이 이같이 말씀하시기를 너희가 어찌하여 여호와의 명령을 거역하여 스스로 형통하지 못하게 하느냐 하셨나니”(대하 24:20). 무리는 왕의 명령을 따라 그를 여호와의 전 뜰 안에서 돌로 쳐죽였고, 스가랴는 죽을 때 “여호와는 감찰하시고 신원하여 주옵소서”(대하 24:22)라고 말했다. 연대는 성경 연대표의 요아스 통치 기간이다.",
+    "refs": [
+      "대하 24:17–22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 역대하 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/24?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "elisha-death",
+    "placeId": null,
+    "collection": "ot",
+    "year": [
+      -842,
+      -842
+    ],
+    "circa": true,
+    "title": "엘리사의 마지막 예언과 죽음",
+    "text": "엘리사가 죽을 병이 들자 이스라엘 왕 요아스가 내려와 울며 “내 아버지여 내 아버지여 이스라엘의 병거와 마병이여”(왕하 13:14)라고 했다. 엘리사는 왕의 손에 자기 손을 얹고 동쪽 창으로 화살을 쏘게 하며 “이는 여호와를 위한 구원의 화살 곧 아람에 대한 구원의 화살이니 왕이 아람 사람을 멸절하도록 아벡에서 치리이다”(왕하 13:17)라고 말했다. 왕이 화살로 땅을 세 번만 치자, 엘리사는 왕이 아람을 세 번만 칠 것이라고 했다(왕하 13:18–19). 엘리사가 죽어 장사된 뒤, 사람들이 시체 하나를 그의 묘실에 던지자 그 시체가 엘리사의 뼈에 닿아 회생했다(왕하 13:20–21). 본문은 그의 묘실이 어디인지 적지 않는다. 성경 연대표는 이스라엘 왕 요아스(여호아스)의 즉위를 BC 842년으로 둔다.",
+    "refs": [
+      "왕하 13:14–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "uzziah-leprosy",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": null,
+    "title": "분향하려다 나병이 생긴 웃시야",
+    "text": "유다 왕 웃시야는 강성해지자 마음이 교만하여 여호와의 성전에 들어가 향단에 분향하려 했다(대하 26:16). 제사장 아사랴가 “여호와께 분향하는 일은 왕이 할 바가 아니요 오직 분향하기 위하여 구별함을 받은 아론의 자손 제사장들이 할 바니”(대하 26:18)라고 막았으나, 웃시야가 화를 낼 때 향단 곁에서 그의 이마에 나병이 생겼다(대하 26:19). 웃시야는 죽는 날까지 나병환자가 되어 별궁에 살았고, 아들 요담이 백성을 다스렸다(대하 26:21). 성경 연대표는 웃시야와 요담의 통치 연대에 큰 불확실성이 있다고 밝히므로 연대를 두지 않는다.",
+    "refs": [
+      "대하 26:16–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 역대하 26장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/26?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "tiglath-pileser-galilee",
+    "placeId": "hazor",
+    "collection": "ot",
+    "year": [
+      -747,
+      -734
+    ],
+    "circa": true,
+    "title": "디글랏 빌레셀이 갈릴리와 납달리를 점령함",
+    "text": "이스라엘 왕 베가 때에 앗수르 왕 디글랏 빌레셀이 와서 이욘과 아벨벳 마아가와 야노아와 게데스와 하솔과 길르앗과 갈릴리와 납달리 온 땅을 점령하고 그 백성을 사로잡아 앗수르로 옮겼다(왕하 15:29). 지도의 점은 본문이 든 성읍 가운데 하솔에 둔다. 연대는 성경 연대표의 디글랏 빌레셀 3세 재위 기간이다.",
+    "refs": [
+      "왕하 15:29"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/15?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 16~25장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/29?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hezekiah-passover",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -726,
+      -726
+    ],
+    "circa": true,
+    "title": "히스기야의 유월절",
+    "text": "히스기야는 온 이스라엘과 유다, 에브라임과 므낫세에 편지를 보내 예루살렘에 와서 유월절을 지키라고 했다. 제사장들이 성결하게 하지 못했으므로 둘째 달에 지키기로 했다(대하 30:1–3). 보발꾼들은 \"너희는 아브라함과 이삭과 이스라엘의 하나님 여호와께로 돌아오라\"(대하 30:6)는 편지를 전했는데, 많은 이가 조롱했으나 아셀과 므낫세와 스불론의 몇 사람이 스스로 겸손한 마음으로 예루살렘에 왔다(대하 30:10–11). 규례대로 깨끗하게 하지 못한 무리를 위해 히스기야가 “선하신 여호와여 사하옵소서”(대하 30:18)라고 기도하자 여호와께서 백성을 고치셨다(대하 30:20). 역대하는 “이스라엘 왕 다윗의 아들 솔로몬 때로부터 이러한 기쁨이 예루살렘에 없었더라”(대하 30:26)고 적는다. 성경 연대표는 히스기야의 즉위를 BC 726년으로 둔다.",
+    "refs": [
+      "대하 30:1–27"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 역대하 30장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/30?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "nahum-nineveh",
+    "placeId": "nineveh",
+    "collection": "ot",
+    "year": [
+      -642,
+      -642
+    ],
+    "circa": true,
+    "title": "니느웨에 대한 나훔의 경고",
+    "text": "나훔서는 “니느웨에 대한 경고 곧 엘고스 사람 나훔의 묵시의 글이라”(나 1:1)로 시작한다. 나훔은 니느웨를 “피의 성”(나 3:1)이라 부르며 그 멸망을 예언했고, 그때에 보는 자가 다 “니느웨가 황폐하였도다”(나 3:7)라고 말하리라고 전했다. 요나 때에 회개했던 그 성읍이다. 성경 연대표는 나훔의 예언을 물음표와 함께 BC 642년 무렵에 둔다.",
+    "refs": [
+      "나 1:1",
+      "나 3:1–7"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 나훔 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/nahum/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 나훔 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/nahum/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 미가; 나훔; 하박국; 스바냐",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/49?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "obadiah-edom",
+    "placeId": "edom",
+    "collection": "ot",
+    "year": null,
+    "title": "에돔에 대한 오바댜의 묵시",
+    "text": "오바댜는 에돔을 두고 “너의 마음의 교만이 너를 속였도다 바위 틈에 거주하며 높은 곳에 사는 자여”(옵 1:3)라고 전했다. 에돔은 형제 야곱이 재앙을 당하는 날 이방인이 예루살렘을 얻으려 제비 뽑을 때 “너도 그들 중 한 사람 같았느니라”(옵 1:11)는 책망을 받았다. 오바댜는 “구원 받은 자들이 시온 산에 올라와서 에서의 산을 심판하리니 나라가 여호와께 속하리라”(옵 1:21)로 묵시를 맺는다. 성경 연대표는 오바댜의 예언을 물음표와 함께 두 시기(BC 851년 무렵과 BC 609년 무렵)에 두므로 연대를 두지 않는다.",
+    "refs": [
+      "옵 1:1–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 오바댜 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/obad/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 아모스; 오바댜; 요나",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/48?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "necho-carchemish",
+    "placeId": "carchemish",
+    "collection": "ot",
+    "year": [
+      -606,
+      -605
+    ],
+    "circa": true,
+    "title": "갈그미스에서 바로 느고가 패함",
+    "text": "예레미야서는 애굽에 관한 말씀을 “유다의 요시야 왕의 아들 여호야김 넷째 해에 유브라데 강 가 갈그미스에서 바벨론의 느부갓네살 왕에게 패한 애굽의 왕 바로느고의 군대에 대한 말씀이라”(렘 46:2)고 소개한다. 바로 느고는 몇 해 전 갈그미스를 치러 올라가다 므깃도에서 유다 왕 요시야를 죽였었다(대하 35:20). 성경 연대표는 여호야김의 즉위를 BC 609년으로 둔다.",
+    "refs": [
+      "렘 46:2"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 예레미야 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/46?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/35?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "jeremiah-topheth-stocks",
+    "placeId": "hinnom-valley",
+    "collection": "ot",
+    "year": null,
+    "title": "힌놈의 골짜기에서 깨뜨린 옹기와 나무 고랑",
+    "text": "여호와께서 예레미야에게 토기장이의 옹기를 사서 백성과 제사장의 어른 몇 사람과 함께 하시드 문 어귀의 힌놈의 아들의 골짜기로 가라고 하셨다(렘 19:1–2). 예레미야는 그들의 목전에서 옹기를 깨뜨리고 전했다. “만군의 여호와께서 이와 같이 말씀하시되 사람이 토기장이의 그릇을 한 번 깨뜨리면 다시 완전하게 할 수 없나니 이와 같이 내가 이 백성과 이 성읍을 무너뜨리리니”(렘 19:11). 성전의 총감독 제사장 바스훌은 예레미야를 때리고 베냐민 문 위층의 나무 고랑에 채웠다(렘 20:1–2). 예레미야는 다시는 여호와의 이름으로 말하지 않으리라 하면 “나의 마음이 불붙는 것 같아서 골수에 사무치니”(렘 20:9)라고 고백했다. 성경 사전은 도벳을 예루살렘 남쪽 힌놈의 아들의 골짜기에 있던, 몰렉에게 사람을 제물로 바치던 곳으로 설명한다.",
+    "refs": [
+      "렘 19:1–15",
+      "렘 20:1–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 예레미야 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/20?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Topheth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/topheth?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 예레미야 1~3장; 7장; 16~18장; 20장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/43?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hananiah-yoke",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -595,
+      -594
+    ],
+    "circa": true,
+    "title": "나무 멍에를 꺾은 거짓 선지자 하나냐",
+    "text": "시드기야 사 년에 선지자 하나냐가 성전에서 바벨론 왕의 멍에가 꺾였고 이 년 안에 포로와 성전 기구가 돌아오리라고 말하며, 예레미야의 목에서 멍에를 빼앗아 꺾었다(렘 28:1–11). 그 뒤 여호와의 말씀이 예레미야에게 임했다. “너는 가서 하나냐에게 말하여 이르기를 여호와의 말씀에 네가 나무 멍에들을 꺾었으나 그 대신 쇠 멍에들을 만들었느니라”(렘 28:13). 예레미야는 “하나냐여 들으라 여호와께서 너를 보내지 아니하셨거늘 네가 이 백성에게 거짓을 믿게 하는도다”(렘 28:15)라고 했고, 하나냐는 그 해 일곱째 달에 죽었다(렘 28:17). 성경 연대표는 시드기야의 즉위를 BC 598년으로 둔다.",
+    "refs": [
+      "렘 28:1–17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 예레미야 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/28?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "rechabites",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -609,
+      -598
+    ],
+    "circa": true,
+    "title": "포도주를 마시지 않은 레갑 사람들",
+    "text": "여호야김 때에 여호와께서 예레미야에게 레갑 사람들을 여호와의 집 한 방으로 데려다가 포도주를 마시게 하라고 하셨다(렘 35:1–2). 그들은 “우리는 포도주를 마시지 아니하겠노라”(렘 35:6) 하며, 선조 요나답이 포도주를 마시지 말고 장막에 살라고 명령한 것을 지켜 왔다고 대답했다(렘 35:6–10). 여호와께서는 이 순종을 들어 아버지의 명령은 지키면서도 하나님의 말씀은 듣지 않는 유다를 책망하셨고, 레갑 사람들에게 “레갑의 아들 요나답에게서 내 앞에 설 사람이 영원히 끊어지지 아니하리라”(렘 35:19)고 약속하셨다. 연대는 성경 연대표의 여호야김 통치 기간이다.",
+    "refs": [
+      "렘 35:1–19"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 예레미야 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/35?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "nebuchadnezzar-humbled",
+    "placeId": "babylon",
+    "collection": "ot",
+    "year": [
+      -604,
+      -561
+    ],
+    "circa": true,
+    "title": "낮아졌다가 하늘의 왕을 찬양한 느부갓네살",
+    "text": "열두 달 뒤 느부갓네살이 바벨론 왕궁 지붕을 거닐며 “이 큰 바벨론은 내가 능력과 권세로 건설하여 나의 도성으로 삼고”(단 4:30)라고 말하자, 하늘에서 소리가 내려 “느부갓네살 왕아 네게 말하노니 나라의 왕위가 네게서 떠났느니라”(단 4:31)고 했다. 그는 사람에게서 쫓겨나 소처럼 풀을 먹었다. 기한이 차서 총명이 돌아오자 그는 지극히 높으신 이를 찬양했고, 다시 나라를 세움 받아 “교만하게 행하는 자를 그가 능히 낮추심이라”(단 4:37)고 고백했다. 연대는 성경 연대표의 느부갓네살 재위 기간이다.",
+    "refs": [
+      "단 4:28–37"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 다니엘 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 다니엘 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/46?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ezra-mixed-marriages",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -458,
+      -457
+    ],
+    "circa": true,
+    "title": "에스라의 기도와 통혼의 정리",
+    "text": "방백들이 에스라에게 이스라엘 백성과 제사장들과 레위 사람들이 그 땅 백성의 딸들을 아내로 맞았다고 알리자, 에스라는 속옷과 겉옷을 찢고 저녁 제사 때까지 앉아 있다가 무릎을 꿇고 하나님께 손을 들어 기도했다(스 9:1–5). 그가 하나님의 성전 앞에 엎드려 울며 죄를 자복하자 많은 백성이 모여 크게 통곡했고, 스가냐가 “이스라엘에게 아직도 소망이 있나니”(스 10:2)라며 하나님과 언약을 세우자고 했다(스 10:1–5). 아홉째 달 이십일, 유다와 베냐민 사람들이 큰 비 가운데 성전 앞 광장에 모여 에스라의 말대로 행하겠다고 대답했다(스 10:9–12). 성경 연대표는 에스라의 사명을 BC 458년으로 둔다.",
+    "refs": [
+      "스 9:1–15",
+      "스 10:1–44"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 에스라 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스라 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "wall-dedication",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -444,
+      -432
+    ],
+    "circa": true,
+    "title": "예루살렘 성벽의 헌납",
+    "text": "예루살렘 성벽을 헌납하게 되자, 각처의 레위 사람들과 노래하는 자들이 감사하며 노래하고 제금과 비파와 수금을 연주하려고 예루살렘으로 모여들었다. 제사장들과 레위 사람들은 몸을 정결하게 하고 백성과 성문과 성벽을 정결하게 했다(느 12:27–30). 느헤미야는 감사 찬송하는 큰 무리를 둘로 나누어 성벽 위로 대오를 지어 가게 했고, 두 무리는 하나님의 전에 섰다(느 12:31–40). 그 날 무리가 큰 제사를 드리고 심히 즐거워하여 “예루살렘이 즐거워하는 소리가 멀리 들렸느니라”(느 12:43). 연대는 성경 연대표가 느헤미야의 총독 부임을 둔 BC 444년 이후이다.",
+    "refs": [
+      "느 12:27–43"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 느헤미야 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/31?lang=kor"
       }
     ]
   }
