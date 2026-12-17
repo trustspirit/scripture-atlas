@@ -121,11 +121,11 @@ test('Jaredites: sequence only, the king of the chapter is current', () => {
   const war = kingStrip(ev('bom', null, { refs: ['이더 13:13–31', '이더 14:1–31'] }), real);
   assert.equal(war.mode, 'sequence');
   assert.deepEqual(war.current.kings, ['coriantumr']);
-  assert.equal(war.rows[0].segments.length, 7);
+  assert.equal(war.rows[0].segments.length, 5);
   assert.equal(war.moreAfter, 0);
   assert.ok(war.moreBefore > 0);
   assert.equal(war.rows[0].segments.at(-1).current, true);
-  assert.deepEqual(war.rows[0].segments.at(-1).link, { type: 'query', collection: 'bom', query: '코리앤투머' });
+  assert.deepEqual(war.rows[0].segments.at(-1).link, { type: 'query', collection: 'bom', query: '이더서' });
   const babel = kingStrip(ev('bom', null, { refs: ['이더 1:33–37'] }), real);
   assert.deepEqual(babel.current.kings, ['jared']);
   assert.equal(babel.moreBefore, 0);

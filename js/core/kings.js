@@ -117,15 +117,19 @@ function sequenceStrip(set, event, { span }) {
   const n = Math.min(span, list.length);
   const first = Math.max(0, Math.min(idx - Math.floor(n / 2), list.length - n));
   const shown = list.slice(first, first + n);
+  // the current king's cell is twice as wide, so a long name ("야렛과 야렛의 형제") fits on a phone
+  const weight = (i) => (first + i === idx ? 2 : 1);
+  const total = shown.reduce((t, _, i) => t + weight(i), 0);
+  const edge = (i) => shown.slice(0, i).reduce((t, _, j) => t + weight(j), 0) / total;
   const segments = shown.map((e, i) => ({
     id: e.id, nameKo: e.nameKo, noteKo: e.noteKo || null, refs: e.refs, index: first + i,
-    x0: i / n, x1: (i + 1) / n, current: first + i === idx, dot: false, fuzzy: false, lane: 0, label: e.at,
+    x0: edge(i), x1: edge(i + 1), current: first + i === idx, dot: false, fuzzy: false, lane: 0, label: e.at,
     link: e.query ? { type: 'query', collection: set.collection, query: e.query } : null,
   }));
   const row = set.rows[0];
   return {
     mode: 'sequence', setId: set.id, collection: set.collection, titleKo: set.titleKo, basisKo: set.basisKo,
-    now: null, nowX: (idx - first + 0.5) / n, nowLabel: '연대 미상', window: [first, first + n],
+    now: null, nowX: (edge(idx - first) + edge(idx - first + 1)) / 2, nowLabel: '연대 미상', window: [first, first + n],
     moreBefore: first, moreAfter: list.length - (first + n), ticks: [],
     rows: [{ id: row.id, labelKo: row.labelKo, kind: row.kind, lanes: 1, segments }],
     current: { [row.id]: [list[idx].id] },
@@ -139,7 +143,7 @@ function sequenceStrip(set, event, { span }) {
  *  clipStart, clipEnd, label, refs, link}]}], current: {rowId: [ids]}}. x values are fractions of the track.
  * A link is {type: 'range', collection, yearRange} (show that reign's events) or {type: 'query', collection, query}.
  */
-export function kingStrip(event, kings, { width = 60, before = 25, tick = 15, span = 7, charFrac = 0.028 } = {}) {
+export function kingStrip(event, kings, { width = 60, before = 25, tick = 15, span = 5, charFrac = 0.028 } = {}) {
   const kind = stripKind(event);
   const set = kind && kings && (kings.sets || []).find(s => s.id === kind);
   if (!set) return null;
