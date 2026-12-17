@@ -5,7 +5,7 @@ import { googleSatelliteUrl, formatYear } from '../core/commons.js';
 import { legendRows } from '../core/symbols.js';
 import { ERA_OVERLAY_URL, AUTO, activeEra } from '../core/overlays.js';
 import { symbolParts, SYMBOL_BOX } from '../map/glyphs.js';
-import { setEraOverlay } from '../map/map.js';
+import { setEraOverlay } from '../map/eras.js';
 import { el } from './dom.js';
 import { bindActions } from '../core/actions.js';
 

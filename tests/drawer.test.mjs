@@ -37,7 +37,7 @@ test('phone layout: one breakpoint in JS and CSS, narrow screens and short touch
   const css = readFileSync(new URL('../css/style.css', import.meta.url), 'utf8');
   assert.ok(!/@media \(max-width: 600px\)\s*\{/.test(css), 'a phone block without the short-screen rule');
   assert.ok(css.split(`@media ${MOBILE_MQ} {`).length - 1 >= 2);
-  for (const f of ['js/env.js', 'js/ui/sheet.js', 'js/map/map.js']) {
+  for (const f of ['js/env.js', 'js/ui/sheet.js', 'js/map/map.js', 'js/map/credits.js']) {
     const src = readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
     assert.ok(!src.includes("'(max-width: 600px)'"), `${f} keeps its own breakpoint`);
   }

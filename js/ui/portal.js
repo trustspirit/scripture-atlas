@@ -6,7 +6,7 @@
 // its keyboard twin. There is no top-bar switch (Task 24, addendum 7): these, the Book of Mormon places
 // and journeys in the lists and search, and #view=schematic are the ways in.
 import { portalVisible, portalCue } from '../core/bridge.js';
-import { setPortal } from '../map/map.js';
+import { setPortal } from '../map/bridge.js';
 import { el } from './dom.js';
 import { mapPadding } from './layout.js';
 import { isMobile } from '../env.js';

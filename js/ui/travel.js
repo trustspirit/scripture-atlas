@@ -2,7 +2,7 @@
 // Geometry comes from js/core/path.js; everything drawn is a GL layer (map.js setJourneyTravel /
 // setJourneyProgress). One requestAnimationFrame loop at a time; cancel() stops it for good.
 import { pathLength, pointAlong, footprintsAlong, pathUpTo, shipRestT } from '../core/path.js';
-import { setJourneyProgress, setJourneyTravel } from '../map/map.js';
+import { setJourneyProgress, setJourneyTravel } from '../map/journey.js';
 import { segmentProps } from '../core/journey.js';
 
 const PRINT_PX = 22; // footprint spacing on screen

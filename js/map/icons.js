@@ -1,0 +1,110 @@
+// Map icons drawn in code: the place symbols (js/map/glyphs.js), footprints, vessels, direction chevrons
+// and stop badges, registered on demand through `styleimagemissing`.
+import { VESSELS, drawVesselCanvas } from './vessel.js';
+import { symbolParts, paintParts, SYMBOL_BOX, INK } from './glyphs.js';
+
+// ---- icons drawn in code (registered on demand through `styleimagemissing`) ----
+// Names: atl:<kind>:<color>[:<width>]. Colours are #rrggbb. Drawn at 2× for crisp edges.
+export const PR = 2;
+
+export function canvasImage(w, h, draw) {
+  const c = document.createElement('canvas');
+  c.width = Math.ceil(w * PR); c.height = Math.ceil(h * PR);
+  const g = c.getContext('2d');
+  g.scale(PR, PR);
+  draw(g);
+  return g.getImageData(0, 0, c.width, c.height);
+}
+
+function footShape(g, mirror) {
+  // A single sandal-sole print, toes up (north): one outline, wider at the ball, narrow waist, round heel
+  // (owner 12-18: simpler than sole + heel + toe dots, which smudged at map size).
+  g.save();
+  if (mirror) { g.translate(10, 0); g.scale(-1, 1); }
+  g.beginPath();
+  g.moveTo(5.6, 1.5);
+  g.bezierCurveTo(8.6, 1.5, 8.6, 8, 7.2, 10.5);
+  g.bezierCurveTo(6.6, 12, 7.2, 14.8, 5, 14.8);
+  g.bezierCurveTo(2.8, 14.8, 3, 12, 2.9, 10);
+  g.bezierCurveTo(2.4, 6.5, 2.6, 1.5, 5.6, 1.5);
+  g.closePath();
+  g.restore();
+}
+
+function drawIcon(name) {
+  const [, kind, color, arg] = name.split(':');
+  if (kind === 'sym') {
+    // atl:sym:<symbol key>:<colour> — a place symbol (js/map/glyphs.js)
+    const [, , key, col] = name.split(':');
+    const size = SYMBOL_BOX.default;
+    return canvasImage(size, size, g => paintParts(g, symbolParts(key), col, size));
+  }
+  switch (kind) {
+    case 'foot-L':
+    case 'foot-R':
+      return canvasImage(10, 16, g => {
+        footShape(g, kind === 'foot-R');
+        g.lineWidth = 2; g.strokeStyle = '#fff'; g.lineJoin = 'round';
+        g.stroke(); g.fillStyle = color; g.fill();
+      });
+    case 'ship-L':
+    case 'ship-R':
+    case 'boat-L':
+    case 'boat-R': {
+      const [vk, face] = kind.split('-');
+      const v = VESSELS[vk];
+      return canvasImage(v.w, v.h, g => drawVesselCanvas(g, vk, face, color));
+    }
+    case 'arrow':
+      return canvasImage(14, 14, g => {
+        g.lineCap = 'butt'; g.lineJoin = 'miter';
+        g.beginPath(); g.moveTo(2.5, 11); g.lineTo(7, 4); g.lineTo(11.5, 11);
+        g.lineWidth = 5.5; g.strokeStyle = '#fff'; g.stroke();
+        g.lineWidth = 2.4; g.strokeStyle = color; g.stroke();
+      });
+    case 'badge':
+    case 'badge-sq': {
+      const w = Math.max(22, Number(arg) || 22);
+      const h = 22;
+      return canvasImage(w, h, g => {
+        g.beginPath();
+        if (kind === 'badge') {
+          const r = h / 2 - 1;
+          g.arc(r + 1, h / 2, r, Math.PI / 2, Math.PI * 1.5);
+          g.arc(w - r - 1, h / 2, r, Math.PI * 1.5, Math.PI / 2);
+          g.closePath();
+        } else g.rect(1, 1, w - 2, h - 2);
+        g.fillStyle = color; g.fill();
+        g.lineWidth = 2; g.strokeStyle = '#fff'; g.stroke();
+      });
+    }
+    default:
+      return null;
+  }
+}
+
+function onImageMissing(map) {
+  return (e) => {
+    const id = e.id;
+    if (!id || !id.startsWith('atl:') || map.hasImage(id)) return;
+    const img = drawIcon(id);
+    if (img) map.addImage(id, img, { pixelRatio: PR });
+  };
+}
+
+/** Symbols that do not depend on a place's colour: the dimmed speck and the selection crosshair. */
+export function addImages(map) {
+  if (map.hasImage('atl:speck')) return;
+  for (const key of ['speck', 'focus']) {
+    const size = key === 'focus' ? SYMBOL_BOX.focus : 16;
+    map.addImage(`atl:${key}`, canvasImage(size, size, g => paintParts(g, symbolParts(key), INK, size)), { pixelRatio: PR });
+  }
+}
+
+const bound = new WeakSet();
+/** Draws the app's icons for `map` whenever a layer asks for one it does not have yet (once per map). */
+export function bindIcons(map) {
+  if (bound.has(map)) return;
+  bound.add(map);
+  map.on('styleimagemissing', onImageMissing(map));
+}

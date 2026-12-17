@@ -1,10 +1,11 @@
 import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
 import { formatYear } from '../core/commons.js';
-import {
-  setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, onJourneyStopClick, fitTo, relativePadding,
-  setCrossing, setJourneyTravel,
-} from '../map/map.js';
+import { setJourney, setJourneyCurrent, setJourneyBadges, setJourneyTravel } from '../map/journey.js';
+import { setPlaceFocus } from '../map/places.js';
+import { onJourneyStopClick } from '../map/events.js';
+import { fitTo, relativePadding } from '../map/camera.js';
+import { setCrossing } from '../map/bridge.js';
 import { arrivalOf, bridgePhases, bridgeNext, IDLE, cancelsSailing, fadeAt } from '../core/bridge.js';
 import { smoothPath, pointAlong } from '../core/path.js';
 import { createTravel } from './travel.js';

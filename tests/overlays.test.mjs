@@ -28,7 +28,7 @@ test('overlay file records its licence and attribution', () => {
   const readme = readFileSync(root + 'README.md', 'utf8');
   assert.match(readme, /AWMC/);
   assert.match(readme, /ODbL/);
-  assert.match(readFileSync(root + 'js/map/map.js', 'utf8'), /Ancient boundaries: AWMC \(ODbL\)/);
+  assert.match(readFileSync(root + 'js/map/credits.js', 'utf8'), /Ancient boundaries: AWMC \(ODbL\)/);
 });
 
 test('eras: ids unique, Korean titles, years in order on the ruler, refs and labelled sources', () => {

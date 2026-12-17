@@ -3,7 +3,7 @@
 // Lehi bridge panel.
 import { parseHash, placeCamera } from '../core/hash.js';
 import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf } from '../core/bridge.js';
-import { relativePadding } from '../map/map.js';
+import { relativePadding } from '../map/camera.js';
 import { mapPadding } from './layout.js';
 import { freeCamera, NO_PADDING } from '../core/padding.js';
 import { el } from './dom.js';

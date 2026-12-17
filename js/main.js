@@ -1,7 +1,8 @@
 import { loadCore, createDetailLoader, DATA_FILES } from './core/load.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
-import { createMap, setPlaces, setSelectedPlace, setSatellite } from './map/map.js';
+import { createMap, setSatellite } from './map/map.js';
+import { setPlaces, setSelectedPlace } from './map/places.js';
 import { createStore, initialState } from './ui/state.js';
 import { renderTopbar, modesEl } from './ui/topbar.js';
 import { renderBrowse } from './ui/browse.js';
