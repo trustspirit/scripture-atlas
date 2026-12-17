@@ -1,15 +1,16 @@
 // Using the plate: clicks and Enter on stops, journey titles and places; zoom and pan by wheel, trackpad
 // pinch, drag, touch pinch, double-click or double-tap, the zoom buttons and keys; zooming out past the
 // fit leaves the plate. A played journey is eased into view (fitGrid).
-import { IDENTITY, zoomAbout, panBy, clampView, lerpView, exitPull, pinchExit, wheelGesture, PINCH_EXIT } from '../../core/zoom.js';
+import { zoomAbout, panBy, clampView, exitPull, pinchExit, wheelGesture, PINCH_EXIT } from '../../core/zoom.js';
 import { reducedMotion } from '../../env.js';
 import { plane } from './svg.js';
 
 /**
- * Binds the plate's input over the view state `S` (schematic.js). `render` redraws; `journeyBox`,
- * `areaKey`, `gridFitView` come from the layout. Returns {zoomStep, animateView, fitGrid}.
+ * Binds the plate's input over the view state `S` (schematic.js, read-only) and moves its camera
+ * (camera.js). `journeyBox`, `areaKey`, `gridFitView` come from the layout; `onStop(steps)` gets a
+ * numbered stop's steps. Returns {zoomStep, fitGrid}.
  */
-export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
+export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitView }) {
   const { root, svg, store, act, nodeById } = S;
   const { exitHint } = S.dom;
   const { nodeXY } = plane(S);
@@ -20,7 +21,7 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
     if (b && S.journey) {
       const i = Number(b.dataset.step);
       const steps = S.journey.stops.map((x, k) => (x.placeId === S.journey.stops[i].placeId ? k : -1)).filter(k => k >= 0);
-      S.stopClick(steps.includes(i) ? [i] : steps);
+      onStop(steps.includes(i) ? [i] : steps);
       return true;
     }
     const jt = target.closest('.sch-jtag');
@@ -39,31 +40,12 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
 
   // ---------- zoom / pan ----------
   const html = document.documentElement;
-  function setView(v) {
-    S.view = v;
-    render();
-  }
-  /** Eases to `target` (reduced motion: jumps). */
-  function animateView(target, ms = 420) {
-    cancelAnimationFrame(S.viewRaf);
-    S.viewRaf = 0;
-    if (!S.area) { S.view = { ...target }; return; }
-    const from = { ...S.view };
-    S.viewTo = clampView(target, S.area.base, S.area.free);
-    if (reducedMotion() || ms <= 0) { setView(S.viewTo); return; }
-    const t0 = performance.now();
-    const tick = (now) => {
-      const u = Math.min(1, (now - t0) / ms);
-      setView(lerpView(from, S.viewTo, 1 - Math.pow(1 - u, 3)));
-      S.viewRaf = u < 1 ? requestAnimationFrame(tick) : 0;
-    };
-    S.viewRaf = requestAnimationFrame(tick);
-  }
+  const { setView, animateView } = camera;
   const freeCentre = () => [(S.area.free.L + S.area.free.R) / 2, (S.area.free.T + S.area.free.B) / 2];
   function zoomStep(f, at) {
     if (!S.area) return;
-    S.autoFit = false;
-    animateView(zoomAbout(S.view, f, at || freeCentre()), 260);
+    camera.takeOver();
+    animateView(zoomAbout(camera.view, f, at || freeCentre()), 260);
   }
   const local = (e) => { const r = root.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
 
@@ -78,7 +60,7 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
   }
   function pullOut(f) {
     if (reducedMotion()) return;
-    const r = exitPull(pull, S.view, f);
+    const r = exitPull(pull, camera.view, f);
     pull = r.pull;
     exitHint.hidden = r.state === 'none';
     exitHint.style.setProperty('--p', String(Math.min(1, pull / 0.55)));
@@ -90,18 +72,18 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
   root.addEventListener('wheel', (e) => {
     if (html.dataset.surface !== 'schematic' || !S.area || e.target.closest('.sch-legend, .sch-inset, .sch-banners')) return;
     e.preventDefault();
-    S.autoFit = false;
+    camera.takeOver();
     // trackpad pinch arrives as ctrl+wheel with small deltas; a mouse wheel notch is ~100
     const dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
     const f = Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.0022));
-    if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(S.view, -e.deltaX, 0), S.area.base, S.area.free)); return; }
-    cancelAnimationFrame(S.viewRaf); S.viewRaf = 0;
+    if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(camera.view, -e.deltaX, 0), S.area.base, S.area.free)); return; }
+    camera.stop();
     // only a wheel gesture that began at 1× pulls (momentum after zooming out does not)
-    const wg = wheelGesture(wheelTrack, performance.now(), S.view.k);
+    const wg = wheelGesture(wheelTrack, performance.now(), camera.view.k);
     wheelTrack = wg.tracker;
     if (f < 1 && wg.counts) pullOut(f); else if (f >= 1) { pull = 0; exitHint.hidden = true; }
     if (html.dataset.surface !== 'schematic') return;
-    setView(zoomAbout(S.view, f, local(e)));
+    setView(zoomAbout(camera.view, f, local(e)));
   }, { passive: false });
 
   // pointers: one = pan (after a few px, so taps stay clicks), two = pinch about their midpoint
@@ -113,9 +95,9 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
   svg.addEventListener('pointerdown', (e) => {
     if (e.button > 0 || html.dataset.surface !== 'schematic') return;
     pts.set(e.pointerId, local(e));
-    cancelAnimationFrame(S.viewRaf); S.viewRaf = 0;
-    if (pts.size === 1) { const [x, y] = local(e); gesture = { x, y, view: { ...S.view }, moved: false, d: 0 }; dragged = false; }
-    else if (pts.size === 2) { const [x, y, d] = mid(); gesture = { x, y, d, view: { ...S.view }, moved: true }; }
+    camera.stop();
+    if (pts.size === 1) { const [x, y] = local(e); gesture = { x, y, view: { ...camera.view }, moved: false, d: 0 }; dragged = false; }
+    else if (pts.size === 2) { const [x, y, d] = mid(); gesture = { x, y, d, view: { ...camera.view }, moved: true }; }
   });
   svg.addEventListener('pointermove', (e) => {
     if (!pts.has(e.pointerId) || !gesture) return;
@@ -128,14 +110,14 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
       showPinch(pinchExit(gesture.view.k, f), f);
       setView(clampView(panBy(z, x - gesture.x, y - gesture.y), S.area.base, S.area.free));
       dragged = true;
-      S.autoFit = false;
+      camera.takeOver();
       return;
     }
     const [x, y] = local(e);
     if (!gesture.moved && Math.hypot(x - gesture.x, y - gesture.y) < 5) return;
     if (!gesture.moved) { gesture.moved = true; svg.setPointerCapture(e.pointerId); }
     dragged = true;
-    S.autoFit = false;
+    camera.takeOver();
     setView(clampView(panBy(gesture.view, x - gesture.x, y - gesture.y), S.area.base, S.area.free));
   });
   const pointerEnd = (e) => {
@@ -148,7 +130,7 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
       if (out === 'exit' && !reducedMotion()) { pts.clear(); gesture = null; act.showMap(); return; }
     }
     pts.delete(e.pointerId);
-    if (pts.size === 1) { const [p] = [...pts.values()]; gesture = { x: p[0], y: p[1], view: { ...S.view }, moved: true, d: 0 }; return; }
+    if (pts.size === 1) { const [p] = [...pts.values()]; gesture = { x: p[0], y: p[1], view: { ...camera.view }, moved: true, d: 0 }; return; }
     if (pts.size === 0) gesture = null;
     // double-tap (touch) zooms in; mouse double-clicks come as dblclick
     if (wasTap && e.pointerType === 'touch') {
@@ -169,24 +151,23 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
     const k = e.key;
     if (k === '+' || k === '=') zoomStep(1.6);
     else if (k === '-' || k === '_') zoomStep(1 / 1.6);
-    else if (k.startsWith('Arrow') && S.view.k > 1.001) {
+    else if (k.startsWith('Arrow') && camera.view.k > 1.001) {
       const d = { ArrowLeft: [PAN, 0], ArrowRight: [-PAN, 0], ArrowUp: [0, PAN], ArrowDown: [0, -PAN] }[k];
-      S.autoFit = false;
-      animateView(panBy(S.view, d[0], d[1]), 160);
+      camera.takeOver();
+      animateView(panBy(camera.view, d[0], d[1]), 160);
     } else return;
     e.preventDefault();
   });
   // The plate unfolds at 1× (Task 19): any zoom is dropped once it has folded away.
   new MutationObserver(() => {
-    if (html.dataset.surface !== 'schematic') { cancelAnimationFrame(S.viewRaf); S.viewRaf = 0; S.view = { ...IDENTITY }; S.autoFit = false; pull = 0; exitHint.hidden = true; }
+    if (html.dataset.surface !== 'schematic') { camera.reset(); pull = 0; exitHint.hidden = true; }
   }).observe(html, { attributes: true, attributeFilter: ['data-surface'] });
 
   /** Eases the view onto a grid box [x0, y0, x1, y1] (a played journey), once the plate is open. */
   function fitGrid(box, max) {
     if (!box || !S.area) return;
-    if (html.classList.contains('surface-zoom-in')) { setTimeout(() => { if (S.journey && S.playerOpen && S.autoFit) fitGrid(journeyBox(), max); }, 200); return; }
-    S.fitTarget = { box, max, key: areaKey(S.area.base, S.area.free) };
-    animateView(gridFitView(box, max, S.area.base, S.area.free), 520);
+    if (html.classList.contains('surface-zoom-in')) { setTimeout(() => { if (S.journey && S.playerOpen && camera.following) fitGrid(journeyBox(), max); }, 200); return; }
+    camera.fit(box, max, areaKey(S.area.base, S.area.free), gridFitView(box, max, S.area.base, S.area.free));
   }
   /** Selecting a place off screen while zoomed: bring it to the middle of the free area. */
   let lastSel = store.get().selectedPlaceId;
@@ -194,14 +175,14 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
     if (st.selectedPlaceId === lastSel) return;
     lastSel = st.selectedPlaceId;
     const n = st.selectedPlaceId && nodeById.get(st.selectedPlaceId);
-    if (!n || !S.area || S.view.k <= 1.001 || html.dataset.surface !== 'schematic') return;
+    if (!n || !S.area || camera.view.k <= 1.001 || html.dataset.surface !== 'schematic') return;
     requestAnimationFrame(() => {
       if (!S.area) return;
       const [x, y] = nodeXY(n);
       const f = S.area.free;
       if (x > f.L + 30 && x < f.R - 30 && y > f.T + 30 && y < f.B - 30) return;
       const [cx, cy] = freeCentre();
-      animateView(panBy(S.view, cx - x, cy - y));
+      animateView(panBy(camera.view, cx - x, cy - y));
     });
   });
   svg.addEventListener('keydown', (e) => {
@@ -209,5 +190,5 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
     if (activate(e.target)) { e.preventDefault(); e.stopPropagation(); }
   });
 
-  return { zoomStep, animateView, fitGrid };
+  return { zoomStep, fitGrid };
 }

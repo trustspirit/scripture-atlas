@@ -1,16 +1,21 @@
 // Where everything goes on the plate: the free area and the fitted, zoomed plate (computeArea), journey
 // titles and duration tags beside their legs, place names on their clearest side, relation markers, the
 // landfall label and chip, and the HTML overlays (heading, exit, zoom, caption, legend, banners).
-import { clampView, fitGrid as fitGridBox } from '../../core/zoom.js';
+import { fitGrid as fitGridBox } from '../../core/zoom.js';
 import { planarPointAt, planarLength } from '../../core/schematic.js';
 import { isMobile } from '../../env.js';
 import { mapPadding } from '../layout.js';
 import { fmt, plane } from './svg.js';
 import { besideLeg } from './trails.js';
 
-/** Layout over the view state `S` (schematic.js); `legScreen` gives the open journey's legs in px. */
-export function createLayout(S, { legScreen }) {
-  const { root, svg, store, index, nodeById, layers } = S;
+/**
+ * Layout over the view state `S` (schematic.js, read-only). `legScreen` gives the open journey's legs in
+ * px and `allLegs()` every overview trail (trails.js); `camera` is settled into each new area. Owns the
+ * duration tags' positions (tagAt).
+ */
+export function createLayout(S, { legScreen, allLegs, camera }) {
+  const { root, svg, store, index, nodeById, layer } = S;
+  let tagPos = new Map(); // duration tag positions chosen once per layout (placeTags), reused by every animation frame
   const { heading, caption, legend, inset, banners, originBtn, exitBtn, zoomBox, zoomIn, zoomOut, zoomAll } = S.dom;
   const { Y } = plane(S);
 
@@ -76,18 +81,10 @@ export function createLayout(S, { legScreen }) {
     const free = { L: FL, T: FT, R: FR, B: FB };
     // A played journey stays fitted while the free area changes under it (the sheet settling on
     // another snap, banners, the player): fit the same grid box again rather than keep the old pan.
-    if (S.autoFit && S.fitTarget && S.fitTarget.key !== null) {
-      const key = areaKey(base, free);
-      if (key !== S.fitTarget.key) {
-        S.fitTarget.key = key;
-        const to = gridFitView(S.fitTarget.box, S.fitTarget.max, base, free);
-        if (S.viewRaf) S.viewTo = to; else S.view = to;
-      }
-    }
-    S.view = clampView(S.view, base, free);
-    const k = S.view.k;
+    const view = camera.settle(base, free, areaKey(base, free), gridFitView);
+    const k = view.k;
     return {
-      L: k * base.L + S.view.tx, R: k * base.R + S.view.tx, T: k * base.T + S.view.ty, B: k * base.B + S.view.ty,
+      L: k * base.L + view.tx, R: k * base.R + view.tx, T: k * base.T + view.ty, B: k * base.B + view.ty,
       W, H, m, pad, k, base, free, zoomed: k > 1.01, zoomRow, narrowSide,
       // compact: drawn as on a phone (its lettering positions, sizes and short names) — phones, and a plate
       // fitted under ~480px wide (a tablet held upright, review 43b M-3: region names ran into each other).
@@ -129,7 +126,7 @@ export function createLayout(S, { legScreen }) {
     }
     // route lines, sampled into small squares
     const lines = [];
-    for (const ls of S.allLegs.values()) for (const l of ls) {
+    for (const ls of allLegs().values()) for (const l of ls) {
       const n = Math.max(2, Math.ceil(planarLength(l.ps) / 6));
       for (let k = 0; k <= n; k++) { const p = planarPointAt(l.ps, k / n); lines.push({ l: p.x - 3, t: p.y - 3, r: p.x + 3, b: p.y + 3 }); }
     }
@@ -137,7 +134,7 @@ export function createLayout(S, { legScreen }) {
     const placed = [];
     const FS = [0.5, 0.35, 0.65, 0.22, 0.78, 0.1, 0.9];
     for (const tag of tags) {
-      const ls = S.allLegs.get(tag.dataset.journey) || [];
+      const ls = allLegs().get(tag.dataset.journey) || [];
       const w = Number(tag.dataset.w), h = 20;
       let best = null;
       search: for (const gap of [6, 16, 30]) for (const f of FS) for (const l of ls) for (const side of [1, -1]) {
@@ -186,7 +183,7 @@ export function createLayout(S, { legScreen }) {
     obstacles.push(...overlayBoxes());
     const hits = (b) => obstacles.reduce((sum, o) => sum + (o.k || 1) * Math.max(0, Math.min(b.r, o.r) - Math.max(b.l, o.l)) * Math.max(0, Math.min(b.b, o.b) - Math.max(b.t, o.t)), 0);
     const items = [...svg.querySelectorAll('.sch-dur'), ...svg.querySelectorAll('.sch-dnote')];
-    S.tagPos = new Map();
+    tagPos = new Map();
     for (const it of items) {
       const leg = L.find(l => l.index === Number(it.dataset.leg));
       if (!leg) continue;
@@ -203,7 +200,7 @@ export function createLayout(S, { legScreen }) {
         if (!best || cost < best.cost) best = { cost, p, b };
         if (cost === 0) break tries;
       }
-      S.tagPos.set(isNote ? 'note' : leg.index, best.p);
+      tagPos.set(isNote ? 'note' : leg.index, best.p);
       obstacles.push(best.b);
       if (isNote) { it.setAttribute('x', fmt(best.p.x + 2)); it.setAttribute('y', fmt(best.p.y + 4)); }
       else it.setAttribute('transform', `translate(${fmt(best.p.x)} ${fmt(best.p.y)})`);
@@ -322,7 +319,7 @@ export function createLayout(S, { legScreen }) {
     const lab = nb ? { l: nb.left - sb.left - 3, t: nb.top - sb.top - 3, r: nb.right - sb.left + 3, b: nb.bottom - sb.top + 3 } : null;
     const box = (x, y) => ({ l: x - 11, t: y - 11, r: x + 11, b: y + 11 });
     const meets = (a, b) => !!b && a.l < b.r && b.l < a.r && a.t < b.b && b.t < a.b;
-    const ms = [...layers.rel.querySelectorAll('g[transform]')].map(g => {
+    const ms = [...layer('rel').querySelectorAll('g[transform]')].map(g => {
       const m = /translate\(([-\d.]+)[ ,]+([-\d.]+)\)/.exec(g.getAttribute('transform'));
       return { g, x: +m[1], y: +m[2], line: g.dataset.line ? g.dataset.line.split(' ').map(Number) : null };
     });
@@ -333,7 +330,7 @@ export function createLayout(S, { legScreen }) {
     const bad = (x, y) => meets(box(x, y), lab) || (centre && Math.hypot(centre[0] - x, centre[1] - y) < RING + 4)
       || settled.some(o => Math.hypot(o.x - x, o.y - y) < 23);
     // other lettering on the plate (region names, the strip, seas): kept clear when there is a spot for it
-    const texts = [...svg.querySelectorAll('text')].filter(t => !layers.rel.contains(t) && t.getAttribute('display') !== 'none')
+    const texts = [...svg.querySelectorAll('text')].filter(t => !layer('rel').contains(t) && t.getAttribute('display') !== 'none')
       .map(t => t.getBoundingClientRect()).filter(r => r.width && r.height)
       .map(r => ({ l: r.left - sb.left, t: r.top - sb.top, r: r.right - sb.left, b: r.bottom - sb.top }));
     const onText = (x, y) => texts.some(t => meets(box(x, y), t));
@@ -363,9 +360,9 @@ export function createLayout(S, { legScreen }) {
 
   /** Moves the landing label down past any plate lettering it lands on (e.g. the region name on phones). */
   function settleLanding() {
-    const lbls = layers.landing ? [...layers.landing.querySelectorAll('.sch-landing__lbl')] : [];
+    const lbls = layer('landing') ? [...layer('landing').querySelectorAll('.sch-landing__lbl')] : [];
     if (!lbls.length) return;
-    const others = [...svg.querySelectorAll('text')].filter(n => !layers.landing.contains(n)).map(boxOf);
+    const others = [...svg.querySelectorAll('text')].filter(n => !layer('landing').contains(n)).map(boxOf);
     for (let k = 0; k < 4; k++) {
       const mine = lbls.map(boxOf);
       const clash = others.filter(o => mine.some(m => hits(m, o, 2)));
@@ -457,5 +454,5 @@ export function createLayout(S, { legScreen }) {
     }
   }
 
-  return { journeyBox, areaKey, gridFitView, computeArea, placeTitles, placeTags, settleLabels, settleMarkers, placeOverlays };
+  return { tagAt: (key) => tagPos.get(key), journeyBox, areaKey, gridFitView, computeArea, placeTitles, placeTags, settleLabels, settleMarkers, placeOverlays };
 }

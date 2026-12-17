@@ -15,9 +15,13 @@ export function besideLeg(ps, f, side, gap, w, h) {
   return { x: cx - w / 2, y: cy };
 }
 
-/** Journey layers drawn from the view state `S` (schematic.js); tag positions come from S.tagPos. */
-export function createTrails(S) {
-  const { ds, sch, index, nodeById, layers } = S;
+/**
+ * Journey layers drawn from the view state `S` (schematic.js, read-only); `tagAt(key)` is a duration tag's
+ * place from the layout. Owns the overview's screen trails (allLegs), read by the layout.
+ */
+export function createTrails(S, { tagAt }) {
+  const { ds, sch, index, nodeById, layer } = S;
+  let allLegs = new Map(); // journey id → screen legs, for title placement
   const { X, Y, P, nodeXY } = plane(S);
 
   // ---------- journeys ----------
@@ -49,7 +53,7 @@ export function createTrails(S) {
     if (!stop.duration) return null;
     const label = S.area.m ? stop.duration : `${stop.duration} · ${stop.legRef}`;
     const w = textWidth(label, 12.5) + 12;
-    const pos = S.tagPos.get(leg.index) || besideLeg(leg.ps, 0.5, 1, 8, w, 20);
+    const pos = tagAt(leg.index) || besideLeg(leg.ps, 0.5, 1, 8, w, 20);
     const dx = pos.x, dy = pos.y;
     return s('g', { class: 'sch-dur', 'data-leg': leg.index, 'data-w': fmt(w), transform: `translate(${fmt(dx)} ${fmt(dy)})` }, [
       s('rect', { x: 0, y: -10, width: w, height: 20, fill: done ? '#111' : '#fff', stroke: '#111' }),
@@ -108,7 +112,7 @@ export function createTrails(S) {
     const di = L.find(l => l.disputed);
     if (di && !S.area.m) {
       const NOTE = '경로 방향: 해석에 따라 다름';
-      const pos = S.tagPos.get('note') || besideLeg(di.ps, 0.5, -1, 8, textWidth(NOTE, 12) + 4, 16);
+      const pos = tagAt('note') || besideLeg(di.ps, 0.5, -1, 8, textWidth(NOTE, 12) + 4, 16);
       g.append(s('text', { x: fmt(pos.x + 2), y: fmt(pos.y + 4), class: 'sch-lbl sch-dnote', 'data-leg': di.index, 'data-w': fmt(textWidth(NOTE, 12) + 4), 'font-size': 12, 'font-weight': 700, fill: '#444' }, [t(NOTE)]));
     }
     // walker while a leg is being walked
@@ -141,12 +145,12 @@ export function createTrails(S) {
 
   function drawAllJourneys() {
     const g = s('g', { class: 'sch-alltrails' });
-    S.allLegs = new Map();
+    allLegs = new Map();
     for (const j of ds.journeys) {
       if (j.view !== 'schematic') continue;
       const ls = schematicLegs(j, sch).map(l => ({ ...l, ps: l.coords.map(P) }));
       if (!ls.length) continue;
-      S.allLegs.set(j.id, ls);
+      allLegs.set(j.id, ls);
       ls.forEach(l => g.append(...trail(l.ps, BOM, l.disputed ? 0.5 : 0.85)));
       const sp = ls[0].ps[0], ep = ls[ls.length - 1].ps.slice(-1)[0];
       g.append(s('rect', { x: sp[0] - 5, y: sp[1] - 5, width: 10, height: 10, fill: BOM, stroke: '#fff' }),
@@ -174,16 +178,16 @@ export function createTrails(S) {
 
   function drawShip(u) {
     const a = S.arrival && S.arrival.a;
-    if (!a || a.x === undefined || !layers.ship || !S.area) return;
+    if (!a || a.x === undefined || !layer('ship') || !S.area) return;
     const from = P(a.from), to = P([a.x, a.y]);
     const path = smoothPath([from, [from[0] + (to[0] - from[0]) * 0.55, from[1] + (to[1] - from[1]) * 0.35], to], 12);
     const ps = planarUpTo(path, Math.max(0.001, u));
     const end = planarPointAt(path, Math.min(u, 0.93));
-    layers.ship.replaceChildren(
+    layer('ship').replaceChildren(
       s('path', { d: dOf(ps), fill: 'none', stroke: '#111', 'stroke-width': 2.5, 'stroke-linecap': 'round', 'stroke-dasharray': '0.1 6' }),
       vessel('ship', end.x, end.y, Math.cos((end.angle * Math.PI) / 180) < 0 ? 'L' : 'R', '#fff'),
     );
   }
 
-  return { legScreen, drawJourney, drawAllJourneys, drawShip };
+  return { allLegs: () => allLegs, legScreen, drawJourney, drawAllJourneys, drawShip };
 }

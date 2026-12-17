@@ -166,3 +166,11 @@ test('the environment (phone layout, reduced motion, pointer) is queried only in
   assert.match(src('js/pwa.js').text, new RegExp(`const PHONE_MQ = '${MOBILE_MQ.replace(/[()]/g, '\\$&')}';`));
   assert.ok(!/\binnerWidth\s*[<>]=?\s*\d/.test(sources.map(s => s.code).join('\n')), 'a width breakpoint outside env');
 });
+
+test('the schematic parts read the shared view state S and never write it', () => {
+  const parts = sources.filter(s => s.path === 'js/ui/schematic.js' || s.path.startsWith('js/ui/schematic/'));
+  const writes = parts.flatMap(s => [...s.code.matchAll(/(?<![\w$.])S(?:\.[\w$]+|\[[^\]]*\])+\s*(?:[-+*/%&|^]|\*\*|<<|>>>?|&&|\|\||\?\?)?=(?!=)|(?:\+\+|--)\s*S\.|(?<![\w$.])S\.[\w$.]+\s*(?:\+\+|--)/g)].map(m => `${s.path}: ${m[0]}`));
+  assert.deepEqual(writes, []);
+  // and S is made frozen, its live fields getters
+  assert.match(src('js/ui/schematic.js').code, /const S = Object\.freeze\(\{/);
+});
