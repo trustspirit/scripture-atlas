@@ -62,7 +62,6 @@ html, body { margin: 0; height: 100%; overflow: hidden; }
 .rel-links { font-size: 14px; }
 .rel-links .link { color: var(--ink); }
 .rel-links__note { margin: 0 0 4px; font-size: 13px; color: var(--grey); }
-.pc-sec .rel-links + .pc-maplinks { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--hair); }
 body {
   font-family: Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif;
   font-size: 15px; line-height: 1.6; color: var(--ink); background: var(--paper);
@@ -580,8 +579,6 @@ button.kg__seg:hover .kg__name { text-decoration: underline; text-underline-offs
 .pc-list li { display: flex; flex-direction: column; font-size: 15px; line-height: 1.55; }
 .pc-list li + li { margin-top: 6px; }
 .pc-list__m { color: var(--grey); font-size: 14px; }
-.pc-maplinks { display: flex; flex-direction: column; gap: 4px; }
-.pc-maplink { display: flex; align-items: center; min-height: 40px; font-size: 15px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 .d-sources { font-size: 14px; }
 .src-group + .src-group { margin-top: 12px; }
 .src-group__title { margin: 0 0 4px; font-size: 14px; font-weight: 800; }

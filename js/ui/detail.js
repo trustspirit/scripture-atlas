@@ -1,5 +1,5 @@
 import { placeItems, placeCollection, hymnNumber } from '../core/query.js';
-import { googleMapsUrl, googleSatelliteUrl, formatYear } from '../core/commons.js';
+import { googleMapsUrl, formatYear } from '../core/commons.js';
 import { placeFacts, modernLabel, formatCoord } from '../core/placefacts.js';
 import { collectSources } from '../core/sources.js';
 import { el, refEl, detailNote } from './dom.js';
@@ -363,12 +363,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   // cites under 출처 is not offered again here: the citation stays, the repeat goes.
   const furtherLinks = notCited(place.links, sources);
   const related = relatedEl(furtherLinks);
-  // the plain Google 지도 link is in the 위치 row already (Task 43b review N-2: one URL once per card)
-  const mapLinks = place.coord ? el('div', { class: 'pc-maplinks' }, [
-    link('Google 위성 지도로 자세히 보기 ↗', googleSatelliteUrl(place.coord, place.certainty === 'known' ? 16 : 12), 'pc-maplink'),
-  ]) : null;
-  if (related) parts.push(section('관련 자료', [related, mapLinks], relatedCount(furtherLinks)));
-  else if (mapLinks) parts.push(el('div', { class: 'pc-sec' }, [mapLinks]));
+  // the one Google 지도 link lives in the 위치 row (owner 12-18: no second map link at the bottom of the card)
+  if (related) parts.push(section('관련 자료', [related], relatedCount(furtherLinks)));
 
   const sourcesEl = sourceGroupsEl(sources);
   if (sourcesEl) parts.push(section('출처', sourcesEl));
