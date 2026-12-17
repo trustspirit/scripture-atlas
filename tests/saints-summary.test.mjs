@@ -14,7 +14,7 @@ test('saintsSummaryErrors flags a clause chain even when the summary has two sen
   const two = '가는 A를 했다. B는 C를 했고, D는 E를 했고, F는 G를 했고, H는 I를 했다.';
   const errs = saintsSummaryErrors([ch(two)]);
   assert.equal(errs.length, 1);
-  assert.match(errs[0], /chains 3\+ clauses/);
+  assert.match(errs[0], /chains 4\+ clauses/);
 });
 
 test('saintsSummaryErrors accepts two to four sentences that introduce people and say why', () => {
@@ -36,4 +36,13 @@ test('saintsSummaryErrors does not count sentences inside quotation marks', () =
   // and clause links inside a quote are not a chain either
   const chainInQuote = '그는 “가고, 나며, 다고, 라였다.”라고 썼다. 그 뒤 그는 집으로 돌아갔다.';
   assert.deepEqual(saintsSummaryErrors([ch(chainInQuote)]), []);
+  // straight, single and title quotes too
+  for (const [o, c] of [['"', '"'], ['‘', '’'], ['「', '」']]) {
+    assert.deepEqual(saintsSummaryErrors([ch(`그는 ${o}가였다. 나였다.${c}라고 말했다. 다였다. 라였다. 마였다.`)]), [], o);
+  }
+});
+
+test('saintsSummaryErrors allows two links (three clauses) in a sentence and flags three links', () => {
+  assert.deepEqual(saintsSummaryErrors([ch('가는 A를 했고, B는 C를 했으며, D는 E를 했다. 그 뒤 F는 집으로 돌아갔다.')]), []);
+  assert.equal(saintsSummaryErrors([ch('가는 A를 했고, B는 C를 했으며, D는 E를 했고, F는 G를 했다. 그 뒤 H는 집으로 돌아갔다.')]).length, 1);
 });
