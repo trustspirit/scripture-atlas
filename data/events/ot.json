@@ -716,14 +716,18 @@
     ],
     "circa": true,
     "title": "헤브론에서 보냄받음",
-    "text": "야곱이 헤브론 골짜기에서 아들 요셉을 양 떼를 치는 형들에게 보냈다.",
+    "text": "야곱이 헤브론 골짜기에서 아들 요셉을 양 떼를 치는 형들에게 보냈다. 그 전에 요셉은 형들의 곡식 단이 자기 단에 절하고 해와 달과 열한 별이 자기에게 절하는 꿈을 이야기하여, 채색옷을 지어 줄 만큼 그를 사랑한 아버지와 달리 형들의 미움을 더 샀다(창 37:3–11).",
     "refs": [
-      "창 37:12–14"
+      "창 37:1–14"
     ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 창세기 37장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 37~41장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/11?lang=kor"
       }
     ]
   },
@@ -758,14 +762,18 @@
     ],
     "circa": true,
     "title": "도단에서 팔림",
-    "text": "형들이 도단에서 요셉을 구덩이에 던졌다가 지나가던 상인들에게 팔아 넘겼다.",
+    "text": "형들이 도단에서 요셉을 구덩이에 던졌다가 지나가던 상인들에게 팔아 넘겼다. 형들은 요셉의 채색옷을 숫염소의 피에 적셔 아버지에게 보냈고, 야곱은 악한 짐승이 그를 잡아 먹었다며 오래도록 애통했다. 미디안 사람들은 요셉을 애굽에서 바로의 친위대장 보디발에게 팔았다(창 37:31–36).",
     "refs": [
-      "창 37:17–28"
+      "창 37:17–36"
     ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 창세기 37장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 37~41장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/11?lang=kor"
       }
     ]
   },
@@ -779,9 +787,12 @@
     ],
     "circa": true,
     "title": "애굽의 총리가 됨",
-    "text": "애굽으로 팔려 간 요셉이 바로 앞에 서서 애굽의 총리가 되었고, 기근 때 찾아온 형제들에게 자기를 밝혔다. 이후 야곱의 가족이 애굽으로 내려갔다. 성경 사전은 히브리 사람들이 고센에 정착했다고 설명한다.",
+    "text": "애굽으로 팔려 간 요셉이 바로 앞에 서서 애굽의 총리가 되었고, 기근 때 찾아온 형제들에게 자기를 밝혔다. 이후 야곱의 가족이 애굽으로 내려갔다. 성경 사전은 히브리 사람들이 고센에 정착했다고 설명한다. 요셉은 바로의 꿈을 일곱 해 큰 풍년 뒤에 일곱 해 흉년이 들 것으로 풀었고(창 41:25–32), 흉년이 들자 곡식을 사러 온 형들이 그 앞에서 땅에 엎드려 절했다(창 42:6). 요셉은 그들을 시험하여 베냐민을 데려오게 했고, 은잔이 베냐민의 자루에서 나오자 유다가 대신 종이 되겠다고 간청했다(창 44:16–34).",
     "refs": [
-      "창 41:39–46",
+      "창 41:1–57",
+      "창 42:1–38",
+      "창 43:1–34",
+      "창 44:1–34",
       "창 45:1–8",
       "창 46:5–7"
     ],
@@ -801,6 +812,18 @@
       {
         "label": "교회 · 성경 사전(영문): Egypt",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/egypt?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 42장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/42?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 44장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/44?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 42~50장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/12?lang=kor"
       }
     ]
   },
@@ -935,10 +958,11 @@
     ],
     "circa": true,
     "title": "시내 산에서 열 계명을 받음",
-    "text": "이스라엘이 출애굽 석 달 만에 시내 광야에 이르러 산 앞에 진을 쳤다. 모세가 산에 올라 하나님께 열 계명을 받았다. 출애굽기 19–24장은 시내 산에서 맺은 언약을, 32–34장은 금송아지 사건 뒤 다시 받은 돌판과 언약을 기록한다.",
+    "text": "이스라엘이 출애굽 석 달 만에 시내 광야에 이르러 산 앞에 진을 쳤다. 모세가 산에 올라 하나님께 열 계명을 받았다. 출애굽기 19–24장은 시내 산에서 맺은 언약을, 32–34장은 금송아지 사건 뒤 다시 받은 돌판과 언약을 기록한다. 모세는 여호와의 모든 말씀을 백성에게 전했고, 백성은 “여호와의 모든 말씀을 우리가 준행하리이다”(출 24:7)라고 대답했다. 모세는 언약의 피를 백성에게 뿌린 뒤 구름 속으로 들어가 사십 일 사십 야를 산에 있었다(출 24:8, 18).",
     "refs": [
       "출 19:1–2",
       "출 20:1–17",
+      "출 24:1–18",
       "출 33:1–34:35"
     ],
     "sources": [
@@ -965,6 +989,10 @@
       {
         "label": "교회 · 복음 자료실: 출애굽기 34장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/34?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 출애굽기 19~20장; 24장; 31~34장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/17?lang=kor"
       }
     ]
   },
@@ -1681,14 +1709,28 @@
     ],
     "circa": true,
     "title": "느헤미야의 성벽 재건 시작",
-    "text": "느헤미야가 예루살렘에 이르러 밤에 성벽을 살펴본 뒤 백성에게 성벽을 다시 쌓자고 말했다.",
+    "text": "느헤미야가 예루살렘에 이르러 밤에 성벽을 살펴본 뒤 백성에게 성벽을 다시 쌓자고 말했다. 산발랏과 도비야 무리가 비웃고 치려 하자, 성을 건축하는 자들은 한 손으로 일을 하며 한 손에는 병기를 잡았다(느 4:17). 성벽 역사는 오십이 일 만에 끝났고, 대적들은 하나님께서 이 역사를 이루신 것을 알고 크게 낙담했다(느 6:15–16).",
     "refs": [
-      "느 2:11–18"
+      "느 2:11–18",
+      "느 4:1–23",
+      "느 6:1–19"
     ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 느헤미야 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 느헤미야 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 느헤미야 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/6?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/31?lang=kor"
       }
     ]
   },
@@ -1850,10 +1892,10 @@
     ],
     "circa": true,
     "title": "솔로몬이 성전을 짓기 시작함",
-    "text": "솔로몬이 예루살렘 모리아 산에 여호와의 성전을 짓기 시작했다.",
+    "text": "솔로몬이 예루살렘 모리아 산에 여호와의 성전을 짓기 시작했다. 열왕기상은 성전의 길이와 너비와 높이, 백향목으로 덮은 내부와 지성소를 자세히 적고, 솔로몬이 칠 년 동안 성전을 건축하였다고 기록한다(왕상 6:2–38).",
     "refs": [
       "대하 3:1–2",
-      "왕상 6:1"
+      "왕상 6:1–38"
     ],
     "sources": [
       {
@@ -1863,6 +1905,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 6장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/6?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘하 11~12장; 열왕기상 3장; 6~9장; 11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/26?lang=kor"
       }
     ]
   },
@@ -2148,10 +2194,12 @@
     ],
     "circa": true,
     "title": "다윗이 궤를 다윗 성으로 옮김",
-    "text": "다윗이 바알레유다(기럇여아림)에서 궤를 새 수레에 싣고 오던 중, 나곤의 타작 마당에서 소들이 뛰므로 웃사가 손을 들어 궤를 붙들었다. 본문은 “여호와 하나님이 웃사가 잘못함으로 말미암아 진노하사 그를 그 곳에서 치시니”라고 기록한다(삼하 6:6–7). 다윗은 궤를 가드 사람 오벧에돔의 집에 석 달 동안 두었다가, 기쁨으로 다윗 성으로 메어 올려 준비한 장막 안에 두었다. 그때 다윗은 레위인들에게 궤를 메게 하며 “우리가 규례대로 그에게 구하지 아니하였음이라”고 말했다(대상 15:13). 성경 연대표는 다윗이 예루살렘에서 왕이 된 해를 BC 1047년으로 둔다.",
+    "text": "다윗이 바알레유다(기럇여아림)에서 궤를 새 수레에 싣고 오던 중, 나곤의 타작 마당에서 소들이 뛰므로 웃사가 손을 들어 궤를 붙들었다. 본문은 “여호와 하나님이 웃사가 잘못함으로 말미암아 진노하사 그를 그 곳에서 치시니”라고 기록한다(삼하 6:6–7). 다윗은 궤를 가드 사람 오벧에돔의 집에 석 달 동안 두었다가, 기쁨으로 다윗 성으로 메어 올려 준비한 장막 안에 두었다. 그때 다윗은 레위인들에게 궤를 메게 하며 “우리가 규례대로 그에게 구하지 아니하였음이라”고 말했다(대상 15:13). 성경 연대표는 다윗이 예루살렘에서 왕이 된 해를 BC 1047년으로 둔다. 역대상은 다윗이 웃사가 죽은 그 곳을 베레스 웃사라 불렀고(대상 13:11), 궤를 메어 들인 뒤 레위 사람을 세워 여호와의 궤 앞에서 섬기며 감사하고 찬양하게 했다고 기록한다(대상 16:1–4).",
     "refs": [
       "삼하 6:1–17",
-      "대상 15:13"
+      "대상 13:1–14",
+      "대상 15:1–29",
+      "대상 16:1–43"
     ],
     "sources": [
       {
@@ -2169,6 +2217,14 @@
       {
         "label": "교회 · 복음 자료실: 역대상 15장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대상 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대상 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-chr/16?lang=kor"
       }
     ]
   },
@@ -2451,10 +2507,9 @@
     "id": "esther-queen-susa",
     "placeId": "susa",
     "title": "수산 궁에서 왕후가 된 에스더",
-    "text": "모르드개가 딸처럼 기른 유다 여인 에스더가 도성 수산의 왕궁으로 이끌려 갔고, 아하수에로 왕은 그녀를 다른 모든 여자보다 사랑해 와스디 대신 왕후로 삼았다. 성경 사전은 에스더서의 아하수에로를 크세르크세스(Xerxes)로 본다.",
+    "text": "모르드개가 딸처럼 기른 유다 여인 에스더가 도성 수산의 왕궁으로 이끌려 갔고, 아하수에로 왕은 그녀를 다른 모든 여자보다 사랑해 와스디 대신 왕후로 삼았다. 성경 사전은 에스더서의 아하수에로를 크세르크세스(Xerxes)로 본다. 그 뒤 모르드개는 대궐 문에 앉아 있다가 왕을 죽이려는 두 내시의 모의를 알고 에스더를 통해 왕에게 알렸고, 이 일은 궁중 일기에 기록되었다(에 2:21–23).",
     "refs": [
-      "에 2:5–8",
-      "에 2:15–17"
+      "에 2:1–23"
     ],
     "sources": [
       {
@@ -2468,6 +2523,10 @@
       {
         "label": "교회 · 성경 사전(영문): Ahasuerus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ahasuerus?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 에스더",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/32?lang=kor"
       }
     ],
     "videos": [
@@ -2484,10 +2543,15 @@
     "id": "esther-before-king",
     "placeId": "susa",
     "title": "“죽으면 죽으리이다”",
-    "text": "유다인을 모두 죽이라는 조서가 내려지자, 모르드개는 에스더가 왕후의 자리에 오른 것이 이때를 위함인지 누가 알겠느냐고 말했다. 에스더는 수산의 유다인들에게 사흘 동안 금식해 달라고 부탁한 뒤, 부름을 받지 않은 채 왕 앞에 나아갔고 왕은 금 규를 내밀었다. 경전 안내서는 에스더가 큰 위험을 무릅쓰고 자기 민족을 멸망에서 구했다고 설명한다.",
+    "text": "유다인을 모두 죽이라는 조서가 내려지자, 모르드개는 에스더가 왕후의 자리에 오른 것이 이때를 위함인지 누가 알겠느냐고 말했다. 에스더는 수산의 유다인들에게 사흘 동안 금식해 달라고 부탁한 뒤, 부름을 받지 않은 채 왕 앞에 나아갔고 왕은 금 규를 내밀었다. 경전 안내서는 에스더가 큰 위험을 무릅쓰고 자기 민족을 멸망에서 구했다고 설명한다. 모르드개가 절하지 않자 하만은 모르드개의 민족을 다 멸하고자 했으나(에 3:5–6), 에스더가 잔치에서 왕에게 그 음모를 밝히자 모르드개를 매달려고 한 나무에 하만이 달렸다(에 7:10). 유다인들은 원수의 손에서 벗어난 두 날을 부림이라 하여 대대로 지키기로 했다(에 9:26–28).",
     "refs": [
-      "에 4:13–16",
-      "에 5:1–3"
+      "에 3:1–15",
+      "에 4:1–17",
+      "에 5:1–14",
+      "에 6:1–14",
+      "에 7:1–10",
+      "에 8:1–17",
+      "에 9:1–32"
     ],
     "sources": [
       {
@@ -2501,6 +2565,22 @@
       {
         "label": "교회 · 경전 안내서: 에스더",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esther?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/9?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 에스더",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/32?lang=kor"
       }
     ]
   },
@@ -2815,9 +2895,11 @@
     "collection": "ot",
     "year": null,
     "title": "베들레헴으로 돌아온 나오미와 룻",
-    "text": "나오미와 룻은 보리 추수를 시작할 때 베들레헴에 이르렀다. 룻은 엘리멜렉의 친족 보아스와 결혼하여 오벳을 낳았고, 오벳은 다윗의 아버지 이새의 아버지가 되었다.",
+    "text": "나오미와 룻은 보리 추수를 시작할 때 베들레헴에 이르렀다. 룻은 엘리멜렉의 친족 보아스와 결혼하여 오벳을 낳았고, 오벳은 다윗의 아버지 이새의 아버지가 되었다. 룻은 베는 자를 따라 이삭을 줍다가 우연히 엘리멜렉의 친족 보아스에게 속한 밭에 이르렀고(룻 2:3), 나오미의 말대로 타작마당에서 보아스에게 기업 무를 자의 책임을 청했다. 보아스는 “네가 현숙한 여자인 줄을 나의 성읍 백성이 다 아느니라”(룻 3:11)고 대답했다.",
     "refs": [
       "룻 1:19–22",
+      "룻 2:1–23",
+      "룻 3:1–18",
       "룻 4:13–17"
     ],
     "sources": [
@@ -2832,6 +2914,18 @@
       {
         "label": "교회 · 경전 안내서: 룻",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ruth?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/3?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/23?lang=kor"
       }
     ]
   },
@@ -3318,9 +3412,13 @@
     "collection": "ot",
     "year": null,
     "title": "방주가 아라랏 산에 머묾",
-    "text": "홍수 뒤 물이 줄어들어 일곱째 달 열이렛날에 방주가 아라랏 산에 머물렀다.",
+    "text": "홍수 뒤 물이 줄어들어 일곱째 달 열이렛날에 방주가 아라랏 산에 머물렀다. 모세서는 주께서 노아를 성임하여 복음을 선포하게 하셨으나 사람의 자녀들이 그의 말을 듣지 아니했다고 기록한다(모세 8:19–20). 하나님은 노아에게 고페르 나무로 방주를 만들라고 명하셨고(창 6:14), 노아가 육백 세 되던 해에 사십 주야를 비가 땅에 쏟아졌다(창 7:11–12). 땅이 마른 뒤 노아와 가족은 방주에서 나왔고, 하나님은 “내가 내 무지개를 구름 속에 두었나니 이것이 나와 세상 사이의 언약의 증거니라”(창 9:13) 하셨다.",
     "refs": [
-      "창 8:1–5"
+      "창 6:13–22",
+      "창 7:1–24",
+      "창 8:1–19",
+      "창 9:8–17",
+      "모세 8:13–30"
     ],
     "sources": [
       {
@@ -3330,6 +3428,26 @@
       {
         "label": "교회 · 성경 사전(영문): Ararat",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ararat?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모세서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/8?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 6~11장; 모세서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/07?lang=kor"
       }
     ]
   },
@@ -3786,9 +3904,9 @@
     ],
     "circa": true,
     "title": "나아만이 요단 강에서 고침받음",
-    "text": "아람 왕의 군대 장관 나아만은 나병 환자였다. 이스라엘에서 잡혀 온 소녀의 말을 듣고 선지자 엘리사를 찾아왔고, 엘리사가 일러 준 대로 요단 강에 일곱 번 몸을 잠그자 살이 어린아이의 살 같이 회복되었다. 본문은 아람에서 출발한 성읍이나 엘리사의 집, 요단의 지점을 밝히지 않는다. 연대는 엘리사가 예언한 때(성경 연대표, BC 897년경 이후)를 따른 대략값이다.",
+    "text": "아람 왕의 군대 장관 나아만은 나병 환자였다. 이스라엘에서 잡혀 온 소녀의 말을 듣고 선지자 엘리사를 찾아왔고, 엘리사가 일러 준 대로 요단 강에 일곱 번 몸을 잠그자 살이 어린아이의 살 같이 회복되었다. 본문은 아람에서 출발한 성읍이나 엘리사의 집, 요단의 지점을 밝히지 않는다. 연대는 엘리사가 예언한 때(성경 연대표, BC 897년경 이후)를 따른 대략값이다. 엘리사가 받지 않은 예물을 엘리사의 사환 게하시가 몰래 나아만을 쫓아가 받았다가, 엘리사의 말대로 나아만의 나병이 그에게 들어 눈같이 되었다(왕하 5:20–27).",
     "refs": [
-      "왕하 5:1–19"
+      "왕하 5:1–27"
     ],
     "sources": [
       {
@@ -5350,10 +5468,10 @@
     ],
     "circa": true,
     "title": "아나돗의 예레미야 — 부르심과 밭을 삼",
-    "text": "베냐민 땅 아나돗의 제사장 힐기야의 아들 예레미야에게 요시야 왕 십삼 년에 여호와의 말씀이 임하여 “내가 너를 모태에 짓기 전에 너를 알았고 네가 배에서 나오기 전에 너를 성별하였고 너를 여러 나라의 선지자로 세웠노라”라고 하셨다(렘 1:5). 경전 안내서는 이 구절을 예레미야가 전세에서 성임된 증거로 든다. 예레미야는 자신이 아이라 말할 줄을 알지 못한다고 대답했다. 바벨론 군대가 예루살렘을 에워싼 때에 시위대 뜰에 갇힌 예레미야는 숙부의 아들 하나멜에게서 아나돗의 밭을 은 십칠 세겔에 샀다. 이는 “사람이 이 땅에서 집과 밭과 포도원을 다시 사게 되리라”라는 여호와의 말씀의 표징이었다(렘 32:15).",
+    "text": "베냐민 땅 아나돗의 제사장 힐기야의 아들 예레미야에게 요시야 왕 십삼 년에 여호와의 말씀이 임하여 “내가 너를 모태에 짓기 전에 너를 알았고 네가 배에서 나오기 전에 너를 성별하였고 너를 여러 나라의 선지자로 세웠노라”라고 하셨다(렘 1:5). 경전 안내서는 이 구절을 예레미야가 전세에서 성임된 증거로 든다. 예레미야는 자신이 아이라 말할 줄을 알지 못한다고 대답했다. 바벨론 군대가 예루살렘을 에워싼 때에 시위대 뜰에 갇힌 예레미야는 숙부의 아들 하나멜에게서 아나돗의 밭을 은 십칠 세겔에 샀다. 이는 “사람이 이 땅에서 집과 밭과 포도원을 다시 사게 되리라”라는 여호와의 말씀의 표징이었다(렘 32:15). 예레미야가 기도하자 여호와께서는 이 성을 갈대아인의 손에 넘기시겠지만 “내가 이 백성에게 이 큰 재앙을 내린 것 같이 허락한 모든 복을 그들에게 내리리라”(렘 32:42) 하시며, 베냐민 땅과 예루살렘 사방에서 사람들이 다시 밭을 은으로 사리라고 대답하셨다(렘 32:43–44).",
     "refs": [
       "렘 1:1–10",
-      "렘 32:6–15"
+      "렘 32:1–44"
     ],
     "sources": [
       {
@@ -6713,6 +6831,136 @@
       {
         "label": "교회 · 경전 안내서: 예레미야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeremiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hagar-spring-shur",
+    "placeId": "beer-lahai-roi",
+    "collection": "ot",
+    "year": null,
+    "title": "하갈이 술 길 샘에서 여호와의 사자를 만남",
+    "text": "아이를 낳지 못한 사래는 애굽 사람 여종 하갈을 아브람에게 첩으로 주었다. 하갈이 임신하고 여주인을 멸시하자 사래가 학대했고, 하갈은 도망했다(창 16:1–6). 여호와의 사자가 광야의 샘물 곁 곧 술 길 샘 곁에서 그를 만나 “네 여주인에게로 돌아가서 그 수하에 복종하라”(창 16:9) 하고, 아들을 낳으면 이름을 이스마엘이라 하라고 일렀다(창 16:11). 하갈은 자기에게 이르신 여호와를 “나를 살피시는 하나님”이라 불렀고, 그 샘은 브엘라해로이라 불렸다(창 16:13–14). 아브람은 팔십육 세에 이스마엘을 얻었다(창 16:16).",
+    "refs": [
+      "창 16:1–16"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/16?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 12~17장; 아브라함서 1~2장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/08?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "isaac-born-hagar-sent-away",
+    "placeId": "beersheba",
+    "collection": "ot",
+    "year": null,
+    "title": "이삭의 출생과 하갈과 이스마엘을 내보냄",
+    "text": "여호와께서 말씀하신 대로 사라가 노년의 아브라함에게 아들을 낳았고, 아브라함은 백 세에 얻은 그 아들을 이삭이라 하고 팔 일 만에 할례를 행했다(창 21:1–5). 젖을 떼는 날 사라는 하갈의 아들이 이삭을 놀리는 것을 보고 여종과 그 아들을 내쫓으라 했다. 근심하는 아브라함에게 하나님이 “이삭에게서 나는 자라야 네 씨라 부를 것임이니라”(창 21:12) 하시고 여종의 아들로도 한 민족을 이루게 하겠다고 하셨다(창 21:13). 브엘세바 광야에서 물이 떨어져 하갈이 울 때 하나님의 사자가 하늘에서 불러 “두려워하지 말라 하나님이 저기 있는 아이의 소리를 들으셨나니”(창 21:17) 하였고, 하나님이 하갈의 눈을 밝히시매 샘물을 보았다(창 21:19). 이스마엘은 자라서 바란 광야에 거주했다(창 21:21).",
+    "refs": [
+      "창 21:1–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 18~23장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/09?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elisha-called-abel-meholah",
+    "placeId": "abel-meholah",
+    "collection": "ot",
+    "year": [
+      -910,
+      -908
+    ],
+    "circa": true,
+    "title": "엘리야가 엘리사를 부름",
+    "text": "호렙에서 여호와께서 엘리야에게 “아벨므홀라사밧의 아들 엘리사에게 기름을 부어 너를 대신하여 선지자가 되게 하라”(왕상 19:16) 하셨다. 엘리야가 거기서 떠나 열두 겨릿소를 앞세우고 밭을 가는 엘리사를 만나 겉옷을 그의 위에 던지자, 엘리사는 부모와 작별하게 해 달라고 청한 뒤 한 겨릿소를 잡고 소의 기구를 불살라 그 고기를 백성에게 먹이고 엘리야를 따르며 수종 들었다(왕상 19:19–21). 본문은 엘리사가 밭을 갈던 곳을 밝히지 않으며, 지도의 점은 그의 고향 아벨므홀라다.",
+    "refs": [
+      "왕상 19:15–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/27?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "solomon-judgment-two-women",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -1015,
+      -1012
+    ],
+    "circa": true,
+    "title": "솔로몬의 재판",
+    "text": "두 여자가 한 아이를 두고 서로 자기 아들이라 다투자 솔로몬 왕은 칼을 가져오게 하고 “산 아이를 둘로 나누어 반은 이 여자에게 주고 반은 저 여자에게 주라”(왕상 3:25)고 했다. 산 아들의 어머니는 마음이 불붙는 것 같아 아이를 죽이지 말고 저 여자에게 주라고 청했고, 다른 여자는 나누게 하라고 했다. 왕은 “산 아이를 저 여자에게 주고 결코 죽이지 말라 저가 그의 어머니이니라”(왕상 3:27) 하고 판결했다. 온 이스라엘은 하나님의 지혜가 그의 속에 있어 판결함을 보고 왕을 두려워했다(왕상 3:28). 본문은 재판한 곳을 밝히지 않으나, 솔로몬은 기브온에서 꿈을 꾼 뒤 예루살렘으로 돌아와 있었다(왕상 3:15).",
+    "refs": [
+      "왕상 3:16–28"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘하 11~12장; 열왕기상 3장; 6~9장; 11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/26?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "absalom-rebellion-bahurim",
+    "placeId": "bahurim",
+    "collection": "ot",
+    "year": [
+      -1047,
+      -1015
+    ],
+    "circa": true,
+    "title": "바후림의 시므이와 후새의 계략",
+    "text": "다윗 왕이 압살롬을 피해 바후림에 이르자 사울의 친족 시므이가 나와 저주하며 돌을 던졌다. 아비새가 그의 머리를 베겠다고 하자 다윗은 “여호와께서 그에게 명령하신 것이니 그가 저주하게 버려두라”(삼하 16:11)며 막았다(삼하 16:5–14). 예루살렘에서는 아히도벨이 오늘 밤에 다윗을 추격하자고 했으나 후새가 다른 계략을 냈고, 본문은 이를 “여호와께서 압살롬에게 화를 내리려 하사 아히도벨의 좋은 계략을 물리치라고 명령하셨음이더라”(삼하 17:14)고 설명한다. 다윗에게 소식을 전하러 가던 요나단과 아히마아스는 바후림 어떤 사람의 집 우물 속에 숨었다가, 다윗에게 알려 온 백성이 밤사이 요단을 건넜다(삼하 17:15–22). 아히도벨은 자기 계략이 시행되지 못함을 보고 고향으로 돌아가 스스로 목매어 죽었다(삼하 17:23).",
+    "refs": [
+      "삼하 16:5–14",
+      "삼하 17:1–23"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/17?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
       }
     ]
   }

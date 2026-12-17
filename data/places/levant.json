@@ -7806,5 +7806,45 @@
       "country": "팔레스타인 (서안 지구)",
       "note": "라말라 동쪽."
     }
+  },
+  {
+    "id": "abel-meholah",
+    "nameKo": "아벨므홀라",
+    "nameEn": "Abel-meholah",
+    "kind": "city",
+    "coord": [
+      35.56089,
+      32.3743
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 요단 골짜기 서쪽의 텔 아부 수스를 가장 유력하게 보며, 텔 엘-힐루 등 다른 후보도 든다.",
+    "summary": "요단 골짜기의 성읍. 선지자 엘리사의 고향.",
+    "background": "아벨므홀라는 요단 골짜기에 있던 성읍으로, 기드온의 삼백 명에게 쫓긴 미디안 군대가 답밧에 가까운 아벨므홀라의 경계까지 도망했다(삿 7:22). 솔로몬 때에는 벧산에서 아벨므홀라까지가 한 관장의 구역이었다(왕상 4:12).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 아부 수스 (추정)",
+      "nameEn": "Tell Abu Sus (proposed)",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "요단 골짜기, 벧산 남쪽."
+    }
   }
 ]

@@ -1084,5 +1084,45 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
       }
     ]
+  },
+  {
+    "id": "beer-lahai-roi",
+    "nameKo": "브엘라해로이",
+    "nameEn": "Beer-lahai-roi",
+    "kind": "site",
+    "coord": [
+      34.333333,
+      30.6875
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 가데스와 베렛 사이라고만 적는다(창 16:14). 지도의 점은 OpenBible이 가장 유력하게 보는 아인 무웨일레이지만, OpenBible의 확신도도 낮다.",
+    "summary": "가데스와 베렛 사이의 샘. 하갈이 여호와의 사자를 만난 곳.",
+    "background": "창세기는 이 샘이 가데스와 베렛 사이에 있다고 적는다(창 16:14). 뒤에 이삭은 네게브 지역에 거주하며 브엘라해로이에서 왔고, 아브라함이 죽은 뒤에는 그 근처에 거주했다(창 24:62; 25:11).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아인 무웨일레 (추정)",
+      "nameEn": "Ain Muweileh (proposed)",
+      "country": "이집트 (시나이반도)",
+      "note": "추정 위치. 가데스 바네아 서쪽."
+    }
   }
 ]
