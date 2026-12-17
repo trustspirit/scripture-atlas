@@ -970,5 +970,43 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/hymns/where-can-i-turn-for-peace?lang=kor"
       }
     ]
+  },
+  {
+    "id": "god-be-with-you-till-we-meet-again",
+    "titleKo": "우리 다시 만나 볼 동안",
+    "titleEn": "God Be with You Till We Meet Again",
+    "numbers": {
+      "ko": 74
+    },
+    "author": "Jeremiah E. Rankin",
+    "composer": "William G. Tomer",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/god-be-with-you-till-we-meet-again?lang=kor",
+    "places": [
+      {
+        "placeId": "berlin",
+        "kind": "history",
+        "note": "1955년 9월 태버내클 합창단의 베를린 공연이 끝난 뒤 독일 성도들이 떠나는 버스를 향해 부름"
+      },
+      {
+        "placeId": "gorlitz",
+        "kind": "history",
+        "note": "1968년 11월 10일 몬슨 장로가 찾아온 괴를리츠 지방부 대회를 마치며 성도들이 부름"
+      }
+    ],
+    "story": "「성도들」 3권 39장에 따르면 1955년 9월 태버내클 합창단이 베를린에서 공연을 마치고 버스에 오르자, 헬가 마이어와 한 무리의 독일 성도들은 밖으로 따라 나와 “우리 다시 만나 볼 동안”을 부르며 마지막 버스가 사라질 때까지 손수건을 흔들었다. 4권 11장에 따르면 1968년 11월 10일 동독 괴를리츠의 지방부 대회에 사도 토마스 에스 몬슨이 찾아와 성도들을 축복했고, 성도들은 이 찬송가를 부르며 모임을 마쳤다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 74장 “우리 다시 만나 볼 동안”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/god-be-with-you-till-we-meet-again?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 39장 “새로운 시대”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/39-a-new-era?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 11장 “다른 나라에서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor"
+      }
+    ]
   }
 ]
