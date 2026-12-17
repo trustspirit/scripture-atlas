@@ -39,7 +39,7 @@
     "nameKo": "사라",
     "nameEn": "Sarah",
     "collection": "ot",
-    "summary": "아브라함의 첫째 아내. 노년에 이삭의 어머니가 되었고 헤브론 막벨라 굴에 묻혔다.",
+    "summary": "아브라함의 첫째 아내. 나이가 많아 늙었으나 하나님이 말씀하신 시기가 되어 노년의 아브라함에게 아들 이삭을 낳았다(창 18:11; 21:2). 사라가 헤브론에서 죽자 아브라함은 막벨라 밭 굴을 사서 그를 장사했다(창 23:2, 19).",
     "eventIds": [
       "sarah-machpelah"
     ],
@@ -56,6 +56,14 @@
       {
         "label": "교회 · 경전 안내서: 사라",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sarah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/23?lang=kor"
       }
     ]
   },
@@ -64,7 +72,7 @@
     "nameKo": "리브가",
     "nameEn": "Rebekah",
     "collection": "ot",
-    "summary": "이삭의 아내이자 에서와 야곱의 어머니. 우물가에서 아브라함의 종을 만나 스스로 가겠다고 대답했다.",
+    "summary": "이삭의 아내이자 에서와 야곱의 어머니. 하란의 우물가에서 아브라함의 종과 그의 낙타들에게 물을 길어 주었고, 그와 함께 가겠느냐는 물음에 “가겠나이다”라고 대답했다(창 24:15–20, 58). 이삭은 그를 아내로 맞아 사랑했으며, 리브가가 임신하지 못하자 이삭이 여호와께 간구했고 여호와께서 들으셔서 그가 임신했다(창 24:67; 25:21).",
     "eventIds": [
       "rebekah-haran-well",
       "jacob-leaves-beersheba"
@@ -83,6 +91,14 @@
       {
         "label": "교회 · 성경 사전(영문): Rebekah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rebekah?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=kor"
       }
     ]
   },
@@ -91,7 +107,7 @@
     "nameKo": "라헬",
     "nameEn": "Rachel",
     "collection": "ot",
-    "summary": "야곱이 사랑한 아내이자 요셉과 베냐민의 어머니. 베들레헴 길에 묻혔다.",
+    "summary": "라반의 작은 딸로, 야곱은 그를 더 사랑하여 그를 위해 라반에게 칠 년을 섬기겠다고 했다(창 29:16–18). 오래 임신하지 못하다가 하나님이 그의 소원을 들으시고 태를 여셔서 요셉을 낳았다(창 30:22–24). 베냐민을 낳다가 죽어 에브랏 곧 베들레헴 길에 장사되었다(창 35:16–19).",
     "eventIds": [
       "jacob-haran",
       "rachel-bethlehem"
@@ -113,6 +129,18 @@
       {
         "label": "교회 · 성경 사전(영문): Rachel",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rachel?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 29장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 30장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/30?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
       }
     ]
   },
@@ -190,7 +218,7 @@
     "nameKo": "드보라",
     "nameEn": "Deborah",
     "collection": "ot",
-    "summary": "이스라엘을 재판한 여선지자. 바락에게 용기를 주어 시스라의 군대를 물리쳤다.",
+    "summary": "랍비돗의 아내로, 이스라엘의 사사가 된 여선지자. 에브라임 산지 종려나무 아래에서 이스라엘 자손의 재판을 했다(삿 4:4–5). 바락을 불러 시스라의 군대와 싸우게 했고, 바락이 함께 가지 않으면 자기도 가지 않겠다고 하자 그와 함께 게데스로 올라갔으며, 승리 뒤 바락과 함께 여호와를 노래했다(삿 4:6–10; 5:1–3).",
     "eventIds": [
       "deborah-judges",
       "barak-tabor",
@@ -210,6 +238,14 @@
       {
         "label": "교회 · 성경 사전(영문): Deborah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/deborah?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/5?lang=kor"
       }
     ]
   },
@@ -218,7 +254,7 @@
     "nameKo": "룻",
     "nameEn": "Ruth",
     "collection": "ot",
-    "summary": "시어머니 나오미를 따라 베들레헴으로 온 모압 여인. 보아스와 결혼해 낳은 오벳을 통해 다윗과 그리스도의 조상이 되었다.",
+    "summary": "시어머니 나오미의 아들과 결혼한 모압 여인. 남편이 죽은 뒤에도 나오미를 떠나지 않고 “어머니의 백성이 나의 백성이 되고 어머니의 하나님이 나의 하나님이 되시리니”라고 말하며 베들레헴으로 따라왔다(룻 1:16). 그곳에서 보아스와 결혼해 오벳을 낳았고, 오벳은 다윗의 아버지 이새의 아버지였다(룻 4:13–17).",
     "eventIds": [
       "elimelech-to-moab",
       "ruth-in-moab",
@@ -237,6 +273,14 @@
       {
         "label": "교회 · 경전 안내서: 룻",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ruth?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/4?lang=kor"
       }
     ]
   },
@@ -245,7 +289,7 @@
     "nameKo": "한나",
     "nameEn": "Hannah",
     "collection": "ot",
-    "summary": "실로에서 기도하여 사무엘을 얻고, 그를 평생 여호와께 드린 어머니.",
+    "summary": "엘가나의 아내로, 자식이 없어 마음이 괴로워 실로의 여호와의 전에서 통곡하며 기도하고, 아들을 주시면 그의 평생을 여호와께 드리겠다고 서원했다(삼상 1:1–11). 아들을 낳아 사무엘이라 이름했고, 젖을 뗀 뒤 실로에 데려가 “그의 평생을 여호와께 드리나이다”라고 하며 드렸다(삼상 1:20–28). 그 뒤 여호와께 감사하는 노래를 불렀다(삼상 2:1–10).",
     "eventIds": [
       "hannah-prays-shiloh",
       "samuel-born-ramah",
@@ -265,6 +309,14 @@
       {
         "label": "교회 · 성경 사전(영문): Hannah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hannah?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/2?lang=kor"
       }
     ]
   },
@@ -355,7 +407,7 @@
     "nameKo": "에스더",
     "nameEn": "Esther",
     "collection": "ot",
-    "summary": "수산 궁의 왕후로서 목숨을 걸고 왕 앞에 나아가 자기 민족을 구한 신앙의 여인.",
+    "summary": "부모를 잃고 모르드개가 자기 딸 같이 양육한 처녀로, 아하수에로 왕이 와스디 대신 왕후로 삼았다(에 2:7, 16–17). 하만이 유다인을 모두 죽이려 하자, 수산의 유다인에게 금식을 청한 뒤 “죽으면 죽으리이다”라고 하며 규례를 어기고 왕에게 나아갔다(에 4:16). 왕의 발 아래 엎드려 하만의 악한 꾀를 제거하기를 울며 구해 자기 백성을 구했다(에 8:3).",
     "eventIds": [
       "esther-queen-susa",
       "esther-before-king"
@@ -370,6 +422,18 @@
       {
         "label": "교회 · 경전 안내서: 에스더",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esther?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/8?lang=kor"
       }
     ]
   },
@@ -408,7 +472,7 @@
     "nameKo": "마리아",
     "nameEn": "Mary, mother of Jesus",
     "collection": "nt",
-    "summary": "예수 그리스도의 어머니. 나사렛에서 천사의 말을 받아들였고 십자가 곁에도 서 있었다.",
+    "summary": "갈릴리 나사렛에서 요셉과 약혼한 처녀로, 천사 가브리엘이 그가 아들을 낳아 그 이름을 예수라 하리라고 알리자 “주의 여종이오니 말씀대로 내게 이루어지이다”라고 대답했다(눅 1:26–38). 베들레헴에서 첫아들을 낳아 구유에 뉘었고, 그 일에 관한 모든 말을 마음에 새기어 생각했다(눅 2:7, 19). 십자가 곁에 섰을 때, 예수께서 어머니와 사랑하시는 제자가 곁에 서 있는 것을 보시고 그에게 “여자여 보소서 아들이니이다” 하셨다(요 19:25–26).",
     "eventIds": [
       "mary-annunciation",
       "jesus-birth",
@@ -436,6 +500,18 @@
       {
         "label": "교회 · 성경 사전(영문): Mary",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mary?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
       }
     ]
   },
@@ -571,7 +647,7 @@
     "nameKo": "막달라 마리아",
     "nameEn": "Mary Magdalene",
     "collection": "nt",
-    "summary": "갈릴리에서 예수님을 섬긴 제자. 부활하신 주님을 처음 뵈었다.",
+    "summary": "일곱 귀신이 나간 막달라 사람 마리아로, 다른 여자들과 함께 자기들의 소유로 예수와 제자들을 섬겼다(눅 8:1–3). 십자가 곁에 섰고, 부활하신 예수께서 먼저 그에게 나타나셨다(요 19:25; 막 16:9). 그는 제자들에게 가서 “내가 주를 보았다”고 전했다(요 20:18).",
     "eventIds": [
       "mary-magdalene-galilee",
       "crucifixion",
@@ -591,6 +667,18 @@
       {
         "label": "교회 · 경전 안내서: 마리아, 막달라",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/16?lang=kor"
       }
     ]
   },
@@ -650,7 +738,7 @@
     "nameKo": "브리스길라",
     "nameEn": "Priscilla",
     "collection": "nt",
-    "summary": "남편 아굴라와 함께 로마에서 떠나 고린도에 온 유대인으로, 생업이 같은 바울과 함께 살며 천막을 만들었다(행 18:2–3). 바울과 함께 배를 타고 에베소로 가서, 요한의 침례만 알던 아볼로를 데려다가 하나님의 도를 더 정확하게 풀어 주었다(행 18:18–26). 바울은 브리스가와 아굴라를 자기 목숨을 위하여 목까지 내놓은 동역자라 불렀다(롬 16:3–4).",
+    "summary": "남편 아굴라와 함께 로마에서 떠나 고린도에 온 유대인으로, 생업이 같은 바울과 함께 살며 천막을 만들었다(행 18:2–3). 바울과 함께 배를 타고 에베소로 가서, 요한의 침례만 알던 아볼로를 데려다가 하나님의 도를 더 정확하게 풀어 주었다(행 18:18–26). 바울은 브리스길라(로마서에서는 브리스가)와 아굴라를 자기 목숨을 위하여 목까지 내놓은 동역자라 불렀다(롬 16:3–4).",
     "eventIds": [
       "paul2-corinth",
       "apollos-ephesus"
@@ -684,7 +772,7 @@
     "nameKo": "새라이아",
     "nameEn": "Sariah",
     "collection": "bom",
-    "summary": "리하이의 아내이며 레이맨, 레뮤엘, 샘, 니파이, 야곱, 요셉과 딸들의 어머니. 아들들이 놋쇠판을 구하러 예루살렘에 간 동안 그들이 광야에서 죽었다고 생각해 남편에게 불평했지만, 아들들이 돌아오자 “이제 나는 주께서 나의 남편에게 광야로 도망하도록 명하셨음을 분명히 아노라”고 간증했다(니전 5:1–8). 바다를 건널 때에는 아들들의 반역으로 큰 슬픔을 겪어 병석에 눕게 되었다(니전 18:17–18).",
+    "summary": "리하이의 아내이며 레이맨, 레뮤엘, 샘, 니파이, 야곱, 요셉의 어머니로, 딸들도 낳았다(니전 2:5; 18:7; 니후 5:6). 아들들이 놋쇠판을 구하러 예루살렘에 간 동안 그들이 광야에서 죽었다고 생각해 남편에게 불평했지만, 아들들이 돌아오자 “이제 나는 주께서 나의 남편에게 광야로 도망하도록 명하셨음을 분명히 아노라”고 간증했다(니전 5:1–8). 바다를 건널 때에는 아들들의 반역으로 큰 슬픔을 겪어 병석에 눕게 되었다(니전 18:17–18).",
     "eventIds": [
       "lehi-jerusalem",
       "bom-sariah"
@@ -710,6 +798,10 @@
       {
         "label": "교회 · 복음 자료실: 니파이전서 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
       }
     ]
   },
@@ -718,7 +810,7 @@
     "nameKo": "이스마엘의 딸들",
     "nameEn": "Daughters of Ishmael",
     "collection": "bom",
-    "summary": "주께서 리하이의 아들들이 딸들을 아내로 취하여 약속의 땅에서 자손을 생육하게 하라 하시매, 가족과 함께 예루살렘에서 광야로 온 이스마엘의 다섯 딸(니전 7:1–6). 형들이 니파이를 해하려 하자 딸 중 하나가 그 어머니, 오라비 하나와 함께 간청하여 그들의 마음을 누그러뜨렸다(니전 7:19). 니파이와 그 형들과 조램이 이들 가운데서 아내를 취했고(니전 16:7), 바다 위에서 형들이 니파이를 묶었을 때 니파이의 아내는 눈물과 기도로 호소했다(니전 18:19).",
+    "summary": "이스마엘의 다섯 딸은 가족과 함께 예루살렘을 떠나 광야의 리하이 일행에 합류했다(니전 7:2–5). 광야에서 두 딸은 니파이에게 대항한 모반에 가담했지만 다른 세 딸은 니파이 편에 남았고, 딸 중 하나는 어머니와 오라비 하나와 함께 간청하여 니파이를 해치려던 형들의 마음을 누그러뜨렸다(니전 7:6, 19). 니파이와 그 형들과 조램이 이들을 아내로 맞아 함께 약속의 땅으로 건너갔으며, 바다 위에서 형들이 니파이를 묶었을 때 니파이의 아내는 눈물과 기도로 호소했다(니전 16:7; 18:19).",
     "eventIds": [
       "lehi-sons-ishmael",
       "lehi-nahom"
@@ -752,7 +844,7 @@
     "nameKo": "라모나이 왕의 왕후",
     "nameEn": "Queen of King Lamoni",
     "collection": "bom",
-    "summary": "레이맨인 라모나이 왕의 아내. 왕이 죽은 듯 쓰러진 지 이틀 낮 이틀 밤이 되어 장사하자는 말이 나오자 암몬을 불러 남편을 봐 달라고 청했고, 그가 내일 일어나리라는 암몬의 말을 믿었다. 암몬은 “온 니파이 백성 가운데서도 그처럼 큰 신앙이 있지 아니하였나이다”라고 말했고(앨 19:2–10), 영에 압도되어 쓰러졌던 왕후는 에이비시가 손을 잡자 일어나 “오 무서운 지옥에서 나를 구해 주신 복되신 예수여”라고 외쳤다(앨 19:13, 29).",
+    "summary": "레이맨인 라모나이 왕의 아내로, 왕이 죽은 듯 쓰러진 지 이틀 낮 이틀 밤이 되어 장사하자는 말이 나오자 암몬을 불러 남편을 봐 달라고 청했다(앨 19:2–5). 왕이 내일 일어나리라는 암몬의 말을 왕후가 믿자, 암몬은 그에게 “당신의 큰 신앙으로 말미암아 당신께 복이 있나이다”라고 말했다(앨 19:8–10). 왕후도 영에 압도되어 쓰러졌다가 에이비시가 손을 잡자 일어나 “오 무서운 지옥에서 나를 구해 주신 복되신 예수여”라고 외치고 왕의 손을 잡아 일으켰다(앨 19:13, 29–30).",
     "eventIds": [
       "bom-lamoni-converted"
     ],
@@ -761,9 +853,14 @@
     ],
     "nameRefs": [
       {
-        "ref": "앨 19:17",
+        "ref": "앨 19:6",
         "terms": [
-          "라모나이",
+          "라모나이 왕"
+        ]
+      },
+      {
+        "ref": "앨 19:2",
+        "terms": [
           "왕후"
         ]
       }
@@ -789,7 +886,7 @@
     "nameKo": "에이비시",
     "nameEn": "Abish",
     "collection": "bom",
-    "summary": "라모나이 왕후를 섬기던 레이맨인 여인으로, 그 부친의 놀라운 시현으로 여러 해 전에 주께로 돌이켰으나 이를 알리지 않았다(앨 19:16–17). 왕과 왕후와 암몬과 종들이 땅에 쓰러진 것을 보고 그것이 하나님의 권능인 줄 알아, 백성이 이 광경을 보고 하나님의 권능을 믿게 하려고 집집마다 뛰어다니며 알렸다(앨 19:17). 모인 무리가 다투자 슬퍼하며 왕후의 손을 잡았고, 왕후가 일어나 왕을 일으켰다(앨 19:28–30).",
+    "summary": "라모나이 왕후를 섬기던 레이맨인 여인으로, 그 부친의 놀라운 시현으로 여러 해 전에 주께로 돌이켰으나 이를 알리지 않았다(앨 19:16–17). 왕과 왕후와 암몬과 종들이 땅에 쓰러진 것을 보고 그것이 하나님의 권능인 줄 알아, 백성이 이 광경을 보고 하나님의 권능을 믿게 하려고 집집마다 뛰어다니며 알렸다(앨 19:17–18). 모인 무리가 다투자 왕후의 손을 잡아 일으켰고, 왕후와 왕이 일어나 가르치자 많은 사람이 믿고 침례를 받아 그들 가운데 교회가 세워졌다(앨 19:28–35).",
     "eventIds": [
       "bom-lamoni-converted"
     ],
@@ -818,7 +915,7 @@
     "nameKo": "라모나이 부친의 왕후",
     "nameEn": "Queen of Lamoni’s father",
     "collection": "bom",
-    "summary": "이스마엘 땅을 제외한 온 땅을 다스리던 라모나이 부친의 아내(앨 22:1). 아론의 가르침을 받고 기도하던 왕이 죽은 듯 쓰러지자 아론과 그 형제들이 원인이라 여겨, 종들에게 이어 백성에게 그들을 죽이라고 명했다(앨 22:19–21). 아론이 왕을 일으키는 것을 보고 두려워했으며, 왕이 가르침을 베풀자 그의 온 권속이 주께로 돌이켰다(앨 22:22–23).",
+    "summary": "이스마엘 땅을 제외한 온 땅을 다스리던 라모나이 부친의 아내. 아론의 가르침을 받고 기도하던 왕이 죽은 듯 쓰러지자 아론과 그 형제들이 원인이라 여겨, 종들에게 이어 백성에게 그들을 죽이라고 명했다(앨 22:19–21). 아론이 왕을 일으키는 것을 보고 두려워했으며, 왕이 가르침을 베풀자 그의 온 권속이 주께로 돌이켰다(앨 22:22–23).",
     "eventIds": [
       "bom-lamoni-father-converted"
     ],
@@ -827,7 +924,7 @@
     ],
     "nameRefs": [
       {
-        "ref": "앨 22:1",
+        "ref": "앨 20:8",
         "terms": [
           "라모나이",
           "부친"
@@ -847,6 +944,10 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
       },
       {
+        "label": "교회 · 복음 자료실: 앨마서 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/20?lang=kor"
+      },
+      {
         "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
       }
@@ -857,7 +958,7 @@
     "nameKo": "청년 병사들의 어머니들",
     "nameEn": "Mothers of the stripling warriors",
     "collection": "bom",
-    "summary": "힐라맨과 함께 나라를 지키러 나선 이천 청년 병사의 어머니들로, 무기를 묻고 다시 들지 않기로 성약한 암몬 백성이었다(앨 24:17–18; 56:3–8). 청년들은 싸워 본 일이 없었으나, 의심하지 않으면 하나님이 그들을 건지실 것이라는 가르침을 어머니에게서 받았고 “우리의 어머니들이 이를 아셨다는 것을 우리가 의심하지 않나이다”라고 말했다(앨 56:47–48). 힐라맨은 그들이 명령을 정확히 순종하며 준행했고, 믿도록 가르침을 받은 대로 하나님의 기적적인 권능으로 보전되었다고 기록한다(앨 57:21, 26).",
+    "summary": "힐라맨과 함께 나라를 지키러 나선 이천 청년 병사의 어머니들. 이 청년들은 다시는 전쟁 무기를 들지 않기로 아버지들이 하나님과 성약한 암몬 백성의 아들들로, 그 성약을 맺지 않았기에 나라를 지키러 나설 수 있었다(앨 24:17–18; 53:16–18; 56:3–6). 청년들은 싸워 본 일이 없었으나 의심하지 않으면 하나님이 건지실 것이라는 가르침을 어머니에게서 받았고 “우리의 어머니들이 이를 아셨다는 것을 우리가 의심하지 않나이다”라고 말했다(앨 56:47–48). 힐라맨은 그들이 믿도록 가르침을 받은 대로 하나님의 기적적인 권능으로 보전되었다고 기록한다(앨 57:21, 26).",
     "eventIds": [
       "bom-weapons-buried",
       "bom-city-of-antiparah",
@@ -874,14 +975,18 @@
         ]
       },
       {
-        "ref": "앨 56:47",
+        "ref": "앨 57:21",
         "terms": [
-          "어머니"
+          "어머니들"
         ]
       }
     ],
     "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor",
     "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 53장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
+      },
       {
         "label": "교회 · 복음 자료실: 앨마서 56장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
@@ -905,7 +1010,7 @@
       1775,
       1856
     ],
-    "summary": "선지자 조셉 스미스의 어머니. 뉴욕의 성도들을 이끌고 오하이오로 갔고, 가족의 역사를 기록했다.",
+    "summary": "선지자 조셉 스미스의 어머니로, 1830년 교회가 조직된 직후 침례를 받았고 금판을 들어 올려 보았다고 증언했다. 1831년 뉴욕주 페이에트의 성도 한 무리를 이끌고 오하이오주 커틀랜드로 이주했으며, 버펄로 항구가 얼음에 막히자 일행에게 하나님을 신뢰하고 기도하라고 권했다. 1844년 세 아들을 잃은 뒤 가족의 역사를 기록으로 남겨 1845년 연차 대회에서 발표했다.",
     "eventIds": [
       "js-birth-sharon",
       "lms-buffalo-1831",
@@ -914,6 +1019,11 @@
     "journeyIds": [
       "pgp-smith-family-move",
       "dc-westward-gathering"
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor"
+      }
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor",
     "sources": [
@@ -936,7 +1046,7 @@
       1804,
       1879
     ],
-    "summary": "조셉 스미스의 아내. 교리와 성약 25편에서 “택함을 받은 여인”으로 불렸고(교성 25:3), 첫 찬송가집을 펴냈으며 나부 상호부조회의 첫 회장이었다.",
+    "summary": "조셉 스미스의 아내로, 1830년 6월 침례를 받았고 교리와 성약 25편에서 “택함을 받은 여인”으로 불렸다(교성 25:3). 같은 계시에 따라 성스러운 음악을 골라 1835년 커틀랜드에서 후기 성도의 첫 찬송가집을 펴냈다. 1842년 나부 여성 상호부조회의 첫 회장으로 선출되었고, 1843년에는 여성으로서 처음으로 다른 여성들에게 성전 의식을 집행했다.",
     "eventIds": [
       "emma-birth-harmony",
       "js-harmony-hale",
@@ -945,11 +1055,28 @@
       "dc-relief-society-organized",
       "emma-nauvoo-ordinances-1843"
     ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor"
+      }
+    ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor",
     "sources": [
       {
         "label": "교회 · 교회 역사 주제: 에머 헤일 스미스",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 25편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/25?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 나부의 여성 상호부조회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/female-relief-society-of-nauvoo?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 42장 “어깨를 맞대고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
       }
     ]
   },
@@ -962,6 +1089,11 @@
     "eventIds": [
       "dc-relief-society-organized",
       "dc-emmeline-nauvoo-1844"
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor"
+      }
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor",
     "sources": [
@@ -984,11 +1116,16 @@
       1804,
       1887
     ],
-    "summary": "“시온의 시인”. 나부 상호부조회의 서기였고, 유타에서 와드마다 상호부조회를 세우도록 도왔다.",
+    "summary": "1831년 조셉 스미스를 소개받고 약 4년 뒤 서른한 살에 침례를 받았으며, 성도들의 역사와 믿음을 담은 500여 편의 시를 써 “시온의 시인”으로 알려졌다. 1842년 나부 여성 상호부조회의 서기로서 그 회의록을 기록하고 평원을 건너 가져갔다. 그 회의록은 유타 곳곳에 상호부조회를 조직할 때 표본이 되었고, 그녀는 제2대 본부 상호부조회 회장으로 봉사했다.",
     "eventIds": [
       "eliza-kirtland",
       "dc-relief-society-organized",
       "eliza-relief-society-utah"
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor"
+      }
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor",
     "sources": [
@@ -1003,7 +1140,7 @@
     "nameKo": "메리 필딩 스미스",
     "nameEn": "Mary Fielding Smith",
     "collection": "history",
-    "summary": "캐나다에서 개종한 영국 출신 여성. 하이럼 스미스의 아내이자 조셉 에프 스미스의 어머니.",
+    "summary": "캐나다 토론토 인근에서 1836년 팔리 피 프랫의 설교를 듣고 개종한 영국 출신 여성. 1837년 커틀랜드에서 아내를 잃은 하이럼 스미스와 결혼해 여섯 아이의 어머니가 되었고, 1838년 파웨스트에서 훗날 제6대 교회 회장이 된 조셉 에프 스미스를 낳았다. 1839년 몸이 쇠약한 가운데 갓난아기를 데리고 리버티 감옥에 갇힌 남편을 찾아갔다.",
     "eventIds": [
       "mfs-canada-conversion",
       "mfs-kirtland-marriage",
@@ -1014,11 +1151,20 @@
     "journeyIds": [
       "dc-pratt-canada-mission-1836"
     ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
+      }
+    ],
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor",
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 24장 “진리는 이기리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
       },
       {
         "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
@@ -1043,6 +1189,11 @@
     "eventIds": [
       "dc-book-of-commandments-press"
     ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor"
+      }
+    ],
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor",
     "sources": [
       {
@@ -1065,7 +1216,7 @@
       1908
     ],
     "lifeCirca": true,
-    "summary": "배를 타지 못하자 가족을 이끌고 걸어서 나부에 온 흑인 후기 성도 개척자.",
+    "summary": "코네티컷주의 자유민 흑인 가정에서 태어나 1842–43년 겨울 침례를 받은 후기 성도. 나부로 가는 길에 흑인이라는 이유로 배에 타지 못하자 가족과 함께 나머지 1,300킬로미터를 걸어서 갔고, 나부에서는 조셉과 에머 스미스의 집에서 함께 살았다. 1847년 솔트레이크밸리에 도착했으며, 평생 인종 차별을 겪으면서도 선지자 조셉에 대한 간증을 지켰다.",
     "eventIds": [
       "jmj-wilton-1843",
       "jmj-buffalo-1843",
@@ -1075,6 +1226,11 @@
     ],
     "journeyIds": [
       "jmj-journey-1843"
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      }
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor",
     "sources": [
@@ -1101,13 +1257,18 @@
       1828,
       1921
     ],
-    "summary": "『우먼스 익스포넌트』의 편집장이자 여성 참정권 운동가. 1910년부터 1921년까지 본부 상호부조회 제5대 회장으로 봉사했다.",
+    "summary": "1842년 얼어붙은 개울에서 침례를 받고 1844년 나부에 도착해 선지자 조셉 스미스를 보았다. 1873년부터 40년간 『우먼스 익스포넌트』에 글을 쓰고 편집장으로 일하며 여성들의 글을 실었고, 여성 참정권 운동에도 참여했다. 1910년부터 1921년까지 본부 상호부조회 제5대 회장으로 봉사했다.",
     "eventIds": [
       "dc-emmeline-nauvoo-1844",
       "dc-emmeline-relief-society-1910",
       "dc-women-vote-1870"
     ],
     "journeyIds": [],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      }
+    ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor",
     "sources": [
       {
