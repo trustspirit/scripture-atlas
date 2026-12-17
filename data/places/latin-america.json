@@ -1193,5 +1193,162 @@
       "country": "칠레",
       "note": "후안페르난데스 제도의 중심 섬"
     }
+  },
+  {
+    "id": "bogota",
+    "nameKo": "보고타",
+    "nameEn": "Bogotá",
+    "kind": "city",
+    "coord": [
+      -74.08175,
+      4.60971
+    ],
+    "certainty": "known",
+    "summary": "콜롬비아의 수도.",
+    "background": "안데스산맥 동부의 고원에 자리한 도시다.",
+    "photos": [
+      {
+        "file": "Centro internacional.JPG",
+        "author": "Felipe Restrepo Acosta",
+        "license": "CC BY-SA 3.0",
+        "caption": "보고타 도심"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Bogotá (Q2841)",
+        "url": "https://www.wikidata.org/wiki/Q2841"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 12장 “삶의 완전한 방식”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/12-a-complete-way-of-life?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Colombia Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/colombia/co-chronology?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "보고타",
+      "nameEn": "Bogotá",
+      "country": "콜롬비아"
+    }
+  },
+  {
+    "id": "san-jose-cr",
+    "nameKo": "산호세",
+    "nameEn": "San José, Costa Rica",
+    "kind": "city",
+    "coord": [
+      -84.07961,
+      9.93274
+    ],
+    "certainty": "known",
+    "summary": "코스타리카의 수도.",
+    "background": "코스타리카 중부의 고원 분지에 자리한 도시다. 「성도들」 4권 20장에는 교회가 실무 사무실을 코스타리카 산호세로 옮겼다는 이야기가 나온다.",
+    "photos": [
+      {
+        "file": "Cityscape of San José, Costa Rica (253552473).jpg",
+        "author": "Xlionheartx",
+        "license": "CC BY 3.0",
+        "caption": "산호세 시가지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: San José (Q3070)",
+        "url": "https://www.wikidata.org/wiki/Q3070"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 20장 “놀랍고 경이로운 방법”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/20-marvelous-and-wonderful-way?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Costa Rica Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "산호세",
+      "nameEn": "San José",
+      "country": "코스타리카"
+    }
+  },
+  {
+    "id": "asuncion",
+    "nameKo": "아순시온",
+    "nameEn": "Asunción",
+    "kind": "city",
+    "coord": [
+      -57.63444,
+      -25.28
+    ],
+    "certainty": "known",
+    "summary": "파라과이의 수도.",
+    "background": "파라과이강 동쪽 기슭에 자리한 도시다. 「성도들」 4권 27장에는 얼리드 부부가 아순시온에 도착해 그곳 교회의 성장을 살핀 이야기가 나온다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Asunción (Q2933)",
+        "url": "https://www.wikidata.org/wiki/Q2933"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 27장 “우정의 손”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/27-the-hand-of-friendship?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Paraguay Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/paraguay/py-chronology?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "아순시온",
+      "nameEn": "Asunción",
+      "country": "파라과이"
+    }
+  },
+  {
+    "id": "recife",
+    "nameKo": "헤시피",
+    "nameEn": "Recife",
+    "kind": "city",
+    "coord": [
+      -34.88083,
+      -8.05389
+    ],
+    "certainty": "known",
+    "summary": "브라질 북동부 해안의 도시.",
+    "background": "「성도들」 4권 29장은 헤시피를 브라질 북동부 해안 도시로 소개한다.",
+    "photos": [
+      {
+        "file": "Recife - Início da Avenida Boa Viagem.jpg",
+        "author": "Portal da Copa/ME",
+        "license": "CC BY 3.0 br",
+        "caption": "헤시피 해안"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Recife (Q48344)",
+        "url": "https://www.wikidata.org/wiki/Q48344"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 29장 “하나의 대가족”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 32장 “우리의 힘은 신앙입니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Brazil Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/brazil/br-chronology?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "헤시피",
+      "nameEn": "Recife",
+      "country": "브라질"
+    }
   }
 ]

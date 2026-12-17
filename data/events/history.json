@@ -10218,5 +10218,169 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-3?lang=kor"
       }
     ]
+  },
+  {
+    "id": "dc-alma-richards-1912",
+    "placeId": "stockholm",
+    "collection": "history",
+    "year": [
+      1912,
+      1912
+    ],
+    "title": "스톡홀름 올림픽의 앨마 리차즈",
+    "text": "유타주 남부 패러원 출신의 높이뛰기 선수 앨마 리차즈는 1912년 스웨덴 스톡홀름 올림픽에 출전해 올림픽 기록을 세우며 금메달을 땄다(「성도들」 3권 10장). 스웨덴 연대기는 그날이 7월 8일이었다고 적는다. 미국 신문들은 그를 “몰몬 거인”이라 부르며 그의 종교를 성공의 요인으로 꼽았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Sweden Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-taiwan-missionaries-1956",
+    "placeId": "taipei",
+    "collection": "history",
+    "year": [
+      1956,
+      1956
+    ],
+    "title": "대만의 첫 선교사들",
+    "text": "1956년 6월 3일 대만의 첫 선교사 네 명인 듀앤 더블류 데근, 키스 에이 매드슨, 웰던 제이 키친, 멜빈 시 피시가 홍콩에서 아홉 달 동안 중국어를 공부한 뒤 타이베이에 도착했다. 「성도들」 4권 4장에 따르면 1959년 초에는 선교사 베티 존슨이 상호부조회를 조직하고 타이베이와 섬의 다른 도시들에서 여성 지도자들을 훈련했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: Taiwan Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/taiwan/tw-chronology?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 4장 “교회의 사명”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-colombia-dedication-1966",
+    "placeId": "bogota",
+    "collection": "history",
+    "year": [
+      1966,
+      1966
+    ],
+    "title": "콜롬비아의 헌납",
+    "text": "1966년 5월 11일 십이사도 정원회의 스펜서 더블류 킴볼 장로는 안데스 선교부의 선교사 두 명과 함께 보고타로 가서 콜롬비아에서 정식 전도를 시작하고, 복음 전파를 위해 그 나라를 헌납하고 콜롬비아 지부를 조직했다. 「성도들」 4권 12장도 킴볼 장로가 “선교 사업을 위해 콜롬비아를 헌납”했다고 적는다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: Colombia Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/colombia/co-chronology?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 12장 “삶의 완전한 방식”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/12-a-complete-way-of-life?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-costa-rica-stake-1977",
+    "placeId": "san-jose-cr",
+    "collection": "history",
+    "year": [
+      1977,
+      1977
+    ],
+    "title": "코스타리카의 첫 스테이크",
+    "text": "1977년 1월 20일 코스타리카의 첫 스테이크인 산호세 코스타리카 스테이크가 조직되어 마누엘 나헤라가 회장으로 지지받았다. 스테이크 회원은 3,800명이었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: Costa Rica Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/costa-rica/cr-chronology?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-asuncion-branch-1948",
+    "placeId": "asuncion",
+    "collection": "history",
+    "year": [
+      1948,
+      1948
+    ],
+    "title": "파라과이의 첫 지부",
+    "text": "1948년 7월 26일 아순시온에서 파라과이의 첫 지부가 조직되었고 새뮤얼 제이 스카우슨이 지부 회장이 되었다. 8월 21일에는 카를로스 알베르토 로드리게스가 파라과이에서 처음으로 침례받은 현지 개종자가 되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: Paraguay Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/paraguay/py-chronology?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-helsinki-stake-1977",
+    "placeId": "helsinki",
+    "collection": "history",
+    "year": [
+      1977,
+      1977
+    ],
+    "title": "핀란드의 첫 스테이크",
+    "text": "1977년 10월 16일 핀란드의 첫 스테이크인 헬싱키 핀란드 스테이크가 조직되었고 카리 제이 에이 하이콜라가 회장이 되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: Finland Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/finland/fi-chronology?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-recife-temple-2000",
+    "placeId": "recife",
+    "collection": "history",
+    "year": [
+      2000,
+      2000
+    ],
+    "title": "브라질 헤시피 성전 헌납",
+    "text": "「성도들」 4권 32장에 따르면 2000년 10월 보스턴 성전으로 100개의 성전을 운영한다는 목표를 이룬 두 달 뒤, 힝클리 회장은 브라질 헤시피 성전과 포르투알레그리 성전을 헌납했다. 브라질 연대기는 헤시피 성전 헌납일을 2000년 12월 15일로 적는다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 32장 “우리의 힘은 신앙입니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Brazil Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/brazil/br-chronology?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "dc-walkerfold-1837",
+    "placeId": "walkerfold",
+    "collection": "history",
+    "year": [
+      1837,
+      1837
+    ],
+    "title": "워커폴드 예배당의 히버 시 킴볼",
+    "text": "1837년 침례를 받고 워커폴드의 집으로 돌아온 제네타 리차즈가 부모에게 그 이야기를 하자, 목사인 아버지 존 리차즈는 히버 시 킴볼에게 자기 교회에서 설교해 달라는 편지를 썼다. 히버는 워커폴드 예배당에서 일요일 오전과 오후, 이어 월요일에 설교했고, 사람들은 수요일에도 설교해 달라고 간곡히 부탁했다. 주말까지 히버는 여섯 명에게 침례를 주었다(「성도들」 1권 26장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 26장 “거룩하고 성별된 땅”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor"
+      }
+    ]
   }
 ]

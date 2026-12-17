@@ -2174,5 +2174,45 @@
       "country": "미국",
       "note": "하와이주 마우이군."
     }
+  },
+  {
+    "id": "taipei",
+    "nameKo": "타이베이",
+    "nameEn": "Taipei",
+    "kind": "city",
+    "coord": [
+      121.5625,
+      25.0375
+    ],
+    "certainty": "known",
+    "summary": "대만 북부의 도시.",
+    "background": "대만섬 북부의 분지에 자리한 도시다.",
+    "photos": [
+      {
+        "file": "20260204 Taipei, Taiwan Skyline.jpg",
+        "author": "Heeheemalu",
+        "license": "CC BY-SA 4.0",
+        "caption": "타이베이 시가지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Taipei (Q1867)",
+        "url": "https://www.wikidata.org/wiki/Q1867"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 4장 “교회의 사명”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Taiwan Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/taiwan/tw-chronology?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "타이베이",
+      "nameEn": "Taipei",
+      "country": "대만"
+    }
   }
 ]

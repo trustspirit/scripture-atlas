@@ -2109,5 +2109,116 @@
       "country": "영국",
       "note": "스코틀랜드."
     }
+  },
+  {
+    "id": "stockholm",
+    "nameKo": "스톡홀름",
+    "nameEn": "Stockholm",
+    "kind": "city",
+    "coord": [
+      18.06861,
+      59.32944
+    ],
+    "certainty": "known",
+    "summary": "스웨덴의 수도.",
+    "background": "스웨덴 동부, 발트해로 이어지는 물가에 자리한 도시다.",
+    "photos": [
+      {
+        "file": "Stockholm gamlastan etc.jpg",
+        "author": "JZ",
+        "license": "CC BY-SA 3.0",
+        "caption": "스톡홀름 구시가지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Stockholm (Q1754)",
+        "url": "https://www.wikidata.org/wiki/Q1754"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: Sweden Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/sweden/se-chronology?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "스톡홀름",
+      "nameEn": "Stockholm",
+      "country": "스웨덴"
+    }
+  },
+  {
+    "id": "helsinki",
+    "nameKo": "헬싱키",
+    "nameEn": "Helsinki",
+    "kind": "city",
+    "coord": [
+      24.9375,
+      60.17083
+    ],
+    "certainty": "known",
+    "summary": "핀란드의 수도.",
+    "background": "핀란드 남부, 핀란드만에 면한 도시다.",
+    "photos": [
+      {
+        "file": "Helsinki Lutheran Cathedral (panoraamanäköala)-2 (säätö).jpg",
+        "author": "Old Pionear",
+        "license": "CC BY-SA 4.0",
+        "caption": "헬싱키 대성당"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Helsinki (Q1757)",
+        "url": "https://www.wikidata.org/wiki/Q1757"
+      },
+      {
+        "label": "교회 · 세계사: Finland Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/finland/fi-chronology?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "헬싱키",
+      "nameEn": "Helsinki",
+      "country": "핀란드"
+    }
+  },
+  {
+    "id": "walkerfold",
+    "nameKo": "워커폴드",
+    "nameEn": "Walkerfold, Lancashire",
+    "kind": "site",
+    "coord": [
+      -2.50043,
+      53.87113
+    ],
+    "certainty": "probable",
+    "certaintyNote": "「성도들」 1권 25장은 프레스턴에서 약 24킬로미터 거리의 작은 시골 마을이라고만 적는다. 좌표는 OpenStreetMap에 Walker Fold(랭커셔 리블밸리, 체이글리)로 표시된 곳이다.",
+    "summary": "영국 랭커셔 프레스턴 근처의 작은 시골 마을. 제네타 리차즈의 고향.",
+    "background": "「성도들」 1권 25장은 워커폴드를 높은 굴뚝과 복잡한 거리의 프레스턴에서 약 24킬로미터 떨어진 작은 시골 마을로 소개한다. 제네타 리차즈의 아버지 존 리차즈는 이 마을 예배당에서 40년 넘게 설교해 온 목사였다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenStreetMap: Walker Fold, Ribble Valley",
+        "url": "https://www.openstreetmap.org/way/1418729918"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 26장 “거룩하고 성별된 땅”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "워커폴드",
+      "nameEn": "Walker Fold",
+      "country": "영국",
+      "note": "잉글랜드 랭커셔 리블밸리."
+    }
   }
 ]

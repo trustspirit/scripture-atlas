@@ -547,7 +547,8 @@
       "far-west-mo",
       "fox-islands-me",
       "connecticut",
-      "maine"
+      "maine",
+      "walkerfold"
     ],
     "summary": "영국에서 개종자가 늘어나는 동안, 조셉과 시드니는 1838년 1월 커틀랜드를 떠나 파웨스트로 향한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor",
@@ -569,7 +570,8 @@
     ],
     "placeIds": [
       "far-west-mo",
-      "adam-ondi-ahman"
+      "adam-ondi-ahman",
+      "walkerfold"
     ],
     "summary": "1838년 3월 조셉이 파웨스트에 도착하고, 6월 아담-온다이-아만에 시온의 새 스테이크가 조직된다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor",
@@ -2249,7 +2251,8 @@
     "placeIds": [
       "colonia-juarez",
       "colonia-dublan",
-      "el-paso-tx"
+      "el-paso-tx",
+      "stockholm"
     ],
     "summary": "멕시코 혁명 속에서 정착지의 성도들이 열차를 타고 엘패소로 피난한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor",
@@ -2770,7 +2773,9 @@
     ],
     "placeIds": [
       "zelwagi",
-      "berlin"
+      "berlin",
+      "stockholm",
+      "rotterdam"
     ],
     "summary": "에즈라 태프트 벤슨 장로가 전쟁으로 폐허가 된 유럽을 다니며 성도들에게 구호품을 전한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor",
@@ -3031,7 +3036,8 @@
       "chile",
       "montevideo",
       "joinville",
-      "sao-paulo"
+      "sao-paulo",
+      "taipei"
     ],
     "summary": "1959년 스펜서 더블류 킴볼 장로 부부가 리우데자네이루에서 시작해 두 달 동안 남미 선교부들을 순방하고 상파울루에서 밀톤 카마르고를 축복한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/04-the-mission-of-the-church?lang=kor",
@@ -3101,7 +3107,8 @@
     ],
     "placeIds": [
       "salt-lake-valley",
-      "new-york-city"
+      "new-york-city",
+      "recife"
     ],
     "summary": "솔트레이크시티에서 NAACP가 시위를 준비하고, 브라질의 엘리오 카마르고는 곳곳을 다니며, 상호부조회는 뉴욕 세계 박람회에 참여한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/07-children-of-the-same-god?lang=kor",
@@ -3217,7 +3224,8 @@
     "placeIds": [
       "salt-lake-valley",
       "osaka",
-      "nigeria"
+      "nigeria",
+      "bogota"
     ],
     "summary": "맥케이 회장이 서거하고, 오사카 박람회 교회관에서 야마시타 가즈히코가 복음을 만나며, 나이지리아의 앤서니 오비나가 교회에 편지를 쓴다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/12-a-complete-way-of-life?lang=kor",
@@ -3396,7 +3404,8 @@
       1980
     ],
     "placeIds": [
-      "mount-of-olives"
+      "mount-of-olives",
+      "san-jose-cr"
     ],
     "summary": "1979년 10월 24일 스펜서 더블류 킴볼 회장이 감람 산의 올슨 하이드 기념 공원을 헌납한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/20-marvelous-and-wonderful-way?lang=kor",
@@ -3561,7 +3570,8 @@
       "hong-kong",
       "kolwezi",
       "mistolar",
-      "carthage-il"
+      "carthage-il",
+      "asuncion"
     ],
     "summary": "홍콩 성전 부지가 정해지고, 콜웨지의 윌리 비넨은 진로를 고민하며, 미스톨라르의 니바클레족 성도들이 도움을 받고, 카테지에서 순교 150주년을 기린다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/27-the-hand-of-friendship?lang=kor",
@@ -3584,7 +3594,8 @@
     "placeIds": [
       "luputa",
       "kolwezi",
-      "kinshasa"
+      "kinshasa",
+      "taipei"
     ],
     "summary": "1995년 루푸타의 윌리 비넨이 피난한 성도들이 모아 둔 십일조를 들고 기차로 나흘을 가서 콜웨지에서 선교부 회장에게 전한다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor",
@@ -3608,7 +3619,8 @@
       "iloilo",
       "santiago",
       "hong-kong",
-      "colonia-juarez"
+      "colonia-juarez",
+      "recife"
     ],
     "summary": "일로일로의 마리단 솔레스타가 상호부조회를 이끌고, 홍콩 성전이 헌납되며, 힝클리 회장은 콜로니아후아레스 방문 뒤 새 성전의 평면도를 그린다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/29-one-great-family?lang=kor",
@@ -3679,7 +3691,8 @@
       "salt-lake-valley",
       "santiago",
       "iloilo",
-      "new-york-city"
+      "new-york-city",
+      "recife"
     ],
     "summary": "프리드먼 은행 기록이 공개되고, 산티아고의 베로니카 콘트레라스와 일로일로의 세브 솔레스타가 봉사하며, 2001년 9월 11일 테러가 일어난다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor",
