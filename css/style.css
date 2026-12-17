@@ -99,7 +99,10 @@ a { color: inherit; }
 .disp { display: inline-block; padding: 0 5px; border: 1px dashed var(--ink); font-size: 12px; font-weight: 700; line-height: 18px; white-space: nowrap; }
 
 /* ================= frame ================= */
-#app { display: grid; grid-template-rows: var(--top-h) 1fr; height: 100%; }
+/* Home-screen app on iOS draws under the status bar and home indicator (viewport-fit=cover): keep that strip
+   solid paper so the status bar never blurs map content through it (owner, iOS 26 standalone). */
+:root { --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); }
+#app { display: grid; grid-template-rows: var(--top-h) 1fr; height: 100%; box-sizing: border-box; padding-top: var(--sat); padding-bottom: var(--sab); }
 #stage { position: relative; overflow: hidden; min-height: 0; }
 #map { position: absolute; inset: 0; }
 
@@ -768,9 +771,10 @@ html[data-place] .atl-attrib { max-width: max(200px, calc(100vw - var(--index-w)
 @media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
   body { font-size: 15px; }
   #app { display: block; }
-  #stage { position: fixed; inset: 0; }
+  #app { padding: 0; }
+  #stage { position: fixed; inset: var(--sat) 0 var(--sab) 0; }
   /* one 50px row: 목록, mark, search, (cancel while searching) */
-  #topbar { position: absolute; left: 0; right: 0; top: 0; height: 50px; padding: 0 10px; gap: 8px; align-items: center; z-index: 20; box-shadow: none; }
+  #topbar { position: absolute; left: 0; right: 0; top: var(--sat); height: 50px; padding: 0 10px; gap: 8px; align-items: center; z-index: 20; box-shadow: none; }
   .brand { width: auto; padding: 0; gap: 0; }
   /* owner: the bare hamburger, no label and no frame (aria-label 「목록」 names it) */
   .list-btn { display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; margin-left: -8px; padding: 0; border: 0; background: none; color: var(--ink); }
@@ -1010,7 +1014,7 @@ html[data-place] .atl-attrib { max-width: max(200px, calc(100vw - var(--index-w)
 /* the live region holding the bar sits right after the top bar in the DOM (tab order) but out of the grid */
 .update-live { position: fixed; top: 0; left: 0; z-index: 40; width: 0; height: 0; } /* fixed = its own stacking context: lift it above the stage */
 /* a plate label: paper, ink hairline with a second rule outside, square corners, no shadow */
-.update-bar { position: fixed; left: 50%; top: calc(var(--top-h) + 14px); transform: translateX(-50%); z-index: 40; display: flex; align-items: center; gap: 4px;
+.update-bar { position: fixed; left: 50%; top: calc(var(--sat) + var(--top-h) + 14px); transform: translateX(-50%); z-index: 40; display: flex; align-items: center; gap: 4px;
   max-width: calc(100vw - 24px); padding: 4px 4px 4px 14px; background: var(--paper); border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 2px;
   font-size: 14px; font-weight: 600; white-space: nowrap; }
 .update-bar__t { margin-right: 6px; }
