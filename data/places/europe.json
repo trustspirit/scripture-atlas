@@ -2220,5 +2220,194 @@
       "country": "영국",
       "note": "잉글랜드 랭커셔 리블밸리."
     }
+  },
+  {
+    "id": "tirley",
+    "nameKo": "털리",
+    "nameEn": "Tirley",
+    "kind": "city",
+    "coord": [
+      -2.24,
+      51.95
+    ],
+    "certainty": "known",
+    "summary": "선교사들이 메리 앤 데이비스와 남편 존의 집에서 복음을 가르친 잉글랜드 서부의 시골 마을. 1841년 봄 남편을 잃은 메리 앤은 나부로 떠났다.",
+    "background": "잉글랜드 서부 글로스터셔의 작은 농촌 마을이다. 「성도들」 1권 36장에 따르면 1841년 무렵 선교사가 들어간 지 4년 만에 영국과 스코틀랜드의 성도는 6천 명을 넘었고, 사도들은 그해 봄 많은 영국 성도를 데리고 나부로 돌아가겠다고 발표했다.",
+    "photos": [
+      {
+        "file": "Old chapel for sale in Tirley - geograph.org.uk - 698724.jpg",
+        "author": "Pauline Eccles",
+        "license": "CC BY-SA 2.0",
+        "caption": "털리 마을의 옛 예배당"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 36장 “그들이 집합하게 하소서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/36-incline-them-to-gather?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Tirley (Q7809238)",
+        "url": "https://www.wikidata.org/wiki/Q7809238"
+      }
+    ],
+    "modern": {
+      "nameKo": "털리",
+      "nameEn": "Tirley",
+      "country": "영국",
+      "note": "잉글랜드 글로스터셔."
+    }
+  },
+  {
+    "id": "the-hague",
+    "nameKo": "헤이그",
+    "nameEn": "The Hague",
+    "kind": "city",
+    "coord": [
+      4.31,
+      52.08
+    ],
+    "certainty": "known",
+    "summary": "제2차 세계 대전 때 하나와 피터 플람 가족이 살던 네덜란드의 도시. 1947년 네덜란드 성도들이 독일 성도들에게 보낼 감자를 이곳에서 실었다.",
+    "background": "네덜란드 서부 북해 가까이 있는 도시로, 네덜란드 정부가 자리한 곳이다. 「성도들」 3권 28장에 따르면 제2차 세계 대전 중 나치 독일은 중립국이던 네덜란드를 침공해 점령했고, 점령군은 성도들의 모임을 허락했지만 나치 관리들이 모임에서 하는 말을 들을 수 있게 했다.",
+    "photos": [
+      {
+        "file": "The Hague Montage 2021.png",
+        "author": "Ætoms",
+        "license": "CC BY-SA 4.0",
+        "caption": "헤이그의 여러 건물과 거리"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 28장 “우리의 단합된 노력”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/28-our-united-efforts?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 32장 “형제와 자매”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: The Hague (Q36600)",
+        "url": "https://www.wikidata.org/wiki/Q36600"
+      }
+    ],
+    "modern": {
+      "nameKo": "헤이그",
+      "nameEn": "The Hague",
+      "country": "네덜란드",
+      "note": "남홀란트주."
+    }
+  },
+  {
+    "id": "stalag-371",
+    "nameKo": "스탈라그 371",
+    "nameEn": "Stalag 371 (Stanislau)",
+    "kind": "site",
+    "coord": [
+      24.700763,
+      48.908609
+    ],
+    "certainty": "known",
+    "summary": "제2차 세계 대전 때 피터 플람 등 네덜란드 장교들이 갇혔던 나치 점령하 우크라이나의 포로수용소.",
+    "background": "나치 독일이 당시 스타니슬라우(오늘날 우크라이나 이바노프란키우스크)에 둔 전쟁 포로수용소다. 「성도들」 3권 28장에 따르면 네덜란드 장교 포로들은 독일 뉘른베르크의 랑바서 수용소를 거쳐 이곳으로 옮겨졌고, 막사는 차가운 석조 건물이었다.",
+    "photos": [
+      {
+        "file": "Сталаг 371.jpg",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "caption": "스탈라그 371을 담은 옛 엽서"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 28장 “우리의 단합된 노력”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/28-our-united-efforts?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Stalag 371 Stanislau (Q2653504)",
+        "url": "https://www.wikidata.org/wiki/Q2653504"
+      }
+    ],
+    "modern": {
+      "nameKo": "이바노프란키우스크",
+      "nameEn": "Ivano-Frankivsk",
+      "country": "우크라이나",
+      "note": "당시 이름 스타니슬라우."
+    }
+  },
+  {
+    "id": "haag-am-hausruck",
+    "nameKo": "하그 암 하우스호크",
+    "nameEn": "Haag am Hausruck",
+    "kind": "city",
+    "coord": [
+      13.642222,
+      48.185556
+    ],
+    "certainty": "known",
+    "summary": "1947년 7월 전쟁 뒤 처음으로 오스트리아 전역의 성도들이 함께 모인 마을.",
+    "background": "오스트리아 북부 오버외스터라이히주의 작은 마을로, 빈에서 서쪽으로 약 225킬로미터 떨어져 있다. 1902년 오스트리아의 첫 지부가 이 근처에서 조직되었다.",
+    "photos": [
+      {
+        "file": "Haaghausruck ortsplatz.jpg",
+        "author": "Dergreg",
+        "license": "CC BY-SA 2.5",
+        "caption": "하그 암 하우스호크 마을 광장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 32장 “형제와 자매”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Haag am Hausruck (Q669595)",
+        "url": "https://www.wikidata.org/wiki/Q669595"
+      }
+    ],
+    "modern": {
+      "nameKo": "하그 암 하우스호크",
+      "nameEn": "Haag am Hausruck",
+      "country": "오스트리아",
+      "note": "오버외스터라이히주. 「성도들」 3권 32장의 표기를 따랐다(하우스루크로도 적는다)."
+    }
+  },
+  {
+    "id": "amsterdam",
+    "nameKo": "암스테르담",
+    "nameEn": "Amsterdam",
+    "kind": "city",
+    "coord": [
+      4.883333,
+      52.366667
+    ],
+    "certainty": "known",
+    "summary": "제2차 세계 대전 뒤 피터 플람이 지부를 이끌며 성도들과 함께 감자를 기른 네덜란드의 수도.",
+    "background": "네덜란드의 수도로, 운하가 도시를 둘러싸고 있다. 「성도들」 3권 32장에 따르면 5년간의 나치 점령이 끝난 뒤에도 네덜란드는 비참한 상황이었고, 전쟁 중 20만 명이 넘는 네덜란드 사람이 목숨을 잃었다.",
+    "photos": [
+      {
+        "file": "Amsterdam Canals - July 2006.jpg",
+        "author": "Diliff",
+        "license": "CC BY 2.5",
+        "caption": "암스테르담의 운하"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 32장 “형제와 자매”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/32-brothers-and-sisters?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Amsterdam (Q727)",
+        "url": "https://www.wikidata.org/wiki/Q727"
+      }
+    ],
+    "modern": {
+      "nameKo": "암스테르담",
+      "nameEn": "Amsterdam",
+      "country": "네덜란드",
+      "note": "북홀란트주."
+    }
   }
 ]

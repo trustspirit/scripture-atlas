@@ -1350,5 +1350,75 @@
       "nameEn": "Recife",
       "country": "브라질"
     }
+  },
+  {
+    "id": "san-marcos-hidalgo",
+    "nameKo": "산마르코스",
+    "nameEn": "San Marcos, Hidalgo",
+    "kind": "city",
+    "coord": [
+      -99.33688,
+      20.02812
+    ],
+    "certainty": "known",
+    "summary": "몬로이 가족이 살며 지부를 이끈 멕시코 이달고주의 마을. 멕시코 혁명의 혼란 속에서 지부 회장 라파엘 몬로이가 반군에게 처형되었다.",
+    "background": "멕시코 중부 이달고주 메스키탈 골짜기의 마을로, 오늘날 툴라데아옌데 시에 속한다. 「성도들」 3권 11장에 따르면 멕시코 혁명 동안 이 일대에서는 에밀리아노 사파타의 추종자들과 베누스티아노 카란사의 세력이 여러 달 동안 싸웠고, 그 전까지 산마르코스는 폭력 사태로 쫓겨난 성도들의 피난처였다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 10장 “힘을 주시기를”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/10-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 11장 “너무도 무거운”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/11-too-heavy?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: San Marcos (Hidalgo) (스페인어)",
+        "url": "https://es.wikipedia.org/wiki/San_Marcos_(Hidalgo)"
+      }
+    ],
+    "modern": {
+      "nameKo": "산마르코스",
+      "nameEn": "San Marcos",
+      "country": "멕시코",
+      "note": "이달고주 툴라데아옌데 시."
+    }
+  },
+  {
+    "id": "ponce",
+    "nameKo": "폰세",
+    "nameEn": "Ponce",
+    "kind": "city",
+    "coord": [
+      -66.613611,
+      18.010833
+    ],
+    "certainty": "known",
+    "summary": "셀리아가 살며 와드 모임에서 퀼트를 가르친 푸에르토리코 남부 해안의 도시.",
+    "background": "카리브해 푸에르토리코섬 남부 해안의 도시다. 「성도들」 4권 28장에 따르면 선교사들은 1960년대부터 푸에르토리코와 나중에는 도미니카공화국에서 봉사했고, 이 무렵 두 곳에는 수만 명의 성도가 있었다.",
+    "photos": [
+      {
+        "file": "Ciudad de Ponce, Puerto Rico, vista desde el Hotel Ponce Holiday Inn, mirando al este (DSC02782D).jpg",
+        "author": "Carmelo Ruro",
+        "license": "CC BY-SA 2.0",
+        "caption": "동쪽에서 바라본 폰세 시가지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Ponce (Q864024)",
+        "url": "https://www.wikidata.org/wiki/Q864024"
+      }
+    ],
+    "modern": {
+      "nameKo": "폰세",
+      "nameEn": "Ponce",
+      "country": "푸에르토리코 (미국령)"
+    }
   }
 ]
