@@ -2219,5 +2219,528 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
       }
     ]
+  },
+  {
+    "id": "cauda",
+    "nameKo": "가우다",
+    "nameEn": "Cauda (Clauda)",
+    "kind": "region",
+    "coord": [
+      24.083333,
+      34.833333
+    ],
+    "certainty": "known",
+    "summary": "그레데 남쪽 바다의 작은 섬.",
+    "background": "가우다는 크레타 섬 남서쪽 바다에 있는 작은 섬이다. OpenBible은 오늘날의 가우도스 섬으로 본다.",
+    "photos": [
+      {
+        "file": "Gavdos Potamos,.jpg",
+        "author": "Eneas_Ts",
+        "license": "CC BY-SA 4.0",
+        "caption": "가우도스 섬의 해변"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "가우도스 섬",
+      "nameEn": "Gavdos",
+      "country": "그리스",
+      "note": "크레타 섬 남쪽 바다."
+    }
+  },
+  {
+    "id": "cenchreae",
+    "nameKo": "겐그레아",
+    "nameEn": "Cenchreae",
+    "kind": "city",
+    "coord": [
+      22.996816,
+      37.884335
+    ],
+    "certainty": "known",
+    "summary": "고린도 지협 동쪽의 항구.",
+    "background": "성경 사전은 고린도가 펠로폰네소스와 그리스 본토를 잇는 지협에 있어 동쪽과 서쪽에 모두 항구를 두었다고 설명한다. OpenBible은 겐그레아를 지협 동쪽 사로니코스 만 연안의 케흐리에스 유적으로 본다.",
+    "photos": [
+      {
+        "file": "Ancient Kechries on January 10, 2020.jpg",
+        "author": "George E. Koronaios",
+        "license": "CC BY-SA 4.0",
+        "caption": "케흐리에스(겐그레아)의 옛 항구 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Corinth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/corinth?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 로마서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "케흐리에스 (유적)",
+      "nameEn": "Kechries",
+      "country": "그리스",
+      "note": "코린토스 동쪽, 사로니코스 만 연안."
+    }
+  },
+  {
+    "id": "nicopolis",
+    "nameKo": "니고볼리",
+    "nameEn": "Nicopolis",
+    "kind": "city",
+    "coord": [
+      20.73736,
+      39.023485
+    ],
+    "certainty": "probable",
+    "certaintyNote": "본문은 어느 지방의 니고볼리인지 밝히지 않는다(딛 3:12). OpenBible은 그리스 서북부 에피로스의 니코폴리스로 본다.",
+    "summary": "바울이 겨울을 지내려 한 성.",
+    "background": "OpenBible은 디도서의 니고볼리를 그리스 서북부, 오늘날 프레베자 북쪽의 니코폴리스 유적으로 본다.",
+    "photos": [
+      {
+        "file": "Αρχαία Νικόπολη. Θέατρο Οκταβιανού. - panoramio.jpg",
+        "author": "Spiros Baracos",
+        "license": "CC BY-SA 3.0",
+        "caption": "니코폴리스 유적의 극장"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 디도서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/titus/3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "니코폴리스 (유적)",
+      "nameEn": "Nicopolis",
+      "country": "그리스",
+      "note": "프레베자 북쪽."
+    }
+  },
+  {
+    "id": "cyrene",
+    "nameKo": "구레네",
+    "nameEn": "Cyrene",
+    "kind": "city",
+    "collection": "nt",
+    "coord": [
+      21.851229,
+      32.820946
+    ],
+    "certainty": "known",
+    "summary": "북아프리카 리비아 해안의 성읍. 예수의 십자가를 진 시몬의 고향.",
+    "background": "성경 사전은 구레네를 큰 유대인 거류지가 있던 북아프리카 리비아 해안의 성읍으로 설명한다. 오순절에 예루살렘에 와 있던 사람들 가운데 구레네에 가까운 리비야 여러 지방에서 온 사람들이 있었고(행 2:10), 구레네 사람 몇은 안디옥에서 헬라인에게도 주 예수를 전파했다(행 11:20).",
+    "photos": [
+      {
+        "file": "Cyrene view.jpg",
+        "author": "joepyrek",
+        "license": "CC BY-SA 2.0",
+        "caption": "키레네 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Cyrene",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cyrene?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키레네 유적 (샤하트)",
+      "nameEn": "Cyrene (Shahhat)",
+      "country": "리비아"
+    }
+  },
+  {
+    "id": "samothrace",
+    "nameKo": "사모드라게",
+    "nameEn": "Samothrace",
+    "kind": "region",
+    "coord": [
+      25.583333,
+      40.45
+    ],
+    "certainty": "known",
+    "summary": "에게 해 북쪽의 섬. 바울이 드로아에서 마게도냐로 건너가며 지난 곳.",
+    "background": "사모드라게는 에게 해 북쪽의 섬으로, 교회 성경 지도 13에 표시되어 있다. OpenBible은 오늘날의 사모트라키 섬으로 본다.",
+    "photos": [
+      {
+        "file": "Samothrakiroad.jpg",
+        "author": "Angelos Konstantinidis",
+        "license": "CC BY 4.0",
+        "caption": "사모트라키 섬의 산"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "사모트라키 섬",
+      "nameEn": "Samothraki",
+      "country": "그리스"
+    }
+  },
+  {
+    "id": "neapolis",
+    "nameKo": "네압볼리",
+    "nameEn": "Neapolis",
+    "kind": "city",
+    "coord": [
+      24.415,
+      40.935
+    ],
+    "certainty": "known",
+    "summary": "빌립보의 항구. 바울이 마게도냐에 처음 상륙한 곳.",
+    "background": "OpenBible은 네압볼리를 빌립보 남동쪽 해안의 오늘날 카발라로 본다.",
+    "photos": [
+      {
+        "file": "Kavala from fortress 02.jpg",
+        "author": "Explorer1940",
+        "license": "CC BY-SA 4.0",
+        "caption": "요새에서 내려다본 카발라(네압볼리)"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "카발라",
+      "nameEn": "Kavala",
+      "country": "그리스"
+    }
+  },
+  {
+    "id": "assos",
+    "nameKo": "앗소",
+    "nameEn": "Assos",
+    "kind": "city",
+    "coord": [
+      26.336667,
+      39.490556
+    ],
+    "certainty": "known",
+    "summary": "드로아 남쪽 해안의 항구 도시.",
+    "background": "OpenBible은 앗소를 드로아 남쪽, 오늘날 튀르키예 해안의 아소스 유적으로 본다.",
+    "photos": [
+      {
+        "file": "Assos.jpg",
+        "author": "Gregorof at English Wikipedia",
+        "license": "CC BY-SA 2.5",
+        "caption": "아소스 유적"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "아소스 (유적)",
+      "nameEn": "Assos (Behramkale)",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "mitylene",
+    "nameKo": "미둘레네",
+    "nameEn": "Mitylene",
+    "kind": "city",
+    "coord": [
+      26.547048,
+      39.110475
+    ],
+    "certainty": "known",
+    "summary": "레스보스 섬의 항구 도시.",
+    "background": "OpenBible은 미둘레네를 레스보스 섬 동쪽 해안의 오늘날 미틸리니로 본다.",
+    "photos": [
+      {
+        "file": "ΑΡΧΑΙΟ ΘΕΑΤΡΟ ΜΥΤΙΛΗΝΗΣ.jpg",
+        "author": "ProtecTOR",
+        "license": "CC BY-SA 4.0",
+        "caption": "미틸리니의 고대 극장"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "미틸리니",
+      "nameEn": "Mytilene",
+      "country": "그리스",
+      "note": "레스보스 섬."
+    }
+  },
+  {
+    "id": "chios",
+    "nameKo": "기오",
+    "nameEn": "Chios",
+    "kind": "region",
+    "coord": [
+      26.1375,
+      38.3725
+    ],
+    "certainty": "known",
+    "summary": "에게 해 동쪽, 소아시아 해안 앞의 섬.",
+    "background": "기오는 소아시아 해안 가까이 있는 에게 해의 섬으로, 교회 성경 지도 13에 표시되어 있다. OpenBible은 오늘날의 히오스 섬으로 본다.",
+    "photos": [
+      {
+        "file": "Chios-town.jpg",
+        "author": "AlekH at English Wikipedia",
+        "license": "CC BY 3.0",
+        "caption": "히오스 섬의 시가"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "히오스 섬",
+      "nameEn": "Chios",
+      "country": "그리스"
+    }
+  },
+  {
+    "id": "samos",
+    "nameKo": "사모",
+    "nameEn": "Samos",
+    "kind": "region",
+    "coord": [
+      26.8333,
+      37.75
+    ],
+    "certainty": "known",
+    "summary": "에베소 남서쪽 바다의 섬.",
+    "background": "사모는 에베소와 밀레도 앞바다, 소아시아 해안 가까이 있는 섬이다. OpenBible은 오늘날의 사모스 섬으로 본다.",
+    "photos": [
+      {
+        "file": "Near Mikro Seitani. - panoramio.jpg",
+        "author": "Bob&Anne Powell",
+        "license": "CC BY-SA 3.0",
+        "caption": "사모스 섬의 해안"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "사모스 섬",
+      "nameEn": "Samos",
+      "country": "그리스"
+    }
+  },
+  {
+    "id": "cos",
+    "nameKo": "고스",
+    "nameEn": "Cos",
+    "kind": "region",
+    "coord": [
+      27.110278,
+      36.815278
+    ],
+    "certainty": "known",
+    "summary": "밀레도 남쪽 바다의 섬.",
+    "background": "OpenBible은 고스를 소아시아 서남쪽 해안 앞바다의 오늘날 코스 섬으로 본다.",
+    "photos": [
+      {
+        "file": "Kos isthmos01.JPG",
+        "author": "Tedmek",
+        "license": "CC BY-SA 3.0",
+        "caption": "코스 섬의 만"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "코스 섬",
+      "nameEn": "Kos",
+      "country": "그리스"
+    }
+  },
+  {
+    "id": "rhodes",
+    "nameKo": "로도",
+    "nameEn": "Rhodes",
+    "kind": "region",
+    "coord": [
+      28.2109,
+      36.4402
+    ],
+    "certainty": "known",
+    "summary": "소아시아 서남쪽 끝 앞바다의 섬.",
+    "background": "로도는 소아시아 서남쪽 끝 앞바다의 섬으로, 교회 성경 지도 13에 표시되어 있다. OpenBible은 지도의 점을 섬 북쪽 끝의 로도스 시에 둔다.",
+    "photos": [
+      {
+        "file": "Temple of Apollo, Rhodes 01.jpg",
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0",
+        "caption": "로도스 아크로폴리스의 아폴론 신전"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "로도스 섬",
+      "nameEn": "Rhodes",
+      "country": "그리스"
+    }
+  },
+  {
+    "id": "patara",
+    "nameKo": "바다라",
+    "nameEn": "Patara",
+    "kind": "city",
+    "coord": [
+      29.314167,
+      36.260278
+    ],
+    "certainty": "known",
+    "summary": "루기아 해안의 항구 도시.",
+    "background": "OpenBible은 바다라를 소아시아 남서쪽 루기아 해안, 오늘날 튀르키예의 파타라 유적으로 본다.",
+    "photos": [
+      {
+        "file": "Patara Main Avenue 2019.jpg",
+        "author": "Bjørn Christian Tørrissen",
+        "license": "CC BY-SA 4.0",
+        "caption": "파타라 유적의 큰길"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "파타라 (유적)",
+      "nameEn": "Patara",
+      "country": "튀르키예"
+    }
   }
 ]
