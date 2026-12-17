@@ -845,5 +845,130 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/sacred-music-gospel-study-resource-pilot/1001-come-thou-fount-of-every-blessing?lang=eng"
       }
     ]
+  },
+  {
+    "id": "angels-we-have-heard-on-high",
+    "titleKo": "천사들의 노래가",
+    "titleEn": "Angels We Have Heard on High",
+    "numbers": {
+      "ko": 125
+    },
+    "author": "프랑스 캐럴(1862년경)",
+    "composer": "프랑스 캐럴",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/angels-we-have-heard-on-high?lang=kor",
+    "places": [
+      {
+        "placeId": "bethlehem",
+        "kind": "setting",
+        "note": "3절 “베들레헴 달려가 나신 아기 예수께” (누가복음 2:8–20)"
+      }
+    ],
+    "story": "한밤중에 양떼를 지키던 목자들이 천사들의 노래를 듣고 베들레헴으로 달려가 아기 예수께 경배하는 장면을 노래한다. 찬송가 면은 가사를 1862년경의 프랑스 캐럴로 밝히며 누가복음 2:8–20을 함께 든다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 125장 “천사들의 노래가”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/angels-we-have-heard-on-high?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "oh-come-all-ye-faithful",
+    "titleKo": "주 믿는 신도여",
+    "titleEn": "Oh, Come, All Ye Faithful",
+    "numbers": {
+      "ko": 127
+    },
+    "author": "John F. Wade(추정), Frederick Oakeley 역",
+    "composer": "John F. Wade(추정)",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/oh-come-all-ye-faithful?lang=kor",
+    "places": [
+      {
+        "placeId": "bethlehem",
+        "kind": "setting",
+        "note": "1절 “곧 벧레헴 성내에 가–보세” (누가복음 2:8–20)"
+      }
+    ],
+    "story": "신도들에게 베들레헴으로 가서 구유에 누이신 아기를 보고 엎드려 경배하자고 부르는 성탄 찬송이다. 찬송가 면은 작사와 작곡을 존 에프 웨이드의 것으로 추정하며 누가복음 2:8–20을 함께 든다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 127장 “주 믿는 신도여”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/oh-come-all-ye-faithful?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hark-the-herald-angels-sing",
+    "titleKo": "천사 찬송하기를",
+    "titleEn": "Hark! the Herald Angels Sing",
+    "numbers": {
+      "ko": 133
+    },
+    "author": "Charles Wesley",
+    "composer": "Felix Mendelssohn",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/hark-the-herald-angels-sing?lang=kor",
+    "places": [
+      {
+        "placeId": "bethlehem",
+        "kind": "setting",
+        "note": "1절 “벧레헴에 나신 주” (누가복음 2:8–14)"
+      }
+    ],
+    "story": "찰스 웨슬리의 가사에 펠릭스 멘델스존의 곡을 붙인 성탄 찬송으로, 천사들과 함께 베들레헴에 나신 구주께 영광을 돌리자고 노래한다. 찬송가 면은 누가복음 2:8–14와 제 3 니파이 25:2를 함께 든다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 133장 “천사 찬송하기를”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/hark-the-herald-angels-sing?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "in-memory-of-the-crucified",
+    "titleKo": "십자가에 달리신 주",
+    "titleEn": "In Memory of the Crucified",
+    "numbers": {
+      "ko": 108
+    },
+    "author": "Frank I. Kooyman",
+    "composer": "Alexander Schreiner",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/in-memory-of-the-crucified?lang=kor",
+    "places": [
+      {
+        "placeId": "gethsemane",
+        "kind": "setting",
+        "note": "2절 “겟세마네 동산에서 두렴 없이 쓴잔 들고” (교리와 성약 19:18–19)"
+      }
+    ],
+    "story": "성찬 찬송으로, 겟세마네 동산에서 쓴 잔을 드시고 갈보리 십자가에 달리신 구주를 기억하자고 노래한다. 찬송가 면은 1948년 프랭크 아이 쿠이먼의 가사와 알렉산더 슈라이너의 곡이며 교리와 성약 20:75와 19:18–19를 함께 든다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 108장 “십자가에 달리신 주”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/in-memory-of-the-crucified?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "where-can-i-turn-for-peace",
+    "titleKo": "내 평안 어디서 찾을 수 있나",
+    "titleEn": "Where Can I Turn for Peace?",
+    "numbers": {
+      "ko": 62
+    },
+    "author": "Emma Lou Thayne",
+    "composer": "Joleen C. Meredith",
+    "url": "https://www.churchofjesuschrist.org/study/manual/hymns/where-can-i-turn-for-peace?lang=kor",
+    "places": [
+      {
+        "placeId": "gethsemane",
+        "kind": "setting",
+        "note": "3절 “겟세마네 구주 나의 친구”"
+      }
+    ],
+    "story": "번민 속에서 평안을 어디서 찾을지 묻다가 겟세마네의 구주께서 친구가 되어 주신다고 답하는 찬송이다. 찬송가 면은 1973년 에마 루 테인의 가사와 졸린 시 메러디스의 곡이며 요한복음 14:27을 함께 든다.",
+    "sources": [
+      {
+        "label": "교회 · 찬송가 62장 “내 평안 어디서 찾을 수 있나”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/hymns/where-can-i-turn-for-peace?lang=kor"
+      }
+    ]
   }
 ]
