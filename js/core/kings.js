@@ -3,7 +3,7 @@
 //   ot        Old Testament events of the divided kingdom (BD Bible Chronology, first column: BC 975–586)
 //   bom       dated Book of Mormon events (the chapter-heading dates); time only, never geography
 //   jaredite  undated Book of Mormon events told in Ether: the kings in order only (sequence mode)
-import { parseScriptureRef } from './refs.js';
+import { parseScriptureRef, scriptureUrl } from './refs.js';
 
 export const KINGS_FILE = 'data/kings.json';
 
@@ -38,81 +38,155 @@ export function spanLabel(from, to) {
 
 const floorTo = (v, step) => Math.floor(v / step) * step;
 const isShort = (e) => e.to - e.from <= 1;
+/** A year's place on a continuous axis with no year 0 (BC 1 is followed by AD 1). */
+const pos = (y) => (y > 0 ? y - 1 : y);
+const unpos = (p) => (p >= 0 ? p + 1 : p);
 
 /**
- * The entries of one row that are "now": the one whose span holds `now` (start included, end excluded, so a
- * king's last year belongs to his successor; a one-year reign or a single year holds its own years). A king
- * row keeps one (the latest accession; on a tie the longer reign); prophets may overlap (이사야 and 미가).
+ * The entries of one row that are "now". A span holds its start year; its end year too, unless another
+ * entry of the row starts in it (a king's last year then belongs to his successor) — so the last king of
+ * a line keeps his last year (호세아 at Samaria's fall, 시드기야 at Jerusalem's). Prophets keep their end year
+ * always (엘리야 at his translation) and may overlap; a king or keeper row keeps one (the latest accession,
+ * on a tie the longer reign).
  */
-function currentIds(entries, now, kind) {
-  const hits = entries.filter(e => e.from <= now && (now < e.to || (isShort(e) && now <= e.to)));
+function currentIds(entries, all, now, kind) {
+  const starts = new Set(all.map(e => e.from));
+  const holds = (e) => e.from <= now && (now < e.to || (now === e.to && (kind === 'prophet' || isShort(e) || !starts.has(e.to))));
+  const hits = entries.filter(holds);
   if (kind === 'prophet' || hits.length <= 1) return hits.map(e => e.id);
   hits.sort((a, b) => b.from - a.from || (b.to - b.from) - (a.to - a.from));
   return [hits[0].id];
 }
 
 /**
- * Lanes for a row whose names sit above their bars (prophets): an entry goes to the first lane whose last
- * entry (with its name, about `charFrac` of the track per character) ends before it starts.
+ * Lanes for a row whose names sit above their bars (prophets). The current ones are placed first and may
+ * open lanes; the rest take the first lane free over their bar and name (about `charFrac` of the track per
+ * character), bars before dots, up to `maxLanes`. Whoever does not fit is returned in `more` (a "+n" chip).
+ * A name that would run past the track's right edge is set to end there (`nameEnd`).
  */
-function assignLanes(segs, charFrac) {
-  const ends = [];
-  for (const s of segs) {
-    const start = s.dot ? s.x - charFrac : s.x0;
-    const end = Math.max(s.dot ? s.x + charFrac : s.x1, start + s.nameKo.length * charFrac + charFrac);
-    let lane = ends.findIndex(x => x <= start);
-    if (lane === -1) { lane = ends.length; ends.push(end); } else ends[lane] = end;
+function assignLanes(segs, charFrac, maxLanes) {
+  const span = (s) => {
+    const w = (s.nameKo.length + 1) * charFrac;
+    const a = s.dot ? s.x - charFrac : s.x0;
+    const b = s.dot ? s.x + charFrac : s.x1;
+    s.nameEnd = a + w > 1;
+    return s.nameEnd ? [Math.min(a, 1 - w), Math.max(b, 1)] : [a, Math.max(b, a + w)];
+  };
+  const order = segs.slice().sort((p, q) => (q.current - p.current) || (p.dot - q.dot) || (p.from - q.from));
+  const lanes = [];
+  const more = [];
+  for (const s of order) {
+    const [a, b] = span(s);
+    let lane = lanes.findIndex(l => l.every(([c, d]) => b <= c || a >= d));
+    if (lane === -1 && (s.current || lanes.length < maxLanes)) { lane = lanes.length; lanes.push([]); }
+    if (lane === -1) { more.push(s); continue; }
+    lanes[lane].push([a, b]);
     s.lane = lane;
   }
-  return Math.max(1, ends.length);
+  return { lanes: Math.max(1, lanes.length), more: more.sort((p, q) => p.from - q.from) };
 }
 
-function timeStrip(set, event, { width, before, tick, charFrac }) {
-  const now = event.year[0];
+/**
+ * Positions for dots that would overlap (closer than `gap`, a fraction of the track — a 24px target over a
+ * phone's track): each run of close dots is spread `gap` apart around its middle. Every dot is kept a half
+ * target inside the track, so none is cut at its edge. Order is kept.
+ */
+export function spreadDots(xs, gap) {
+  const idx = xs.map((x, i) => i).sort((a, b) => xs[a] - xs[b]);
+  const out = xs.slice();
+  let i = 0;
+  while (i < idx.length) {
+    let j = i;
+    // a run grows while the next dot is within `gap` of where the spread run would end
+    while (j + 1 < idx.length && xs[idx[j + 1]] - xs[idx[i]] < gap * (j + 1 - i + 1)) j++;
+    const n = j - i + 1;
+    if (n > 1) {
+      const mid = (xs[idx[i]] + xs[idx[j]]) / 2;
+      let first = mid - (gap * (n - 1)) / 2;
+      first = Math.max(gap / 2, Math.min(first, 1 - gap / 2 - gap * (n - 1)));
+      for (let k = 0; k < n; k++) out[idx[i + k]] = first + gap * k;
+    } else out[idx[i]] = Math.max(gap / 2, Math.min(xs[idx[i]], 1 - gap / 2));
+    i = j + 1;
+  }
+  return out;
+}
+
+const overrideFor = (set, event) => (set.overrides || []).find(o => o.event === event.id) || null;
+
+function timeStrip(set, event, { width, before, tick, charFrac, maxLanes, dotGap }) {
+  const ov = overrideFor(set, event);
+  const now = ov && Number.isInteger(ov.now) ? ov.now : event.year[0];
   const all = set.entries;
   if (!all.length) return null;
   const min = Math.min(...all.map(e => e.from)), max = Math.max(...all.map(e => e.to));
   if (now < min || now > max) return null;
-  let start = floorTo(now - before, 5);
-  start = Math.max(min, Math.min(start, max - width));
-  if (max - min < width) start = min;
-  const end = start + width;
-  const x = (y) => (y - start) / width;
+  let ps = floorTo(pos(now) - before, 5);
+  ps = Math.max(pos(min), Math.min(ps, pos(max) - width));
+  if (pos(max) - pos(min) < width) ps = pos(min);
+  const start = unpos(ps), end = unpos(ps + width);
+  const x = (y) => (pos(y) - ps) / width;
+  const forced = new Set(ov && ov.current ? ov.current : []);
   const rows = set.rows.map((row) => {
-    const entries = all.filter(e => e.row === row.id && e.from <= end && e.to >= start).sort((a, b) => a.from - b.from);
-    const cur = new Set(currentIds(entries, now, row.kind));
+    const rowAll = all.filter(e => e.row === row.id);
+    const entries = rowAll.filter(e => e.from <= end && e.to >= start).sort((a, b) => a.from - b.from);
+    const pinned = entries.filter(e => forced.has(e.id)).map(e => e.id);
+    const cur = new Set(pinned.length ? pinned : currentIds(entries, rowAll, now, row.kind));
     const segments = entries.map((e) => {
       const dot = isShort(e);
       return {
         id: e.id, nameKo: e.nameKo, noteKo: e.noteKo || null, from: e.from, to: e.to, refs: e.refs,
-        x0: Math.max(0, x(e.from)), x1: Math.min(1, x(e.to)), x: Math.min(1, Math.max(0, x((e.from + e.to) / 2))),
+        x0: Math.max(0, x(e.from)), x1: Math.min(1, x(e.to)), x: Math.min(1, Math.max(0, (x(e.from) + x(e.to)) / 2)),
         clipStart: e.from < start, clipEnd: e.to > end,
-        dot, fuzzy: !!e.fuzzy, current: cur.has(e.id), lane: 0,
+        dot, fuzzy: !!e.fuzzy, current: cur.has(e.id), lane: 0, nameEnd: false, padStart: 0, padEnd: 0,
         label: spanLabel(e.from, e.to),
-        link: { type: 'range', collection: set.collection, yearRange: [e.from, e.to] },
       };
     });
-    const lanes = row.kind === 'prophet' ? assignLanes(segments, charFrac) : 1;
-    return { id: row.id, labelKo: row.labelKo, kind: row.kind, lanes, segments };
+    let lanes = 1, more = [];
+    if (row.kind === 'prophet') ({ lanes, more } = assignLanes(segments, charFrac, maxLanes));
+    else {
+      // dots of one row (엘라 and 시므리, 스가랴 and 살룸) are kept a tap target apart
+      const dots = segments.filter(s => s.dot);
+      spreadDots(dots.map(s => s.x), dotGap).forEach((v, i) => { dots[i].x = v; });
+      // a bar with a dot over one of its ends keeps its name clear of it: the share of the track to leave
+      const r = dotGap * 0.4;
+      for (const s of segments) {
+        if (s.dot) continue;
+        const mid = (s.x0 + s.x1) / 2;
+        for (const d of dots) {
+          if (d.x + r <= s.x0 || d.x - r >= s.x1) continue;
+          if (d.x < mid) s.padStart = Math.max(s.padStart, d.x + r - s.x0);
+          else s.padEnd = Math.max(s.padEnd, s.x1 - (d.x - r));
+        }
+      }
+    }
+    const shown = segments.filter(s => !more.includes(s));
+    return { id: row.id, labelKo: row.labelKo, kind: row.kind, lanes, segments: shown, more };
   });
   const ticks = [];
-  for (let y = start; y <= end; y += tick) ticks.push({ year: y, x: x(y), label: ticks.length && (y < 0) === (ticks[ticks.length - 1].year < 0) ? String(Math.abs(y) || 1) : yearLabel(y) });
-  const current = Object.fromEntries(rows.map(r => [r.id, r.segments.filter(s => s.current).map(s => s.id)]));
+  for (let p = ps; p <= ps + width; p += tick) {
+    const y = unpos(p);
+    const prev = ticks[ticks.length - 1];
+    ticks.push({ year: y, x: (p - ps) / width, label: prev && (y < 0) === (prev.year < 0) ? String(Math.abs(y)) : yearLabel(y) });
+  }
+  const current = Object.fromEntries(rows.map(r => [r.id, [...r.segments, ...r.more].filter(s => s.current).map(s => s.id)]));
+  const moved = now !== event.year[0];
   return {
     mode: 'time', setId: set.id, collection: set.collection, titleKo: set.titleKo, basisKo: set.basisKo,
-    now, nowX: x(now), nowLabel: `${event.circa ? '약 ' : ''}${yearLabel(now)}`, window: [start, end], ticks, rows, current,
+    now, nowX: x(now), nowLabel: `${event.circa || moved ? '약 ' : ''}${yearLabel(now)}`, nowNote: moved && ov.noteKo ? ov.noteKo : null,
+    window: [start, end], ticks, rows, current,
   };
 }
 
 const refKey = (r) => r.chapter * 1000 + (r.verse || 0);
+const keyOfRef = (ref) => { const r = parseScriptureRef(ref); return r ? refKey(r) : null; };
+/** Index of the sequence entry whose span (its `at` up to the next one's) holds Ether ref `r`, or -1. */
+const seqIndex = (list, r) => { let idx = -1; list.forEach((e, i) => { if (keyOfRef(e.at) <= refKey(r)) idx = i; }); return idx; };
 
 function sequenceStrip(set, event, { span }) {
   const at = firstEtherRef(event);
   const list = set.entries;
   if (!at || !list.length) return null;
-  const keys = list.map(e => refKey(parseScriptureRef(e.at)));
-  let idx = -1;
-  keys.forEach((k, i) => { if (k <= refKey(at)) idx = i; });
+  const idx = seqIndex(list, at);
   if (idx === -1) return null;
   const n = Math.min(span, list.length);
   const first = Math.max(0, Math.min(idx - Math.floor(n / 2), list.length - n));
@@ -124,30 +198,105 @@ function sequenceStrip(set, event, { span }) {
   const segments = shown.map((e, i) => ({
     id: e.id, nameKo: e.nameKo, noteKo: e.noteKo || null, refs: e.refs, index: first + i,
     x0: edge(i), x1: edge(i + 1), current: first + i === idx, dot: false, fuzzy: false, lane: 0, label: e.at,
-    link: e.query ? { type: 'query', collection: set.collection, query: e.query } : null,
   }));
   const row = set.rows[0];
   return {
     mode: 'sequence', setId: set.id, collection: set.collection, titleKo: set.titleKo, basisKo: set.basisKo,
-    now: null, nowX: (edge(idx - first) + edge(idx - first + 1)) / 2, nowLabel: '연대 미상', window: [first, first + n],
+    now: null, nowX: (edge(idx - first) + edge(idx - first + 1)) / 2, nowLabel: '연대 미상', nowNote: null, window: [first, first + n],
     moreBefore: first, moreAfter: list.length - (first + n), ticks: [],
-    rows: [{ id: row.id, labelKo: row.labelKo, kind: row.kind, lanes: 1, segments }],
+    rows: [{ id: row.id, labelKo: row.labelKo, kind: row.kind, lanes: 1, segments, more: [] }],
     current: { [row.id]: [list[idx].id] },
   };
 }
 
 /**
  * The strip model for an event, or null when none applies (another collection, outside the years, no data):
- * {mode: 'time'|'sequence', titleKo, basisKo, now, nowX, nowLabel, window, ticks: [{year, x, label}],
- *  rows: [{id, labelKo, kind, lanes, segments: [{id, nameKo, noteKo, x0, x1, x, dot, fuzzy, current, lane,
- *  clipStart, clipEnd, label, refs, link}]}], current: {rowId: [ids]}}. x values are fractions of the track.
- * A link is {type: 'range', collection, yearRange} (show that reign's events) or {type: 'query', collection, query}.
+ * {mode: 'time'|'sequence', setId, titleKo, basisKo, now, nowX, nowLabel, nowNote, window, ticks: [{year, x, label}],
+ *  rows: [{id, labelKo, kind, lanes, segments: [{id, nameKo, noteKo, from, to, x0, x1, x, dot, fuzzy, current,
+ *  lane, nameEnd, clipStart, clipEnd, label, refs}], more: [segments folded into a "+n" chip]}],
+ *  current: {rowId: [ids]}}. x values are fractions of the track. `overrides` in the data pin who is current
+ * for an event at a same-year succession (and may move its year onto the chronology the strip uses).
  */
-export function kingStrip(event, kings, { width = 60, before = 25, tick = 15, span = 5, charFrac = 0.028 } = {}) {
+export function kingStrip(event, kings, { width = 60, before = 25, tick = 15, span = 5, charFrac = 0.028, maxLanes = 2, dotGap = 0.095 } = {}) {
   const kind = stripKind(event);
   const set = kind && kings && (kings.sets || []).find(s => s.id === kind);
   if (!set) return null;
-  return set.mode === 'sequence' ? sequenceStrip(set, event, { span }) : timeStrip(set, event, { width, before, tick, charFrac });
+  return set.mode === 'sequence' ? sequenceStrip(set, event, { span }) : timeStrip(set, event, { width, before, tick, charFrac, maxLanes, dotGap });
+}
+
+// ---------- a name's events (the popover) ----------
+
+const HANGUL = /[가-힣]/;
+// what may follow a name inside a word: Korean particles and 왕 ("아합의", "아합이", "아합 왕")
+const AFTER = new Set(['의', '이', '가', '은', '는', '을', '를', '에', '와', '과', '도', '께', '로', '만', '왕', '부', '에게']);
+
+/**
+ * Whether `text` names `name` as a word: not inside a longer word before it, followed by a particle or a
+ * non-Hangul character, and not the start of a longer name of the same set ("아사" is not "아사랴").
+ */
+export function namesIn(text, name, longer = []) {
+  if (!text || !name) return false;
+  for (let i = text.indexOf(name); i !== -1; i = text.indexOf(name, i + 1)) {
+    if (i > 0 && HANGUL.test(text[i - 1])) continue;
+    const next = text[i + name.length] || '';
+    if (next && HANGUL.test(next) && !AFTER.has(next)) continue;
+    if (longer.some(l => text.startsWith(l, i))) continue;
+    return true;
+  }
+  return false;
+}
+
+const startYear = (e) => (Array.isArray(e.year) ? e.year[0] : null);
+const byTime = (a, b) => (startYear(a) ?? Infinity) - (startYear(b) ?? Infinity) || String(a.title).localeCompare(String(b.title), 'ko');
+
+/**
+ * The events of one person of a time set: the set's collection, with the start year inside the span
+ * (both ends included), plus those whose title or text names the person. A name that more than one entry
+ * of the set uses (니파이, 앨마, 여로보암) counts only inside that person's own span.
+ */
+export function personEvents(set, entryId, events) {
+  const e = set.entries.find(x => x.id === entryId);
+  if (!e || set.mode !== 'time') return [];
+  const words = e.match || [e.nameKo];
+  const allWords = set.entries.flatMap(x => (x.match || [x.nameKo]).map(w => [x, w]));
+  const shared = (w) => allWords.some(([x, v]) => v === w && x.id !== e.id && x.nameKo !== e.nameKo);
+  const longer = [...new Set(allWords.map(([, w]) => w))].filter(w => words.some(v => w.length > v.length && w.startsWith(v)));
+  const inSpan = (ev) => { const y = startYear(ev); return y !== null && y >= e.from && y <= e.to; };
+  return events.filter((ev) => {
+    if (ev.collection !== set.collection) return false;
+    if (inSpan(ev)) return true;
+    const hay = `${ev.title || ''} ${ev.text || ''}`;
+    return words.some(w => namesIn(hay, w, longer) && (!shared(w) || inSpan(ev)));
+  }).sort(byTime);
+}
+
+/**
+ * The events told in Ether (any ref in 이더), in text order, grouped under the king of that point of the
+ * sequence: [{entry, events}] for the kings that have any.
+ */
+export function etherGroups(set, events) {
+  const list = set.entries;
+  const groups = new Map();
+  const told = events.map(ev => ({ ev, r: firstEtherRef(ev) })).filter(x => x.r && x.ev.collection === set.collection)
+    .sort((a, b) => refKey(a.r) - refKey(b.r));
+  for (const { ev, r } of told) {
+    const i = seqIndex(list, r);
+    if (i === -1) continue;
+    if (!groups.has(i)) groups.set(i, []);
+    groups.get(i).push(ev);
+  }
+  return [...groups.keys()].sort((a, b) => a - b).map(i => ({ entry: list[i], events: groups.get(i) }));
+}
+
+/**
+ * What opening an event from the popover does, as a place on the map is opened (main.js onPlaceClick): select
+ * its place (its card; a Book of Mormon place opens on the schematic, js/core/surface.js), keeping the
+ * journey, the ruler, the collections and the query. An event with no place opens its first ref instead.
+ */
+export function eventAction(event, state = {}) {
+  if (event.placeId) return { select: { selectedPlaceId: event.placeId, player: false, ...(state.selectedJourneyId ? {} : { view: 'places' }) } };
+  const url = scriptureUrl((event.refs || [])[0]);
+  return url ? { url } : null;
 }
 
 /** Errors in data/kings.json: shape, ids, rows, years, refs and sources. */
@@ -170,6 +319,13 @@ export function kingsErrors(kings) {
       if (set.mode === 'time') {
         if (!Number.isInteger(e.from) || !Number.isInteger(e.to) || e.from > e.to || e.from === 0 || e.to === 0) errs.push(`${at}: bad years`);
       } else if (!parseScriptureRef(e.at)) errs.push(`${at}: bad at`);
+    }
+    for (const o of set.overrides || []) {
+      const at = `${set.id}/override ${o.event}`;
+      if (typeof o.event !== 'string' || !o.event) errs.push(`${at}: no event`);
+      if (o.current && (!Array.isArray(o.current) || o.current.some(id => !ids.has(id)))) errs.push(`${at}: unknown entry`);
+      if ('now' in o && (!Number.isInteger(o.now) || o.now === 0)) errs.push(`${at}: bad now`);
+      if (!Array.isArray(o.refs) || !o.refs.length || o.refs.some(r => !parseScriptureRef(r))) errs.push(`${at}: bad refs`);
     }
     if (set.mode === 'sequence') {
       const keys = (set.entries || []).map(e => parseScriptureRef(e.at)).filter(Boolean).map(refKey);

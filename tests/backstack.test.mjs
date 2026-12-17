@@ -69,3 +69,15 @@ test('a reload refits the trail to what came back, and Back onto older entries o
   assert.deepEqual(clampBack({ ...BASE_SNAP, journey: 'j', list: true }, { ...cur, place: 'p' }), cur);
   assert.deepEqual(clampBack({ ...BASE_SNAP, surface: 'schematic' }, cur), BASE_SNAP);
 });
+
+test('a popover over a card (F1) is one layer: opened → push, closed → one step back; Back never reopens it', () => {
+  const card = snapOf(S({ selectedPlaceId: 'samaria' }));
+  const pop = snapOf(S({ selectedPlaceId: 'samaria' }), false, true);
+  assert.equal(depthOf(pop), 2);
+  assert.ok(!sameSnap(card, pop));
+  assert.deepEqual(planHistory([0, 1], card, pop), { op: 'push', trail: [0, 1, 2] });
+  assert.deepEqual(planHistory([0, 1, 2], pop, card), { op: 'go', delta: -1, at: 1, trail: [0, 1] });
+  // an event in the popover opens another card: the popover's entry is left, the card's entry rewritten
+  assert.deepEqual(planHistory([0, 1, 2], pop, snapOf(S({ selectedPlaceId: 'jerusalem' }))), { op: 'go', delta: -1, at: 1, trail: [0, 1] });
+  assert.equal(clampBack(pop, card).pop, false);
+});

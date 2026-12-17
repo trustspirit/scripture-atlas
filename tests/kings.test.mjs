@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { kingStrip, stripKind, kingsErrors, yearLabel, spanLabel, KINGS_FILE } from '../js/core/kings.js';
+import { kingStrip, stripKind, kingsErrors, yearLabel, spanLabel, spreadDots, namesIn, personEvents, etherGroups, eventAction, KINGS_FILE } from '../js/core/kings.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -49,8 +49,6 @@ test('elijah-carmel (약 BC 910): 아합 · 여호사밧 · 엘리야 now, windo
   // 아하시야 (BC 898–897) is a dot; 엘리사 sits beside 엘리야 in the same lane (no overlap)
   assert.equal(seg(m, 'israel', 'ahaziah-israel').dot, true);
   assert.equal(seg(m, 'israel', 'ahab').dot, false);
-  assert.equal(seg(m, 'israel', 'ahab').link.type, 'range');
-  assert.deepEqual(seg(m, 'israel', 'ahab').link.yearRange, [-918, -898]);
 });
 
 test('a Judah event under Hezekiah', () => {
@@ -67,6 +65,44 @@ test('a reign boundary year belongs to the successor; a one-year reign holds its
   const m = kingStrip(ev('ot', -897), real); // 엘리야가 하늘로 올라감
   assert.deepEqual(m.current.israel, ['jehoram-israel']);
   assert.deepEqual(kingStrip(ev('ot', -898), real).current.israel, ['ahaziah-israel']);
+  // a prophet keeps his last year: 엘리야 at his translation (BC 897)
+  assert.ok(m.current.prophets.includes('elijah') && m.current.prophets.includes('elisha'));
+});
+
+test('the last of a line keeps his last year: 호세아 at the fall of Samaria, 시드기야 at the fall of Jerusalem', () => {
+  assert.deepEqual(kingStrip(ev('ot', -721, { id: 'fall-of-samaria' }), real).current.israel, ['hoshea-king']);
+  assert.deepEqual(kingStrip(ev('ot', -587, { id: 'jerusalem-fall' }), real).current.judah, ['zedekiah']);
+  assert.deepEqual(kingStrip(ev('ot', -587, { id: 'jeremiah-dungeon' }), real).current.judah, ['zedekiah']);
+});
+
+test('same-year successions follow the per-event overrides in the data', () => {
+  const at = (id, y) => kingStrip(ev('ot', y, { id }), real);
+  assert.deepEqual(at('josiah-megiddo', -609).current.judah, ['josiah']);
+  assert.deepEqual(at('jerusalem-deportation', -598).current.judah, ['jehoiachin']);
+  assert.deepEqual(at('exile-babylon', -598).current.judah, ['jehoiachin']);
+  // with no override the year's successor holds it (여호야김 from BC 609)
+  assert.deepEqual(at('other', -609).current.judah, ['jehoiakim']);
+  // 이사야의 부름: the event's year (BC 740) follows another chronology; the strip sits at 웃시야's death (BC 758)
+  const isa = at('isaiah-called', -740);
+  assert.equal(isa.now, -758);
+  assert.equal(isa.nowLabel, '약 BC 758');
+  assert.deepEqual(isa.current.judah, ['uzziah']);
+  assert.ok(isa.current.prophets.includes('isaiah'));
+  assert.match(isa.nowNote, /BC 740/);
+  assert.equal(at('josiah-megiddo', -609).nowNote, null, 'a note only when the year moved');
+  // every override names an event that exists and entries of its own set
+  const ds = loadAllFromDisk(root);
+  const ids = new Set(ds.events.map(e => e.id));
+  for (const set of real.sets) for (const o of set.overrides || []) assert.ok(ids.has(o.event), `${set.id}: no event ${o.event}`);
+});
+
+test('kingsErrors checks overrides', () => {
+  const d = mini([E('a', 'k', -900, -850)]);
+  d.sets[0].overrides = [{ event: 'x', current: ['nope'], refs: ['왕상 1:1'] }, { event: 'y', now: 0, refs: [] }];
+  const errs = kingsErrors(d);
+  assert.ok(errs.some(e => e.includes('unknown entry')));
+  assert.ok(errs.some(e => e.includes('bad now')));
+  assert.ok(errs.some(e => e.includes('bad refs')));
 });
 
 test('short reigns are dots; the window clamps at both ends of the data', () => {
@@ -81,9 +117,11 @@ test('short reigns are dots; the window clamps at both ends of the data', () => 
   assert.equal(seg(start, 'p', 'pr').dot, true);
   assert.equal(seg(start, 'k', 'a').clipStart, false);
   // a reign running past the window's edge is clipped there
-  const mid = kingStrip(ev('ot', shift(-30)), d2);
-  assert.equal(seg(mid, 'k', 'b').clipEnd, false);
-  assert.equal(seg(mid, 'k', 'b').x1 <= 1, true);
+  assert.equal(seg(start, 'k', 'b').clipEnd, true);
+  assert.equal(seg(start, 'k', 'b').x1, 1);
+  assert.equal(seg(start, 'k', 'a').clipEnd, false);
+  assert.equal(seg(last, 'k', 'a').clipStart, true);
+  assert.equal(seg(last, 'k', 'a').x0, 0);
   assert.equal(kingStrip(ev('ot', shift(-5)), d2), null, 'after the last entry → null');
   assert.equal(kingStrip(ev('ot', shift(-120)), d2), null, 'before the first entry → null');
 });
@@ -102,7 +140,6 @@ test('BoM under the judges: 대판사 니파이하, 앨마 이세 and 앰율레�
   assert.deepEqual(m.current.rulers, ['nephihah']);
   assert.ok(m.current.prophets.includes('alma-younger') && m.current.prophets.includes('amulek'));
   assert.deepEqual(m.current.keepers, ['keeper-alma']);
-  assert.equal(seg(m, 'rulers', 'nephihah').link.collection, 'bom');
 });
 
 test('BoM: kings give way to judges about BC 91', () => {
@@ -112,9 +149,13 @@ test('BoM: kings give way to judges about BC 91', () => {
   const lehi = kingStrip(ev('bom', -600), real);
   assert.equal(lehi.window[0], -600);
   assert.equal(lehi.nowX, 0);
-  // the axis crosses into AD without a year 0
+  // the axis crosses into AD without a year 0: BC 1 and AD 1 are one year apart
   const sign = kingStrip(ev('bom', 1), real);
   assert.ok(sign.ticks.some(t => t.label.startsWith('AD')) && sign.ticks.some(t => t.label.startsWith('BC')));
+  assert.ok(sign.ticks.every(t => t.year !== 0));
+  assert.deepEqual(sign.window, [-25, 36]);
+  assert.deepEqual(sign.ticks.map(t => t.year), [-25, -10, 6, 21, 36]);
+  assert.ok(Math.abs(sign.nowX - 25 / 60) < 1e-9, 'AD 1 is 25 years after BC 25, not 26');
 });
 
 test('Jaredites: sequence only, the king of the chapter is current', () => {
@@ -125,14 +166,22 @@ test('Jaredites: sequence only, the king of the chapter is current', () => {
   assert.equal(war.moreAfter, 0);
   assert.ok(war.moreBefore > 0);
   assert.equal(war.rows[0].segments.at(-1).current, true);
-  assert.deepEqual(war.rows[0].segments.at(-1).link, { type: 'query', collection: 'bom', query: '이더서' });
   const babel = kingStrip(ev('bom', null, { refs: ['이더 1:33–37'] }), real);
   assert.deepEqual(babel.current.kings, ['jared']);
   assert.equal(babel.moreBefore, 0);
   const shelem = kingStrip(ev('bom', null, { refs: ['이더 3:1–6'] }), real);
   assert.deepEqual(shelem.current.kings, ['jared']);
-  // a king with no event of his own is shown but not linked
-  assert.equal(babel.rows[0].segments.find(s => s.id === 'orihah').link, null);
+  // a king in the middle: two before, two after, his own cell twice as wide
+  const set = real.sets.find(s => s.id === 'jaredite');
+  const mid = set.entries[10];
+  const m = kingStrip(ev('bom', null, { refs: [mid.at] }), real);
+  assert.deepEqual(m.current.kings, [mid.id]);
+  assert.equal(m.rows[0].segments[2].id, mid.id);
+  assert.equal(m.moreBefore, 8);
+  assert.equal(m.moreAfter, set.entries.length - 13);
+  const w = m.rows[0].segments.map(s => s.x1 - s.x0);
+  assert.ok(Math.abs(w[2] - 2 * w[0]) < 1e-9);
+  assert.ok(Math.abs(m.nowX - 0.5) < 1e-9);
 });
 
 test('every event the strip applies to gets a model with a current entry in some row', () => {
@@ -143,6 +192,19 @@ test('every event the strip applies to gets a model with a current entry in some
     const m = kingStrip(e, real);
     assert.ok(m, `${e.id}: no strip`);
     assert.ok(Object.values(m.current).some(ids => ids.length), `${e.id}: nobody current`);
+    const y = Array.isArray(e.year) ? e.year[0] : null;
+    // a king row is never empty inside its dynasty's years
+    if (m.setId === 'ot') {
+      if (y <= -587) assert.equal(m.current.judah.length, 1, `${e.id}: no king of Judah`);
+      if (y <= -721) assert.equal(m.current.israel.length, 1, `${e.id}: no king of Israel`);
+    }
+    if (m.setId === 'bom') {
+      if (y >= -544 && y <= -92) assert.equal(m.current.rulers.length, 1, `${e.id}: no Nephite king`);
+      // the record names no chief judge for BC 26–23 and BC 21–AD 1
+      if (y >= -91 && y <= -26) assert.equal(m.current.rulers.length, 1, `${e.id}: no chief judge`);
+      if (y <= 421) assert.equal(m.current.keepers.length, 1, `${e.id}: no record keeper`);
+    }
+    if (m.setId === 'jaredite') assert.equal(m.current.kings.length, 1);
     n++;
   }
   assert.ok(n > 60, `strips for ${n} events`);
@@ -164,4 +226,94 @@ test('kingsErrors catches bad entries', () => {
   assert.ok(errs.some(e => e.includes('unknown row')));
   assert.ok(errs.some(e => e.includes('bad refs')));
   assert.ok(errs.some(e => e.includes('bad source')));
+});
+
+test('dots closer than a tap target are spread apart, in order, inside the track', () => {
+  assert.deepEqual(spreadDots([0.2, 0.5], 0.1), [0.2, 0.5]);
+  const [a, b] = spreadDots([0.40, 0.42], 0.1);
+  assert.ok(Math.abs((b - a) - 0.1) < 1e-9 && a < b);
+  assert.ok(Math.abs((a + b) / 2 - 0.41) < 1e-9, 'around their middle');
+  const edge = spreadDots([0.99, 1], 0.1);
+  assert.ok(edge[1] <= 0.95 + 1e-9 && Math.abs(edge[1] - edge[0] - 0.1) < 1e-9, 'kept a half target inside');
+  assert.deepEqual(spreadDots([0, 1], 0.1), [0.05, 0.95]);
+  // 엘라 (BC 930–929) and 시므리 (BC 929): two dots, a target apart
+  const m = kingStrip(ev('ot', -929), real);
+  const ela = seg(m, 'israel', 'elah'), zimri = seg(m, 'israel', 'zimri');
+  assert.ok(ela.dot && zimri.dot);
+  assert.ok(zimri.x - ela.x >= 0.095 - 1e-9);
+  // 오므리 (from BC 929) keeps its name clear of 시므리's dot; 바아사 (to BC 930) of 엘라's
+  const omri = seg(m, 'israel', 'omri');
+  assert.ok(omri.padStart > 0 && omri.x0 + omri.padStart >= zimri.x + 0.095 * 0.4 - 1e-9);
+  const baasha = seg(m, 'israel', 'baasha');
+  assert.ok(baasha.padEnd > 0 && baasha.x1 - baasha.padEnd <= ela.x - 0.095 * 0.4 + 1e-9);
+  assert.equal(seg(m, 'israel', 'ahab').padStart, 0);
+  // 스가랴 and 살룸 (BC 773–772)
+  const z = kingStrip(ev('ot', -772), real);
+  assert.ok(Math.abs(seg(z, 'israel', 'zechariah-israel').x - seg(z, 'israel', 'shallum').x) >= 0.095 - 1e-9);
+});
+
+test('prophets beyond two lanes fold into "+n"; the current ones always show', () => {
+  const crowd = mini([E('k1', 'k', -900, -800), E('p1', 'p', -880, -830), E('p2', 'p', -878, -830), E('p3', 'p', -870, -870), E('p4', 'p', -868, -868), E('p5', 'p', -850, -850)]);
+  const m = kingStrip(ev('ot', -850), crowd);
+  const row = m.rows.find(r => r.id === 'p');
+  assert.ok(row.lanes <= 3);
+  assert.ok(row.segments.some(s => s.id === 'p5'), 'the current dot is shown');
+  assert.ok(row.more.length > 0);
+  assert.deepEqual(m.current.p.slice().sort(), ['p1', 'p2', 'p5']);
+  const shown = new Set(row.segments.map(s => s.id));
+  assert.ok(row.more.every(s => !shown.has(s.id)));
+  // a name at the right edge is set to end there
+  const edge = kingStrip(ev('ot', -805), mini([E('k1', 'k', -900, -800), E('긴이름의선지자', 'p', -802, -801)]));
+  assert.equal(seg(edge, 'p', '긴이름의선지자').nameEnd, true);
+});
+
+test('namesIn: a name as a word, with its particles, not inside another name', () => {
+  assert.ok(namesIn('아합이 갈멜 산에서', '아합'));
+  assert.ok(namesIn('아합 왕의 군대', '아합'));
+  assert.ok(namesIn('엘리야가 바알의 선지자들과', '엘리야'));
+  assert.ok(!namesIn('아사랴가 왕이 되어', '아사', ['아사랴']));
+  assert.ok(!namesIn('여호람의 아들', '람'));
+  assert.ok(!namesIn('', '아합'));
+});
+
+test('personEvents: the same collection in the span, plus events that name the person', () => {
+  const ot = real.sets.find(s => s.id === 'ot');
+  const ds = loadAllFromDisk(root);
+  const ahab = personEvents(ot, 'ahab', ds.events);
+  assert.ok(ahab.length > 0);
+  assert.ok(ahab.every(e => e.collection === 'ot'));
+  assert.ok(ahab.some(e => e.id === 'elijah-carmel'));
+  const ys = ahab.map(e => e.year[0]);
+  assert.deepEqual(ys, ys.slice().sort((a, b) => a - b), 'in time order');
+  // an event outside the span is listed only when it names him (아합의 죽음 at Ramoth-gilead, BC 897)
+  for (const e of ahab) {
+    const inSpan = e.year[0] >= -918 && e.year[0] <= -898;
+    assert.ok(inSpan || namesIn(`${e.title} ${e.text || ''}`, '아합'), e.id);
+  }
+  // a span with nothing in it, and a name in no event: empty
+  const toy = { ...ot, entries: [E('x', 'k', -1200, -1190, { nameKo: '없는왕' })] };
+  assert.deepEqual(personEvents(toy, 'x', ds.events), []);
+  assert.deepEqual(personEvents(ot, 'no-such-id', ds.events), []);
+});
+
+test('etherGroups: the events told in Ether, king by king in the book\'s order', () => {
+  const set = real.sets.find(s => s.id === 'jaredite');
+  const ds = loadAllFromDisk(root);
+  const groups = etherGroups(set, ds.events);
+  assert.ok(groups.length >= 2);
+  const order = set.entries.map(e => e.id);
+  const idx = groups.map(g => order.indexOf(g.entry.id));
+  assert.deepEqual(idx, idx.slice().sort((a, b) => a - b));
+  assert.equal(groups[0].entry.id, 'jared');
+  assert.equal(groups.at(-1).entry.id, 'coriantumr');
+  assert.ok(groups.every(g => g.events.length && g.events.every(e => (e.refs || []).some(r => r.startsWith('이더')))));
+});
+
+test('eventAction: a place opens its card as a map tap does; nothing else changes', () => {
+  assert.deepEqual(eventAction({ placeId: 'samaria' }, {}), { select: { selectedPlaceId: 'samaria', player: false, view: 'places' } });
+  assert.deepEqual(eventAction({ placeId: 'samaria' }, { selectedJourneyId: 'j' }), { select: { selectedPlaceId: 'samaria', player: false } });
+  const out = eventAction({ placeId: null, refs: ['왕하 17:6'] }, {});
+  assert.ok(out.url && out.url.startsWith('https://'));
+  assert.equal(eventAction({ refs: [] }, {}), null);
+  for (const k of ['collections', 'yearRange', 'query', 'queryLive', 'surface']) assert.ok(!(k in eventAction({ placeId: 'p' }, {}).select), k);
 });
