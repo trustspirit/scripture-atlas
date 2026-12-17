@@ -40,6 +40,9 @@ export const ALIASES = [
   ['후안 페르난데스', '후안페르난데스'],
   ['디윗', '드윗'],
   ['턴브릿지', '턴브리지'], // 교회 역사 지도 1; 교회 역사 주제 「조셉 스미스 일세」 writes 턴브리지
+  // Book of Mormon women as the Korean Book of Mormon spells them (Task 55: 니전 2:5, 앨 19:16)
+  ['사라이아', '새라이아'],
+  ['아비시', '에이비시'],
 ];
 
 /** A lower-cased query with every old spelling replaced by the official one. */

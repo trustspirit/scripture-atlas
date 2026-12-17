@@ -59,3 +59,15 @@ export async function liveText(ref) {
   if (parts.some(p => p === null)) throw new Error(`verse not found on page: ${ref}`);
   return parts.join(' ');
 }
+
+/**
+ * The readable body text of any Church page (「성도들」, 교회 역사 주제): the <head> (title, inline code) and
+ * scripts and styles dropped, tags turned to spaces, entities decoded, whitespace collapsed — so a name is
+ * found where the page's own text spells it.
+ */
+export async function livePageText(url) {
+  const all = await page(url);
+  const at = all.search(/<body[\s>]/i);
+  const html = at < 0 ? all : all.slice(at);
+  return decode(html.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
+}

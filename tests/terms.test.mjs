@@ -78,6 +78,10 @@ test('aliases map old spellings to official forms and never to themselves', () =
   assert.equal(normalizeQuery('후안 페르난데스 제도'), '후안페르난데스 제도');
   assert.equal(normalizeQuery('디윗'), '드윗');
   assert.equal(normalizeQuery('턴브릿지'), '턴브리지');
+  // Book of Mormon women as the Korean Book of Mormon spells them (Task 55)
+  assert.equal(normalizeQuery('사라이아'), '새라이아');
+  assert.equal(normalizeQuery('아비시'), '에이비시');
+  assert.equal(normalizeQuery('사라이아의 간증'), '새라이아의 간증');
 });
 
 const ds = {
@@ -108,4 +112,15 @@ test('every alias is normalised, and a place named by its official form is found
     assert.deepEqual(visiblePlaces(buildIndex(d), d, q).mapped.map(p => p.id), ['x'], from);
     assert.deepEqual(searchResults(buildIndex(d), d, q).map(r => r.id), ['x'], from);
   }
+});
+
+test('on disk: the old spellings 사라이아 and 아비시 find the Book of Mormon events of 새라이아 and 에이비시 (Task 55)', async () => {
+  const { loadAllFromDisk } = await import('./helpers.mjs');
+  const real = loadAllFromDisk('.');
+  const idx = buildIndex(real);
+  const bom = q => ({ collections: new Set(['bom']), yearRange: null, query: q });
+  const ids = q => searchResults(idx, real, bom(q)).filter(r => r.type === 'event').map(r => r.id);
+  assert.ok(ids('사라이아').includes('bom-sariah'), ids('사라이아').join());
+  assert.ok(ids('아비시').includes('bom-lamoni-converted'), ids('아비시').join());
+  assert.deepEqual(ids('사라이아'), ids('새라이아'));
 });

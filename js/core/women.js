@@ -1,6 +1,7 @@
 // 여성들의 이야기 (Task 35): women of scripture and Church history (data/women.json), in file order, each with
 // the events of her story that have a place — the browse group lists them; a row opens her first place, a chip
 // opens that event's place, a journey chip opens the journey. Built the same way as 후기의 선지자 (prophets.js).
+import { verseSpan } from './verses.js';
 
 const isStr = v => typeof v === 'string' && v.trim() !== '';
 /** [start, end] years, start ≤ end, BC negative, no year 0. */
@@ -50,6 +51,64 @@ export function womenRows(ds, index, state) {
     });
 }
 
+/** Collections whose women are named from the Korean scripture text (`nameRefs` by verse `ref`). */
+export const SCRIPTURE_WOMEN = new Set(['ot', 'nt', 'bom']);
+
+/** What may stand between two checked words of a descriptive name: a space, or a possessive (의, 들의). */
+export const NAME_JOINS = [' ', '의 ', '들의 '];
+
+const CHURCH_PAGE = /^https:\/\/www\.churchofjesuschrist\.org\/study\/\S+\?lang=kor$/;
+
+/**
+ * Where each woman is named (Task 55): [{ref|url, terms}]. A woman of scripture cites 1–2 verses of one
+ * chapter (`ref`); a woman of Church history cites a Church page in Korean (`url`: 「성도들」, 교회 역사 주제).
+ * `terms` are the words that verse or page spells, byte for byte (default: the whole nameKo). A woman the
+ * text does not name is named as the text describes her ("라모나이 왕의 왕후"): every term, read in order
+ * across all her refs, joined only by NAME_JOINS, must make up nameKo exactly — so the joining words are
+ * checked too, and "왕후 라모나이" would fail. tests/women-names.test.mjs checks each term against the cached
+ * text in tests/fixtures/women-names.json; scripts/check-women-names.mjs against the live page.
+ */
+export function nameChecks(w) {
+  return (Array.isArray(w.nameRefs) ? w.nameRefs : []).map(r => ({
+    key: r && (r.ref || r.url),
+    ref: r && r.ref,
+    url: r && r.url,
+    terms: r && Array.isArray(r.terms) ? r.terms : [w.nameKo],
+  }));
+}
+
+/** True when `name` is exactly `terms` in order, joined by NAME_JOINS. */
+export function composesName(name, terms) {
+  if (!terms.length) return name === '';
+  if (!name.startsWith(terms[0])) return false;
+  const rest = name.slice(terms[0].length);
+  if (terms.length === 1) return rest === '';
+  return NAME_JOINS.some(j => rest.startsWith(j) && composesName(rest.slice(j.length), terms.slice(1)));
+}
+
+function nameRefErrors(w) {
+  const id = w.id;
+  if (w.nameRefs === undefined) return [`no nameRefs: ${id}`];
+  if (!Array.isArray(w.nameRefs) || !w.nameRefs.length) return [`invalid nameRefs: ${id}`];
+  const errs = [];
+  const scripture = SCRIPTURE_WOMEN.has(w.collection);
+  for (const r of w.nameRefs) {
+    const where = r && (r.ref || r.url);
+    if (!r || (scripture ? !verseSpan(r.ref) || r.url !== undefined : !CHURCH_PAGE.test(r.url || '') || r.ref !== undefined)) {
+      errs.push(`invalid nameRef: ${where} in ${id}`); continue;
+    }
+    if (r.terms !== undefined && (!Array.isArray(r.terms) || !r.terms.length || !r.terms.every(isStr))) {
+      errs.push(`invalid nameRef terms: ${where} in ${id}`);
+    }
+  }
+  if (errs.length || !isStr(w.nameKo)) return errs;
+  const checks = nameChecks(w);
+  // one ref with no terms checks the whole name; with terms, all of them (in order) must spell the name
+  const spelled = checks.filter(c => w.nameRefs[checks.indexOf(c)].terms !== undefined).flatMap(c => c.terms);
+  if (spelled.length && !composesName(w.nameKo, spelled)) errs.push(`nameRef terms do not spell the name: ${spelled.join(' + ')} in ${id}`);
+  return errs;
+}
+
 /** Errors in data/women.json against the rest of the dataset (ids it names must exist). */
 export function womenErrors(women, { collectionIds, eventIds, journeyIds }) {
   const errs = [];
@@ -65,6 +124,7 @@ export function womenErrors(women, { collectionIds, eventIds, journeyIds }) {
     if (w.life !== undefined && !isSpan(w.life)) errs.push(`invalid life: ${id}`);
     if (w.lifeCirca !== undefined && (w.lifeCirca !== true || w.life === undefined)) errs.push(`invalid lifeCirca: ${id}`);
     if (!isStr(w.summary)) errs.push(`no summary: ${id}`);
+    if (collectionIds.has(w.collection)) errs.push(...nameRefErrors(w)); // which kind of ref depends on the era
     if (!Array.isArray(w.eventIds) || !w.eventIds.length) errs.push(`no eventIds: ${id}`);
     for (const e of Array.isArray(w.eventIds) ? w.eventIds : []) if (!eventIds.has(e)) errs.push(`unknown event: ${e} in ${id}`);
     if (w.journeyIds !== undefined) {
