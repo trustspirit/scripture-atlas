@@ -61,6 +61,13 @@ test('map imports never reach the ui', () => {
   assert.deepEqual(bad, []);
 });
 
+test('the environment (phone layout, reduced motion, pointer) is queried only in js/env.js', () => {
+  const bad = sources.filter(s => s.path !== 'js/env.js' && /\bmatchMedia\b/.test(s.text)).map(s => s.path);
+  assert.deepEqual(bad, []);
+  const env = sources.find(s => s.path === 'js/env.js');
+  assert.deepEqual(importsOf(env), ['js/core/sheet.js'], 'env.js takes the breakpoint from core/sheet.js (the CSS test pins it)');
+});
+
 test('nothing imports main.js', () => {
   const bad = sources.filter(s => importsOf(s).includes('js/main.js')).map(s => s.path);
   assert.deepEqual(bad, []);

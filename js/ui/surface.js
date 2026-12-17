@@ -8,6 +8,7 @@ import { mapPadding } from './layout.js';
 import { freeCamera, NO_PADDING } from '../core/padding.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
+import { reducedMotion } from '../env.js';
 import { bindActions } from '../core/actions.js';
 
 const INTRO_KEY = 'scripture-atlas.schematic-intro.v1';
@@ -19,7 +20,6 @@ const ANNOUNCE = { schematic: '몰몬경 개략도로 전환됨', map: '세계 �
 const HOME_VIEW = [[20, 27.5], [48.5, 41.5]]; // the Bible lands (main.js first view)
 const THROUGH_ZOOM = 1.4; // how far the map zooms on into the portal while the plate unfolds
 const PLATE_SCALE = 0.06; // the plate's size at the portal (folded)
-const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const seenIntro = () => { try { return localStorage.getItem(INTRO_KEY) === '1'; } catch { return false; } };
 const rememberIntro = () => { try { localStorage.setItem(INTRO_KEY, '1'); } catch { /* private mode */ } };
 

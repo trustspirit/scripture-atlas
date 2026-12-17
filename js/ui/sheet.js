@@ -2,16 +2,11 @@
 // full (core/sheet.js decides which, from where and how fast it was let go). Dragging down on the content
 // at its top shrinks the sheet instead of scrolling. The handle is a button that cycles the snaps; Escape
 // on it folds the sheet to peek. Each context (list, journey, player, place card) keeps its last snap.
-import { MOBILE_MQ, SHORT_SCREEN, SNAPS, SNAP_KO, snapHeights, dragHeight, resolveSnap, nextSnap, dragOwner, snapFor } from '../core/sheet.js';
+import { SHORT_SCREEN, SNAPS, SNAP_KO, snapHeights, dragHeight, resolveSnap, nextSnap, dragOwner, snapFor } from '../core/sheet.js';
 import { scrollEdges } from '../core/lanes.js';
+import { isMobile, onMobileChange, reducedMotion } from '../env.js';
 
 const html = document.documentElement;
-const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-export const isMobile = () => window.matchMedia(MOBILE_MQ).matches;
-export function onMobileChange(fn) {
-  window.matchMedia(MOBILE_MQ).addEventListener('change', fn);
-}
 export function getSheet() {
   return html.dataset.sheet || 'half';
 }
@@ -76,7 +71,7 @@ export function mountSheet({ sheet, grab, topbar }) {
     heights = snapHeights({ viewport: window.innerHeight, top: Math.round(topH), peek: measurePeek() });
   }
   function apply(h, animate) {
-    sheet.classList.toggle('is-snapping', !!animate && !reduced());
+    sheet.classList.toggle('is-snapping', !!animate && !reducedMotion());
     sheet.style.height = `${h}px`;
     html.style.setProperty('--sheet-h', `${Math.min(h, heights ? heights.full : h)}px`);
   }
@@ -98,7 +93,7 @@ export function mountSheet({ sheet, grab, topbar }) {
     settleTimer = setTimeout(() => {
       sheet.classList.remove('is-snapping');
       window.dispatchEvent(new CustomEvent('sheet:snap', { detail: { snap } }));
-    }, animate && !reduced() ? 260 : 0);
+    }, animate && !reducedMotion() ? 260 : 0);
   }
   api = { snapTo };
   // the ruler-only sheet grew or shrank (the range line, ruler.js): its one height follows

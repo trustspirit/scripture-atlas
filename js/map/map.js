@@ -5,7 +5,7 @@ import { baseStyle, VECTOR_LAYER_IDS, COLORS } from './style.js';
 import { VESSELS, drawVesselCanvas, faceOf } from './vessel.js';
 import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
 import { symbolKey, labelClass, minZoomOf } from '../core/symbols.js';
-import { MOBILE_MQ } from '../core/sheet.js';
+import { isMobile, reducedMotion, coarsePointer } from '../env.js';
 import { selectionPatch, fallbackFor, badgeSelection } from '../core/selection.js';
 import { symbolParts, paintParts, SYMBOL_BOX, PAPER, WATER, INK } from './glyphs.js';
 const SEA_HALO = COLORS.water; // label halo: the sea colour
@@ -90,7 +90,7 @@ class AttributionToggle {
       };
       box.addEventListener('focusout', leave);
     };
-    const timer = window.matchMedia(MOBILE_MQ).matches ? setTimeout(fold, FOLD_MS) : 0;
+    const timer = isMobile() ? setTimeout(fold, FOLD_MS) : 0;
     map.on('movestart', (e) => { if (e.originalEvent) fold(); });
     map.on('click', fold);
     // the first interaction anywhere in the app counts too (a list click, a key)
@@ -109,7 +109,7 @@ class AttributionToggle {
     box.append(btn, short, panel);
     // wide screens opened on a place or journey link: the reader came for that view, and the open credits
     // would lie across the cartouche (UI audit, finding 9 / UX 14) — they start folded behind "i"
-    if (!window.matchMedia(MOBILE_MQ).matches && /[#&](place|journey)=/.test(location.hash)) { folded = true; clearTimeout(timer); show(false); }
+    if (!isMobile() && /[#&](place|journey)=/.test(location.hash)) { folded = true; clearTimeout(timer); show(false); }
     this.box = box;
     return box;
   }
@@ -406,7 +406,7 @@ const CLUSTER_ZOOM_STEP = 2;
 
 const isTouch = (e) =>
   (e.originalEvent && e.originalEvent.pointerType === 'touch') ||
-  (typeof matchMedia === 'function' && matchMedia('(pointer: coarse)').matches);
+  coarsePointer();
 
 /** Rendered place features (dots and labels) within `tol` px of `point`, as screen-space candidates. */
 function candidatesAt(map, point, tol) {
@@ -951,7 +951,6 @@ export function setJourneyCurrent(map, coord) {
 // ---------- focus (dim places outside the selected journey) ----------
 const DIM = 0.2;
 const FADE_MS = 300;
-const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** Ids drawn in full (visited/current stops, the selected place) and half (upcoming stops). */
 function focusSets(st) {

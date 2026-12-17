@@ -1,5 +1,5 @@
 // Layout state mirrored on <html> (CSS decides what shows where) and the map's unobstructed area.
-import { isMobile, onMobileChange } from './sheet.js';
+import { isMobile, onMobileChange } from '../env.js';
 import { padFromRects } from '../core/padding.js';
 
 /** Which panels are open, derived from the store. Drawer = a selected place, unless the player is up. */
@@ -54,5 +54,3 @@ export function mapPadding(extra = 32) {
   const rects = OVERLAYS.map(sel => document.querySelector(sel)).filter(Boolean).map(n => n.getBoundingClientRect());
   return padFromRects(m, rects, { extra });
 }
-
-export { isMobile };

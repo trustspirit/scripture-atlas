@@ -15,12 +15,11 @@ import { photoFigure } from './photo.js';
 import { routeKeyEl } from './routekey.js';
 import { mapPadding } from './layout.js';
 import { freeCamera } from '../core/padding.js';
-import { isMobile } from './sheet.js';
+import { isMobile, reducedMotion } from '../env.js';
 import { bindActions } from '../core/actions.js';
 
 const FIRST_MS = 2000; // pause on the first stop before autoplay moves on
 const DWELL_MS = 1800; // reading time at each stop after the travel animation ends
-const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 const PROBABLE_JOURNEY_NOTE = '교회가 공식적으로 정한 위치는 없습니다. 지도의 점은 학자들이 제안한 후보지입니다.';
 const NO_COORD_NOTE = '위치 미상 — 지도에는 표시되지 않습니다.';
 

@@ -12,11 +12,11 @@ import {
 import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
 import { formatSingleYear, formatYear, rangeLabel } from '../core/commons.js';
 import { el } from './dom.js';
+import { reducedMotion } from '../env.js';
 import { bindActions } from '../core/actions.js';
 
 const pct = (f) => `${(f * 100).toFixed(3)}%`;
 const KEY_STEP = 0.01;
-const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const measureCtx = document.createElement('canvas').getContext('2d');
 function eraLabel(era, px) {

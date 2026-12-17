@@ -4,8 +4,8 @@
 // `data-count`). Mobile shows the strip always; desktop only when the card actually scrolls.
 import { el } from './dom.js';
 import { sectionProgress } from '../core/related.js';
+import { reducedMotion } from '../env.js';
 
-const reduced = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /**
  * Builds the nav for `scroller`; the caller inserts `nav` just below the title.
@@ -28,7 +28,7 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
   const row = el('div', { class: 'snav__row' }, chips);
   const nav = el('nav', { class: 'snav', 'aria-label': label }, [row, more]);
   const paintMore = () => { more.hidden = !(row.scrollWidth > row.clientWidth + 2 && row.scrollLeft + row.clientWidth < row.scrollWidth - 2); };
-  more.addEventListener('click', () => row.scrollBy({ left: Math.round(row.clientWidth * 0.7), behavior: reduced() ? 'auto' : 'smooth' }));
+  more.addEventListener('click', () => row.scrollBy({ left: Math.round(row.clientWidth * 0.7), behavior: reducedMotion() ? 'auto' : 'smooth' }));
   row.addEventListener('scroll', paintMore, { passive: true });
 
   const topOf = (node) => node.getBoundingClientRect().top - scroller.getBoundingClientRect().top + scroller.scrollTop;
@@ -38,7 +38,7 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
   function go(i) {
     const y = i === 0 ? 0 : Math.max(0, topOf(sections[i]) - nav.offsetHeight);
     pin = { i, y: Math.min(y, scroller.scrollHeight - scroller.clientHeight), until: performance.now() + 1500, arrived: false };
-    scroller.scrollTo({ top: y, behavior: reduced() ? 'auto' : 'smooth' });
+    scroller.scrollTo({ top: y, behavior: reducedMotion() ? 'auto' : 'smooth' });
     schedule();
   }
   function pinned() {
@@ -68,7 +68,7 @@ export function sectionNav(scroller, sections, { label = '이 카드의 구역' 
       // keep the active chip in view by scrolling the chip row only (never the card)
       const c = chips[a];
       if (c.offsetLeft < row.scrollLeft || c.offsetLeft + c.offsetWidth > row.scrollLeft + row.clientWidth) {
-        row.scrollTo({ left: Math.max(0, c.offsetLeft - 16), behavior: reduced() ? 'auto' : 'smooth' });
+        row.scrollTo({ left: Math.max(0, c.offsetLeft - 16), behavior: reducedMotion() ? 'auto' : 'smooth' });
       }
     }
   }

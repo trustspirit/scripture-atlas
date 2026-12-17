@@ -8,7 +8,8 @@
 import { portalVisible, portalCue } from '../core/bridge.js';
 import { setPortal } from '../map/map.js';
 import { el } from './dom.js';
-import { mapPadding, isMobile } from './layout.js';
+import { mapPadding } from './layout.js';
+import { isMobile } from '../env.js';
 
 /** `enter({lngLat, point})` is called when the portal is clicked. */
 export function mountPortal({ store, index, map, enter }) {

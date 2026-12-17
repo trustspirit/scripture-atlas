@@ -6,7 +6,7 @@ import { el, refEl, detailNote } from './dom.js';
 import { sourceGroupsEl } from './sources.js';
 import { photoFigure } from './photo.js';
 import { icon } from './icons.js';
-import { isMobile } from './sheet.js';
+import { isMobile } from '../env.js';
 import { relationsOf, nodeOf, unplacedOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
 import { notCited } from '../core/related.js';

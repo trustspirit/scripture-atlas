@@ -6,7 +6,7 @@
 // It is an overlay: it never takes part in the map's free area (layout.js mapPadding) or moves the camera.
 import { swipeOwner, swipeShift, swipeCloses, trapStep } from '../core/drawer.js';
 import { el } from './dom.js';
-import { isMobile, onMobileChange } from './sheet.js';
+import { isMobile, onMobileChange } from '../env.js';
 
 const FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select, textarea, summary, [tabindex]:not([tabindex="-1"])';
 const visible = (n) => n.getClientRects().length > 0 && getComputedStyle(n).visibility !== 'hidden';

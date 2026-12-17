@@ -15,7 +15,8 @@ import { IDENTITY, zoomAbout, panBy, clampView, fitGrid as fitGridBox, lerpView,
 import { el } from './dom.js';
 import { VESSELS, vesselSvgParts } from '../map/vessel.js';
 import { templePath } from '../map/glyphs.js';
-import { mapPadding, isMobile } from './layout.js';
+import { mapPadding } from './layout.js';
+import { isMobile, reducedMotion } from '../env.js';
 import { bindActions } from '../core/actions.js';
 
 const NS = 'http://www.w3.org/2000/svg';
@@ -24,7 +25,6 @@ const TODO = '#9A9A9A';
 const SEA = '#4F6B7C';
 const LAND_FILL = '#EEEDEA';
 const PRINT_PX = 13; // footprint spacing on screen
-const reducedMotion = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /** SVG element builder (attributes only, text via textContent — never innerHTML). */
 function s(tag, attrs = {}, children = []) {
