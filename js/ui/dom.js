@@ -12,6 +12,15 @@ export function el(tag, attrs = {}, children = []) {
   return node;
 }
 
+const SVG_NS = 'http://www.w3.org/2000/svg';
+/** SVG element builder: attributes (null / undefined / false left out), children appended; never innerHTML. */
+export function svgEl(tag, attrs = {}, children = []) {
+  const n = document.createElementNS(SVG_NS, tag);
+  for (const [k, v] of Object.entries(attrs)) if (v !== undefined && v !== null && v !== false) n.setAttribute(k, String(v));
+  for (const c of [].concat(children)) if (c !== null && c !== undefined && c !== false) n.append(c);
+  return n;
+}
+
 /** A scripture reference: a link to the Korean 복음 자료실 when the book is known, else plain text. */
 export function refEl(ref, cls = 'pc-ref') {
   const url = scriptureUrl(ref);

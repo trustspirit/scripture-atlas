@@ -1,5 +1,5 @@
 // Small monochrome inline SVG icons (currentColor). Built with DOM APIs, no innerHTML.
-const NS = 'http://www.w3.org/2000/svg';
+import { svgEl } from './dom.js';
 
 const SHAPES = {
   route: [20, 18, [['circle', { cx: 4, cy: 14, r: 2.6, fill: 'currentColor' }], ['circle', { cx: 16, cy: 4, r: 2.6, fill: 'currentColor' }], ['path', { d: 'M4 14C9 14 9 4 16 4', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.6 }]]],
@@ -16,16 +16,6 @@ const SHAPES = {
 
 export function icon(name) {
   const [w, h, parts] = SHAPES[name];
-  const svg = document.createElementNS(NS, 'svg');
-  svg.setAttribute('width', String(w));
-  svg.setAttribute('height', String(h));
-  svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
-  svg.setAttribute('aria-hidden', 'true');
-  svg.setAttribute('class', `ic ic--${name}`);
-  for (const [tag, attrs] of parts) {
-    const n = document.createElementNS(NS, tag);
-    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
-    svg.append(n);
-  }
-  return svg;
+  return svgEl('svg', { width: w, height: h, viewBox: `0 0 ${w} ${h}`, 'aria-hidden': 'true', class: `ic ic--${name}` },
+    parts.map(([tag, attrs]) => svgEl(tag, attrs)));
 }

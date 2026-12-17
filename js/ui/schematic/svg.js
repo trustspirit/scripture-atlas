@@ -1,20 +1,17 @@
 // The schematic's drawing kit: SVG builders, path strings, text measure, colours, and the plane — grid
 // units (0–100) to screen px through the current layout (S.area, js/ui/schematic/layout.js).
 
-const NS = 'http://www.w3.org/2000/svg';
-export const BOM = '#23803A';
+import { svgEl } from '../dom.js';
+import { BOM_GREEN } from '../../core/glyphs.js';
+
+export const BOM = BOM_GREEN;
 export const TODO = '#9A9A9A';
 export const SEA = '#4F6B7C';
 export const LAND_FILL = '#EEEDEA';
 export const PRINT_PX = 13; // footprint spacing on screen
 
-/** SVG element builder (attributes only, text via textContent — never innerHTML). */
-export function s(tag, attrs = {}, children = []) {
-  const n = document.createElementNS(NS, tag);
-  for (const [k, v] of Object.entries(attrs)) if (v !== undefined && v !== null && v !== false) n.setAttribute(k, String(v));
-  for (const c of [].concat(children)) if (c !== null && c !== undefined && c !== false) n.append(c);
-  return n;
-}
+/** SVG element builder (js/ui/dom.js svgEl), short for the plate's many shapes. */
+export const s = svgEl;
 export const t = (str) => document.createTextNode(String(str));
 export const tspan = (str, attrs = {}) => s('tspan', attrs, [t(str)]);
 export const fmt = (v) => (Math.round(v * 10) / 10).toString();

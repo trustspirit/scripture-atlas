@@ -11,6 +11,8 @@ export const PAPER = '#FBFBF8';
 export const INK = '#1B1E23';
 export const WATER = '#3F6E8A';
 export const SPECK = '#A3A7A6';
+/** The Book of Mormon green: the schematic's ink and the bridge to it on the map (css keeps its own copy). */
+export const BOM_GREEN = '#23803A';
 
 const circle = (r, cx = 0, cy = 0) => `M${cx - r} ${cy}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0Z`;
 const n = (v) => Math.round(v * 100) / 100;

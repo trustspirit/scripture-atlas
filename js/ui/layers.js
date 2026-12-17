@@ -6,51 +6,33 @@ import { legendRows } from '../core/symbols.js';
 import { ERA_OVERLAY_URL, AUTO, activeEra } from '../core/overlays.js';
 import { symbolParts, SYMBOL_BOX } from '../core/glyphs.js';
 import { setEraOverlay } from '../map/facade.js';
-import { el } from './dom.js';
+import { el, svgEl } from './dom.js';
 
-const NS = 'http://www.w3.org/2000/svg';
-const LAYERS_ICON = () => {
-  const s = document.createElementNS(NS, 'svg');
-  for (const [k, v] of Object.entries({ width: 18, height: 18, viewBox: '0 0 20 20', 'aria-hidden': 'true', class: 'layers__ic' })) s.setAttribute(k, v);
-  const p = document.createElementNS(NS, 'path');
-  for (const [k, v] of Object.entries({ d: 'M10 3l7 4-7 4-7-4zM3 11l7 4 7-4', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.6, 'stroke-linejoin': 'round' })) p.setAttribute(k, v);
-  s.append(p);
-  return s;
-};
+const LAYERS_ICON = () => svgEl('svg', { width: 18, height: 18, viewBox: '0 0 20 20', 'aria-hidden': 'true', class: 'layers__ic' }, [
+  svgEl('path', { d: 'M10 3l7 4-7 4-7-4zM3 11l7 4 7-4', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.6, 'stroke-linejoin': 'round' }),
+]);
 
 /** Inline SVG of a map symbol (same parts as the map's images), in the scripture colour `color`. */
 export function symbolSvg(key, color = '#1B1E23') {
   const size = SYMBOL_BOX.default;
-  const s = document.createElementNS(NS, 'svg');
-  for (const [k, v] of Object.entries({ width: 26, height: 26, viewBox: `${-size / 2 + 2} ${-size / 2 + 2} ${size - 4} ${size - 4}`, 'aria-hidden': 'true', class: 'sym' })) s.setAttribute(k, v);
-  for (const part of symbolParts(key)) {
-    const p = document.createElementNS(NS, 'path');
-    const col = (t) => (t === 'c' ? color : t);
-    p.setAttribute('d', part.d);
-    p.setAttribute('fill', part.fill ? col(part.fill) : 'none');
-    if (part.rule) p.setAttribute('fill-rule', part.rule);
-    if (part.stroke) {
-      p.setAttribute('stroke', col(part.stroke));
-      p.setAttribute('stroke-width', String(part.width || 1));
-      p.setAttribute('stroke-linejoin', 'round');
-      if (part.dash) p.setAttribute('stroke-dasharray', part.dash.join(' '));
-    }
-    s.append(p);
-  }
-  return s;
+  const col = (t) => (t === 'c' ? color : t);
+  return svgEl('svg', { width: 26, height: 26, viewBox: `${-size / 2 + 2} ${-size / 2 + 2} ${size - 4} ${size - 4}`, 'aria-hidden': 'true', class: 'sym' },
+    symbolParts(key).map(part => svgEl('path', {
+      d: part.d,
+      fill: part.fill ? col(part.fill) : 'none',
+      'fill-rule': part.rule,
+      ...(part.stroke ? {
+        stroke: col(part.stroke), 'stroke-width': part.width || 1, 'stroke-linejoin': 'round',
+        'stroke-dasharray': part.dash ? part.dash.join(' ') : null,
+      } : {}),
+    })));
 }
 
 // The legend swatch for era boundaries: a wash with the dash-dot engraved border (as js/map/eras.js draws it).
-const ERA_SWATCH = () => {
-  const s = document.createElementNS(NS, 'svg');
-  for (const [k, v] of Object.entries({ width: 26, height: 14, viewBox: '0 0 26 14', 'aria-hidden': 'true', class: 'era-sw' })) s.setAttribute(k, v);
-  const wash = document.createElementNS(NS, 'rect');
-  for (const [k, v] of Object.entries({ x: 1, y: 4, width: 24, height: 9, fill: '#B08A3E', 'fill-opacity': 0.22 })) wash.setAttribute(k, v);
-  const line = document.createElementNS(NS, 'path');
-  for (const [k, v] of Object.entries({ d: 'M1 4H25', stroke: '#5B4A33', 'stroke-width': 1.2, 'stroke-dasharray': '6 2.4 0.6 2.4', fill: 'none' })) line.setAttribute(k, v);
-  s.append(wash, line);
-  return s;
-};
+const ERA_SWATCH = () => svgEl('svg', { width: 26, height: 14, viewBox: '0 0 26 14', 'aria-hidden': 'true', class: 'era-sw' }, [
+  svgEl('rect', { x: 1, y: 4, width: 24, height: 9, fill: '#B08A3E', 'fill-opacity': 0.22 }),
+  svgEl('path', { d: 'M1 4H25', stroke: '#5B4A33', 'stroke-width': 1.2, 'stroke-dasharray': '6 2.4 0.6 2.4', fill: 'none' }),
+]);
 
 /**
  * The era overlay section: a switch, the era (follow the journey / ruler, or one picked), and a legend line

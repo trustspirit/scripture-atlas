@@ -3,7 +3,7 @@
 import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
 import { reducedMotion } from '../env.js';
 import { faceOf } from '../core/vessel.js';
-import { PAPER } from '../core/glyphs.js';
+import { PAPER, BOM_GREEN } from '../core/glyphs.js';
 import { whenReady, putSource, EMPTY, FONT_BOLD } from './state.js';
 import { canvasImage, PR, bindIcons } from './icons.js';
 
@@ -74,7 +74,6 @@ export function setCrossing(map, crossing) {
 // A bracket at sea beside the Americas as a whole, labelled "몰몬경 미 대륙 · 개략도로 보기". It never
 // points at a region (the Church takes no position on Book of Mormon geography). Shown only while
 // zoomed out with the Americas in view (core/bridge.js portalVisible); clicking it enters the schematic.
-const BOM_GREEN = '#23803A';
 const PORTAL_LAYERS = ['portal-line', 'portal-label', 'portal-label-low'];
 const portals = new WeakMap();
 export const portalState = (map) => {

@@ -4,20 +4,11 @@
 // and journeys) and left from the plate itself (js/ui/schematic.js). Phones (≤ 600px): one 50px row —
 // 「목록」 (the list drawer), the atlas mark and the search box (it takes the row while in use, with 취소).
 import { visibleJourneys, placeCount } from '../core/query.js';
-import { el } from './dom.js';
+import { el, svgEl } from './dom.js';
 import { isMobile } from '../env.js';
 
-const NS = 'http://www.w3.org/2000/svg';
-function svg(w, h, vb, parts, cls) {
-  const s = document.createElementNS(NS, 'svg');
-  for (const [k, v] of Object.entries({ width: w, height: h, viewBox: vb, 'aria-hidden': 'true', class: cls })) s.setAttribute(k, v);
-  for (const [tag, a] of parts) {
-    const n = document.createElementNS(NS, tag);
-    for (const [k, v] of Object.entries(a)) n.setAttribute(k, String(v));
-    s.append(n);
-  }
-  return s;
-}
+const svg = (w, h, vb, parts, cls) =>
+  svgEl('svg', { width: w, height: h, viewBox: vb, 'aria-hidden': 'true', class: cls }, parts.map(([tag, a]) => svgEl(tag, a)));
 const SEARCH_ICON = () => svg(18, 18, '0 0 18 18', [
   ['circle', { cx: 7.5, cy: 7.5, r: 6, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.7 }],
   ['path', { d: 'M12 12l5 5', stroke: 'currentColor', 'stroke-width': 1.7 }],
