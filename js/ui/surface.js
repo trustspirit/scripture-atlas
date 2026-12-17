@@ -8,6 +8,7 @@ import { mapPadding } from './layout.js';
 import { freeCamera, NO_PADDING } from '../core/padding.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
+import { bindActions } from '../core/actions.js';
 
 const INTRO_KEY = 'scripture-atlas.schematic-intro.v1';
 // Owner correction (2026-12-14): the places are not "unset by the Church" — their real locations are
@@ -34,6 +35,7 @@ export function stateFromHash(hash, index) {
 
 export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   const html = document.documentElement;
+  const act = bindActions(store);
   const mapHeading = el('h2', { class: 'sr-only map-title', tabindex: '-1', text: '세계 지도' });
   const live = el('div', { class: 'sr-only', 'aria-live': 'polite', role: 'status' });
   stage.prepend(mapHeading);
@@ -64,8 +66,8 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   const bridge = el('div', { class: 'sch-banner sch-bridge' }, [el('p', {}, [bridgeHead, bridgeNote]), backBtn]);
   backBtn.addEventListener('click', () => {
     const j = arrival && index.journeyById.get(arrival.journeyId);
-    if (!j) { store.set({ surface: 'map', bridge: null }); return; }
-    store.set({ surface: 'map', bridge: null, selectedJourneyId: j.id, step: j.stops.length - 1, player: true, playerHold: true, selectedPlaceId: null });
+    if (!j) { act.returnFromBridge(); return; }
+    act.returnFromBridge(j.id, j.stops.length - 1);
   });
   function fillBridge(a) {
     arrival = a;
@@ -239,7 +241,7 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     enter({ lngLat } = {}) {
       if (store.get().surface !== 'map') return;
       pendingOrigin = lngLat || null;
-      store.set({ surface: 'schematic' });
+      act.showSchematic();
     },
   };
 }

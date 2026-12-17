@@ -19,6 +19,7 @@ import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
 import { prophetRows, spanLabel, prophetKey, isProphetCurrent } from '../core/prophets.js';
 import { womenRows, lifeLabel } from '../core/women.js';
 import { kingsStrip } from './kings.js';
+import { bindActions } from '../core/actions.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
@@ -34,6 +35,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
   const order = ds.collections.map(c => c.id);
+  const act = bindActions(store);
 
   // ---------- rail (player open) ----------
   const railBtn = (label, ic, onClick) => {
@@ -42,9 +44,9 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     return b;
   };
   const rail = el('nav', { class: 'rail', 'aria-label': '패널 열기' }, [
-    railBtn('여정', 'route', () => store.set({ player: false })),
-    railBtn('장소', 'pin', () => store.set({ player: false, selectedJourneyId: null, view: 'places', step: 0 })),
-    railBtn('연대', 'ruler', () => store.set({ player: false })),
+    railBtn('여정', 'route', () => act.closePlayer()),
+    railBtn('장소', 'pin', () => act.closeJourney('places')),
+    railBtn('연대', 'ruler', () => act.closePlayer()),
   ]);
 
   // ---------- collection chips ----------
@@ -53,18 +55,11 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       el('span', { class: 'chip__sw', 'aria-hidden': 'true' }),
       el('span', { text: c.nameKo }),
     ]);
-    b.addEventListener('click', () => {
-      const next = new Set(store.get().collections);
-      if (next.has(c.id)) next.delete(c.id); else next.add(c.id);
-      store.set({ collections: next });
-    });
+    b.addEventListener('click', () => act.toggleCollection(c.id));
     return b;
   });
   const allBtn = el('button', { class: 'chip-all', type: 'button' });
-  allBtn.addEventListener('click', () => {
-    const allOn = store.get().collections.size === order.length;
-    store.set({ collections: new Set(allOn ? [] : order) });
-  });
+  allBtn.addEventListener('click', () => act.toggleAllCollections(order));
   const filters = el('div', { class: 'filters', role: 'group', 'aria-label': '경전과 교회 역사 선택' }, [...chips, allBtn]);
 
   // ---------- lists ----------
@@ -91,7 +86,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       el('span', { class: 'item__m num', text: formatYear(j.year, j.circa) }),
       el('span', { class: 'item__c num', text: `${j.stops.length}곳` }),
     ]);
-    b.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false }));
+    b.addEventListener('click', () => act.openJourney(j.id));
     return b;
   }
 
@@ -106,7 +101,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       el('span', { class: 'item__m', text: meta }),
     ]);
     b.addEventListener('click', () => {
-      store.set({ selectedPlaceId: p.id });
+      act.selectPlace(p.id);
       // Centre in the area the panels leave free (the drawer has just opened).
       if (p.coord) map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
     });
@@ -135,7 +130,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   let prophetPick = null;
   const openPlace = (p, key) => {
     prophetPick = key ? { key, placeId: p.id } : null;
-    store.set({ selectedPlaceId: p.id });
+    act.selectPlace(p.id);
     if (p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600 }, mapPadding()));
   };
   function prophetsBox(state) {
@@ -163,7 +158,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
         const b = el('button', { class: 'prophet__chip prophet__chip--journey', type: 'button', 'data-journey': j.id }, [
           el('span', { text: '여정' }), el('span', { text: j.title }),
         ]);
-        b.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false }));
+        b.addEventListener('click', () => act.openJourney(j.id));
         return el('li', {}, [b]);
       });
       return el('div', { class: 'prophet' }, [
@@ -229,7 +224,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
         const b = el('button', { class: 'prophet__chip prophet__chip--journey', type: 'button', 'data-journey': j.id }, [
           el('span', { text: '여정' }), el('span', { text: j.title }),
         ]);
-        b.addEventListener('click', () => store.set({ selectedJourneyId: j.id, step: 0, player: false }));
+        b.addEventListener('click', () => act.openJourney(j.id));
         return el('li', {}, [b]);
       });
       return el('div', { class: 'prophet woman' }, [
@@ -274,7 +269,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       if (showBtn) showBtn.addEventListener('click', (e) => {
         e.preventDefault();
         e.stopPropagation();
-        store.set({ surface: 'schematic' });
+        act.showSchematic();
       });
       const items = [];
       if (state.surface === 'schematic') {
@@ -345,7 +340,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const example = (q) => {
     const b = el('button', { class: 'start__ex', type: 'button', text: q });
     b.addEventListener('click', () => {
-      store.set({ query: q, queryLive: true, intro: false });
+      act.runExample(q);
       const i = document.querySelector('.search__input'); if (i) i.focus();
     });
     return b;
@@ -355,7 +350,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const nPlaces = placeCount(index, ds, state);
     const feat = FEATURED.map(id => index.journeyById.get(id)).filter(j => j && state.collections.has(j.collection));
     const all = el('button', { class: 'start__all', type: 'button', text: `여정 ${ds.journeys.length}개 모두 보기 →` });
-    all.addEventListener('click', () => store.set({ intro: false, view: 'journeys' }));
+    all.addEventListener('click', () => act.showAllJourneys());
     return [el('div', { class: 'start' }, [
       el('h2', { class: 'start__t', text: '경전의 장소와 여정을 지도에서 따라가 보세요' }),
       el('p', { class: 'start__p', text: `구약부터 「성도들」까지, 장소 ${nPlaces}곳과 여정 ${ds.journeys.length}개를 담았습니다.` }),
@@ -370,7 +365,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
               el('span', { class: 'feat__t', text: j.title }),
               el('span', { class: 'feat__y num', text: formatYear(j.year, j.circa) }),
             ]);
-            b.addEventListener('click', () => store.set({ intro: false, selectedJourneyId: j.id, step: 0, player: false, view: 'journeys' }));
+            b.addEventListener('click', () => act.openJourney(j.id, { endIntro: true, tab: true }));
             return el('li', {}, [b]);
           })),
           all,
@@ -397,10 +392,10 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   function openResult(r) {
     if (!r) return;
     // a pick ends the search's use (the text stays, filtering the list only) and the player (UI audit, UX 4–5)
-    if (r.type === 'journey') { store.set({ selectedJourneyId: r.journeyId, step: 0, player: false, view: 'journeys', queryLive: false }); return; }
+    if (r.type === 'journey') { act.openJourney(r.journeyId, { tab: true, endSearch: true }); return; }
     // a chapter or hymn tied to no place opens where it is published (복음 자료실)
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
-    store.set({ selectedPlaceId: r.placeId, queryLive: false, ...(store.get().player ? { player: false } : {}) });
+    act.pickResultPlace(r.placeId);
     const p = index.placeById.get(r.placeId);
     if (p && p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
   }
@@ -469,7 +464,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       ]),
     ]);
     b.addEventListener('click', () => {
-      store.set({ step: i, selectedPlaceId: place ? place.id : null });
+      act.pickStop(i, place ? place.id : null);
     });
     return el('li', {}, [b]);
   }
@@ -484,11 +479,11 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const keepScroll = jdFor === j.id ? jd.scrollTop : 0;
     const back = el('button', { class: 'jd__back', type: 'button' }, [icon('back'), el('span', { text: '여정 목록' })]);
     back.addEventListener('click', () => {
-      store.set({ selectedJourneyId: null, player: false, step: 0, view: 'journeys' });
+      act.closeJourney();
       if (inDrawer() && openList) openList(); // phones: the list is in the drawer, where it was left
     });
     const play = el('button', { class: 'jd__play', type: 'button' }, [icon('play'), el('span', { text: '여정 재생' })]);
-    play.addEventListener('click', () => store.set({ player: true }));
+    play.addEventListener('click', () => act.openPlayer());
     const segs = journeySegments(j, index.placeById);
     // route legend + note: in the header (seen without scrolling; on phones at peek), not over the map
     const key = routeKeyEl(routeKey(j, segs), color);
@@ -504,7 +499,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
         el('span', { class: 'pc-journey__t', text: `${o.title} · ${oc ? oc.nameKo : o.collection}` }),
         el('span', { class: 'pc-journey__y num', text: formatYear(o.year, o.circa) }),
       ]);
-      b.addEventListener('click', () => store.set({ selectedJourneyId: o.id, step: 0, player: false }));
+      b.addEventListener('click', () => act.openJourney(o.id));
       return b;
     });
     const jsec = (title, nav, count, kids) => el('section', { class: 'jd__sec', 'data-nav': nav, ...(count ? { 'data-count': String(count) } : {}) }, [
@@ -559,7 +554,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   function rangeNote(state) {
     if (!state.yearRange) return null;
     const reset = el('button', { class: 'yr-note__reset', type: 'button', text: '전체 기간' });
-    reset.addEventListener('click', () => store.set({ yearRange: null }));
+    reset.addEventListener('click', () => act.clearYearRange());
     return el('p', { class: 'yr-note' }, [el('span', { class: 'yr-note__k', text: '연대' }), el('span', { class: 'num', text: rangeLabel(state.yearRange) }), reset]);
   }
   const inDrawer = () => !!browse.closest('#listdrawer');

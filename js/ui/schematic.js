@@ -16,6 +16,7 @@ import { el } from './dom.js';
 import { VESSELS, vesselSvgParts } from '../map/vessel.js';
 import { templePath } from '../map/glyphs.js';
 import { mapPadding, isMobile } from './layout.js';
+import { bindActions } from '../core/actions.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const BOM = '#23803A';
@@ -63,6 +64,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const nodeById = new Map(sch.nodes.map(n => [n.placeId, n]));
   const featureById = new Map((sch.features || []).map(f => [f.id, f]));
   const isSchematicId = (id) => nodeById.has(id);
+  const act = bindActions(store);
 
   // ---------- DOM ----------
   const svg = s('svg', { class: 'sch-svg', role: 'group', 'aria-label': '몰몬경 개략도 — 본문 해석으로 그린 그림 지도' });
@@ -77,11 +79,11 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const originBtn = el('button', { class: 'sch-origin', type: 'button', hidden: true });
   originBtn.addEventListener('click', () => {
     const id = originBtn.dataset.place;
-    if (id) store.set({ surface: 'map', bridge: null, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: id, view: 'places' });
+    if (id) act.placeOnWorldMap(id);
   });
   // Way out (Task 24 addendum 7): back to the world map, folding the plate into the portal.
   const exitBtn = el('button', { class: 'sch-exit', type: 'button', 'aria-label': '세계 지도로 돌아가기' }, [el('span', { 'aria-hidden': 'true', text: '←' }), el('span', { text: '세계 지도로' })]);
-  exitBtn.addEventListener('click', () => store.set({ surface: 'map' }));
+  exitBtn.addEventListener('click', () => act.showMap());
   const zbtn = (label, text, fn, cls = '') => { const b = el('button', { class: `sch-zoom__b ${cls}`, type: 'button', 'aria-label': label, text }); b.addEventListener('click', fn); return b; };
   const zoomIn = zbtn('확대', '+', () => zoomStep(1.6));
   const zoomOut = zbtn('축소', '−', () => zoomStep(1 / 1.6));
@@ -1096,12 +1098,10 @@ export function createSchematicView(root, { ds, index, sch, store }) {
       return true;
     }
     const jt = target.closest('.sch-jtag');
-    if (jt) { store.set({ selectedJourneyId: jt.dataset.journey, step: 0, player: false }); return true; }
+    if (jt) { act.openJourney(jt.dataset.journey); return true; }
     const nd = target.closest('.sch-node');
     if (nd) {
-      const id = nd.dataset.place;
-      const st = store.get();
-      store.set({ selectedPlaceId: id, player: false, ...(st.selectedJourneyId ? {} : { view: 'places' }) });
+      act.pickPlace(nd.dataset.place);
       return true;
     }
     return false;
@@ -1158,7 +1158,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     exitHint.style.setProperty('--p', String(Math.min(1, pull / 0.55)));
     clearTimeout(pullTimer);
     pullTimer = setTimeout(() => { pull = 0; exitHint.hidden = true; }, 700);
-    if (r.state === 'exit') { pull = 0; exitHint.hidden = true; store.set({ surface: 'map' }); }
+    if (r.state === 'exit') { pull = 0; exitHint.hidden = true; act.showMap(); }
   }
 
   root.addEventListener('wheel', (e) => {
@@ -1219,7 +1219,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
     if (gesture && pts.size === 2 && gesture.d) {
       const out = pinchExit(gesture.view.k, gesture.scale ?? 1, true);
       exitHint.hidden = true;
-      if (out === 'exit' && !reducedMotion()) { pts.clear(); gesture = null; store.set({ surface: 'map' }); return; }
+      if (out === 'exit' && !reducedMotion()) { pts.clear(); gesture = null; act.showMap(); return; }
     }
     pts.delete(e.pointerId);
     if (pts.size === 1) { const [p] = [...pts.values()]; gesture = { x: p[0], y: p[1], view: { ...view }, moved: true, d: 0 }; return; }

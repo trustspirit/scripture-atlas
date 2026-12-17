@@ -5,7 +5,7 @@
 // A deep link (#place, #journey, #view) is put over a bare-map entry, so Back from it stays in the app;
 // Forward reopens what Back closed.
 import { parseHash, hashFor } from '../core/hash.js';
-import { settleInitial } from '../core/surface.js';
+import { bindActions } from '../core/actions.js';
 import { bridgeFromHistory } from '../core/bridge.js';
 import { snapOf, depthOf, sameSnap, planHistory, refitTrail, clampBack, BASE_SNAP } from '../core/backstack.js';
 
@@ -18,6 +18,7 @@ const LOAD = Math.random().toString(36).slice(2, 10);
  * closed (the drawer); store changes are followed on their own.
  */
 export function mountBackStack({ store, index, sch, ctx }) {
+  const act = bindActions(store);
   let list = { isOpen: () => false, open() {}, close() {} };
   // a popover over a card (F1 「그때의 왕과 선지자」): one entry, closed by Back, never reopened by Forward
   let pop = { isOpen: () => false, close() {} };
@@ -142,17 +143,12 @@ export function mountBackStack({ store, index, sch, ctx }) {
     try {
       if (pop.isOpen() && !snap.pop) pop.close({ fromHistory: true });
       if (list.isOpen() && !snap.list) list.close({ fromHistory: true });
-      const s = store.get();
-      store.set({
-        surface: snap.surface,
-        selectedPlaceId: snap.place && index.placeById.has(snap.place) ? snap.place : null,
-        selectedJourneyId: snap.journey && index.journeyById.has(snap.journey) ? snap.journey : null,
-        player: !!snap.player,
-        ...(snap.journey !== s.selectedJourneyId ? { step: 0 } : {}),
+      act.restoreHistory(snap, {
+        placeId: snap.place && index.placeById.has(snap.place) ? snap.place : null,
+        journeyId: snap.journey && index.journeyById.has(snap.journey) ? snap.journey : null,
         bridge: bridgeFromHistory(st, snap.surface, sch),
       });
-      const fix = settleInitial(store.get(), ctx);
-      if (fix) store.set(fix);
+      act.settleView(ctx);
       if (snap.list && !list.isOpen()) list.open({ fromHistory: true });
     } finally { applying = false; }
   }

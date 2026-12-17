@@ -14,7 +14,8 @@ import { getSheet, setSheet, isMobile, onMobileChange, mountSheet } from './ui/s
 import { el } from './ui/dom.js';
 import { createLayers } from './ui/layers.js';
 import { mountChrome } from './map/chrome.js';
-import { surfacePatch, settleInitial } from './core/surface.js';
+import { surfacePatch } from './core/surface.js';
+import { bindActions } from './core/actions.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
@@ -72,16 +73,14 @@ async function boot() {
     { ...initialState(ds), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
     { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
   );
-  {
-    // the hash may name a journey drawn in the other view: let the rules settle it once
-    const fix = settleInitial(store.get(), surfaceCtx);
-    if (fix) store.set(fix);
-  }
+  const act = bindActions(store);
+  // the hash may name a journey drawn in the other view: let the rules settle it once
+  act.settleView(surfaceCtx);
   // Card-only detail arrives per source file; the views that show it (place card, journey detail, player,
   // the 후기의 선지자 / 여성들의 이야기 boxes) re-render on `detail`. A failed file is fetched again only
   // when the reader asks (다시 시도), so an offline card never loops.
   const inflight = new Set();
-  const bump = () => store.set({ detail: store.get().detail + 1 });
+  const bump = () => act.detailArrived();
   const need = (paths) => {
     const status = loader.status(paths);
     const key = paths.join('|');
@@ -112,7 +111,7 @@ async function boot() {
 
   // The start panel is shown once: leaving it (or opening a journey) ends it for good.
   store.subscribe((s) => {
-    if (s.intro && s.selectedJourneyId) { store.set({ intro: false }); return; }
+    if (s.intro && s.selectedJourneyId) { act.endIntro(); return; }
     if (!s.intro && intro) { try { localStorage.setItem(INTRO_KEY, '1'); } catch { /* private mode */ } }
   });
 
@@ -215,8 +214,7 @@ async function boot() {
   const FILTER_KEYS = ['collections', 'yearRange', 'query', 'queryLive'];
   let lastFilters = null;
   function onPlaceClick(id) {
-    const s = store.get();
-    store.set({ selectedPlaceId: id, player: false, ...(s.selectedJourneyId ? {} : { view: 'places' }) });
+    act.pickPlace(id);
   }
   function renderMap(state) {
     const filters = FILTER_KEYS.map(k => state[k]);
@@ -322,12 +320,9 @@ async function boot() {
     if (t && ['INPUT', 'TEXTAREA'].includes(t.tagName) && t.value) return;
     if (listDrawer.isOpen()) { listDrawer.close(); return; }
     if (isMobile() && getSheet() === 'full') { setSheet('half'); return; }
-    const s = store.get();
-    if (s.selectedPlaceId && !(s.selectedJourneyId && s.player)) store.set({ selectedPlaceId: null });
-    else if (s.player) store.set({ player: false });
-    else if (s.selectedJourneyId) store.set({ selectedJourneyId: null, step: 0 });
-    // nothing left open on the plate: Escape leaves it, folding back to the map (as 「← 세계 지도로」)
-    else if (s.surface === 'schematic' && !document.documentElement.classList.contains('surface-zoom-in')) store.set({ surface: 'map' });
+    // card, player, journey; nothing left open on the plate: Escape leaves it, folding back to the map (as
+    // 「← 세계 지도로」), not while it is still unfolding
+    act.closeInnermost({ zooming: document.documentElement.classList.contains('surface-zoom-in') });
   });
 
   // A `#place=<id>` link shows that place on the map, on startup and when the hash changes later.
@@ -339,7 +334,7 @@ async function boot() {
   addEventListener('hashchange', () => {
     const { placeId, journeyId } = parseHash(location.hash);
     if (!placeId || journeyId || !index.placeById.has(placeId)) return;
-    if (store.get().selectedPlaceId !== placeId) store.set({ selectedPlaceId: placeId, player: false, view: 'places' });
+    if (store.get().selectedPlaceId !== placeId) act.linkPlace(placeId);
     // before the first load the startup framing below shows the selected place
     if (mapReady) showLinkedPlace(placeId, 600);
   });

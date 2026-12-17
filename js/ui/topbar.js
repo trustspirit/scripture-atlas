@@ -5,6 +5,7 @@
 // 「목록」 (the list drawer), the atlas mark and the search box (it takes the row while in use, with 취소).
 import { visibleJourneys, placeCount } from '../core/query.js';
 import { el } from './dom.js';
+import { bindActions } from '../core/actions.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 function svg(w, h, vb, parts, cls) {
@@ -38,10 +39,11 @@ export const MARK = (size = 28) => svg(size, size, '3 3 58 58', [
 
 /** 여정 N / 장소 N view switch. Rendered once in the top bar and once in the mobile sheet. */
 export function modesEl(ds, index, store, cls) {
+  const act = bindActions(store);
   const btn = (view, label) => {
     const count = el('span', { class: 'modes__num num' });
     const b = el('button', { class: 'modes__btn', type: 'button', 'data-view': view }, [el('span', { text: label }), count]);
-    b.addEventListener('click', () => store.set({ view, selectedJourneyId: null, player: false, step: 0, intro: false }));
+    b.addEventListener('click', () => act.showTab(view));
     return { b, count };
   };
   const j = btn('journeys', '여정');
@@ -62,6 +64,7 @@ export function modesEl(ds, index, store, cls) {
  * Returns {search, layersSlot}. `onSearchKey(e)` gets the search box's keys first (↑↓ Enter).
  */
 export function renderTopbar(root, ds, index, store, { onSearchKey = () => false, isMobile = () => false } = {}) {
+  const act = bindActions(store);
   const search = el('input', {
     class: 'search__input', type: 'search', autocomplete: 'off', role: 'combobox', 'aria-autocomplete': 'list',
     'aria-controls': 'search-results', 'aria-expanded': 'false',
@@ -72,12 +75,12 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
     const query = search.value;
     // Typing keeps the open journey: the results show over it while the search is in use (queryLive,
     // layout.js `search`), and picking a result or clearing the box returns to it (Task 47 re-review m-3).
-    store.set({ query, queryLive: !!query.trim() });
+    act.setQuery(query);
   });
   search.addEventListener('keydown', (e) => {
     if (e.isComposing) return;
     if (onSearchKey(e)) { e.preventDefault(); return; }
-    if (e.key === 'Escape' && search.value) { e.preventDefault(); e.stopPropagation(); search.value = ''; store.set({ query: '', queryLive: false }); }
+    if (e.key === 'Escape' && search.value) { e.preventDefault(); e.stopPropagation(); search.value = ''; act.clearQuery(); }
   });
   // 「×」 inside the box whenever it holds text, at every width: the way to clear it by touch (UI audit, UX 4)
   const clear = el('button', { class: 'search__clear', type: 'button', 'aria-label': '검색어 지우기', hidden: true }, [el('span', { 'aria-hidden': 'true', text: '×' })]);
@@ -85,7 +88,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
     e.preventDefault(); // inside the label: no second click on the box
     const had = document.activeElement === search;
     search.value = '';
-    store.set({ query: '', queryLive: false });
+    act.clearQuery();
     if (had || !isMobile()) search.focus();
   });
   const searchBox = el('label', { class: 'search' }, [SEARCH_ICON(), search, clear, el('kbd', { class: 'search__kbd', 'aria-hidden': 'true', text: '/' })]);
@@ -93,7 +96,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   const setOpen = (on) => root.classList.toggle('is-searching', on);
   search.addEventListener('focus', () => setOpen(true));
   search.addEventListener('blur', () => { setTimeout(() => { if (document.activeElement !== search && !search.value) setOpen(false); }, 0); });
-  cancel.addEventListener('click', () => { search.value = ''; store.set({ query: '', queryLive: false }); setOpen(false); search.blur(); });
+  cancel.addEventListener('click', () => { search.value = ''; act.clearQuery(); setOpen(false); search.blur(); });
   // Phones: 「목록」 opens the list drawer (js/ui/listdrawer.js), left of the mark
   const listBtn = el('button', { class: 'list-btn', type: 'button', 'aria-label': '목록', title: '목록' }, [LIST_ICON()]);
   // "/" focuses the search box from anywhere (not while typing).

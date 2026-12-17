@@ -12,6 +12,7 @@ import {
 import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
 import { formatSingleYear, formatYear, rangeLabel } from '../core/commons.js';
 import { el } from './dom.js';
+import { bindActions } from '../core/actions.js';
 
 const pct = (f) => `${(f * 100).toFixed(3)}%`;
 const KEY_STEP = 0.01;
@@ -30,11 +31,12 @@ const rangeText = rangeLabel;
 export function renderRuler(root, ds, index, store) {
   const colById = new Map(ds.collections.map(c => [c.id, c]));
   const order = ds.collections.map(c => c.id);
+  const act = bindActions(store);
 
   const rangeEl = el('span', { class: 'r-range num' });
   const hint = el('span', { class: 'r-hint', text: '양끝을 끌어 시대를 좁힙니다. 구간마다 축척이 다릅니다.' });
   const reset = el('button', { class: 'r-reset', type: 'button', text: '전체 기간' });
-  reset.addEventListener('click', () => store.set({ yearRange: null }));
+  reset.addEventListener('click', () => act.clearYearRange());
   const label = el('div', { class: 'r-label' }, [el('span', { class: 'r-title', text: '연 대' }), rangeEl, reset, hint]);
 
   const eras = el('div', { class: 'r-eras', 'aria-hidden': 'true' });
@@ -171,7 +173,7 @@ export function renderRuler(root, ds, index, store) {
   const REACH_X = 8;
   const REACH_Y = 19;
   const inView = (r, box) => r.bottom > box.top && r.top < box.bottom;
-  const selectBar = (bar) => store.set({ selectedJourneyId: bar.dataset.id, step: 0, player: false, view: 'journeys' });
+  const selectBar = (bar) => act.openJourney(bar.dataset.id, { tab: true });
   function nearestBar(target, x, y) {
     const direct = target.closest && target.closest('.r-bar');
     if (direct) return direct;
@@ -299,7 +301,7 @@ export function renderRuler(root, ds, index, store) {
       handles[i].setAttribute('aria-valuetext', f <= 0 && i === 0 ? '처음' : f >= 1 && i === 1 ? '오늘날' : formatSingleYear(y));
     });
   }
-  const commit = () => store.set({ yearRange: rangeFromFractions(frac[0], frac[1]) });
+  const commit = () => act.setYearRange(rangeFromFractions(frac[0], frac[1]));
   const fracAt = (clientX) => {
     const r = track.getBoundingClientRect();
     return Math.min(1, Math.max(0, (clientX - r.left) / r.width));

@@ -16,6 +16,7 @@ import { routeKeyEl } from './routekey.js';
 import { mapPadding } from './layout.js';
 import { freeCamera } from '../core/padding.js';
 import { isMobile } from './sheet.js';
+import { bindActions } from '../core/actions.js';
 
 const FIRST_MS = 2000; // pause on the first stop before autoplay moves on
 const DWELL_MS = 1800; // reading time at each stop after the travel animation ends
@@ -36,6 +37,7 @@ const isActivatable = (t) => !!t && (['BUTTON', 'A', 'SUMMARY'].includes(t.tagNa
 export function renderPlayer(root, ds, index, store, map, { schematic = null, sch = null, journeyDetail = null } = {}) {
   const eventById = new Map(ds.events.map(e => [e.id, e]));
   const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
+  const act = bindActions(store);
 
   // ---- "now" panel ----
   const kicker = el('div', { class: 'now__kicker' });
@@ -122,7 +124,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     if (!journey || !playing) return;
     const { step } = store.get();
     if (step >= lastStep()) { pause(); return; }
-    store.set({ step: step + 1 });
+    act.nextStep();
     if (!playing) return; // something in between paused playback
     if (store.get().step >= lastStep()) pause();
     else schedule(lastTravelMs + DWELL_MS);
@@ -130,22 +132,22 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
 
   function play() {
     if (!journey) return;
-    if (store.get().step >= lastStep()) store.set({ step: 0 });
+    if (store.get().step >= lastStep()) act.goToStep(0, lastStep());
     playing = true;
     setPlayUi(true);
     schedule(FIRST_MS);
   }
 
   const togglePlay = () => {
-    if (!store.get().player) { store.set({ player: true }); return; } // opening the player starts playback
+    if (!store.get().player) { act.openPlayer(); return; } // opening the player starts playback
     if (playing) pause(); else play();
   };
-  const goto = (n) => { if (journey) store.set({ step: Math.max(0, Math.min(lastStep(), n)) }); };
+  const goto = (n) => { if (journey) act.goToStep(n, lastStep()); };
 
   prevBtn.addEventListener('click', () => { pause(); goto(store.get().step - 1); });
   nextBtn.addEventListener('click', () => { pause(); goto(store.get().step + 1); });
   playBtn.addEventListener('click', togglePlay);
-  closeBtn.addEventListener('click', () => store.set({ player: false }));
+  closeBtn.addEventListener('click', () => act.closePlayer());
   const SAIL_MS = 2600;
   function stopSailing() {
     clearTimeout(bridgeTimer);
@@ -198,7 +200,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       const st = store.get();
       // Only continue if nothing else was chosen while the ship sailed.
       if (bridgeSeq.journeyId !== id || bridgeSeq.phase !== 'zoom' || st.selectedJourneyId !== id || st.surface !== 'map') return;
-      store.set({ surface: 'schematic', bridge: id, selectedJourneyId: null, player: false, step: 0 });
+      act.crossToSchematic(id);
     };
     if (bridgeSeq.phase === 'sail') {
       const ms = sail(a);
@@ -211,7 +213,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   });
   cardBtn.addEventListener('click', () => {
     const stop = journey && journey.stops[store.get().step];
-    if (stop) store.set({ player: false, selectedPlaceId: stop.placeId });
+    if (stop) act.openStopCard(stop.placeId);
   });
 
   document.addEventListener('keydown', (e) => {
@@ -493,8 +495,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const cur = store.get().step;
     const step = steps.find(i => i > cur) ?? steps[0];
     pause();
-    if (store.get().player) store.set({ step });
-    else store.set({ step, selectedPlaceId: journey.stops[step].placeId });
+    act.showStop(step, journey.stops[step].placeId);
   };
   onJourneyStopClick(map, onStop);
   if (schematic) schematic.onStopClick(onStop);
@@ -513,7 +514,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       const j = lastId && index.journeyById.get(lastId);
       if (j) open(j);
       if (j && state.player && !state.playerHold) play();
-      if (state.playerHold) store.set({ playerHold: false });
+      if (state.playerHold) act.releaseHold();
       return;
     }
     if (!journey) return;
@@ -528,7 +529,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     }
     if (state.step !== appliedStep) {
       const step = Math.max(0, Math.min(lastStep(), state.step));
-      if (step !== state.step) { store.set({ step }); return; }
+      if (step !== state.step) { act.goToStep(step, lastStep()); return; }
       applyStep(step, { fly: true, animate: true });
     }
   }
