@@ -6963,5 +6963,357 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
       }
     ]
+  },
+  {
+    "id": "abraham-gerar",
+    "placeId": "gerar",
+    "collection": "ot",
+    "year": null,
+    "title": "그랄의 아브라함과 아비멜렉",
+    "text": "아브라함이 네게브 땅 그랄에 거류하며 아내 사라를 누이라 하자 그랄 왕 아비멜렉이 사라를 데려갔다(창 20:1–2). 그 밤에 하나님이 아비멜렉에게 현몽하시고 “이제 그 사람의 아내를 돌려보내라 그는 선지자라 그가 너를 위하여 기도하리니 네가 살려니와”(창 20:7) 하셨다. 아브라함은 그곳에 하나님을 두려워함이 없어 사람들이 자기를 죽일까 생각했고, 사라는 정말로 자기의 이복 누이라고 말했다(창 20:11–12). 아비멜렉은 사라를 돌려보내며 양과 소와 종들을 주었고, 아브라함이 하나님께 기도하매 하나님이 아비멜렉의 집을 치료하셨다(창 20:14–17).",
+    "refs": [
+      "창 20:1–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/20?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 18~23장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/09?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "og-of-bashan",
+    "placeId": "edrei",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "에드레이에서 바산 왕 옥을 이김",
+    "text": "이스라엘이 돌이켜 바산 길로 올라가자 바산 왕 옥이 모든 백성을 거느리고 나와 에드레이에서 싸우려 했다. 여호와께서 모세에게 “그를 두려워하지 말라 내가 그와 그의 백성과 그의 땅을 네 손에 넘겼나니”(민 21:34) 하셨고, 이스라엘은 옥과 그의 아들들과 백성을 쳐서 그 땅을 점령했다(민 21:33–35). 신명기는 아르곱 온 지방의 높은 성벽을 두른 성읍 육십을 빼앗았고, 르바임 족속의 남은 자였던 옥의 철 침상이 길이 아홉 규빗이었다고 적는다(신 3:4–11).",
+    "refs": [
+      "민 21:33–35",
+      "신 3:1–11"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Edrei",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/edrei?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "plains-of-moab-charge",
+    "placeId": "plains-of-moab",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "모압 평지에서 받은 지시",
+    "text": "여리고 맞은편 요단 강 가 모압 평지에서 여호와께서 모세에게, 요단 강을 건너 가나안 땅에 들어가거든 그 땅의 원주민을 몰아내고 새긴 석상과 부어 만든 우상을 깨뜨리며 산당을 헐고, 그 땅을 제비 뽑아 조상의 지파를 따라 나누라고 이르셨다(민 33:50–54). 이어 여호와께서는 “너희가 만일 그 땅의 원주민을 너희 앞에서 몰아내지 아니하면 너희가 남겨둔 자들이 너희의 눈에 가시와 너희의 옆구리에 찌르는 것이 되어 너희가 거주하는 땅에서 너희를 괴롭게 할 것이요”(민 33:55)라고 경고하셨다.",
+    "refs": [
+      "민 33:50–56"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 민수기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "cities-of-refuge",
+    "placeId": null,
+    "collection": "ot",
+    "year": [
+      -1440,
+      -1440
+    ],
+    "circa": true,
+    "title": "도피성 여섯",
+    "text": "여호와께서 모세를 통해 이르신 대로, 부지중에 실수로 사람을 죽인 자가 피의 보복자를 피해 회중 앞에서 재판을 받기까지 살 수 있도록 이스라엘은 도피성 여섯을 정했다(민 35:9–15; 수 20:1–6). 요단 서쪽에는 갈릴리 게데스와 에브라임 산지의 세겜과 유다 산지의 헤브론을, 요단 동쪽에는 르우벤 지파의 베셀과 갓 지파의 길르앗 라못과 므낫세 지파의 바산 골란을 구별했다(수 20:7–8). 도피한 자는 그 당시 대제사장이 죽기까지 그 성읍에 거주하다가 자기 집으로 돌아갈 수 있었다(수 20:6). 여섯 성읍이 여러 곳이므로 한 점에 두지 않는다.",
+    "refs": [
+      "수 20:1–9",
+      "민 35:9–15"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 여호수아 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/35?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "jacob-burial-atad",
+    "placeId": "atad",
+    "collection": "ot",
+    "year": null,
+    "title": "아닷 타작 마당의 애곡과 막벨라 장사",
+    "text": "야곱이 죽자 요셉은 의원들에게 아버지의 몸을 향으로 처리하게 했고, 애굽 사람들은 칠십 일 동안 곡했다. 요셉은 가나안 땅에 장사하라는 아버지의 맹세대로 바로의 허락을 받아, 바로의 신하들과 형제들과 함께 병거와 기병을 거느리고 올라갔다(창 50:1–9). 그들은 요단 강 건너편 아닷 타작 마당에서 칠 일 동안 애곡했고, 가나안 백성이 이를 보고 그 땅을 아벨미스라임이라 불렀다(창 50:10–11). 야곱의 아들들은 그를 마므레 앞 막벨라 밭 굴에 장사했다(창 50:13).",
+    "refs": [
+      "창 50:1–14"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/50?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 창세기 42~50장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/12?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "baal-peor",
+    "placeId": "shittim",
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "바알브올과 비느하스",
+    "text": "싯딤에서 이스라엘 백성이 모압 여자들의 청으로 그들의 신들에게 절하며 바알브올에게 가담하자 여호와께서 진노하셨다(민 25:1–3). 한 이스라엘 사람이 회중의 눈앞에서 미디안 여인을 데리고 오자 제사장 아론의 손자 비느하스가 두 사람을 죽였고, 이만 사천 명이 죽은 염병이 그쳤다(민 25:6–9). 여호와께서는 비느하스가 “내 질투심으로 질투하여 이스라엘 자손 중에서 내 노를 돌이켜서”(민 25:11) 이스라엘 자손을 속죄하였다고 하시며, 그와 그의 후손에게 영원한 제사장 직분의 언약을 주셨다(민 25:12–13).",
+    "refs": [
+      "민 25:2–18"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 민수기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/25?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "transjordan-tribes",
+    "placeId": null,
+    "collection": "ot",
+    "year": [
+      -1447,
+      -1447
+    ],
+    "circa": true,
+    "title": "르우벤과 갓과 므낫세 반 지파의 기업",
+    "text": "가축이 많은 르우벤 자손과 갓 자손은 야셀 땅과 길르앗 땅이 목축할 만한 곳임을 보고 모세에게 요단 강을 건너지 않게 해 달라고 청했다(민 32:1–5). 모세가 형제들은 싸우러 가는데 여기 앉아 있으려 하느냐고 꾸짖자, 그들은 어린 아이들을 성읍에 두고 무장하여 이스라엘 자손 앞에서 가겠다고 약속했다(민 32:6, 16–19). 모세는 그렇게 하지 않으면 “너희 죄가 반드시 너희를 찾아낼 줄 알라”(민 32:23)고 했고, 갓 자손과 르우벤 자손과 므낫세 반 지파에게 아모리인의 왕 시혼의 나라와 바산 왕 옥의 나라를 주었다(민 32:33). 기업이 요단 동쪽 여러 땅에 걸쳐 있으므로 한 점에 두지 않는다.",
+    "refs": [
+      "민 32:1–42"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 민수기 32장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/32?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "altar-of-ed",
+    "placeId": "jordan-river",
+    "collection": "ot",
+    "year": null,
+    "title": "요단 가의 엣 제단",
+    "text": "여호수아가 돌려보낸 르우벤 자손과 갓 자손과 므낫세 반 지파가 요단 언덕 가에 이르러 보기에 큰 제단을 쌓자, 이스라엘 자손의 온 회중이 실로에 모여 그들과 싸우러 가려 했다(수 22:10–12). 제사장 비느하스와 열 지도자가 길르앗 땅으로 가서 따지자, 그들은 그 제단이 번제를 위한 것이 아니라 후일에 요단 저쪽 자손들도 여호와께 받을 분깃이 있다는 증거가 되게 하려는 것이라고 대답했다(수 22:13–29). 비느하스와 지도자들은 이를 좋게 여겼고, 그들은 그 제단을 엣이라 불렀다. “우리 사이에 이 제단은 여호와께서 하나님이 되시는 증거라 함이었더라”(수 22:34).",
+    "refs": [
+      "수 22:10–34"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 여호수아 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ehud",
+    "placeId": "jericho-ot",
+    "collection": "ot",
+    "year": null,
+    "title": "에훗과 모압 왕 에글론",
+    "text": "이스라엘 자손이 여호와의 목전에 악을 행하자 모압 왕 에글론이 종려나무 성읍을 점령했고, 이스라엘은 열여덟 해 동안 그를 섬겼다(삿 3:12–14). 이스라엘 자손이 부르짖자 여호와께서 베냐민 사람 왼손잡이 에훗을 구원자로 세우셨다. 에훗은 공물을 바친 뒤 왕에게 은밀한 일을 아뢰겠다며 서늘한 다락방에 홀로 있던 에글론을 찔러 죽이고 스이라로 피했다(삿 3:15–26). 그가 에브라임 산지에서 나팔을 불어 무리를 이끌고 요단 강 나루를 장악하자 모압 사람 약 만 명이 죽었고, 그 땅이 팔십 년 동안 평온했다(삿 3:27–30). 신명기는 여리고를 “종려나무의 성읍”이라 부른다(신 34:3).",
+    "refs": [
+      "삿 3:12–30"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/3?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abimelech-jotham",
+    "placeId": "shechem",
+    "collection": "ot",
+    "year": null,
+    "title": "아비멜렉과 요담의 비유",
+    "text": "기드온(여룹바알)의 아들 아비멜렉은 세겜 사람들의 은을 받아 오브라에 있는 아버지의 집에서 형제 칠십 명을 한 바위 위에서 죽였고, 세겜 사람들은 그를 왕으로 삼았다. 숨어서 살아남은 막내 요담은 그리심 산 꼭대기에서 나무들이 감람나무와 무화과나무와 포도나무를 거쳐 가시나무에게 왕이 되라 하는 비유를 외치고 도망했다(삿 9:1–21). 삼 년 뒤 아비멜렉과 세겜 사람들 사이가 갈라졌고, 아비멜렉은 데베스의 망대를 치다가 한 여인이 던진 맷돌 위짝에 맞아 죽었다. 사사기는 “여룹바알의 아들 요담의 저주가 그들에게 응하니라”(삿 9:57)라고 맺는다.",
+    "refs": [
+      "삿 9:1–57"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "samson-lehi",
+    "placeId": "lehi",
+    "collection": "ot",
+    "year": null,
+    "title": "레히의 삼손",
+    "text": "블레셋 사람들이 유다에 진을 치고 레히에 가득하자, 유다 사람 삼천 명이 에담 바위 틈에 있던 삼손을 새 밧줄 둘로 결박해 넘겼다(삿 15:9–13). 삼손이 레히에 이르러 블레셋 사람들이 소리 지를 때 “여호와의 영이 삼손에게 갑자기 임하시매”(삿 15:14) 밧줄이 떨어졌고, 그는 나귀의 새 턱뼈로 천 명을 죽이고 그 곳을 라맛 레히라 이름했다(삿 15:15–17). 심히 목이 마른 삼손이 여호와께 부르짖자 하나님이 레히에서 한 우묵한 곳을 터뜨리시니 물이 솟아났고, 그 샘을 엔학고레라 불렀다(삿 15:18–19).",
+    "refs": [
+      "삿 15:9–19"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/15?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gibeah-outrage",
+    "placeId": "gibeah",
+    "collection": "ot",
+    "year": null,
+    "title": "기브아의 악행과 베냐민 전쟁",
+    "text": "이스라엘에 왕이 없을 때, 에브라임 산지의 한 레위 사람이 첩과 함께 베냐민 땅 기브아에서 묵자 그 성읍의 불량배들이 첩을 밤새도록 능욕했고, 여인은 새벽에 문 앞에 엎드러져 죽었다(삿 19:1–28). 온 이스라엘이 미스바에 모여 베냐민 지파에게 기브아의 불량배들을 넘겨 달라고 했으나 베냐민 자손이 듣지 않아 전쟁이 일어났고, 베냐민 사람 육백 명만 림몬 바위로 도망해 살아남았다(삿 20:1–47). 사사기는 이 이야기를 “그 때에 이스라엘에 왕이 없으므로 사람이 각기 자기의 소견에 옳은 대로 행하였더라”(삿 21:25)로 맺는다.",
+    "refs": [
+      "삿 19:1–30",
+      "삿 20:1–48",
+      "삿 21:1–25"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "davids-lament",
+    "placeId": "ziklag",
+    "collection": "ot",
+    "year": [
+      -1055,
+      -1055
+    ],
+    "circa": true,
+    "title": "사울과 요나단을 위한 다윗의 애가",
+    "text": "사울이 죽은 뒤 아말렉 사람을 치고 돌아와 시글락에 머물던 다윗에게 사울의 진영에서 한 사람이 와서 사울과 그의 아들 요나단이 죽었다고 전했다(삼하 1:1–4). 다윗은 슬픈 노래로 두 사람을 조상하고 유다 족속에게 가르치라 했다. “이스라엘아 네 영광이 산 위에서 죽임을 당하였도다 오호라 두 용사가 엎드러졌도다”(삼하 1:19). 그는 요나단을 두고 “그대가 나를 사랑함이 기이하여 여인의 사랑보다 더하였도다”(삼하 1:26)라고 노래했다. 성경 연대표는 다윗이 헤브론에서 왕이 된 해를 BC 1055년으로 둔다.",
+    "refs": [
+      "삼하 1:1–27"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "absalom-geshur",
+    "placeId": "geshur",
+    "collection": "ot",
+    "year": [
+      -1047,
+      -1015
+    ],
+    "circa": true,
+    "title": "암논의 죽음과 압살롬의 그술 망명",
+    "text": "다윗의 맏아들 암논이 이복 누이 다말을 욕보이자, 다말의 오라비 압살롬은 만 이 년 뒤 에브라임 곁 바알하솔의 양 털 깎는 자리에서 종들을 시켜 암논을 죽였다(삼하 13:1–29). 압살롬은 외조부인 그술 왕 암미훌의 아들 달매에게로 도망하여 그술에서 삼 년을 살았다(삼하 13:37–38; 3:3). 요압이 드고아의 지혜로운 여인을 통해 왕의 마음을 움직이자 다윗은 요압을 그술로 보내 압살롬을 예루살렘으로 데려왔으나, 압살롬은 이태 동안 왕의 얼굴을 보지 못하다가 마침내 왕과 입을 맞추었다(삼하 14:1–33).",
+    "refs": [
+      "삼하 13:1–39",
+      "삼하 14:1–33"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "gideon-pursuit",
+    "placeId": "succoth-jordan",
+    "collection": "ot",
+    "year": null,
+    "title": "숙곳과 브니엘, 갈골까지의 추격",
+    "text": "기드온과 삼백 명은 피곤하면서도 요단 강을 건너 미디안의 왕 세바와 살문나를 추격했다. 숙곳과 브누엘 사람들은 떡을 달라는 청을 거절했다(삿 8:4–9). 세바와 살문나가 남은 군대 만 오천 명 가량과 갈골에 있을 때 기드온이 적진을 쳐서 두 왕을 사로잡았다(삿 8:10–12). 돌아오는 길에 그는 숙곳의 장로들을 징벌하고 브누엘 망대를 헐었으며, 다볼에서 자기 형제들을 죽인 세바와 살문나를 죽였다(삿 8:13–21).",
+    "refs": [
+      "삿 8:4–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Succoth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/succoth?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ]
   }
 ]

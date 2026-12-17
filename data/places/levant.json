@@ -7846,5 +7846,190 @@
       "country": "팔레스타인 (서안 지구)",
       "note": "요단 골짜기, 벧산 남쪽."
     }
+  },
+  {
+    "id": "edrei",
+    "nameKo": "에드레이",
+    "nameEn": "Edrei",
+    "kind": "city",
+    "coord": [
+      36.106111,
+      32.625278
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 옛 자리를 에드라아로 부른다고 설명하며, OpenBible은 오늘날 시리아 남부의 다라로 본다.",
+    "summary": "요단 강 동쪽 바산 왕 옥의 성읍.",
+    "background": "성경 사전은 에드레이를 요단 강 동쪽에 있던 바산 왕 옥의 성읍으로, 므낫세 반 지파에게 분배된 땅에 있었다고 설명한다. 그 옛 자리에서는 거리와 가게와 시장을 갖춘 지하 도시가 발견되었다고 덧붙인다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Edrei",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/edrei?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/3?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "다라",
+      "nameEn": "Daraa",
+      "country": "시리아"
+    }
+  },
+  {
+    "id": "geshur",
+    "nameKo": "그술",
+    "nameEn": "Geshur",
+    "kind": "region",
+    "coord": [
+      35.7,
+      32.766667
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 갈릴리 바다 동쪽 골란 고원 남부 일대로 본다.",
+    "summary": "갈릴리 바다 동쪽의 작은 나라. 압살롬의 외가.",
+    "background": "다윗의 셋째 아들 압살롬은 그술 왕 달매의 딸 마아가의 아들이었다(삼하 3:3). 그술은 교회 성경 지도 4에 표시되어 있으며, OpenBible은 갈릴리 바다 동쪽 일대로 본다.",
+    "photos": [
+      {
+        "file": "IHM viewpoint 14.jpeg",
+        "author": "Doronpilas",
+        "license": "CC BY-SA 4.0",
+        "caption": "그술 땅으로 보는 갈릴리 바다 동쪽 언덕"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "골란 고원 남부",
+      "nameEn": "Southern Golan Heights",
+      "country": "골란 고원"
+    }
+  },
+  {
+    "id": "succoth-jordan",
+    "nameKo": "숙곳 (요단 골짜기)",
+    "nameEn": "Succoth (Jordan Valley)",
+    "kind": "city",
+    "coord": [
+      35.62118,
+      32.1966
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 얍복 남쪽과 세겜 사이 어딘가라고 설명하고, OpenBible은 텔 데이르 알라를 가장 유력하게 본다.",
+    "summary": "요단 골짜기 동쪽, 얍복 강 가까이의 성읍.",
+    "background": "성경 사전은 \"초막\"이라는 뜻의 숙곳을 얍복 남쪽과 세겜 사이 어딘가에 있던 곳으로 설명한다. 야곱은 에서를 만난 뒤 숙곳에 이르러 집과 가축의 우릿간을 지었고, 그래서 그 땅 이름을 숙곳이라 불렀다(창 33:17). 출애굽 때 이스라엘이 처음 진을 친 애굽의 숙곳과는 다른 곳이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Succoth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/succoth?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 4. 다윗과 솔로몬 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 데이르 알라 (추정)",
+      "nameEn": "Tell Deir Alla (proposed)",
+      "country": "요르단"
+    }
+  },
+  {
+    "id": "atad",
+    "nameKo": "아닷 타작 마당 (아벨미스라임)",
+    "nameEn": "Threshing floor of Atad (Abel-mizraim)",
+    "kind": "site",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "본문은 요단 강 건너편이라고만 적는다(창 50:10–11). OpenBible도 요단 강 어귀 부근이라고만 보아 지도에 표시하지 않는다.",
+    "summary": "요단 강 건너편의 타작 마당. 야곱을 위해 칠 일 동안 애곡한 곳.",
+    "background": "창세기는 아닷 타작 마당이 \"요단 강 건너편\"에 있었고, 그 땅 거민 가나안 백성이 그곳을 아벨미스라임이라 불렀다고 적는다(창 50:10–11).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/50?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi",
+    "nameKo": "레히",
+    "nameEn": "Lehi",
+    "kind": "site",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "본문은 유다 땅이라고만 적는다. OpenBible의 후보지(키르벳 에스-시야그 등)는 확신도가 낮아 지도에 표시하지 않는다.",
+    "summary": "유다 땅의 곳. 삼손이 나귀 턱뼈로 블레셋 사람을 친 곳.",
+    "background": "사사기는 블레셋 사람들이 유다에 진을 치고 레히에 가득했다고 적고, 엔학고레라 불린 샘이 \"오늘까지 레히에 있더라\"고 기록한다(삿 15:9, 19).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/15?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "karkor",
+    "nameKo": "갈골",
+    "nameEn": "Karkor",
+    "kind": "site",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "본문은 노바와 욕브하 동쪽 장막에 거주하는 자의 길 너머라고만 적는다(삿 8:11). OpenBible의 후보지는 확신도가 낮아 지도에 표시하지 않는다.",
+    "summary": "요단 동쪽의 곳. 미디안의 두 왕 세바와 살문나가 머문 곳.",
+    "background": "사사기는 미디안의 왕 세바와 살문나가 남은 군대 만 오천 명 가량과 함께 갈골에 있었다고 적는다(삿 8:10).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
+      }
+    ]
   }
 ]
