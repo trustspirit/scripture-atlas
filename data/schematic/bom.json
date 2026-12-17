@@ -983,6 +983,117 @@
           "앨 20:2–7",
           "앨 21:12"
         ]
+      },
+      {
+        "placeId": "land-of-shemlon",
+        "x": 62,
+        "y": 94,
+        "kind": "land",
+        "region": "nephi",
+        "disputed": true,
+        "note": "레이맨인들이 차지한 땅 · 니파이 성의 망대에서 내려다보임 · 방향 미상",
+        "refs": [
+          "모사 11:12",
+          "모사 20:1"
+        ]
+      },
+      {
+        "placeId": "city-of-noah",
+        "x": 12.5,
+        "y": 53,
+        "kind": "city",
+        "region": "zarahemla",
+        "disputed": true,
+        "note": "앰몬아이하와 경계를 접한 노아 땅 · 방향 미상",
+        "refs": [
+          "앨 16:3",
+          "앨 49:12–14"
+        ]
+      },
+      {
+        "placeId": "ablom",
+        "x": 84,
+        "y": 6,
+        "kind": "spot",
+        "region": "north",
+        "disputed": true,
+        "note": "니파이인들이 멸망당한 곳에서 동쪽, 바닷가 가까이 · 위치 추정",
+        "refs": [
+          "이더 9:3"
+        ]
+      },
+      {
+        "placeId": "land-of-moron",
+        "x": 18,
+        "y": 13,
+        "kind": "land",
+        "region": "north",
+        "disputed": true,
+        "note": "니파이인들이 황무라 칭한 땅 가까이 · 위치 추정",
+        "refs": [
+          "이더 7:6"
+        ]
+      },
+      {
+        "placeId": "land-of-antum",
+        "x": 30,
+        "y": 5.5,
+        "kind": "land",
+        "region": "north",
+        "disputed": true,
+        "note": "시므 산이 있는 땅 · 위치 추정",
+        "refs": [
+          "몰 1:3"
+        ]
+      },
+      {
+        "placeId": "jacobugath",
+        "x": 45,
+        "y": 1,
+        "kind": "city",
+        "region": "north",
+        "disputed": true,
+        "note": "그 땅의 북방 먼 지역 · 위치 추정",
+        "refs": [
+          "3니 7:12",
+          "3니 9:9"
+        ]
+      },
+      {
+        "placeId": "waters-of-sebus",
+        "x": 24,
+        "y": 85.5,
+        "kind": "water",
+        "region": "nephi",
+        "disputed": true,
+        "note": "이스마엘 땅의 레이맨인들이 양 떼에 물을 먹이던 곳 · 위치 추정",
+        "refs": [
+          "앨 17:26"
+        ]
+      },
+      {
+        "placeId": "city-of-teancum",
+        "x": 40,
+        "y": 19.5,
+        "kind": "city",
+        "region": "north",
+        "disputed": true,
+        "note": "바닷가에 가까운 변경, 황무 성 가까이 · 위치 추정",
+        "refs": [
+          "몰 4:3"
+        ]
+      },
+      {
+        "placeId": "land-of-minon",
+        "x": 46,
+        "y": 59,
+        "kind": "land",
+        "region": "zarahemla",
+        "disputed": true,
+        "note": "제이라헤믈라 땅 위쪽, 니파이 땅으로 가는 길 · 위치 추정",
+        "refs": [
+          "앨 2:24"
+        ]
       }
     ],
     "relations": [
@@ -1587,6 +1698,8 @@
       }
     ],
     "trails": {
+      "bom-omer-journey": [[[29, 10.5], [37, 10.2], [45, 8.6], [51, 6.6]], [[62, 6.4], [70, 7.6], [78, 7]]],
+      "bom-amalickiah-march": [[[49, 94.4], [46, 95.3]], [[37, 97.2], [28, 97.8], [19, 97.2]], [[19, 92.6], [27, 89.6], [38, 89.4], [46, 91.2]]],
       "bom-morianton-flight": [[[90, 50], [84, 40], [74, 33.5], [63, 31.2]]],
       "bom-zeniff-return": [
         [
@@ -1894,6 +2007,20 @@
         "note": "야렛인들이 바다를 건너기 전 구대륙의 산이다. 신대륙 개략도에 속하지 않아 그리지 않는다.",
         "refs": [
           "이더 3:1"
+        ]
+      },
+      {
+        "placeId": "valley-of-nimrod",
+        "note": "야렛인들이 바다를 건너기 전 구대륙의 골짜기다. 신대륙 개략도에 속하지 않아 그리지 않는다.",
+        "refs": [
+          "이더 2:1"
+        ]
+      },
+      {
+        "placeId": "moriancumer",
+        "note": "야렛인들이 바다를 건너기 전 구대륙의 바닷가다. 신대륙 개략도에 속하지 않아 그리지 않는다.",
+        "refs": [
+          "이더 2:13"
         ]
       }
     ],

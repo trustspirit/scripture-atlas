@@ -20,6 +20,7 @@
       },
       {
         "placeId": "valley-of-nimrod",
+        "eventId": "jaredites-valley-of-nimrod",
         "note": "양 떼와 씨앗, 꿀벌을 가지고 니므롯 골짜기로 내려감 (이더 2:1–3)",
         "refs": [
           "이더 2:1–3"
@@ -28,6 +29,7 @@
       },
       {
         "placeId": "moriancumer",
+        "eventId": "jaredites-moriancumer",
         "note": "큰 바다에 이르러 바닷가에서 사 년 동안 장막에 거함. 그 뒤 거룻배로 바다에 출항 (이더 2:13; 6:4)",
         "refs": [
           "이더 2:13",
@@ -569,6 +571,7 @@
       },
       {
         "placeId": "land-of-nephi",
+        "eventId": "bom-ammon-finds-limhi",
         "note": "암몬과 세 사람이 니파이 땅으로 내려가 림하이 왕을 만남",
         "refs": [
           "모사 7:6–9"
@@ -619,6 +622,7 @@
     "stops": [
       {
         "placeId": "land-of-nephi",
+        "eventId": "bom-limhi-escape-wine",
         "note": "밤에 양 떼와 소 떼를 데리고 광야로 떠남",
         "refs": [
           "모사 22:11"
@@ -2062,6 +2066,141 @@
       {
         "label": "교회 · 경전 안내서: 티앤쿰",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/teancum?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 43~52장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/33?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-omer-journey",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "오머의 도피",
+    "year": null,
+    "summary": "에이키시의 비밀 결사가 왕국을 전복하자, 주께서 꿈에 경고하신 오머가 가족과 함께 그 땅을 떠나 시므 산 근처와 니파이인들이 멸망당한 곳 근처를 지나 동쪽 바닷가의 애블롬에 이른 길(이더 9:3). 본문은 떠난 땅의 이름을 밝히지 않으며, 니파이인들이 멸망당한 곳을 쿠모라 땅으로 보는 것은 해석이다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "hill-shim",
+        "note": "여러 날을 여행하여 시므 산 근처에 이르러 그 곁을 지남",
+        "refs": [
+          "이더 9:3"
+        ],
+        "legQuote": "니파이인들이 멸망당한 곳 근처로 와서",
+        "legRef": "이더 9:3",
+        "legDisputed": true
+      },
+      {
+        "placeId": "cumorah-bom",
+        "note": "니파이인들이 멸망당한 곳 근처 · 쿠모라 땅으로 보는 것은 해석",
+        "refs": [
+          "이더 9:3"
+        ],
+        "legQuote": "그 곳에서부터 동쪽으로 나아가 바닷가에 가까운 애블롬이라 하는 곳에 이르러",
+        "legRef": "이더 9:3"
+      },
+      {
+        "placeId": "ablom",
+        "eventId": "bom-omer-flight",
+        "note": "오머와 그의 권속이 장막을 침",
+        "refs": [
+          "이더 9:3"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/9?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 야렛인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jaredites?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      },
+      {
+        "label": "BYU · John E. Clark, \"A Key for Evaluating Nephite Geographies\", Review of Books on the Book of Mormon 1 (1989) (영문)",
+        "url": "https://scholarsarchive.byu.edu/msr/vol1/iss1/7"
+      }
+    ]
+  },
+  {
+    "id": "bom-amalickiah-march",
+    "collection": "bom",
+    "view": "schematic",
+    "title": "아맬리카이아의 행군과 왕위 찬탈",
+    "year": [
+      -73,
+      -72
+    ],
+    "circa": true,
+    "summary": "레이맨인의 왕에게서 군대의 일부를 받은 아맬리카이아가 오나이다와 앤티파스 산으로 가서 리혼타이의 군대를 손에 넣고, 니파이 성으로 돌아와 왕위를 차지한 길(앨 47). 본문은 이곳들 사이의 방향과 거리를 밝히지 않는다.",
+    "certainty": "unknown",
+    "stops": [
+      {
+        "placeId": "land-of-nephi",
+        "note": "왕이 복종하지 않는 자들을 억지로 무장시키라며 군대의 일부를 맡김",
+        "refs": [
+          "앨 47:3"
+        ],
+        "legQuote": "오나이다라 하는 곳으로 나아갔으니",
+        "legRef": "앨 47:5",
+        "legDisputed": true
+      },
+      {
+        "placeId": "onidah",
+        "eventId": "bom-onidah",
+        "note": "왕의 명에 복종하지 않는 레이맨인들이 무기가 있는 오나이다로 도망함",
+        "refs": [
+          "앨 47:5–6"
+        ],
+        "legQuote": "그 군대로 하여금 앤티파스 산 가까운 골짜기에 그들의 장막을 치게 하였더라",
+        "legRef": "앨 47:9",
+        "legDisputed": true
+      },
+      {
+        "placeId": "mount-antipas",
+        "eventId": "bom-mount-antipas",
+        "note": "리혼타이가 내려와 아맬리카이아의 병사들을 포위하고, 아맬리카이아가 부지휘관이 됨",
+        "refs": [
+          "앨 47:10–19"
+        ],
+        "legQuote": "그의 군대를 거느리고 니파이 땅으로 행군하여",
+        "legRef": "앨 47:20",
+        "legDisputed": true
+      },
+      {
+        "placeId": "land-of-nephi",
+        "eventId": "bom-amalickiah-usurps",
+        "note": "맞으러 나온 왕이 죽임을 당하고 아맬리카이아가 왕이 됨",
+        "refs": [
+          "앨 47:20–35"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 47장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/47?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아맬리카이아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amalickiah?lang=kor"
       },
       {
         "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
