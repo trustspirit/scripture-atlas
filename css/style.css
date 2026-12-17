@@ -27,7 +27,9 @@ html, body { margin: 0; height: 100%; overflow: hidden; }
 /* d1 tabs: quiet grey, the current one in ink with a 3px underline */
 .snav[hidden] { display: none; }
 .drawer__card > .snav { margin: 0 calc(-1 * var(--pad)); }
-.snav__row { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; padding: 0 var(--pad, 20px); }
+/* overflow-y hidden: the chips' -1px bottom margin (underline over the rule) would otherwise leave a 1px vertical
+   scroll, so a sideways swipe on a phone also jiggled the row up and down */
+.snav__row { display: flex; gap: 2px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; padding: 0 var(--pad, 20px); }
 .snav__row::-webkit-scrollbar { display: none; }
 .snav__chip { flex: none; display: inline-flex; align-items: center; gap: 4px; min-height: 42px; padding: 0 7px; font-size: 14px; font-weight: 600; color: var(--grey); white-space: nowrap;
   border-bottom: 3px solid transparent; margin-bottom: -1px; }
