@@ -613,19 +613,17 @@ function canvasImage(w, h, draw) {
 }
 
 function footShape(g, mirror) {
-  // A single bare footprint, toes up (north): sole + heel, plus three toe dots.
+  // A single sandal-sole print, toes up (north): one outline, wider at the ball, narrow waist, round heel
+  // (owner 12-18: simpler than sole + heel + toe dots, which smudged at map size).
   g.save();
   if (mirror) { g.translate(10, 0); g.scale(-1, 1); }
   g.beginPath();
-  g.ellipse(5.4, 7.2, 2.9, 3.9, -0.12, 0, Math.PI * 2);
-  g.moveTo(6.6, 13.2);
-  g.ellipse(4.9, 13.2, 2.1, 2.5, 0, 0, Math.PI * 2);
-  g.moveTo(4.5, 2.4);
-  g.arc(3.6, 2.4, 1.05, 0, Math.PI * 2);
-  g.moveTo(6.6, 2.0);
-  g.arc(5.6, 2.0, 1.05, 0, Math.PI * 2);
-  g.moveTo(8.3, 2.9);
-  g.arc(7.5, 2.9, 0.95, 0, Math.PI * 2);
+  g.moveTo(5.6, 1.5);
+  g.bezierCurveTo(8.6, 1.5, 8.6, 8, 7.2, 10.5);
+  g.bezierCurveTo(6.6, 12, 7.2, 14.8, 5, 14.8);
+  g.bezierCurveTo(2.8, 14.8, 3, 12, 2.9, 10);
+  g.bezierCurveTo(2.4, 6.5, 2.6, 1.5, 5.6, 1.5);
+  g.closePath();
   g.restore();
 }
 
