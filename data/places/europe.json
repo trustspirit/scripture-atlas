@@ -2072,5 +2072,42 @@
       "country": "영국",
       "note": "영국의 구성국."
     }
+  },
+  {
+    "id": "edinburgh",
+    "nameKo": "에든버러",
+    "nameEn": "Edinburgh",
+    "kind": "city",
+    "coord": [
+      -3.18917,
+      55.95333
+    ],
+    "certainty": "known",
+    "summary": "스코틀랜드의 수도.",
+    "background": "스코틀랜드 동부의 도시로, 시내에 아서스 시트라는 언덕이 솟아 있다.",
+    "photos": [
+      {
+        "file": "Edinburgh cityscapes - aerial - 2025-04-19 20.jpg",
+        "author": "瑞丽江的河水",
+        "license": "CC BY-SA 4.0",
+        "caption": "에든버러 전경"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Edinburgh (Q23436)",
+        "url": "https://www.wikidata.org/wiki/Q23436"
+      },
+      {
+        "label": "교회 · 세계사: Scotland Chronology (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/scotland/xs-chronology?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "에든버러",
+      "nameEn": "Edinburgh",
+      "country": "영국",
+      "note": "스코틀랜드."
+    }
   }
 ]

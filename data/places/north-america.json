@@ -6503,5 +6503,120 @@
       "country": "미국",
       "note": "주의 대표점이며 특정 장소가 아니다."
     }
+  },
+  {
+    "id": "cove-fort",
+    "nameKo": "코브 포트",
+    "nameEn": "Cove Fort, Utah",
+    "kind": "site",
+    "coord": [
+      -112.58255,
+      38.60092
+    ],
+    "certainty": "known",
+    "summary": "유타 중부 밀러드군에 있는 화산암 요새. 1867년부터 1880년대 초까지 여행자의 쉼터였다.",
+    "background": "유타 중부의 비버와 필모어 사이에 있다. 오늘날 교회가 운영하는 사적지로 일반에 공개되며, 복원된 요새를 둘러보는 안내가 있다.",
+    "photos": [
+      {
+        "file": "Cove Fort (Utah) east side panorama 3 June 2010.jpg",
+        "author": "Beneathtimp",
+        "license": "CC0",
+        "caption": "코브 포트의 동쪽 면"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Cove Fort (Q5178923)",
+        "url": "https://www.wikidata.org/wiki/Q5178923"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: Cove Fort (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/cove-fort?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "코브 포트",
+      "nameEn": "Cove Fort",
+      "country": "미국",
+      "note": "유타주 밀러드군."
+    }
+  },
+  {
+    "id": "hamblin-home",
+    "nameKo": "제이컵 햄블린의 집",
+    "nameEn": "Jacob Hamblin Home",
+    "kind": "site",
+    "coord": [
+      -113.67028,
+      37.135
+    ],
+    "certainty": "known",
+    "summary": "유타 남서부 산타클라라에 있는 돌집. 유타 남부 인디언 선교부의 본부였다.",
+    "background": "유타 남서부 산타클라라에 있는 사적지다. 집과 가구는 1860년대 모습으로 복원되어 일반에 공개된다.",
+    "photos": [
+      {
+        "file": "Pioneer Home built for Jacob Hamblin in 1862.jpg",
+        "author": "Kent Douglas Hunt",
+        "license": "CC BY-SA 3.0",
+        "caption": "산타클라라의 제이컵 햄블린의 집"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Jacob Hamblin Home Historical Site (Q49506334)",
+        "url": "https://www.wikidata.org/wiki/Q49506334"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: Jacob Hamblin Home (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/hamblin-home?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "산타클라라",
+      "nameEn": "Santa Clara, Utah",
+      "country": "미국",
+      "note": "유타주 워싱턴군."
+    }
+  },
+  {
+    "id": "fairport-oh",
+    "nameKo": "페어포트항",
+    "nameEn": "Fairport Harbor, Ohio",
+    "kind": "city",
+    "coord": [
+      -81.2733,
+      41.7503
+    ],
+    "certainty": "known",
+    "summary": "이리 호 남쪽 기슭, 그랜드강 어귀에 있는 오하이오의 항구 마을.",
+    "background": "오하이오주 레이크군의 작은 마을로 커틀랜드에서 약 19킬로미터 떨어져 있다. 조셉 스미스 문서에 따르면 이 일대는 처음에 그랜던이라 불렸고 1803년에 정착이 시작되었다. 이 항구에서 배들이 이리 호를 건너 버펄로와 이리 운하로 오갔다.",
+    "photos": [
+      {
+        "file": "Fairport Harbor Lighthouse.jpg",
+        "author": "Laszlo Ilyes",
+        "license": "CC BY 2.0",
+        "caption": "페어포트항 등대"
+      }
+    ],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Fairport Harbor, Ohio (Q995641)",
+        "url": "https://www.wikidata.org/wiki/Q995641"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 페어포트항",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/fairport-harbor?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Fairport, Ohio (영문)",
+        "url": "https://www.josephsmithpapers.org/place/fairport-ohio"
+      }
+    ],
+    "modern": {
+      "nameKo": "페어포트항",
+      "nameEn": "Fairport Harbor",
+      "country": "미국",
+      "note": "오하이오주 레이크군."
+    }
   }
 ]
