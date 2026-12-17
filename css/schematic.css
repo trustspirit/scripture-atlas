@@ -12,8 +12,7 @@ html.surface-instant #map, html.surface-instant #schematic { transition: none !i
 html.surface-zoom-in #map, html.surface-zoom-out #map { opacity: 1; visibility: visible; transition: none !important; }
 html.surface-zoom-in #schematic { opacity: 0; visibility: visible; transition: none !important; }
 html.surface-zoom-out #schematic { opacity: 1; visibility: visible; transition: none !important; }
-html.surface-zoom-in #schematic, html.surface-zoom-out #schematic { pointer-events: none; }
-/* the map stays clickable until the plate is open */
+html.surface-zoom-in #schematic, html.surface-zoom-out #schematic { pointer-events: none; } /* the map stays clickable until the plate is open */
 @media (prefers-reduced-motion: reduce) {
   #map, html[data-surface="schematic"] #map, #schematic, html[data-surface="schematic"] #schematic { transition: opacity 0.22s linear, visibility 0s linear 0s; }
   html[data-surface="schematic"] #map, #schematic { transition: opacity 0.22s linear, visibility 0s linear 0.22s; }
@@ -92,8 +91,7 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
   html[data-place="true"] .sch-banner--intro { display: none; }
   .sch-banner--intro.is-open .sch-banner__full { display: block; }
   .sch-banner--intro.is-open .sch-banner__short { visibility: hidden; }
-  .sch-bridge p > span { display: none; }
-  /* the refs stay in the card and the player */
+  .sch-bridge p > span { display: none; } /* the refs stay in the card and the player */
   .sch-exit { height: 44px; font-size: 13.5px; padding: 0 10px; }
   .sch-zoom__b { width: 44px; height: 44px; }
 }

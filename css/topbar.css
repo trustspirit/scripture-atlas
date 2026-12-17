@@ -53,8 +53,7 @@
   .brand__sub, .modes--top, .top__r { display: none; }
   .search { margin: 0; height: 36px; padding: 0 10px; max-width: none; }
   .search__kbd { display: none; }
-  .search__input { font-size: 16px; }
-  /* no zoom on focus (iOS) */
+  .search__input { font-size: 16px; } /* no zoom on focus (iOS) */
   #topbar.is-searching .brand { display: none; }
   /* 「×」 is 44px wide; its hit area reaches 44px tall over the 36px box */
   .search__clear { position: relative; width: 44px; height: 36px; margin-right: -10px; }
