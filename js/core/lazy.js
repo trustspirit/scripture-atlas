@@ -14,7 +14,7 @@ export const DETAIL_FIELDS = Object.freeze({
   hymns: ['author', 'composer', 'story', 'videos', 'sources'],
   saints: ['summary', 'sources'],
   prophets: ['summary', 'sources'],
-  women: ['summary', 'sources'],
+  women: ['summary', 'sources', 'nameRefs'],
 });
 
 export const LAZY_KEYS = Object.keys(DETAIL_FIELDS);

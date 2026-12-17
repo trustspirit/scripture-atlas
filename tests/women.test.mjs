@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { womenRows, womenErrors, lifeLabel } from '../js/core/women.js';
+import { womenRows, womenErrors, lifeLabel, nameChecks } from '../js/core/women.js';
 import { buildIndex } from '../js/core/query.js';
 import { validate } from '../js/core/validate.js';
 import { legModeRuns as legModes } from '../js/core/journey.js';
@@ -49,7 +49,7 @@ test('lifeLabel: none, exact and approximate', () => {
 
 test('womenErrors: names, collection, life and the ids it points at', () => {
   const ok = {
-    id: 'w', nameKo: '가', nameEn: 'A', collection: 'ot', summary: 's', eventIds: ['e1'],
+    id: 'w', nameKo: '가', nameEn: 'A', collection: 'ot', summary: 's', eventIds: ['e1'], nameRefs: [{ ref: '창 1:1' }],
     url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/x?lang=kor', sources: [{ label: 'x', url: 'https://x' }],
   };
   const ids = { collectionIds: new Set(['ot']), eventIds: new Set(['e1']), journeyIds: new Set(['j']) };
@@ -67,14 +67,46 @@ test('womenErrors: names, collection, life and the ids it points at', () => {
   assert.deepEqual(womenErrors({}, ids), ['invalid women']);
 });
 
+test('womenErrors: a woman of scripture says where the Korean text names her (Task 55)', () => {
+  const ok = {
+    id: 'w', nameKo: '라모나이 왕의 왕후', nameEn: 'A', collection: 'bom', summary: 's', eventIds: ['e1'],
+    nameRefs: [{ ref: '앨 19:17', terms: ['라모나이', '왕후'] }],
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor', sources: [{ label: 'x', url: 'https://x' }],
+  };
+  const ids = { collectionIds: new Set(['ot', 'bom', 'history']), eventIds: new Set(['e1']), journeyIds: new Set() };
+  assert.deepEqual(womenErrors([ok], ids), []);
+  assert.deepEqual(womenErrors([{ ...ok, nameRefs: undefined }], ids), ['no nameRefs: w']);
+  assert.deepEqual(womenErrors([{ ...ok, collection: 'history', nameRefs: undefined }], ids), [], 'Church history: no scripture name');
+  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [] }], ids), ['invalid nameRefs: w']);
+  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19' }] }], ids), ['invalid nameRef: 앨 19 in w']);
+  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:2–9' }] }], ids), ['invalid nameRef: 앨 19:2–9 in w']);
+  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:17', terms: [] }] }], ids), ['invalid nameRef terms: 앨 19:17 in w']);
+  // a term must be part of the name itself, so the name is built from the scripture's own words
+  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:17', terms: ['왕비'] }] }], ids), ['nameRef term not in name: 왕비 in w']);
+  // with no terms the whole name must stand in the verse
+  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:17' }] }], ids), []);
+  assert.deepEqual(nameChecks({ ...ok, nameRefs: [{ ref: '앨 19:16' }] }), [{ ref: '앨 19:16', terms: ['라모나이 왕의 왕후'] }]);
+  assert.deepEqual(nameChecks({ nameKo: 'x' }), []);
+});
+
 test('on disk: the women of scripture and Church history, all valid, scripture first', () => {
   const ds = loadAllFromDisk('.');
   assert.deepEqual(validate(ds), []);
   const names = ds.women.map(w => w.nameKo);
   for (const n of ['드보라', '에스더', '한나', '마리아', '막달라 마리아', '리브가', '라헬',
     '에머 스미스', '루시 맥 스미스', '엘리자 알 스노우', '메리 필딩 스미스', '제인 매닝 제임스']) assert.ok(names.includes(n), n);
-  const firstHistory = ds.women.findIndex(w => w.collection === 'history');
-  assert.ok(ds.women.slice(firstHistory).every(w => w.collection === 'history'));
+  // the box lists women in file order: era by era (구약, 신약, 몰몬경, 교회 역사), each era together
+  const eras = ['ot', 'nt', 'bom', 'history'];
+  const seq = ds.women.map(w => eras.indexOf(w.collection));
+  assert.ok(seq.every(i => i >= 0), 'every woman in an era');
+  assert.ok(seq.every((i, k) => k === 0 || seq[k - 1] <= i), 'grouped in era order');
+  // Book of Mormon women (Task 55), named as the Korean Book of Mormon names them
+  for (const n of ['새라이아', '에이비시', '라모나이 왕의 왕후', '라모나이 부친의 왕후', '이스마엘의 딸들', '청년 병사들의 어머니들']) {
+    assert.equal(ds.women.find(w => w.nameKo === n)?.collection, 'bom', n);
+  }
+  for (const w of ds.women.filter(x => x.collection === 'bom')) {
+    for (const id of w.eventIds) assert.equal(ds.events.find(e => e.id === id).collection, 'bom', `${w.id}: ${id}`);
+  }
   // the Relief Society organization is reused, not duplicated
   const rs = ds.events.filter(e => /상호부조회 조직/.test(e.title));
   assert.deepEqual(rs.map(e => e.id), ['dc-relief-society-organized']);

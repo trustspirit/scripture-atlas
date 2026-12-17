@@ -1,6 +1,7 @@
 // 여성들의 이야기 (Task 35): women of scripture and Church history (data/women.json), in file order, each with
 // the events of her story that have a place — the browse group lists them; a row opens her first place, a chip
 // opens that event's place, a journey chip opens the journey. Built the same way as 후기의 선지자 (prophets.js).
+import { verseSpan } from './verses.js';
 
 const isStr = v => typeof v === 'string' && v.trim() !== '';
 /** [start, end] years, start ≤ end, BC negative, no year 0. */
@@ -50,6 +51,39 @@ export function womenRows(ds, index, state) {
     });
 }
 
+/** Collections whose women carry `nameRefs`: their name is taken from the Korean scripture text. */
+export const SCRIPTURE_WOMEN = new Set(['ot', 'nt', 'bom']);
+
+/**
+ * Where a woman of scripture is named (Task 55): [{ref, terms}] — `ref` is 1–2 verses of one chapter, `terms`
+ * the words of `nameKo` that verse spells (default: the whole nameKo). An unnamed woman is named as the text
+ * describes her ("라모나이 왕의 왕후"), so each part is checked where it stands. Every term must be part of
+ * nameKo; scripts/check-women-names.mjs checks each term against the live ?lang=kor page.
+ */
+export function nameChecks(w) {
+  return (Array.isArray(w.nameRefs) ? w.nameRefs : []).map(r => ({
+    ref: r && r.ref,
+    terms: r && Array.isArray(r.terms) ? r.terms : [w.nameKo],
+  }));
+}
+
+function nameRefErrors(w) {
+  const id = w.id;
+  if (w.nameRefs === undefined) return SCRIPTURE_WOMEN.has(w.collection) ? [`no nameRefs: ${id}`] : [];
+  if (!Array.isArray(w.nameRefs) || !w.nameRefs.length) return [`invalid nameRefs: ${id}`];
+  const errs = [];
+  for (const r of w.nameRefs) {
+    if (!r || !verseSpan(r.ref)) { errs.push(`invalid nameRef: ${r && r.ref} in ${id}`); continue; }
+    if (r.terms !== undefined && (!Array.isArray(r.terms) || !r.terms.length || !r.terms.every(isStr))) {
+      errs.push(`invalid nameRef terms: ${r.ref} in ${id}`);
+    }
+  }
+  for (const { terms } of nameChecks(w)) {
+    for (const t of terms) if (isStr(t) && isStr(w.nameKo) && !w.nameKo.includes(t)) errs.push(`nameRef term not in name: ${t} in ${id}`);
+  }
+  return errs;
+}
+
 /** Errors in data/women.json against the rest of the dataset (ids it names must exist). */
 export function womenErrors(women, { collectionIds, eventIds, journeyIds }) {
   const errs = [];
@@ -65,6 +99,7 @@ export function womenErrors(women, { collectionIds, eventIds, journeyIds }) {
     if (w.life !== undefined && !isSpan(w.life)) errs.push(`invalid life: ${id}`);
     if (w.lifeCirca !== undefined && (w.lifeCirca !== true || w.life === undefined)) errs.push(`invalid lifeCirca: ${id}`);
     if (!isStr(w.summary)) errs.push(`no summary: ${id}`);
+    errs.push(...nameRefErrors(w));
     if (!Array.isArray(w.eventIds) || !w.eventIds.length) errs.push(`no eventIds: ${id}`);
     for (const e of Array.isArray(w.eventIds) ? w.eventIds : []) if (!eventIds.has(e)) errs.push(`unknown event: ${e} in ${id}`);
     if (w.journeyIds !== undefined) {
