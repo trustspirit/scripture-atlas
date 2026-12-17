@@ -117,6 +117,25 @@ export function backgroundEchoErrors(places, events) {
   return errs;
 }
 
+/**
+ * Task 52: a 「성도들」 chapter summary must let a reader with no background follow it — who (with a role), what happened and why it
+ * mattered, in at most four sentences (the card is small). Flags a missing summary, more than four sentences, and the bare scene list
+ * the owner reported: the whole summary one sentence chaining three or more scenes with "…고, …며, …" (e.g. "A 가족이 교회를 세워
+ * 가고, B 지진이 덮치며, C에는 송수관이 놓인다."), which names people and places without context. Sentences are counted by the
+ * narrative ending "다." so quoted sentences inside “…” are not counted.
+ */
+export function saintsSummaryErrors(saints) {
+  const errs = [];
+  for (const c of saints || []) {
+    const s = c && c.summary;
+    if (typeof s !== 'string' || !s.trim()) { errs.push(`missing summary in saints ${c && c.id}`); continue; }
+    const sentences = (s.match(/다\.(?=\s|$)/g) || []).length;
+    if (sentences > 4) errs.push(`saints ${c.id}: summary has ${sentences} sentences (max 4)`);
+    if (sentences <= 1 && (s.match(/[고며],\s/g) || []).length >= 2) errs.push(`saints ${c.id}: summary is a bare list of scenes — give each who, what and why`);
+  }
+  return errs;
+}
+
 export function validate(ds) {
   const errs = [];
   if (!isObj(ds)) return ['invalid dataset'];
@@ -320,6 +339,7 @@ export function validate(ds) {
   errs.push(...collectionRuleErrors({ collections, events, journeys }));
   // Task 46: the background is context; the story is told once, in the event.
   errs.push(...backgroundEchoErrors(places, events));
+  errs.push(...saintsSummaryErrors(saints));
 
   return errs;
 }
