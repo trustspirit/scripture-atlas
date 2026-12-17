@@ -9157,19 +9157,23 @@
   },
   {
     "id": "dc-busan-temple-announced-2022",
-    "placeId": "busan-songdo",
+    "placeId": "busan",
     "collection": "history",
     "year": [
       2022,
       2022
     ],
     "title": "한국 부산 성전 건축 계획 발표",
-    "text": "2022년 10월 2일 한국 부산 성전 건축 계획이 발표되었다. 1952년 한국의 첫 침례가 이루어진 부산 송도 앞바다가 있는 도시다.",
+    "text": "2022년 10월 2일 한국 부산 성전 건축 계획이 발표되었다. 부산은 1952년 한국의 첫 침례가 이루어진 도시다.",
     "refs": [],
     "sources": [
       {
         "label": "교회 · 성전: 한국 부산 성전",
         "url": "https://www.churchofjesuschrist.org/temples/details/busan-korea-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
       }
     ]
   },
@@ -9440,7 +9444,7 @@
       1888
     ],
     "title": "올리버 카우드리의 죽음과 데이비드 휘트머",
-    "text": "1848년 다시 침례를 받은 올리버 카우드리는 유타의 성도들과 합류하려 했으나 건강이 나빠져 1850년 미주리주 리치몬드의 데이비드 휘트머 집에서 세상을 떠났다. 1878년 미주리를 찾은 사도 올슨 프랫과 조셉 에프 스미스에게 세 증인 중 유일하게 살아 있던 휘트머는 몰몬경 인쇄용 원고를 보여 주었고, 그는 1888년 리치몬드에서 숨졌다.",
+    "text": "1848년 케인스빌에서 교회에 다시 받아들여진 올리버 카우드리는 유타의 성도들과 합류하려 했으나 건강이 나빠져 1850년 미주리주 리치몬드에서 세상을 떠났다. 세 증인 중 한 사람인 데이비드 휘트머는 1838년부터 리치몬드에 살았고, 1878년 미주리를 찾은 사도 올슨 프랫과 조셉 에프 스미스에게 몰몬경 인쇄용 원고를 보여 주었으며, 1888년 리치몬드에서 숨졌다.",
     "refs": [],
     "sources": [
       {
@@ -9452,18 +9456,18 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
       },
       {
-        "label": "기타 · Wikipedia: Oliver Cowdery (영문)",
-        "url": "https://en.wikipedia.org/wiki/Oliver_Cowdery"
+        "label": "교회 · 교회 역사가 출판부: Joseph Smith Papers 인물 항목 “Oliver Cowdery” (영문)",
+        "url": "https://www.josephsmithpapers.org/person/oliver-cowdery"
       },
       {
-        "label": "기타 · Wikipedia: David Whitmer (영문)",
-        "url": "https://en.wikipedia.org/wiki/David_Whitmer"
+        "label": "교회 · 교회 역사가 출판부: Joseph Smith Papers 인물 항목 “David Whitmer” (영문)",
+        "url": "https://www.josephsmithpapers.org/person/david-whitmer"
       }
     ]
   },
   {
     "id": "dc-tonga-mission-1891",
-    "placeId": "nukualofa",
+    "placeId": "tonga",
     "collection": "history",
     "year": [
       1891,
@@ -9488,12 +9492,16 @@
       1929
     ],
     "title": "체코슬로바키아 헌납",
-    "text": "1929년 여름 유럽 선교부를 감리하던 존 에이 윗소 장로는 소수의 성도가 살던 체코슬로바키아의 프라하로 가서 선교 사업을 위해 그 나라를 헌납했다.",
+    "text": "1927년부터 유럽 선교부를 감리하던 존 에이 윗소 장로는 1929년 여름 소수의 성도가 살던 체코슬로바키아의 프라하로 가서 선교 사업을 위해 그 나라를 헌납했다.",
     "refs": [],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 3권 19장 “주님의 복음”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/19-the-gospel-of-the-master?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 존과 리아 윗소",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/john-and-leah-widtsoe?lang=kor"
       }
     ]
   },
@@ -9667,10 +9675,10 @@
     "collection": "history",
     "year": [
       1849,
-      1851
+      1852
     ],
     "title": "존 테일러의 프랑스 선교",
-    "text": "1849년 제일회장단은 로렌조 스노우를 이탈리아로, 에라스터스 스노우를 덴마크로 보내면서 경험 많은 사도 존 테일러를 프랑스로 보냈다. 테일러는 선교 사업을 마치고 1851년 무렵 유타로 돌아왔다.",
+    "text": "1849년 제일회장단은 로렌조 스노우를 이탈리아로, 에라스터스 스노우를 덴마크로 보내면서 경험 많은 사도 존 테일러를 프랑스로 보냈다. 테일러는 1852년까지 프랑스와 독일에서 선교한 뒤 돌아왔다.",
     "refs": [],
     "sources": [
       {
@@ -9680,6 +9688,10 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 2권 11장 “영광스러운 특권”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/11-a-glorious-privilege?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사가 출판부: Joseph Smith Papers 인물 항목 “John Taylor” (영문)",
+        "url": "https://www.josephsmithpapers.org/person/john-taylor"
       }
     ]
   },

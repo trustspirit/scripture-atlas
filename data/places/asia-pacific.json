@@ -43,7 +43,10 @@
       "nameEn": "Songdo Beach, Busan",
       "country": "대한민국",
       "note": "부산광역시 서구 암남동."
-    }
+    },
+    "seeAlso": [
+      "busan"
+    ]
   },
   {
     "id": "seoul",
@@ -1382,7 +1385,10 @@
       "nameEn": "Nukuʻalofa",
       "country": "통가",
       "note": "통가의 수도."
-    }
+    },
+    "seeAlso": [
+      "tonga"
+    ]
   },
   {
     "id": "niue",
@@ -2017,7 +2023,7 @@
     ],
     "certainty": "known",
     "summary": "일본의 수도. 1980년 아시아의 첫 성전인 일본 도쿄 성전이 헌납된 곳.",
-    "background": "교회 성전 안내에 따르면 일본 도쿄 성전은 1975년 8월 9일 건축 계획이 발표되고 1978년 4월 10일 기공식을 거쳐 1980년 10월 27일 헌납되었으며, 2022년 7월 3일 재헌납되었다.",
+    "background": "일본의 수도로, 혼슈 동쪽 도쿄만에 있다.",
     "sources": [
       {
         "label": "교회 · 성전: 일본 도쿄 성전",
@@ -2046,7 +2052,7 @@
     ],
     "certainty": "known",
     "summary": "몽골의 수도. 1990년대 중반 젊은 몽골 성도들의 지부가 자라던 곳.",
-    "background": "「성도들」 4권 28장에 따르면 울란바토르의 한 지부에는 몇백 명의 회원이 있었고 대부분 십 대, 이십 대였다. 그곳에서 청녀들을 가르친 소욜마 우르트나산은 최초의 몽골 출신 선교사 중 한 명이 되었다.",
+    "background": "몽골의 수도. 1990년대 중반 아시아에서 교회는 일본·한국·대만·필리핀 너머 태국, 몽골, 캄보디아, 인도 같은 곳으로 자라기 시작했다(「성도들」 4권 28장).",
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
@@ -2062,6 +2068,74 @@
       "nameEn": "Ulaanbaatar",
       "country": "몽골",
       "note": "몽골의 수도."
+    }
+  },
+  {
+    "id": "tonga",
+    "nameKo": "통가",
+    "nameEn": "Tonga",
+    "kind": "region",
+    "coord": [
+      -174.81028,
+      -20.58778
+    ],
+    "certainty": "known",
+    "certaintyNote": "나라 이름이므로 점은 나라를 나타내는 대표점이다.",
+    "summary": "남태평양의 섬나라. 1891년 사모아 선교부의 두 장로가 선교를 시작한 곳.",
+    "background": "남태평양 폴리네시아의 섬나라. 1890년대 초 교회 지도자들은 남태평양의 선교 사업을 넓히기 시작하고 있었다(「성도들」 2권 42장).",
+    "seeAlso": [
+      "nukualofa"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 42장 “하나님의 샘에서 영감을 얻어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/42-inspiration-at-the-divine-fountain?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Tonga (Q678)",
+        "url": "https://www.wikidata.org/wiki/Q678"
+      }
+    ],
+    "modern": {
+      "nameKo": "통가",
+      "nameEn": "Tonga",
+      "country": "통가"
+    }
+  },
+  {
+    "id": "busan",
+    "nameKo": "부산",
+    "nameEn": "Busan",
+    "kind": "city",
+    "coord": [
+      129.075,
+      35.18
+    ],
+    "certainty": "known",
+    "summary": "한국 남동 해안의 항구 도시. 2022년 한국 부산 성전 건축 계획이 발표되었다.",
+    "background": "한국 남동 해안의 항구 도시. 한국의 첫 침례는 1952년 이 도시의 송도 앞바다에서 이루어졌다(교회 세계사: 대한민국 연대기).",
+    "seeAlso": [
+      "busan-songdo"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 성전: 한국 부산 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/busan-korea-temple?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Busan (Q16520)",
+        "url": "https://www.wikidata.org/wiki/Q16520"
+      }
+    ],
+    "modern": {
+      "nameKo": "부산",
+      "nameEn": "Busan",
+      "country": "대한민국",
+      "note": "부산광역시"
     }
   }
 ]
