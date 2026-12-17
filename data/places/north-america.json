@@ -6618,5 +6618,377 @@
       "country": "미국",
       "note": "오하이오주 레이크군."
     }
+  },
+  {
+    "id": "alabama",
+    "nameKo": "앨라배마주",
+    "nameEn": "Alabama",
+    "kind": "region",
+    "coord": [
+      -86.7,
+      32.7
+    ],
+    "certainty": "probable",
+    "certaintyNote": "「성도들」은 주 이름만 언급한다. 좌표는 주를 나타내는 대표점이다.",
+    "summary": "렌 호프가 1919년 침례를 받고 인종 차별 속에서 신앙을 지킨 미국 남부의 주.",
+    "background": "미국 남동부 멕시코만 연안의 주다. 20세기 초 이곳에는 공공장소에서 인종을 분리하는 엄격한 법과 불문율이 있었고, 그 무렵 앨라배마의 후기 성도는 거의 모두 백인이었다.",
+    "photos": [
+      {
+        "file": "Alabama Capitol Building.jpg",
+        "author": "Carol M. Highsmith",
+        "license": "Public domain",
+        "caption": "몽고메리의 앨라배마 주 의사당"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 16장 “하늘에도 기록되어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/16-written-in-heaven?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Alabama (Q173)",
+        "url": "https://www.wikidata.org/wiki/Q173"
+      }
+    ],
+    "modern": {
+      "nameKo": "앨라배마주",
+      "nameEn": "Alabama",
+      "country": "미국",
+      "note": "주를 나타내는 대표점"
+    }
+  },
+  {
+    "id": "camp-pendleton",
+    "nameKo": "캠프 펜들턴 (난민 천막촌)",
+    "nameEn": "Camp Pendleton",
+    "kind": "site",
+    "coord": [
+      -117.416667,
+      33.333333
+    ],
+    "certainty": "probable",
+    "certaintyNote": "「성도들」 4권 16장은 “샌디에이고 인근의 한 군사 기지”와 1만 8천 명의 베트남 난민 천막촌이라고만 쓴다. 1975년 그 무렵 샌디에이고 근처에서 베트남 난민 천막촌을 운영한 캠프 펜들턴으로 보고 기지의 대표점에 표시했다.",
+    "summary": "1975년 5월 베트남 난민 레 미 리엔이 도착한 샌디에이고 인근 군사 기지의 난민 천막촌.",
+    "background": "캘리포니아 남부 오션사이드 근처의 미 해병대 기지다. 1975년 사이공이 함락된 뒤 미국은 베트남 난민들을 이곳을 비롯한 여러 기지의 임시 수용소에 받아들였다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 16장 “오늘 하루만”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/16-just-this-day?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Marine Corps Base Camp Pendleton (Q195334)",
+        "url": "https://www.wikidata.org/wiki/Q195334"
+      },
+      {
+        "label": "좌표 · Wikipedia: Operation New Arrivals (영문)",
+        "url": "https://en.wikipedia.org/wiki/Operation_New_Arrivals"
+      }
+    ],
+    "modern": {
+      "nameKo": "캠프 펜들턴",
+      "nameEn": "Marine Corps Base Camp Pendleton",
+      "country": "미국",
+      "note": "캘리포니아주 오션사이드 근처."
+    }
+  },
+  {
+    "id": "utah-state-prison",
+    "nameKo": "유타 주립 교도소",
+    "nameEn": "Utah State Prison",
+    "kind": "site",
+    "coord": [
+      -111.9,
+      40.4917
+    ],
+    "certainty": "known",
+    "summary": "1990년대 수감자들이 프리드먼 은행 기록에서 아프리카계 미국인 48만여 명의 계보 정보를 옮겨 적은 유타의 교도소.",
+    "background": "솔트레이크밸리 남쪽 드레이퍼에 있던 유타주의 교도소다. 「성도들」 4권 28장에 따르면 교도소 예배당 옆에는 가족 역사 센터가 있었고, 교도소의 좁은 창으로 솔트레이크밸리와 조던리버 성전이 보였다.",
+    "photos": [
+      {
+        "file": "Utah State Prison Wasatch Facility.jpg",
+        "author": "DR04",
+        "license": "Public domain",
+        "caption": "드레이퍼의 유타 주립 교도소 방문자 입구"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 32장 “우리의 힘은 신앙입니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Utah State Prison (Q1453493)",
+        "url": "https://www.wikidata.org/wiki/Q1453493"
+      }
+    ],
+    "modern": {
+      "nameKo": "유타 주립 교도소 (옛 드레이퍼 시설)",
+      "nameEn": "Utah State Prison",
+      "country": "미국",
+      "note": "유타주 드레이퍼."
+    }
+  },
+  {
+    "id": "jordan-river-temple",
+    "nameKo": "조던리버 성전",
+    "nameEn": "Jordan River Utah Temple",
+    "kind": "temple",
+    "coord": [
+      -111.932,
+      40.5661
+    ],
+    "certainty": "known",
+    "summary": "데리어스 그레이와 마리 테일러가 프리드먼 은행 기록에 있는 가족들의 인봉을 행한 유타 사우스조던의 성전.",
+    "background": "솔트레이크밸리 남부 사우스조던에 있는 성전이다. 「성도들」 4권 28장에 따르면 유타 주립 교도소에서 가장 가까운 성전이었다.",
+    "photos": [
+      {
+        "file": "Jordan River Utah Temple Full View.jpg",
+        "author": "Rick Willoughby",
+        "license": "CC BY 2.0",
+        "caption": "조던리버 유타 성전"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 28장 “주님의 길”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Jordan River Utah Temple (Q1001098)",
+        "url": "https://www.wikidata.org/wiki/Q1001098"
+      }
+    ],
+    "modern": {
+      "nameKo": "사우스조던",
+      "nameEn": "South Jordan, Utah",
+      "country": "미국"
+    }
+  },
+  {
+    "id": "long-beach-ca",
+    "nameKo": "롱비치",
+    "nameEn": "Long Beach, California",
+    "kind": "city",
+    "coord": [
+      -118.195556,
+      33.768056
+    ],
+    "certainty": "known",
+    "summary": "2001년 필리핀의 세브 솔레스타가 일자리를 찾아 와서 삼촌 집에 머문 캘리포니아의 항구 도시.",
+    "background": "로스앤젤레스군의 태평양 연안 도시다. 「성도들」 4권 32장은 그 무렵 한 사람은 필리핀에서, 다른 한 사람은 해외에서 일하며 떨어져 사는 필리핀 부부가 많았다고 설명한다.",
+    "photos": [
+      {
+        "file": "Long Beach 06.jpg",
+        "author": "Christophe.Finot",
+        "license": "CC BY-SA 2.5",
+        "caption": "롱비치 시가지"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 32장 “우리의 힘은 신앙입니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Long Beach (Q16739)",
+        "url": "https://www.wikidata.org/wiki/Q16739"
+      }
+    ],
+    "modern": {
+      "nameKo": "롱비치",
+      "nameEn": "Long Beach, California",
+      "country": "미국",
+      "note": "캘리포니아주 로스앤젤레스군."
+    }
+  },
+  {
+    "id": "rexburg-id",
+    "nameKo": "렉스버그 (BYU-아이다호)",
+    "nameEn": "Rexburg, Idaho",
+    "kind": "city",
+    "coord": [
+      -111.783889,
+      43.826111
+    ],
+    "certainty": "known",
+    "summary": "2년제 릭스 대학이 2000년대 초 4년제 BYU-아이다호가 된 아이다호 동부의 도시.",
+    "background": "아이다호 동부의 도시로, 교회가 운영하는 2년제 릭스 대학이 있었다. 「성도들」 4권 32장에 따르면 고든 비 힝클리 회장은 교회 교육 위원회 모임에서 릭스 대학이 4년제 대학교 BYU-아이다호가 되어야 한다는 영의 속삭임을 들었고, 그러면 더 많은 젊은 후기 성도가 교회 대학에 다닐 수 있을 터였다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 32장 “우리의 힘은 신앙입니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/32-our-strength-is-our-faith?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Rexburg (Q818311)",
+        "url": "https://www.wikidata.org/wiki/Q818311"
+      }
+    ],
+    "modern": {
+      "nameKo": "렉스버그",
+      "nameEn": "Rexburg, Idaho",
+      "country": "미국",
+      "note": "아이다호주 매디슨군."
+    }
+  },
+  {
+    "id": "alpine-ut",
+    "nameKo": "알파인",
+    "nameEn": "Alpine, Utah",
+    "kind": "city",
+    "coord": [
+      -111.773611,
+      40.456389
+    ],
+    "certainty": "known",
+    "summary": "석공 존 알 모일이 솔트레이크 성전까지 매주 걸어 다닌 유타 밸리 북쪽의 마을.",
+    "background": "유타주 유타 카운티 북쪽, 와사치산맥 기슭의 마을이다. 솔트레이크 성전에서 직선거리로 약 35킬로미터 떨어져 있다.",
+    "photos": [
+      {
+        "file": "Alpine UT aerial.JPG",
+        "author": "Manderson164",
+        "license": "Public domain",
+        "caption": "서쪽에서 내려다본 알파인"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 2000년 4월 연차 대회: 제프리 알 홀런드, “마치 비둘기처럼 우리의 창가로”",
+        "url": "https://www.churchofjesuschrist.org/study/general-conference/2000/04/as-doves-to-our-windows?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Alpine (Q115481)",
+        "url": "https://www.wikidata.org/wiki/Q115481"
+      }
+    ],
+    "modern": {
+      "nameKo": "알파인",
+      "nameEn": "Alpine, Utah",
+      "country": "미국",
+      "note": "유타주 유타군."
+    }
+  },
+  {
+    "id": "brigham-city-ut",
+    "nameKo": "브리검시티",
+    "nameEn": "Brigham City, Utah",
+    "kind": "city",
+    "coord": [
+      -112.015,
+      41.510278
+    ],
+    "certainty": "known",
+    "summary": "1853년 로렌조 스노우가 가족들을 이끌고 세운 유타 북부의 정착지. 1891년 그가 엘라 젠슨에게 축복을 준 곳.",
+    "background": "유타 북부 박스엘더 카운티의 도시다. 1853년 브리검 영의 부름으로 로렌조 스노우가 여러 가족을 이끌고 정착했고, 스노우는 브리검 영을 기려 도시 이름을 브리검시티라 했다. 그 뒤 이곳에서는 성도들이 함께 일하고 나누는 협동조합 사업이 번성했다.",
+    "photos": [
+      {
+        "file": "Box Elder Stake Tabernacle of The Church of Jesus Christ of Latter-day Saints in Brigham City, Utah.jpg",
+        "author": "Andy K. Nelson",
+        "license": "Public domain",
+        "caption": "브리검시티의 박스엘더 스테이크 태버내클"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「역대 교회 회장들의 가르침: 로렌조 스노우」 “로렌조 스노우의 생애와 성역”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/the-life-and-ministry-of-lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들」 학생 교재(2004) 5장: Lorenzo Snow (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/presidents-of-the-church-student-manual/chapter-5?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Brigham City (Q482976)",
+        "url": "https://www.wikidata.org/wiki/Q482976"
+      }
+    ],
+    "modern": {
+      "nameKo": "브리검시티",
+      "nameEn": "Brigham City, Utah",
+      "country": "미국",
+      "note": "유타주 박스엘더군."
+    }
+  },
+  {
+    "id": "little-cottonwood-quarry",
+    "nameKo": "리틀코튼우드 협곡 (성전 채석장)",
+    "nameEn": "Little Cottonwood Canyon",
+    "kind": "region",
+    "coord": [
+      -111.707,
+      40.571
+    ],
+    "certainty": "probable",
+    "certaintyNote": "채석장은 협곡 어귀 근처에 있었다(Wikipedia). 점은 협곡의 대표점이다.",
+    "summary": "솔트레이크 성전의 화강암을 캐낸 와사치산맥의 협곡.",
+    "background": "솔트레이크밸리 남동쪽 와사치산맥의 협곡으로, 템플스퀘어에서 약 32킬로미터 떨어져 있다. 협곡 어귀 근처의 화강암질 암반에서 캐낸 돌이 솔트레이크 성전의 외벽이 되었다.",
+    "photos": [
+      {
+        "file": "LCLfallfoliage2005.JPG",
+        "author": "Scott Catron",
+        "license": "CC BY 2.5",
+        "caption": "가을의 리틀코튼우드 협곡"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 뉴스룸: “Stories of Sacrifice and Devotion: The People Who Built and Loved a Temple” (영문)",
+        "url": "https://newsroom.churchofjesuschrist.org/additional-resource/stories-of-sacrifice-and-devotion-the-people-who-built-and-loved-a-temple"
+      },
+      {
+        "label": "좌표 · Wikipedia: Little Cottonwood Canyon (영문)",
+        "url": "https://en.wikipedia.org/wiki/Little_Cottonwood_Canyon"
+      },
+      {
+        "label": "좌표 · Wikidata: Little Cottonwood Canyon (Q6649646)",
+        "url": "https://www.wikidata.org/wiki/Q6649646"
+      }
+    ],
+    "modern": {
+      "nameKo": "리틀코튼우드 협곡",
+      "nameEn": "Little Cottonwood Canyon",
+      "country": "미국",
+      "note": "유타주 솔트레이크군."
+    }
+  },
+  {
+    "id": "chicken-creek-ut",
+    "nameKo": "치킨크리크",
+    "nameEn": "Chicken Creek, Utah",
+    "kind": "region",
+    "coord": [
+      -111.861111,
+      39.556667
+    ],
+    "certainty": "probable",
+    "certaintyNote": "「성도들」 2권 13장은 솔트크리크 정착촌 근처의 치킨크리크라고만 쓴다. 치킨크리크 저수지가 있는 리번 마을의 좌표로 표시했다.",
+    "summary": "1854년 5월 브리검 영이 우트족 지도자 와카라를 만난 유타 중부의 시냇가.",
+    "background": "유타 중부 주앱 카운티, 솔트크리크 정착촌 근처의 시냇가다. 「성도들」 2권 13장에 따르면 1850년대 초 이 일대에서는 정착민이 늘어 우트족이 초지에서 밀려나고 준주가 노예 거래를 규제하면서 정착민과 우트족 사이의 갈등이 깊어졌다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 13장 “가능한 모든 방법을 동원하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/13-by-every-possible-means?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Levan, Utah (영문)",
+        "url": "https://en.wikipedia.org/wiki/Levan,_Utah"
+      },
+      {
+        "label": "좌표 · Wikidata: Levan (Q482809)",
+        "url": "https://www.wikidata.org/wiki/Q482809"
+      }
+    ],
+    "modern": {
+      "nameKo": "리번 일대",
+      "nameEn": "Levan, Utah",
+      "country": "미국",
+      "note": "유타주 주앱군."
+    }
   }
 ]

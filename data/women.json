@@ -768,6 +768,37 @@
     ]
   },
   {
+    "id": "woman-phoebe",
+    "nameKo": "뵈뵈",
+    "nameEn": "Phebe",
+    "collection": "nt",
+    "summary": "바울이 로마 성도들에게 보낸 편지 끝에서 “겐그레아 교회의 일꾼으로 있는 우리 자매 뵈뵈”라고 추천한 여성이다(롬 16:1). 바울은 그가 여러 사람과 자기의 보호자가 되었으니 주 안에서 성도들의 합당한 예절로 영접하고 무엇이든지 소용되는 바를 도와 주라고 부탁했다(롬 16:2). 겐그레아는 고린도의 동쪽 항구로, 바울이 2차 선교 여행 끝에 배를 타고 수리아로 떠난 곳이기도 하다(행 18:18).",
+    "eventIds": [
+      "paul-cenchreae-phoebe"
+    ],
+    "journeyIds": [],
+    "nameRefs": [
+      {
+        "ref": "롬 16:1"
+      }
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/16?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 로마서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 로마서 7~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/33?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "woman-sariah",
     "nameKo": "새라이아",
     "nameEn": "Sariah",
@@ -775,7 +806,8 @@
     "summary": "리하이의 아내이며 레이맨, 레뮤엘, 샘, 니파이, 야곱, 요셉의 어머니로, 딸들도 낳았다(니전 2:5; 18:7; 니후 5:6). 아들들이 놋쇠판을 구하러 예루살렘에 간 동안 그들이 광야에서 죽었다고 생각해 남편에게 불평했지만, 아들들이 돌아오자 “이제 나는 주께서 나의 남편에게 광야로 도망하도록 명하셨음을 분명히 아노라”고 간증했다(니전 5:1–8). 바다를 건널 때에는 아들들의 반역으로 큰 슬픔을 겪어 병석에 눕게 되었다(니전 18:17–18).",
     "eventIds": [
       "lehi-jerusalem",
-      "bom-sariah"
+      "bom-sariah",
+      "bom-lehi-storm-at-sea"
     ],
     "journeyIds": [
       "bom-lehi-arabia"
@@ -813,7 +845,8 @@
     "summary": "이스마엘의 다섯 딸은 가족과 함께 예루살렘을 떠나 광야의 리하이 일행에 합류했다(니전 7:2–5). 광야에서 두 딸은 니파이에게 대항한 모반에 가담했지만 다른 세 딸은 니파이 편에 남았고, 딸 중 하나는 어머니와 오라비 하나와 함께 간청하여 니파이를 해치려던 형들의 마음을 누그러뜨렸다(니전 7:6, 19). 니파이와 그 형들과 조램이 이들을 아내로 맞아 함께 약속의 땅으로 건너갔으며, 바다 위에서 형들이 니파이를 묶었을 때 니파이의 아내는 눈물과 기도로 호소했다(니전 16:7; 18:19).",
     "eventIds": [
       "lehi-sons-ishmael",
-      "lehi-nahom"
+      "lehi-nahom",
+      "bom-lehi-storm-at-sea"
     ],
     "journeyIds": [
       "bom-lehi-arabia"
@@ -1002,6 +1035,33 @@
     ]
   },
   {
+    "id": "woman-mary-whitmer",
+    "nameKo": "메리 휘트머",
+    "nameEn": "Mary Whitmer",
+    "collection": "history",
+    "summary": "뉴욕주 페이에트의 피터 휘트머 일세의 아내로, 1829년 조셉 스미스와 에머, 올리버 카우드리가 몰몬경 번역을 마치러 왔을 때 여덟 자녀에 세 손님까지 돌보았다. 교회 자료는 하늘의 사자가 그녀에게 금판을 보여 주며 위로했다고 전한다. 그녀는 이 일을 기록으로 남기지 않았지만 자녀와 손주들에게 이야기했다.",
+    "eventIds": [
+      "dc-mary-whitmer-plates-1829"
+    ],
+    "journeyIds": [],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/liahona/2024/06/digital-only/witnesses-of-the-gold-plates-of-the-book-of-mormon?lang=kor"
+      }
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/liahona/2024/06/digital-only/witnesses-of-the-gold-plates-of-the-book-of-mormon?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「리아호나」 2024년 6월: 마크 애셔스트-맥기, “몰몬경 금판의 증인들”",
+        "url": "https://www.churchofjesuschrist.org/study/liahona/2024/06/digital-only/witnesses-of-the-gold-plates-of-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 「청소년의 힘을 위하여」 2024년 1월: “조셉 스미스 외에 누가 또 금판을 보았을까?”",
+        "url": "https://www.churchofjesuschrist.org/study/ftsoy/2024/01/questions-and-answers/18-who-saw-the-gold-plates-besides-joseph-smith?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "woman-lucy-mack-smith",
     "nameKo": "루시 맥 스미스",
     "nameEn": "Lucy Mack Smith",
@@ -1146,7 +1206,8 @@
       "mfs-kirtland-marriage",
       "jfs-birth-far-west",
       "mfs-liberty-jail-1839",
-      "emma-nauvoo-ordinances-1843"
+      "emma-nauvoo-ordinances-1843",
+      "mfs-oxen-1848"
     ],
     "journeyIds": [
       "dc-pratt-canada-mission-1836"
@@ -1222,7 +1283,8 @@
       "jmj-buffalo-1843",
       "jmj-peoria-1843",
       "jmj-nauvoo-1843",
-      "jmj-salt-lake-1847"
+      "jmj-salt-lake-1847",
+      "jmj-flour-1849"
     ],
     "journeyIds": [
       "jmj-journey-1843"
@@ -1274,6 +1336,33 @@
       {
         "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "woman-zina-d-h-young",
+    "nameKo": "지나 다이앤서 헌팅턴 영",
+    "nameEn": "Zina Diantha Huntington Young",
+    "collection": "history",
+    "life": [
+      1821,
+      1901
+    ],
+    "summary": "1835년 가족과 함께 교회에 들어와 커틀랜드, 미주리, 나부를 거쳐 유타까지 걸어간 개척자다. 1860년대부터 엘리자 알 스노우를 도와 상호부조회들을 조직했고, 1888년 제3대 본부 상호부조회 회장이 되어 이듬해 첫 상호부조회 대회를 감리했다. 동정과 부드러움으로 사람들을 돌보아 “지나, 위로하는 자”로 알려졌다.",
+    "eventIds": [
+      "dc-zina-relief-society-1889"
+    ],
+    "journeyIds": [],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor"
+      }
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 지나 다이앤서 헌팅턴 영",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor"
       }
     ]
   }

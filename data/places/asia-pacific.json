@@ -2221,5 +2221,82 @@
       "nameEn": "Taipei",
       "country": "대만"
     }
+  },
+  {
+    "id": "saigon",
+    "nameKo": "사이공",
+    "nameEn": "Saigon",
+    "kind": "city",
+    "coord": [
+      106.701944,
+      10.775556
+    ],
+    "certainty": "known",
+    "summary": "베트남 전쟁 말기 응우옌 반 테가 회장으로 섬긴 사이공 지부가 있던 남베트남의 수도.",
+    "background": "남베트남의 수도였던 도시로, 1975년 4월 북베트남군에 함락된 뒤 호찌민시로 이름이 바뀌었다. 「성도들」 4권 17장에 따르면 전쟁으로 베트남에 들어온 미군이 응우옌 반 테와 수많은 베트남 성도들에게 회복된 복음을 전해 주었다.",
+    "photos": [
+      {
+        "file": "Independence Palace or Reunification Palace (12110625233).jpg",
+        "author": "Clay Gilliland",
+        "license": "CC BY-SA 2.0",
+        "caption": "사이공의 옛 독립궁(오늘날 통일궁)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 16장 “오늘 하루만”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/16-just-this-day?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 17장 “과거로 돌아가는 일은 없습니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/17-no-going-back?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Ho Chi Minh City (Q1854)",
+        "url": "https://www.wikidata.org/wiki/Q1854"
+      }
+    ],
+    "modern": {
+      "nameKo": "호찌민시",
+      "nameEn": "Ho Chi Minh City",
+      "country": "베트남"
+    }
+  },
+  {
+    "id": "thames-nz",
+    "nameKo": "템스",
+    "nameEn": "Thames, New Zealand",
+    "kind": "city",
+    "coord": [
+      175.5405,
+      -37.1384
+    ],
+    "certainty": "known",
+    "summary": "2009년 무렵 앤절라 피터슨과 남편 존 폴렌타인이 유타에서 옮겨 와 작은 지부에서 봉사한 뉴질랜드 북섬의 해안 마을.",
+    "background": "뉴질랜드 북섬 코로만델 반도 어귀의 해안 마을이다. 「성도들」 4권 36장에 따르면 이 무렵 뉴질랜드에는 25개 스테이크에 거의 10만 명의 성도가 있었고, 이 지역 지부와 스테이크의 회원은 대부분 마오리족이었다.",
+    "photos": [
+      {
+        "file": "Thames, New Zealand.jpg",
+        "author": "Ulrich Lange",
+        "license": "CC BY 3.0",
+        "caption": "템스 마을"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장 “밀고 나갑시다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Thames (Q1691479)",
+        "url": "https://www.wikidata.org/wiki/Q1691479"
+      }
+    ],
+    "modern": {
+      "nameKo": "템스",
+      "nameEn": "Thames",
+      "country": "뉴질랜드",
+      "note": "와이카토 지방 템스-코로만델 구."
+    }
   }
 ]

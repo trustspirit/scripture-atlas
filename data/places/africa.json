@@ -603,5 +603,102 @@
         "url": "https://en.wikipedia.org/wiki/Aboh_Mbaise"
       }
     ]
+  },
+  {
+    "id": "ndjamena",
+    "nameKo": "은자메나",
+    "nameEn": "N'Djamena",
+    "kind": "city",
+    "coord": [
+      15.05,
+      12.11
+    ],
+    "certainty": "known",
+    "summary": "1988년 교회 복지 서비스부의 아이크 퍼거슨이 차드와 니제르의 인도주의 현장을 둘러보러 내린 차드의 수도.",
+    "background": "사막이 사방으로 펼쳐진 중앙아프리카 차드의 수도다. 「성도들」 4권 24장에 따르면 1980년대 초 에티오피아가 기근으로 황폐해지자 교회는 1985년 두 차례 특별 금식을 했고, 그 뒤 교회 복지 서비스부는 세계 여러 지역의 구호 기관과 협력하기 시작했다.",
+    "photos": [
+      {
+        "file": "Place de la nation4 (Tchad).jpg",
+        "author": "Yacoub",
+        "license": "CC BY-SA 4.0",
+        "caption": "은자메나의 국가 광장"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 24장 “진리를 찾아서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/24-our-search-for-truth?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: N'Djamena (Q3659)",
+        "url": "https://www.wikidata.org/wiki/Q3659"
+      }
+    ],
+    "modern": {
+      "nameKo": "은자메나",
+      "nameEn": "N'Djamena",
+      "country": "차드"
+    }
+  },
+  {
+    "id": "majjia-valley",
+    "nameKo": "마지아밸리",
+    "nameEn": "Majjia Valley",
+    "kind": "region",
+    "coord": [
+      6.033333,
+      14.416667
+    ],
+    "certainty": "probable",
+    "certaintyNote": "골짜기의 정확한 범위를 나타낼 자료가 없어, 방풍림 사업이 있었던 부자 지역의 대표점에 표시했다.",
+    "summary": "교회가 산림녹화 사업에 수십만 달러를 기부한 니제르의 골짜기.",
+    "background": "니제르 남부 부자 지역의 골짜기로, 방풍림 사업이 이루어진 곳이다(Wikipedia: Bouza Department). 「성도들」 4권 24장은 하늘에서 보면 비옥한 농지와 잠식해 오는 사막 사이에 “생울타리” 역할을 하는 가뭄에 강한 나무들이 줄지어 있었다고 묘사한다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 24장 “진리를 찾아서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/24-our-search-for-truth?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Bouza Department (영문)",
+        "url": "https://en.wikipedia.org/wiki/Bouza_Department"
+      }
+    ],
+    "modern": {
+      "nameKo": "마지아 골짜기",
+      "nameEn": "Majjia Valley",
+      "country": "니제르",
+      "note": "타우아주 부자 지역."
+    }
+  },
+  {
+    "id": "abomosu",
+    "nameKo": "아보모수",
+    "nameEn": "Abomosu",
+    "kind": "city",
+    "coord": [
+      -0.725,
+      6.30361
+    ],
+    "certainty": "known",
+    "summary": "1985년에 만든 교회 복지 농장이 있던 가나 동부의 마을.",
+    "background": "가나의 수도 아크라에서 북서쪽으로 약 128킬로미터 떨어진 동부주의 농촌 마을이다. 1980년대 초 가나는 극심한 가뭄으로 전국의 식량 공급이 크게 줄었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 24장 “진리를 찾아서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/24-our-search-for-truth?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Abomosu (Q4668289)",
+        "url": "https://www.wikidata.org/wiki/Q4668289"
+      }
+    ],
+    "modern": {
+      "nameKo": "아보모수",
+      "nameEn": "Abomosu",
+      "country": "가나",
+      "note": "동부주."
+    }
   }
 ]

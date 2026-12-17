@@ -4077,5 +4077,30 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/23?lang=kor"
       }
     ]
+  },
+  {
+    "id": "bom-lehi-storm-at-sea",
+    "placeId": "lehi-ship-at-sea",
+    "collection": "bom",
+    "year": [
+      -591,
+      -589
+    ],
+    "circa": true,
+    "title": "바다 위의 폭풍과 니파이의 결박",
+    "text": "리하이 일행이 약속된 땅을 향해 여러 날 순풍을 타고 나아가던 중, 레이맨과 레뮤엘, 이스마엘의 아들들과 그들의 아내들이 흥청거리며 심히 무례해지자 니파이가 진지하게 말했으나 형들은 그를 줄로 묶었다(니전 18:9–11). 그러자 주께서 마련해 주신 나침반이 작동을 멈추고 크고 무서운 폭풍이 일어나 배는 나흘 동안 뒤로 밀려났으며, 슬픔으로 병석에 누운 부모 리하이와 새라이아도, 니파이의 아내의 눈물과 기도도 형들의 마음을 돌리지 못했다(니전 18:12–19). 배가 깊은 바다에 삼키우게 된 것을 보고서야 형들은 회개하고 니파이를 풀어 주었고, 니파이가 나침반을 잡고 기도하자 폭풍이 멎어 일행은 다시 약속된 땅을 향해 항해했다(니전 18:20–22).",
+    "refs": [
+      "니전 18:9–22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/18?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 니파이전서 16~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/05?lang=kor"
+      }
+    ]
   }
 ]
