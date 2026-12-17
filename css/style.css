@@ -102,7 +102,9 @@ a { color: inherit; }
 /* Home-screen app on iOS draws under the status bar and home indicator (viewport-fit=cover): keep that strip
    solid paper so the status bar never blurs map content through it (owner, iOS 26 standalone). */
 :root { --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); }
-#app { display: grid; grid-template-rows: var(--top-h) 1fr; height: 100%; box-sizing: border-box; padding-top: var(--sat); padding-bottom: var(--sab); }
+#app { display: grid; grid-template-rows: calc(var(--top-h) + var(--sat)) 1fr; height: 100%; padding-bottom: var(--sab); }
+/* the top bar itself fills the status-bar strip (padding-top: var(--sat) below): iOS 26 standalone treats a
+   fixed/top element as the bar and tints the status area with its colour instead of blurring what lies beneath */
 #stage { position: relative; overflow: hidden; min-height: 0; }
 #map { position: absolute; inset: 0; }
 
@@ -168,7 +170,7 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 #sheet, #map-tools { display: none; }
 
 /* ---------- top bar: one strong row of tabs, everything else quiet (d1) ---------- */
-#topbar { position: relative; display: flex; align-items: stretch; gap: 0; padding-right: 16px; background: var(--paper); z-index: 10; min-width: 0;
+#topbar { position: relative; display: flex; align-items: stretch; gap: 0; padding-top: var(--sat); padding-right: 16px; background: var(--paper); z-index: 10; min-width: 0;
   border-bottom: 1px solid var(--rule); box-shadow: 0 3px 0 -2px var(--paper), 0 4px 0 -2px var(--rule); }
 .brand { display: flex; align-items: center; gap: 10px; flex: none; width: var(--index-w); padding-left: 18px; min-width: 0; }
 .mark { flex: none; display: block; }
@@ -774,7 +776,7 @@ html[data-place] .atl-attrib { max-width: max(200px, calc(100vw - var(--index-w)
   #app { padding: 0; }
   #stage { position: fixed; inset: var(--sat) 0 var(--sab) 0; }
   /* one 50px row: 목록, mark, search, (cancel while searching) */
-  #topbar { position: absolute; left: 0; right: 0; top: var(--sat); height: 50px; padding: 0 10px; gap: 8px; align-items: center; z-index: 20; box-shadow: none; }
+  #topbar { position: fixed; left: 0; right: 0; top: 0; height: calc(50px + var(--sat)); padding: var(--sat) 10px 0; gap: 8px; align-items: center; z-index: 20; box-shadow: none; }
   .brand { width: auto; padding: 0; gap: 0; }
   /* owner: the bare hamburger, no label and no frame (aria-label 「목록」 names it) */
   .list-btn { display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; margin-left: -8px; padding: 0; border: 0; background: none; color: var(--ink); }
