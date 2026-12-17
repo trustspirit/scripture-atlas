@@ -117,6 +117,33 @@ export function backgroundEchoErrors(places, events) {
   return errs;
 }
 
+/**
+ * Task 52: a 「성도들」 chapter summary must let a reader with no background follow it — who (with a role), what happened and why it
+ * mattered — in two to four sentences (the card is small). Quoted words (“…”, "…", ‘…’, 「…」) are taken out before counting, so a
+ * quoted sentence ending in "다." is not counted as one of the summary's own. Then this flags:
+ * - a missing summary, fewer than two or more than four sentences (counted by the narrative ending "다."). The owner's one-sentence
+ *   scene list (old 4-37: "A 가족이 교회를 세워 가고, B 지진이 덮치며, C에는 송수관이 놓인다.") is caught here;
+ * - a clause chain: one sentence with three or more "고, / 며," links, i.e. four or more clauses ("…했고, …했고, …했고, …했다."),
+ *   whatever the sentence count. Two links (three clauses) are allowed: well-told sentences such as 1-44 and 4-31 use them.
+ * A heuristic: it cannot tell whether two clauses are one scene or two, so it only flags the chain, not the subject switch.
+ */
+const QUOTED = /“[^”]*”|"[^"]*"|‘[^’]*’|「[^」]*」/g;
+const SENTENCE_END = /다\.(?=\s|$)/g;
+const CLAUSE_LINK = /[고며],\s/g;
+export function saintsSummaryErrors(saints) {
+  const errs = [];
+  for (const c of saints || []) {
+    const s = c && c.summary;
+    if (typeof s !== 'string' || !s.trim()) { errs.push(`missing summary in saints ${c && c.id}`); continue; }
+    const own = s.replace(QUOTED, '“…”');
+    const sentences = (own.match(SENTENCE_END) || []).length;
+    if (sentences < 2 || sentences > 4) errs.push(`saints ${c.id}: summary has ${sentences} sentences (2–4)`);
+    const chained = own.split(/(?<=다\.)\s+/).some(t => (t.match(CLAUSE_LINK) || []).length >= 3);
+    if (chained) errs.push(`saints ${c.id}: summary chains 4+ clauses (3+ links) in one sentence — a scene list; give each who, what and why`);
+  }
+  return errs;
+}
+
 export function validate(ds) {
   const errs = [];
   if (!isObj(ds)) return ['invalid dataset'];
@@ -320,6 +347,7 @@ export function validate(ds) {
   errs.push(...collectionRuleErrors({ collections, events, journeys }));
   // Task 46: the background is context; the story is told once, in the event.
   errs.push(...backgroundEchoErrors(places, events));
+  errs.push(...saintsSummaryErrors(saints));
 
   return errs;
 }
