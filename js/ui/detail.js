@@ -308,7 +308,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         ]),
         el('h4', { class: 'pc-ev__title', text: e.title }),
         e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
-        kingsStrip(e, { store }), // F1: who reigned and prophesied then
+        kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
         e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
         vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
       ]);
