@@ -1,8 +1,7 @@
 import { loadCore, createDetailLoader, DATA_FILES } from './core/load.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
-import { createMap, setSatellite } from './map/map.js';
-import { setPlaces, setSelectedPlace } from './map/places.js';
+import { createMap, setSatellite, setPlaces, setSelectedPlace, mountChrome } from './map/facade.js';
 import { createStore, initialState } from './ui/state.js';
 import { renderTopbar, modesEl } from './ui/topbar.js';
 import { renderBrowse } from './ui/browse.js';
@@ -15,7 +14,6 @@ import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
 import { el } from './ui/dom.js';
 import { createLayers } from './ui/layers.js';
-import { mountChrome } from './map/chrome.js';
 import { surfacePatch } from './core/surface.js';
 import { bindActions } from './core/actions.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';

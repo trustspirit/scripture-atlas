@@ -2,8 +2,8 @@
 // portal beside the Americas that leads into the schematic.
 import { portalGeoJSON, crossingFade, PORTAL_LOW_ZOOM } from '../core/bridge.js';
 import { reducedMotion } from '../env.js';
-import { faceOf } from './vessel.js';
-import { PAPER } from './glyphs.js';
+import { faceOf } from '../core/vessel.js';
+import { PAPER } from '../core/glyphs.js';
 import { whenReady, putSource, EMPTY, FONT_BOLD } from './state.js';
 import { canvasImage, PR, bindIcons } from './icons.js';
 

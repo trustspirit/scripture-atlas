@@ -1,7 +1,7 @@
-// Map icons drawn in code: the place symbols (js/map/glyphs.js), footprints, vessels, direction chevrons
+// Map icons drawn in code: the place symbols (js/core/glyphs.js), footprints, vessels, direction chevrons
 // and stop badges, registered on demand through `styleimagemissing`.
-import { VESSELS, drawVesselCanvas } from './vessel.js';
-import { symbolParts, paintParts, SYMBOL_BOX, INK } from './glyphs.js';
+import { VESSELS, drawVesselCanvas } from '../core/vessel.js';
+import { symbolParts, paintParts, SYMBOL_BOX, INK } from '../core/glyphs.js';
 
 // ---- icons drawn in code (registered on demand through `styleimagemissing`) ----
 // Names: atl:<kind>:<color>[:<width>]. Colours are #rrggbb. Drawn at 2× for crisp edges.
@@ -34,7 +34,7 @@ function footShape(g, mirror) {
 function drawIcon(name) {
   const [, kind, color, arg] = name.split(':');
   if (kind === 'sym') {
-    // atl:sym:<symbol key>:<colour> — a place symbol (js/map/glyphs.js)
+    // atl:sym:<symbol key>:<colour> — a place symbol (js/core/glyphs.js)
     const [, , key, col] = name.split(':');
     const size = SYMBOL_BOX.default;
     return canvasImage(size, size, g => paintParts(g, symbolParts(key), col, size));

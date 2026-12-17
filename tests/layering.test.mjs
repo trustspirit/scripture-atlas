@@ -68,6 +68,27 @@ test('the environment (phone layout, reduced motion, pointer) is queried only in
   assert.deepEqual(importsOf(env), ['js/core/sheet.js'], 'env.js takes the breakpoint from core/sheet.js (the CSS test pins it)');
 });
 
+test('the ui and main.js reach the map only through js/map/facade.js', () => {
+  const bad = [];
+  for (const s of sources.filter(x => x.path.startsWith('js/ui/') || x.path === 'js/main.js')) {
+    for (const p of importsOf(s)) if (p.startsWith('js/map/') && p !== 'js/map/facade.js') bad.push(`${s.path} → ${p}`);
+  }
+  assert.deepEqual(bad, []);
+});
+
+test('the facade only re-exports the map modules', () => {
+  const f = sources.find(s => s.path === 'js/map/facade.js');
+  const code = f.text.split('\n').filter(l => l.trim() && !l.trim().startsWith('//'));
+  assert.ok(code.every(l => /^export \{[^}]+\} from '\.\/[a-z]+\.js';$/.test(l)), code.join('\n'));
+});
+
+test('every name the facade offers resolves to a function (the map modules load without a browser)', async () => {
+  const facade = await import('../js/map/facade.js');
+  const names = Object.keys(facade);
+  assert.ok(names.length >= 15);
+  for (const n of names) assert.equal(typeof facade[n], 'function', n);
+});
+
 test('nothing imports main.js', () => {
   const bad = sources.filter(s => importsOf(s).includes('js/main.js')).map(s => s.path);
   assert.deepEqual(bad, []);

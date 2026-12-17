@@ -2,7 +2,7 @@
 // legs, arrows, footprints, duration tags, the walker, numbered stops) and the ship of a landfall.
 import { schematicLegs, planarPointAt, planarUpTo, planarFootprints, planarLength } from '../../core/schematic.js';
 import { smoothPath } from '../../core/path.js';
-import { VESSELS, vesselSvgParts } from '../../map/vessel.js';
+import { VESSELS, vesselSvgParts } from '../../core/vessel.js';
 import { s, t, fmt, dOf, textWidth, plane, BOM, TODO, PRINT_PX } from './svg.js';
 
 /** Box (left, top-centre) beside the leg at fraction f, on side ±1, `gap` px from the line. */

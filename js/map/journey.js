@@ -2,8 +2,8 @@
 // playing), footprints and direction chevrons, the traveller, the current-stop ring and the numbered stop
 // badges with their names.
 import { badgeWidth } from '../core/journey.js';
-import { faceOf } from './vessel.js';
-import { PAPER, INK } from './glyphs.js';
+import { faceOf } from '../core/vessel.js';
+import { PAPER, INK } from '../core/glyphs.js';
 import { stateOf, whenReady, putSource, EMPTY, FONT_BOLD, SEA_HALO } from './state.js';
 import { bindIcons } from './icons.js';
 import { applyBadgeSelection, refreshFallback } from './places.js';

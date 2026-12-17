@@ -1,10 +1,11 @@
 // Place symbols as SVG path data, centred on (0, 0) in CSS px. The same parts are painted on a canvas for
-// the map (Path2D, js/map/map.js) and as inline SVG for the legend (js/ui/layers.js), so both always match.
+// the map (Path2D, js/map/icons.js) and as inline SVG for the legend (js/ui/layers.js) and the schematic, so
+// they always match. Pure (no DOM): shared by js/map and js/ui.
 // Colours are tokens: 'c' = the place's scripture colour, 'paper', 'ink', 'water'.
 //
 // The temple is drawn in-house: a plain building with a single spire. It deliberately copies no
 // Church logo or temple artwork, and has no figure on the spire.
-import { parseSymbolKey } from '../core/symbols.js';
+import { parseSymbolKey } from './symbols.js';
 
 export const PAPER = '#FBFBF8';
 export const INK = '#1B1E23';

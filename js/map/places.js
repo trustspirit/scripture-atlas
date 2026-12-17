@@ -3,7 +3,7 @@
 import { symbolKey, labelClass, minZoomOf } from '../core/symbols.js';
 import { selectionPatch, fallbackFor, badgeSelection } from '../core/selection.js';
 import { reducedMotion } from '../env.js';
-import { PAPER, WATER, INK } from './glyphs.js';
+import { PAPER, WATER, INK } from '../core/glyphs.js';
 import { stateOf, whenReady, FONT, FONT_BOLD, SEA_HALO } from './state.js';
 import { bindIcons } from './icons.js';
 import { bindPlaceInteraction } from './events.js';

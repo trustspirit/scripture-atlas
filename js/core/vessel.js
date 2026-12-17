@@ -1,6 +1,7 @@
 // Side-view vessels shared by the world map (canvas icon) and the schematic (SVG): an ancient
 // merchant ship (curved hull, raised stern post, one mast, square sail on a yard, steering oar) and a
-// small river boat. Drawn facing east (right); mirror for westward travel — never rotated.
+// small river boat. Drawn facing east (right); mirror for westward travel — never rotated. Pure (no DOM):
+// the canvas painter draws on the context it is given.
 export const VESSELS = {
   ship: {
     w: 34, h: 30,

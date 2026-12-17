@@ -3,7 +3,7 @@
 // 높낮이 inset.
 import { relationsOf, refUrl } from '../../core/schematic.js';
 import { smoothPath } from '../../core/path.js';
-import { templePath } from '../../map/glyphs.js';
+import { templePath } from '../../core/glyphs.js';
 import { el } from '../dom.js';
 import { s, t, tspan, fmt, dOf, closedCurve, plane, BOM, SEA, LAND_FILL } from './svg.js';
 
@@ -122,7 +122,7 @@ export function createPlate(S) {
       case 'hill': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-11 5 Q-4 -9 0 -8 Q5 -8 11 5 Z', fill: '#E1DFD8', stroke: '#555', 'stroke-width': 1.2, 'stroke-dasharray': dash, opacity: op });
       case 'water': return s('ellipse', { cx, cy, rx: 10 * k, ry: 4.8 * k, fill: '#DCE6EC', stroke: SEA, 'stroke-width': 1.3, 'stroke-dasharray': dash, opacity: op });
       case 'valley': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-10 -4 Q-4 -3 0 4 Q4 -3 10 -4', fill: 'none', stroke: '#555', 'stroke-width': 1.4, 'stroke-dasharray': dash, opacity: op });
-      // the atlas's own temple symbol (js/map/glyphs.js): a building with one spire, the door cut out
+      // the atlas's own temple symbol (js/core/glyphs.js): a building with one spire, the door cut out
       case 'temple': return s('path', { transform: `translate(${cx} ${cy}) scale(${k * 1.15})`, d: templePath(), fill: BOM, 'fill-rule': 'evenodd', stroke: '#111', 'stroke-width': 1, 'stroke-linejoin': 'round', opacity: op });
       case 'spot': return s('circle', { cx, cy, r: 5, fill: '#fff', stroke: BOM, 'stroke-width': 1.8, 'stroke-dasharray': '3 2.4', opacity: op });
       case 'way': return s('path', { transform: `translate(${cx} ${cy})`, d: 'M-7 0 H7 M-7 -4 V4 M7 -4 V4', stroke: '#555', 'stroke-width': 1.4, 'stroke-dasharray': '2 1.5', opacity: op });
