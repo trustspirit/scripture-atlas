@@ -15,7 +15,6 @@ import { isMobile, onMobileChange } from './env.js';
 import { el } from './ui/dom.js';
 import { createLayers } from './ui/layers.js';
 import { surfacePatch } from './core/surface.js';
-import { bindActions } from './core/actions.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
@@ -73,7 +72,7 @@ async function boot() {
     { ...initialState(ds), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
     { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
   );
-  const act = bindActions(store);
+  const { act } = store;
   // the hash may name a journey drawn in the other view: let the rules settle it once
   act.settleView(surfaceCtx);
   // Card-only detail arrives per source file; the views that show it (place card, journey detail, player,
@@ -156,7 +155,7 @@ async function boot() {
     b.addEventListener('click', () => { if (enterSchematic) enterSchematic({}); });
     return b;
   };
-  const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), isMobile });
+  const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e) });
   const { layersSlot } = top;
   // Phones: the list (tabs, filters, lists, search results) is a drawer from the left over the full map.
   const listDrawer = mountListDrawer({
@@ -214,7 +213,7 @@ async function boot() {
   const FILTER_KEYS = ['collections', 'yearRange', 'query', 'queryLive'];
   let lastFilters = null;
   function onPlaceClick(id) {
-    act.pickPlace(id);
+    act.placeFromMap(id);
   }
   function renderMap(state) {
     const filters = FILTER_KEYS.map(k => state[k]);
@@ -334,7 +333,7 @@ async function boot() {
   addEventListener('hashchange', () => {
     const { placeId, journeyId } = parseHash(location.hash);
     if (!placeId || journeyId || !index.placeById.has(placeId)) return;
-    if (store.get().selectedPlaceId !== placeId) act.linkPlace(placeId);
+    if (store.get().selectedPlaceId !== placeId) act.placeFromLink(placeId);
     // before the first load the startup framing below shows the selected place
     if (mapReady) showLinkedPlace(placeId, 600);
   });

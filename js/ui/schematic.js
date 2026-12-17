@@ -14,7 +14,6 @@ import { schematicLegs, relationsOf, planarLength } from '../core/schematic.js';
 import { IDENTITY } from '../core/zoom.js';
 import { el } from './dom.js';
 import { reducedMotion } from '../env.js';
-import { bindActions } from '../core/actions.js';
 import { s, plane } from './schematic/svg.js';
 import { createPlate, buildLegend } from './schematic/plate.js';
 import { createTrails } from './schematic/trails.js';
@@ -27,7 +26,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const nodeById = new Map(sch.nodes.map(n => [n.placeId, n]));
   const featureById = new Map((sch.features || []).map(f => [f.id, f]));
   const isSchematicId = (id) => nodeById.has(id);
-  const act = bindActions(store);
+  const { act } = store;
 
   // ---------- DOM ----------
   const svg = s('svg', { class: 'sch-svg', role: 'group', 'aria-label': '몰몬경 개략도 — 본문 해석으로 그린 그림 지도' });
@@ -42,7 +41,7 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   const originBtn = el('button', { class: 'sch-origin', type: 'button', hidden: true });
   originBtn.addEventListener('click', () => {
     const id = originBtn.dataset.place;
-    if (id) act.placeOnWorldMap(id);
+    if (id) act.placeFromLandfall(id);
   });
   // Way out (Task 24 addendum 7): back to the world map, folding the plate into the portal.
   const exitBtn = el('button', { class: 'sch-exit', type: 'button', 'aria-label': '세계 지도로 돌아가기' }, [el('span', { 'aria-hidden': 'true', text: '←' }), el('span', { text: '세계 지도로' })]);

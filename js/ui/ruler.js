@@ -13,7 +13,6 @@ import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '..
 import { formatSingleYear, formatYear, rangeLabel } from '../core/commons.js';
 import { el } from './dom.js';
 import { reducedMotion } from '../env.js';
-import { bindActions } from '../core/actions.js';
 
 const pct = (f) => `${(f * 100).toFixed(3)}%`;
 const KEY_STEP = 0.01;
@@ -31,7 +30,7 @@ const rangeText = rangeLabel;
 export function renderRuler(root, ds, index, store) {
   const colById = new Map(ds.collections.map(c => [c.id, c]));
   const order = ds.collections.map(c => c.id);
-  const act = bindActions(store);
+  const { act } = store;
 
   const rangeEl = el('span', { class: 'r-range num' });
   const hint = el('span', { class: 'r-hint', text: '양끝을 끌어 시대를 좁힙니다. 구간마다 축척이 다릅니다.' });
@@ -173,7 +172,7 @@ export function renderRuler(root, ds, index, store) {
   const REACH_X = 8;
   const REACH_Y = 19;
   const inView = (r, box) => r.bottom > box.top && r.top < box.bottom;
-  const selectBar = (bar) => act.openJourney(bar.dataset.id, { tab: true });
+  const selectBar = (bar) => act.journeyFromRuler(bar.dataset.id);
   function nearestBar(target, x, y) {
     const direct = target.closest && target.closest('.r-bar');
     if (direct) return direct;

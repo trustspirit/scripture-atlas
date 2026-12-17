@@ -5,7 +5,6 @@
 // A deep link (#place, #journey, #view) is put over a bare-map entry, so Back from it stays in the app;
 // Forward reopens what Back closed.
 import { parseHash, hashFor } from '../core/hash.js';
-import { bindActions } from '../core/actions.js';
 import { bridgeFromHistory } from '../core/bridge.js';
 import { snapOf, depthOf, sameSnap, planHistory, refitTrail, clampBack, BASE_SNAP } from '../core/backstack.js';
 
@@ -18,7 +17,7 @@ const LOAD = Math.random().toString(36).slice(2, 10);
  * closed (the drawer); store changes are followed on their own.
  */
 export function mountBackStack({ store, index, sch, ctx }) {
-  const act = bindActions(store);
+  const { act } = store;
   let list = { isOpen: () => false, open() {}, close() {} };
   // a popover over a card (F1 「그때의 왕과 선지자」): one entry, closed by Back, never reopened by Forward
   let pop = { isOpen: () => false, close() {} };

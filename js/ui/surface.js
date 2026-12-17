@@ -9,7 +9,6 @@ import { freeCamera, NO_PADDING } from '../core/padding.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
 import { reducedMotion } from '../env.js';
-import { bindActions } from '../core/actions.js';
 
 const INTRO_KEY = 'scripture-atlas.schematic-intro.v1';
 // Owner correction (2026-12-14): the places are not "unset by the Church" — their real locations are
@@ -35,7 +34,7 @@ export function stateFromHash(hash, index) {
 
 export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   const html = document.documentElement;
-  const act = bindActions(store);
+  const { act } = store;
   const mapHeading = el('h2', { class: 'sr-only map-title', tabindex: '-1', text: '세계 지도' });
   const live = el('div', { class: 'sr-only', 'aria-live': 'polite', role: 'status' });
   stage.prepend(mapHeading);

@@ -7,7 +7,6 @@ import { ERA_OVERLAY_URL, AUTO, activeEra } from '../core/overlays.js';
 import { symbolParts, SYMBOL_BOX } from '../core/glyphs.js';
 import { setEraOverlay } from '../map/facade.js';
 import { el } from './dom.js';
-import { bindActions } from '../core/actions.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const LAYERS_ICON = () => {
@@ -59,7 +58,7 @@ const ERA_SWATCH = () => {
  * first time it is switched on.
  */
 function eraSection({ store, map, index }) {
-  const act = bindActions(store);
+  const { act } = store;
   const box = el('input', { type: 'checkbox', class: 'layers__cb', id: 'era-toggle' });
   const toggle = el('label', { class: 'layers__chk', for: 'era-toggle' }, [box, el('span', { text: '옛 경계 겹쳐 보기' })]);
   const pick = el('select', { class: 'layers__sel', 'aria-label': '시대 경계의 시대' }, [el('option', { value: AUTO, text: '연대에 맞춤 (여정·눈금자)' })]);
@@ -134,7 +133,7 @@ function eraSection({ store, map, index }) {
 }
 
 export function createLayers({ store, map, places, index }) {
-  const act = bindActions(store);
+  const { act } = store;
   const label = el('span', { class: 'layers__t' });
   const btn = el('button', { class: 'layers__btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'layers-panel' }, [LAYERS_ICON(), label]);
   const terrainBtn = el('button', { class: 'layers__opt', type: 'button', 'data-sat': 'false', text: '지형' });

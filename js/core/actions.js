@@ -1,8 +1,10 @@
 // Named store transitions. Pure, no DOM: each action is a patch builder `(state, ...args) => patch | null`
-// (null: nothing to change). The UI never writes the store directly — it calls these through the one
-// dispatcher, bindActions(store) — so the flow is one way: UI → action → store (core/surface.js rules in
-// its normalize) → subscribers render. tests/actions.test.mjs pins every patch; tests/layering.test.mjs
-// keeps raw `store.set(` out of every other module.
+// (null: nothing to change). Their names say where the reader acted (placeFromMap, journeyFromCard, …); the
+// UI passes intent (ids, steps), never patch shape. The store binds them once (js/ui/state.js createStore →
+// bindActions) and hands out only that `act` and a read-only view, so the flow is one way: UI → act.* →
+// store (core/surface.js rules in its normalize) → subscribers render. tests/actions.test.mjs pins every
+// patch; tests/layering.test.mjs pins who may reach this module.
+// Every builder takes the state first, as the dispatcher passes it (`_state` where the patch does not read it).
 //
 // The key set of a patch matters, not only its values: core/surface.js reads which keys a patch names (a
 // non-null selectedJourneyId without selectedPlaceId closes the place card; a selectedPlaceId without
@@ -12,39 +14,55 @@ import { settleInitial } from './surface.js';
 
 // ---------- journeys ----------
 
-/**
- * Opens journey `id` at its first stop, player closed. Options add to the patch:
- * `tab` shows the 여정 tab, `clearPlace` closes the card in the same update (the card's own journey links),
- * `endIntro` ends the start panel, `endSearch` ends the search's use (a pick: its text stays).
- * The open place card closes either way (core/surface.js), unless the same update picks a place.
- */
-export function openJourney(state, id, { tab = false, clearPlace = false, endIntro = false, endSearch = false } = {}) {
-  return {
-    ...(endIntro ? { intro: false } : {}),
-    selectedJourneyId: id, step: 0, player: false,
-    ...(tab ? { view: 'journeys' } : {}),
-    ...(endSearch ? { queryLive: false } : {}),
-    ...(clearPlace ? { selectedPlaceId: null } : {}),
-  };
+// Journeys open from five places, named by where the reader is: the list (and the map / schematic tags), the
+// ruler, the start panel, a search result, a place card. Each says what else that place needs; the UI passes
+// only the id. The open place card closes either way (core/surface.js), unless the same update picks a place.
+
+/** The journey at its first stop, player closed. */
+const journeyAt = (id) => ({ selectedJourneyId: id, step: 0, player: false });
+
+/** A journey row in a list, or a journey tag on the map or the schematic. */
+export function openJourney(_state, id) {
+  return journeyAt(id);
+}
+
+/** A bar on the era ruler: the journey, on the 여정 tab. */
+export function journeyFromRuler(_state, id) {
+  return { ...journeyAt(id), view: 'journeys' };
+}
+
+/** A journey on the start panel: the start panel ends, the journey shows on the 여정 tab. */
+export function journeyFromStart(_state, id) {
+  return { intro: false, ...journeyAt(id), view: 'journeys' };
+}
+
+/** A journey search result: on the 여정 tab; the pick ends the search's use (its text stays). */
+export function journeyFromSearch(_state, id) {
+  return { ...journeyAt(id), view: 'journeys', queryLive: false };
+}
+
+/** 「이곳을 지나는 여정」 on a place card: the journey on the 여정 tab, the card closed in the same update. */
+export function journeyFromCard(_state, id) {
+  return { ...journeyAt(id), view: 'journeys', selectedPlaceId: null };
 }
 
 /** Closes the open journey (and its player) onto the list tab `view`. */
-export function closeJourney(state, view = 'journeys') {
+export function closeJourney(_state, view = 'journeys') {
   return { selectedJourneyId: null, player: false, step: 0, view };
 }
 
 /** 여정 / 장소 tab in the top bar or the drawer head: closes the journey and ends the start panel. */
-export function showTab(state, view) {
+export function showTab(_state, view) {
   return { view, selectedJourneyId: null, player: false, step: 0, intro: false };
 }
 
 // ---------- player ----------
 
-export function openPlayer() { return { player: true }; }
-export function closePlayer() { return { player: false }; }
+export function openPlayer(_state) { return { player: true }; }
+export function closePlayer(_state) { return { player: false }; }
 
 /** Step `n`, kept within the journey's stops [0, last]. */
-export function goToStep(state, n, last) {
+export function goToStep(_state, n, last) {
   return { step: Math.max(0, Math.min(last, n)) };
 }
 
@@ -53,74 +71,77 @@ export function nextStep(state) {
   return { step: state.step + 1 };
 }
 
-/** A numbered stop picked (map, schematic, the stop list): that step; with the player closed, its card too. */
-export function showStop(state, step, placeId) {
+// Stops, named by where they are picked.
+
+/** A numbered stop on the map or the schematic: that step; with the player closed, its card too. */
+export function stopFromMap(state, step, placeId) {
   return state.player ? { step } : { step, selectedPlaceId: placeId };
 }
 
 /** A stop row in the journey detail: that step and its place's card (null: a stop with no place). */
-export function pickStop(state, step, placeId) {
+export function stopFromList(_state, step, placeId) {
   return { step, selectedPlaceId: placeId };
 }
 
 /** 「장소 카드 보기」 in the player: the stop's card, player closed. */
-export function openStopCard(state, placeId) {
+export function stopCardFromPlayer(_state, placeId) {
   return { player: false, selectedPlaceId: placeId };
 }
 
 /** The player has opened paused once (returning over the bridge): later opens play. */
-export function releaseHold() {
+export function releaseHold(_state) {
   return { playerHold: false };
 }
 
 // ---------- the Lehi bridge ----------
 
 /** The ship has sailed: the schematic takes over the journey `id` (its landfall plays there). */
-export function crossToSchematic(state, id) {
+export function crossToSchematic(_state, id) {
   return { surface: 'schematic', bridge: id, selectedJourneyId: null, player: false, step: 0 };
 }
 
 /** 「← 세계 지도로」 on the landfall banner: back to journey `id`'s last stop (`last`), player open and paused. */
-export function returnFromBridge(state, id = null, last = 0) {
+export function returnFromBridge(_state, id = null, last = 0) {
   if (!id) return { surface: 'map', bridge: null };
   return { surface: 'map', bridge: null, selectedJourneyId: id, step: last, player: true, playerHold: true, selectedPlaceId: null };
 }
 
 // ---------- places ----------
+// A place card opens from five places, named by where the reader picked it.
 
-/** A place picked on the map or the schematic: its card; outside a journey the list shows 장소. */
-export function pickPlace(state, id) {
+/** A place on the map or the schematic: its card; outside a journey the list shows 장소. */
+export function placeFromMap(state, id) {
   return { selectedPlaceId: id, player: false, ...(state.selectedJourneyId ? {} : { view: 'places' }) };
 }
 
 /** A place row in a list: its card, nothing else changes. */
-export function selectPlace(state, id) {
+export function placeFromList(_state, id) {
   return { selectedPlaceId: id };
 }
 
 /** A place search result: its card; the pick ends the search's use and the player. */
-export function pickResultPlace(state, id) {
+export function placeFromSearch(state, id) {
   return { selectedPlaceId: id, queryLive: false, ...(state.player ? { player: false } : {}) };
 }
 
 /** A `#place=` link arriving while the app runs. */
-export function linkPlace(state, id) {
+export function placeFromLink(_state, id) {
   return { selectedPlaceId: id, player: false, view: 'places' };
 }
 
-export function closeCard() {
-  return { selectedPlaceId: null };
+/** The landfall's origin chip (schematic): that place on the world map, the journey closed. */
+export function placeFromLandfall(_state, id) {
+  return { surface: 'map', bridge: null, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: id, view: 'places' };
 }
 
-/** The landfall's origin chip: that place on the world map, the journey closed. */
-export function placeOnWorldMap(state, id) {
-  return { surface: 'map', bridge: null, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: id, view: 'places' };
+export function closeCard(_state) {
+  return { selectedPlaceId: null };
 }
 
 // ---------- views ----------
 
-export function showSchematic() { return { surface: 'schematic' }; }
-export function showMap() { return { surface: 'map' }; }
+export function showSchematic(_state) { return { surface: 'schematic' }; }
+export function showMap(_state) { return { surface: 'map' }; }
 
 /**
  * Escape: closes the innermost layer the store holds — the card (unless it is the player's stop), then
@@ -157,28 +178,28 @@ export function settleView(state, ctx) {
 }
 
 /** The start panel is over (seen, or a journey opened). */
-export function endIntro() {
+export function endIntro(_state) {
   return { intro: false };
 }
 
 /** 「여정 N개 모두 보기」 on the start panel. */
-export function showAllJourneys() {
+export function showAllJourneys(_state) {
   return { intro: false, view: 'journeys' };
 }
 
 // ---------- search and filters ----------
 
 /** Typing in the search box: the search is in use while it holds text. */
-export function setQuery(state, query) {
+export function setQuery(_state, query) {
   return { query, queryLive: !!query.trim() };
 }
 
-export function clearQuery() {
+export function clearQuery(_state) {
   return { query: '', queryLive: false };
 }
 
 /** A search example on the start panel (행 17, 나부, …): runs it. */
-export function runExample(state, query) {
+export function runExample(_state, query) {
   return { query, queryLive: true, intro: false };
 }
 
@@ -195,19 +216,19 @@ export function toggleAllCollections(state, order) {
   return { collections: new Set(allOn ? [] : order) };
 }
 
-export function setYearRange(state, range) {
+export function setYearRange(_state, range) {
   return { yearRange: range };
 }
 
-export function clearYearRange() {
+export function clearYearRange(_state) {
   return { yearRange: null };
 }
 
 // ---------- map layers ----------
 
-export function setSatellite(state, on) { return { satellite: on }; }
-export function setEras(state, on) { return { eras: on }; }
-export function setEraChoice(state, choice) { return { eraChoice: choice }; }
+export function setSatellite(_state, on) { return { satellite: on }; }
+export function setEras(_state, on) { return { eras: on }; }
+export function setEraChoice(_state, choice) { return { eraChoice: choice }; }
 
 // ---------- data ----------
 
@@ -216,11 +237,12 @@ export function detailArrived(state) {
   return { detail: state.detail + 1 };
 }
 
+/** @type {Record<string, (state: any, ...args: any[]) => (object | null)>} */
 const ACTIONS = {
-  openJourney, closeJourney, showTab,
-  openPlayer, closePlayer, goToStep, nextStep, showStop, pickStop, openStopCard, releaseHold,
+  openJourney, journeyFromRuler, journeyFromStart, journeyFromSearch, journeyFromCard, closeJourney, showTab,
+  openPlayer, closePlayer, goToStep, nextStep, stopFromMap, stopFromList, stopCardFromPlayer, releaseHold,
   crossToSchematic, returnFromBridge,
-  pickPlace, selectPlace, pickResultPlace, linkPlace, closeCard, placeOnWorldMap,
+  placeFromMap, placeFromList, placeFromSearch, placeFromLink, placeFromLandfall, closeCard,
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
   setSatellite, setEras, setEraChoice, detailArrived,
@@ -228,11 +250,11 @@ const ACTIONS = {
 export const ACTION_NAMES = Object.freeze(Object.keys(ACTIONS));
 
 /**
- * The dispatcher: the store's actions, bound — `act.openJourney(id, opts)` builds the patch from the
- * current state and applies it (store.set runs core/surface.js and notifies). Returns the patch applied,
- * or null when the action had nothing to change. The only place that writes the store.
+ * The dispatcher: the actions bound to the store's own reader and writer — `act.openJourney(id)` builds the
+ * patch from the current state and applies it (the writer runs core/surface.js and notifies). Returns the
+ * patch applied, or null when the action had nothing to change. Called once, inside createStore.
  */
-export function bindActions(store) {
+export function bindActions(store) { // { get, set }: the store's own reader and writer (js/ui/state.js)
   const act = {};
   for (const [name, build] of Object.entries(ACTIONS)) {
     act[name] = (...args) => {

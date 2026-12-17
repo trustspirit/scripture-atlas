@@ -15,7 +15,6 @@ import { revelationsAt, narrativeEvents } from '../core/revelations.js';
 import { proposalGroups, CHURCH_GEOGRAPHY, PROPOSALS_FRAME } from '../core/proposals.js';
 import { keyVerses } from '../core/verses.js';
 import { kingsStrip } from './kings.js';
-import { bindActions } from '../core/actions.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -35,7 +34,7 @@ function schematicSection(sch, place, store) {
   const kids = [];
   if (store.get().surface !== 'schematic') {
     const btn = el('button', { class: 'pc-schbtn', type: 'button', text: '개략도에서 보기 →' });
-    btn.addEventListener('click', () => bindActions(store).showSchematic());
+    btn.addEventListener('click', () => store.act.showSchematic());
     kids.push(btn);
   }
   kids.push(el('p', { class: 'pc-schnote' }, [
@@ -168,11 +167,11 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const colorOf = new Map(ds.collections.map(c => [c.id, c]));
   const mainCol = colorOf.get(placeCollection(index, placeId, state));
   const mobile = isMobile();
-  const act = bindActions(store);
+  const { act } = store;
 
   const bar = drawerBar('장소', mainCol, () => act.closeCard(), '장소 카드 닫기');
 
-  const frameWidth = root.clientWidth || (window.innerWidth <= 600 ? window.innerWidth : 440);
+  const frameWidth = root.clientWidth || (mobile ? window.innerWidth : 440);
   // the hero is what a #place link shows largest: fetched at once and first (final review I2)
   const photo = kept || photoFigure(hero, { frameWidth, cls: 'pc-photo', priority: true });
   // d1: the name first, then the framed photo (phones: the photo follows the section strip)
@@ -326,7 +325,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         el('span', { class: 'pc-journey__y num', text: formatYear(j.year, j.circa) }),
       ]);
       // Opening a journey closes the place card (also when it is the journey already open).
-      btn.addEventListener('click', () => act.openJourney(j.id, { tab: true, clearPlace: true }));
+      btn.addEventListener('click', () => act.journeyFromCard(j.id));
       return btn;
     }), items.journeys.length, '여정'));
   }

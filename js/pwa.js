@@ -13,6 +13,10 @@
   const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
   if (local && !new URLSearchParams(location.search).has('sw')) return;
 
+  // the phone layout's query: js/core/sheet.js MOBILE_MQ, copied because this classic script stays outside the
+  // module graph (tests/layering.test.mjs keeps the two equal)
+  const PHONE_MQ = '(max-width: 600px), (max-height: 500px) and (pointer: coarse)';
+
   let live = null;
   /** The polite live region, created empty first so screen readers announce the text set into it. */
   function region() {
@@ -28,7 +32,7 @@
 
   /** Centre the bar over the free map area, clear of the side panels and the map's zoom buttons. */
   function place(bar) {
-    if (innerWidth <= 600) { bar.style.left = ''; return; } // phones: CSS centres it under the top bar
+    if (matchMedia(PHONE_MQ).matches) { bar.style.left = ''; return; } // phones: CSS centres it under the top bar
     const visible = (id) => {
       const n = document.getElementById(id);
       const r = n && n.getBoundingClientRect();

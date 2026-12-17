@@ -3,23 +3,19 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as A from '../js/core/actions.js';
-import { createStore } from '../js/ui/state.js';
+import { createStore, initialState, ReadonlySet } from '../js/ui/state.js';
 import { surfacePatch } from '../js/core/surface.js';
 
-const base = {
-  collections: new Set(['ot', 'nt', 'bom']), yearRange: null, query: '', queryLive: false,
-  selectedPlaceId: null, selectedJourneyId: null, step: 0, view: 'journeys', player: false,
-  satellite: false, eras: false, eraChoice: 'auto', surface: 'map', bridge: null, playerHold: false,
-  intro: false, detail: 0,
-};
+// the app's own initial state (a new state key reaches these tests by itself)
+const base = initialState({ collections: [{ id: 'ot' }, { id: 'nt' }, { id: 'bom' }] });
 const ctx = {
   journeyView: (id) => ({ 'paul-journey-1': 'map', 'paul-journey-2': 'map', 'bom-alma-flight': 'schematic' }[id] || null),
   placeKind: (id) => ({ jerusalem: 'map', antioch: 'map', zarahemla: 'schematic' }[id] || 'none'),
 };
-/** A store with the app's normalize, starting from base + `over`, and its bound actions. */
+/** A store with the app's normalize, starting from base + `over`, and its actions. */
 const app = (over = {}) => {
   const store = createStore({ ...base, ...over }, { normalize: (n, p, prev) => surfacePatch(n, p, prev, ctx) });
-  return { store, act: A.bindActions(store) };
+  return { store, act: store.act };
 };
 
 // ---------- journeys ----------
@@ -28,11 +24,11 @@ test('openJourney: the journey at its first stop, player closed', () => {
   assert.deepEqual(A.openJourney(base, 'paul-journey-1'), { selectedJourneyId: 'paul-journey-1', step: 0, player: false });
 });
 
-test('openJourney options add exactly their keys', () => {
-  assert.deepEqual(A.openJourney(base, 'j', { tab: true }), { selectedJourneyId: 'j', step: 0, player: false, view: 'journeys' });
-  assert.deepEqual(A.openJourney(base, 'j', { tab: true, clearPlace: true }), { selectedJourneyId: 'j', step: 0, player: false, view: 'journeys', selectedPlaceId: null });
-  assert.deepEqual(A.openJourney(base, 'j', { endIntro: true, tab: true }), { intro: false, selectedJourneyId: 'j', step: 0, player: false, view: 'journeys' });
-  assert.deepEqual(A.openJourney(base, 'j', { tab: true, endSearch: true }), { selectedJourneyId: 'j', step: 0, player: false, view: 'journeys', queryLive: false });
+test('a journey from the ruler, the start panel, a search result, a card: exactly the keys that place needs', () => {
+  assert.deepEqual(A.journeyFromRuler(base, 'j'), { selectedJourneyId: 'j', step: 0, player: false, view: 'journeys' });
+  assert.deepEqual(A.journeyFromCard(base, 'j'), { selectedJourneyId: 'j', step: 0, player: false, view: 'journeys', selectedPlaceId: null });
+  assert.deepEqual(A.journeyFromStart(base, 'j'), { intro: false, selectedJourneyId: 'j', step: 0, player: false, view: 'journeys' });
+  assert.deepEqual(A.journeyFromSearch(base, 'j'), { selectedJourneyId: 'j', step: 0, player: false, view: 'journeys', queryLive: false });
 });
 
 test('closeJourney: onto the 여정 tab by default, or the tab named', () => {
@@ -55,20 +51,20 @@ test('rule: choosing a journey after a place clears the place', () => {
 
 test('rule: choosing the open journey again (list, ruler, search) closes a stop card', () => {
   const { store, act } = app({ selectedJourneyId: 'paul-journey-1', selectedPlaceId: 'antioch', step: 3 });
-  act.openJourney('paul-journey-1', { tab: true });
+  act.journeyFromRuler('paul-journey-1');
   assert.equal(store.get().selectedPlaceId, null);
   assert.equal(store.get().step, 0);
 });
 
 test('rule: choosing a place inside a journey keeps the journey', () => {
   const { store, act } = app({ selectedJourneyId: 'paul-journey-1', step: 2 });
-  act.pickPlace('antioch');
+  act.placeFromMap('antioch');
   assert.equal(store.get().selectedJourneyId, 'paul-journey-1');
   assert.equal(store.get().selectedPlaceId, 'antioch');
   assert.equal(store.get().view, 'journeys'); // inside a journey the tab stays
-  act.selectPlace('jerusalem');
+  act.placeFromList('jerusalem');
   assert.equal(store.get().selectedJourneyId, 'paul-journey-1');
-  act.pickStop(4, 'jerusalem');
+  act.stopFromList(4, 'jerusalem');
   assert.deepEqual([store.get().selectedJourneyId, store.get().step, store.get().selectedPlaceId], ['paul-journey-1', 4, 'jerusalem']);
 });
 
@@ -77,9 +73,9 @@ test('rule: a schematic journey opens the schematic, a schematic place too', () 
   act.openJourney('bom-alma-flight');
   assert.equal(store.get().surface, 'schematic');
   act.closeJourney();
-  act.pickPlace('jerusalem');
+  act.placeFromMap('jerusalem');
   assert.equal(store.get().surface, 'map');
-  act.pickPlace('zarahemla');
+  act.placeFromMap('zarahemla');
   assert.equal(store.get().surface, 'schematic');
 });
 
@@ -100,18 +96,18 @@ test('nextStep: one stop on', () => {
   assert.deepEqual(A.nextStep({ ...base, step: 4 }), { step: 5 });
 });
 
-test('showStop: with the player open only the step, else the stop card too', () => {
-  assert.deepEqual(A.showStop({ ...base, player: true }, 2, 'antioch'), { step: 2 });
-  assert.deepEqual(A.showStop(base, 2, 'antioch'), { step: 2, selectedPlaceId: 'antioch' });
+test('stopFromMap: with the player open only the step, else the stop card too', () => {
+  assert.deepEqual(A.stopFromMap({ ...base, player: true }, 2, 'antioch'), { step: 2 });
+  assert.deepEqual(A.stopFromMap(base, 2, 'antioch'), { step: 2, selectedPlaceId: 'antioch' });
 });
 
-test('pickStop: the step and its place (null for a stop with no place)', () => {
-  assert.deepEqual(A.pickStop(base, 1, 'antioch'), { step: 1, selectedPlaceId: 'antioch' });
-  assert.deepEqual(A.pickStop(base, 1, null), { step: 1, selectedPlaceId: null });
+test('stopFromList: the step and its place (null for a stop with no place)', () => {
+  assert.deepEqual(A.stopFromList(base, 1, 'antioch'), { step: 1, selectedPlaceId: 'antioch' });
+  assert.deepEqual(A.stopFromList(base, 1, null), { step: 1, selectedPlaceId: null });
 });
 
-test('openStopCard: the card, player closed', () => {
-  assert.deepEqual(A.openStopCard(base, 'antioch'), { player: false, selectedPlaceId: 'antioch' });
+test('stopCardFromPlayer: the card, player closed', () => {
+  assert.deepEqual(A.stopCardFromPlayer(base, 'antioch'), { player: false, selectedPlaceId: 'antioch' });
 });
 
 test('releaseHold', () => {
@@ -133,24 +129,24 @@ test('returnFromBridge: to the last stop, player open and held; with no journey,
 
 // ---------- places ----------
 
-test('pickPlace: outside a journey the list shows 장소', () => {
-  assert.deepEqual(A.pickPlace(base, 'jerusalem'), { selectedPlaceId: 'jerusalem', player: false, view: 'places' });
-  assert.deepEqual(A.pickPlace({ ...base, selectedJourneyId: 'j' }, 'jerusalem'), { selectedPlaceId: 'jerusalem', player: false });
+test('placeFromMap: outside a journey the list shows 장소', () => {
+  assert.deepEqual(A.placeFromMap(base, 'jerusalem'), { selectedPlaceId: 'jerusalem', player: false, view: 'places' });
+  assert.deepEqual(A.placeFromMap({ ...base, selectedJourneyId: 'j' }, 'jerusalem'), { selectedPlaceId: 'jerusalem', player: false });
 });
 
-test('selectPlace: only the place', () => {
-  assert.deepEqual(A.selectPlace(base, 'jerusalem'), { selectedPlaceId: 'jerusalem' });
+test('placeFromList: only the place', () => {
+  assert.deepEqual(A.placeFromList(base, 'jerusalem'), { selectedPlaceId: 'jerusalem' });
 });
 
-test('pickResultPlace: ends the search use; ends the player only when open', () => {
-  assert.deepEqual(A.pickResultPlace(base, 'jerusalem'), { selectedPlaceId: 'jerusalem', queryLive: false });
-  assert.deepEqual(A.pickResultPlace({ ...base, player: true }, 'jerusalem'), { selectedPlaceId: 'jerusalem', queryLive: false, player: false });
+test('placeFromSearch: ends the search use; ends the player only when open', () => {
+  assert.deepEqual(A.placeFromSearch(base, 'jerusalem'), { selectedPlaceId: 'jerusalem', queryLive: false });
+  assert.deepEqual(A.placeFromSearch({ ...base, player: true }, 'jerusalem'), { selectedPlaceId: 'jerusalem', queryLive: false, player: false });
 });
 
-test('linkPlace / closeCard / placeOnWorldMap', () => {
-  assert.deepEqual(A.linkPlace(base, 'jerusalem'), { selectedPlaceId: 'jerusalem', player: false, view: 'places' });
+test('placeFromLink / closeCard / placeFromLandfall', () => {
+  assert.deepEqual(A.placeFromLink(base, 'jerusalem'), { selectedPlaceId: 'jerusalem', player: false, view: 'places' });
   assert.deepEqual(A.closeCard(base), { selectedPlaceId: null });
-  assert.deepEqual(A.placeOnWorldMap(base, 'jerusalem'), {
+  assert.deepEqual(A.placeFromLandfall(base, 'jerusalem'), {
     surface: 'map', bridge: null, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: 'jerusalem', view: 'places',
   });
 });
@@ -205,7 +201,7 @@ test('a search pick keeps the journey the results showed over (Task 47 m-3)', ()
   const { store, act } = app({ selectedJourneyId: 'paul-journey-1' });
   act.setQuery('예루');
   assert.equal(store.get().selectedJourneyId, 'paul-journey-1');
-  act.pickResultPlace('jerusalem');
+  act.placeFromSearch('jerusalem');
   assert.deepEqual([store.get().selectedJourneyId, store.get().selectedPlaceId, store.get().queryLive], ['paul-journey-1', 'jerusalem', false]);
 });
 
@@ -247,4 +243,44 @@ test('bindActions binds every action; a null patch writes nothing', () => {
   assert.deepEqual(act.openPlayer(), { player: true });
   assert.equal(writes, 1);
   assert.throws(() => { act.extra = 1; });
+});
+
+// ---------- the store hands out no writer ----------
+
+test('the store offers a read-only view and its actions, nothing else', () => {
+  const { store } = app();
+  assert.deepEqual(Object.keys(store).sort(), ['act', 'get', 'subscribe']);
+  assert.ok(Object.isFrozen(store));
+  assert.throws(() => { store.set = () => {}; });
+  assert.equal(store.act, store.act, 'one dispatcher, made once');
+  const writes = [];
+  store.subscribe((s, patch) => writes.push(patch));
+  // every action reaches its writer through the dispatcher only
+  store.act.openJourney('paul-journey-1');
+  assert.equal(writes.length, 1);
+});
+
+test('the state handed out cannot be changed: frozen, its Sets and arrays read-only', () => {
+  const { store, act } = app();
+  const s = store.get();
+  assert.ok(Object.isFrozen(s));
+  assert.throws(() => { s.step = 3; }, TypeError);
+  assert.ok(s.collections instanceof ReadonlySet && s.collections instanceof Set);
+  assert.throws(() => s.collections.add('x'), TypeError);
+  assert.throws(() => s.collections.delete('ot'), TypeError);
+  assert.throws(() => s.collections.clear(), TypeError);
+  act.toggleCollection('ot');
+  assert.deepEqual([...store.get().collections].sort(), ['bom', 'nt']);
+  assert.ok(store.get().collections instanceof ReadonlySet);
+  act.setYearRange([-1000, 30]);
+  assert.ok(Object.isFrozen(store.get().yearRange));
+  assert.throws(() => { store.get().yearRange[0] = 5; }, TypeError);
+  assert.equal(s.step, 0, 'an old snapshot stays as it was');
+});
+
+test('a Set that is not changed keeps its identity across updates (views compare it)', () => {
+  const { store, act } = app();
+  const before = store.get().collections;
+  act.openJourney('paul-journey-1');
+  assert.equal(store.get().collections, before);
 });

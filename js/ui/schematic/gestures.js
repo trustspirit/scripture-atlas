@@ -27,7 +27,7 @@ export function mountGestures(S, { render, journeyBox, areaKey, gridFitView }) {
     if (jt) { act.openJourney(jt.dataset.journey); return true; }
     const nd = target.closest('.sch-node');
     if (nd) {
-      act.pickPlace(nd.dataset.place);
+      act.placeFromMap(nd.dataset.place);
       return true;
     }
     return false;

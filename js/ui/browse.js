@@ -19,7 +19,6 @@ import { searchResults, stepActive, TYPE_KO } from '../core/search.js';
 import { prophetRows, spanLabel, prophetKey, isProphetCurrent } from '../core/prophets.js';
 import { womenRows, lifeLabel } from '../core/women.js';
 import { kingsStrip } from './kings.js';
-import { bindActions } from '../core/actions.js';
 
 const schTag = () => el('span', { class: 'dtag', text: '개략도' });
 
@@ -35,7 +34,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
   const order = ds.collections.map(c => c.id);
-  const act = bindActions(store);
+  const { act } = store;
 
   // ---------- rail (player open) ----------
   const railBtn = (label, ic, onClick) => {
@@ -101,7 +100,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       el('span', { class: 'item__m', text: meta }),
     ]);
     b.addEventListener('click', () => {
-      act.selectPlace(p.id);
+      act.placeFromList(p.id);
       // Centre in the area the panels leave free (the drawer has just opened).
       if (p.coord) map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
     });
@@ -130,7 +129,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   let prophetPick = null;
   const openPlace = (p, key) => {
     prophetPick = key ? { key, placeId: p.id } : null;
-    act.selectPlace(p.id);
+    act.placeFromList(p.id);
     if (p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ center: p.coord, zoom: Math.max(map.getZoom(), 6), duration: 600 }, mapPadding()));
   };
   function prophetsBox(state) {
@@ -365,7 +364,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
               el('span', { class: 'feat__t', text: j.title }),
               el('span', { class: 'feat__y num', text: formatYear(j.year, j.circa) }),
             ]);
-            b.addEventListener('click', () => act.openJourney(j.id, { endIntro: true, tab: true }));
+            b.addEventListener('click', () => act.journeyFromStart(j.id));
             return el('li', {}, [b]);
           })),
           all,
@@ -392,10 +391,10 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   function openResult(r) {
     if (!r) return;
     // a pick ends the search's use (the text stays, filtering the list only) and the player (UI audit, UX 4–5)
-    if (r.type === 'journey') { act.openJourney(r.journeyId, { tab: true, endSearch: true }); return; }
+    if (r.type === 'journey') { act.journeyFromSearch(r.journeyId); return; }
     // a chapter or hymn tied to no place opens where it is published (복음 자료실)
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
-    act.pickResultPlace(r.placeId);
+    act.placeFromSearch(r.placeId);
     const p = index.placeById.get(r.placeId);
     if (p && p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
   }
@@ -464,7 +463,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       ]),
     ]);
     b.addEventListener('click', () => {
-      act.pickStop(i, place ? place.id : null);
+      act.stopFromList(i, place ? place.id : null);
     });
     return el('li', {}, [b]);
   }

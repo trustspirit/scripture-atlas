@@ -1,25 +1,62 @@
-// Minimal observable store. set() shallow-merges a patch and notifies subscribers.
+// The app's store: state, its subscribers and its actions, and nothing else. Its writer is private —
+// what createStore returns is a read-only view (`get`, `subscribe`) and `act`, the one dispatcher
+// (js/core/actions.js), so the flow is one way by construction: UI → act.* → store → subscribers.
+// The state handed out is frozen (its Sets read-only, its arrays frozen): a view can read it, never change it.
 // `normalize(next, patch, prev)` may return an extra patch that is merged before anyone is notified
 // (used for rules such as "a schematic journey shows the schematic view").
+import { bindActions } from '../core/actions.js';
+
+/** A Set that cannot change after it is made (the store's collections). */
+export class ReadonlySet extends Set {
+  /** @param {Iterable<any>} [values] */
+  constructor(values = []) {
+    super();
+    for (const v of values) Set.prototype.add.call(this, v);
+    Object.freeze(this);
+  }
+  /** @param {any} _value @returns {any} */
+  add(_value) { throw new TypeError('read-only state: change it through an action'); }
+  /** @param {any} _value @returns {any} */
+  delete(_value) { throw new TypeError('read-only state: change it through an action'); }
+  /** @returns {any} */
+  clear() { throw new TypeError('read-only state: change it through an action'); }
+}
+
+/** A patch's values made read-only: Sets become ReadonlySets, arrays are frozen. */
+function seal(patch) {
+  const out = {};
+  for (const [k, v] of Object.entries(patch)) {
+    out[k] = v instanceof Set && !(v instanceof ReadonlySet) ? new ReadonlySet(v)
+      : Array.isArray(v) ? Object.freeze(v) : v;
+  }
+  return out;
+}
+
+/**
+ * @param {object} initial
+ * @param {{ normalize?: (next: any, patch: any, prev: any) => (object | null) }} [opts]
+ */
 export function createStore(initial, { normalize } = {}) {
-  let state = { ...initial };
+  let state = Object.freeze(seal(initial));
   const subs = new Set();
-  return {
+  const set = (patch) => {
+    const prev = state;
+    const own = seal(patch);
+    let next = { ...state, ...own };
+    let full = own;
+    const extra = normalize ? normalize(next, own, prev) : null;
+    if (extra) { const more = seal(extra); next = { ...next, ...more }; full = { ...own, ...more }; }
+    state = Object.freeze(next);
+    for (const fn of [...subs]) fn(state, full);
+  };
+  return Object.freeze({
     get: () => state,
-    set(patch) {
-      const prev = state;
-      let next = { ...state, ...patch };
-      let full = patch;
-      const extra = normalize ? normalize(next, patch, prev) : null;
-      if (extra) { next = { ...next, ...extra }; full = { ...patch, ...extra }; }
-      state = next;
-      for (const fn of [...subs]) fn(state, full);
-    },
     subscribe(fn) {
       subs.add(fn);
       return () => subs.delete(fn);
     },
-  };
+    act: bindActions({ get: () => state, set }),
+  });
 }
 
 export function initialState(ds) {

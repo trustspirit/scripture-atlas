@@ -5,7 +5,7 @@
 // 「목록」 (the list drawer), the atlas mark and the search box (it takes the row while in use, with 취소).
 import { visibleJourneys, placeCount } from '../core/query.js';
 import { el } from './dom.js';
-import { bindActions } from '../core/actions.js';
+import { isMobile } from '../env.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 function svg(w, h, vb, parts, cls) {
@@ -39,7 +39,7 @@ export const MARK = (size = 28) => svg(size, size, '3 3 58 58', [
 
 /** 여정 N / 장소 N view switch. Rendered once in the top bar and once in the mobile sheet. */
 export function modesEl(ds, index, store, cls) {
-  const act = bindActions(store);
+  const { act } = store;
   const btn = (view, label) => {
     const count = el('span', { class: 'modes__num num' });
     const b = el('button', { class: 'modes__btn', type: 'button', 'data-view': view }, [el('span', { text: label }), count]);
@@ -63,8 +63,8 @@ export function modesEl(ds, index, store, cls) {
  * Top bar: mark + title, view tabs, search, and a slot for the layers button.
  * Returns {search, layersSlot}. `onSearchKey(e)` gets the search box's keys first (↑↓ Enter).
  */
-export function renderTopbar(root, ds, index, store, { onSearchKey = () => false, isMobile = () => false } = {}) {
-  const act = bindActions(store);
+export function renderTopbar(root, ds, index, store, { onSearchKey = () => false } = {}) {
+  const { act } = store;
   const search = el('input', {
     class: 'search__input', type: 'search', autocomplete: 'off', role: 'combobox', 'aria-autocomplete': 'list',
     'aria-controls': 'search-results', 'aria-expanded': 'false',

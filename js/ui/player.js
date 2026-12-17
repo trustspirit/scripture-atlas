@@ -16,7 +16,6 @@ import { routeKeyEl } from './routekey.js';
 import { mapPadding } from './layout.js';
 import { freeCamera } from '../core/padding.js';
 import { isMobile, reducedMotion } from '../env.js';
-import { bindActions } from '../core/actions.js';
 
 const FIRST_MS = 2000; // pause on the first stop before autoplay moves on
 const DWELL_MS = 1800; // reading time at each stop after the travel animation ends
@@ -36,7 +35,7 @@ const isActivatable = (t) => !!t && (['BUTTON', 'A', 'SUMMARY'].includes(t.tagNa
 export function renderPlayer(root, ds, index, store, map, { schematic = null, sch = null, journeyDetail = null } = {}) {
   const eventById = new Map(ds.events.map(e => [e.id, e]));
   const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
-  const act = bindActions(store);
+  const { act } = store;
 
   // ---- "now" panel ----
   const kicker = el('div', { class: 'now__kicker' });
@@ -212,7 +211,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   });
   cardBtn.addEventListener('click', () => {
     const stop = journey && journey.stops[store.get().step];
-    if (stop) act.openStopCard(stop.placeId);
+    if (stop) act.stopCardFromPlayer(stop.placeId);
   });
 
   document.addEventListener('keydown', (e) => {
@@ -494,7 +493,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const cur = store.get().step;
     const step = steps.find(i => i > cur) ?? steps[0];
     pause();
-    act.showStop(step, journey.stops[step].placeId);
+    act.stopFromMap(step, journey.stops[step] ? journey.stops[step].placeId : null);
   };
   onJourneyStopClick(map, onStop);
   if (schematic) schematic.onStopClick(onStop);
