@@ -2,8 +2,9 @@
 // paper, hairline). A red line marks the event through every row; who reigned / prophesied / kept the record
 // then is filled with ink, the rest pale. Prophets' names sit above their bars (extra short ones fold into a
 // "+n" chip); a reign of a year or less is a dot. A name opens a small popover anchored to it with that
-// person's events (the Jaredite kings: the book of Ether's events, king by king); an event there opens its
-// place card as a tap on the map does. Nothing else changes: not the ruler, the collections or the query.
+// person's events (the Jaredite kings: the book of Ether's events, king by king); an event there is a
+// #place link, as the card's 함께 보기 links are (Back returns to the card it came from). Nothing else
+// changes: not the ruler, the collections or the query.
 // The popover is one Back entry (js/ui/backstack.js setPop) and closes on Esc, Back or a tap outside, giving
 // focus back to the name. The model comes from js/core/kings.js; data/kings.json is fetched on first use.
 import { el } from './dom.js';
@@ -67,35 +68,48 @@ export function kingsLayer(sync) {
   };
 }
 
-function eventRow(ev, store) {
-  const act = eventAction(ev, store.get());
+function eventRow(ev) {
+  const act = eventAction(ev);
   const year = Array.isArray(ev.year) && Number.isFinite(ev.year[0]) ? `${ev.circa ? '약 ' : ''}${yearLabel(ev.year[0])}` : '연대 미상';
   const kids = [el('span', { class: 'kgp__y num', text: year }), el('span', { class: 'kgp__et', text: ev.title }), act && act.url ? el('span', { class: 'kgp__out', text: '복음 자료실 ↗' }) : null];
   if (!act) return el('li', { class: 'kgp__r' }, [el('span', { class: 'kgp__ev is-quiet' }, kids)]);
-  const b = el('button', { class: 'kgp__ev', type: 'button' }, kids);
-  b.addEventListener('click', () => {
+  if (act.url) return el('li', { class: 'kgp__r' }, [el('a', { class: 'kgp__ev', href: act.url, target: '_blank', rel: 'noopener' }, kids)]);
+  const a = el('a', { class: 'kgp__ev', href: act.href }, kids);
+  a.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return; // a new tab or window: the link's own way
+    e.preventDefault();
+    // the popover's entry is closed first (one step back, js/ui/backstack.js), then the link is followed from
+    // the card's entry, so the place's entry is pushed right over the card and Back returns to it
     closePop({ restore: false });
-    if (!act.select) { window.open(act.url, '_blank', 'noopener'); return; }
+    let done = false;
+    const follow = () => {
+      if (done) return;
+      done = true;
+      removeEventListener('popstate', onPop);
+      location.hash = act.href.slice(1);
+      setTimeout(land, 0);
+    };
+    const onPop = () => setTimeout(follow, 0);
+    addEventListener('popstate', onPop);
+    setTimeout(follow, 900); // no step back came (a slow device): follow all the same
     const NAME = '.drawer__card .pc-name, #drawer .pc-name';
     const old = document.querySelector(NAME);
-    store.set(act.select);
     // the card drawn for that place (it may wait for its files) takes focus at its name, so keyboard and
     // screen-reader users land there and not at the top of the page; a card drawn again when its files
     // arrive is followed, until the reader moves focus elsewhere
     let tries = 0, at = null;
     const land = () => {
       const h = document.querySelector(NAME);
-      const lost = !document.activeElement || document.activeElement === document.body;
+      const lost = !document.activeElement || document.activeElement === document.body || !document.activeElement.isConnected;
       if (h && h !== old && h !== at && lost) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); at = h; }
       if (++tries < 40 && (lost || document.activeElement === at)) setTimeout(land, 50);
     };
-    land();
   });
-  return el('li', { class: 'kgp__r' }, [b]);
+  return el('li', { class: 'kgp__r' }, [a]);
 }
 
 /** groups: [{nameKo, meta, events, here}] — one per person (several for "+n" and the Jaredite list); `named`: head each group. */
-function showPop(anchor, root, { title, meta, groups, named = false }, store) {
+function showPop(anchor, root, { title, meta, groups, named = false }) {
   if (open && open.anchor === anchor) { closePop({ restore: true }); return; } // the same name again: a toggle
   if (open) closePop({ restore: false, fromHistory: true }); // another name: the entry stays, its popover changes
   const id = `kgp-${Math.random().toString(36).slice(2, 8)}`;
@@ -104,7 +118,7 @@ function showPop(anchor, root, { title, meta, groups, named = false }, store) {
   const body = [];
   for (const g of groups) {
     if (!one) body.push(el('p', { class: `kgp__g${g.here ? ' is-here' : ''}` }, [el('span', { class: 'kgp__gn', text: g.nameKo }), g.meta ? el('span', { class: 'kgp__gm', text: ` · ${g.meta}` }) : null]));
-    if (g.events.length) body.push(el('ul', { class: 'kgp__l' }, g.events.map(ev => eventRow(ev, store))));
+    if (g.events.length) body.push(el('ul', { class: 'kgp__l' }, g.events.map(ev => eventRow(ev))));
     else if (!one) body.push(el('p', { class: 'kgp__empty', text: EMPTY }));
   }
   if (!total && one) body.push(el('p', { class: 'kgp__empty', text: EMPTY }));
@@ -158,26 +172,34 @@ function render(root, m, { store, eventId, events, set }) {
     if (s.nameEnd) cls.push('is-name-end');
     if (s.dot) cls.push('kg__seg--dot');
     // a bar too narrow for its name shows none (its name is in the popover and the label)
-    if (!s.dot && row.kind !== 'prophet' && time && (s.x1 - s.x0) < Math.max(0.06, s.nameKo.length * 0.03)) cls.push('is-narrow');
+    // (the room left between the dots over its ends; a name cut to one or two letters reads as noise)
+    if (!s.dot && row.kind !== 'prophet' && time && (s.x1 - s.x0 - s.padStart - s.padEnd) < Math.min(2, s.nameKo.length) * 0.045 + 0.03) cls.push('is-narrow');
     // a dot over a bar's end: the name keeps clear of it (padding in % of the track, the bar's containing block)
     const pad = (f) => (f > 0 ? `calc(${pct(f)} + 2px)` : null);
     const style = s.dot ? `left:${pct(s.x)};--lane:${s.lane}`
       : [`left:${pct(s.x0)};width:${pct(Math.max(0, s.x1 - s.x0))};--lane:${s.lane}`, pad(s.padStart) && `padding-left:${pad(s.padStart)}`, pad(s.padEnd) && `padding-right:${pad(s.padEnd)}`].filter(Boolean).join(';');
-    const b = el('button', { class: cls.join(' '), style, type: 'button', title: describe(s), 'aria-label': describe(s), 'aria-haspopup': 'dialog', 'aria-expanded': 'false', 'data-id': s.id },
-      [el('span', { class: 'kg__name', text: s.nameKo })]);
-    b.addEventListener('click', () => showPop(b, root, popFor(s), store));
+    const attrs = { type: 'button', title: describe(s), 'aria-label': describe(s), 'aria-haspopup': 'dialog', 'aria-expanded': 'false', 'data-id': s.id };
+    const name = el('span', { class: 'kg__name', text: s.nameKo });
+    // a short bar: drawn where it is, tapped through its own 24px target (kept clear of its neighbours')
+    if (!s.dot && s.hit !== null && s.hit !== undefined) {
+      const hit = el('button', { ...attrs, class: `kg__hit${s.current ? ' is-cur' : ''}`, style: `left:${pct(s.hit)}` });
+      hit.addEventListener('click', () => showPop(hit, root, popFor(s)));
+      return [el('span', { class: `${cls.join(' ')} is-drawn`, style, 'aria-hidden': 'true' }, [name]), hit];
+    }
+    const b = el('button', { ...attrs, class: cls.join(' '), style }, [name]);
+    b.addEventListener('click', () => showPop(b, root, popFor(s)));
     return b;
   };
   const moreEl = (row) => {
     if (!row.more.length) return null;
     const b = el('button', { class: 'kg__more', type: 'button', text: `+${row.more.length}`, 'aria-haspopup': 'dialog', 'aria-expanded': 'false',
       'aria-label': `다른 ${row.labelKo} ${row.more.length}명: ${row.more.map(s => s.nameKo).join(', ')}` });
-    b.addEventListener('click', () => showPop(b, root, { title: `다른 ${row.labelKo}`, meta: null, named: true, groups: row.more.map(s => ({ ...timeGroup(s), here: s.current })) }, store));
+    b.addEventListener('click', () => showPop(b, root, { title: `다른 ${row.labelKo}`, meta: null, named: true, groups: row.more.map(s => ({ ...timeGroup(s), here: s.current })) }));
     return b;
   };
   const rows = m.rows.map(row => el('div', { class: `kg__row kg__row--${row.kind}${time ? '' : ' kg__row--seq'}`, style: `--lanes:${row.lanes}` }, [
     el('span', { class: 'kg__lbl' }, [el('span', { text: row.labelKo }), moreEl(row)]),
-    el('div', { class: 'kg__track' }, row.segments.map(s => segEl(row, s))),
+    el('div', { class: 'kg__track' }, row.segments.flatMap(s => segEl(row, s))),
   ]));
   const axis = time
     ? el('div', { class: 'kg__row kg__row--axis', 'aria-hidden': 'true' }, [

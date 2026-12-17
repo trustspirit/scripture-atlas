@@ -492,6 +492,11 @@ html[data-place] #drawer { display: flex; }
 .kg__seg.is-fuzzy:not(.is-cur) { border-style: dashed; border-color: var(--todo); }
 .kg__seg.is-clip-s { border-left-width: 0; }
 .kg__seg.is-clip-e { border-right-width: 0; }
+.kg__seg.is-drawn { cursor: default; }
+/* a short bar's own tap target (24px, centred on js/core/kings.js `hit`) */
+.kg__hit { position: absolute; top: 5px; width: 24px; height: 24px; margin: 0 0 0 -12px; padding: 0; border: 0; background: none; z-index: 2; cursor: pointer; }
+.kg__hit:hover, .kg__hit[aria-expanded="true"] { outline: 2px solid var(--ink); outline-offset: 0; }
+.kg__hit:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; z-index: 3; }
 .kg__seg.is-narrow { padding: 0; }
 .kg__seg.is-narrow .kg__name { display: none; }
 .kg__seg:hover .kg__name, .kg__seg[aria-expanded="true"] .kg__name { text-decoration: underline; text-underline-offset: 2px; }
@@ -543,8 +548,9 @@ html[data-place] #drawer { display: flex; }
 .kgp__g.is-here .kgp__gn { border-bottom: 2px solid var(--ink); }
 .kgp__l { margin: 0; padding: 0; list-style: none; }
 .kgp__ev { display: grid; grid-template-columns: 76px 1fr; gap: 0 8px; width: 100%; min-height: 36px; padding: 6px 12px; border: 0; background: none; font: inherit; font-size: 13.5px; line-height: 1.4; text-align: left; color: var(--ink); cursor: pointer; }
-button.kgp__ev:hover, button.kgp__ev:focus-visible { background: var(--tint); }
-button.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+a.kgp__ev { box-sizing: border-box; text-decoration: none; }
+a.kgp__ev:hover, a.kgp__ev:focus-visible { background: var(--tint); }
+a.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .kgp__ev.is-quiet { cursor: default; }
 .kgp__y { color: var(--grey); font-size: 12.5px; }
 .kgp__et { font-weight: 700; }

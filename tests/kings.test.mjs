@@ -309,11 +309,50 @@ test('etherGroups: the events told in Ether, king by king in the book\'s order',
   assert.ok(groups.every(g => g.events.length && g.events.every(e => (e.refs || []).some(r => r.startsWith('이더')))));
 });
 
-test('eventAction: a place opens its card as a map tap does; nothing else changes', () => {
-  assert.deepEqual(eventAction({ placeId: 'samaria' }, {}), { select: { selectedPlaceId: 'samaria', player: false, view: 'places' } });
-  assert.deepEqual(eventAction({ placeId: 'samaria' }, { selectedJourneyId: 'j' }), { select: { selectedPlaceId: 'samaria', player: false } });
-  const out = eventAction({ placeId: null, refs: ['왕하 17:6'] }, {});
+test('eventAction: a place is a #place link (pushed like 함께 보기); no place → its first ref', () => {
+  assert.deepEqual(eventAction({ placeId: 'samaria' }), { href: '#place=samaria' });
+  assert.deepEqual(eventAction({ placeId: 'land-of-melek' }), { href: '#place=land-of-melek' });
+  const out = eventAction({ placeId: null, refs: ['왕하 17:6'] });
   assert.ok(out.url && out.url.startsWith('https://'));
-  assert.equal(eventAction({ refs: [] }, {}), null);
-  for (const k of ['collections', 'yearRange', 'query', 'queryLive', 'surface']) assert.ok(!(k in eventAction({ placeId: 'p' }, {}).select), k);
+  assert.equal(eventAction({ refs: [] }), null);
+});
+
+test('every dot and short bar of every strip has a 24px target clear of its neighbours\'', () => {
+  const ds = loadAllFromDisk(root);
+  const gap = 0.095;
+  let rows = 0, targets = 0;
+  for (const e of ds.events) {
+    if (!stripKind(e)) continue;
+    const m = kingStrip(e, real);
+    if (!m || m.mode !== 'time') continue;
+    for (const row of m.rows) {
+      if (row.kind === 'prophet') continue;
+      rows++;
+      const t = row.segments.filter(s => s.hit !== null);
+      assert.ok(row.segments.every(s => !(s.dot || s.x1 - s.x0 < 2 * gap) || s.hit !== null), `${e.id}/${row.id}: a short one without a target`);
+      // each has its own target, inside the track
+      for (const s of t) {
+        assert.ok(Number.isFinite(s.hit), `${e.id}/${s.id}: no target`);
+        assert.ok(s.hit >= gap / 2 - 1e-9 && s.hit <= 1 - gap / 2 + 1e-9, `${e.id}/${s.id}: target cut at the edge`);
+        targets++;
+      }
+      // no two targets overlap
+      const hs = t.map(s => s.hit).sort((a, b) => a - b);
+      hs.forEach((h, i) => { if (i) assert.ok(h - hs[i - 1] >= gap - 1e-9, `${e.id}/${row.id}: targets overlap`); });
+      // a longer bar keeps a target's width that no target covers
+      for (const s of row.segments.filter(x => !t.includes(x))) {
+        const cuts = hs.map(h => [h - gap / 2, h + gap / 2]).filter(([a, b]) => b > s.x0 && a < s.x1)
+          .map(([a, b]) => [Math.max(a, s.x0), Math.min(b, s.x1)]).sort((p, q) => p[0] - q[0]);
+        let free = 0, at = s.x0;
+        for (const [a, b] of cuts) { free = Math.max(free, a - at); at = Math.max(at, b); }
+        free = Math.max(free, s.x1 - at);
+        assert.ok(free >= gap - 1e-9, `${e.id}/${s.id}: covered by its neighbours' targets`);
+      }
+    }
+  }
+  assert.ok(rows > 100 && targets > 50, `${rows} rows, ${targets} targets`);
+  // Carmel: 바아사 (cut by the window to a short bar) and 엘라's dot each keep their own target
+  const carmel = kingStrip(ev('ot', -910), real);
+  const baasha = seg(carmel, 'israel', 'baasha'), ela = seg(carmel, 'israel', 'elah');
+  assert.ok(baasha.hit !== null && Math.abs(ela.hit - baasha.hit) >= gap - 1e-9);
 });

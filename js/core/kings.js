@@ -111,6 +111,14 @@ export function spreadDots(xs, gap) {
   return out;
 }
 
+/** The widest stretch of bar `s` that no target (centred at `hits`, `gap` wide) covers. */
+function freeWidth(s, hits, gap) {
+  const cuts = hits.map(h => [Math.max(h - gap / 2, s.x0), Math.min(h + gap / 2, s.x1)]).filter(([a, b]) => b > a).sort((p, q) => p[0] - q[0]);
+  let free = 0, at = s.x0;
+  for (const [a, b] of cuts) { free = Math.max(free, a - at); at = Math.max(at, b); }
+  return Math.max(free, s.x1 - at);
+}
+
 const overrideFor = (set, event) => (set.overrides || []).find(o => o.event === event.id) || null;
 
 function timeStrip(set, event, { width, before, tick, charFrac, maxLanes, dotGap }) {
@@ -137,16 +145,27 @@ function timeStrip(set, event, { width, before, tick, charFrac, maxLanes, dotGap
         id: e.id, nameKo: e.nameKo, noteKo: e.noteKo || null, from: e.from, to: e.to, refs: e.refs,
         x0: Math.max(0, x(e.from)), x1: Math.min(1, x(e.to)), x: Math.min(1, Math.max(0, (x(e.from) + x(e.to)) / 2)),
         clipStart: e.from < start, clipEnd: e.to > end,
-        dot, fuzzy: !!e.fuzzy, current: cur.has(e.id), lane: 0, nameEnd: false, padStart: 0, padEnd: 0,
+        dot, fuzzy: !!e.fuzzy, current: cur.has(e.id), lane: 0, nameEnd: false, padStart: 0, padEnd: 0, hit: null,
         label: spanLabel(e.from, e.to),
       };
     });
     let lanes = 1, more = [];
     if (row.kind === 'prophet') ({ lanes, more } = assignLanes(segments, charFrac, maxLanes));
     else {
-      // dots of one row (엘라 and 시므리, 스가랴 and 살룸) are kept a tap target apart
+      // tap targets (I-5, re-review 1): a dot, or a bar shorter than two targets, gets a target of its own
+      // (`hit`, its centre); all of a row's targets are spread together so none covers another, and a longer
+      // bar keeps at least one target's width clear of its neighbours' (half a target at either end)
+      // a longer bar left with less than a target's width uncovered becomes a target too, until none is
+      const targets = new Set(segments.filter(s => s.dot || s.x1 - s.x0 < 2 * dotGap));
+      for (;;) {
+        const list = segments.filter(s => targets.has(s));
+        spreadDots(list.map(s => (s.dot ? s.x : (s.x0 + s.x1) / 2)), dotGap).forEach((v, i) => { list[i].hit = v; });
+        const covered = segments.filter(s => !targets.has(s) && freeWidth(s, list.map(t => t.hit), dotGap) < dotGap - 1e-9);
+        if (!covered.length) break;
+        covered.forEach(s => targets.add(s));
+      }
       const dots = segments.filter(s => s.dot);
-      spreadDots(dots.map(s => s.x), dotGap).forEach((v, i) => { dots[i].x = v; });
+      for (const d of dots) d.x = d.hit;
       // a bar with a dot over one of its ends keeps its name clear of it: the share of the track to leave
       const r = dotGap * 0.4;
       for (const s of segments) {
@@ -213,7 +232,7 @@ function sequenceStrip(set, event, { span }) {
  * The strip model for an event, or null when none applies (another collection, outside the years, no data):
  * {mode: 'time'|'sequence', setId, titleKo, basisKo, now, nowX, nowLabel, nowNote, window, ticks: [{year, x, label}],
  *  rows: [{id, labelKo, kind, lanes, segments: [{id, nameKo, noteKo, from, to, x0, x1, x, dot, fuzzy, current,
- *  lane, nameEnd, clipStart, clipEnd, label, refs}], more: [segments folded into a "+n" chip]}],
+ *  lane, nameEnd, clipStart, clipEnd, label, refs, hit: a separate tap target's centre or null}], more: [segments folded into a "+n" chip]}],
  *  current: {rowId: [ids]}}. x values are fractions of the track. `overrides` in the data pin who is current
  * for an event at a same-year succession (and may move its year onto the chronology the strip uses).
  */
@@ -289,12 +308,13 @@ export function etherGroups(set, events) {
 }
 
 /**
- * What opening an event from the popover does, as a place on the map is opened (main.js onPlaceClick): select
- * its place (its card; a Book of Mormon place opens on the schematic, js/core/surface.js), keeping the
- * journey, the ruler, the collections and the query. An event with no place opens its first ref instead.
+ * What opening an event from the popover does: a `#place=` link, as the card's own 함께 보기 links are — the
+ * browser pushes an entry for it (js/ui/backstack.js reads it as a layer over this one), so Back returns to
+ * the card it came from; a Book of Mormon place opens on the schematic (js/core/surface.js). The ruler, the
+ * collections and the query are kept. An event with no place opens its first ref in 복음 자료실 instead.
  */
-export function eventAction(event, state = {}) {
-  if (event.placeId) return { select: { selectedPlaceId: event.placeId, player: false, ...(state.selectedJourneyId ? {} : { view: 'places' }) } };
+export function eventAction(event) {
+  if (event.placeId) return { href: `#place=${encodeURIComponent(event.placeId)}` };
   const url = scriptureUrl((event.refs || [])[0]);
   return url ? { url } : null;
 }
