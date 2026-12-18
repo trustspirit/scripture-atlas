@@ -391,3 +391,13 @@ test('on-disk data: the other scriptural names the owner asked for are on their 
   assert.ok(alts('aphek').includes('안디바드리 행 23:31'));
   assert.ok(alts('jerusalem').includes('살렘 시 76:2')); // shares 매사추세츠주 살렘's name, with a note
 });
+
+test('visiblePlaces: worked out once per filter key (the map, the list and the counts ask alike), frozen', () => {
+  const idx = buildIndex(ds);
+  const st = (o = {}) => ({ collections: new Set(['ot', 'nt']), yearRange: null, query: '', ...o });
+  const a = visiblePlaces(idx, ds, st());
+  assert.equal(visiblePlaces(idx, ds, st({ collections: new Set(['nt', 'ot']) })), a); // same eras, a new Set
+  assert.notEqual(visiblePlaces(idx, ds, st({ query: 'jeru' })), a);
+  assert.notEqual(visiblePlaces(idx, ds, st({ yearRange: [-1500, -1200] })), a);
+  assert.ok(Object.isFrozen(a) && Object.isFrozen(a.mapped));
+});

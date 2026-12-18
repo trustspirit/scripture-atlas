@@ -7,13 +7,22 @@ import { symbolParts, paintParts, SYMBOL_BOX, INK } from '../core/glyphs.js';
 // Names: atl:<kind>:<color>[:<width>]. Colours are #rrggbb. Drawn at 2× for crisp edges.
 export const PR = 2;
 
+// One canvas for every icon, kept in memory (`willReadFrequently`): each icon is read back as soon as it is drawn,
+// and a GPU canvas made per icon made every read a GPU round trip — the boot's dozens of place symbols cost
+// ~125 ms on a slow phone (review optimization 3b).
+let pad = null;
 export function canvasImage(w, h, draw) {
-  const c = document.createElement('canvas');
-  c.width = Math.ceil(w * PR); c.height = Math.ceil(h * PR);
-  const g = c.getContext('2d');
-  g.scale(PR, PR);
-  draw(g);
-  return g.getImageData(0, 0, c.width, c.height);
+  if (!pad) pad = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+  const c = pad.canvas;
+  const cw = Math.ceil(w * PR);
+  const ch = Math.ceil(h * PR);
+  if (c.width < cw || c.height < ch) { c.width = Math.max(c.width, cw); c.height = Math.max(c.height, ch); }
+  pad.setTransform(PR, 0, 0, PR, 0, 0);
+  pad.clearRect(0, 0, c.width, c.height);
+  pad.save();
+  draw(pad);
+  pad.restore();
+  return pad.getImageData(0, 0, cw, ch);
 }
 
 function footShape(g, mirror) {

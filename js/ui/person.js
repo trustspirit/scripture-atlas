@@ -3,45 +3,41 @@
 // schematic instead: core/surface.js switches the view, js/ui/schematic.js marks its place). A tap on a badge
 // goes to that event. data/people.json is fetched for a person opened before it was in (a #person= link); an
 // id the file does not have closes the view once it is in, and a linked person's first event settles its view.
-import { personMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
+import { personMarks, mergeMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
 import { placeCamera } from '../core/hash.js';
-import { freeCamera } from '../core/padding.js';
+import { freeCamera, HOME_VIEW } from '../core/padding.js';
 import { setPersonMarks } from '../map/facade.js';
-import { mapPadding } from './layout.js';
-import { isMobile } from '../env.js';
-import { el } from './dom.js';
-
-const HOME_VIEW = [[20, 27.5], [48.5, 41.5]]; // the Bible lands (main.js first view)
+import { mapPadding, snapFramer } from './layout.js';
+import { mapNote } from './mapnotes.js';
 
 /**
  * `people()`: the people index or null while the file is not in; `need()` fetches it; `personStops(id)`: the
  * person's events (core/people.js personStops); `colorOf(person)`: their badge colour; `stage`: where the note
  * 「지도에 표시할 장소가 없는 사건입니다」 shows (over the map or the schematic) while the event shown has no place.
+ * `linked`: the person a #person= link opened at startup, settled here once the file is in — whether the file
+ * or this module (loaded on first use) arrived first.
  */
-export function mountPersonLayer({ store, map, people, need, personStops, colorOf, stage }) {
+export function mountPersonLayer({ store, map, people, need, personStops, colorOf, stage, linked = null }) {
   const { act } = store;
   let drawn = null;
   let framed = null;
-  let seen = null; // the person id last seen open
-  let waiting = null; // a person opened before the file was in: settled once it is (review M2)
-  // the note, as the tile note (css/pwa.css .map-offline): ink on paper, in the free part of the map
-  const note = el('p', { class: 'person-note', role: 'status', text: NO_PLACE_NOTE });
-  note.hidden = true;
-  if (stage) stage.append(note);
-  const placeNote = () => {
-    if (note.hidden) return;
-    const pad = mapPadding(0);
-    note.style.left = `${pad.left}px`;
-    note.style.right = `${pad.right}px`;
-    note.style.top = `${pad.top + 12}px`;
-  };
-  addEventListener('sheet:snap', placeNote);
-  new ResizeObserver(() => placeNote()).observe(stage || document.body);
-  function showNote(on) {
-    if (note.hidden === !on) return;
-    note.hidden = !on;
-    requestAnimationFrame(placeNote);
+  // the startup link's person, still open when this module lands: settled below even when the file came first
+  // (the store's own rule then ran without this module)
+  const start = linked && store.get().selectedPersonId === linked ? linked : null;
+  let seen = start; // the person id last seen open
+  let waiting = start; // a person opened before the file was in: settled once it is (review M2)
+  const frame = snapFramer(); // the event's place, framed again on phones once the sheet settles
+  // the note, in the column of map notes under the tile note (js/ui/mapnotes.js): over the map or the schematic
+  const note = stage ? mapNote(stage, { cls: 'person-note', order: 1, text: NO_PLACE_NOTE }) : null;
+  const showNote = (on) => { if (note) { if (on) note.show(); else note.hide(); } };
+  // badges that would overlap at this zoom are combined (core/people.js mergeMarks), again after each zoom
+  let shown = null;
+  function placeMarks() {
+    if (!shown) { setPersonMarks(map, null); return; }
+    const screen = shown.marks.map(m => { const pt = map.project(m.coord); return { ...m, x: pt.x, y: pt.y }; });
+    setPersonMarks(map, mergeMarks(screen), shown.color, shown.onClick);
   }
+  map.on('zoomend', () => { if (shown) placeMarks(); });
   function sync(s) {
     const id = s.selectedPersonId;
     if (id) need();
@@ -54,11 +50,16 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     const key = p ? `${p.id}|${step}` : '';
     if (key !== drawn) {
       drawn = key;
-      setPersonMarks(map, p ? personMarks(stops, step) : null, p ? colorOf(p) : undefined, (steps) => {
-        const n = stepFromMark(steps, store.get().personStep || 0);
-        const t = stops[n];
-        act.personStepTo(n, last, t && t.place ? t.place.id : null);
-      });
+      shown = p ? {
+        marks: personMarks(stops, step),
+        color: colorOf(p),
+        onClick: (steps) => {
+          const n = stepFromMark(steps, store.get().personStep || 0);
+          const t = stops[n];
+          act.personStepTo(n, last, t && t.place ? t.place.id : null);
+        },
+      } : null;
+      placeMarks();
     }
     if (id !== seen) { seen = id; waiting = id && !idx ? id : null; }
     showNote(!!p && !!stops.length && (!stops[step] || stops[step].view === 'none'));
@@ -67,7 +68,8 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     // file); with a linked place (#person=…&place=…), the first of its events there, so card and step agree
     if (waiting === p.id) {
       waiting = null;
-      const at = stepForPlace(stops, s.selectedPlaceId);
+      // (a step the reader already took is kept: only the view is settled then)
+      const at = step === 0 ? stepForPlace(stops, s.selectedPlaceId) : -1;
       act.personStepTo(at >= 0 ? at : step, last, s.selectedPlaceId); // a linked place card stays as it is
       return; // that update calls sync again
     }
@@ -78,12 +80,10 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     framed = key;
     if (!hasShownEvent(stops)) { map.fitBounds(HOME_VIEW, { padding: mapPadding(16), duration: map.atlasLoaded ? 600 : 0 }); return; }
     if (!t || t.view !== 'map') return;
-    const ease = () => {
+    frame(() => {
       const cam = placeCamera(t.place, map.getZoom(), 5);
       if (cam) map.easeTo(freeCamera({ ...cam, duration: map.atlasLoaded ? 600 : 0 }, mapPadding()));
-    };
-    ease();
-    if (isMobile()) addEventListener('sheet:snap', () => { if (drawn === key) ease(); }, { once: true });
+    }, () => drawn === key);
   }
   store.subscribe(sync);
   sync(store.get());

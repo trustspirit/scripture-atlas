@@ -108,10 +108,12 @@ test('every local file index.html names in a <link> or <script> is precached, wh
   assert.ok(preloads.length > 50 && preloads.every(f => PRECACHE.includes(f)));
   assert.equal(new Set(PRECACHE).size, PRECACHE.length, 'no duplicates');
   for (const f of PRECACHE) assert.ok(f === './' || existsSync(root + f), `${f} exists`);
-  // the pinned CDN files the page needs to open (MapLibre) and to look right (Pretendard CSS)
+  // the pinned CDN files the page needs to open (MapLibre's script and stylesheet)
   const pinned = named.filter(u => /^https:/.test(u));
   assert.deepEqual([...PRECACHE_REMOTE].sort(), pinned.sort());
-  assert.equal(pinned.length, 3);
+  assert.equal(pinned.length, 2);
+  // the text font the stylesheet names (fonts/atlas-sans.woff2, final review 2 optimization 1) is precached too
+  assert.ok(PRECACHE.includes('fonts/atlas-sans.woff2'));
 });
 
 test('precache extraction reads tags in any attribute order and skips comments', () => {
@@ -122,7 +124,7 @@ test('precache extraction reads tags in any attribute order and skips comments',
   assert.deepEqual(pageUrls(html), ['js/a.js', 'data/x.json', 'js/pwa.js']);
 });
 
-test('sw.js routes: precached files from the release cache, fonts and photos cached, tiles and YouTube left alone', () => {
+test('sw.js routes: precached files (the font too) from the release cache, photos cached, tiles and YouTube left alone', () => {
   const { route, shellKey, precached } = loadSw();
   const scope = 'https://example.org/scripture-atlas/';
   const list = precached(scope);
@@ -131,12 +133,13 @@ test('sw.js routes: precached files from the release cache, fonts and photos cac
   assert.equal(route(get(scope + 'data/places/levant.json'), scope, list), 'shell');
   assert.equal(route(get(scope + 'js/main.js'), scope, list), 'shell');
   assert.equal(route(get('https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js', 'no-cors'), scope, list), 'shell');
-  assert.equal(route(get('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css', 'no-cors'), scope, list), 'shell');
+  assert.equal(route(get(scope + 'fonts/atlas-sans.woff2'), scope, list), 'shell');
   assert.equal(route(get('https://unpkg.com/maplibre-gl@9.9.9/dist/maplibre-gl.js'), scope, list), null, 'only the pinned build');
   // same origin but not precached (another project under a root scope, screenshots, og.png): not touched
   assert.equal(route(get(scope + 'og.png'), scope, list), null);
   assert.equal(route(get('https://example.org/other-project/app.js'), scope, list), null);
-  assert.equal(route(get('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Bold.subset.12.woff2'), scope, list), 'font');
+  // the CDN Pretendard the app no longer loads: not handled
+  assert.equal(route(get('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/woff2-dynamic-subset/Pretendard-Bold.subset.12.woff2'), scope, list), null);
   assert.equal(route(get('https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/x.jpg/800px-x.jpg'), scope, list), 'photo');
   assert.equal(route(get('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/x.jpg/800px-x.jpg'), scope, list), 'photo');
   assert.equal(route(get('https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&titles=File%3AX.jpg&origin=*'), scope, list), 'photo-meta');

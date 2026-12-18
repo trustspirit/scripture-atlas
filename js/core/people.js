@@ -4,7 +4,7 @@
 // Pure, no DOM, no fetch: js/main.js loads the file (js/core/load.js createDocLoader) after the first frame,
 // or at once for a #person= link or the search.
 import { wordAt } from './kings.js';
-import { formatSteps } from './journey.js';
+import { formatSteps, mergeBadges } from './journey.js';
 import { isSchematicPlace } from './schematic.js';
 
 export const PEOPLE_FILE = 'data/people.json';
@@ -156,6 +156,19 @@ export function personMarks(stops, step) {
   return [...byPlace.values()].map(m => ({ ...m, label: marksLabel(m.steps), state: m.steps.includes(step) ? 'cur' : 'all' }));
 }
 
+/**
+ * The marks as they would sit on screen (`screen`: personMarks entries with their projected `x`, `y` in px)
+ * with those that would overlap combined into one badge, as a journey's stop badges are (core/journey.js
+ * mergeBadges, review M3): the badge holding the event shown stays the one in front and keeps its place; a
+ * combined badge lists every step it holds (a tap steps through them), is labelled as personMarks labels and
+ * keeps its lead's place name (the name shown beside the ringed badge is the event's own place).
+ */
+export function mergeMarks(screen) {
+  const nameOf = new Map(screen.map(m => [m.placeId, m.name]));
+  return mergeBadges(screen.map(m => ({ ...m, role: 'mid' })))
+    .map(({ x, y, role, members, ...m }) => ({ ...m, name: nameOf.get(m.placeId), label: marksLabel(m.steps) }));
+}
+
 /** The step a tap on a badge goes to: the next of its steps after the current one, else its first. */
 export function stepFromMark(steps, current) {
   const sorted = [...steps].sort((a, b) => a - b);
@@ -190,13 +203,23 @@ export function matchPeople(list, q, has) {
 }
 
 /**
+ * The state as the reader left it before opening a person: `state` with the filters the person view set aside
+ * (`personFilters`) put back; `state` itself when no person is open. A link typed in over a person view that
+ * closes it (an old #hymn= / #saints= / collections= link) works out its filters from these (review M1).
+ */
+export function outsidePerson(state) {
+  const f = state.personFilters;
+  return f ? { ...state, collections: new Set(f.collections), yearRange: f.yearRange } : state;
+}
+
+/**
  * The store rule for the filters in person mode (core/surface.js): opening a person sets the eras and the year
  * range aside (every era on, no range) and keeps them in `personFilters`; closing it always puts back exactly
  * those (the card says so: 「닫으면 이전 선택으로 돌아갑니다」) — a filter changed while the person is open
  * applies only while it is open.
  * `next` is the state after the patch, `allIds` every collection id. Returns the extra patch, or null.
  */
-export function personFilterPatch(next, _patch, allIds) {
+export function personFilterPatch(next, allIds) {
   if (next.selectedPersonId && !next.personFilters) {
     return {
       personFilters: Object.freeze({ collections: Object.freeze([...next.collections]), yearRange: next.yearRange || null }),

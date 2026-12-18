@@ -38,6 +38,10 @@ export function whenReady(map, fn) {
 
 export const EMPTY = { type: 'FeatureCollection', features: [] };
 
+// the tappable layers of the temple (F4) and person (F3) modules, known to events.js without loading them
+export const TEMPLE_LAYERS = ['temples-symbol', 'temples-label'];
+export const PERSON_LAYERS = ['person-badge'];
+
 // GeoJSON sources the app draws into are added once and then only emptied or refilled, never removed:
 // a source removed while its data is still being sent to the map's worker leaves that request unanswered,
 // and MapLibre keeps the request's abort listener (and what it holds) for good — a dozen per journey played

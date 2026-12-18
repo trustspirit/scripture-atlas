@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readdirSync, statSync } from 'node:fs';
+import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
@@ -23,5 +23,14 @@ test('every browser module parses', () => {
       return true;
     }
   });
+  assert.deepEqual(bad, []);
+});
+
+// Fix-wave re-review: two trailing comments run together on one line (`code(); // one // two`) read as one
+// sentence; each comment goes on the line it is about.
+test('no line carries two trailing comments run together', () => {
+  const twice = /\/\/ [^\n]*?[^:/]\/\/ /; // a second `// ` after one (URLs' `://` aside)
+  const bad = files.flatMap(f => readFileSync(root + f, 'utf8').split('\n')
+    .map((line, i) => (twice.test(line) ? `${f}:${i + 1}` : null)).filter(Boolean));
   assert.deepEqual(bad, []);
 });

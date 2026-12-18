@@ -62,7 +62,7 @@ export function surfacePatch(next, patch, prev, ctx) {
   } else if (next.selectedTempleId && surface === 'schematic') out.selectedTempleId = null;
   const bridge = 'bridge' in out ? out.bridge : next.bridge;
   if (bridge && (surface === 'map' || ('selectedJourneyId' in patch && next.selectedJourneyId))) out.bridge = null;
-  const filters = personFilterPatch({ ...next, ...out }, patch, ctx.collectionIds || null);
+  const filters = personFilterPatch({ ...next, ...out }, ctx.collectionIds || null);
   if (filters) Object.assign(out, filters);
   return Object.keys(out).length ? out : null;
 }

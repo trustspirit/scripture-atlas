@@ -2,7 +2,9 @@
 // scripts/build-journey-metrics.mjs writes offline (its pure helpers are in scripts/lib/metrics-build.mjs).
 // No DOM, no fetch, no external calls.
 
-export const METRICS_FILE = 'data/journey-metrics.json';
+// the file's path lives with the other data paths (core/load.js), so main.js names it without loading this
+// module, which comes with the first journey opened (review I2)
+export { METRICS_FILE } from './load.js';
 
 /** The metrics entry for a journey id, or null (BoM schematic and stop-less journeys have none). */
 export function journeyMetricsOf(metrics, journeyId) {

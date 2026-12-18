@@ -4,8 +4,7 @@ import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { coarsePointer } from '../env.js';
 import { stateOf } from './state.js';
 import { portalAt, portalState } from './bridge.js';
-import { TEMPLE_LAYERS } from './temples.js';
-import { PERSON_LAYERS } from './person.js';
+import { TEMPLE_LAYERS, PERSON_LAYERS } from './state.js';
 
 const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
 // The fallback name layer holds an invisible name for every place; only a shown one is a hit.
@@ -76,26 +75,22 @@ export function bindPlaceInteraction(map, st) {
 /** Dimmed = outside the selected journey (still clickable, but no hover cue). */
 const isDimmed = (st, id) => !!st.focus && id !== st.selectedId && !st.focus.full.includes(id) && !st.focus.half.includes(id);
 
-/** Topmost numbered journey badge (or its name) within `tol` px of `point`, nearest first. */
-function badgeAt(map, point, tol) {
-  const layers = ['journey-badge', 'journey-badge-label'].filter(id => map.getLayer(id));
-  if (!layers.length) return null;
-  const box = [[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]];
-  const feats = map.queryRenderedFeatures(box, { layers });
-  if (!feats.length) return null;
-  const d = (f) => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - point.x, p.y - point.y); };
-  return feats.sort((a, b) => d(a) - d(b))[0];
-}
-
-/** Topmost numbered badge of the open person (F3 layer) within `tol` px of `point`, nearest first. */
-function personBadgeAt(map, point, tol) {
-  const layers = PERSON_LAYERS.filter(id => map.getLayer(id));
+/**
+ * The rendered feature of `layerIds` (those the map has) nearest `point` within a `tol` px box, or null: a
+ * numbered journey badge or its name, a person's badge (F3), a temple (F4).
+ */
+function nearestFeature(map, point, tol, layerIds) {
+  const layers = layerIds.filter(id => map.getLayer(id));
   if (!layers.length) return null;
   const feats = map.queryRenderedFeatures([[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]], { layers });
   if (!feats.length) return null;
   const d = (f) => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - point.x, p.y - point.y); };
-  return feats.sort((a, b) => d(a) - d(b))[0];
+  return feats.map(f => ({ f, d: d(f) })).sort((x, y) => x.d - y.d)[0].f;
 }
+
+const JOURNEY_BADGE_LAYERS = ['journey-badge', 'journey-badge-label'];
+const badgeAt = (map, point, tol) => nearestFeature(map, point, tol, JOURNEY_BADGE_LAYERS);
+const personBadgeAt = (map, point, tol) => nearestFeature(map, point, tol, PERSON_LAYERS);
 
 const LABEL_LAYERS = ['places-selected-label', 'places-label'];
 
@@ -109,12 +104,8 @@ function labelsAt(map, point) {
 
 /** The id of the temple (F4 layer) nearest `point` within `tol` px, or null. */
 function templeAt(map, point, tol) {
-  const layers = TEMPLE_LAYERS.filter(id => map.getLayer(id));
-  if (!layers.length) return null;
-  const feats = map.queryRenderedFeatures([[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]], { layers });
-  if (!feats.length) return null;
-  const d = (f) => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - point.x, p.y - point.y); };
-  return feats.sort((a, b) => d(a) - d(b))[0].properties.id;
+  const f = nearestFeature(map, point, tol, TEMPLE_LAYERS);
+  return f ? f.properties.id : null;
 }
 
 /** Called with the clicked badge's step indices (sorted). */

@@ -58,3 +58,25 @@ export function mapPadding(extra = 32) {
   const rects = OVERLAYS.map(sel => document.querySelector(sel)).filter(Boolean).map(n => n.getBoundingClientRect());
   return padFromRects(m, rects, { extra });
 }
+
+/**
+ * A camera move into the free map that, on phones, runs once more when the sheet next settles (the card's sheet
+ * is still rising when it starts). Returns `frame(ease, still)`: `ease()` runs now, and again on the next
+ * `sheet:snap` while `still()` holds. One listener per framer, the latest move replacing any that is still
+ * waiting, so they never pile up as the reader steps on (review M4, M5).
+ */
+export function snapFramer() {
+  let waiting = null;
+  let bound = false;
+  return (ease, still = () => true) => {
+    ease();
+    waiting = isMobile() ? { ease, still } : null;
+    if (!waiting || bound) return;
+    bound = true;
+    addEventListener('sheet:snap', () => {
+      const w = waiting;
+      waiting = null;
+      if (w && w.still()) w.ease();
+    });
+  };
+}

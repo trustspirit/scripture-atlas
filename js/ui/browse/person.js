@@ -4,7 +4,7 @@
 // all their events in time order, their journeys and the sources. The marks on the map are js/ui/person.js.
 import { formatYear } from '../../core/commons.js';
 import { displayName, countsLabel, PERSON_FILTER_NOTE } from '../../core/people.js';
-import { el, refEl, detailNote } from '../dom.js';
+import { el, refEl, detailNote, focusKey, refocus } from '../dom.js';
 import { icon } from '../icons.js';
 import { sourceGroupsEl } from '../sources.js';
 import { sectionNav } from '../sectionnav.js';
@@ -18,6 +18,18 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
   let shownFor = null;
   let shownStep = -1;
   let nav = null;
+  // the one live region that says the event shown, 「n / N · 제목」, as the reader steps (review I1): made once,
+  // beside the detail (not in it, which is drawn again on every step), so it is never a new node
+  const live = el('p', { class: 'sr-only', role: 'status', 'aria-live': 'polite' });
+  let said = null; // {id, at}: the person and event last said
+  /** Says the event shown, with the person's name the first time for that person; nothing when it is the same. */
+  const say = (p, at) => {
+    if (!live.isConnected && jd.parentNode) jd.after(live);
+    const id = p ? p.id : null;
+    if (said && said.id === id && said.at === at) return;
+    live.textContent = !p ? '' : said && said.id === id ? at : [displayName(p), at].filter(Boolean).join(' · ');
+    said = { id, at };
+  };
 
   /** Where the event happened, as its row and the event block say it. */
   function whereEl(s) {
@@ -34,7 +46,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
     const col = colById.get(e.collection);
     const card = s.place ? el('button', { class: 'now__card pd-now__card', type: 'button', text: s.view === 'schematic' ? '개략도의 장소 카드 보기' : '장소 카드 보기' }) : null;
     if (card) card.addEventListener('click', () => act.placeFromList(s.place.id));
-    return el('article', { class: 'pd-now', style: `--c:${color}`, 'aria-live': 'polite' }, [
+    return el('article', { class: 'pd-now', style: `--c:${color}` }, [
       el('div', { class: 'pc-ev__meta' }, [
         el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
         el('span', { text: col ? col.nameKo : e.collection }),
@@ -80,8 +92,8 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
 
     // ‹ 이전 · n / N · 다음 ›: the journey player's controls (css/player.css .pl-btn), at the head so a phone's
     // sheet shows them at peek
-    const prev = el('button', { class: 'pl-btn', type: 'button', 'aria-label': '이전 사건' }, [icon('prev'), el('span', { class: 'pl-btn__t', text: '이전' })]);
-    const next = el('button', { class: 'pl-btn', type: 'button', 'aria-label': '다음 사건' }, [el('span', { class: 'pl-btn__t', text: '다음' }), icon('next')]);
+    const prev = el('button', { class: 'pl-btn', type: 'button', 'aria-label': '이전 사건', 'data-refocus': 'prev' }, [icon('prev'), el('span', { class: 'pl-btn__t', text: '이전' })]);
+    const next = el('button', { class: 'pl-btn', type: 'button', 'aria-label': '다음 사건', 'data-refocus': 'next' }, [el('span', { class: 'pl-btn__t', text: '다음' }), icon('next')]);
     prev.disabled = step <= 0;
     next.disabled = step >= last;
     prev.addEventListener('click', () => go(step - 1));
@@ -115,7 +127,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
 
     const rows = stops.map((s, i) => {
       const cur = i === step;
-      const b = el('button', { class: `stop pd-ev${cur ? ' stop--cur' : ''}`, type: 'button', style: `--c:${color}`, 'aria-current': cur ? 'step' : 'false' }, [
+      const b = el('button', { class: `stop pd-ev${cur ? ' stop--cur' : ''}`, type: 'button', style: `--c:${color}`, 'aria-current': cur ? 'step' : 'false', 'data-refocus': `row:${i}` }, [
         el('span', { class: 'stop__rail', 'aria-hidden': 'true' }, [el('span', { class: 'stop__n num', text: String(i + 1) })]),
         el('span', { class: 'stop__b' }, [
           el('span', { class: 'stop__nm' }, [el('span', { text: s.event.title })]),
@@ -149,8 +161,13 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '인물 출처' }), srcEl]) : null,
     ].filter(Boolean);
     nav = sectionNav(jd, [intro, ...body], { label: '인물 구역' });
+    // the control the reader pressed keeps the focus: 다음 (or 이전 once 다음 is spent at the end), the row
+    const had = focusKey(jd);
     jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), intro, ...body);
     jd.scrollTop = keep;
+    if (had) refocus(jd, had === 'next' ? ['next', 'prev'] : had === 'prev' ? ['prev', 'next'] : [had], { preventScroll: !had.startsWith('row:') });
+    const at = stops[step] ? `${step + 1} / ${stops.length} · ${stops[step].event.title}` : '';
+    say(p, at);
     shownFor = p.id;
     shownStep = state.personStep || 0;
   }
@@ -161,6 +178,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       if (nav) { nav.destroy(); nav = null; }
       shownFor = null;
       shownStep = -1;
+      say(null, '');
     },
   };
 }

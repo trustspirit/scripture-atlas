@@ -2,7 +2,7 @@
 // a quiet 「개보수 중」 mark for one closed for renovation, its dedication (date, by whom), where it is, and
 // the Church's own page for it. No photos (copyright). The model is js/core/temples.js; the card is drawn
 // by js/main.js whenever `selectedTempleId` is set.
-import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, visibleTemples, templeOf } from '../core/temples.js';
+import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, visibleTemples, templeOf, templesNeeded } from '../core/temples.js';
 import { setTemples, setSelectedTemple } from '../map/facade.js';
 import { googleMapsUrl } from '../core/commons.js';
 import { formatCoord } from '../core/placefacts.js';
@@ -75,9 +75,8 @@ export function mountTempleLayer({ store, map, docs, file, show }) {
   let ringed;
   let shownFor = null;
   let tapped = null; // the temple last opened from its marker: already in view, the map stays put
-  const needed = (s) => s.temples || !!s.selectedTempleId || !!(s.queryLive && (s.query || '').trim());
   function sync(s) {
-    const doc = needed(s) ? docs.need(file) : docs.get(file);
+    const doc = templesNeeded(s) ? docs.need(file) : docs.get(file);
     const data = doc.status === 'ready' ? doc.data : null;
     const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}`;
     if (key !== drawn) {

@@ -9,14 +9,14 @@ import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
 import { buildIndex } from '../js/core/query.js';
 import {
-  PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, marksLabel, stepFromMark, matchPeople, displayName,
-  countsLabel, personFilterPatch, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, NO_PLACE_NOTE,
+  PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, mergeMarks, marksLabel, stepFromMark, matchPeople, displayName,
+  countsLabel, personFilterPatch, outsidePerson, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, NO_PLACE_NOTE,
 } from '../js/core/people.js';
 import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
 import * as A from '../js/core/actions.js';
 import { surfacePatch } from '../js/core/surface.js';
 import { createStore, initialState } from '../js/ui/state.js';
-import { parseHash, hashFor } from '../js/core/hash.js';
+import { parseHash, hashFor, linkFilters } from '../js/core/hash.js';
 import { stateFromHash } from '../js/ui/surface.js';
 import { snapOf, depthOf, sameSnap, planHistory, clampBack, BASE_SNAP, closesStacked } from '../js/core/backstack.js';
 import { layoutOf } from '../js/ui/layout.js';
@@ -104,6 +104,24 @@ test('personMarks: one badge per mapped place, the current one marked; labels an
   assert.equal(countsLabel([1, 2, 3], []), '사건 3');
   assert.equal(countsLabel([1], [1, 2]), '사건 1 · 여정 2');
   assert.match(PERSON_FILTER_NOTE, /경전 선택과 연대 범위와 관계없이/);
+});
+
+test('mergeMarks: badges that would overlap on screen become one, the event shown in front (review M3)', () => {
+  const at = (placeId, x, y, steps, state = 'all') => ({ coord: [x, y], placeId, name: placeId, steps, label: marksLabel(steps), state, x, y });
+  const merged = mergeMarks([at('a', 100, 100, [0, 4]), at('b', 108, 104, [2], 'cur'), at('c', 300, 300, [5])]);
+  assert.equal(merged.length, 2);
+  const front = merged.find(m => m.state === 'cur');
+  assert.deepEqual([front.placeId, front.steps, front.label, front.coord], ['b', [0, 2, 4], '1·3·5', [108, 104]]);
+  assert.equal(front.name, 'b');
+  assert.ok(!('x' in front) && !('members' in front));
+  assert.deepEqual(merged.find(m => m.placeId === 'c').label, '6');
+  // apart, nothing changes
+  assert.equal(mergeMarks([at('a', 0, 0, [0]), at('b', 200, 0, [1])]).length, 2);
+  // Jesus Christ's 67 events, all at one point (fully zoomed out): one badge holding every mapped step
+  const jesus = personMarks(personStops(idx.byId.get('jesus-christ'), index, sch), 0);
+  const one = mergeMarks(jesus.map(m => ({ ...m, x: 0, y: 0 })));
+  assert.equal(one.length, 1);
+  assert.equal(one[0].steps.length, jesus.flatMap(m => m.steps).length);
 });
 
 // ---------- search ----------
@@ -250,7 +268,28 @@ test('rules: the filters are set aside while a person is open and come back when
   act.restoreHistory(BASE_SNAP, { placeId: null, journeyId: null, bridge: null });
   assert.deepEqual([[...get().collections], get().yearRange, get().personFilters], [['history'], [1820, 1850], null]);
   // the pure rule
-  assert.equal(personFilterPatch({ ...initialState(ds) }, {}, ALL), null);
+  assert.equal(personFilterPatch({ ...initialState(ds) }, ALL), null);
+});
+
+test('an old #hymn= link typed in over a person: worked out from the filters before it, applied after the close (review M1)', () => {
+  const { act, get } = app({ collections: new Set(['ot']) });
+  const h = parseHash('#hymn=come-come-ye-saints');
+  // without a person: 구약 + the hymn's era
+  const plain = linkFilters(h, index, get(), ALL);
+  act.personFromSearch('brigham-young');
+  assert.deepEqual(outsidePerson(get()).collections, new Set(['ot']));
+  // as ui/backstack.js does: the filters from the state before the person, the close, then the link's filters
+  const found = linkFilters(h, index, outsidePerson(get()), ALL);
+  assert.deepEqual(found, plain);
+  act.restoreHistory({ ...BASE_SNAP, place: found.link.placeId }, { placeId: found.link.placeId, journeyId: null, bridge: null });
+  act.filtersFromLink(found.filters);
+  assert.deepEqual([get().selectedPersonId, [...get().collections].sort(), get().personFilters], [null, ['history', 'ot'], null]);
+  // read against the person view's own filters (every era on) the link would ask for nothing, and the close
+  // would put back 구약 alone, hiding the hymn's card section
+  assert.equal(linkFilters(h, index, { ...get(), collections: new Set(ALL), yearRange: null }, ALL).filters, null);
+  // no person open: the state itself
+  const s = get();
+  assert.equal(outsidePerson(s), s);
 });
 
 // ---------- links and Back ----------

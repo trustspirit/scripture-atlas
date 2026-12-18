@@ -3,6 +3,7 @@
 // stops, the traveller), bridge.js (the sea crossing and the Book of Mormon portal), eras.js (the era
 // overlay), camera.js (fitting) — over the per-map state in state.js. js/map/facade.js is what the ui uses.
 import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
+import { TEXT_FONT } from '../core/glyphs.js';
 import { stateOf, whenReady } from './state.js';
 import { AttributionToggle, setCreditsSatellite } from './credits.js';
 import { paintEras } from './eras.js';
@@ -10,7 +11,7 @@ import { showLayer } from './visibility.js';
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
 // as the map. No DOM overlays that track coordinates.
-const LOCAL_FONT = "'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif";
+const LOCAL_FONT = TEXT_FONT;
 
 export function createMap(container) {
   const map = new maplibregl.Map({

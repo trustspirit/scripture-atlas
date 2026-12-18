@@ -4,6 +4,17 @@
 /* The stylesheets, in the order index.html links them — the cascade depends on it: frame, topbar, map, list,
    cards, ruler, player, metrics, temple, person, schematic, sheet (the phone sheet resets every panel, so it follows their rules), pwa.
    Each file keeps its own tablet / phone blocks (tests/css.test.mjs). */
+/* The text font: Atlas Sans, the app's fixed subset of Pretendard (SIL OFL 1.1, fonts/OFL.txt; renamed, as the
+   licence asks of a modified version), one variable file for weights 400–800 — every character of the data and the
+   UI, and every KS X 1001 Hangul syllable (scripts/build-font.mjs). The system's Korean fonts follow it in the stack
+   (js/core/glyphs.js TEXT_FONT) for what it lacks and while it loads. */
+@font-face {
+  font-family: "Atlas Sans";
+  src: url("../fonts/atlas-sans.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
 :root {
   --ink: #1B1E23;
   --paper: #FBFBF8;
@@ -26,7 +37,7 @@
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; overflow: hidden; }
 body {
-  font-family: Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif;
+  font-family: "Atlas Sans", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   font-size: 15px; line-height: 1.6; color: var(--ink); background: var(--paper);
   -webkit-font-smoothing: antialiased; word-break: keep-all; overflow-wrap: break-word;
 }

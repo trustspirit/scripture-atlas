@@ -1,4 +1,4 @@
-/* Scripture Atlas — Boot failure, the update bar and the offline map note (js/ui/pwa.js, js/ui/offline.js).
+/* Scripture Atlas — Boot failure, the update bar and the notes over the map (js/ui/pwa.js, js/ui/mapnotes.js).
    One of the stylesheets index.html links in cascade order (frame … pwa); see css/frame.css. */
 /* ================= boot failure ================= */
 .boot-fail { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 14px;
@@ -20,9 +20,12 @@
 .update-bar__x { min-width: 36px; min-height: 36px; font-size: 20px; line-height: 1; text-align: center; color: var(--grey); }
 .update-bar__x:hover { color: var(--ink); }
 .update-bar :focus-visible { outline-offset: 1px; }
-.map-offline { position: absolute; z-index: 4; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto; padding: 6px 12px; pointer-events: none;
+/* the notes over the map (js/ui/mapnotes.js: the tile note, the person view's no-place note), one column in the
+   free map area: two at once stack, never overlap (review M2) */
+.map-notes { position: absolute; z-index: 4; display: flex; flex-direction: column; align-items: center; gap: 6px; pointer-events: none; }
+.map-note { width: fit-content; max-width: calc(100% - 24px); margin: 0; padding: 6px 12px;
   background: var(--paper); border: 1px solid var(--ink); font-size: 13.5px; font-weight: 700; line-height: 1.4; }
-.map-offline[hidden] { display: none; }
+.map-note[hidden] { display: none; }
 @media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
   .update-bar { top: calc(50px + var(--sat) + 10px); } /* 10px under the fixed phone top bar (50px + --sat, topbar.css) */
 }
