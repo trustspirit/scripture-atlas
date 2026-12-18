@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { proposalErrors, proposalGroups, proposalSourcePrefix, CHURCH_GEOGRAPHY } from '../js/core/proposals.js';
 import { validate } from '../js/core/validate.js';
 import { loadAllFromDisk } from './helpers.mjs';
+import { installFakeDom } from './fakedom.mjs';
 
 const byu = { label: 'BYU · A', url: 'https://rsc.byu.edu/x' };
 const other = { label: '기타 · B', url: 'https://example.org/y' };
@@ -104,26 +105,8 @@ test('data: key BoM places carry proposals from two or more models, text only', 
   for (const p of ds.places.filter(x => x.proposals)) assert.equal(p.coord, null, p.id);
 });
 
-// A minimal DOM, enough for js/ui/dom.js el() (textContent only), to render the card section in node.
-function fakeDocument() {
-  class Node {
-    constructor(tag) { this.tagName = tag.toUpperCase(); this.children = []; this.attrs = {}; this.className = ''; this._text = ''; this.style = { setProperty() {} }; }
-    setAttribute(k, v) { this.attrs[k] = String(v); }
-    getAttribute(k) { return this.attrs[k] ?? null; }
-    addEventListener() {}
-    append(...c) { this.children.push(...c.filter(Boolean)); }
-    set textContent(v) { this._text = String(v); this.children = []; }
-    get textContent() { return this._text + this.children.map(c => c.textContent).join(''); }
-    get dataset() { return Object.fromEntries(Object.entries(this.attrs).filter(([k]) => k.startsWith('data-')).map(([k, v]) => [k.slice(5), v])); }
-    all(pred, out = []) { for (const c of this.children) { if (pred(c)) out.push(c); c.all(pred, out); } return out; }
-    byClass(cls) { return this.all(n => n.className.split(' ').includes(cls)); }
-  }
-  return { createElement: tag => new Node(tag) };
-}
-
 test('render: the section opens with the Church statement and frame, then text rows; null without proposals', async () => {
-  globalThis.document = fakeDocument();
-  globalThis.window = globalThis.window || { matchMedia: () => ({ matches: false }), innerWidth: 1440, addEventListener() {} };
+  installFakeDom();
   const { proposalsSection } = await import('../js/ui/detail.js');
   assert.equal(proposalsSection({ id: 'x' }), null);
   const sec = proposalsSection(place({ proposalsNote: '메모' }));
@@ -134,8 +117,8 @@ test('render: the section opens with the Church statement and frame, then text r
   assert.ok(sec.children[1].textContent.includes(CHURCH_GEOGRAPHY.quote));
   assert.equal(sec.children[1].byClass('pc-props__cite')[0].attrs.href, CHURCH_GEOGRAPHY.url);
   assert.equal(sec.children[3].textContent, '메모');
-  // rows: 가나다 order, model → location → source link
-  assert.deepEqual(sec.byClass('pc-prop__model').map(n => n.textContent), ['메소아메리카 제한 모델', '하트랜드 모델']);
+  // rows (ui/collapse.js): 가나다 order, model in the summary → location → source link in the body
+  assert.deepEqual(sec.byClass('pc-row__t').map(n => n.textContent), ['메소아메리카 제한 모델', '하트랜드 모델']);
   assert.deepEqual(sec.byClass('pc-prop__loc').map(n => n.textContent), ['→ 나', '→ 가']);
   assert.deepEqual(sec.all(n => n.tagName === 'A' && n.className === 'link' && n.attrs.href !== CHURCH_GEOGRAPHY.url).map(a => a.attrs.href), [byu.url, other.url]);
   delete globalThis.document;

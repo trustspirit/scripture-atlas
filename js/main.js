@@ -15,6 +15,7 @@ import { freeCamera, HOME_VIEW } from './core/padding.js';
 import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
 import { el, moduleNote } from './ui/dom.js';
+import { openRowTo, rowStates, restoreRows } from './ui/collapse.js';
 import { createLayers } from './ui/layers.js';
 import { surfacePatch } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
@@ -280,16 +281,14 @@ async function boot() {
   setSelectedPlace(map, store.get().selectedPlaceId);
 
   // ---------- place drawer ----------
-  // a <details> row is known by its summary's text (the re-render builds new nodes)
-  const rowKey = (d) => { const s = d.querySelector(':scope > summary'); return s ? s.textContent.trim() : null; };
-  const openRows = (root) => new Set([...root.querySelectorAll('details[open]')].map(rowKey).filter(Boolean));
-  const reopenRows = (root, keys) => { if (keys && keys.size) for (const d of root.querySelectorAll('details')) if (keys.has(rowKey(d))) d.open = true; };
   const drawer = $('drawer');
   // 'detail': this card's own files' status, so detail arriving for anything else leaves the card (and its
   // video frames) alone
   // A new focus alone (another hymn picked on the same card) moves the highlight and scrolls: the card is
   // not drawn again, so its video frames do not reload.
-  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface', 'detail', 'people'];
+  // The search text is not among them: the card shows the same rows whatever is typed, so typing and then
+  // picking a hymn or chapter on the open card (Task 62) leaves it as it is — its rows as the reader left them.
+  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'collections', 'yearRange', 'surface', 'detail', 'people'];
   const cardFiles = (state) => (state.selectedPlaceId ? placeCardFiles(files, index, state.selectedPlaceId, state.selectedJourneyId) : []);
   let lastDetail = null;
   // A hymn or 「성도들」 pick (Task 54) scrolls the card to its section; again as text above it arrives, until
@@ -311,19 +310,24 @@ async function boot() {
     if (live && text) live.textContent = text;
   }
   const announce = (name) => { if (name) say(`${name}(으)로 이동했습니다`); };
-  function scrollCardTo(f) {
-    const card = drawer.querySelector('.drawer__card');
+  /** The row `f` names on the open card, opened and marked (null: not on it). `take`: give it the keyboard focus. */
+  function markFocus(card, f, take = true) {
     const target = card && card.querySelector(`[data-focus="${f.kind}:${CSS.escape(f.id)}"]`);
-    if (!target) return false;
-    // a 교리와 성약 row (and the 나머지 편 list holding it) folds its event away: open it to show it
-    const own = target.querySelector(':scope > details');
-    for (let d = own || target.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
+    if (!target) return null;
+    // a folded row (ui/collapse.js), and any row holding it (a hymn inside its event), opens to show it
+    openRowTo(target);
     for (const t of card.querySelectorAll('.is-focus')) if (t !== target) { t.classList.remove('is-focus'); t.removeAttribute('aria-current'); }
     target.classList.add('is-focus');
     // keyboard and screen-reader users land on it too: focusable, marked, and focused without a jump
     target.setAttribute('aria-current', 'true');
     if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
-    if (document.activeElement !== target) target.focus({ preventScroll: true });
+    if (take && document.activeElement !== target) target.focus({ preventScroll: true });
+    return target;
+  }
+  function scrollCardTo(f) {
+    const card = drawer.querySelector('.drawer__card');
+    const target = markFocus(card, f);
+    if (!target) return false;
     const nav = card.querySelector('.snav');
     const offset = nav ? nav.getBoundingClientRect().height : 0;
     card.scrollTop += target.getBoundingClientRect().top - card.getBoundingClientRect().top - offset - 8;
@@ -386,19 +390,24 @@ async function boot() {
       return;
     }
     const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
-    // only the detail arrived: the same card, filled in where the reader is
-    const onlyDetail = !placeChanged && keys.every((v, i) => v === lastDetail[i] || DETAIL_KEYS[i] === 'detail');
+    // only the detail (or the people file, whose names become buttons) arrived: the same card, filled in
+    // where the reader is — its rows as they were, the row a pick or a link went to still marked
+    const onlyDetail = !placeChanged && keys.every((v, i) => v === lastDetail[i] || DETAIL_KEYS[i] === 'detail' || DETAIL_KEYS[i] === 'people');
     lastDetail = keys;
     if (state.selectedPlaceId) {
       const was = onlyDetail ? drawer.querySelector('.drawer__card') : null;
       const top = was ? was.scrollTop : 0;
-      // rows the reader opened while the detail was on its way stay open when it lands (fix-wave m4)
-      const opened = was ? openRows(was) : null;
+      // rows the reader opened or folded while the detail was on its way stay so when it lands (fix-wave m4)
+      const opened = was ? rowStates(was) : null;
+      // the keyboard focus was in the card (the row a pick went to, a control the reader was on): it comes back
+      // to the focus row after the redraw; focus anywhere else (the search box, the map) is left where it is
+      const focusIn = !!was && was.contains(document.activeElement);
       const detail = detailOf(cardFiles(state));
       renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch, detail, people: people(), showPlace: (id) => { if (mapReady) showLinkedPlace(id, 600); } });
       if (was) {
         const card = drawer.querySelector('.drawer__card');
-        if (card) { reopenRows(card, opened); card.scrollTop = top; }
+        if (card) { restoreRows(card, opened); card.scrollTop = top; }
+        if (card && state.cardFocus && state.cardFocus === focusDone) markFocus(card, state.cardFocus, focusIn);
       }
       if (placeChanged) {
         const card = drawer.querySelector('.drawer__card');
