@@ -1,4 +1,4 @@
-import { placeItems, placeCollection, hymnNumber, hymnNumberLabel, hymnLinkAt, hymnLinkEra, saintsPasses } from '../core/query.js';
+import { placeItems, placeCollection, relatedEventsAt, hymnNumber, hymnNumberLabel, hymnLinkAt, hymnLinkEra, saintsPasses } from '../core/query.js';
 import { googleMapsUrl, formatYear } from '../core/commons.js';
 import { placeFacts, modernLabel, formatCoord } from '../core/placefacts.js';
 import { collectSources } from '../core/sources.js';
@@ -363,8 +363,24 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
         attachedEl('이 일을 담은 「성도들」', saintsOf(e)),
         attachedEl('이 일과 함께하는 찬송가', hymnsOf(e)),
+        attachedEl('이 일과 관련된 곳', (e.relatedPlaceIds || []).map(id => index.placeById.get(id)).filter(Boolean)
+          .map(p => el('li', { class: 'pc-att' }, [el('a', { class: 'link', href: `#place=${encodeURIComponent(p.id)}`, text: p.nameKo })]))),
       ]);
     }), events.length, '사건'));
+  }
+
+  // events pinned where they happened that are about this place too (relatedPlaceIds): title, year and a
+  // link to the place that holds the full event
+  const elsewhere = relatedEventsAt(index, placeId, state).filter(e => index.placeById.has(e.placeId));
+  if (elsewhere.length) {
+    parts.push(section('다른 곳에 표시된 관련 사건', el('ul', { class: 'pc-list' }, elsewhere.map((e) => {
+      const at = index.placeById.get(e.placeId);
+      return el('li', { class: 'pc-att' }, [
+        el('a', { class: 'link', href: `#place=${encodeURIComponent(at.id)}`, text: e.title }),
+        el('span', { class: 'pc-list__m' }, [el('span', { text: `${at.nameKo}에서 · ` }), el('span', { class: 'num', text: formatYear(e.year, e.circa) })]),
+        e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
+      ]);
+    })), elsewhere.length, '관련 사건'));
   }
 
   if (items.journeys.length) {

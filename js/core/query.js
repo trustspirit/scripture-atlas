@@ -55,7 +55,10 @@ export function buildIndex(ds) {
   const saintsByPlace = new Map();
   const hymnsByEvent = new Map();
   const saintsByEvent = new Map();
+  const relatedEventsByPlace = new Map();
   for (const e of ds.events) if (e.placeId) push(eventsByPlace, e.placeId, e); // placeId null: see unplacedEvents
+  // relatedPlaceIds: places an event is about but did not happen at (the eunuch's 구스, pinned at 가사)
+  for (const e of ds.events) for (const id of new Set(e.relatedPlaceIds || [])) push(relatedEventsByPlace, id, e);
   for (const j of ds.journeys) {
     for (const id of new Set(j.stops.map(s => s.placeId))) push(journeysByPlace, id, j);
   }
@@ -67,11 +70,12 @@ export function buildIndex(ds) {
     for (const id of new Set(s.placeIds)) push(saintsByPlace, id, s);
     for (const id of new Set(s.eventIds || [])) push(saintsByEvent, id, s);
   }
-  for (const list of eventsByPlace.values()) list.sort((a, b) => (a.year ? a.year[0] : Infinity) - (b.year ? b.year[0] : Infinity) || 0);
+  for (const list of [...eventsByPlace.values(), ...relatedEventsByPlace.values()]) list.sort((a, b) => (a.year ? a.year[0] : Infinity) - (b.year ? b.year[0] : Infinity) || 0);
   return {
     placeById,
     eventById,
     eventsByPlace,
+    relatedEventsByPlace,
     journeyById: new Map(ds.journeys.map(j => [j.id, j])),
     journeysByPlace,
     hymnById: new Map((ds.hymns || []).map(h => [h.id, h])),
@@ -115,6 +119,14 @@ export const saintsPasses = (c, state) => passes(SAINTS_ERA, c.year, state);
 /** The first of `h`'s links to `placeId` that passes the filters (null: none). */
 export function hymnLinkAt(index, h, placeId, state) {
   return (h.places || []).find(l => l.placeId === placeId && hymnLinkPasses(index, l, state)) || null;
+}
+
+/**
+ * Events pinned elsewhere that name `placeId` as a related place (relatedPlaceIds), passing the filters.
+ * They are shown on its card only: they do not list the place on the map or count as its items.
+ */
+export function relatedEventsAt(index, placeId, state) {
+  return ((index.relatedEventsByPlace && index.relatedEventsByPlace.get(placeId)) || []).filter(e => passes(e.collection, e.year, state));
 }
 
 export function placeItems(index, placeId, state) {

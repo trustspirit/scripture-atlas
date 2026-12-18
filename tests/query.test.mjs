@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildIndex, visiblePlaces, placeItems, placeCollection, placeCount, listedOnItsOwn } from '../js/core/query.js';
+import { buildIndex, visiblePlaces, placeItems, placeCollection, placeCount, listedOnItsOwn, relatedEventsAt } from '../js/core/query.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
 const place = (id, coord, extra = {}) => ({ id, nameKo: id, nameEn: id, coord, certainty: coord ? 'known' : 'unknown', ...extra });
@@ -328,4 +328,24 @@ test('on disk: BC 1000–500 shows no 교회 역사 place that only a hymn link 
     for (const h of placeItems(idx, id, state).hymns) assert.ok(hymnLinkAt(idx, h, id, state).eventId, `${h.id} at ${id}`);
   }
   for (const id of ['chicago', 'berlin', 'oberndorf-at', 'ensign-peak-ut', 'nauvoo-il']) assert.ok(!shown.includes(id), id);
+});
+
+test('relatedEventsAt: an event pinned elsewhere shows on its related place, filtered, without listing that place', () => {
+  const d = { ...ds, events: [...ds.events, { id: 'e-rel', placeId: 'jerusalem', relatedPlaceIds: ['lonely'], collection: 'nt', year: [34, 35], title: '관련' }] };
+  const idx = buildIndex(d);
+  assert.deepEqual(relatedEventsAt(idx, 'lonely', st()).map(e => e.id), ['e-rel']);
+  assert.deepEqual(relatedEventsAt(idx, 'lonely', st({ collections: new Set(['ot']) })), []);
+  assert.deepEqual(relatedEventsAt(idx, 'rome', st()), []);
+  assert.deepEqual(placeItems(idx, 'lonely', st()).events, []); // not an item of the related place
+  assert.ok(!visiblePlaces(idx, d, st()).mapped.some(p => p.id === 'lonely'));
+});
+
+test('on-disk data: 구스 is the related place of the eunuch (pinned at 가사) and of 민 12 (pinned at 하세롯)', () => {
+  const d = loadAllFromDisk('.');
+  const idx = buildIndex(d);
+  const rel = relatedEventsAt(idx, 'cush', st()).map(e => `${e.id}@${e.placeId}`);
+  assert.ok(rel.includes('ethiopian-eunuch@gaza'));
+  assert.ok(rel.includes('miriam-hazeroth@hazeroth'));
+  assert.ok(placeItems(idx, 'cush', st()).events.some(e => e.id === 'tirhakah-cush'));
+  assert.ok(!d.places.some(p => p.id === 'garden-of-eden' && p.coord)); // 창 2:13's 구스 is never pinned
 });

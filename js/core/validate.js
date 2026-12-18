@@ -236,6 +236,13 @@ export function validate(ds) {
       if (!(Array.isArray(e.refs) && e.refs.length && e.refs.every(isStr))) errs.push(`unplaced event needs refs: ${e.id}`);
     } else checkPlace(e.placeId, 'event', e.id);
     checkCollection(e.collection, 'event', e.id);
+    // relatedPlaceIds: places the event is about but did not happen at (구스 for the eunuch met on the road
+    // to 가사); the event stays pinned at placeId and shows on those places' cards as a related event
+    if (e.relatedPlaceIds !== undefined) {
+      const r = e.relatedPlaceIds;
+      if (!(Array.isArray(r) && r.length && r.every(isStr) && new Set(r).size === r.length && !r.includes(e.placeId))) errs.push(`invalid relatedPlaceIds: ${e.id}`);
+      else for (const id of r) checkPlace(id, 'related places of event', e.id);
+    }
     if (e.year !== null) checkYears(errs, `event ${e.id}`, e.year); // null = undated event
     // received (Task 31): D&C sections whose heading says they were received here — {ref, date, where?} in the
     // heading's words; every one is also a ref of the event (whole or a verse of it). No `where` when unplaced.

@@ -402,3 +402,13 @@ test('「성도들」 and 찬송가 are retired collections (Task 54)', () => {
     assert.ok(validate(ds({ collections: [{ id: 'nt' }, { id }] })).includes(`retired collection: ${id}`), id);
   }
 });
+
+test('event relatedPlaceIds: known places other than its own pin, no repeats', () => {
+  const p2 = place({ id: 'p2' });
+  assert.deepEqual(validate(ds({ places: [place(), p2], events: [event({ relatedPlaceIds: ['p2'] })] })), []);
+  assert.ok(has(validate(ds({ events: [event({ relatedPlaceIds: ['nope'] })] })), 'unknown place: nope in related places of event e1'));
+  assert.ok(has(validate(ds({ events: [event({ relatedPlaceIds: ['p1'] })] })), 'invalid relatedPlaceIds: e1'));
+  assert.ok(has(validate(ds({ places: [place(), p2], events: [event({ relatedPlaceIds: ['p2', 'p2'] })] })), 'invalid relatedPlaceIds: e1'));
+  assert.ok(has(validate(ds({ events: [event({ relatedPlaceIds: [] })] })), 'invalid relatedPlaceIds: e1'));
+  assert.ok(has(validate(ds({ events: [event({ relatedPlaceIds: 'p2' })] })), 'invalid relatedPlaceIds: e1'));
+});
