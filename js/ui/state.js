@@ -1,32 +1,41 @@
 // The app's store: state, its subscribers and its actions, and nothing else. Its writer is private —
 // what createStore returns is a read-only view (`get`, `subscribe`) and `act`, the one dispatcher
 // (js/core/actions.js), so the flow is one way by construction: UI → act.* → store → subscribers.
-// The state handed out is frozen (its Sets read-only, its arrays frozen): a view can read it, never change it.
+// The state handed out is frozen (its Sets read-only views, its arrays frozen), and so is the patch each
+// subscriber is handed: a view can read them, never change them.
 // `normalize(next, patch, prev)` may return an extra patch that is merged before anyone is notified
 // (used for rules such as "a schematic journey shows the schematic view").
 import { bindActions } from '../core/actions.js';
 
-/** A Set that cannot change after it is made (the store's collections). */
-export class ReadonlySet extends Set {
+/**
+ * A read-only view of a Set (the store's collections): has, size and iteration, nothing else. It is not a
+ * Set and holds its Set in a private field, so not even Set.prototype.add.call(view, x) can reach it (that
+ * throws: the view is no Set). `new Set(view)` makes a changeable copy, as an action does.
+ */
+export class ReadonlySet {
+  #set;
   /** @param {Iterable<any>} [values] */
   constructor(values = []) {
-    super();
-    for (const v of values) Set.prototype.add.call(this, v);
+    this.#set = new Set(values);
     Object.freeze(this);
   }
-  /** @param {any} _value @returns {any} */
-  add(_value) { throw new TypeError('read-only state: change it through an action'); }
-  /** @param {any} _value @returns {any} */
-  delete(_value) { throw new TypeError('read-only state: change it through an action'); }
-  /** @returns {any} */
-  clear() { throw new TypeError('read-only state: change it through an action'); }
+  get size() { return this.#set.size; }
+  /** @param {any} value */
+  has(value) { return this.#set.has(value); }
+  keys() { return this.#set.keys(); }
+  values() { return this.#set.values(); }
+  entries() { return this.#set.entries(); }
+  /** @param {(value: any, key: any, set: ReadonlySet) => void} fn @param {any} [thisArg] */
+  forEach(fn, thisArg) { for (const v of this.#set) fn.call(thisArg, v, v, this); }
+  [Symbol.iterator]() { return this.#set.values(); }
+  get [Symbol.toStringTag]() { return 'ReadonlySet'; }
 }
 
 /** A patch's values made read-only: Sets become ReadonlySets, arrays are frozen. */
 function seal(patch) {
   const out = {};
   for (const [k, v] of Object.entries(patch)) {
-    out[k] = v instanceof Set && !(v instanceof ReadonlySet) ? new ReadonlySet(v)
+    out[k] = v instanceof Set ? new ReadonlySet(v)
       : Array.isArray(v) ? Object.freeze(v) : v;
   }
   return out;
@@ -47,6 +56,8 @@ export function createStore(initial, { normalize } = {}) {
     const extra = normalize ? normalize(next, own, prev) : null;
     if (extra) { const more = seal(extra); next = { ...next, ...more }; full = { ...own, ...more }; }
     state = Object.freeze(next);
+    // every subscriber is handed the same patch: frozen, so none can change what the next one reads
+    Object.freeze(full);
     for (const fn of [...subs]) fn(state, full);
   };
   return Object.freeze({

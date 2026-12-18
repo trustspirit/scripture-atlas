@@ -265,10 +265,21 @@ test('the state handed out cannot be changed: frozen, its Sets and arrays read-o
   const s = store.get();
   assert.ok(Object.isFrozen(s));
   assert.throws(() => { s.step = 3; }, TypeError);
-  assert.ok(s.collections instanceof ReadonlySet && s.collections instanceof Set);
-  assert.throws(() => s.collections.add('x'), TypeError);
-  assert.throws(() => s.collections.delete('ot'), TypeError);
-  assert.throws(() => s.collections.clear(), TypeError);
+  assert.ok(s.collections instanceof ReadonlySet);
+  assert.ok(Object.isFrozen(s.collections));
+  // no writer on the view at all, and none reachable through Set's own methods
+  for (const m of ['add', 'delete', 'clear']) assert.equal(s.collections[m], undefined, m);
+  assert.throws(() => Set.prototype.add.call(s.collections, 'x'), TypeError);
+  assert.throws(() => Set.prototype.delete.call(s.collections, 'ot'), TypeError);
+  assert.throws(() => Set.prototype.clear.call(s.collections), TypeError);
+  assert.throws(() => { s.collections.size = 0; }, TypeError);
+  assert.deepEqual([...s.collections].sort(), ['bom', 'nt', 'ot'], 'unchanged after every attempt');
+  // what views and actions use still works
+  assert.equal(s.collections.has('ot'), true);
+  assert.equal(s.collections.size, 3);
+  assert.deepEqual([...new Set(s.collections)].sort(), ['bom', 'nt', 'ot']);
+  const seen = []; s.collections.forEach((v) => seen.push(v));
+  assert.deepEqual(seen.sort(), ['bom', 'nt', 'ot']);
   act.toggleCollection('ot');
   assert.deepEqual([...store.get().collections].sort(), ['bom', 'nt']);
   assert.ok(store.get().collections instanceof ReadonlySet);
@@ -283,4 +294,26 @@ test('a Set that is not changed keeps its identity across updates (views compare
   const before = store.get().collections;
   act.openJourney('paul-journey-1');
   assert.equal(store.get().collections, before);
+});
+
+test('every subscriber is handed the same frozen patch: one cannot change what the next one reads', () => {
+  const { store, act } = app();
+  const got = [];
+  store.subscribe((_s, patch) => {
+    assert.ok(Object.isFrozen(patch));
+    const key = Object.keys(patch)[0];
+    assert.throws(() => { patch[key] = 'tampered'; }, TypeError);
+    assert.throws(() => { delete patch[key]; }, TypeError);
+    assert.throws(() => { patch.extra = 1; }, TypeError);
+    got.push(patch);
+  });
+  store.subscribe((_s, patch) => got.push(patch));
+  act.openJourney('paul-journey-1');
+  assert.equal(got.length, 2);
+  assert.equal(got[0], got[1]);
+  assert.equal(got[1].selectedJourneyId, 'paul-journey-1');
+  // a patch carrying a Set hands out the read-only view, not the Set the action built
+  act.toggleCollection('ot');
+  assert.ok(got.at(-1).collections instanceof ReadonlySet);
+  assert.equal(got.at(-1).collections, store.get().collections);
 });
