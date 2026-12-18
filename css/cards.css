@@ -253,42 +253,47 @@ a.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .pc-journey + .pc-journey { margin-top: 6px; }
 .pc-journey:hover { background: var(--tint); }
 .pc-journey__y { color: var(--grey); font-weight: 500; font-size: 14px; }
+/* Task 62: every item list in a card is rows (js/ui/collapse.js) — the summary (± title underlined in the
+   row's collection colour, date right, a grey meta line with its swatch) always shown, the body when open */
 .pc-revs__note { margin: 0 0 6px; font-size: 13.5px; line-height: 1.55; color: var(--grey); }
-.pc-revs { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--hair); }
-.pc-rev { border-bottom: 1px solid var(--hair); }
-.pc-rev__s { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 12px; min-height: 40px; padding: 8px 0; cursor: pointer; list-style: none; }
-.pc-rev__s::-webkit-details-marker { display: none; }
-.pc-rev__s:hover .pc-rev__t, .pc-rev__x[open] .pc-rev__t { border-bottom-width: 2.5px; }
-.pc-rev__s:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-.pc-rev__t { font-size: 15px; font-weight: 700; justify-self: start; border-bottom: 1.5px solid var(--c, #A8205E); }
-.pc-rev__t::before { content: '+'; display: inline-block; width: 1.1em; font-weight: 500; color: var(--grey); }
-.pc-rev__x[open] .pc-rev__t::before { content: '−'; }
-.pc-rev__d { font-size: 13.5px; color: var(--grey); text-align: right; white-space: nowrap; }
-.pc-rev__k { grid-column: 1 / -1; font-size: 12.5px; font-weight: 700; color: var(--grey); padding-left: 1.25em; }
-.pc-rev__b { padding: 0 0 12px 1.25em; }
+.pc-rows { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--hair); }
+.pc-row { border-bottom: 1px solid var(--hair); }
+.pc-row__s { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 2px 12px; min-height: 40px; padding: 8px 0; cursor: pointer; list-style: none; }
+.pc-row__s::-webkit-details-marker { display: none; }
+.pc-row__s:hover .pc-row__t, .pc-row__x[open] > .pc-row__s .pc-row__t { border-bottom-width: 2.5px; }
+.pc-row__s:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.pc-row__t { font-size: 15px; font-weight: 700; line-height: 1.45; justify-self: start; border-bottom: 1.5px solid var(--c, #A8205E); }
+.pc-row__t::before { content: '+'; display: inline-block; width: 1.1em; font-weight: 500; color: var(--grey); }
+.pc-row__x[open] > .pc-row__s .pc-row__t::before { content: '−'; }
+.pc-row__d { font-size: 13.5px; color: var(--grey); text-align: right; white-space: nowrap; }
+.pc-row__k { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; font-size: 12.5px; font-weight: 700; color: var(--grey); padding-left: 1.25em; }
+.pc-row__k .sw { margin-right: 6px; }
+.pc-row__ref { font-weight: 500; white-space: pre; }
+.pc-row__b { padding: 0 0 12px 1.25em; }
+.pc-row__p { margin: 0 0 4px; font-size: 14.5px; line-height: 1.65; }
+.pc-row__p--m { color: var(--grey); font-size: 14px; }
+.pc-row__gl { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 700; }
+.pc-row__b > .pc-text:first-child { margin-top: 0; }
 .pc-rev__h { margin: 0 0 2px; font-size: 14.5px; font-weight: 800; line-height: 1.45; }
-.pc-rev__gl { display: inline-block; margin-top: 8px; font-size: 14px; font-weight: 700; }
-.pc-revs__more > .pc-revs { border-top: 0; }
 .pc-revs__sub { margin: 16px 0 6px; font-size: 13.5px; font-weight: 800; }
+/* rows inside a row (an event's chapters and hymns): no rule above, quieter titles */
+.pc-ev__att .pc-rows { border-top: 0; }
+.pc-ev__att .pc-row:last-child { border-bottom: 0; }
+.pc-ev__att .pc-row__t { font-size: 14.5px; }
 .pc-list li { display: flex; flex-direction: column; font-size: 15px; line-height: 1.55; }
 .pc-list li + li { margin-top: 6px; }
 .pc-list__m { color: var(--grey); font-size: 14px; }
 /* Task 54: a hymn or 「성도들」 chapter attached to an event (inside its article) or to the place */
 .pc-ev__att { margin-top: 12px; padding-left: 10px; border-left: 2px solid var(--c, var(--ink)); }
 .pc-ev__attk { margin: 0 0 4px; font-size: 13px; font-weight: 800; color: var(--grey); }
-.pc-att__k { font-weight: 700; }
 .pc-list .pc-att + .pc-att { margin-top: 10px; }
-.pc-att.is-focus { margin-left: -8px; padding: 6px 8px; background: var(--tint); }
-/* a related event picked on another card: the event it opened to */
-.pc-ev.is-focus, .pc-rev.is-focus { margin-left: -8px; margin-right: -8px; padding-left: 8px; padding-right: 8px; background: var(--tint); }
+/* the row a search pick or a deep link opened (main.js cardFocus) */
+.pc-row.is-focus { margin-left: -8px; margin-right: -8px; padding-left: 8px; padding-right: 8px; background: var(--tint); }
+/* it takes the keyboard focus without a jump; the tint marks it, no second frame round the whole row */
+.pc-row[tabindex="-1"]:focus { outline: none; }
 .d-sources { font-size: 14px; }
 .src-group + .src-group { margin-top: 12px; }
 .src-group__title { margin: 0 0 4px; font-size: 14px; font-weight: 800; }
-.src-more { margin-top: 12px; }
-.src-more__toggle { display: inline-flex; align-items: center; min-height: 40px; cursor: pointer; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; list-style: none; }
-.src-more__toggle::-webkit-details-marker { display: none; }
-.src-more[open] > .src-more__toggle { margin-bottom: 4px; }
-.src-more > .src-group:not(:has(.src-group__title)) { margin-bottom: 12px; }
 .d-list li { line-height: 1.5; }
 .d-list li + li { margin-top: 5px; }
 .d-sources .link { color: #333; }

@@ -17,6 +17,7 @@ import { proposalGroups, CHURCH_GEOGRAPHY, PROPOSALS_FRAME } from '../core/propo
 import { keyVerses } from '../core/verses.js';
 import { kingsStrip } from './kings.js';
 import { eventTextEl } from './names.js';
+import { collapsibleList, OPEN_FIRST } from './collapse.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장', inspired: '영감을 받은 곳' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -103,43 +104,53 @@ function section(title, children, count, nav = title) {
 }
 
 /**
- * A hymn as a card shows it (Task 54: attached to its event, or to the place): number and title (linked to
- * its page in 복음 자료실), what this place is to it, words and music, the story and its videos. The row is
- * the target a search pick or an old #hymn= link scrolls to (`data-focus`).
+ * A hymn as a card shows it (Task 54: attached to its event, or to the place), as a row (Task 62, ui/collapse.js):
+ * number and title, the year of its link here and its era's colour; what this place is to it (and its English
+ * title for one only in the English hymnbook) under them. Open: the link's note, words and music, the story,
+ * its videos and its page in 복음 자료실. The row is the target a search pick or an old #hymn= link scrolls to.
  */
-function hymnItem(h, at, seenVideos) {
+function hymnRow(h, at, seenVideos, color) {
   const no = hymnNumber(h);
-  const title = `${no ? no + ' ' : ''}「${h.titleKo}」`;
   const kind = at && HYMN_KIND_KO[at.kind];
   const enOnly = !no && hymnNumberLabel(h);
   const credits = [h.author ? `글 ${h.author}` : null, h.composer ? `곡 ${h.composer}` : null].filter(Boolean).join(' · ');
-  return el('li', { class: 'pc-att', 'data-focus': `hymn:${h.id}` }, [
-    h.url ? link(title, h.url) : el('span', { class: 'pc-list__t', text: title }),
-    enOnly ? el('span', { class: 'pc-list__m', text: `${h.titleEn} · ${enOnly}` }) : null,
-    at && (kind || at.note) ? el('span', { class: 'pc-list__m pc-att__k', text: [kind, at.note].filter(Boolean).join(' · ') }) : null,
-    credits ? el('span', { class: 'pc-list__m', text: credits }) : null,
-    h.story ? el('span', { class: 'pc-list__m', text: h.story }) : null,
-    ...videoList(h.videos, seenVideos),
-  ]);
+  const year = at && Array.isArray(at.year) ? formatYear(at.year) : '';
+  return {
+    title: `${no ? no + ' ' : ''}「${h.titleKo}」`, date: year, color, swatch: true, focus: `hymn:${h.id}`,
+    meta: [el('span', { text: kind ? `찬송가 · ${kind}` : '찬송가' }), enOnly ? el('span', { text: ` · ${h.titleEn} · ${enOnly}` }) : null],
+    body: [
+      at && at.note ? el('p', { class: 'pc-row__p', text: at.note }) : null,
+      credits ? el('p', { class: 'pc-row__p pc-row__p--m', text: credits }) : null,
+      h.story ? el('p', { class: 'pc-row__p', text: h.story }) : null,
+      ...videoList(h.videos, seenVideos),
+      h.url ? link('복음 자료실에서 보기 ↗', h.url, 'link pc-row__gl') : null,
+    ],
+  };
 }
 
-/** A 「성도들」 chapter on a card: volume and chapter, title (linked), years and its summary. */
-function saintsItem(c) {
-  return el('li', { class: 'pc-att', 'data-focus': `saints:${c.id}` }, [
-    link(`「성도들」 ${c.volume}권 ${c.chapter}장 「${c.titleKo}」`, c.url),
-    c.year ? el('span', { class: 'pc-list__m num', text: formatYear(c.year) }) : null,
-    c.summary ? el('span', { class: 'pc-list__m', text: c.summary }) : null,
-  ]);
+/** A 「성도들」 chapter as a row: volume and chapter with its title, its years; open: the summary and its page. */
+function saintsRow(c, color) {
+  return {
+    title: `「성도들」 ${c.volume}권 ${c.chapter}장 「${c.titleKo}」`, date: c.year ? formatYear(c.year) : '', color, swatch: true,
+    meta: '교회 역사 · 「성도들」', focus: `saints:${c.id}`,
+    body: [
+      c.summary ? el('p', { class: 'pc-row__p', text: c.summary }) : null,
+      c.url ? link('복음 자료실에서 읽기 ↗', c.url, 'link pc-row__gl') : null,
+    ],
+  };
 }
 
-/** The hymns and chapters attached to one event, inside its article (empty: null). */
+/** The hymns and chapters attached to one event, inside its row (empty: null), under the same rule. */
 function attachedEl(title, items) {
   if (!items.length) return null;
   return el('div', { class: 'pc-ev__att' }, [
     el('h5', { class: 'pc-ev__attk', text: title }),
-    el('ul', { class: 'pc-list' }, items),
+    collapsibleList(items, x => x),
   ]);
 }
+
+/** A row's meta for scripture refs: the first two as text, 「외 n」 for the rest (the links are in the body). */
+const refsText = (refs) => (refs && refs.length ? `${refs.slice(0, 2).join(', ')}${refs.length > 2 ? ` 외 ${refs.length - 2}` : ''}` : '');
 
 /**
  * The other names scripture gives the place, one line under the title (d1, in the title's grey):
@@ -322,93 +333,86 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   parts.push(schematicSection(sch, place, store));
   parts.push(proposalsSection(place)); // text only; the map never shows these
 
-  // "이곳에서 받은 계시": the D&C sections whose headings name this place (history filter respected). Each row
-  // opens (<details>) to the section's own event — summary, refs, videos. Per-section events are listed only
-  // here, not again under 경전 사건; sections that are not revelations as such (회의록, 편지, 순교 기록 …) and
-  // the Official Declarations (date = the conference's acceptance) are listed apart under a neutral label.
+  // "이곳에서 받은 계시": the D&C sections whose headings name this place (history filter respected), as rows
+  // (ui/collapse.js: the first 3 open, the rest folded) opening to the section's own event — summary, refs,
+  // videos. Per-section events are listed only here, not again under 경전 사건; sections that are not
+  // revelations as such (회의록, 편지, 순교 기록 …) and the Official Declarations (date = the conference's
+  // acceptance) are listed apart under a neutral label, their rows counted on from the first list's.
   // one video once per card, where it first appears (render order below)
   const seenVideos = new Set();
   const revs = revelationsAt(items.events, placeId);
   if (revs.length) {
     const hist = colorOf.get('history');
+    const histColor = hist ? hist.color : '#A8205E';
     const row = (r) => {
       const e = r.event;
       const vids = r.own ? videoList(e.videos, seenVideos) : [];
-      return el('li', { class: 'pc-rev', 'data-focus': `event:${e.id}` }, [el('details', { class: 'pc-rev__x' }, [
-        el('summary', { class: 'pc-rev__s' }, [
-          el('span', { class: 'pc-rev__t', text: r.label }),
-          el('span', { class: 'pc-rev__d num', text: r.date }),
-          r.note ? el('span', { class: 'pc-rev__k', text: r.note }) : null,
-        ]),
-        el('div', { class: 'pc-rev__b' }, r.own ? [
+      return {
+        title: r.label, date: r.date, meta: r.note || null, color: histColor, focus: `event:${e.id}`,
+        body: r.own ? [
           el('p', { class: 'pc-rev__h', text: e.title.replace(/^교리와 성약 [^—]+— /, '') }),
           eventTextEl(e, people, pickPerson),
           e.refs && e.refs.length > 1 ? el('div', { class: 'pc-refs' }, e.refs.map(x => refEl(x))) : null,
           vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
           relatedPlacesEl(index, e),
-          r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-rev__gl') : null,
+          r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-row__gl') : null,
         ] : [
           el('p', { class: 'pc-rev__h', text: `경전 사건 「${e.title}」에 함께 실려 있습니다.` }),
-          r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-rev__gl') : null,
-        ]),
-      ])]);
+          r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-row__gl') : null,
+        ],
+      };
     };
     const main = revs.filter(r => !r.note), other = revs.filter(r => r.note);
-    const FIRST = 10;
-    const kids = [el('p', { class: 'pc-revs__note', text: `교리와 성약 각 편의 머리말이 받은 곳 또는 기록된 곳으로 이곳을 적은 편입니다. 날짜는 머리말 그대로입니다${other.some(r => r.ref.startsWith('공식')) ? '. 공식 선언은 머리말이 없어, 본문 끝에 적힌 대회 날짜(대회에서 받아들인 날)입니다' : ''}. 편을 누르면 요약이 열립니다.` })];
-    if (main.length) kids.push(el('ol', { class: 'pc-revs' }, main.slice(0, FIRST).map(row)));
-    if (main.length > FIRST) {
-      kids.push(el('details', { class: 'src-more pc-revs__more' }, [
-        el('summary', { class: 'src-more__toggle', text: `나머지 ${main.length - FIRST}편 더 보기` }),
-        el('ol', { class: 'pc-revs' }, main.slice(FIRST).map(row)),
-      ]));
-    }
+    const folded = revs.length > OPEN_FIRST ? ' 접힌 편은 누르면 요약이 열립니다.' : '';
+    const kids = [el('p', { class: 'pc-revs__note', text: `교리와 성약 각 편의 머리말이 받은 곳 또는 기록된 곳으로 이곳을 적은 편입니다. 날짜는 머리말 그대로입니다${other.some(r => r.ref.startsWith('공식')) ? '. 공식 선언은 머리말이 없어, 본문 끝에 적힌 대회 날짜(대회에서 받아들인 날)입니다' : ''}.${folded}` })];
+    if (main.length) kids.push(collapsibleList(main, row, { total: revs.length }));
     if (other.length) {
       if (main.length) kids.push(el('h4', { class: 'pc-revs__sub', text: '그 밖에 이곳을 적은 편' }));
-      kids.push(el('ol', { class: 'pc-revs' }, other.map(row)));
+      kids.push(collapsibleList(other, row, { offset: main.length, total: revs.length }));
     }
     // only non-revelation pieces here (e.g. 카테지: 135편 순교 기록): a neutral title
-    const sec = main.length ? section('이곳에서 받은 계시', kids, revs.length, '계시') : section('이곳을 적은 교리와 성약', kids, revs.length, '교리와 성약');
-    sec.style.setProperty('--c', hist ? hist.color : '#A8205E'); // underline in the 교회 역사 colour
-    parts.push(sec);
+    parts.push(main.length ? section('이곳에서 받은 계시', kids, revs.length, '계시') : section('이곳을 적은 교리와 성약', kids, revs.length, '교리와 성약'));
   }
 
   // Hymns and 「성도들」 chapters (Task 54) show once per card: inside the event they belong to when it is
   // listed here, else in the place's own section below.
+  const colorCode = (id) => { const c = colorOf.get(id); return c ? c.color : '#1B1E23'; };
+  const hymnColor = (link) => colorCode(hymnLinkEra(index, link));
   const attachedShown = new Set();
   const hymnsOf = (e) => (index.hymnsByEvent.get(e.id) || []).filter(h => !attachedShown.has(`hymn:${h.id}`))
-    .map((h) => { attachedShown.add(`hymn:${h.id}`); return hymnItem(h, h.places.find(l => l.eventId === e.id), seenVideos); });
+    .map((h) => { attachedShown.add(`hymn:${h.id}`); return hymnRow(h, h.places.find(l => l.eventId === e.id), seenVideos, colorCode(e.collection)); });
   const saintsOf = (e) => (index.saintsByEvent.get(e.id) || []).filter(c => saintsPasses(c, state) && !attachedShown.has(`saints:${c.id}`))
-    .map((c) => { attachedShown.add(`saints:${c.id}`); return saintsItem(c); });
+    .map((c) => { attachedShown.add(`saints:${c.id}`); return saintsRow(c, colorCode('history')); });
+  // 경전 사건 as rows (ui/collapse.js): collection colour, title, year and refs always shown; open, the text,
+  // 그때의 왕과 선지자, the refs as links, videos, the chapters and hymns of the event and its related places
   const events = narrativeEvents(items.events);
   if (events.length) {
-    parts.push(section('경전 사건', events.map(e => {
+    parts.push(section('경전 사건', collapsibleList(events, (e) => {
       const col = colorOf.get(e.collection);
       const vids = videoList(e.videos, seenVideos);
-      return el('article', { class: 'pc-ev', 'data-focus': `event:${e.id}`, style: `--c:${col ? col.color : '#1B1E23'}` }, [
-        el('div', { class: 'pc-ev__meta' }, [
-          el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
-          el('span', { text: col ? col.nameKo : e.collection }),
-          el('span', { class: 'pc-ev__year num', text: formatYear(e.year, e.circa) }),
-        ]),
-        el('h4', { class: 'pc-ev__title', text: e.title }),
-        eventTextEl(e, people, pickPerson), // F3: the people's names open the person view
-        kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
-        e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
-        vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
-        attachedEl('이 일을 담은 「성도들」', saintsOf(e)),
-        attachedEl('이 일과 함께하는 찬송가', hymnsOf(e)),
-        relatedPlacesEl(index, e),
-      ]);
+      const refs = refsText(e.refs);
+      return {
+        title: e.title, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true, focus: `event:${e.id}`,
+        meta: [el('span', { text: col ? col.nameKo : e.collection }), refs ? el('span', { class: 'pc-row__ref', text: ` · ${refs}` }) : null],
+        body: [
+          eventTextEl(e, people, pickPerson), // F3: the people's names open the person view
+          kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
+          e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
+          vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
+          attachedEl('이 일을 담은 「성도들」', saintsOf(e)),
+          attachedEl('이 일과 함께하는 찬송가', hymnsOf(e)),
+          relatedPlacesEl(index, e),
+        ],
+      };
     }), events.length, '사건'));
   }
 
-  // events pinned where they happened that are about this place too (relatedPlaceIds): title, year and a
-  // link to the place that holds the full event
+  // events pinned where they happened that are about this place too (relatedPlaceIds), as rows: title, year,
+  // where it is pinned and its refs; open, the refs as links and a link to the place that holds the full event
   // an event with no recorded place (placeId null, e.g. 교성 87) is listed too, without a link
   // the link opens the card it is pinned at, scrolled to the event (cardFocus); the href stays for a new tab
   const eventLink = (e, at) => {
-    const a = el('a', { class: 'link', href: `#place=${encodeURIComponent(at.id)}`, text: e.title, 'aria-label': `${e.title} — ${at.nameKo}에서 보기` });
+    const a = el('a', { class: 'link pc-row__gl', href: `#place=${encodeURIComponent(at.id)}`, text: `${at.nameKo}에서 보기 →`, 'aria-label': `${e.title} — ${at.nameKo}에서 보기` });
     a.addEventListener('click', (ev) => {
       if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
       ev.preventDefault();
@@ -419,17 +423,22 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   };
   const elsewhere = relatedEventsAt(index, placeId, state).filter(e => e.placeId === null || index.placeById.has(e.placeId));
   if (elsewhere.length) {
-    parts.push(section('다른 곳에 표시된 관련 사건', el('ul', { class: 'pc-list' }, elsewhere.map((e) => {
+    parts.push(section('다른 곳에 표시된 관련 사건', collapsibleList(elsewhere, (e) => {
       const at = e.placeId === null ? null : index.placeById.get(e.placeId);
-      const year = formatYear(e.year, e.circa);
-      return el('li', { class: 'pc-att' }, [
-        at ? eventLink(e, at) : el('span', { class: 'pc-list__t', text: e.title }),
-        el('span', { class: 'pc-list__m' }, [el('span', { text: `${at ? `${at.nameKo}에서` : '기록된 장소 없음'}${year ? ' · ' : ''}` }), year ? el('span', { class: 'num', text: year }) : null]),
-        e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
-      ]);
-    })), elsewhere.length, '관련 사건'));
+      const col = colorOf.get(e.collection);
+      const refs = refsText(e.refs);
+      return {
+        title: e.title, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true,
+        meta: [el('span', { text: [col ? col.nameKo : e.collection, at ? `${at.nameKo}에 표시` : '기록된 장소 없음'].join(' · ') }), refs ? el('span', { class: 'pc-row__ref', text: ` · ${refs}` }) : null],
+        body: [
+          e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
+          at ? eventLink(e, at) : el('p', { class: 'pc-row__p pc-row__p--m', text: '이 사건은 기록된 장소가 없어 지도에 표시하지 않습니다.' }),
+        ],
+      };
+    }), elsewhere.length, '관련 사건'));
   }
 
+  // 이곳을 지나는 여정: one-line rows that open the journey (nothing to fold: every journey shown, no toggle)
   if (items.journeys.length) {
     parts.push(section('이곳을 지나는 여정', items.journeys.map(j => {
       const col = colorOf.get(j.collection);
@@ -452,11 +461,11 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const placeSaints = [...items.saints, ...items.events.flatMap(e => index.saintsByEvent.get(e.id) || [])]
     .filter((c, i, xs) => xs.indexOf(c) === i && saintsPasses(c, state) && !attachedShown.has(`saints:${c.id}`));
   if (placeSaints.length) {
-    parts.push(section('「성도들」', el('ul', { class: 'pc-list' }, placeSaints.map(saintsItem)), placeSaints.length));
+    parts.push(section('「성도들」', collapsibleList(placeSaints, c => saintsRow(c, colorCode('history'))), placeSaints.length));
   }
   const placeHymns = items.hymns.filter(h => !attachedShown.has(`hymn:${h.id}`));
   if (placeHymns.length) {
-    parts.push(section('찬송가', el('ul', { class: 'pc-list' }, placeHymns.map(h => hymnItem(h, hymnLinkAt(index, h, placeId, state), seenVideos))), placeHymns.length));
+    parts.push(section('찬송가', collapsibleList(placeHymns, (h) => { const at = hymnLinkAt(index, h, placeId, state); return hymnRow(h, at, seenVideos, hymnColor(at)); }), placeHymns.length));
   }
 
   // Place sources + sources of the events and hymns shown above + the selected journey (when it passes here).
