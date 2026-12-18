@@ -230,26 +230,39 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     return personView || { render: () => jd.replaceChildren(detailNote({ status: 'pending' })), clear() {} };
   };
 
-
   // ---------- render ----------
-  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive', 'selectedPersonId', 'personStep'];
+  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive', 'selectedPersonId', 'personStep', 'files'];
   // 'detail' is what this panel shows of it: the open journey's files, else the list boxes' text — detail
   // arriving for a place card leaves the list and the journey (and its video frames) alone
-  // F2 / F4: the journey's metrics and the temples file (search results) arriving draw it again too
   const detailKey = (state) => {
     const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
-    const m = j ? journeyMetrics(j) : null;
-    // F3: the people file (the person card, 「인물」 results and the names in the unplaced events)
-    const extra = `|${m ? m.status : ''}|${templesDoc().status}|${peopleStatus()}`;
-    return (j && journeyDetail ? journeyDetail(j).key : listDetail().key) + extra;
+    return j && journeyDetail ? journeyDetail(j).key : listDetail().key;
   };
+  // 'files' (14): F2 / F4 the journey's metrics and the temples file (search results) arriving draw it again too;
+  // F3 the people file (the person card, 「인물」 results and the names in the unplaced events)
+  const filesKey = (state) => {
+    const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
+    const m = j ? journeyMetrics(j) : null;
+    return `${m ? m.status : ''}|${templesDoc().status}|${peopleStatus()}`;
+  };
+  // Only the 후기의 선지자 / 여성들의 이야기 text arrived (after the first frame), over the plain list: those two
+  // boxes are drawn again in place, not the whole list (review optimization 3c). False when that cannot be done.
+  function refreshBoxes(state, prev, keys) {
+    if (!prev || state.selectedJourneyId || state.selectedPersonId || state.intro || (state.query || '').trim()) return false;
+    if (!keys.every((v, i) => i === 10 || v === prev[i])) return false;
+    const boxes = [['details.prophets', prophetsBox], ['details.women', womenBox]].map(([sel, make]) => [list.querySelector(sel), make]);
+    if (boxes.some(([old]) => !old)) return false;
+    for (const [old, make] of boxes) old.replaceWith(make(state) || '');
+    return true;
+  }
   let last = null;
   function render(state) {
     spend(state); // moved elsewhere: a pick in 후기의 선지자 / 여성들의 이야기 is spent
-    const keys = KEYS.map(k => (k === 'detail' ? detailKey(state) : state[k]));
+    const keys = KEYS.map(k => (k === 'detail' ? detailKey(state) : k === 'files' ? filesKey(state) : state[k]));
     if (last && keys.every((v, i) => v === last[i])) return;
     const prev = last;
     last = keys;
+    if (refreshBoxes(state, prev, keys)) return;
     for (const b of chips) {
       const on = state.collections.has(b.dataset.id);
       b.setAttribute('aria-pressed', String(on));
@@ -258,7 +271,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     // `detail` (10): the 후기의 선지자 / 여성들의 이야기 text arrived after the first frame
     // `queryLive` (11): the results show over an open journey while the search is in use
     // `selectedPersonId` (12): the list, hidden behind a person's card, is drawn again when it closes
-    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12].some(i => prev[i] !== keys[i]);
+    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 14].some(i => prev[i] !== keys[i]);
     // the index's detail: the open journey's, else the open person's (F3; the two are never open together)
     if (state.selectedJourneyId) { if (personView) personView.clear(); journeyView.render(state); }
     else if (state.selectedPersonId) { journeyView.clear({ keep: true }); personDetail().render(state); }

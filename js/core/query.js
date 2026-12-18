@@ -184,8 +184,7 @@ export function mapFilterState(state) {
   return state.queryLive || !state.query ? state : { ...state, query: '' };
 }
 
-function matchesQuery(place, items, query) {
-  const q = normalizeQuery(query);
+function matchesQuery(place, items, query, q = normalizeQuery(query)) {
   if (!q) return true;
   const m = place.modern || {};
   const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, m.note,
@@ -209,16 +208,28 @@ export function includesAtBoundary(s, q) {
 }
 
 export function visiblePlaces(index, ds, state) {
+  const query = state.query || '';
+  const q = normalizeQuery(query); // once, not per place (review optimization 3a)
+  // the map, the list and the counts ask for the same filters on one change: worked out once per filter key
+  const key = `${[...state.collections].sort().join(',')}|${state.yearRange ? state.yearRange.join(',') : ''}|${query}`;
+  let memo = visibleMemo.get(index);
+  if (!memo || memo.ds !== ds) visibleMemo.set(index, memo = { ds, entries: new Map() });
+  const hit = memo.entries.get(key);
+  if (hit) return hit;
   const mapped = [];
   const unmapped = [];
   for (const place of ds.places) {
     const items = placeItems(index, place.id, state);
     if (!linkedCount(items) && !listedOnItsOwn(index, place, state)) continue;
-    if (!matchesQuery(place, items, state.query || '')) continue;
+    if (q && !matchesQuery(place, items, query, q)) continue;
     (place.coord ? mapped : unmapped).push(place);
   }
-  return { mapped, unmapped };
+  const out = Object.freeze({ mapped: Object.freeze(mapped), unmapped: Object.freeze(unmapped) });
+  memo.entries.set(key, out);
+  if (memo.entries.size > 8) memo.entries.delete(memo.entries.keys().next().value); // the oldest goes
+  return out;
 }
+const visibleMemo = new WeakMap(); // index → {ds, entries: filter key → result}
 
 /**
  * How many places the 장소 list holds under `state` (on the map and 위치 미상): the one number every place

@@ -329,3 +329,13 @@ test('on disk: BC 1000–500 shows no 교회 역사 place that only a hymn link 
   }
   for (const id of ['chicago', 'berlin', 'oberndorf-at', 'ensign-peak-ut', 'nauvoo-il']) assert.ok(!shown.includes(id), id);
 });
+
+test('visiblePlaces: worked out once per filter key (the map, the list and the counts ask alike), frozen', () => {
+  const idx = buildIndex(ds);
+  const st = (o = {}) => ({ collections: new Set(['ot', 'nt']), yearRange: null, query: '', ...o });
+  const a = visiblePlaces(idx, ds, st());
+  assert.equal(visiblePlaces(idx, ds, st({ collections: new Set(['nt', 'ot']) })), a); // same eras, a new Set
+  assert.notEqual(visiblePlaces(idx, ds, st({ query: 'jeru' })), a);
+  assert.notEqual(visiblePlaces(idx, ds, st({ yearRange: [-1500, -1200] })), a);
+  assert.ok(Object.isFrozen(a) && Object.isFrozen(a.mapped));
+});
