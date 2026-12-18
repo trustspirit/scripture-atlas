@@ -226,7 +226,9 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     html.classList.toggle('surface-instant', initial);
     if (prev === 'schematic' && s.surface !== 'schematic' && !seenIntro()) rememberIntro();
     if (s.surface === 'schematic') view.render();
-    else map.resize();
+    // at startup the map was just made at its container's size, and main.js's ResizeObserver follows the
+    // container: a resize here only forced a layout in the middle of boot (~130 ms on a slow phone)
+    else if (!initial) map.resize();
     if (initial) return;
     const midway = s.surface !== 'schematic' ? plateMidway() : null; // read before stopZoom cancels it
     stopZoom();
