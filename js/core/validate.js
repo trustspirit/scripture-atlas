@@ -339,6 +339,10 @@ export function validate(ds) {
         if (!e) errs.push(`unknown event: ${hp.eventId} in hymn ${h.id}`);
         else if (e.placeId !== hp.placeId) errs.push(`hymn ${h.id}: event ${hp.eventId} is not at ${hp.placeId}`);
         else if (hp.era !== undefined && hp.era !== e.collection) errs.push(`hymn ${h.id}: era ${hp.era} differs from event ${hp.eventId}`);
+        if (hp.year !== undefined) errs.push(`hymn ${h.id}: a link to event ${hp.eventId} takes the event's years`);
+      } else {
+        // the year the hymn was written, sung or inspired here: the year filter needs it (review fix, Task 54)
+        checkYears(errs, `hymn ${h.id} at ${hp.placeId}`, hp.year);
       }
     });
     const n = h.numbers;

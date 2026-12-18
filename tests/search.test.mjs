@@ -15,7 +15,7 @@ const ds = {
     { id: 'j2', collection: 'ot', year: [-445, -444], title: '느헤미야의 예루살렘 귀환', stops: [{ placeId: 'jerusalem' }, { placeId: 'rome' }] },
   ],
   saints: [{ id: 's1', volume: 4, chapter: 15, titleKo: '영원한 성약', year: [1840, 1841], placeIds: ['jerusalem'] }],
-  hymns: [{ id: 'h1', titleKo: '예루살렘 찬가', titleEn: 'Jerusalem', numbers: { ko: 16 }, places: [{ placeId: 'jerusalem', kind: 'setting' }] }],
+  hymns: [{ id: 'h1', titleKo: '예루살렘 찬가', titleEn: 'Jerusalem', numbers: { ko: 16 }, places: [{ placeId: 'jerusalem', kind: 'setting', year: [45, 45] }] }],
 };
 const all = new Set(['ot', 'nt', 'bom', 'history']);
 const st = (o = {}) => ({ collections: all, yearRange: null, query: '', ...o });

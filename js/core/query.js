@@ -4,7 +4,7 @@
 // to the cards of their era, not collections of their own:
 // - a hymn's link to a place (`places[]`) may name the event it belongs to (`eventId`); the link then shows
 //   inside that event on the place card and has the event's era and years. A link with no event has its
-//   own `era` (교회 역사 when unset: where a hymn was written or sung).
+//   own `era` (교회 역사 when unset: where a hymn was written or sung) and `year` ([start, end]).
 // - a 「성도들」 chapter is 교회 역사. It shows inside the events whose own sources cite it (`eventIds`), and on
 //   the cards of its places (`placeIds`).
 import { normalizeQuery, refMatches } from './aliases.js';
@@ -97,10 +97,16 @@ function overlaps(year, range) {
 const passes = (collection, year, state) =>
   state.collections.has(collection) && overlaps(year, state.yearRange);
 
-/** A hymn's place link passes the filters: its event does (era and years), or its own era is on. */
+/**
+ * A hymn's place link passes the filters: its era is on and its years (its event's, or its own) are in the era
+ * chosen. A link with no event and no year stays out while a year range is chosen: it must not show up in
+ * every era.
+ */
 export function hymnLinkPasses(index, link, state) {
   const e = link.eventId ? index.eventById.get(link.eventId) : null;
-  return e ? passes(e.collection, e.year, state) : passes(hymnLinkEra(index, link), null, state);
+  if (e) return passes(e.collection, e.year, state); // as its event shows
+  if (!link.year && state.yearRange) return false;
+  return passes(hymnLinkEra(index, link), link.year, state);
 }
 
 /** A 「성도들」 chapter passes the filters: 교회 역사 is on and its years are in the era chosen. */

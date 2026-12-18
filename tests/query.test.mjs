@@ -49,10 +49,10 @@ test('coord null places only in unmapped; unlinked places hidden', () => {
   assert.ok(!ids(r.mapped).includes('lonely'));
 });
 
-test('yearRange filters events; hymns pass any range', () => {
+test('yearRange filters events; a hymn link with no event and no year stays out of any era', () => {
   const idx = buildIndex(ds);
   const r = visiblePlaces(idx, ds, st({ yearRange: [-1500, -1200] }));
-  assert.deepEqual(ids(r.mapped), ['rome', 'sinai']);
+  assert.deepEqual(ids(r.mapped), ['sinai']); // rome is named only by an undated hymn link
   assert.deepEqual(placeItems(idx, 'sinai', st({ yearRange: [-1500, -1200] })).events.map(e => e.id), ['e-exo']);
   assert.deepEqual(placeItems(idx, 'jerusalem', st({ yearRange: [-1500, -1200] })).events, []);
 });
@@ -199,8 +199,8 @@ test('search matches hymn titles (Korean, English) and Korean hymn numbers of hy
   const idx116 = buildIndex(d116);
   assert.deepEqual(ids(visiblePlaces(idx116, d116, st({ query: '16장' })).mapped), []);
   assert.deepEqual(ids(visiblePlaces(idx116, d116, st({ query: '116장' })).mapped), ['sinai']);
-  // Hymns ignore the era, but the 찬송가 chip turned off hides the match.
-  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', yearRange: [-1000, -900] })).mapped), ['sinai']);
+  // An undated hymn link stays out of an era chosen; its era (교회 역사) turned off hides the match.
+  assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', yearRange: [-1000, -900] })).mapped), []);
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: '두려울 것', collections: new Set(['ot']) })).mapped), []);
 });
 
@@ -236,7 +236,7 @@ const eraDs = {
   ],
   journeys: [],
   hymns: [
-    { id: 'far-away', titleKo: '저 멀리', places: [{ placeId: 'st-george', kind: 'written', era: 'history' }, { placeId: 'bethlehem', kind: 'setting', eventId: 'birth' }] },
+    { id: 'far-away', titleKo: '저 멀리', places: [{ placeId: 'st-george', kind: 'written', era: 'history', year: [1869, 1869] }, { placeId: 'bethlehem', kind: 'setting', eventId: 'birth' }] },
     { id: 'wayfaring', titleKo: '나그네', places: [{ placeId: 'carthage', kind: 'history', eventId: 'martyrdom' }] },
   ],
   saints: [{ id: 'c1', year: [1844, 1844], placeIds: ['nauvoo'], eventIds: ['martyrdom'] }],
@@ -304,4 +304,28 @@ test('on disk: hymns and 「성도들」 chapters are attached to events at thei
   }
   for (const c of d.saints) for (const id of c.eventIds || []) assert.equal(idx.eventById.get(id).collection, 'history', `${c.id}: ${id}`);
   assert.ok(d.saints.some(c => (c.eventIds || []).length), 'chapters are attached to events');
+});
+
+test('a hymn link with no event keeps to its own years; with none it stays out of any era chosen', () => {
+  const idx = buildIndex(eraDs);
+  const inRange = (range) => placeItems(idx, 'st-george', st({ yearRange: range })).hymns.map(h => h.id);
+  assert.deepEqual(inRange([1860, 1870]), ['far-away']);
+  assert.deepEqual(inRange([-1000, -500]), []);
+  assert.deepEqual(inRange([1900, 2000]), []);
+  const undated = buildIndex({ ...eraDs, hymns: [{ id: 'u', places: [{ placeId: 'st-george', kind: 'written', era: 'history' }] }] });
+  assert.deepEqual(placeItems(undated, 'st-george', st()).hymns.map(h => h.id), ['u']); // no era chosen: shown
+  assert.deepEqual(placeItems(undated, 'st-george', st({ yearRange: [1800, 2000] })).hymns, []);
+});
+
+test('on disk: BC 1000–500 shows no 교회 역사 place that only a hymn link names', () => {
+  const d = loadAllFromDisk('.');
+  const idx = buildIndex(d);
+  const state = st({ yearRange: [-1000, -500] });
+  const { mapped, unmapped } = visiblePlaces(idx, d, state);
+  const shown = [...mapped, ...unmapped].map(p => p.id);
+  // a hymn shows in BC 1000–500 only inside an event of those years, never by a link of its own
+  for (const id of shown) {
+    for (const h of placeItems(idx, id, state).hymns) assert.ok(hymnLinkAt(idx, h, id, state).eventId, `${h.id} at ${id}`);
+  }
+  for (const id of ['chicago', 'berlin', 'oberndorf-at', 'ensign-peak-ut', 'nauvoo-il']) assert.ok(!shown.includes(id), id);
 });

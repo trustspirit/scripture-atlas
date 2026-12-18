@@ -140,7 +140,7 @@ test('hymn videos: official channels only', () => {
 test('invalid hymn kind', () => {
   const h = { id: 'h1', titleKo: '', titleEn: '', numbers: {}, author: '', places: [{ placeId: 'p1', kind: 'sung', note: '' }], story: '', sources: src };
   assert.ok(has(validate(ds({ hymns: [h] })), 'invalid kind: sung in hymn h1'));
-  const ok = { ...h, places: ['written', 'setting', 'history'].map(kind => ({ placeId: 'p1', kind, note: '' })) };
+  const ok = { ...h, places: ['written', 'setting', 'history'].map(kind => ({ placeId: 'p1', kind, note: '', year: [1846, 1846] })) };
   assert.ok(!validate(ds({ hymns: [ok] })).some(e => e.includes('hymn h1')));
 });
 
@@ -366,14 +366,18 @@ test('a hymn link names an event at its own place, or an era; never both disagre
   const h = (link) => ({ id: 'h1', titleKo: '', titleEn: '', numbers: { ko: 1 }, places: [{ placeId: 'p1', kind: 'history', ...link }], sources: src });
   const errs = (link) => validate(ds({ hymns: [h(link)] })).filter(e => e.includes('hymn h1'));
   assert.deepEqual(errs({ eventId: 'e1' }), []);
-  assert.deepEqual(errs({ era: 'history' }), []);
+  assert.deepEqual(errs({ era: 'history', year: [1846, 1846] }), []);
   assert.deepEqual(errs({ eventId: 'e1', era: 'nt' }), []);
+  // a link with no event carries its own years (the year filter needs them); one with an event takes the event's
+  assert.ok(has(errs({ era: 'history' }), 'invalid year in hymn h1 at p1'));
+  assert.ok(has(errs({ era: 'history', year: [1900, 1850] }), 'year start after end in hymn h1 at p1'));
+  assert.ok(has(errs({ eventId: 'e1', year: [30, 30] }), "hymn h1: a link to event e1 takes the event's years"));
   assert.ok(has(errs({ eventId: 'nope' }), 'unknown event: nope in hymn h1'));
-  assert.ok(has(errs({ era: 'hymns' }), 'invalid era: hymns in hymn h1'));
+  assert.ok(has(errs({ era: 'hymns', year: [1846, 1846] }), 'invalid era: hymns in hymn h1'));
   assert.ok(has(errs({ eventId: 'e1', era: 'ot' }), 'hymn h1: era ot differs from event e1'));
   const other = validate(ds({ places: [place(), place({ id: 'p2' })], hymns: [{ ...h({ eventId: 'e1' }), places: [{ placeId: 'p2', kind: 'history', eventId: 'e1' }] }] }));
   assert.ok(has(other, 'hymn h1: event e1 is not at p2'));
-  assert.deepEqual(errs({ kind: 'inspired', era: 'history' }), []); // 영감을 받은 곳 (높은 산 언덕 위 → 엔사인피크)
+  assert.deepEqual(errs({ kind: 'inspired', era: 'history', year: [1853, 1853] }), []); // 영감을 받은 곳 (높은 산 언덕 위 → 엔사인피크)
 });
 
 test('hymn numbers: Korean, HFHC or English hymnbook, positive integers', () => {
