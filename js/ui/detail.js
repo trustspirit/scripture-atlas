@@ -60,20 +60,21 @@ function schematicSection(sch, place, store) {
 
 /**
  * "학자들의 여러 제안" (Task 23): scholars' proposed real-world locations for a Book of Mormon place, text only.
- * Opens with the Church's statement of neutrality (verbatim, linked); rows are model → location → sources,
- * never ranked (가나다순) and never drawn on the map.
+ * Opens with the Church's statement of neutrality (verbatim, linked); rows are never ranked (가나다순) and never
+ * drawn on the map. Each is a row (ui/collapse.js): model and by whom always shown; open, the location and its
+ * sources. The rule counts the rows of every feature group together (the first 3 open, the rest folded).
  */
 export function proposalsSection(place) {
   const groups = proposalGroups(place);
   if (!groups.length) return null;
-  const row = (x) => el('li', { class: 'pc-prop' }, [
-    el('p', { class: 'pc-prop__m' }, [
-      el('span', { class: 'pc-prop__model', text: x.model }),
-      x.by ? el('span', { class: 'pc-prop__by', text: x.by }) : null,
-    ]),
-    el('p', { class: 'pc-prop__loc' }, [el('span', { class: 'pc-prop__arrow', text: '→ ', 'aria-hidden': 'true' }), el('span', { text: x.locationKo })]),
-    el('ul', { class: 'pc-prop__src' }, x.sources.map(s => el('li', {}, [link(s.label, s.url)]))),
-  ]);
+  const total = groups.reduce((n, g) => n + g.rows.length, 0);
+  const row = (x) => ({
+    title: x.model, meta: x.by || null, color: 'var(--ink)', cls: 'pc-prop',
+    body: [
+      el('p', { class: 'pc-prop__loc' }, [el('span', { class: 'pc-prop__arrow', text: '→ ', 'aria-hidden': 'true' }), el('span', { text: x.locationKo })]),
+      el('ul', { class: 'pc-prop__src' }, x.sources.map(s => el('li', {}, [link(s.label, s.url)]))),
+    ],
+  });
   const kids = [
     el('div', { class: 'pc-props__church' }, [
       el('p', { class: 'pc-props__q', text: `“${CHURCH_GEOGRAPHY.quote}”` }),
@@ -82,12 +83,13 @@ export function proposalsSection(place) {
     el('p', { class: 'pc-props__frame', text: PROPOSALS_FRAME }),
     place.proposalsNote ? el('p', { class: 'pc-props__frame', text: place.proposalsNote }) : null,
   ];
+  let offset = 0;
   for (const g of groups) {
     if (g.feature) kids.push(el('h4', { class: 'pc-props__sub', text: g.feature }));
-    kids.push(el('ol', { class: 'pc-props' }, g.rows.map(row)));
+    kids.push(collapsibleList(g.rows, row, { offset, total }));
+    offset += g.rows.length;
   }
-  const count = groups.reduce((n, g) => n + g.rows.length, 0);
-  return section('학자들의 여러 제안', kids, count, '학자 제안');
+  return section('학자들의 여러 제안', kids, total, '학자 제안');
 }
 
 const CERTAINTY_BADGE = { probable: '추정 위치', unknown: '위치 미상' };
@@ -392,7 +394,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
       const vids = videoList(e.videos, seenVideos);
       const refs = refsText(e.refs);
       return {
-        title: e.title, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true, focus: `event:${e.id}`,
+        title: e.title, heading: 4, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true, focus: `event:${e.id}`,
         meta: [el('span', { text: col ? col.nameKo : e.collection }), refs ? el('span', { class: 'pc-row__ref', text: ` · ${refs}` }) : null],
         body: [
           eventTextEl(e, people, pickPerson), // F3: the people's names open the person view
@@ -428,7 +430,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
       const col = colorOf.get(e.collection);
       const refs = refsText(e.refs);
       return {
-        title: e.title, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true,
+        title: e.title, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true, focus: `related:${e.id}`,
         meta: [el('span', { text: [col ? col.nameKo : e.collection, at ? `${at.nameKo}에 표시` : '기록된 장소 없음'].join(' · ') }), refs ? el('span', { class: 'pc-row__ref', text: ` · ${refs}` }) : null],
         body: [
           e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,

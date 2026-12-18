@@ -240,12 +240,7 @@ a.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .pc-props__cite { display: inline-block; margin-top: 4px; font-size: 13px; }
 .pc-props__frame { margin: 0 0 8px; font-size: 13.5px; line-height: 1.6; color: var(--grey); }
 .pc-props__sub { margin: 14px 0 4px; font-size: 13px; font-weight: 800; color: var(--grey); }
-.pc-props { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--hair); }
-.pc-prop { padding: 9px 0; border-bottom: 1px solid var(--hair); }
-.pc-prop__m { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 0; }
-.pc-prop__model { font-size: 14.5px; font-weight: 800; }
-.pc-prop__by { font-size: 13px; color: var(--grey); }
-.pc-prop__loc { margin: 3px 0 0; font-size: 15px; line-height: 1.6; }
+.pc-prop__loc { margin: 0; font-size: 15px; line-height: 1.6; }
 .pc-prop__arrow { color: var(--grey); }
 .pc-prop__src { margin: 4px 0 0; padding: 0; list-style: none; font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
 .pc-journey { display: grid; grid-template-columns: 10px 1fr auto; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 6px 12px;
@@ -265,6 +260,8 @@ a.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .pc-row__t { font-size: 15px; font-weight: 700; line-height: 1.45; justify-self: start; border-bottom: 1.5px solid var(--c, #A8205E); }
 .pc-row__t::before { content: '+'; display: inline-block; width: 1.1em; font-weight: 500; color: var(--grey); }
 .pc-row__x[open] > .pc-row__s .pc-row__t::before { content: '−'; }
+/* an event row's title stays a heading (h4) for screen readers, drawn as the plain row title */
+.pc-row__h { margin: 0; font: inherit; justify-self: start; }
 .pc-row__d { font-size: 13.5px; color: var(--grey); text-align: right; white-space: nowrap; }
 .pc-row__k { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; font-size: 12.5px; font-weight: 700; color: var(--grey); padding-left: 1.25em; }
 .pc-row__k .sw { margin-right: 6px; }

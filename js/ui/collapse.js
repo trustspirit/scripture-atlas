@@ -15,12 +15,14 @@ export const openByDefault = (i, n) => n <= OPEN_FIRST || i < OPEN_FIRST;
  * One row: `<tag class="pc-row …" data-focus style="--c"> <details> <summary>…</summary> <div>body</div>`.
  * `title`: the row's name (text); `date`: right-aligned (text, may be empty); `meta`: the line under it (nodes or
  * text); `color`: its collection colour (the title's underline and the meta's swatch); `body`: nodes shown when
- * open; `focus`: the `data-focus` key a search pick or a deep link scrolls to (main.js cardFocus).
+ * open; `focus`: the `data-focus` key a search pick or a deep link scrolls to (main.js cardFocus); `heading`: a
+ * level (e.g. 4) for a row whose title is a heading of the card (an event), so screen readers still list it.
  */
-export function collapsibleRow({ title, date = '', meta = null, color = null, swatch = false, body = [], focus = null, open = true, cls = '', tag = 'li' }) {
+export function collapsibleRow({ title, date = '', meta = null, color = null, swatch = false, body = [], focus = null, open = true, cls = '', tag = 'li', heading = 0 }) {
   const metaKids = [].concat(meta || []).filter(Boolean);
+  const t = el('span', { class: 'pc-row__t', text: title });
   const summary = el('summary', { class: 'pc-row__s' }, [
-    el('span', { class: 'pc-row__t', text: title }),
+    heading ? el(`h${heading}`, { class: 'pc-row__h' }, [t]) : t,
     date ? el('span', { class: 'pc-row__d num', text: date }) : null,
     metaKids.length || swatch ? el('span', { class: 'pc-row__k' }, [
       swatch && color ? el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }) : null,

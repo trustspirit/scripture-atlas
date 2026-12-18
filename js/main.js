@@ -399,13 +399,15 @@ async function boot() {
       const top = was ? was.scrollTop : 0;
       // rows the reader opened or folded while the detail was on its way stay so when it lands (fix-wave m4)
       const opened = was ? rowStates(was) : null;
+      // the keyboard focus was in the card (the row a pick went to, a control the reader was on): it comes back
+      // to the focus row after the redraw; focus anywhere else (the search box, the map) is left where it is
+      const focusIn = !!was && was.contains(document.activeElement);
       const detail = detailOf(cardFiles(state));
       renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch, detail, people: people(), showPlace: (id) => { if (mapReady) showLinkedPlace(id, 600); } });
       if (was) {
         const card = drawer.querySelector('.drawer__card');
-        const lost = !document.activeElement || document.activeElement === document.body;
         if (card) { restoreRows(card, opened); card.scrollTop = top; }
-        if (card && state.cardFocus && state.cardFocus === focusDone) markFocus(card, state.cardFocus, lost);
+        if (card && state.cardFocus && state.cardFocus === focusDone) markFocus(card, state.cardFocus, focusIn);
       }
       if (placeChanged) {
         const card = drawer.querySelector('.drawer__card');
