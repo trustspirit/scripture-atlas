@@ -1,8 +1,10 @@
 // Pure journey geometry helpers (no DOM).
 import { smoothPath, smoothPathKnots, pathLength, unwrapLngs } from './path.js';
 import { minZoomOf } from './symbols.js';
+import { runVehicles, runHowKo, vehicleRows } from './vehicles.js';
 
-const MODES = ['land', 'sea', 'river'];
+// air (Task 61): a leg flown, drawn as its own thin line
+export const MODES = ['land', 'sea', 'river', 'air'];
 
 function stopPlace(stop, placeById) {
   const place = placeById.get(stop.placeId);
@@ -31,33 +33,41 @@ export function legModeRuns(stop, { open = false } = {}) {
   return runs;
 }
 
-const HOW_KO = { land: '걸어서', sea: '배로', river: '강으로' };
+/** The vehicle of each mode run of a stop's leg (core/vehicles.js; 'unknown' where none is recorded). */
+export function legVehicles(stop, { open = false } = {}) {
+  return runVehicles(stop, legModeRuns(stop, { open }));
+}
 
 /**
- * How a leg was travelled, in Korean and in travel order: "걸어서", "배로", "배로·걸어서".
- * In a mixed leg a river span reads as "배로" too (by boat), and repeats collapse. A stop with
- * neither `mode` nor `modes` gives "" (how the journey was made is not recorded; drawn as land).
+ * How a leg was travelled, in Korean and in travel order: "열차로", "배로·육로로", "증기선으로·역마차로".
+ * A run with a recorded `vehicle` reads by it; otherwise by its mode, and an unknown land run is only
+ * "육로로" — never "걸어서", which only a recorded walk says (Task 61). In a mixed leg a river run reads as
+ * "배로" too, and repeats collapse. A stop with no `mode`, `modes` or `vehicle` gives "" (not recorded).
  */
 export function legHowKo(stop, { open = false } = {}) {
-  if (stop.mode === undefined && stop.modes === undefined) return '';
+  if (stop.mode === undefined && stop.modes === undefined && stop.vehicle === undefined) return '';
   const runs = legModeRuns(stop, { open });
-  const words = runs.map(m => (runs.length > 1 && m === 'river' ? '배로' : HOW_KO[m]));
+  const vs = runVehicles(stop, runs);
+  if (stop.mode === undefined && stop.modes === undefined && vs.every(v => v === 'unknown')) return '';
+  const words = runs.map((m, k) => runHowKo(vs[k], m, { mixed: runs.length > 1 }));
   return words.filter((w, i) => w !== words[i - 1]).join('·');
 }
 
 /**
  * Smooths one leg as a whole, then cuts it at the waypoints where the mode changes. Returns the
- * parts in order, each {mode, coords}.
+ * parts in order, each {mode, vehicle, coords}; `vehicles` has one entry per mode run.
  */
-function legParts(points, modes) {
+function legParts(points, modes, vehicles = []) {
   const { coords, knots } = smoothPathKnots(points);
   const parts = [];
   let start = 0;
+  let run = 0;
   for (let k = 1; k <= modes.length; k++) {
     if (k < modes.length && modes[k] === modes[start]) continue;
     const c = coords.slice(knots[start], knots[k] + 1);
-    if (c.length >= 2) parts.push({ mode: modes[start], coords: c });
+    if (c.length >= 2) parts.push({ mode: modes[start], vehicle: vehicles[run] || 'unknown', coords: c });
     start = k;
+    run++;
   }
   return parts;
 }
@@ -106,7 +116,7 @@ export function journeySegments(journey, placeById) {
       from, to, index: i, toIndex: i + 1, open: false,
       // legApproximate: no source gives the way, so the line is only a rough guess (Task 45 review)
       dashed: unsure(from, stops[i]) || unsure(to, stops[i + 1]) || stops[i].legApproximate === true,
-      parts: legParts(points, spanModes(stops[i], points.length - 1)),
+      parts: legParts(points, spanModes(stops[i], points.length - 1), legVehicles(stops[i])),
     });
   }
   const last = stops.length - 1;
@@ -115,7 +125,7 @@ export function journeySegments(journey, placeById) {
     const points = unwrap([end.coord, ...viaOf(stops[last])]);
     legs.push({
       from: end, to: null, index: last, toIndex: last, open: true, dashed: unsure(end, stops[last]),
-      parts: legParts(points, spanModes(stops[last], points.length - 1)),
+      parts: legParts(points, spanModes(stops[last], points.length - 1), legVehicles(stops[last], { open: true })),
     });
   }
   const segments = [];
@@ -133,7 +143,7 @@ export function journeySegments(journey, placeById) {
     leg.parts.forEach((p, k) => { p.km = pathLength(p.coords); if (p.km > leg.parts[longest].km) longest = k; });
     leg.parts.forEach((p, k) => segments.push({
       from: leg.from, to: leg.to, index: leg.index, toIndex: leg.toIndex, dashed: leg.dashed, open: leg.open,
-      mode: p.mode, coords: p.coords, part: k, parts: leg.parts.length, arrow: k === longest, back, pass, loose,
+      mode: p.mode, vehicle: p.vehicle, coords: p.coords, part: k, parts: leg.parts.length, arrow: k === longest, back, pass, loose,
     }));
   }
   return segments;
@@ -141,7 +151,7 @@ export function journeySegments(journey, placeById) {
 
 /** GeoJSON properties shared by the drawn route and the animated progress lines. */
 export const segmentProps = (seg) => ({
-  dashed: seg.dashed, index: seg.index, toIndex: seg.toIndex, mode: seg.mode, open: seg.open, arrow: seg.arrow, back: seg.back, pass: seg.pass || 0,
+  dashed: seg.dashed, index: seg.index, toIndex: seg.toIndex, mode: seg.mode, vehicle: seg.vehicle || 'unknown', open: seg.open, arrow: seg.arrow, back: seg.back, pass: seg.pass || 0,
   loose: !!seg.loose,
 });
 
@@ -252,7 +262,8 @@ export function mergeBadges(badges) {
 export const ROUTE_NOTE = '경로는 대략적인 묘사입니다.';
 
 /**
- * Legend rows ({kind: land|sea|dashed|trail|unknown|loose|alt, label}) and note for a journey's drawn route, shown
+ * Legend rows ({kind: land|sea|dashed|rail|air|trail|unknown|loose|alt, label}, then {kind: 'mark', mark, label}
+ * for the vehicles recorded on the drawn legs) and note for a journey's drawn route, shown
  * in the journey panel header and the player header (not over the map). `segs` = journeySegments();
  * `crossing` adds the sea crossing drawn only as a picture. Null when nothing is drawn.
  */
@@ -263,14 +274,20 @@ export function routeKey(journey, segs, { crossing = false } = {}) {
     return { rows, note: '개략도 · 본문 해석' };
   }
   if (!segs.length) return null;
+  const train = (s) => s.mode === 'land' && s.vehicle === 'train';
   const rows = [
-    [segs.some(s => s.mode === 'land' && !s.dashed), 'land', '육로'],
-    [segs.some(s => s.mode !== 'land'), 'sea', '뱃길'],
+    [segs.some(s => s.mode === 'land' && !s.dashed && !train(s)), 'land', '육로'],
+    [segs.some(s => s.mode === 'sea' || s.mode === 'river'), 'sea', '뱃길'],
     [segs.some(s => s.mode === 'land' && s.dashed), 'dashed', '불확실 · 길 미상'],
+    // Task 61: a railway (thin line with ticks) and a flight (thin long dashes)
+    [segs.some(train), 'rail', '철도 · 열차'],
+    [segs.some(s => s.mode === 'air'), 'air', '항공 · 비행기'],
     [crossing, 'unknown', '경로 미상 (그림으로만)'],
     [journey.orderApproximate === true, 'loose', '순서는 대략적'],
     [alternateFeatures(journey).length > 0, 'alt', '다른 학설 경로'],
   ].filter(r => r[0]).map(([, kind, label]) => ({ kind, label }));
+  // the marks the player leaves (footprints, hoof prints, ruts) and the ship, for the vehicles recorded
+  for (const r of vehicleRows(segs.map(s => s.vehicle))) rows.push({ kind: 'mark', mark: r.mark, label: r.label });
   return { rows, note: ROUTE_NOTE };
 }
 
@@ -278,10 +295,10 @@ export function routeKey(journey, segs, { crossing = false } = {}) {
  * Shared legs: a stop with `legOf: {journey, from}` travels the same leg as another journey does, from the
  * place `from` (this stop's own place) to the same next place — e.g. the 아브라함서 journey and the 창세기 one
  * from 우르 to 하란. The leg is found by its places, not by position, so stops added to the other journey
- * do not shift it. The route (`via`, `mode`, `modes`) is kept once, in the other journey, and copied in at
+ * do not shift it. The route (`via`, `mode`, `modes`, `vehicle`) is kept once, in the other journey, and copied in at
  * load time.
  */
-const ROUTE_KEYS = ['via', 'mode', 'modes'];
+const ROUTE_KEYS = ['via', 'mode', 'modes', 'vehicle'];
 
 /** The stop of `other` that starts the leg placeId → nextPlaceId (null next: a journey's last stop). */
 function legStop(other, placeId, nextPlaceId) {

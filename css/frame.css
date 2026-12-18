@@ -54,10 +54,14 @@ a { color: inherit; }
 .ln { display: inline-block; width: 24px; height: 0; border-top: 3px solid var(--c, var(--ink)); vertical-align: middle; }
 .ln--dashed { border-top-style: dashed; }
 .ln--sea { border-top: 4px dotted var(--c, var(--ink)); }
+/* Task 61: railway (a thin line crossed by ticks, the engraved sign) and flight (thin long dashes) */
+.ln--rail { height: 9px; border-top: 0; background: linear-gradient(var(--c, var(--ink)), var(--c, var(--ink))) center / 100% 1.5px no-repeat, repeating-linear-gradient(90deg, var(--c, var(--ink)) 0 1.5px, transparent 1.5px 6px); }
+.ln--air { border-top: 1.5px dashed var(--c, var(--ink)); }
 /* route legend + note in the journey panel and player headers (js/ui/routekey.js) */
 .route-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 8px 0 0; font-size: 12.5px; line-height: 1.4; color: var(--grey); }
 .route-key__r { display: inline-flex; align-items: center; gap: 6px; color: var(--ink); font-weight: 600; white-space: nowrap; }
 .route-key .ln { width: 22px; }
+.route-key__mk { flex: none; display: block; }
 .ln--faint { opacity: 0.55; }
 /* Task 17: alternate route (thin faint dots) */
 .ln--alt { border-top: 2px dotted var(--c, var(--ink)); opacity: 0.6; }

@@ -1,6 +1,8 @@
-// Map icons drawn in code: the place symbols (js/core/glyphs.js), footprints, vessels, direction chevrons
+// Map icons drawn in code: the place symbols (js/core/glyphs.js), footprints, hoof prints and ruts, vessels and
+// the other travellers (js/core/vehicles.js), direction chevrons
 // and stop badges, registered on demand through `styleimagemissing`.
 import { VESSELS, drawVesselCanvas } from '../core/vessel.js';
+import { GLYPHS, drawGlyphCanvas } from '../core/vehicles.js';
 import { symbolParts, paintParts, SYMBOL_BOX, INK } from '../core/glyphs.js';
 
 // ---- icons drawn in code (registered on demand through `styleimagemissing`) ----
@@ -63,6 +65,20 @@ function drawIcon(name) {
       const [vk, face] = kind.split('-');
       const v = VESSELS[vk];
       return canvasImage(v.w, v.h, g => drawVesselCanvas(g, vk, face, color));
+    }
+    // Task 61: hoof prints and wheel ruts (journey colour), train/car/plane side views and the dot (ink)
+    case 'hoof':
+    case 'rut':
+    case 'dot':
+      return canvasImage(GLYPHS[kind].w, GLYPHS[kind].h, g => drawGlyphCanvas(g, kind, color, INK));
+    case 'train-L':
+    case 'train-R':
+    case 'car-L':
+    case 'car-R':
+    case 'plane-L':
+    case 'plane-R': {
+      const [gk, face] = kind.split('-');
+      return canvasImage(GLYPHS[gk].w, GLYPHS[gk].h, g => drawGlyphCanvas(g, gk, color, INK, face));
     }
     case 'arrow':
       return canvasImage(14, 14, g => {

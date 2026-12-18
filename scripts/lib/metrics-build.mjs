@@ -62,6 +62,20 @@ export function climb(elevations, threshold = 10) {
 }
 
 /**
+ * climb() over only the samples where `counts[i]` is true (Task 61: the parts of a leg travelled on the
+ * ground): each unbroken stretch of counted samples is climbed on its own and the stretches are summed, so a
+ * train or sea part in between adds nothing.
+ */
+export function climbWhere(elevations, counts, threshold = 10) {
+  let ascent = 0, descent = 0;
+  let run = [];
+  const flush = () => { const c = climb(run, threshold); ascent += c.ascent; descent += c.descent; run = []; };
+  (elevations || []).forEach((m, i) => { if (counts[i]) run.push(m); else if (run.length) flush(); });
+  flush();
+  return { ascent, descent };
+}
+
+/**
  * Moving average over `radius` neighbours on each side (the window shrinks at the ends). Used before
  * climb(): a drawn route crosses every gully a real road would go round, so the raw DEM series would
  * pile up metres of climb that no traveller made; a few km of smoothing keeps the real relief (an

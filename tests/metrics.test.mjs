@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
-  haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY,
+  haversineKm, polylineKm, resample, climb, climbWhere, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY,
 } from '../scripts/lib/metrics-build.mjs';
 import { journeyMetricsOf, kmLabel, climbLabel, legFrom, legLabel, totalLabel, axisLabel, stopKm, profileShape, elevationAt, STRAIGHT_LINE_NOTE } from '../js/core/metrics.js';
 import { loadAllFromDisk } from './helpers.mjs';
@@ -42,6 +42,13 @@ test('resample: even steps, both ends, km from the start', () => {
   near(pts[Math.floor(pts.length / 2)].coord[1], 0, 1e-12, 'stays on the line');
   assert.deepEqual(resample([[5, 5]], 1), [{ coord: [5, 5], km: 0 }]);
   assert.deepEqual(resample([], 1), []);
+});
+
+test('climbWhere: only the counted stretches climb, each on its own (Task 61: no climb by train or ship)', () => {
+  // a 400 m rise travelled by train adds nothing; the walk before and after still climbs
+  assert.deepEqual(climbWhere([0, 100, 100, 500, 500, 400], [true, true, false, false, true, true], 10), { ascent: 100, descent: 100 });
+  assert.deepEqual(climbWhere([0, 100, 200], [false, false, false], 10), { ascent: 0, descent: 0 });
+  assert.deepEqual(climbWhere([0, 100, 200], [true, true, true], 10), climb([0, 100, 200], 10));
 });
 
 test('climb: hysteresis ignores small wiggles, counts real rises and falls', () => {
@@ -133,6 +140,19 @@ test('data/journey-metrics.json: every mapped journey, no schematic, compact pro
   for (const j of journeys.values()) {
     if (j.view === 'schematic') assert.ok(!(j.id in doc.journeys), `${j.id} schematic`);
   }
+});
+
+test('data/journey-metrics.json: a leg by train, car, plane or ship adds distance but no climb (Task 61)', () => {
+  const doc = JSON.parse(readFileSync(FILE, 'utf8'));
+  const leg = (id, from) => doc.journeys[id].legs.find(l => l.from === from);
+  for (const [id, from, v] of [['dc-mexico-mission-1879', 1, 'train'], ['dc-binene-tithing-1995', 0, 'train'], ['dc-binene-temple-2008', 1, 'plane'], ['dc-binene-temple-2008', 0, 'car'], ['dc-mexico-mission-1879', 0, 'steamboat']]) {
+    const l = leg(id, from);
+    assert.deepEqual(l.vehicles, [v], `${id}#${from}`);
+    assert.ok(l.km > 0);
+    assert.deepEqual([l.ascent, l.descent], [0, 0], `${id}#${from}`);
+  }
+  // a handcart leg still climbs
+  assert.ok(leg('dc-handcart-1856', 4).ascent > 0);
 });
 
 // ---------- the card side (F2 UI) ----------

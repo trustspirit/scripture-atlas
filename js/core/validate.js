@@ -1,5 +1,6 @@
 import { videoKind, relatedGroup } from './related.js';
-import { legOfError } from './journey.js';
+import { legOfError, legModeRuns, MODES } from './journey.js';
+import { vehicleError } from './vehicles.js';
 import { isReceivedRef } from './revelations.js';
 import { prophetErrors } from './prophets.js';
 import { womenErrors } from './women.js';
@@ -16,7 +17,6 @@ const CERTAINTIES = ['known', 'probable', 'unknown'];
 const HYMN_KINDS = ['written', 'setting', 'history', 'inspired'];
 // The era a hymn's link (with no event) or a 「성도들」 chapter can sit in (Task 54: no collections of their own).
 const ERAS = ['ot', 'nt', 'bom', 'history'];
-const MODES = ['land', 'sea', 'river'];
 const VIEWS = ['map', 'schematic'];
 // What a place is on the map (its symbol); `temple: true` adds a temple badge to a city/mountain that has one.
 // site: a building or spot inside a city (a fortress, a house, a tomb), shown only when zoomed in (minzoom).
@@ -329,6 +329,12 @@ export function validate(ds) {
         const spans = (Array.isArray(s.via) ? s.via.length : 0) + (i === j.stops.length - 1 ? 0 : 1);
         const ok = Array.isArray(s.modes) && s.modes.length === spans && spans > 0 && s.modes.every(m => MODES.includes(m));
         if (!ok) errs.push(`invalid modes: ${j.id}#${i}`);
+      }
+      // vehicle (Task 61): one of VEHICLES, or one per mode run, each fitting its run's mode
+      if (s.vehicle !== undefined) {
+        const last = i === arr(j.stops).length - 1;
+        const err = last && !(Array.isArray(s.via) && s.via.length) ? 'no leg' : vehicleError(s, legModeRuns(s, { open: last }));
+        if (err) errs.push(`invalid vehicle: ${j.id}#${i} (${err})`);
       }
     });
   }

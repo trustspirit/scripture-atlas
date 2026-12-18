@@ -1511,6 +1511,7 @@
         "eventId": "paul1-seleucia",
         "note": "실루기아에서 배를 탐 (행 13:4)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             35.8,
@@ -1575,6 +1576,7 @@
         "eventId": "paul1-paphos",
         "note": "총독 서기오 바울 (행 13:6–12)",
         "mode": "sea",
+        "vehicle": "ship",
         "modes": [
           "sea",
           "sea",
@@ -1778,6 +1780,7 @@
         "eventId": "paul1-attalia",
         "note": "앗달리아에서 배를 탐 (행 14:25–26)",
         "mode": "sea",
+        "vehicle": "ship",
         "modes": [
           "sea",
           "sea",
@@ -2033,6 +2036,7 @@
         "eventId": "paul2-troas-vision",
         "note": "마게도냐 환상 (행 16:8–10)",
         "mode": "sea",
+        "vehicle": "ship",
         "legNote": "드로아에서 배로 떠나 사모드라게로 직행 (행 16:11)",
         "via": [
           [
@@ -2053,6 +2057,7 @@
         "placeId": "samothrace",
         "note": "사모드라게로 직행 (행 16:11)",
         "mode": "sea",
+        "vehicle": "ship",
         "legNote": "이튿날 네압볼리로 감 (행 16:11)",
         "via": [
           [
@@ -2159,6 +2164,7 @@
         "eventId": "paul2-berea",
         "note": "날마다 성경을 상고함 (행 17:10–14)",
         "mode": "sea",
+        "vehicle": ["unknown", "ship", "unknown"],
         "modes": [
           "land",
           "land",
@@ -2295,6 +2301,7 @@
         "placeId": "cenchreae",
         "note": "서원이 있어 머리를 깎음 (행 18:18)",
         "mode": "sea",
+        "vehicle": ["ship", "unknown"],
         "modes": [
           "sea",
           "sea",
@@ -2397,6 +2404,7 @@
         "eventId": "paul2-ephesus",
         "note": "에베소 회당에서 강론 (행 18:19–21)",
         "mode": "sea",
+        "vehicle": ["unknown", "ship"],
         "modes": [
           "land",
           "sea",
@@ -3119,6 +3127,7 @@
         "eventId": "paul3-philippi",
         "note": "빌립보에서 배를 탐 (행 20:6)",
         "mode": "sea",
+        "vehicle": ["unknown", "ship"],
         "modes": [
           "land",
           "land",
@@ -3185,6 +3194,7 @@
         "eventId": "paul3-troas",
         "note": "유두고를 일으킴 (행 20:6–12)",
         "mode": "land",
+        "vehicle": "foot",
         "legNote": "바울은 앗소까지 걸어서 감 (행 20:13)",
         "via": [
           [
@@ -3197,6 +3207,7 @@
         "placeId": "assos",
         "note": "앗소에서 바울을 배에 태움 (행 20:13–14)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             26.4,
@@ -3216,6 +3227,7 @@
         "placeId": "mitylene",
         "note": "미둘레네로 감 (행 20:14)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             26.66,
@@ -3243,6 +3255,7 @@
         "placeId": "chios",
         "note": "이튿날 기오 앞에 옴 (행 20:15)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             26.2,
@@ -3270,6 +3283,7 @@
         "placeId": "samos",
         "note": "그 이튿날 사모에 들름 (행 20:15)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             27.03,
@@ -3294,6 +3308,7 @@
         "eventId": "paul3-miletus",
         "note": "에베소 장로들에게 작별 설교 (행 20:15–38)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             27.19,
@@ -3321,6 +3336,7 @@
         "placeId": "cos",
         "note": "바로 고스로 감 (행 21:1)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             27.3,
@@ -3340,6 +3356,7 @@
         "placeId": "rhodes",
         "note": "이튿날 로도에 이름 (행 21:1)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             28.45,
@@ -3359,6 +3376,7 @@
         "placeId": "patara",
         "note": "바다라에서 베니게로 건너가는 배를 탐 (행 21:1–2)",
         "mode": "sea",
+        "vehicle": "ship",
         "legNote": "구브로를 왼편에 두고 수리아로 항해함 (행 21:3)",
         "via": [
           [
@@ -3392,6 +3410,7 @@
         "eventId": "paul3-tyre",
         "note": "이레를 머묾 (행 21:3–6)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             35.08,
@@ -3533,6 +3552,7 @@
         "eventId": "paul-arrest-jerusalem",
         "note": "성전에서 체포됨 (행 21:27–36)",
         "mode": "land",
+        "vehicle": "horse",
         "via": [
           [
             35.15,
@@ -3548,6 +3568,7 @@
         "placeId": "aphek",
         "note": "밤에 안디바드리에 이름 (행 23:31)",
         "mode": "land",
+        "vehicle": "horse",
         "via": [
           [
             34.93,
@@ -3560,6 +3581,7 @@
         "eventId": "paul-prisoner-caesarea",
         "note": "총독들 앞에서 변론 (행 23:23–26:32)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             34.84,
@@ -3588,6 +3610,7 @@
         "eventId": "paul-voyage-sidon",
         "note": "시돈에 닿음 (행 27:3)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             35.25,
@@ -3627,6 +3650,7 @@
         "placeId": "myra",
         "note": "루기아의 무라에서 이달리야로 가는 알렉산드리아 배로 갈아탐 (행 27:5–6)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             29.5,
@@ -3654,6 +3678,7 @@
         "placeId": "cnidus",
         "note": "여러 날 만에 간신히 니도 맞은편에 이름 (행 27:7)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             27.2,
@@ -3690,6 +3715,7 @@
         "eventId": "paul-voyage-fair-havens",
         "note": "미항에 이름 (행 27:8)",
         "mode": "sea",
+        "vehicle": "ship",
         "legNote": "유라굴로 광풍에 쫓겨감 (행 27:14–15)",
         "via": [
           [
@@ -3707,6 +3733,7 @@
         "eventId": "paul-storm-cauda",
         "note": "가우다라는 작은 섬 아래로 지남 (행 27:16)",
         "mode": "sea",
+        "vehicle": "ship",
         "legNote": "열나흘 동안 아드리아 바다에서 쫓겨감 (행 27:27)",
         "via": [
           [
@@ -3740,6 +3767,7 @@
         "eventId": "paul-shipwreck-malta",
         "note": "파선하여 멜리데에 오름 (행 27:39–28:10)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             14.6,
@@ -3772,6 +3800,7 @@
         "eventId": "paul-voyage-syracuse",
         "note": "수라구사에서 사흘 (행 28:12)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             15.4,
@@ -3791,6 +3820,7 @@
         "placeId": "rhegium",
         "note": "레기온에서 하루를 지냄 (행 28:13)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             15.625,

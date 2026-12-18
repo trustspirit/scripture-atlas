@@ -13,7 +13,9 @@
 // waypoints at all is `straightLine: true`: its `km` is the straight distance between the two stops
 // (the card says "직선 거리 기준"). Other legs give `km` along the drawn route. Sea spans count as 0 m.
 // Climb: the drawn route is an approximate depiction, so the DEM series is smoothed over ±5 km before
-// ascent/descent are summed with a 50 m hysteresis (an estimate of the relief, not a survey).
+// ascent/descent are summed with a 50 m hysteresis (an estimate of the relief, not a survey). Only land parts
+// travelled on the ground count (foot, handcart, horse, wagon, stagecoach or an unknown vehicle; Task 61): a
+// train, car, plane or water part adds its distance but no climb.
 // Open legs (a last stop sailing off to an unknown end) have no next stop and are left out.
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
@@ -21,8 +23,9 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { DATA_FILES } from '../js/core/load.js';
 import { journeySegments, resolveSharedLegs } from '../js/core/journey.js';
+import { countsClimb } from '../js/core/vehicles.js';
 import { METRICS_FILE } from '../js/core/metrics.js';
-import { haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY } from './lib/metrics-build.mjs';
+import { haversineKm, polylineKm, resample, climbWhere, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY } from './lib/metrics-build.mjs';
 import { decodePng } from './lib/png.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -87,7 +90,10 @@ async function elevationAt(coord) {
   return (v(x0, y0) * (1 - fx) + v(x1, y0) * fx) * (1 - fy) + (v(x0, y1) * (1 - fx) + v(x1, y1) * fx) * fy;
 }
 
-/** Dense elevation samples of one leg's parts: [{km, m}] from the leg start. Sea spans and sea floor are 0 m. */
+/**
+ * Dense elevation samples of one leg's parts: [{km, m, climbs}] from the leg start. Sea spans and sea floor are
+ * 0 m; `climbs`: the sample's part counts toward the climb (core/vehicles.js countsClimb).
+ */
 async function legSamples(parts) {
   const out = [];
   let offset = 0;
@@ -95,7 +101,7 @@ async function legSamples(parts) {
     const pts = resample(p.coords, STEP_KM);
     for (const [k, s] of pts.entries()) {
       if (out.length && k === 0) continue; // the joint is the previous part's last point
-      out.push({ km: offset + s.km, m: p.mode === 'sea' ? 0 : groundMetres(await elevationAt(s.coord)) });
+      out.push({ km: offset + s.km, m: p.mode === 'sea' ? 0 : groundMetres(await elevationAt(s.coord)), climbs: countsClimb(p.mode, p.vehicle) });
     }
     offset += polylineKm(p.coords);
   }
@@ -130,12 +136,13 @@ async function main() {
       const raw = await legSamples(parts);
       const sm = smooth(raw.map(s => s.m), SMOOTH_RADIUS);
       const samples = raw.map((s, i) => ({ km: s.km, m: sm[i] }));
-      const { ascent, descent } = climb(sm, CLIMB_THRESHOLD_M);
+      const { ascent, descent } = climbWhere(sm, raw.map(s => s.climbs), CLIMB_THRESHOLD_M);
       for (const s of samples) {
         if (profile.length && s.km === 0) continue; // the stop is the previous leg's last sample
         profile.push({ km: atKm + s.km, m: s.m });
       }
       const modes = [...new Set(parts.map(p => p.mode))];
+      const vehicles = [...new Set(parts.map(p => p.vehicle))].filter(v => v !== 'unknown');
       const leg = {
         from: index, to: first.toIndex,
         km: round1(straightLine ? straightKm : pathKm),
@@ -144,6 +151,7 @@ async function main() {
         ascent: roundTo(ascent, 10), descent: roundTo(descent, 10),
         modes,
       };
+      if (vehicles.length) leg.vehicles = vehicles;
       if (straightLine) leg.straightLine = true;
       legs.push(leg);
       atKm += pathKm;
@@ -163,7 +171,7 @@ async function main() {
     process.stderr.write(`${j.id}: ${out[j.id].totalKm} km, ${legs.length} legs, ↑${out[j.id].ascent} ↓${out[j.id].descent}\n`);
   }
   const doc = {
-    about: 'Journey distance and elevation (F2), written by scripts/build-journey-metrics.mjs; do not edit by hand. km: straightLine legs = straight great-circle distance between the stops ("직선 거리 기준"), others = along the drawn route. profile: [km along the drawn route, m]. Sea spans count as 0 m.',
+    about: 'Journey distance and elevation (F2), written by scripts/build-journey-metrics.mjs; do not edit by hand. km: straightLine legs = straight great-circle distance between the stops ("직선 거리 기준"), others = along the drawn route. profile: [km along the drawn route, m]. Sea spans count as 0 m. ascent/descent: only land parts travelled on the ground (foot, handcart, horse, wagon, stagecoach or vehicle unknown); train, car, plane and water parts add distance, not climb.',
     dem: { name: 'AWS Terrain Tiles (terrarium)', url: 'https://registry.opendata.aws/terrain-tiles/', attribution: 'Terrain Tiles: Mapzen / Amazon Web Services; data: SRTM (NASA), GMTED2010 (USGS), ETOPO1 (NOAA) and others', zoom: ZOOM, stepKm: STEP_KM, smoothRadiusSamples: SMOOTH_RADIUS, climbThresholdM: CLIMB_THRESHOLD_M },
     journeys: out,
   };

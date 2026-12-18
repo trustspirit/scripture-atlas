@@ -499,6 +499,7 @@
         "placeId": "new-york-city",
         "note": "1839년 12월 19일 뉴욕에서 출항",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -73.95,
@@ -677,6 +678,10 @@
         "eventId": "dc-nauvoo-exodus",
         "note": "1846년 2월 미시시피강을 건너 출발",
         "mode": "land",
+        "vehicle": [
+          "unknown",
+          "wagon"
+        ],
         "modes": [
           "river",
           "land"
@@ -692,6 +697,7 @@
         "placeId": "sugar-creek-ia",
         "note": "1846년 2월 강에서 약 11km 안쪽 슈거크리크에 모여 야영",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -91.5,
@@ -715,12 +721,14 @@
       {
         "placeId": "garden-grove-ia",
         "note": "4월 24일~5월 12일 머물며 첫 임시 정착지를 세움",
-        "mode": "land"
+        "mode": "land",
+        "vehicle": "wagon"
       },
       {
         "placeId": "mount-pisgah-ia",
         "note": "5월 18일~6월 1일 머물며 두 번째 임시 정착지를 세움",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -95,
@@ -733,6 +741,10 @@
         "eventId": "dc-battalion-muster",
         "note": "6월 13일 선두 마차들이 미주리강에 이름 · 7월 몰몬 대대 소집",
         "mode": "land",
+        "vehicle": [
+          "wagon",
+          "unknown"
+        ],
         "modes": [
           "land",
           "river"
@@ -749,6 +761,7 @@
         "eventId": "dc-winter-quarters",
         "note": "1846~1847년 겨울, 교리와 성약 136편",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -96.3,
@@ -786,6 +799,7 @@
         "eventId": "dc-pioneers-chimney-rock",
         "note": "1847년 5월 20일 무렵 코트하우스 록과 침니 록을 봄",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -103.66,
@@ -798,6 +812,7 @@
         "eventId": "dc-pioneers-fort-laramie",
         "note": "1847년 6월 초, 플랫강을 남쪽으로 건너 오리건 트레일로",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -106.32,
@@ -826,6 +841,7 @@
         "placeId": "fort-bridger-wy",
         "note": "1847년 7월 7일 도착 · 오리건 트레일은 북쪽으로 갈라지고 리드-도너 일행의 자취를 따라감",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -111.44,
@@ -962,6 +978,7 @@
       },
       {
         "placeId": "kirtland-oh",
+        "vehicle": "unknown",
         "eventId": "dc-lamanite-kirtland",
         "note": "시드니 리그돈 등 개종 · 프레드릭 지 윌리엄스 합류",
         "via": [
@@ -1121,6 +1138,7 @@
         "eventId": "dc-british-mission-new-york",
         "note": "6월 22일 캐나다 개종자들과 합류, 7월 1일 출항",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -73.95,
@@ -1175,6 +1193,7 @@
       },
       {
         "placeId": "liverpool",
+        "vehicle": "stagecoach",
         "eventId": "dc-liverpool-arrivals",
         "note": "7월 20일 리버풀 도착",
         "via": [
@@ -1247,6 +1266,10 @@
     "stops": [
       {
         "placeId": "council-bluffs-ia",
+        "vehicle": [
+          "foot",
+          "unknown"
+        ],
         "eventId": "dc-battalion-muster",
         "note": "1846년 7월 소집, 7월 20~21일 출발",
         "modes": [
@@ -1291,6 +1314,7 @@
         "eventId": "dc-battalion-leavenworth",
         "note": "8월 1일 도착, 장비를 받음 · 8월 13일부터 출발",
         "mode": "land",
+        "vehicle": "foot",
         "via": [
           [
             -95.6,
@@ -1352,6 +1376,7 @@
         "eventId": "dc-battalion-santa-fe",
         "note": "10월 9일 선발대 도착 · 쿡 중령이 지휘",
         "mode": "land",
+        "vehicle": "foot",
         "via": [
           [
             -106.25,
@@ -1413,6 +1438,7 @@
         "eventId": "dc-battalion-tucson",
         "note": "1846년 12월 16일 전투 없이 입성",
         "mode": "land",
+        "vehicle": "foot",
         "via": [
           [
             -111.3,
@@ -1534,6 +1560,7 @@
         "eventId": "dc-handcart-iowa-city",
         "note": "7월 말~8월 초 출발",
         "mode": "land",
+        "vehicle": "handcart",
         "via": [
           [
             -92.4,
@@ -1563,6 +1590,7 @@
         "eventId": "dc-handcart-florence",
         "note": "플로렌스 (옛 윈터쿼터스 부근) · 늦은 출발을 두고 의논",
         "mode": "land",
+        "vehicle": "handcart",
         "via": [
           [
             -96.3,
@@ -1608,6 +1636,7 @@
         "eventId": "dc-martin-fort-laramie",
         "note": "마틴 부대 야영 · 식량 부족",
         "mode": "land",
+        "vehicle": "handcart",
         "via": [
           [
             -105.4,
@@ -1633,6 +1662,7 @@
         "eventId": "dc-martins-cove",
         "note": "마틴 부대, 11월 4~9일 골짜기에 머묾",
         "mode": "land",
+        "vehicle": "unknown",
         "via": [
           [
             -107.55,
@@ -1650,6 +1680,7 @@
         "eventId": "dc-willie-sixth-crossing",
         "note": "윌리 부대, 10월 21일 첫 구조 우마차를 만남",
         "mode": "land",
+        "vehicle": "handcart",
         "via": [
           [
             -108.33,
@@ -1667,6 +1698,7 @@
         "eventId": "dc-willie-rock-creek",
         "note": "윌리 부대 야영, 10월 25일까지 15명을 묻음",
         "mode": "land",
+        "vehicle": "unknown",
         "via": [
           [
             -108.974,
@@ -1798,6 +1830,7 @@
         "placeId": "new-york-city",
         "note": "페이지와 함께 유럽행 배를 타려고 향한 곳 (조셉 스미스 문서)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -73.95,
@@ -2130,6 +2163,7 @@
         "placeId": "constantinople",
         "note": "유대인들에게 글을 보냄 · 배로 팔레스타인을 향함",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             28.9,
@@ -2475,6 +2509,7 @@
         "placeId": "new-bedford-ma",
         "note": "1843년 10월 9일 티몰리언호로 출항",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -70,
@@ -2666,6 +2701,7 @@
         "placeId": "san-francisco-ca",
         "note": "1851년 9월 5일 헨리 켈시호로 출항",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -123.5,
@@ -2704,6 +2740,7 @@
       },
       {
         "placeId": "valparaiso",
+        "vehicle": "wagon",
         "eventId": "dc-pratt-chile",
         "note": "1851년 11월 8일 상륙",
         "via": [
@@ -2780,10 +2817,12 @@
           ]
         ],
         "mode": "sea",
+        "vehicle": "steamboat",
         "legNote": "증기선으로 베라크루스까지 (선은 대략적)"
       },
       {
         "placeId": "veracruz",
+        "vehicle": "train",
         "note": "열차로 갈아탐",
         "via": [
           [
@@ -2831,6 +2870,7 @@
     "stops": [
       {
         "placeId": "colonia-juarez",
+        "vehicle": "unknown",
         "eventId": "dc-colonia-juarez",
         "note": "7월 28일 아침 가장 가까운 기차역으로",
         "via": [
@@ -2843,6 +2883,7 @@
       },
       {
         "placeId": "colonia-dublan",
+        "vehicle": "train",
         "note": "두블란 성도들이 타며 승객이 약 천 명이 됨",
         "via": [
           [
@@ -2904,6 +2945,7 @@
     "stops": [
       {
         "placeId": "kirtland-oh",
+        "vehicle": "stagecoach",
         "note": "아내 생크풀을 두고 선교를 떠남",
         "via": [
           [
@@ -2929,6 +2971,7 @@
         "placeId": "niagara-falls",
         "note": "캐나다로 들어감",
         "mode": "land",
+        "vehicle": "foot",
         "via": [
           [
             -79.25,
@@ -2945,6 +2988,7 @@
         "placeId": "hamilton-on",
         "note": "10달러와 존 테일러에게 가는 소개장을 받음",
         "mode": "sea",
+        "vehicle": "steamboat",
         "via": [
           [
             -79.75,
@@ -2996,6 +3040,10 @@
         "eventId": "jmj-wilton-1843",
         "note": "가족과 지부 회원들과 함께 출발 (「엔사인」 1979)",
         "mode": "river",
+        "vehicle": [
+          "unknown",
+          "ship"
+        ],
         "modes": [
           "land",
           "land",
@@ -3058,6 +3106,7 @@
         "eventId": "jmj-buffalo-1843",
         "note": "운임을 먼저 내라는 요구로 배에 오르지 못함",
         "mode": "land",
+        "vehicle": "foot",
         "via": [
           [
             -79.33,
@@ -3107,6 +3156,7 @@
         "eventId": "jmj-peoria-1843",
         "note": "자유민 증명서를 요구받고 감옥에 가두겠다는 위협을 받음",
         "mode": "land",
+        "vehicle": "foot",
         "via": [
           [
             -90.1,
@@ -3226,6 +3276,7 @@
       },
       {
         "placeId": "maine",
+        "vehicle": "wagon",
         "note": "1838년 가을 약 50명의 폭스 제도 성도가 찾아옴",
         "certainty": "probable",
         "legNote": "짐마차로 눈과 비를 뚫고 두 달 동안 서쪽으로 (경로는 기록되지 않음)"
@@ -3369,6 +3420,7 @@
         "placeId": "new-orleans-la",
         "note": "배가 닻을 내림 · 증기선으로 갈아탐",
         "mode": "river",
+        "vehicle": "steamboat",
         "via": [
           [
             -91.18,
@@ -3443,6 +3495,7 @@
       },
       {
         "placeId": "mormon-grove-ks",
+        "vehicle": "wagon",
         "note": "1855년 6월 13일 제이컵 시크리스트의 우마차 부대가 출발",
         "via": [
           [
@@ -3566,6 +3619,7 @@
       },
       {
         "placeId": "cedar-city-ut",
+        "vehicle": "unknown",
         "note": "1854년 5월 20일 브리검 영과 헤어짐",
         "legNote": "캘리포니아 해안을 향해 감 · 배를 탄 항구와 날짜는 기록되지 않아 바로 잇는 선으로 그림"
       },
@@ -3626,6 +3680,7 @@
         "note": "1888년 여름 딘 가족이 떠남",
         "certainty": "probable",
         "mode": "sea",
+        "vehicle": "steamboat",
         "via": [
           [
             -158.5,
@@ -3654,6 +3709,7 @@
         "placeId": "tutuila",
         "note": "증기선이 섬 근처를 경유 · 타니힐리가 딘 가족을 맞음",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -170.62,
@@ -3678,6 +3734,7 @@
         "placeId": "tutuila",
         "note": "1888년 말부터 근거지 · 복음에 관심을 보이는 사람이 거의 없었음",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -170.95,
@@ -3698,6 +3755,7 @@
         "placeId": "apia",
         "note": "미국 부영사를 만남 · 군함 일곱 척이 정박한 항구에 폭풍이 덮침",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -171.6,
@@ -3718,6 +3776,7 @@
         "placeId": "saleaaumua",
         "note": "이포포를 만나 개울에서 다시 침례를 줌",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -171.2,
@@ -3788,11 +3847,13 @@
       },
       {
         "placeId": "tahiti",
+        "vehicle": "unknown",
         "note": "하와이에서 타히티로",
         "certainty": "probable"
       },
       {
         "placeId": "huntly-nz",
+        "vehicle": "unknown",
         "note": "북섬 테 이카-아-마우이에서 기차로 헌틀리에 감 · 마오리족 성도 대회에서 말씀을 전함"
       },
       {
@@ -3879,6 +3940,7 @@
     "stops": [
       {
         "placeId": "frankfurt",
+        "vehicle": "train",
         "note": "선교부 회장 사택에서 선교사 31명을 찾는 임무를 받음",
         "via": [
           [
@@ -3902,6 +3964,7 @@
       },
       {
         "placeId": "cologne",
+        "vehicle": "train",
         "note": "역에서 \"의의 일하세\"를 휘파람으로 불어 선교사들을 찾음",
         "via": [
           [
@@ -3921,6 +3984,7 @@
       },
       {
         "placeId": "emmerich",
+        "vehicle": "train",
         "note": "선교사들에게 돈을 건네다 경찰에게 붙잡힐 뻔함",
         "via": [
           [
@@ -3993,6 +4057,7 @@
     "stops": [
       {
         "placeId": "guatemala-city",
+        "vehicle": "train",
         "note": "1951년 10월 10일 아침 8시 중앙역에서 출발",
         "via": [
           [
@@ -4036,6 +4101,7 @@
       },
       {
         "placeId": "mexico-city",
+        "vehicle": "car",
         "note": "멕시코 교회 회원들과 합류",
         "legNote": "승합차로 사흘 동안 북쪽으로 (길은 기록되지 않아 바로 잇는 선으로 그림)"
       },
@@ -4118,6 +4184,7 @@
     "stops": [
       {
         "placeId": "rio-de-janeiro",
+        "vehicle": "unknown",
         "note": "원양 여객선으로 도착 · 순방의 첫 방문지",
         "legNote": "브라질에 잠시 머문 뒤"
       },
@@ -4172,6 +4239,7 @@
     "stops": [
       {
         "placeId": "luputa",
+        "vehicle": "train",
         "note": "루푸타 성도들이 십일조 봉투를 맡김",
         "legNote": "기차로 나흘 · 기차에서 잠을 자고 음식을 살 때만 역에서 내림 (노선은 기록되지 않아 바로 잇는 선으로 그림)"
       },
@@ -4206,16 +4274,21 @@
     "stops": [
       {
         "placeId": "luputa",
+        "vehicle": "car",
         "note": "윌리는 루푸타 지방부 회장",
         "legNote": "버스로 북쪽으로 약 160킬로미터"
       },
       {
         "placeId": "mbuji-mayi",
+        "mode": "air",
+        "vehicle": "plane",
         "note": "공항에서 비행기를 탐",
         "legNote": "비행기로"
       },
       {
         "placeId": "kinshasa",
+        "mode": "air",
+        "vehicle": "plane",
         "note": "하룻밤을 보냄",
         "legNote": "비행기로 남아프리카 공화국에"
       },
@@ -4284,6 +4357,7 @@
       },
       {
         "placeId": "norwich-vt",
+        "vehicle": "foot",
         "eventId": "js-norwich-crop-failure",
         "note": "1814~1816년 거주 · 흉작",
         "via": [
@@ -4551,6 +4625,7 @@
         "eventId": "dc-hole-in-the-rock-descent",
         "note": "1880년 1월 26일 하강 시작",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -110.86,
@@ -4673,6 +4748,7 @@
         "placeId": "sydney",
         "note": "1855년 9월 7일 오후 2시 시드니 헤즈를 떠남 · 승선 56명",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             151.35,
@@ -4710,6 +4786,7 @@
         "eventId": "dc-julia-ann-wreck",
         "note": "10월 3일 밤 산호초에 난파, 12월 초 에마 패커호에 구조",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -153.5,
@@ -4765,6 +4842,7 @@
         "placeId": "st-louis-mo",
         "note": "증기선 설루다호에 승선",
         "mode": "river",
+        "vehicle": "steamboat",
         "via": [
           [
             -90.12,
@@ -4795,6 +4873,7 @@
       },
       {
         "placeId": "lexington-mo",
+        "vehicle": "unknown",
         "eventId": "dc-saluda-explosion",
         "note": "4월 9일 출항하려다 보일러 폭발",
         "via": [
@@ -4971,6 +5050,7 @@
         "placeId": "new-york-city",
         "note": "1850년 3월 25일 섀넌호로 출항",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -73.95,
@@ -5052,6 +5132,12 @@
       },
       {
         "placeId": "southampton",
+        "vehicle": [
+          "steamboat",
+          "unknown",
+          "ship",
+          "unknown"
+        ],
         "note": "6월 15일 증기선 원더호로 출항",
         "via": [
           [
@@ -5324,6 +5410,7 @@
         "eventId": "js-palmyra-move",
         "note": "1816년 정착 · 1820년 첫번째 시현 (성스러운 숲)",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -77.1,
@@ -5357,6 +5444,7 @@
         "eventId": "js-aaronic-priesthood",
         "note": "몰몬경 번역 · 아론 신권의 회복 (1829년)",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -75.9,
@@ -5382,6 +5470,7 @@
         "eventId": "dc-church-organized",
         "note": "번역을 마침 (1829년) · 교회 조직 (1830년 4월 6일)",
         "mode": "land",
+        "vehicle": "unknown",
         "via": [
           [
             -77.3,
@@ -5633,6 +5722,7 @@
     "stops": [
       {
         "placeId": "manchester-ny",
+        "vehicle": "wagon",
         "note": "1827년 12월 핍박을 피해 에머와 함께 떠남. 마틴 해리스가 여비 50달러를 보탬 (조역 1:61)",
         "via": [
           [
@@ -5652,6 +5742,7 @@
       },
       {
         "placeId": "harmony-pa",
+        "vehicle": "wagon",
         "eventId": "js-aaronic-priesthood",
         "note": "판의 문자를 필사하고 번역함. 1829년 4월 올리버 카우드리가 서기가 되고 5월 아론 신권이 회복됨 (조역 1:62, 66–72)",
         "via": [
@@ -5737,6 +5828,7 @@
     "stops": [
       {
         "placeId": "kirtland-oh",
+        "vehicle": "unknown",
         "eventId": "dc-section-52",
         "note": "1831년 6월 7일 미주리로 여행하라는 계시 (교성 52)",
         "refs": [
@@ -5775,6 +5867,7 @@
         "eventId": "dc-zion-independence",
         "note": "7월 20일 시온의 중심지가 밝혀짐. 8월 3일 성전 부지 헌납 (교성 57; 교회 역사 지도 5)",
         "mode": "river",
+        "vehicle": "ship",
         "via": [
           [
             -94.42,
@@ -5900,6 +5993,7 @@
         "eventId": "dc-brooklyn-departs",
         "note": "1846년 2월 4일 출항",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -73.5,
@@ -5960,6 +6054,7 @@
         "placeId": "cape-horn",
         "note": "케이프혼을 무사히 지남. 칠레로 가다 폭풍에 밀려 케이프 근처까지 돌아옴",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -70,
@@ -5984,6 +6079,7 @@
         "eventId": "dc-brooklyn-juan-fernandez",
         "note": "후안페르난데스 제도에 들름. 로라 굿윈을 섬에 묻음",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -95,
@@ -6007,6 +6103,7 @@
         "placeId": "honolulu-hi",
         "note": "오아후의 호놀룰루에 들름. 오렌과 앤 스미스 가족은 병든 아기와 함께 남음 (「엔사인」 1997)",
         "mode": "sea",
+        "vehicle": "ship",
         "via": [
           [
             -148,
@@ -6089,6 +6186,7 @@
     "stops": [
       {
         "placeId": "far-west-mo",
+        "vehicle": "unknown",
         "eventId": "dc-far-west-removal-covenant",
         "note": "1월 29일 서로 돕겠다는 서약과 이주 위원회. 2월 초 에머가 네 아이와 조셉의 서류를 가지고 떠남",
         "via": [
@@ -6241,6 +6339,10 @@
     "stops": [
       {
         "placeId": "hiram-oh",
+        "vehicle": [
+          "wagon",
+          "steamboat"
+        ],
         "eventId": "dc-hiram-mob-attack",
         "note": "4월 1일 뉴얼 케이 휘트니, 피터 휘트머 이세, 제시 고즈와 함께 출발 · 시드니 리그돈은 같은 날 워런에서 합류",
         "modes": [
@@ -6509,6 +6611,7 @@
         "placeId": "st-louis-mo",
         "note": "증기선 찰스턴호로 도착, 역마차로 약 300마일",
         "mode": "land",
+        "vehicle": "stagecoach",
         "via": [
           [
             -90.497,
@@ -6533,6 +6636,7 @@
         "eventId": "dc-section-82",
         "note": "4월 24일 도착 · 26일 총평의회 (교성 82) · 30일 교성 83",
         "mode": "land",
+        "vehicle": "stagecoach",
         "via": [
           [
             -92.743,
@@ -6551,6 +6655,11 @@
       },
       {
         "placeId": "greenville-in",
+        "vehicle": [
+          "wagon",
+          "steamboat",
+          "stagecoach"
+        ],
         "eventId": "dc-greenville-1832",
         "note": "뉴올버니 근처에서 휘트니가 다리를 다쳐 약 4주 머묾 · 6월 6일 에머에게 편지",
         "modes": [

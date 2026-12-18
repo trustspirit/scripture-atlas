@@ -180,7 +180,33 @@ test('journey stop via and mode', () => {
   assert.ok(has(validate(ds({ journeys: [j({ via: [[35]] })] })), 'invalid via: j1#0'));
   assert.ok(has(validate(ds({ journeys: [j({ via: 'x' })] })), 'invalid via: j1#0'));
   assert.ok(has(validate(ds({ journeys: [j({ via: [[35, 95]] })] })), 'invalid via: j1#0'));
-  assert.ok(has(validate(ds({ journeys: [j({ mode: 'air' })] })), 'invalid mode: j1#0'));
+  assert.ok(has(validate(ds({ journeys: [j({ mode: 'plane' })] })), 'invalid mode: j1#0'));
+  assert.deepEqual(validate(ds({ journeys: [j({ mode: 'air', vehicle: 'plane' })] })), []);
+});
+
+test('journey stop vehicle: allowed values, one per mode run, fitting its mode (Task 61)', () => {
+  const j = (stop, last = {}) => ({ id: 'j1', collection: 'nt', title: 't', year: [30, 31], certainty: 'known', summary: '',
+    stops: [{ placeId: 'p1', note: '', ...stop }, { placeId: 'p1', note: '', ...last }], sources: src });
+  const ok = (stop, last) => assert.deepEqual(validate(ds({ journeys: [j(stop, last)] })), [], JSON.stringify(stop));
+  const bad = (stop, why, last) => assert.ok(has(validate(ds({ journeys: [j(stop, last)] })), `invalid vehicle: j1#${last ? 1 : 0} (${why})`), JSON.stringify(stop));
+  ok({ vehicle: 'train' });
+  ok({ mode: 'land', vehicle: 'foot' });
+  ok({ mode: 'sea', vehicle: 'steamboat' });
+  ok({ mode: 'river', vehicle: 'ship' });
+  ok({ mode: 'air', vehicle: 'plane' });
+  ok({ mode: 'sea', vehicle: 'unknown' });
+  ok({ via: [[35, 31], [36, 31]], modes: ['land', 'river', 'land'], vehicle: ['wagon', 'steamboat', 'stagecoach'] });
+  ok({}, { via: [[35, 31]], mode: 'sea', vehicle: 'ship' }); // the last stop's open leg
+  bad({ vehicle: 'bicycle' }, 'unknown value');
+  bad({ vehicle: [] }, 'unknown value');
+  bad({ mode: 'sea', vehicle: 'train' }, 'train on a sea span');
+  bad({ mode: 'land', vehicle: 'steamboat' }, 'steamboat on a land span');
+  bad({ vehicle: 'plane' }, 'plane on a land span');
+  bad({ mode: 'air', vehicle: 'car' }, 'car on a air span');
+  bad({ via: [[35, 31]], modes: ['land', 'sea'], vehicle: ['foot'] }, '1 values for 2 mode runs');
+  bad({ vehicle: ['foot'] }, 'a single value is written as a string');
+  bad({ via: [[35, 31]], modes: ['land', 'sea'], vehicle: ['ship', 'foot'] }, 'ship on a land span');
+  bad({}, 'no leg', { vehicle: 'foot' });
 });
 
 test('journey stop modes per span', () => {

@@ -36,7 +36,7 @@ test('geojson upToStep limits lines and points', () => {
   const part = journeyToGeoJSON(j, placeById, 1);
   const lines = part.features.filter(f => f.geometry.type === 'LineString');
   assert.equal(lines.length, 1);
-  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', open: false, arrow: true, back: false, pass: 0, loose: false });
+  assert.deepEqual(lines[0].properties, { dashed: false, index: 0, toIndex: 1, mode: 'land', vehicle: 'unknown', open: false, arrow: true, back: false, pass: 0, loose: false });
   assert.equal(part.features.filter(f => f.geometry.type === 'Point').length, 2);
 });
 
@@ -167,13 +167,41 @@ test('mergeBadges combines badges that overlap on screen', () => {
   assert.equal(mergeBadges([b('p', [0], 0, 0), b('q', [1], 100, 0)]).length, 2);
 });
 
-test('legHowKo words a leg in travel order', () => {
+test('legHowKo words a leg in travel order, by its recorded vehicle; an unrecorded land run never reads 걸어서 (Task 61)', () => {
   assert.equal(legHowKo({}), '', 'not recorded');
-  assert.equal(legHowKo({ mode: 'land' }), '걸어서');
+  assert.equal(legHowKo({ mode: 'land' }), '육로로');
+  assert.equal(legHowKo({ mode: 'land', vehicle: 'foot' }), '걸어서');
   assert.equal(legHowKo({ mode: 'river' }), '강으로');
-  assert.equal(legHowKo({ via: [[1, 1]], modes: ['sea', 'land'] }), '배로·걸어서');
-  assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['sea', 'river', 'land'] }), '배로·걸어서');
-  assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['land', 'sea', 'land'] }), '걸어서·배로·걸어서');
+  assert.equal(legHowKo({ via: [[1, 1]], modes: ['sea', 'land'] }), '배로·육로로');
+  assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['sea', 'river', 'land'] }), '배로·육로로');
+  assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['land', 'sea', 'land'] }), '육로로·배로·육로로');
+  // a vehicle with no mode recorded: the leg is drawn as land
+  assert.equal(legHowKo({ vehicle: 'train' }), '열차로');
+  assert.equal(legHowKo({ vehicle: 'unknown' }), '', 'explicitly unknown, no mode: nothing to say');
+  assert.equal(legHowKo({ via: [[1, 1], [2, 2]], modes: ['land', 'river', 'land'], vehicle: ['wagon', 'steamboat', 'stagecoach'] }), '우마차로·증기선으로·역마차로');
+  assert.equal(legHowKo({ via: [[1, 1]], modes: ['land', 'sea'], vehicle: ['unknown', 'ship'] }), '육로로·배로');
+  assert.equal(legHowKo({ mode: 'air', vehicle: 'plane' }), '비행기로');
+});
+
+test('journeySegments: each part carries the vehicle of its mode run; legVehicles (Task 61)', async () => {
+  const { legVehicles } = await import('../js/core/journey.js');
+  const places = new Map([['a', { id: 'a', coord: [0, 0], certainty: 'known' }], ['b', { id: 'b', coord: [2, 0], certainty: 'known' }]]);
+  const stop = { placeId: 'a', via: [[0.5, 0], [1, 0], [1.5, 0]], modes: ['land', 'river', 'river', 'land'], vehicle: ['wagon', 'steamboat', 'stagecoach'] };
+  const segs = journeySegments({ stops: [stop, { placeId: 'b' }] }, places);
+  assert.deepEqual(segs.map(s => [s.mode, s.vehicle]), [['land', 'wagon'], ['river', 'steamboat'], ['land', 'stagecoach']]);
+  assert.deepEqual(legVehicles(stop), ['wagon', 'steamboat', 'stagecoach']);
+  assert.deepEqual(legVehicles({ mode: 'land', vehicle: 'train' }), ['train']);
+  assert.deepEqual(legVehicles({ mode: 'land' }), ['unknown']);
+  // a malformed list falls back to unknown (the validator reports it)
+  assert.deepEqual(legVehicles({ via: [[1, 1]], modes: ['land', 'sea'], vehicle: ['foot'] }), ['unknown', 'unknown']);
+  assert.equal(journeySegments({ stops: [{ placeId: 'a', vehicle: 'train' }, { placeId: 'b' }] }, places)[0].vehicle, 'train');
+});
+
+test('resolveSharedLegs copies the shared leg\'s vehicle with its route (Task 61)', async () => {
+  const { resolveSharedLegs } = await import('../js/core/journey.js');
+  const a = { id: 'a', stops: [{ placeId: 'x', mode: 'land', vehicle: 'wagon' }, { placeId: 'y' }] };
+  const b = { id: 'b', stops: [{ placeId: 'x', legOf: { journey: 'a', from: 'x' } }, { placeId: 'y' }] };
+  assert.equal(resolveSharedLegs([a, b])[1].stops[0].vehicle, 'wagon');
 });
 
 test('a leg across the antimeridian is drawn the short way (no jump of 180° or more)', () => {
@@ -219,6 +247,18 @@ test('routeKey: the legend rows and note shown with a route (journey panel and p
     [{ kind: 'sea', label: '뱃길' }, { kind: 'unknown', label: '경로 미상 (그림으로만)' }]);
   // nothing drawn: no key at all
   assert.equal(routeKey({ stops: [] }, []), null);
+  // Task 61: railway and flight line styles, then one row per mark of the recorded vehicles (unknown: none)
+  assert.deepEqual(routeKey({ stops: [] }, [
+    { mode: 'land', vehicle: 'train', dashed: false }, { mode: 'air', vehicle: 'plane', dashed: false },
+    { mode: 'land', vehicle: 'stagecoach', dashed: false }, { mode: 'land', vehicle: 'wagon', dashed: true },
+    { mode: 'river', vehicle: 'steamboat', dashed: false }, { mode: 'land', vehicle: 'unknown', dashed: false },
+  ]).rows, [
+    { kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실 · 길 미상' },
+    { kind: 'rail', label: '철도 · 열차' }, { kind: 'air', label: '항공 · 비행기' },
+    { kind: 'mark', mark: 'rut', label: '우마차·역마차' }, { kind: 'mark', mark: 'ship', label: '증기선' },
+  ]);
+  // a train-only journey has no plain land row
+  assert.deepEqual(routeKey({ stops: [] }, [{ mode: 'land', vehicle: 'train', dashed: false }]).rows.map(r => r.kind), ['rail']);
   // schematic journeys: the plate's trail, the disputed direction, and the plate note
   assert.deepEqual(routeKey({ view: 'schematic', stops: [{}, { legDisputed: true }] }, []), {
     rows: [{ kind: 'trail', label: '여정 경로 (개략도)' }, { kind: 'dashed', label: '방향은 해석에 따라 다름' }],

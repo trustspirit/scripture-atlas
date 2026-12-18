@@ -2,7 +2,8 @@
 // other proposed routes, the same journey in another book, videos, links and sources.
 import { relatedJourneys } from '../../core/query.js';
 import { formatYear } from '../../core/commons.js';
-import { journeySegments, legHowKo, routeKey } from '../../core/journey.js';
+import { journeySegments, legHowKo, legVehicles, routeKey } from '../../core/journey.js';
+import { VEHICLE_KO } from '../../core/vehicles.js';
 import { headerTotals } from '../../core/totals.js';
 import { isSchematicJourney, nodeOf } from '../../core/schematic.js';
 import { notCited } from '../../core/related.js';
@@ -14,11 +15,21 @@ import { videoList, relatedEl, relatedCount } from '../media.js';
 import { sectionNav } from '../sectionnav.js';
 import { schTag } from './common.js';
 
-/** "배로·걸어서 · 네압볼리에 상륙 (행 16:11)": how the leg from this stop went, and its note. */
-function legText(stop, isLast) {
+/**
+ * "배로·육로로 · 네압볼리에 상륙 (행 16:11)": how the leg from this stop went, and its note. `how: false` leaves
+ * the how out (the distance line names the vehicle instead).
+ */
+function legText(stop, isLast, { how = true } = {}) {
   if (isLast && !(stop.via && stop.via.length)) return '';
   const quote = stop.legQuote ? `“${stop.legQuote}” ${stop.legRef || ''}`.trim() : '';
-  return [legHowKo(stop, { open: isLast }), stop.duration, quote, stop.legNote].filter(Boolean).join(' · ');
+  return [how ? legHowKo(stop, { open: isLast }) : '', stop.duration, quote, stop.legNote].filter(Boolean).join(' · ');
+}
+
+/** The recorded vehicles of the leg from this stop, in Korean ("열차", "우마차·증기선·역마차"); '' when none is. */
+function vehicleText(stop, isLast) {
+  if (isLast && !(stop.via && stop.via.length)) return '';
+  const words = legVehicles(stop, { open: isLast }).map(v => VEHICLE_KO[v]).filter(Boolean);
+  return words.filter((w, k) => w !== words[k - 1]).join('·');
 }
 
 /** `jd` is the detail's element; `inDrawer()` says the list lives in the phone drawer. Returns {render, clear}. */
@@ -46,8 +57,13 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
   }
 
   function stopRow(j, i, state, color, entry = null, lib = null) {
-    const km = entry && lib ? lib.legLabel(entry, i) : '';
     const stop = j.stops[i];
+    const last0 = j.stops.length - 1;
+    // 「다음 정거장까지 약 n km · 열차」: the measured leg with its recorded vehicle (Task 61)
+    const vehicle = vehicleText(stop, i === last0);
+    const measured = entry && lib ? lib.legLabel(entry, i) : '';
+    const km = measured ? [measured, vehicle].filter(Boolean).join(' · ') : '';
+    const leg = legText(stop, i === last0, { how: !(measured && vehicle) });
     const place = index.placeById.get(stop.placeId);
     const last = j.stops.length - 1;
     const tag = i === 0 && last > 0 && j.stops[last].placeId === stop.placeId ? '출발·도착' : i === 0 ? '출발' : i === last ? '도착' : '';
@@ -66,7 +82,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
             : !place || !place.coord ? el('small', { class: 'stop__flag', text: '위치 미상' }) : unsure ? el('small', { class: 'stop__flag', text: '추정' }) : null,
         ]),
         stop.note ? el('span', { class: 'stop__nt', text: stop.note }) : null,
-        legText(stop, i === last) ? el('span', { class: 'stop__leg', text: legText(stop, i === last) }) : null,
+        leg ? el('span', { class: 'stop__leg', text: leg }) : null,
         km ? el('span', { class: 'stop__km num', text: km }) : null,
       ]),
     ]);

@@ -1523,6 +1523,7 @@
     "stops": [
       {
         "placeId": "joppa",
+        "vehicle": "unknown",
         "eventId": "jonah-joppa",
         "note": "욥바에서 다시스로 가는 배에 오름 (욘 1:3) · 이후 니느웨로 감 (욘 3:3)",
         "via": [
@@ -1647,6 +1648,7 @@
         "eventId": "ark-in-ekron",
         "note": "에그론에서 돌려보내기로 함 (삼상 5:10–6:12)",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [34.9, 31.77],
           [34.94, 31.76]
@@ -1657,6 +1659,7 @@
         "eventId": "ark-at-beth-shemesh",
         "note": "소가 끄는 수레로 벧세메스에 이름 (삼상 6:12–20)",
         "mode": "land",
+        "vehicle": "unknown",
         "via": [
           [35.02, 31.77],
           [35.06, 31.79]
@@ -2725,6 +2728,7 @@
         "eventId": "jacob-beersheba-sacrifice",
         "note": "이삭의 하나님께 희생제사를 드리고 밤에 이상을 봄. 바로가 보낸 수레를 타고 떠남 (창 46:1–7)",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             34.6,

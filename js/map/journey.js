@@ -14,38 +14,44 @@ const TODO_GREY = '#6E6E6E';
 // Layer stack (bottom → top). Lines, prints and arrows sit under the place dots; the traveller,
 // the current-stop ring, the numbered stop badges and their names sit above everything.
 //   journey-casing, journey-line, journey-line-dashed, journey-line-sea      whole route
-//   journey-progress-casing, journey-progress-line(-dashed, -sea)            reached part (player)
-//   journey-foot                  footprints along reached land legs (player)
+//   journey-line-rail, journey-line-ticks, journey-line-air                    train legs (thin line with ticks), flights
+//   journey-progress-casing, journey-progress-line(-dashed, -sea, …)         reached part (player)
+//   journey-foot                  footprints, hoof prints or wheel ruts along reached land legs (player, Task 61)
 //   journey-arrows                one direction chevron per leg (line-center)
 //   — places-symbol / places-selected / places-label —
-//   journey-traveler              ship/boat on sea/river legs
+//   journey-traveler              ship/boat on water, train, car, plane, or an ink dot (vehicle unknown)
 //   journey-current               ring on the current stop
 //   journey-badge-label, journey-badge   stop names, then numbered stops (1, 2, "1·5") and start/end square on top
-// Line styles: solid = land, dotted = sea/river, dashed = uncertain land leg.
+// Line styles: solid = land, dotted = sea/river, dashed = uncertain land leg, thin with ticks = railway,
+// thin long dashes = flight (Task 61).
 const JOURNEY_SOURCES = ['journey', 'journey-progress', 'journey-foot', 'journey-traveler', 'journey-current', 'journey-badges'];
 const JOURNEY_LAYERS = [
   'journey-alt', 'journey-alt-label',
-  'journey-casing', 'journey-line', 'journey-line-dashed', 'journey-line-sea',
-  'journey-progress-casing', 'journey-progress-line', 'journey-progress-line-dashed', 'journey-progress-line-sea',
+  ...['journey', 'journey-progress'].flatMap(p => [`${p}-casing`, `${p}-line`, `${p}-line-dashed`, `${p}-line-sea`, `${p}-line-rail`, `${p}-line-ticks`, `${p}-line-air`]),
   'journey-foot', 'journey-arrows', 'journey-traveler', 'journey-current', 'journey-badge', 'journey-badge-label',
 ];
 // Route lines; the faint alternate routes (Task 17, `alt`) have their own layers.
 const isAlt = ['==', ['get', 'alt'], true];
 const isLine = ['all', ['==', ['geometry-type'], 'LineString'], ['!', isAlt]];
 const isSea = ['in', ['get', 'mode'], ['literal', ['sea', 'river']]];
+const isAir = ['==', ['get', 'mode'], 'air'];
+const isRail = ['all', ['==', ['get', 'mode'], 'land'], ['==', ['get', 'vehicle'], 'train']];
+const isDashed = ['==', ['get', 'dashed'], true];
 // A leg retracing earlier ones is shifted to its right so every pass stays distinguishable: out and
 // back already fall on opposite sides, so passes 1–2 sit one step out, passes 3–4 two steps, …
 const BACK_OFFSET = 4;
 const passStep = ['ceil', ['/', ['coalesce', ['get', 'pass'], ['case', ['==', ['get', 'back'], true], 1, 0]], 2]];
 const lineOffset = ['*', BACK_OFFSET, passStep];
-/** Footprint offset (icon units): walker's left/right foot plus the pass shift. */
+/** Track mark offset (icon units): walker's left/right foot (ruts, side 'C', run in the middle) plus the pass shift. */
 function footOffset(size) {
   const out = ['case'];
+  const side = ['get', 'side'];
   for (const k of [1, 2, 3]) {
-    out.push(['all', ['==', ['get', 'side'], 'L'], ['==', passStep, k]], ['literal', [(-6 + k * BACK_OFFSET) / size, 0]]);
+    out.push(['all', ['==', side, 'L'], ['==', passStep, k]], ['literal', [(-6 + k * BACK_OFFSET) / size, 0]]);
+    out.push(['all', ['==', side, 'C'], ['==', passStep, k]], ['literal', [(k * BACK_OFFSET) / size, 0]]);
     out.push(['==', passStep, k], ['literal', [(6 + k * BACK_OFFSET) / size, 0]]);
   }
-  out.push(['==', ['get', 'side'], 'L'], ['literal', [-6 / size, 0]], ['literal', [6 / size, 0]]);
+  out.push(['==', side, 'L'], ['literal', [-6 / size, 0]], ['==', side, 'C'], ['literal', [0, 0]], ['literal', [6 / size, 0]]);
   return out;
 }
 
@@ -67,15 +73,36 @@ function addJourneyLayers(map, source, prefix, color, width) {
   // line-dasharray cannot be data-driven, so each line style gets its own layer.
   map.addLayer({
     id: `${prefix}-line`, type: 'line', source,
-    filter: ['all', isLine, ['!', isSea], ['!=', ['get', 'dashed'], true]],
+    filter: ['all', isLine, ['!', isSea], ['!', isAir], ['!', isRail], ['!', isDashed]],
     layout: { 'line-cap': 'round', 'line-join': 'round' },
     paint: line,
   }, before);
   map.addLayer({
     id: `${prefix}-line-dashed`, type: 'line', source,
-    filter: ['all', isLine, ['!', isSea], ['==', ['get', 'dashed'], true]],
+    filter: ['all', isLine, ['!', isSea], ['!', isAir], isDashed],
     layout: { 'line-join': 'round' },
     paint: { ...line, 'line-dasharray': [2.4, 1.4] },
+  }, before);
+  // Train legs (Task 61): the engraved railway sign, a thin line crossed by short ticks. The ticks are a
+  // wide line of very short dashes (dash lengths scale with the width), so each dash is a cross bar.
+  map.addLayer({
+    id: `${prefix}-line-rail`, type: 'line', source,
+    filter: ['all', isLine, isRail, ['!', isDashed]],
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: { ...line, 'line-width': Math.max(1.2, width * 0.45) },
+  }, before);
+  map.addLayer({
+    id: `${prefix}-line-ticks`, type: 'line', source,
+    filter: ['all', isLine, isRail],
+    layout: { 'line-join': 'round' },
+    paint: { ...line, 'line-width': width + 4.5, 'line-dasharray': [0.16, 1.1] },
+  }, before);
+  // Flights: thin long dashes, no ground followed.
+  map.addLayer({
+    id: `${prefix}-line-air`, type: 'line', source,
+    filter: ['all', isLine, isAir],
+    layout: { 'line-join': 'round' },
+    paint: { ...line, 'line-width': Math.max(1.2, width * 0.45), 'line-dasharray': [7, 4] },
   }, before);
   // Sea and river legs: round dots (zero-length dashes with round caps).
   map.addLayer({
@@ -134,7 +161,11 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
     map.addLayer({
       id: 'journey-foot', type: 'symbol', source: 'journey-foot',
       layout: {
-        'icon-image': ['concat', 'atl:foot-', ['get', 'side'], ':', color],
+        // footprints alternate left/right; hoof prints too; ruts run down the middle (Task 61)
+        'icon-image': ['match', ['get', 'mark'],
+          'hoof', ['concat', 'atl:hoof:', color],
+          'rut', ['concat', 'atl:rut:', color],
+          ['concat', 'atl:foot-', ['get', 'side'], ':', color]],
         'icon-rotate': ['get', 'bearing'],
         'icon-rotation-alignment': 'map',
         'icon-pitch-alignment': 'map',
@@ -162,12 +193,15 @@ export function setJourney(map, fc, color = INK, { progressFc = null } = {}) {
     map.addLayer({
       id: 'journey-traveler', type: 'symbol', source: 'journey-traveler',
       layout: {
-        // A side view stays upright; it only turns to face west or east (see faceOf).
-        'icon-image': ['concat', 'atl:', ['get', 'kind'], '-', ['get', 'face'], ':', color],
+        // A side view stays upright; it only turns to face west or east (see faceOf). Train, car and plane
+        // are ink (journey colour only on the ship's sail); the dot has no side.
+        'icon-image': ['match', ['get', 'kind'],
+          'dot', `atl:dot:${INK}`,
+          ['concat', 'atl:', ['get', 'kind'], '-', ['get', 'face'], ':', color]],
         'icon-rotation-alignment': 'viewport',
         'icon-pitch-alignment': 'viewport',
-        'icon-anchor': 'bottom',
-        'icon-offset': [0, 8],
+        'icon-anchor': ['match', ['get', 'kind'], 'dot', 'center', 'bottom'],
+        'icon-offset': ['match', ['get', 'kind'], 'dot', ['literal', [0, 0]], ['literal', [0, 8]]],
         'icon-size': 1,
         'icon-allow-overlap': true,
         'icon-ignore-placement': true,
@@ -315,8 +349,8 @@ export function setJourneyBadges(map, badges) {
 }
 
 /**
- * Footprints (`foot`: [{coord, bearing, side, cur, back}]; undefined leaves them as they are) and
- * the ship/boat (`traveler`: {coord, bearing, kind} | null).
+ * Track marks (`foot`: [{coord, bearing, side, mark: foot|hoof|rut, cur, back}]; undefined leaves them as they
+ * are) and the traveller (`traveler`: {coord, bearing, kind: ship|boat|train|car|plane|dot} | null).
  */
 export function setJourneyTravel(map, foot, traveler) {
   whenReady(map, () => {
@@ -327,7 +361,7 @@ export function setJourneyTravel(map, foot, traveler) {
         type: 'FeatureCollection',
         features: (foot || []).map(p => ({
           type: 'Feature', geometry: { type: 'Point', coordinates: p.coord },
-          properties: { bearing: p.bearing, side: p.side, cur: !!p.cur, back: !!p.back, pass: p.pass || 0 },
+          properties: { bearing: p.bearing, side: p.side, mark: p.mark || 'foot', cur: !!p.cur, back: !!p.back, pass: p.pass || 0 },
         })),
       });
     }
