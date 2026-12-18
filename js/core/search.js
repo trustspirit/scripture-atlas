@@ -40,7 +40,9 @@ export function searchResults(index, ds, state, { limit = 40, temples = null, pe
   const shown = (id) => { const t = index.placeById.get(id); if (!t) return false; const it = placeItems(index, id, state); return linkedCount(it) > 0 || listedOnItsOwn(index, t, state); };
   for (const p of ds.places) {
     const m = p.modern || {};
-    if (![p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q))) continue;
+    // another name scripture gives it (altNames): the row says which, "가다라 → 거라사인의 땅"
+    const alt = [p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q)) ? null : (p.altNames || []).find(a => has(a.name, q));
+    if (!alt && ![p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q))) continue;
     const items = placeItems(index, p.id, state);
     const own = listedOnItsOwn(index, p, state);
     const linked = items.events.length + items.journeys.length + items.hymns.length + items.saints.length;
@@ -49,9 +51,9 @@ export function searchResults(index, ds, state, { limit = 40, temples = null, pe
     const via = !linked && !own ? (p.seeAlso || []).find(id => shown(id)) : null;
     if (!linked && !own && !via) continue;
     const first = items.events[0] || items.journeys[0];
-    if ([p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => typeof s === 'string' && s.toLowerCase() === q)) exactPlace.add(p.id);
+    if ([p.nameKo, p.nameEn, m.nameKo, m.nameEn, alt && alt.name].some(s => typeof s === 'string' && s.toLowerCase() === q)) exactPlace.add(p.id);
     out.place.push({
-      type: 'place', id: p.id, placeId: p.id, title: p.nameKo,
+      type: 'place', id: p.id, placeId: p.id, title: alt ? `${alt.name} → ${p.nameKo}` : p.nameKo,
       meta: [p.nameEn, m.nameKo ? `오늘날 ${m.nameKo}` : null].filter(Boolean).join(' · '),
       collection: first ? first.collection : linked ? placeCollection(index, p.id, state) : via ? placeCollection(index, via, state) : p.collection,
     });

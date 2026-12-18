@@ -7,6 +7,7 @@ import { parseJourneyDate } from './totals.js';
 import { proposalErrors } from './proposals.js';
 import { verseErrors } from './verses.js';
 import { collectionRuleErrors } from './collections.js';
+import { parseScriptureRef } from './refs.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
@@ -225,6 +226,7 @@ export function validate(ds) {
   }
 
   for (const p of places) for (const id of arr(p.seeAlso)) if (!placeIds.has(id)) errs.push(`unknown place: ${id} in seeAlso of ${p.id}`);
+  errs.push(...altNameErrors(places));
 
   for (const e of events) {
     checkId(e.id);
@@ -381,5 +383,31 @@ export function validate(ds) {
   errs.push(...backgroundEchoErrors(places, events));
   errs.push(...saintsSummaryErrors(saints));
 
+  return errs;
+}
+
+const ALT_KEYS = new Set(['name', 'refs', 'note']);
+/**
+ * altNames: [{name, refs, note?}], the other names scripture gives the same place (가다라 for 거라사인의 땅,
+ * 마 8:28). Each name is non-empty, used once in the whole data, never another place's (or its own) nameKo,
+ * and has 1+ references that parse (a verse that gives the name); note, when present, is non-empty text.
+ */
+export function altNameErrors(places) {
+  const errs = [];
+  const names = new Set(places.map(p => p.nameKo));
+  const seen = new Map();
+  for (const p of places) {
+    if (p.altNames === undefined) continue;
+    if (!(Array.isArray(p.altNames) && p.altNames.length)) { errs.push(`invalid altNames: ${p.id}`); continue; }
+    for (const a of p.altNames) {
+      const name = a && typeof a.name === 'string' ? a.name.trim() : '';
+      if (!a || typeof a !== 'object' || !name || name !== a.name || Object.keys(a).some(k => !ALT_KEYS.has(k))) { errs.push(`invalid altName in ${p.id}`); continue; }
+      if (seen.has(name)) errs.push(`altName used twice: ${name} (${seen.get(name)}, ${p.id})`);
+      seen.set(name, p.id);
+      if (names.has(name)) errs.push(`altName is a place name: ${name} in ${p.id}`);
+      if (!(Array.isArray(a.refs) && a.refs.length && a.refs.every(r => typeof r === 'string' && parseScriptureRef(r)))) errs.push(`altName needs refs that parse: ${name} in ${p.id}`);
+      if (a.note !== undefined && !(typeof a.note === 'string' && a.note.trim())) errs.push(`invalid altName note: ${name} in ${p.id}`);
+    }
+  }
   return errs;
 }

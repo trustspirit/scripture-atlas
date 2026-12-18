@@ -93,6 +93,11 @@ html[data-place] #drawer { display: flex; }
 .pc-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 6px 0 10px; }
 .pc-name { font-size: 36px; line-height: 1.15; letter-spacing: -0.03em; font-weight: 800; }
 .pc-en { font-size: 15px; color: var(--grey); }
+/* 경전의 다른 이름: a line of its own under the name, in the same grey */
+.pc-alt { flex-basis: 100%; margin: 0; font-size: 15px; line-height: 1.5; color: var(--grey); }
+.pc-alt__n { color: var(--ink); font-weight: 700; }
+.pc-alt__r--link { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; white-space: nowrap; }
+.pc-alt__r--link:hover { color: var(--ink); }
 /* info table (d3): 경전 · 사건 연대 · 오늘날 · 위치 */
 .pc-facts { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 0; margin: 0 0 12px; border-top: 1px solid var(--rule); font-size: 14px; line-height: 1.55; }
 .pc-facts dt, .pc-facts dd { margin: 0; padding: 7px 0; border-bottom: 1px dotted var(--hair); }
@@ -308,6 +313,6 @@ a.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
   .drawer__card { padding: 0 16px 16px; --pad: 16px; }
   .pc-head { padding: 0 0 8px; }
   .pc-name { font-size: 26px; }
-  .pc-en { font-size: 14px; }
+  .pc-en, .pc-alt { font-size: 14px; }
   .pc-photo .ph__frame { max-height: 200px; }
 }

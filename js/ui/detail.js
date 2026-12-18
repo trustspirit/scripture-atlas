@@ -141,6 +141,23 @@ function attachedEl(title, items) {
   ]);
 }
 
+/**
+ * The other names scripture gives the place, one line under the title (d1, in the title's grey):
+ * 「경전의 다른 이름: 가다라 (마 8:28) · …」, each verse a link; a note follows its verses.
+ */
+function altNamesEl(alts) {
+  if (!Array.isArray(alts) || !alts.length) return null;
+  const parts = [el('span', { class: 'pc-alt__k', text: '경전의 다른 이름: ' })];
+  alts.forEach((a, i) => {
+    if (i) parts.push(' · ');
+    parts.push(el('span', { class: 'pc-alt__n', text: a.name }), ' (');
+    a.refs.forEach((r, j) => { if (j) parts.push(', '); parts.push(refEl(r, 'pc-alt__r')); });
+    if (a.note) parts.push(`; ${a.note}`);
+    parts.push(')');
+  });
+  return el('p', { class: 'pc-alt' }, parts);
+}
+
 /** Copies the page's deep link (the hash names the open place) and says so on the button for 2 s. */
 function copyLinkButton() {
   const text = el('span', { class: 'pc-copy__t', text: '링크 복사' });
@@ -220,6 +237,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const top = [el('header', { class: 'pc-head sheet-drag peek-end' }, [
     el('h2', { class: 'pc-name', text: place.nameKo }),
     el('span', { class: 'pc-en', text: place.nameEn }),
+    altNamesEl(place.altNames),
   ])];
   if (!mobile) top.push(photo);
 

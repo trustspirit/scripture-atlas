@@ -278,3 +278,13 @@ test('on disk: "30장" finds 「슬픔에 잠긴 나그네」 on the Carthage ma
     if (r.type === 'hymn' || r.type === 'saints') assert.ok(d.collections.some(c => c.id === r.collection), `${r.id}: ${r.collection}`);
   }
 });
+
+test('a place is found by another name scripture gives it; the row says which', () => {
+  const d = { ...ds, places: [...ds.places.slice(0, 2), place('gerasenes', '거라사인의 땅', { altNames: [{ name: '가다라', refs: ['마 8:28'] }] })],
+    events: [...ds.events, { id: 'e3', placeId: 'gerasenes', collection: 'nt', year: [30, 30], title: '군대 귀신', refs: ['막 5:1–20'] }] };
+  const idx = buildIndex(d);
+  const r = searchResults(idx, d, st({ query: '가다라' })).filter(x => x.type === 'place');
+  assert.deepEqual(r.map(x => [x.id, x.title]), [['gerasenes', '가다라 → 거라사인의 땅']]);
+  // by its own name, the row is the plain name
+  assert.equal(searchResults(idx, d, st({ query: '거라사' })).find(x => x.id === 'gerasenes').title, '거라사인의 땅');
+});
