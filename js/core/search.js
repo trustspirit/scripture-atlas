@@ -102,16 +102,23 @@ export function searchResults(index, ds, state, { limit = 40, temples = null } =
       collection: 'history',
     });
   }
+  const ranked = (t) => out[t].map((r, i) => ({ r, k: rank(r.title, q), i })).sort((a, b) => a.k - b.k || a.i - b.i).map(x => x.r);
   const list = [];
   // "30장" / "1009번" is a hymn number first: hymns before the 「성도들」 "N권 30장" chapters
   const types = HYMN_NUMBER.test(q) ? RESULT_TYPES.filter(t => t !== 'saints').concat('saints') : RESULT_TYPES;
-  for (const t of types) {
-    const xs = out[t].map((r, i) => ({ r, k: rank(r.title, q), i }));
-    xs.sort((a, b) => a.k - b.k || a.i - b.i);
-    list.push(...xs.map(x => x.r));
-  }
-  return list.slice(0, limit);
+  for (const t of types) if (t !== 'temple') list.push(...ranked(t));
+  const temples_ = ranked('temple');
+  // F4: a search that asks for temples (「성전」, "temple") lists them first; any other keeps a few temple
+  // rows (TEMPLE_QUOTA) however many other results there are, so the cut at `limit` never drops them all
+  if (TEMPLE_QUERY.test(q)) return [...temples_, ...list].slice(0, limit);
+  const keep = Math.min(TEMPLE_QUOTA, temples_.length, limit);
+  const head = list.slice(0, limit - keep);
+  return [...head, ...temples_.slice(0, limit - head.length)];
 }
+
+/** Temple rows kept at the end of a long result list (F4). */
+export const TEMPLE_QUOTA = 8;
+const TEMPLE_QUERY = /성전|temple/;
 
 /** Next highlighted row for ↑/↓ from `cur` (-1 = none) in a list of `n`, wrapping around. */
 export function stepActive(cur, delta, n) {

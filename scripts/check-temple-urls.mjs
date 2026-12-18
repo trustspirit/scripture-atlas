@@ -1,6 +1,7 @@
 // Checks data/temples.json against the live Church site (F4): every temple's official page (lang=kor) must
 // answer 200, every temple marked OPERATING or RENOVATION on the official list must be in the file (a newly
-// dedicated temple shows up here first), and each entry's status must match the list (OPERATING = no
+// dedicated temple shows up here first; a dedicated temple listed OPENING SOON while it is renovated counts as
+// RENOVATION), and each entry's status must match the list (OPERATING = no
 // `status` field, RENOVATION = `status: "renovation"`; a temple that closes or reopens shows up here). The status of each page is cached in
 // tests/fixtures/temple-urls.json, which tests/temples.test.mjs reads offline, so npm test needs no network.
 //   npm run check:temples             compare the cache and the file with the live site
@@ -47,7 +48,12 @@ const find = (o) => Array.isArray(o) ? (o.length && o[0] && o[0].templeNameId ? 
 const STATUS = { OPERATING: undefined, RENOVATION: 'renovation' };
 const have = new Map(temples.map(t => [t.url.match(/details\/([^?]+)/)[1], t]));
 const listed = new Set();
-for (const t of find(next) || []) {
+// A dedicated temple closed for renovation may be listed OPENING SOON until its rededication (the Salt Lake
+// Temple, 2019–2027): it counts as RENOVATION when the file has it as a dedicated temple in renovation. Any
+// other OPENING SOON temple is new (not yet dedicated) and is left out like ANNOUNCED or CONSTRUCTION.
+const REOPENING = (t) => t.status === 'OPENING SOON' && have.has(t.templeNameId) && have.get(t.templeNameId).status === 'renovation';
+for (const raw of find(next) || []) {
+  const t = REOPENING(raw) ? { ...raw, status: 'RENOVATION' } : raw;
   if (!(t.status in STATUS)) continue;
   listed.add(t.templeNameId);
   const ours = have.get(t.templeNameId);

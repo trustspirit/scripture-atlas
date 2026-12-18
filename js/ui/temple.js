@@ -62,17 +62,10 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
   root.append(bar, card);
 }
 
-const PERSIST_KEY = 'scripture-atlas.temples.v1';
-
-/** Whether the reader left the 「성전」 layer on last time (false in private mode). */
-export function templesRemembered() {
-  try { return localStorage.getItem(PERSIST_KEY) === '1'; } catch { return false; }
-}
-
 /**
  * The 「성전」 layer on the map: data/temples.json is fetched the first time it is needed (the layer on, a temple
  * card open, the search in use), then the temples the ruler's range reaches are drawn while the layer is on,
- * the open one ringed. The switch is remembered between visits. A temple picked from the search or a link
+ * the open one ringed. Like the satellite and era switches, it is not remembered between visits. A temple picked from the search or a link
  * brings it into view (`show(temple)`), one tapped on the map does not; an unknown id closes its card once the file is in.
  * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path.
  */
@@ -82,13 +75,8 @@ export function mountTempleLayer({ store, map, docs, file, show }) {
   let ringed;
   let shownFor = null;
   let tapped = null; // the temple last opened from its marker: already in view, the map stays put
-  let saved = templesRemembered();
   const needed = (s) => s.temples || !!s.selectedTempleId || !!(s.queryLive && (s.query || '').trim());
   function sync(s) {
-    if (!!s.temples !== saved) {
-      saved = !!s.temples;
-      try { localStorage.setItem(PERSIST_KEY, saved ? '1' : '0'); } catch { /* private mode */ }
-    }
     const doc = needed(s) ? docs.need(file) : docs.get(file);
     const data = doc.status === 'ready' ? doc.data : null;
     const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}`;
@@ -97,6 +85,9 @@ export function mountTempleLayer({ store, map, docs, file, show }) {
       setTemples(map, s.temples && data ? visibleTemples(data, s.yearRange) : [], (id) => { tapped = id; act.templeFromMap(id); });
     }
     if (s.selectedTempleId !== ringed) { ringed = s.selectedTempleId; setSelectedTemple(map, ringed); }
+    // A ruler range that no longer reaches the open temple drops it from the layer (its crosshair goes with
+    // it, being on the same source) but leaves its card open: as a place the filters hide keeps its card
+    // (main.js renderDrawer closes nothing on a filter change).
     if (!s.selectedTempleId) { shownFor = null; return; }
     if (!data) return;
     const t = templeOf(data, s.selectedTempleId);

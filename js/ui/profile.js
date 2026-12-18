@@ -36,12 +36,12 @@ export function profileEl(entry, stopCount, current = null) {
       el('span', { class: 'prof__now', style: `left:${pct(shape.x(at), W)};top:${pct(y, H)}`, 'aria-hidden': 'true' }),
     );
   }
-  const hi = Number.isFinite(entry.maxM) ? entry.maxM : shape.maxM;
-  const lo = Number.isFinite(entry.minM) ? entry.minM : shape.minM;
+  // the labels are the axis's own ends (core/metrics.js profileShape)
+  const { hi, lo } = shape;
   return el('figure', { class: 'prof', role: 'img', 'aria-label': `고도 단면: 최저 ${m(lo)}, 최고 ${m(hi)}. 고도는 추정입니다.` }, [
     el('div', { class: 'prof__axis', 'aria-hidden': 'true' }, [
-      el('span', { class: 'prof__hi num', text: `${Math.round(hi).toLocaleString('en-US')} m` }),
-      el('span', { class: 'prof__lo num', text: `${Math.round(lo).toLocaleString('en-US')} m` }),
+      el('span', { class: 'prof__hi num', text: shape.labels.top }),
+      el('span', { class: 'prof__lo num', text: shape.labels.bottom }),
     ]),
     plot,
     el('figcaption', { class: 'prof__cap', 'aria-hidden': 'true', text: '고도 단면 · 고도는 추정' }),

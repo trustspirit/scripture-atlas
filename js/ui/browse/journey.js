@@ -3,8 +3,8 @@
 import { relatedJourneys } from '../../core/query.js';
 import { formatYear } from '../../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../../core/journey.js';
-import { journeyTotals, LINE_KM_PREFIX } from '../../core/totals.js';
-import { legLabel, totalLabel, climbLabel, STRAIGHT_LINE_NOTE } from '../../core/metrics.js';
+import { headerTotals } from '../../core/totals.js';
+import { legLabel, totalLabel, climbLabel, markedStop, STRAIGHT_LINE_NOTE } from '../../core/metrics.js';
 import { profileEl } from '../profile.js';
 import { isSchematicJourney, nodeOf } from '../../core/schematic.js';
 import { notCited } from '../../core/related.js';
@@ -28,12 +28,12 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
   // ---------- journey detail ----------
   /**
    * F2 distance and elevation under the summary: 「총 약 n km」, the climb, a note when some legs are measured
-   * in a straight line, and the elevation profile (the current stop marked while stepped or played). Nothing
+   * in a straight line, and the elevation profile (the current stop marked, stop 0 before any step). Nothing
    * for a journey with no metrics (the Book of Mormon schematic).
    */
   function metricsEl(j, entry, state) {
     if (!entry) return null;
-    const current = state.player || state.step > 0 ? state.step : null;
+    const current = markedStop(state.step, j.stops.length);
     return el('div', { class: 'jd-km' }, [
       el('p', { class: 'jd-km__t' }, [
         el('b', { class: 'num', text: totalLabel(entry) }),
@@ -145,7 +145,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
       el('div', { class: 'jd__meta' }, [
         el('span', { text: `${j.stops.length}곳` }),
         // with F2 metrics the measured total below stands for the drawn line's length
-        ...journeyTotals(j, segs).filter(t => !(entry && t.startsWith(LINE_KM_PREFIX))).map(t => el('span', { class: 'num', text: t })),
+        ...headerTotals(j, segs, { measured: !!entry }).map(t => el('span', { class: 'num', text: t })),
       ]),
       metricsEl(j, entry, state),
       play,

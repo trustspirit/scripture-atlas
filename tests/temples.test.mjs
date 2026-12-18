@@ -15,10 +15,10 @@ test('temples: document shape and count', () => {
   assert.ok(temples.length >= 200, `count ${temples.length}`);
 });
 
-test('temples: status is absent (operating) or "renovation"; the five temples closed for renovation', () => {
+test('temples: status is absent (operating) or "renovation"; the six temples closed for renovation', () => {
   for (const t of temples) assert.ok(t.status === undefined || t.status === 'renovation', `${t.id} status ${t.status}`);
   assert.deepEqual(temples.filter(t => t.status === 'renovation').map(t => t.id).sort(),
-    ['kona-hawaii', 'manhattan-new-york', 'orlando-florida', 'provo-utah-rock-canyon', 'stockholm-sweden']);
+    ['kona-hawaii', 'manhattan-new-york', 'orlando-florida', 'provo-utah-rock-canyon', 'salt-lake', 'stockholm-sweden']);
   assert.equal(temples.filter(t => !t.status).length, 226);
 });
 
@@ -64,4 +64,17 @@ test('temples: one dedicator, one Korean spelling', () => {
 test('temples: every official page answered 200 at the last check (npm run check:temples)', () => {
   assert.deepEqual(Object.keys(urls).sort(), temples.map(t => t.url).sort());
   for (const [u, s] of Object.entries(urls)) assert.equal(s, 200, u);
+});
+
+test('temples: the Salt Lake Temple, closed for renovation since 2019 (review I4); Logan operating as the list says', () => {
+  const sl = temples.find(t => t.id === 'salt-lake');
+  assert.ok(sl, 'present');
+  assert.equal(sl.status, 'renovation');
+  assert.deepEqual(sl.dedicated, { date: '1893-04-06', year: 1893 });
+  assert.equal(sl.dedicatedBy.nameEn, 'Wilford Woodruff');
+  assert.equal(sl.dedicatedBy.nameKo, '윌포드 우드럽');
+  assert.equal(sl.url, 'https://www.churchofjesuschrist.org/temples/details/salt-lake-temple?lang=kor');
+  assert.ok(Math.abs(sl.coord[0] + 111.892) < 0.01 && Math.abs(sl.coord[1] - 40.7705) < 0.01, 'Temple Square');
+  assert.match(sl.sources.renovation, /thechurchnews\.com\/temples\/2026\/11\/23\//);
+  assert.equal(temples.find(t => t.id === 'logan-utah').status, undefined);
 });

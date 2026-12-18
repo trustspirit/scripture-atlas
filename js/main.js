@@ -27,7 +27,7 @@ import { mountOfflineNote } from './ui/offline.js';
 import { mountListDrawer } from './ui/listdrawer.js';
 import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
-import { renderTempleCard, mountTempleLayer, templesRemembered } from './ui/temple.js';
+import { renderTempleCard, mountTempleLayer } from './ui/temple.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -72,8 +72,8 @@ async function boot() {
   try { introSeen = localStorage.getItem(INTRO_KEY) === '1'; } catch { /* private mode */ }
   const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && !fromHash.selectedTempleId && fromHash.surface !== 'schematic';
   const store = createStore(
-    // F4: the 「성전」 layer as the reader left it (or on for a #temple= link)
-    { ...initialState(ds), temples: templesRemembered(), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
+    // F4: the 「성전」 layer starts off (not remembered, as the other map switches), on for a #temple= link
+    { ...initialState(ds), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
     { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
   );
   const { act } = store;
@@ -432,8 +432,9 @@ async function boot() {
   }
   addEventListener('hashchange', () => {
     const { placeId, journeyId, templeId } = parseHash(location.hash);
-    // F4 a #temple= link typed in: its card (the layer brings it into view once the file is in)
-    if (templeId && !placeId && !journeyId) { if (store.get().selectedTempleId !== templeId) act.templeFromLink(templeId); return; }
+    // F4 a #temple= link typed in: its card, over a linked journey too (the layer brings it into view once
+    // the file is in)
+    if (templeId && !placeId) { if (store.get().selectedTempleId !== templeId) act.templeFromLink(templeId); return; }
     if (!placeId || journeyId || !index.placeById.has(placeId)) return;
     if (store.get().selectedPlaceId !== placeId) act.placeFromLink(placeId);
     // before the first load the startup framing below shows the selected place

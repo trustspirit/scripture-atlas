@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { templeInRange, visibleTemples, templeOf, dedicationLabel, isRenovating, matchTemples, TEMPLES_FILE } from '../js/core/temples.js';
-import { searchResults } from '../js/core/search.js';
+import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
 import { buildIndex } from '../js/core/query.js';
 import { createDocLoader } from '../js/core/load.js';
 import { loadAllFromDisk } from './helpers.mjs';
@@ -29,7 +29,8 @@ test('year filter on the data: none in a scripture-era view; St. George first; r
   assert.deepEqual(visibleTemples(doc, [1830, 1877]).map(t => t.id), ['st-george-utah']);
   assert.equal(visibleTemples(doc, null).length, doc.temples.length);
   const all = visibleTemples(doc, null);
-  assert.equal(all.filter(isRenovating).length, 5, 'temples closed for renovation stay on the map');
+  assert.equal(all.filter(isRenovating).length, 6, 'temples closed for renovation stay on the map');
+  assert.ok(visibleTemples(doc, [1830, 1893]).some(t => t.id === 'salt-lake'), 'the Salt Lake Temple from 1893');
 });
 
 test('card labels and lookup', () => {
@@ -84,4 +85,54 @@ test('createDocLoader: one fetch, statuses, a failure fetched again by ensure', 
   await docs.ensure('bad');
   assert.equal(docs.get('bad').status, 'ready');
   assert.deepEqual(changes, ['a', 'bad', 'bad']);
+});
+
+test('search with the limit: 「성전」 / "temple" list temples first; other queries keep a temple quota (review I1)', () => {
+  const ds = loadAllFromDisk('.');
+  const index = buildIndex(ds);
+  const every = { collections: new Set(ds.collections.map(c => c.id)), yearRange: null };
+  for (const q of ['성전', 'temple', 'Temple']) {
+    const rows = searchResults(index, ds, { ...every, query: q }, { temples: doc, limit: 40 });
+    assert.equal(rows.length, 40, q);
+    assert.ok(rows.slice(0, 40).every(r => r.type === 'temple'), `${q}: temples first`);
+  }
+  // a query with many other answers and a few temples: the temples are not cut off by the limit
+  const many = { ...every, query: 'an' };
+  const others = searchResults(index, ds, many, { limit: 1000 }).length;
+  const rows = searchResults(index, ds, many, { temples: doc, limit: 20 });
+  assert.equal(rows.length, 20);
+  const t = rows.filter(r => r.type === 'temple').length;
+  const found = matchTemples(doc, 'an', (s, q) => typeof s === 'string' && s.toLowerCase().includes(q)).length;
+  assert.ok(others > 20 && found > TEMPLE_QUOTA, `fixture: ${others} others, ${found} temples`);
+  assert.equal(t, TEMPLE_QUOTA);
+  assert.deepEqual(rows.slice(-TEMPLE_QUOTA).map(r => r.type), Array(TEMPLE_QUOTA).fill('temple'), 'temples last');
+  // few results: nothing is held back
+  const seoul = searchResults(index, ds, { ...every, query: '서울' }, { temples: doc, limit: 40 });
+  assert.ok(seoul.some(r => r.templeId === 'seoul-korea'));
+});
+
+test('the 「성전」 switch is not remembered, as the satellite and era switches are not (review M2)', async () => {
+  const { readdirSync, statSync } = await import('node:fs');
+  const { join } = await import('node:path');
+  const files = (d) => readdirSync(d).flatMap(n => (statSync(join(d, n)).isDirectory() ? files(join(d, n)) : n.endsWith('.js') ? [join(d, n)] : []));
+  const offenders = files('js').filter(f => /temple/i.test(readFileSync(f, 'utf8').match(/localStorage[^\n]*/g)?.join('\n') || ''));
+  assert.deepEqual(offenders, []);
+  assert.doesNotMatch(readFileSync('js/ui/temple.js', 'utf8'), /localStorage/);
+  const { initialState } = await import('../js/ui/state.js');
+  assert.equal(initialState({ collections: [] }).temples, false);
+});
+
+test('a ruler range that stops short of the open temple: off the layer (crosshair with it), card kept as a place card is (review M3)', async () => {
+  const { createStore, initialState } = await import('../js/ui/state.js');
+  const { surfacePatch } = await import('../js/core/surface.js');
+  const ctx = { journeyView: () => 'map', placeKind: () => 'map' };
+  const store = createStore({ ...initialState({ collections: [{ id: 'history' }] }) }, { normalize: (n, p, prev) => surfacePatch(n, p, prev, ctx) });
+  store.act.placeFromMap('kirtland-oh');
+  store.act.setYearRange([-1000, 0]);
+  assert.equal(store.get().selectedPlaceId, 'kirtland-oh', 'a place hidden by the range keeps its card');
+  store.act.templeFromSearch('seoul-korea');
+  store.act.setYearRange([1830, 1900]);
+  assert.equal(store.get().selectedTempleId, 'seoul-korea', 'so does a temple');
+  // the layer the crosshair is drawn on no longer holds it
+  assert.ok(!visibleTemples(doc, store.get().yearRange).some(t => t.id === 'seoul-korea'));
 });

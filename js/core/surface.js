@@ -57,5 +57,8 @@ export function settleInitial(state, ctx) {
   const patch = {};
   if (state.selectedJourneyId) patch.selectedJourneyId = state.selectedJourneyId;
   if (state.selectedPlaceId) patch.selectedPlaceId = state.selectedPlaceId;
+  // a linked temple card stays open over the linked journey (#journey=…&temple=…), as a temple picked
+  // over an open journey does (actions.js templeFromMap)
+  if (state.selectedTempleId) patch.selectedTempleId = state.selectedTempleId;
   return surfacePatch(state, patch, state, ctx);
 }

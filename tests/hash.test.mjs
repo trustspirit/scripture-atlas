@@ -262,3 +262,27 @@ test('F4 stateFromHash: a temple link opens its card with the layer on; a place 
   assert.equal(placed.selectedPlaceId, 'jerusalem');
   assert.equal(placed.selectedTempleId, undefined);
 });
+
+test('F4 #journey=…&temple=… survives a reload, a typed link and Back (review I2)', async () => {
+  const { createStore, initialState } = await import('../js/ui/state.js');
+  const { surfacePatch } = await import('../js/core/surface.js');
+  const { snapOf } = await import('../js/core/backstack.js');
+  const ds = loadAllFromDisk('.');
+  const index = buildIndex(ds);
+  const ctx = { journeyView: () => 'map', placeKind: () => 'map' };
+  const state = { surface: 'map', selectedPlaceId: null, selectedJourneyId: 'paul-journey-1', selectedTempleId: 'rome-italy' };
+  const hash = hashFor(state);
+  // boot: the state read from the hash, then settled once (main.js act.settleView)
+  const store = createStore({ ...initialState(ds), ...stateFromHash(hash, index) }, { normalize: (n, p, prev) => surfacePatch(n, p, prev, ctx) });
+  store.act.settleView(ctx);
+  assert.deepEqual([store.get().selectedJourneyId, store.get().selectedTempleId, store.get().temples], ['paul-journey-1', 'rome-italy', true]);
+  assert.equal(hashFor(store.get()), hash, 'written back the same');
+  // a typed link over the open journey keeps the journey
+  store.act.templeFromLink('seoul-korea');
+  assert.deepEqual([store.get().selectedJourneyId, store.get().selectedTempleId], ['paul-journey-1', 'seoul-korea']);
+  // Back / Forward onto a snapshot naming both
+  const snap = snapOf(state);
+  assert.deepEqual([snap.journey, snap.temple], ['paul-journey-1', 'rome-italy']);
+  store.act.restoreHistory(snap, { placeId: null, journeyId: snap.journey, bridge: null, templeId: snap.temple });
+  assert.deepEqual([store.get().selectedJourneyId, store.get().selectedTempleId], ['paul-journey-1', 'rome-italy']);
+});

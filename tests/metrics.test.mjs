@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import {
   haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY,
 } from '../scripts/lib/metrics-build.mjs';
-import { journeyMetricsOf, kmLabel, climbLabel, legFrom, legLabel, totalLabel, stopKm, profileShape, elevationAt, STRAIGHT_LINE_NOTE } from '../js/core/metrics.js';
+import { journeyMetricsOf, kmLabel, climbLabel, legFrom, legLabel, totalLabel, axisLabel, stopKm, profileShape, elevationAt, STRAIGHT_LINE_NOTE } from '../js/core/metrics.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
 const near = (a, b, eps, msg) => assert.ok(Math.abs(a - b) <= eps, `${msg ?? ''} ${a} vs ${b}`);
@@ -181,8 +181,8 @@ test('profile: stop positions, the line in its box, elevation read off the line'
   assert.equal(stopKm(E, 4), 1300);
   assert.equal(stopKm(E, 5), null);
   const s = profileShape(E, { w: 100, h: 50, pad: 0 });
-  assert.equal(s.minM, 10);
-  assert.equal(s.maxM, 510);
+  assert.equal(s.lo, 10);
+  assert.equal(s.hi, 510);
   assert.equal(s.x(0), 0);
   assert.equal(s.x(1300), 100);
   assert.equal(s.y(10), 50);
@@ -196,4 +196,57 @@ test('profile: stop positions, the line in its box, elevation read off the line'
   assert.equal(elevationAt(E, -5), 10);
   assert.equal(elevationAt(E, 9999), 110);
   assert.equal(elevationAt(null, 1), null);
+});
+
+test('profile axis: scaled to the measured extremes, labelled with exactly its ends (review I3)', () => {
+  // the downsampled line peaks lower than the measured maximum: the axis still reaches the maximum
+  const e = { minM: 2, maxM: 2386, profile: [[0, 6], [50, 2187], [100, 300]] };
+  const s = profileShape(e, { w: 100, h: 50, pad: 3 });
+  assert.deepEqual([s.lo, s.hi], [2, 2386]);
+  assert.equal(s.y(s.hi), 3, 'top of the box');
+  assert.equal(s.y(s.lo), 47, 'bottom of the box');
+  assert.deepEqual(s.labels, { top: axisLabel(s.hi), bottom: axisLabel(s.lo) });
+  assert.deepEqual(s.labels, { top: '2,386 m', bottom: '2 m' });
+  // a flat journey: at least 100 m tall, and the top label says so
+  const f = profileShape({ minM: 40, maxM: 55, profile: [[0, 40], [5, 55]] }, { w: 10, h: 10, pad: 0 });
+  assert.deepEqual([f.lo, f.hi, f.labels.top, f.labels.bottom], [40, 140, '140 m', '40 m']);
+  // every journey in the data: the labels are the axis ends
+  for (const [id, m] of Object.entries(ui.journeys)) {
+    const sh = profileShape(m, { w: 300, h: 56 });
+    if (!sh) continue;
+    assert.equal(sh.lo, m.minM, id);
+    assert.equal(sh.hi, Math.max(m.maxM, m.minM + 100), id);
+    assert.deepEqual(sh.labels, { top: axisLabel(sh.hi), bottom: axisLabel(sh.lo) }, id);
+  }
+});
+
+test('the profile marks the current stop, stop 0 included with the player closed (review M4)', async () => {
+  const { markedStop } = await import('../js/core/metrics.js');
+  assert.equal(markedStop(0, 5), 0);
+  assert.equal(markedStop(3, 5), 3);
+  assert.equal(markedStop(9, 5), 4);
+  assert.equal(markedStop(undefined, 5), 0);
+  assert.equal(markedStop(0, 0), null);
+});
+
+test('a measured journey never shows its distance twice (review M5)', async () => {
+  const { headerTotals, journeyTotals, LINE_KM_PREFIX } = await import('../js/core/totals.js');
+  const { journeySegments } = await import('../js/core/journey.js');
+  const { buildIndex } = await import('../js/core/query.js');
+  const ds = loadAllFromDisk('.');
+  const index = buildIndex(ds);
+  let drawn = 0;
+  for (const j of ds.journeys) {
+    const segs = journeySegments(j, index.placeById);
+    const measured = !!journeyMetricsOf(ui, j.id);
+    const facts = headerTotals(j, segs, { measured });
+    if (measured) assert.ok(!facts.some(t => t.startsWith(LINE_KM_PREFIX)), j.id);
+    else assert.deepEqual(facts, journeyTotals(j, segs), j.id);
+    if (journeyTotals(j, segs).some(t => t.startsWith(LINE_KM_PREFIX))) drawn++;
+  }
+  assert.ok(drawn > 10, 'the fixture has drawn-length facts to drop');
+  // a distance the sources state stays beside the measured total
+  const stated = { stops: [], distance: '약 3,200km' };
+  assert.deepEqual(headerTotals(stated, [], { measured: true }), ['약 3,200km']);
+  assert.ok(readFileSync(new URL('../js/ui/browse/journey.js', import.meta.url), 'utf8').includes('headerTotals(j, segs, { measured: !!entry })'));
 });

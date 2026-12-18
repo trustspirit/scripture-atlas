@@ -63,23 +63,29 @@ export function stopKm(entry, i) {
 }
 
 /**
- * The elevation profile drawn in a `w`×`h` box (`pad` px inside each edge): the line's path `d`, the lowest
- * and highest elevation (m) on it, and `x(km)` / `y(m)` to place marks. The height axis spans at least
- * 100 m, so a flat journey reads flat. null without a profile.
+ * The elevation profile drawn in a `w`×`h` box (`pad` px inside each edge): the line's path `d`, the height
+ * axis [lo, hi] and `x(km)` / `y(m)` to place marks. The axis runs from the journey's lowest to its highest
+ * elevation (entry.minM / entry.maxM, the measured extremes; the downsampled points when they are missing),
+ * at least 100 m tall so a flat journey reads flat; the figure labels exactly `lo` and `hi`. null without a
+ * profile.
  */
 export function profileShape(entry, { w, h, pad = 2 }) {
   const pts = entry && entry.profile;
   if (!pts || pts.length < 2) return null;
   const maxKm = pts[pts.length - 1][0] || 1;
   const ms = pts.map(p => p[1]);
-  const minM = Math.min(...ms);
-  const maxM = Math.max(...ms);
-  const span = Math.max(100, maxM - minM);
+  const lo = Number.isFinite(entry.minM) ? entry.minM : Math.min(...ms);
+  const hi = Math.max(Number.isFinite(entry.maxM) ? entry.maxM : Math.max(...ms), lo + 100);
   const x = (km) => pad + (Math.max(0, Math.min(maxKm, km)) / maxKm) * (w - 2 * pad);
-  const y = (m) => h - pad - ((m - minM) / span) * (h - 2 * pad);
+  const y = (m) => h - pad - ((Math.max(lo, Math.min(hi, m)) - lo) / (hi - lo)) * (h - 2 * pad);
   const r = (v) => Math.round(v * 10) / 10;
   const d = pts.map((p, k) => `${k ? 'L' : 'M'}${r(x(p[0]))} ${r(y(p[1]))}`).join('');
-  return { d, minM, maxM, x, y, maxKm };
+  return { d, lo, hi, x, y, maxKm, labels: { top: axisLabel(hi), bottom: axisLabel(lo) } };
+}
+
+/** An end of the profile's height axis: "2,386 m". */
+export function axisLabel(m) {
+  return `${Math.round(m).toLocaleString('en-US')} m`;
 }
 
 /** The profile's elevation (m) at `km`, read off the line between its two nearest points; null without one. */
@@ -95,4 +101,13 @@ export function elevationAt(entry, km) {
     }
   }
   return pts[pts.length - 1][1];
+}
+
+/**
+ * The stop the profile marks: the current step, kept within the stops — stop 0 too, before the journey is
+ * stepped and with the player closed, as the player marks it (review M4). null without stops.
+ */
+export function markedStop(step, stopCount) {
+  if (!(stopCount > 0)) return null;
+  return Math.max(0, Math.min(stopCount - 1, Number.isFinite(step) ? step : 0));
 }

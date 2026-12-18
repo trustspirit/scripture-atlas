@@ -1,4 +1,4 @@
-import { legFrom, kmLabel, STRAIGHT_LINE_NOTE } from '../core/metrics.js';
+import { legFrom, kmLabel, markedStop, STRAIGHT_LINE_NOTE } from '../core/metrics.js';
 import { profileEl } from './profile.js';
 import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
@@ -283,7 +283,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const leg = from ? legFrom(entry, step - 1) : null;
     const legKm = leg ? [kmLabel(leg.km), leg.straightLine ? STRAIGHT_LINE_NOTE : ''].filter(Boolean).join(' ') : '';
     const legNote = from ? [legKm, from.duration, from.legNote].filter(Boolean).join(' · ') : '';
-    const prof = entry ? profileEl(entry, journey.stops.length, step) : null;
+    const prof = entry ? profileEl(entry, journey.stops.length, markedStop(step, journey.stops.length)) : null;
     profSlot.replaceChildren(...(prof ? [prof] : []));
     profSlot.hidden = !prof;
     kicker.textContent = step === 0 ? '출발' : `${prev ? prev.nameKo : ''}에서${how} 이동${legNote ? ` · ${legNote}` : ''}${step === last ? ' · 도착' : ''}`;

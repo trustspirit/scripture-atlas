@@ -85,3 +85,13 @@ export function journeyTotals(journey, segs) {
   if (dur) out.push(dur);
   return out;
 }
+
+/**
+ * The journey header's facts once F2 metrics may stand in: with `measured` (the journey has a measured total,
+ * 「총 약 n km」 under the summary) the drawn line's length is left out, so a distance is never shown twice;
+ * a distance the sources state stays.
+ */
+export function headerTotals(journey, segs, { measured = false } = {}) {
+  const out = journeyTotals(journey, segs);
+  return measured ? out.filter(t => !t.startsWith(LINE_KM_PREFIX)) : out;
+}
