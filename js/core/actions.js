@@ -294,6 +294,14 @@ export function templeFromMap(_state, id) {
 }
 
 /**
+ * 「성전 정보 보기」 on a temple-place's card (a place of kind "temple" with a `templeId`): the temple's card
+ * replaces the place card, with the layer that holds it switched on (as a link or a search pick).
+ */
+export function templeFromPlace(_state, id) {
+  return { temples: true, selectedTempleId: id, selectedPlaceId: null, player: false };
+}
+
+/**
  * A temple search result: its card with the layer switched on, on the map (also when picked over the
  * schematic); the pick ends the search's use and the player.
  */
@@ -377,7 +385,7 @@ const ACTIONS = {
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
   filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
-  setTemples, templeFromMap, templeFromSearch, templeFromLink, closeTemple,
+  setTemples, templeFromMap, templeFromPlace, templeFromSearch, templeFromLink, closeTemple,
   personFromSearch, personFromCard, personFromLink, personStepTo, closePerson, journeyFromPerson,
 };
 export const ACTION_NAMES = Object.freeze(Object.keys(ACTIONS));

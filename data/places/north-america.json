@@ -893,10 +893,10 @@
     ],
     "photos": [
       {
-        "file": "Nauvoo Temple01.jpg",
-        "author": "Connelly Brown",
-        "license": "CC BY-SA 4.0",
-        "caption": "옛 성전 터에 2002년 다시 지은 일리노이 나부 성전"
+        "file": "Joseph Smith House, Nauvoo (Hancock County, Illinois).jpg",
+        "author": "Jack E. Boucher",
+        "license": "Public domain",
+        "caption": "나부의 조셉 스미스 옛집 (1977년)"
       }
     ],
     "links": [
@@ -1047,10 +1047,10 @@
     "background": "미주리강 서편의 임시 정착지로, 훗날 네브래스카주 플로렌스가 되었다. 교회 역사 주제에 따르면 나부를 떠난 성도들은 아이오와를 가로지르는 480여 km의 느린 여정 끝에 카운슬블러프스 지역에 이르렀다. 강 서편의 이 땅은 오마하족 영토였고, 교회 지도자들은 오마하족·포타와토미족 및 미국 인디언 보호관들과 협정을 맺었다. 정착민들은 굶주림과 질병으로 많은 고통을 겪었다.",
     "photos": [
       {
-        "file": "Winter Quarters Temple.JPG",
-        "author": "Dannywsu",
-        "license": "CC BY-SA 1.0",
-        "caption": "네브래스카 윈터쿼터스 성전"
+        "file": "Pioneer Mormon Cemetery 2016-07-12 086.jpg",
+        "author": "Chris Light",
+        "license": "CC BY-SA 4.0",
+        "caption": "윈터쿼터스의 개척자 묘지 (2016년)"
       }
     ],
     "links": [
@@ -1113,16 +1113,16 @@
     "background": "교회 역사 주제는 1845년 가을부터 교회 지도자들이 그레이트솔트레이크 지역에 관심을 두었다고 설명한다. 브리검 영은 조셉 스미스의 시온의 도시 도면에서 영감을 받아 바둑판 모양의 도시를 계획하고 중앙에 성전 부지를 남겨 두게 했으며, 교회 사적지 사진 설명은 첫 개척 부대가 들어오고 며칠 뒤 그가 성전 부지를 정했다고 전한다. 이후 솔트레이크시티는 전 세계 교회 본부의 본거지가 되었다.",
     "photos": [
       {
+        "file": "Salt Lake Valley from Wasatch Mountains by Andrew J Russell.jpg",
+        "author": "Andrew J. Russell",
+        "license": "Public domain",
+        "caption": "와사치 산맥에서 내려다본 솔트레이크밸리 (1869년경)"
+      },
+      {
         "file": "Temple Square, Salt Lake City, 1899 retouched.jpg",
         "author": "William Henry Jackson",
         "license": "Public domain",
         "caption": "1899년의 템플 스퀘어"
-      },
-      {
-        "file": "Salt Lake Temple, Utah - Sept 2004-2.jpg",
-        "author": "Diliff (원본), Entheta (파생 작업)",
-        "license": "CC BY 2.5",
-        "caption": "솔트레이크 성전 (2004년)"
       }
     ],
     "links": [
@@ -1365,9 +1365,10 @@
     "nameKo": "세인트조지 (유타 세인트조지 성전)",
     "nameEn": "St. George, Utah",
     "kind": "temple",
+    "templeId": "st-george-utah",
     "coord": [
-      -113.57806,
-      37.10056
+      -113.578041,
+      37.100535
     ],
     "certainty": "known",
     "summary": "유타 남부의 성도 정착지. 1877년 이곳 성전에서 처음으로 죽은 자를 위한 엔다우먼트가 행해졌다.",
@@ -1394,8 +1395,8 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/26-for-the-best-good-of-zion?lang=kor"
       },
       {
-        "label": "좌표 · Wikipedia: St. George Utah Temple (영문)",
-        "url": "https://en.wikipedia.org/wiki/St._George_Utah_Temple"
+        "label": "좌표 · Church News 성전 연감: St. George Utah Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/st-george-utah/"
       }
     ],
     "modern": {
@@ -2784,10 +2785,10 @@
     "background": "「성도들」 3권 36장에 따르면 메사에서는 해마다 멕시코, 중미, 미국 서부의 성도 수백 명이 스페인어 대회와 성전 사업을 위해 모였고, 애리조나의 세 스테이크가 행사를 주최했다. 1951년 10월 20일 도착한 과테말라 성도 클레멘시아 피바랄은 10월 23일 이곳 성전에서 엔다우먼트를 받았다. 애리조나 메사 성전은 1927년 10월 23일 헌납되었다(교회 성전 안내).",
     "photos": [
       {
-        "file": "Mesa-Mesa Arizona Temple-1919.jpg",
-        "author": "Tony the Marine",
-        "license": "CC BY-SA 3.0",
-        "caption": "메사 애리조나 성전"
+        "file": "Downtown Mesa Arizona.jpg",
+        "author": "Ixnayonthetimmay",
+        "license": "CC BY 3.0",
+        "caption": "메사 도심의 메인 스트리트 (2010년)"
       }
     ],
     "sources": [
@@ -3378,9 +3379,10 @@
     "nameKo": "맨타이 성전",
     "nameEn": "Manti Utah Temple",
     "kind": "temple",
+    "templeId": "manti-utah",
     "coord": [
-      -111.63306,
-      39.27306
+      -111.63376,
+      39.272906
     ],
     "certainty": "known",
     "summary": "유타 샌피트밸리 맨타이에 있는 성전. 1888년 5월 윌포드 우드럽이 헌납했다.",
@@ -3403,8 +3405,8 @@
         "url": "https://www.churchofjesuschrist.org/temples/details/manti-utah-temple?lang=kor"
       },
       {
-        "label": "좌표 · Wikidata: Manti Utah Temple (Q1549220)",
-        "url": "https://www.wikidata.org/wiki/Q1549220"
+        "label": "좌표 · Church News 성전 연감: Manti Utah Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/manti-utah/"
       }
     ],
     "modern": {
@@ -3594,10 +3596,10 @@
     "background": "캐나다 앨버타 남부의 후기 성도 마을이다. 「성도들」 3권 6장에 따르면 1886년 무렵 존 테일러 회장은 찰스 카드에게 복수결혼을 한 성도들을 이끌고 캐나다로 가도록 요청했고, 성도들은 앨버타 남부에 십여 개의 정착지를 세웠다. 1895년 카드스턴 스테이크가 조직되어 찰스가 초대 회장이 되었다. 3권 34장에서 오스트리아 출신 에미 치엡은 1949년 5월 24일 카드스턴 성전에서 스위스-오스트리아 선교부의 선교사였던 글렌 컬레트와 인봉되었다.",
     "photos": [
       {
-        "file": "Cardston Alberta Temple.jpg",
-        "author": "Kim Siever",
+        "file": "North end of Main Street, Cardston (Juvenile Instructor, 1906).jpg",
+        "author": "Unknown author (Juvenile Instructor, 1906)",
         "license": "Public domain",
-        "caption": "앨버타 카드스턴 성전"
+        "caption": "카드스턴 중심가의 북쪽 끝 (1906년)"
       }
     ],
     "sources": [
@@ -6433,9 +6435,10 @@
     "nameKo": "아이다호폴스 성전",
     "nameEn": "Idaho Falls Idaho Temple",
     "kind": "temple",
+    "templeId": "idaho-falls-idaho",
     "coord": [
-      -112.041,
-      43.4998
+      -112.0415,
+      43.499819
     ],
     "certainty": "known",
     "summary": "아이다호 남동부 아이다호폴스의 성전.",
@@ -6450,8 +6453,8 @@
     ],
     "sources": [
       {
-        "label": "좌표 · Wikidata: Idaho Falls Idaho Temple (Q845150)",
-        "url": "https://www.wikidata.org/wiki/Q845150"
+        "label": "좌표 · Church News 성전 연감: Idaho Falls Idaho Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/idaho-falls-idaho/"
       },
       {
         "label": "교회 · 복음 자료실: 「성도들」 3권 31장 “올바른 방향”",
@@ -6766,9 +6769,10 @@
     "nameKo": "조던리버 성전",
     "nameEn": "Jordan River Utah Temple",
     "kind": "temple",
+    "templeId": "jordan-river-utah",
     "coord": [
-      -111.932,
-      40.5661
+      -111.931417,
+      40.566354
     ],
     "certainty": "known",
     "summary": "데리어스 그레이와 마리 테일러가 프리드먼 은행 기록에 있는 가족들의 인봉을 행한 유타 사우스조던의 성전.",
@@ -6787,8 +6791,8 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
       },
       {
-        "label": "좌표 · Wikidata: Jordan River Utah Temple (Q1001098)",
-        "url": "https://www.wikidata.org/wiki/Q1001098"
+        "label": "좌표 · Church News 성전 연감: Jordan River Utah Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/jordan-river-utah/"
       }
     ],
     "modern": {
@@ -6848,10 +6852,10 @@
     "background": "아이다호 동부의 도시로, 교회가 운영하는 2년제 릭스 대학이 있었다. 「성도들」 4권 32장에 따르면 고든 비 힝클리 회장은 교회 교육 위원회 모임에서 릭스 대학이 4년제 대학교 BYU-아이다호가 되어야 한다는 영의 속삭임을 들었고, 그러면 더 많은 젊은 후기 성도가 교회 대학에 다닐 수 있을 터였다.",
     "photos": [
       {
-        "file": "Rexburg, Idaho (11) by Ken Lund.jpeg",
+        "file": "Spori Building.jpg",
         "author": "Ken Lund",
         "license": "CC BY-SA 2.0",
-        "caption": "렉스버그의 아이다호 렉스버그 성전, BYU-아이다호 인근"
+        "caption": "BYU-아이다호의 스포리 빌딩 (2007년)"
       }
     ],
     "sources": [

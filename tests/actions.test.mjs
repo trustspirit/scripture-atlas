@@ -264,6 +264,7 @@ test('temples: a card from the map, the search, a link; closeTemple', () => {
   assert.deepEqual(A.templeFromSearch(base, 't'), { surface: 'map', temples: true, selectedTempleId: 't', selectedPlaceId: null, queryLive: false });
   assert.deepEqual(A.templeFromSearch({ ...base, player: true }, 't'), { surface: 'map', temples: true, selectedTempleId: 't', selectedPlaceId: null, queryLive: false, player: false });
   assert.deepEqual(A.templeFromLink(base, 't'), { surface: 'map', temples: true, selectedTempleId: 't', selectedPlaceId: null, player: false });
+  assert.deepEqual(A.templeFromPlace({ ...base, selectedPlaceId: 'st-george-ut' }, 't'), { temples: true, selectedTempleId: 't', selectedPlaceId: null, player: false });
   assert.deepEqual(A.closeTemple(base), { selectedTempleId: null });
 });
 

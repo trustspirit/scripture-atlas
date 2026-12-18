@@ -143,6 +143,8 @@ test('sw.js routes: precached files (the font too) from the release cache, photo
   assert.equal(route(get('https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/x.jpg/800px-x.jpg'), scope, list), 'photo');
   assert.equal(route(get('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/x.jpg/800px-x.jpg'), scope, list), 'photo');
   assert.equal(route(get('https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&titles=File%3AX.jpg&origin=*'), scope, list), 'photo-meta');
+  // the Church's own temple photos (hotlinked, no CORS): never cached by the worker
+  assert.equal(route(get('https://www.churchofjesuschrist.org/imgs/bw92gjj0cq0hn3d5zex5ztcbflmf0hgz7gem5c6g/full/500%2C/0/default'), scope, list), null);
   for (const u of [
     'https://commons.wikimedia.org/wiki/Special:FilePath/Jerusalem.jpg?width=800',
     'https://tiles.openfreemap.org/planet',

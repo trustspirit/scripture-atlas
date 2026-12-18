@@ -1,4 +1,4 @@
-import { commonsInfoUrl, thumbFromInfo, commonsPageUrl, photoWidth, commonsDirectThumb } from '../core/commons.js';
+import { commonsInfoUrl, thumbFromInfo, commonsPageUrl, photoWidth, commonsDirectThumb, churchPhotoUrl } from '../core/commons.js';
 import { el } from './dom.js';
 
 const RATIO = { wide: [3, 2], square: [1, 1] };
@@ -28,6 +28,7 @@ function thumbnail(file, width) {
  * straight away; the imageinfo API is asked only when that fails (a file narrower than the thumbnail).
  */
 export function photoFigure(photo, { frameWidth = 440, shape = 'wide', caption = 'full', cls = '', priority = false } = {}) {
+  if (photo && photo.source === 'church') return churchFigure(photo, { frameWidth, shape, caption, cls, priority });
   if (!photo || !photo.file) return null;
   const [rw, rh] = RATIO[shape] || RATIO.wide;
   const w = photoWidth(frameWidth, window.devicePixelRatio || 1);
@@ -61,4 +62,43 @@ export function photoFigure(photo, { frameWidth = 440, shape = 'wide', caption =
     ])
     : null;
   return el('figure', { class: `ph ph--${shape} ${cls}`.trim(), 'data-file': photo.file }, [frame, cap]);
+}
+
+/**
+ * A temple with no free photo on Commons shows the Church's own (data/temples.json `source: "church"`; owner
+ * ruling 12-18): the picture on the temple's page, loaded straight from the Church's image host (no CORS
+ * there, so no crossorigin, and js/sw.js leaves it to the network: never precached or kept), credited
+ * 「사진 © Intellectual Reserve, Inc. · 교회 성전 안내 페이지」 with a link to that page. In the same frame as a
+ * Commons photo; if it fails to load the whole figure goes, rather than an empty frame and a credit.
+ */
+function churchFigure(photo, { frameWidth, shape, caption, cls, priority }) {
+  const [rw, rh] = RATIO[shape] || RATIO.wide;
+  const w = photoWidth(frameWidth, window.devicePixelRatio || 1);
+  const src = churchPhotoUrl(photo.url, w);
+  if (!src) return null;
+  const img = el('img', {
+    class: 'ph__img',
+    width: String(w), height: String(Math.round((w * rh) / rw)),
+    alt: photo.caption || '',
+    loading: priority ? 'eager' : 'lazy', fetchpriority: priority ? 'high' : 'auto',
+    decoding: 'async', referrerpolicy: 'no-referrer',
+  });
+  const frame = el('div', { class: 'ph__frame', 'data-state': 'loading', style: `aspect-ratio:${rw} / ${rh}` }, [
+    el('span', { class: 'ph__bar', 'aria-hidden': 'true' }),
+    img,
+  ]);
+  const cap = caption !== 'none'
+    ? el('figcaption', { class: 'ph__cap' }, [
+      caption === 'full' && photo.caption ? el('span', { class: 'ph__caption', text: photo.caption }) : null,
+      el('span', { class: 'ph__credit' }, [
+        el('span', { text: '사진 © Intellectual Reserve, Inc. · ' }),
+        el('a', { class: 'link', href: photo.page, target: '_blank', rel: 'noopener', text: '교회 성전 안내 페이지' }),
+      ]),
+    ])
+    : null;
+  const fig = el('figure', { class: `ph ph--${shape} ${cls}`.trim(), 'data-file': photo.url }, [frame, cap]);
+  img.addEventListener('load', () => { frame.dataset.state = 'loaded'; });
+  img.addEventListener('error', () => { fig.hidden = true; });
+  img.src = src;
+  return fig;
 }

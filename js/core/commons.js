@@ -47,6 +47,16 @@ export function commonsDirectThumb(file, hash, width) {
   return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${hash}/${name}/${thumbBucket(width)}px-${name}`;
 }
 
+/**
+ * The Church's own photo of a temple (the picture on its page at churchofjesuschrist.org/temples/details/…),
+ * served by the Church's IIIF image host: `url` is ".../imgs/<id>/full/<size>/0/default", asked here at
+ * `width` px wide. Null for any other URL. Hotlinked only, never copied (owner ruling 12-18).
+ */
+export function churchPhotoUrl(url, width) {
+  const m = /^(https:\/\/www\.churchofjesuschrist\.org\/imgs\/[a-z0-9]+\/full\/)[^/]+(\/0\/default)$/.exec(url || '');
+  return m ? `${m[1]}${Math.round(width)}%2C${m[2]}` : null;
+}
+
 export function commonsPageUrl(file) {
   return `${COMMONS}/File:${encodeURIComponent(file)}`;
 }

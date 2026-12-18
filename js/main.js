@@ -1,5 +1,5 @@
 import { loadCore, createDetailLoader, createDocLoader, lazyModule, retryModules, DATA_FILES, METRICS_FILE } from './core/load.js';
-import { TEMPLES_FILE, templeOf, templesNeeded } from './core/temples.js';
+import { TEMPLES_FILE, templeOf, templesNeeded, templeStandIns } from './core/temples.js';
 import { closesStacked } from './core/backstack.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
@@ -389,7 +389,7 @@ async function boot() {
   // its layer is mounted when it lands, after boot has run (so showTemple, further down, is there)
   const templeUi = lazyModule(() => import('./ui/temple.js'), (m) => {
     m.mountTempleLayer({
-      store, map, docs, file: TEMPLES_FILE, show: showTemple,
+      store, map, docs, file: TEMPLES_FILE, show: showTemple, skip: templeStandIns(ds.places),
       // the open journey's years and mapped stops: the layer keeps only its own temples
       journeyOf: (id) => {
         const j = index.journeyById.get(id);

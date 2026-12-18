@@ -162,6 +162,7 @@
     "nameKo": "스위스 베른 성전",
     "nameEn": "Bern Switzerland Temple",
     "kind": "temple",
+    "templeId": "bern-switzerland",
     "coord": [
       7.458244,
       47.002192
@@ -187,8 +188,8 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/39-a-new-era?lang=kor"
       },
       {
-        "label": "좌표 · Wikipedia: Bern Switzerland Temple (영문)",
-        "url": "https://en.wikipedia.org/wiki/Bern_Switzerland_Temple"
+        "label": "좌표 · Church News 성전 연감: Bern Switzerland Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/bern-switzerland/"
       }
     ],
     "modern": {
@@ -1913,10 +1914,10 @@
     },
     "photos": [
       {
-        "file": "Kyiv Temple.jpg",
-        "author": "Nckdrmn",
-        "license": "CC BY 4.0",
-        "caption": "우크라이나 키이우 성전"
+        "file": "Kyiv (234807751).jpeg",
+        "author": "Francisco Anzola",
+        "license": "CC BY 3.0",
+        "caption": "종탑에서 내려다본 키이우 성 소피아 대성당 (2017년)"
       }
     ]
   },

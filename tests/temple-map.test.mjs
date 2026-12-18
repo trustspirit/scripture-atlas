@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { templeInRange, visibleTemples, templeOf, dedicationLabel, isRenovating, matchTemples, TEMPLES_FILE } from '../js/core/temples.js';
+import { templeInRange, visibleTemples, templeStandIns, templeOf, dedicationLabel, isRenovating, matchTemples, TEMPLES_FILE } from '../js/core/temples.js';
 import { searchResults, TEMPLE_QUOTA, OTHER_QUOTA } from '../js/core/search.js';
 import { buildIndex } from '../js/core/query.js';
 import { createDocLoader } from '../js/core/load.js';
@@ -21,6 +21,18 @@ test('year filter: shown when dedicated by the range end; every temple with no r
   assert.equal(templeInRange(T(2020), [-4000, 1836]), false);
   assert.deepEqual(visibleTemples({ temples: [T(1877), T(1900), { ...T(1950), coord: null }] }, [0, 1890]).map(t => t.id), ['t1877']);
   assert.deepEqual(visibleTemples(null, null), []);
+});
+
+test('a temple a temple-place stands for is left off the layer (no second marker)', () => {
+  const T = (id) => ({ id, coord: [0, 0], dedicated: { year: 1900 } });
+  const skip = templeStandIns([
+    { id: 'nz', kind: 'temple', templeId: 'a', coord: [0, 0] },
+    { id: 'city', kind: 'city', temple: true, templeId: 'b', coord: [0, 0] },
+    { id: 'old', kind: 'temple', coord: null },
+  ]);
+  assert.deepEqual([...skip], ['a']);
+  assert.deepEqual(visibleTemples({ temples: [T('a'), T('b'), T('c')] }, null, skip).map(t => t.id), ['b', 'c']);
+  assert.deepEqual(visibleTemples({ temples: [T('a'), T('b')] }, null).map(t => t.id), ['a', 'b']);
 });
 
 test('year filter on the data: none in a scripture-era view; St. George first; renovations shown', () => {

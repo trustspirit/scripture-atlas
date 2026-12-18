@@ -115,10 +115,10 @@
     "background": "「성도들」 2권 22장에 따르면 1864년 월터 깁슨이 라나이의 교회 정착지와 토지를 가로채자 사도들과 선교사들이 하와이로 파견되었고, 이들은 새 집합 장소를 물색하다 오아후섬 라이에의 농장을 찾았다. 라나이와 달리 라이에는 물을 구하기 쉬운 곳이었다. 교회 성전 안내에 따르면 하와이 라이에 성전은 1916년 2월 8일 기공식을 하고 1919년 11월 27일 헌납되었다.",
     "photos": [
       {
-        "file": "LDS Laie Hawaii Temple front view.jpg",
-        "author": "Gh5046",
-        "license": "Public domain",
-        "caption": "라이에 하와이 성전"
+        "file": "Laiepoint.JPG",
+        "author": "Glenn Cando",
+        "license": "CC BY-SA 3.0",
+        "caption": "라이에 포인트의 해안 (2007년)"
       }
     ],
     "sources": [
@@ -1486,9 +1486,10 @@
     "nameKo": "뉴질랜드 성전",
     "nameEn": "Hamilton New Zealand Temple",
     "kind": "temple",
+    "templeId": "hamilton-new-zealand",
     "coord": [
-      175.225,
-      -37.8263
+      175.224885,
+      -37.826397
     ],
     "certainty": "known",
     "summary": "뉴질랜드 해밀턴 근처의 성전. 1958년 무티 부부가 처음 찾아갔다.",
@@ -1511,8 +1512,8 @@
         "url": "https://www.churchofjesuschrist.org/temples/details/hamilton-new-zealand-temple?lang=kor"
       },
       {
-        "label": "좌표 · Wikidata: Hamilton New Zealand Temple (Q1573455)",
-        "url": "https://www.wikidata.org/wiki/Q1573455"
+        "label": "좌표 · Church News 성전 연감: Hamilton New Zealand Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/hamilton-new-zealand/"
       }
     ],
     "modern": {
@@ -1565,9 +1566,10 @@
     "nameKo": "마닐라 성전",
     "nameEn": "Manila Philippines Temple",
     "kind": "temple",
+    "templeId": "manila-philippines",
     "coord": [
-      121.06982,
-      14.60136
+      121.069818,
+      14.601356
     ],
     "certainty": "known",
     "summary": "필리핀 마닐라에 있는 성전. 1989년 12월 반란으로 주변에서 전투가 벌어졌을 때 직원들이 남아 지켰고, 성전 건물은 무사했다.",
@@ -1590,8 +1592,8 @@
         "url": "https://www.churchofjesuschrist.org/temples/details/manila-philippines-temple?lang=kor"
       },
       {
-        "label": "좌표 · Wikidata: Manila Philippines Temple (Q3235452)",
-        "url": "https://www.wikidata.org/wiki/Q3235452"
+        "label": "좌표 · Church News 성전 연감: Manila Philippines Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/manila-philippines/"
       }
     ],
     "modern": {
@@ -2062,10 +2064,10 @@
     },
     "photos": [
       {
-        "file": "Tokyo Japan Temple 2.jpg",
-        "author": "Syced",
-        "license": "CC0",
-        "caption": "도쿄 히로오의 일본 도쿄 성전"
+        "file": "Skyscrapers of Shinjuku 2009 January (revised).jpg",
+        "author": "Morio",
+        "license": "CC BY-SA 3.0",
+        "caption": "분쿄구에서 본 신주쿠 고층 빌딩가와 후지산 (2009년)"
       }
     ]
   },

@@ -45,14 +45,28 @@ const PHOTO_LICENSE = /^(Public domain|PD(-[\w-]+)?|CC0( 1\.0)?|CC BY(-SA)? \d\.
 // Bare Commons file title (no "File:" prefix); ':' and '/' are legal in titles, #?|[]{}<> are not.
 const PHOTO_FILE = /^(?!(File|Image):)[^#?|[\]{}<>]+\.(jpe?g|png|tiff?|webp)$/i;
 
+/**
+ * The Church's own temple photo, used on a temple card only where Commons has none (owner ruling 12-18):
+ * {source: "church", url: its image on the Church's IIIF host, page: the temple's page, caption}.
+ */
+export function isChurchPhoto(ph) {
+  return isObj(ph) && ph.source === 'church' && typeof ph.url === 'string'
+    && /^https:\/\/www\.churchofjesuschrist\.org\/imgs\/[a-z0-9]+\/full\/[^/]+\/0\/default$/.test(ph.url)
+    && typeof ph.page === 'string' && /^https:\/\/www\.churchofjesuschrist\.org\/temples\/details\//.test(ph.page) && isStr(ph.caption);
+}
+
+/** A photo record {file, author, license, caption} (places; data/temples.json too: tests/temples.test.mjs). */
+export function isPhoto(ph) {
+  return isObj(ph) && typeof ph.file === 'string' && PHOTO_FILE.test(ph.file)
+    && isStr(ph.author) && typeof ph.license === 'string' && PHOTO_LICENSE.test(ph.license) && isStr(ph.caption);
+}
+
 function checkPhotos(errs, p) {
   if (p.photos === undefined) return;
   if (!Array.isArray(p.photos)) { errs.push(`invalid photos: ${p.id}`); return; }
   if (p.coord === null && p.photos.length) errs.push(`photo on unmapped place: ${p.id}`);
   p.photos.forEach((ph, i) => {
-    const ok = isObj(ph) && typeof ph.file === 'string' && PHOTO_FILE.test(ph.file)
-      && isStr(ph.author) && typeof ph.license === 'string' && PHOTO_LICENSE.test(ph.license) && isStr(ph.caption);
-    if (!ok) errs.push(`invalid photo: ${p.id}#${i}`);
+    if (!isPhoto(ph)) errs.push(`invalid photo: ${p.id}#${i}`);
   });
 }
 
@@ -212,9 +226,10 @@ export function validate(ds) {
     // (query.js listedOnItsOwn) — an event or journey collection, as on the place cards' 경전 row
     if (p.collection !== undefined && !(['ot', 'nt', 'bom', 'history'].includes(p.collection) && collectionIds.has(p.collection))) errs.push(`invalid place collection: ${p.id}`);
     if (p.temple === true && p.kind === 'temple') errs.push(`temple badge on a temple: ${p.id}`);
-    // templeId: the temple of today (data/temples.json) the badge stands for; the city draws no badge, the 「성전」
-    // layer shows that temple (core/symbols.js symbolKey)
-    if (p.templeId !== undefined && !(p.temple === true && typeof p.templeId === 'string' && p.templeId)) errs.push(`invalid templeId: ${p.id}`);
+    // templeId: the temple of today (data/temples.json; tests/temples.test.mjs checks the id is there) the
+    // badge stands for — its own marker replaces the badge while the 「성전」 layer is on (js/map/places.js) — or
+    // that a place of kind "temple" is (the layer then leaves that temple out: core/temples.js templeStandIns)
+    if (p.templeId !== undefined && !((p.temple === true || p.kind === 'temple') && typeof p.templeId === 'string' && p.templeId)) errs.push(`invalid templeId: ${p.id}`);
     if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);
     if (p.certainty !== 'unknown' && p.coord === null) errs.push(`null coord requires unknown certainty: ${p.id}`);

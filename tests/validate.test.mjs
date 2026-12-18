@@ -295,6 +295,11 @@ test('place kind and temple badge', () => {
   assert.ok(has(validate(ds({ places: [place({ temple: 'yes' })] })), 'invalid temple: p1'));
   assert.ok(has(validate(ds({ places: [place({ temple: false })] })), 'invalid temple: p1'));
   assert.ok(has(validate(ds({ places: [place({ kind: 'temple', temple: true })] })), 'temple badge on a temple: p1'));
+  // templeId: on a badge (a city) or on a temple-place; nowhere else, never empty
+  assert.deepEqual(validate(ds({ places: [place({ temple: true, templeId: 't' })] })), []);
+  assert.deepEqual(validate(ds({ places: [place({ kind: 'temple', templeId: 't' })] })), []);
+  assert.ok(has(validate(ds({ places: [place({ templeId: 't' })] })), 'invalid templeId: p1'));
+  assert.ok(has(validate(ds({ places: [place({ kind: 'temple', templeId: '' })] })), 'invalid templeId: p1'));
 });
 
 test('place minzoom: a positive zoom, only on mapped places', () => {

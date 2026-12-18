@@ -1,16 +1,26 @@
 // F4 the temple card, in the right drawer (phones: the sheet) where a place card shows: the temple's name,
-// a quiet 「개보수 중」 mark for one closed for renovation, its dedication (date, by whom), where it is, and
-// the Church's own page for it. No photos (copyright). The model is js/core/temples.js; the card is drawn
-// by js/main.js whenever `selectedTempleId` is set.
+// a quiet 「개보수 중」 mark for one closed for renovation, the building's photo framed and credited as a place
+// card's hero (Wikimedia Commons, free licences only; where Commons has no photo verified to show it, the
+// Church's own from the temple's page, hotlinked: js/ui/photo.js churchFigure), its dedication (date, by whom), where it is, and the Church's own page for it. The model
+// is js/core/temples.js; the card is drawn by js/main.js whenever `selectedTempleId` is set.
 import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, visibleTemples, journeyTemples, templeOf, templesNeeded } from '../core/temples.js';
 import { setTemples, setSelectedTemple } from '../map/facade.js';
 import { googleMapsUrl } from '../core/commons.js';
 import { formatCoord } from '../core/placefacts.js';
 import { drawerBar } from './detail.js';
+import { photoFigure } from './photo.js';
+import { isMobile } from '../env.js';
 import { sourceGroupsEl } from './sources.js';
 import { el, detailNote } from './dom.js';
 
 const link = (label, url, cls = 'link') => el('a', { class: cls, href: url, target: '_blank', rel: 'noopener', text: label });
+// `sources.coord`: the building in OpenStreetMap (or the temple's Wikidata item) its coordinate was checked
+// against — Church News' own (`coordSource` "churchnews") within ~150 m of it — or, when Church News was
+// farther off, taken from (`coordSource` "osm" / "wikidata")
+function coordSourceLabel(temple) {
+  const where = /openstreetmap\.org/.test(temple.sources.coord) ? 'OpenStreetMap' : 'Wikidata';
+  return temple.coordSource === 'churchnews' ? `좌표 · ${where}: 건물 위치와 대조` : `좌표 · ${where}: 건물 위치`;
+}
 const row = (k, v) => [el('dt', { text: k }), el('dd', {}, v)];
 
 /**
@@ -19,6 +29,9 @@ const row = (k, v) => [el('dt', { text: k }), el('dd', {}, v)];
  */
 export function renderTempleCard(root, { temple, doc, store, retry }) {
   const { act } = store;
+  // the same photo already shown (the file arrived again, a retry): keep it, no second fade
+  const hero = temple && temple.photos && temple.photos[0];
+  const kept = hero ? [...root.querySelectorAll('.pc-photo')].find(f => f.dataset.file === (hero.file || hero.url)) : null;
   root.textContent = '';
   const bar = drawerBar('성전', null, () => act.closeTemple(), '성전 카드 닫기');
   bar.classList.add('tc-bar');
@@ -47,16 +60,21 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
     link('Google 지도 ↗', googleMapsUrl(temple.coord), 'link pc-facts__g'),
   ]));
   const facts = el('dl', { class: 'pc-facts tc-facts' }, rows);
+  // the hero, as on a place card: under the name (phones: after the table, so the half snap shows it)
+  const mobile = isMobile();
+  const frameWidth = root.clientWidth || (mobile ? window.innerWidth : 440);
+  const photo = kept || photoFigure(hero, { frameWidth, cls: 'pc-photo', priority: true });
   const note = temple.note ? el('p', { class: 'tc-note', text: temple.note }) : null;
   const page = link(`${TEMPLE_PAGE_LABEL} ↗`, temple.url, 'tc-page');
   const sources = [
     { label: `${TEMPLE_PAGE_LABEL}: ${temple.nameKo}`, url: temple.url },
     ...(temple.sources && /^https:\/\//.test(temple.sources.dedicatedBy || '') ? [{ label: '기타 · Church News 성전 연감 (헌납자)', url: temple.sources.dedicatedBy }] : []),
     ...(temple.sources && /^https:\/\//.test(temple.sources.dedicatedByNameKo || '') ? [{ label: '교회 · 헌납자 한국어 표기', url: temple.sources.dedicatedByNameKo }] : []),
+    ...(temple.sources && /^https:\/\//.test(temple.sources.coord || '') ? [{ label: coordSourceLabel(temple), url: temple.sources.coord }] : []),
   ];
   const src = sourceGroupsEl(sources);
   const card = el('div', { class: 'drawer__card tc' }, [
-    head, reno, facts, note, page,
+    head, reno, mobile ? null : photo, facts, mobile ? photo : null, note, page,
     src ? el('section', { class: 'pc-sec tc-src' }, [el('h3', { class: 'sec-label', text: '출처' }), src]) : null,
   ]);
   root.append(bar, card);
@@ -67,9 +85,10 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
  * card open, the search in use), then the temples the ruler's range reaches are drawn while the layer is on,
  * the open one ringed. Like the satellite and era switches, it is not remembered between visits. A temple picked from the search or a link
  * brings it into view (`show(temple)`), one tapped on the map does not; an unknown id closes its card once the file is in.
- * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path.
+ * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path; `skip`: the ids of the temples a
+ * temple-place already marks (core/temples.js templeStandIns), left off the layer.
  */
-export function mountTempleLayer({ store, map, docs, file, show, journeyOf = () => null }) {
+export function mountTempleLayer({ store, map, docs, file, show, skip = null, journeyOf = () => null }) {
   const { act } = store;
   let drawn = null;
   let ringed;
@@ -83,7 +102,7 @@ export function mountTempleLayer({ store, map, docs, file, show, journeyOf = () 
     const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}|${journey ? s.selectedJourneyId : ''}|${s.selectedTempleId || ''}`;
     if (key !== drawn) {
       drawn = key;
-      const list = !s.temples || !data ? [] : journey ? journeyTemples(data, journey, s.selectedTempleId) : visibleTemples(data, s.yearRange);
+      const list = !s.temples || !data ? [] : journey ? journeyTemples(data, journey, s.selectedTempleId).filter(t => !(skip && skip.has(t.id))) : visibleTemples(data, s.yearRange, skip);
       setTemples(map, list, (id) => { tapped = id; act.templeFromMap(id); });
     }
     if (s.selectedTempleId !== ringed) { ringed = s.selectedTempleId; setSelectedTemple(map, ringed); }

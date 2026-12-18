@@ -311,6 +311,11 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
     ])));
   }
   intro.push(el('dl', { class: 'pc-facts' }, rows));
+  // a temple-place (kind "temple") is a temple of today too: its temple card (dedication, the Church's page),
+  // which the 「성전」 layer would otherwise open from a second marker at the same spot (core/temples.js templeStandIns)
+  if (place.kind === 'temple' && place.templeId) {
+    intro.push(el('button', { type: 'button', class: 'pc-temple', text: '성전 정보 보기', onclick: () => act.templeFromPlace(place.templeId) }));
+  }
   // 핵심 구절 (Task 36): the place's key verse(s), word for word from the Korean scriptures, as a pull-quote
   // under the table; the reference links to the verse in 복음 자료실. An excerpt (whole sentences of a longer
   // verse) says so after the reference.
