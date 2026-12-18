@@ -6704,6 +6704,9 @@
   {
     "id": "dc-section-87",
     "placeId": null,
+    "relatedPlaceIds": [
+      "south-carolina"
+    ],
     "collection": "history",
     "year": [
       1832,
@@ -7579,6 +7582,9 @@
   {
     "id": "dc-section-125",
     "placeId": "nauvoo-il",
+    "relatedPlaceIds": [
+      "montrose-ia"
+    ],
     "collection": "history",
     "year": [
       1841,
@@ -7683,6 +7689,9 @@
   {
     "id": "dc-section-130",
     "placeId": "ramus-il",
+    "relatedPlaceIds": [
+      "south-carolina"
+    ],
     "collection": "history",
     "year": [
       1843,
@@ -11400,6 +11409,34 @@
       {
         "label": "기타 · Project Gutenberg: 제이컵 햄블린 구술, 제임스 에이 리틀 편, 『Jacob Hamblin: A Narrative of His Personal Experience』(1881) 19–21장 (영문)",
         "url": "https://www.gutenberg.org/ebooks/48284"
+      }
+    ]
+  },
+  {
+    "id": "south-carolina-secession",
+    "placeId": "south-carolina",
+    "collection": "history",
+    "year": [
+      1860,
+      1861
+    ],
+    "title": "사우스캐롤라이나주의 분리 독립",
+    "text": "「성도들」 2권 20장에 따르면 에이브러햄 링컨이 대통령으로 선출된 뒤 노예 제도가 철폐될 것을 두려워한 남부의 사우스캐롤라이나주가 미국에서 분리 독립했다. 윌포드 우드럽은 조셉 스미스가 28년 전에 받았던 계시가 성취되었음을 즉시 깨달았고(교성 87:1–3), 1861년 1월 1일 일지에 “재앙의 징조가 있었고, 이 나라는 멸망할 운명에 처했다”라고 적었다.",
+    "refs": [
+      "교성 87:1–3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 20장 “재앙의 징조”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/20-handwriting-on-the-wall?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 87편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/87?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 미국 남북 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/american-civil-war?lang=kor"
       }
     ]
   }

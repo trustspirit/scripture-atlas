@@ -7047,5 +7047,49 @@
       "country": "미국",
       "note": "애리조나주 코코니노군, 나바호 네이션 안."
     }
+  },
+  {
+    "id": "south-carolina",
+    "nameKo": "사우스 케롤라이나",
+    "nameEn": "South Carolina",
+    "kind": "region",
+    "coord": [
+      -79.874444,
+      32.7525
+    ],
+    "certainty": "known",
+    "certaintyNote": "주 전체를 나타내는 점으로, 남북 전쟁의 첫 무력 충돌이 일어난 섬터 요새에 두었다.",
+    "summary": "교리와 성약 87편이 전쟁이 시작되리라고 예언한 미국 남부의 주. 「성도들」과 교리와 성약 130편은 사우스캐롤라이나로 적는다.",
+    "background": "1832년 성탄절에 받은 교리와 성약 87편은 많은 사람을 죽음과 비참으로 이끌 전쟁이 사우스 케롤라이나 주의 반란으로 시작되리라고 했고(교성 87:1), 1843년의 가르침도 그 난국의 시작이 사우스캐롤라이나 주에서 있게 되리라고 했다(교성 130:12). 교회 역사 주제 「미국 남북 전쟁」에 따르면 그 무렵 사우스캐롤라이나주가 새 연방 관세 지불을 거부해 내전을 우려하는 사람이 많았다. 1861년 링컨이 취임한 뒤 남부 연합군이 사우스캐롤라이나주 섬터 요새에 발포하면서 전쟁이 시작되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Fort Sumter (Q737517)",
+        "url": "https://www.wikidata.org/wiki/Q737517"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 87편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/87?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 130편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/130?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 20장 “재앙의 징조”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/20-handwriting-on-the-wall?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 미국 남북 전쟁",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/american-civil-war?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "사우스캐롤라이나주",
+      "nameEn": "South Carolina",
+      "country": "미국",
+      "note": "점은 찰스턴 항구의 섬터 요새. 교리와 성약 87편은 「사우스 케롤라이나」, 교리와 성약 130편과 「성도들」은 「사우스캐롤라이나」로 적는다."
+    }
   }
 ]
