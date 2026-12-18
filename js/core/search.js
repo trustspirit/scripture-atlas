@@ -40,9 +40,12 @@ export function searchResults(index, ds, state, { limit = 40, temples = null, pe
   const shown = (id) => { const t = index.placeById.get(id); if (!t) return false; const it = placeItems(index, id, state); return linkedCount(it) > 0 || listedOnItsOwn(index, t, state); };
   for (const p of ds.places) {
     const m = p.modern || {};
-    // another name scripture gives it (altNames): the row says which, "가다라 → 거라사인의 땅"
-    const alt = [p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q)) ? null : (p.altNames || []).find(a => has(a.name, q));
-    if (!alt && ![p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q))) continue;
+    // another name scripture gives it (altNames): the row says which, "가다라 → 거라사인의 땅" — when the query is
+    // that name exactly (살렘 also sits inside 예루살렘), or when the place's own names do not match
+    const named = [p.nameKo, p.nameEn, m.nameKo, m.nameEn].some(s => has(s, q));
+    const alts = p.altNames || [];
+    const alt = alts.find(a => a.name.toLowerCase() === q) || (named ? null : alts.find(a => has(a.name, q)));
+    if (!alt && !named) continue;
     const items = placeItems(index, p.id, state);
     const own = listedOnItsOwn(index, p, state);
     const linked = items.events.length + items.journeys.length + items.hymns.length + items.saints.length;

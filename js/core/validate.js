@@ -391,8 +391,9 @@ export function validate(ds) {
 const ALT_KEYS = new Set(['name', 'refs', 'note']);
 /**
  * altNames: [{name, refs, note?}], the other names scripture gives the same place (가다라 for 거라사인의 땅,
- * 마 8:28). Each name is non-empty, used once in the whole data, never another place's (or its own) nameKo,
- * and has 1+ references that parse (a verse that gives the name); note, when present, is non-empty text.
+ * 마 8:28). Each name is non-empty, used once in the whole data, never its own nameKo, another place's nameKo
+ * only with a note that tells them apart, and has 1+ references that parse (a verse that gives the name);
+ * note, when present, is non-empty text.
  */
 export function altNameErrors(places) {
   const errs = [];
@@ -406,7 +407,10 @@ export function altNameErrors(places) {
       if (!a || typeof a !== 'object' || !name || name !== a.name || Object.keys(a).some(k => !ALT_KEYS.has(k))) { errs.push(`invalid altName in ${p.id}`); continue; }
       if (seen.has(name)) errs.push(`altName used twice: ${name} (${seen.get(name)}, ${p.id})`);
       seen.set(name, p.id);
-      if (names.has(name)) errs.push(`altName is a place name: ${name} in ${p.id}`);
+      // its own name never; another place's name only with a note that tells the two apart (살렘: 시 76:2's
+      // Jerusalem, not 매사추세츠주 살렘)
+      if (name === p.nameKo) errs.push(`altName is its own name: ${name} in ${p.id}`);
+      else if (names.has(name) && a.note === undefined) errs.push(`altName is a place name without a note: ${name} in ${p.id}`);
       if (!(Array.isArray(a.refs) && a.refs.length && a.refs.every(r => typeof r === 'string' && parseScriptureRef(r)))) errs.push(`altName needs refs that parse: ${name} in ${p.id}`);
       if (a.note !== undefined && !(typeof a.note === 'string' && a.note.trim())) errs.push(`invalid altName note: ${name} in ${p.id}`);
     }

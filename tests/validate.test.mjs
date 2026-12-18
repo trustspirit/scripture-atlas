@@ -421,8 +421,11 @@ test('place altNames: named, once in the data, never a place name, verses that p
   assert.ok(has(alt([{ name: ' 가다라', refs: ['마 8:28'] }]), 'invalid altName in p1'));
   assert.ok(has(alt([{ name: '가다라', refs: ['마 8:28'], extra: 1 }]), 'invalid altName in p1'));
   assert.ok(has(alt([{ name: '가다라', refs: ['마 8:28'] }, { name: '가다라', refs: ['막 5:1'] }]), 'altName used twice: 가다라'));
-  assert.ok(has(alt([{ name: '나', refs: ['마 8:28'] }]), 'altName is a place name: 나 in p1'));
-  assert.ok(has(alt([{ name: '가', refs: ['마 8:28'] }]), 'altName is a place name: 가 in p1'));
+  assert.ok(has(alt([{ name: '나', refs: ['마 8:28'] }]), 'altName is a place name without a note: 나 in p1'));
+  // another place's name is fine with a note that tells the two apart (살렘, 시 76:2)
+  assert.deepEqual(alt([{ name: '나', refs: ['시 76:2'], note: '다른 나와 다른 곳' }]), []);
+  assert.ok(has(alt([{ name: '가', refs: ['마 8:28'] }]), 'altName is its own name: 가 in p1'));
+  assert.ok(has(alt([{ name: '가', refs: ['마 8:28'], note: '메모' }]), 'altName is its own name: 가 in p1'));
   assert.ok(has(alt([{ name: '가다라', refs: [] }]), 'altName needs refs that parse: 가다라'));
   assert.ok(has(alt([{ name: '가다라', refs: ['JST 요 1:28'] }]), 'altName needs refs that parse: 가다라'));
   assert.ok(has(alt([{ name: '가다라', refs: ['마 8:28'], note: '' }]), 'invalid altName note: 가다라'));

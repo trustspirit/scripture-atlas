@@ -288,3 +288,11 @@ test('a place is found by another name scripture gives it; the row says which', 
   // by its own name, the row is the plain name
   assert.equal(searchResults(idx, d, st({ query: '거라사' })).find(x => x.id === 'gerasenes').title, '거라사인의 땅');
 });
+
+test('an altName shared with another place (with its note) lists both places', () => {
+  const jerusalem = { ...ds.places[0], altNames: [{ name: '살렘', refs: ['시 76:2'], note: '매사추세츠주 살렘과 다른 곳' }] };
+  const d = { ...ds, places: [jerusalem, ...ds.places.slice(1), place('salem-ma', '살렘')],
+    events: [...ds.events, { id: 'e4', placeId: 'salem-ma', collection: 'history', year: [1836, 1836], title: '살렘 방문', refs: ['교성 111'] }] };
+  const r = searchResults(buildIndex(d), d, st({ query: '살렘' })).filter(x => x.type === 'place').map(x => x.title);
+  assert.deepEqual(r.sort(), ['살렘', '살렘 → 예루살렘']);
+});

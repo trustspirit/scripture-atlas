@@ -5,6 +5,13 @@
     "nameEn": "Jerusalem",
     "altNames": [
       {
+        "name": "살렘",
+        "refs": [
+          "시 76:2"
+        ],
+        "note": "매사추세츠주 살렘과 다른 곳"
+      },
+      {
         "name": "여부스",
         "refs": [
           "삿 19:10"
@@ -76,6 +83,10 @@
       {
         "label": "교회 · 복음 자료실: 사사기 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 시편 76편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/76?lang=kor"
       }
     ],
     "modern": {

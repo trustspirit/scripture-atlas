@@ -389,4 +389,5 @@ test('on-disk data: the other scriptural names the owner asked for are on their 
   assert.ok(alts('penuel').includes('얍복 나루 창 32:22'));
   assert.ok(alts('bethany-beyond-jordan').includes('베다바라 니전 10:9')); // the Korean JST of 요 1:28 does not give it
   assert.ok(alts('aphek').includes('안디바드리 행 23:31'));
+  assert.ok(alts('jerusalem').includes('살렘 시 76:2')); // shares 매사추세츠주 살렘's name, with a note
 });
