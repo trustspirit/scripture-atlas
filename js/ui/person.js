@@ -20,8 +20,8 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
   let drawn = null;
   let framed = null;
   let seen = null; // the person id last seen open
-  let waiting = null;
-  const frame = snapFramer(); // the event's place, framed again on phones once the sheet settles // a person opened before the file was in: settled once it is (review M2)
+  let waiting = null; // a person opened before the file was in: settled once it is (review M2)
+  const frame = snapFramer(); // the event's place, framed again on phones once the sheet settles
   // the note, in the column of map notes under the tile note (js/ui/mapnotes.js): over the map or the schematic
   const note = stage ? mapNote(stage, { cls: 'person-note', order: 1, text: NO_PLACE_NOTE }) : null;
   const showNote = (on) => { if (note) { if (on) note.show(); else note.hide(); } };
