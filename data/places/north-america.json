@@ -734,7 +734,14 @@
         "text": "파웨스트 시로 하여금 내게 거룩하고 성별된 땅이 되게 하라. 그리하면 그 도시는 지극히 거룩하다 일컬음을 받으리니, 이는 네가 서 있는 땅은 거룩함이니라."
       }
     ],
-    "photos": [],
+    "photos": [
+      {
+        "file": "FarWestMonument.jpg",
+        "author": "John Hamer",
+        "license": "CC BY-SA 3.0",
+        "caption": "파웨스트 성전 부지의 기념비"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 115~120편",
@@ -6243,7 +6250,15 @@
       "nameEn": "Promontory Summit",
       "country": "미국",
       "note": "유타주 박스엘더 군. 골든 스파이크 국립 역사 공원."
-    }
+    },
+    "photos": [
+      {
+        "file": "A meeting of the engines at the Golden Spike National Historic Site, Utah (angled view).jpg",
+        "author": "Carol M. Highsmith",
+        "license": "Public domain",
+        "caption": "프로몬토리서밋 골든 스파이크 국립 역사 공원의 두 기관차(복제품)"
+      }
+    ]
   },
   {
     "id": "springfield-il",
@@ -6818,7 +6833,14 @@
     "certainty": "known",
     "summary": "2년제 릭스 대학이 2000년대 초 4년제 BYU-아이다호가 된 아이다호 동부의 도시.",
     "background": "아이다호 동부의 도시로, 교회가 운영하는 2년제 릭스 대학이 있었다. 「성도들」 4권 32장에 따르면 고든 비 힝클리 회장은 교회 교육 위원회 모임에서 릭스 대학이 4년제 대학교 BYU-아이다호가 되어야 한다는 영의 속삭임을 들었고, 그러면 더 많은 젊은 후기 성도가 교회 대학에 다닐 수 있을 터였다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Rexburg, Idaho (11) by Ken Lund.jpeg",
+        "author": "Ken Lund",
+        "license": "CC BY-SA 2.0",
+        "caption": "렉스버그의 아이다호 렉스버그 성전, BYU-아이다호 인근"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 4권 32장 “우리의 힘은 신앙입니다”",
