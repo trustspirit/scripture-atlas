@@ -340,13 +340,14 @@ test('relatedEventsAt: an event pinned elsewhere shows on its related place, fil
   assert.ok(!visiblePlaces(idx, d, st()).mapped.some(p => p.id === 'lonely'));
 });
 
-test('on-disk data: 구스 is the related place of the eunuch (pinned at 가사) and of 민 12 (pinned at 하세롯)', () => {
+test('on-disk data: 구스 is the related place of the eunuch (가사), 민 12 (하세롯) and 디르하가 (립나)', () => {
   const d = loadAllFromDisk('.');
   const idx = buildIndex(d);
   const rel = relatedEventsAt(idx, 'cush', st()).map(e => `${e.id}@${e.placeId}`);
   assert.ok(rel.includes('ethiopian-eunuch@gaza'));
   assert.ok(rel.includes('miriam-hazeroth@hazeroth'));
-  assert.ok(placeItems(idx, 'cush', st()).events.some(e => e.id === 'tirhakah-cush'));
+  assert.ok(rel.includes('tirhakah-libnah@libnah')); // 디르하가: pinned where the verses set the scene
+  assert.ok(!placeItems(idx, 'cush', st()).events.length);
   assert.ok(!d.places.some(p => p.id === 'garden-of-eden' && p.coord)); // 창 2:13's 구스 is never pinned
 });
 
