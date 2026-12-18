@@ -1,5 +1,6 @@
 // Which view shows the atlas: the world map or the Book of Mormon schematic. Pure rules applied
 // by the store to every update, so a selection and the view it needs always change together.
+import { personFilterPatch } from './people.js';
 
 /**
  * Extra patch for `next` (= prev + patch). ctx.journeyView(id) → 'map' | 'schematic' | null,
@@ -13,13 +14,26 @@
  *   picking a place while a journey is open keeps the journey. Every non-null selectedJourneyId in a
  *   patch is a pick: the history restore (ui/backstack.js) names the place in the same patch.
  * - A temple card (F4) closes when a place or a journey is picked, and on the schematic.
+ * - F3: a journey pick closes the open person. A person opened or stepped shows the view its event is in
+ *   (ctx.personView(id, step) → 'map' | 'schematic' | null; the Book of Mormon events are on the schematic),
+ *   unless the patch names the view or picks a place. The eras and the year range are set aside while a
+ *   person is open and come back when it closes (core/people.js personFilterPatch; ctx.collectionIds).
  */
 export function surfacePatch(next, patch, prev, ctx) {
   const out = {};
   if ('selectedJourneyId' in patch && next.selectedJourneyId && !('selectedPlaceId' in patch) && next.selectedPlaceId) {
     out.selectedPlaceId = null;
   }
+  if ('selectedJourneyId' in patch && next.selectedJourneyId && next.selectedPersonId && !('selectedPersonId' in patch)) {
+    out.selectedPersonId = null;
+    out.personStep = 0;
+  }
   let surface = next.surface;
+  const personMoved = next.selectedPersonId && !('selectedPersonId' in out) && ('selectedPersonId' in patch || 'personStep' in patch);
+  if (personMoved && !('surface' in patch) && !('selectedPlaceId' in patch && next.selectedPlaceId) && ctx.personView) {
+    const view = ctx.personView(next.selectedPersonId, next.personStep || 0);
+    if (view) surface = view;
+  }
   if ('selectedJourneyId' in patch && next.selectedJourneyId) {
     const view = ctx.journeyView(next.selectedJourneyId);
     if (view && view !== surface) surface = view;
@@ -46,6 +60,8 @@ export function surfacePatch(next, patch, prev, ctx) {
   } else if (next.selectedTempleId && surface === 'schematic') out.selectedTempleId = null;
   const bridge = 'bridge' in out ? out.bridge : next.bridge;
   if (bridge && (surface === 'map' || ('selectedJourneyId' in patch && next.selectedJourneyId))) out.bridge = null;
+  const filters = personFilterPatch({ ...next, ...out }, patch, ctx.collectionIds || null);
+  if (filters) Object.assign(out, filters);
   return Object.keys(out).length ? out : null;
 }
 
@@ -60,5 +76,7 @@ export function settleInitial(state, ctx) {
   // a linked temple card stays open over the linked journey (#journey=…&temple=…), as a temple picked
   // over an open journey does (actions.js templeFromMap)
   if (state.selectedTempleId) patch.selectedTempleId = state.selectedTempleId;
+  // F3 a linked person: the view of its first event
+  if (state.selectedPersonId) patch.selectedPersonId = state.selectedPersonId;
   return surfacePatch(state, patch, state, ctx);
 }

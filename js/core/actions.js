@@ -53,7 +53,7 @@ export function closeJourney(_state, view = 'journeys') {
 
 /** 여정 / 장소 tab in the top bar or the drawer head: closes the journey and ends the start panel. */
 export function showTab(_state, view) {
-  return { view, selectedJourneyId: null, player: false, step: 0, intro: false };
+  return { view, selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0 };
 }
 
 // ---------- player ----------
@@ -160,7 +160,7 @@ export function showMap(_state) { return { surface: 'map' }; }
 
 /**
  * Escape: closes the innermost layer the store holds — a temple card, the card (unless it is the player's stop), then
- * the player, then the journey, then the schematic (back to the map; not while it is still unfolding,
+ * the player, then the journey, then the person (F3), then the schematic (back to the map; not while it is still unfolding,
  * `zooming`). null when nothing is open.
  */
 export function closeInnermost(state, { zooming = false } = {}) {
@@ -168,17 +168,21 @@ export function closeInnermost(state, { zooming = false } = {}) {
   if (state.selectedPlaceId && !(state.selectedJourneyId && state.player)) return { selectedPlaceId: null };
   if (state.player) return { player: false };
   if (state.selectedJourneyId) return { selectedJourneyId: null, step: 0 };
+  if (state.selectedPersonId) return { selectedPersonId: null, personStep: 0 };
   if (state.surface === 'schematic' && !zooming) return { surface: 'map' };
   return null;
 }
 
 /**
  * Back / Forward onto a history snapshot (ui/backstack.js). `placeId` / `journeyId` are the snapshot's ids
- * the index still knows (else null), `templeId` its temple card (F4), `bridge` the bridge state to restore. The step resets when the
+ * the index still knows (else null), `templeId` its temple card (F4), `personId` its person (F3), `bridge` the bridge state to restore. The step resets when the
  * snapshot names another journey than the one open.
  */
-export function restoreHistory(state, snap, { placeId, journeyId, bridge, templeId = null }) {
+export function restoreHistory(state, snap, { placeId, journeyId, bridge, templeId = null, personId = null }) {
   return {
+    // F3: the person comes back at the step it was left on when it is the one open, else at its first event
+    selectedPersonId: personId,
+    personStep: personId && personId === state.selectedPersonId ? state.personStep : 0,
     surface: snap.surface,
     selectedPlaceId: placeId,
     selectedTempleId: templeId,
@@ -292,6 +296,45 @@ export function closeTemple(_state) {
   return { selectedTempleId: null };
 }
 
+// ---------- people (F3) ----------
+// A person (data/people.json) opens in the index where a journey's detail shows, never with a journey open
+// (core/surface.js closes the person a journey pick replaces). Their events are stepped through like a
+// journey's stops (`personStep`), shown on the map, or on the schematic for the Book of Mormon. While a person
+// is open the eras and the year range are set aside and come back when it closes (core/people.js
+// personFilterPatch, a store rule). Every opening closes the journey, the player, the place card and the
+// temple card, and starts at the person's first event.
+const personAt = (id) => ({
+  selectedPersonId: id, personStep: 0, selectedJourneyId: null, player: false, step: 0,
+  selectedPlaceId: null, selectedTempleId: null, intro: false,
+});
+
+/** A 「인물」 search result: the pick ends the search's use (its text stays). */
+export function personFromSearch(_state, id) {
+  return { ...personAt(id), queryLive: false };
+}
+
+/** A name tapped in an event's text (a place card, the person card, the unplaced events). */
+export function personFromCard(_state, id) {
+  return personAt(id);
+}
+
+/** A `#person=` link arriving while the app runs. */
+export function personFromLink(_state, id) {
+  return personAt(id);
+}
+
+/**
+ * Event `n` of the open person, kept within [0, last]. A place card left open follows to the event's place
+ * (`placeId`; null closes it: an event with no place).
+ */
+export function personStepTo(state, n, last, placeId = null) {
+  return { personStep: Math.max(0, Math.min(last, n)), ...(state.selectedPlaceId ? { selectedPlaceId: placeId } : {}) };
+}
+
+export function closePerson(_state) {
+  return { selectedPersonId: null, personStep: 0 };
+}
+
 // ---------- data ----------
 
 /** Card-only detail arrived (js/core/load.js): the views that show it draw again. */
@@ -309,6 +352,7 @@ const ACTIONS = {
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
   filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
   setTemples, templeFromMap, templeFromSearch, templeFromLink, closeTemple,
+  personFromSearch, personFromCard, personFromLink, personStepTo, closePerson,
 };
 export const ACTION_NAMES = Object.freeze(Object.keys(ACTIONS));
 

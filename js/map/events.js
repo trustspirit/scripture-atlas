@@ -5,6 +5,7 @@ import { coarsePointer } from '../env.js';
 import { stateOf } from './state.js';
 import { portalAt, portalState } from './bridge.js';
 import { TEMPLE_LAYERS } from './temples.js';
+import { PERSON_LAYERS } from './person.js';
 
 const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
 // The fallback name layer holds an invisible name for every place; only a shown one is a hit.
@@ -40,7 +41,7 @@ export function bindPlaceInteraction(map, st) {
     raf = requestAnimationFrame(() => {
       raf = 0;
       if (!pending || map.isMoving()) return;
-      const hit = badgeAt(map, pending, TOL_MOUSE) || candidatesAt(map, pending, TOL_MOUSE).some(c => !isDimmed(st, c.id)) || templeAt(map, pending, 6) || portalAt(map, pending, 4);
+      const hit = badgeAt(map, pending, TOL_MOUSE) || personBadgeAt(map, pending, TOL_MOUSE) || candidatesAt(map, pending, TOL_MOUSE).some(c => !isDimmed(st, c.id)) || templeAt(map, pending, 6) || portalAt(map, pending, 4);
       map.getCanvas().style.cursor = hit ? 'pointer' : '';
     });
   });
@@ -50,6 +51,9 @@ export function bindPlaceInteraction(map, st) {
     // A numbered journey stop wins over the dot under it: it jumps to that step.
     const badge = badgeAt(map, e.point, Math.min(tol, 14));
     if (badge && st.onStopClick) { st.onStopClick(JSON.parse(badge.properties.steps)); return; }
+    // F3 a numbered event of the open person, likewise
+    const mark = st.onPersonClick ? personBadgeAt(map, e.point, Math.min(tol, 14)) : null;
+    if (mark) { st.onPersonClick(JSON.parse(mark.properties.steps)); return; }
     const cands = candidatesAt(map, e.point, tol);
     if (!cands.length) {
       // F4: a temple of today, when no scripture place is under the tap
@@ -78,6 +82,16 @@ function badgeAt(map, point, tol) {
   if (!layers.length) return null;
   const box = [[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]];
   const feats = map.queryRenderedFeatures(box, { layers });
+  if (!feats.length) return null;
+  const d = (f) => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - point.x, p.y - point.y); };
+  return feats.sort((a, b) => d(a) - d(b))[0];
+}
+
+/** Topmost numbered badge of the open person (F3 layer) within `tol` px of `point`, nearest first. */
+function personBadgeAt(map, point, tol) {
+  const layers = PERSON_LAYERS.filter(id => map.getLayer(id));
+  if (!layers.length) return null;
+  const feats = map.queryRenderedFeatures([[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]], { layers });
   if (!feats.length) return null;
   const d = (f) => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - point.x, p.y - point.y); };
   return feats.sort((a, b) => d(a) - d(b))[0];

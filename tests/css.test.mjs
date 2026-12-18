@@ -5,7 +5,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 // The stylesheets are split per component and linked by index.html without a build step; the cascade
 // depends on their order (css/frame.css says why).
 const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
-const ORDER = ['frame', 'topbar', 'map', 'list', 'cards', 'ruler', 'player', 'metrics', 'temple', 'schematic', 'sheet', 'pwa'];
+const ORDER = ['frame', 'topbar', 'map', 'list', 'cards', 'ruler', 'player', 'metrics', 'temple', 'person', 'schematic', 'sheet', 'pwa'];
 const linked = () => [...read('index.html').replace(/<!--[\s\S]*?-->/g, '')
   .matchAll(/<link rel="stylesheet" href="(css\/[^"]+)">/g)].map(m => m[1]);
 

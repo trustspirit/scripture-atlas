@@ -43,6 +43,8 @@ export function stateFromHash(hash, index, collectionIds = null) {
     // F4: #temple=<id> opens that temple's card, the 「성전」 layer on (the id is checked once the file is in)
     ...(h.templeId && !selectedPlaceId ? { selectedTempleId: h.templeId, temples: true } : {}),
     selectedJourneyId: h.journeyId && index.journeyById.has(h.journeyId) ? h.journeyId : null,
+    // F3: #person=<id> opens that person (the id is checked once data/people.json is in)
+    ...(h.personId && !(h.journeyId && index.journeyById.has(h.journeyId)) ? { selectedPersonId: h.personId } : {}),
     ...(sec ? { cardFocus: sec.focus } : {}),
     ...(filters ? { collections: filters.collections } : {}),
   };

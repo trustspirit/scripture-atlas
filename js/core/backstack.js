@@ -18,22 +18,24 @@ export function snapOf(state, list = false, pop = false) {
     place: player ? null : state.selectedPlaceId || null,
     // F4: a temple card is a card layer of its own
     temple: player ? null : state.selectedTempleId || null,
+    // F3: a person is a layer as a journey is (never both open)
+    person: journey ? null : state.selectedPersonId || null,
     list: !!list,
     pop: !!pop,
   };
 }
 
-export const BASE_SNAP = Object.freeze({ surface: 'map', journey: null, player: false, place: null, temple: null, list: false, pop: false });
+export const BASE_SNAP = Object.freeze({ surface: 'map', journey: null, player: false, place: null, temple: null, person: null, list: false, pop: false });
 
-/** How many layers are open: the schematic, a journey, its player, a card (place or temple), the drawer, a popover — one each. */
+/** How many layers are open: the schematic, a journey or a person, its player, a card (place or temple), the drawer, a popover — one each. */
 export function depthOf(snap) {
   if (!snap) return 0;
-  return (snap.surface === 'schematic' ? 1 : 0) + (snap.journey ? 1 : 0) + (snap.player ? 1 : 0) + (snap.place || snap.temple ? 1 : 0) + (snap.list ? 1 : 0) + (snap.pop ? 1 : 0);
+  return (snap.surface === 'schematic' ? 1 : 0) + (snap.journey || snap.person ? 1 : 0) + (snap.player ? 1 : 0) + (snap.place || snap.temple ? 1 : 0) + (snap.list ? 1 : 0) + (snap.pop ? 1 : 0);
 }
 
 export function sameSnap(a, b) {
   return !!a && !!b && a.surface === b.surface && a.journey === b.journey && a.player === b.player && a.place === b.place
-    && (a.temple || null) === (b.temple || null) && a.list === b.list && !!a.pop === !!b.pop;
+    && (a.temple || null) === (b.temple || null) && (a.person || null) === (b.person || null) && a.list === b.list && !!a.pop === !!b.pop;
 }
 
 /**
@@ -61,6 +63,7 @@ export function clampBack(target, cur) {
     player: !!(cur.player && target.player),
     place: cur.place ? target.place : null,
     temple: cur.temple ? target.temple || null : null,
+    person: cur.person ? target.person || null : null,
     list: !!(cur.list && target.list),
     pop: !!(cur.pop && target.pop),
   };

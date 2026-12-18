@@ -37,7 +37,7 @@ test('closeJourney: onto the 여정 tab by default, or the tab named', () => {
 });
 
 test('showTab: the tab, journey closed, start panel over', () => {
-  assert.deepEqual(A.showTab(base, 'places'), { view: 'places', selectedJourneyId: null, player: false, step: 0, intro: false });
+  assert.deepEqual(A.showTab(base, 'places'), { view: 'places', selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0 });
 });
 
 // ---------- selection rules (through the store) ----------
@@ -190,14 +190,14 @@ test('closeInnermost: card, then player, then journey, then the schematic; null 
 test('restoreHistory: the snapshot; the step resets only for another journey', () => {
   const s = { ...base, selectedJourneyId: 'j', step: 4 };
   assert.deepEqual(A.restoreHistory(s, { surface: 'map', journey: 'j', player: 1 }, { placeId: null, journeyId: 'j', bridge: null }), {
-    surface: 'map', selectedPlaceId: null, selectedTempleId: null, selectedJourneyId: 'j', player: true, bridge: null,
+    selectedPersonId: null, personStep: 0, surface: 'map', selectedPlaceId: null, selectedTempleId: null, selectedJourneyId: 'j', player: true, bridge: null,
   });
   assert.deepEqual(A.restoreHistory(s, { surface: 'schematic', journey: null, place: 'z' }, { placeId: 'z', journeyId: null, bridge: 'b' }), {
-    surface: 'schematic', selectedPlaceId: 'z', selectedTempleId: null, selectedJourneyId: null, player: false, step: 0, bridge: 'b',
+    selectedPersonId: null, personStep: 0, surface: 'schematic', selectedPlaceId: 'z', selectedTempleId: null, selectedJourneyId: null, player: false, step: 0, bridge: 'b',
   });
   // F4: a temple card comes back with its layer
   assert.deepEqual(A.restoreHistory(base, { surface: 'map', journey: null, temple: 't' }, { placeId: null, journeyId: null, bridge: null, templeId: 't' }), {
-    surface: 'map', selectedPlaceId: null, selectedTempleId: 't', temples: true, selectedJourneyId: null, player: false, bridge: null,
+    selectedPersonId: null, personStep: 0, surface: 'map', selectedPlaceId: null, selectedTempleId: 't', temples: true, selectedJourneyId: null, player: false, bridge: null,
   });
 });
 

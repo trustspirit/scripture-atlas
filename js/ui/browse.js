@@ -12,13 +12,15 @@ import { freeCamera } from '../core/padding.js';
 import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { kingsStrip } from './kings.js';
+import { eventTextEl } from './names.js';
 import { schTag } from './browse/common.js';
 import { createBoxes } from './browse/boxes.js';
 import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
+import { createPersonDetail } from './browse/person.js';
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }) }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], peopleStatus = () => 'idle' }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -189,7 +191,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
         el('span', { class: 'pc-ev__year num', text: formatYear(e.year, e.circa) }),
       ]),
       el('h4', { class: 'pc-ev__title', text: e.title }),
-      e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
+      eventTextEl(e, people(), (id) => act.personFromCard(id)), // F3: tappable names
       kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
       e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
     ]);
@@ -208,21 +210,23 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const searchLive = (s) => !!(s.queryLive && (s.query || '').trim());
 
   // ---------- the parts ----------
-  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc };
+  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc, people, personStops };
   const { prophetsBox, womenBox, spend } = createBoxes(ctx);
   const { renderStart, example } = createStart(ctx);
   const results = createResults(ctx, { list, example });
   const journeyView = createJourneyDetail(ctx, { jd, inDrawer });
+  const personView = createPersonDetail(ctx, { jd, inDrawer });
 
   // ---------- render ----------
-  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive'];
+  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive', 'selectedPersonId', 'personStep'];
   // 'detail' is what this panel shows of it: the open journey's files, else the list boxes' text — detail
   // arriving for a place card leaves the list and the journey (and its video frames) alone
   // F2 / F4: the journey's metrics and the temples file (search results) arriving draw it again too
   const detailKey = (state) => {
     const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
     const m = j ? journeyMetrics(j) : null;
-    const extra = `|${m ? m.status : ''}|${templesDoc().status}`;
+    // F3: the people file (the person card, 「인물」 results and the names in the unplaced events)
+    const extra = `|${m ? m.status : ''}|${templesDoc().status}|${peopleStatus()}`;
     return (j && journeyDetail ? journeyDetail(j).key : listDetail().key) + extra;
   };
   let last = null;
@@ -239,12 +243,15 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     allBtn.textContent = state.collections.size === order.length ? '전체 해제' : '전체 선택';
     // `detail` (10): the 후기의 선지자 / 여성들의 이야기 text arrived after the first frame
     // `queryLive` (11): the results show over an open journey while the search is in use
-    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11].some(i => prev[i] !== keys[i]);
-    if (state.selectedJourneyId) journeyView.render(state);
-    else journeyView.clear();
+    // `selectedPersonId` (12): the list, hidden behind a person's card, is drawn again when it closes
+    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12].some(i => prev[i] !== keys[i]);
+    // the index's detail: the open journey's, else the open person's (F3; the two are never open together)
+    if (state.selectedJourneyId) { personView.clear(); journeyView.render(state); }
+    else if (state.selectedPersonId) { journeyView.clear(); personView.render(state); }
+    else { journeyView.clear(); personView.clear(); }
     // the list is hidden behind an open journey on wide screens, except for results while the search is in
     // use (layout.js data-search); on phones it stays in the drawer
-    if (listChanged && (!state.selectedJourneyId || inDrawer() || searchLive(state))) {
+    if (listChanged && (!(state.selectedJourneyId || state.selectedPersonId) || inDrawer() || searchLive(state))) {
       const top = list.scrollTop;
       const searching = !!(state.query || '').trim();
       list.replaceChildren(...(searching ? results.renderResults(state) : state.intro ? renderStart(state)
@@ -265,7 +272,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     searchKey(e) {
       // the results show behind an open journey only in the phone drawer
       const s = store.get();
-      if (!results.hasResults() || (s.selectedJourneyId && !inDrawer() && !searchLive(s))) return false;
+      if (!results.hasResults() || ((s.selectedJourneyId || s.selectedPersonId) && !inDrawer() && !searchLive(s))) return false;
       return results.key(e);
     },
     hasResults: () => results.hasResults(),

@@ -1,0 +1,287 @@
+// F3 person view: the model (core/people.js: the names marked in an event's text, a person's events and their
+// marks, the 「인물」 search rows), the store rules (core/actions.js, core/surface.js: the person replaces a
+// journey and the other way round, the view follows the event, the filters are set aside and come back), the
+// #person= link both ways and the Back stack.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { loadAllFromDisk } from './helpers.mjs';
+import { buildIndex } from '../js/core/query.js';
+import {
+  PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, marksLabel, stepFromMark, matchPeople, displayName,
+  countsLabel, personFilterPatch, eventView, PERSON_FILTER_NOTE,
+} from '../js/core/people.js';
+import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
+import * as A from '../js/core/actions.js';
+import { surfacePatch } from '../js/core/surface.js';
+import { createStore, initialState } from '../js/ui/state.js';
+import { parseHash, hashFor } from '../js/core/hash.js';
+import { stateFromHash } from '../js/ui/surface.js';
+import { snapOf, depthOf, sameSnap, planHistory, clampBack, BASE_SNAP } from '../js/core/backstack.js';
+import { layoutOf } from '../js/ui/layout.js';
+import { isSchematicJourney, isSchematicPlace } from '../js/core/schematic.js';
+
+const root = fileURLToPath(new URL('..', import.meta.url));
+const list = JSON.parse(readFileSync(new URL(`../${PEOPLE_FILE}`, import.meta.url), 'utf8'));
+const ds = loadAllFromDisk(root);
+const index = buildIndex(ds);
+const sch = ds.schematics[0];
+const idx = peopleIndex(list);
+const ALL = ds.collections.map(c => c.id);
+const marked = (eventId) => nameRuns(index.eventById.get(eventId).text, eventId, idx).filter(r => r.personId).map(r => [r.text, r.personId]);
+
+// ---------- names in an event's text ----------
+
+test('nameRuns: the tagged people only, each once at the first mention, the runs rebuild the text', () => {
+  for (const e of ds.events) {
+    const runs = nameRuns(e.text, e.id, idx);
+    assert.equal(runs.map(r => r.text).join(''), e.text || '', e.id);
+    const ids = runs.filter(r => r.personId).map(r => r.personId);
+    assert.equal(new Set(ids).size, ids.length, `${e.id}: a person marked twice`);
+    const tagged = new Set((idx.byEvent.get(e.id) || []).map(p => p.id));
+    for (const id of ids) assert.ok(tagged.has(id), `${e.id}: ${id} is not tagged with it`);
+  }
+  // the Baptist and the Saviour, in the order the text names them
+  assert.deepEqual(marked('baptism-of-jesus'), [['침례 요한', 'john-the-baptist'], ['예수 그리스도', 'jesus-christ']]);
+  // a name of someone tagged with another event is plain text here: 「베드로」 is not tagged with the baptism
+  assert.ok(!marked('baptism-of-jesus').some(([, id]) => id === 'peter'));
+});
+
+test('nameRuns: the longer name wins, a bare shared name before another word is someone else, a shared name goes to the one not yet marked', () => {
+  // 「조셉 스미스 일세」 is the father, never the son's 「조셉 스미스」
+  assert.deepEqual(marked('dc-section-4'), [['조셉 스미스 일세', 'joseph-smith-sr']]);
+  // 「조셉 나이트 일세」 is not the Prophet
+  assert.ok(!marked('dc-section-12').some(([, id]) => id === 'joseph-smith'));
+  assert.ok(!marked('dc-section-23').some(([t, id]) => id === 'joseph-smith' && t === '조셉'));
+  // 「앨마의 아들 앨마」: the father first, then the son
+  const alma = marked('bom-alma-younger-converted').filter(([t]) => t === '앨마');
+  assert.deepEqual(alma.map(([, id]) => id).sort(), ['alma-the-elder', 'alma-the-younger'].filter(id => idx.byEvent.get('bom-alma-younger-converted').some(p => p.id === id)).sort());
+  // a name inside a longer word is not a name: 「니파이인」
+  assert.deepEqual(nameRuns('니파이인들이 모였다', 'x', { byEvent: new Map([['x', [{ id: 'n', nameKo: '니파이', aliases: [] }]]]) }), [{ text: '니파이인들이 모였다' }]);
+  // no text, no file: nothing marked
+  assert.deepEqual(nameRuns('', 'x', idx), []);
+  assert.deepEqual(nameRuns('모세가', 'x', null), [{ text: '모세가' }]);
+});
+
+// ---------- a person's events ----------
+
+test('personStops: time order, the Book of Mormon New World events on the schematic, never at a coordinate', () => {
+  for (const p of list) {
+    const stops = personStops(p, index, sch);
+    assert.equal(stops.length, p.eventIds.length, p.id);
+    stops.forEach((s, i) => {
+      assert.equal(s.n, i);
+      assert.equal(s.event.id, p.eventIds[i]);
+      if (s.view === 'map') assert.ok(Array.isArray(s.place.coord), `${p.id} ${s.event.id}`);
+      if (s.view === 'schematic') assert.ok(isSchematicPlace(sch, s.place.id), `${p.id} ${s.event.id}`);
+      if (s.event.collection === 'bom' && s.place && !s.place.coord) assert.notEqual(s.view, 'map');
+    });
+  }
+  const alma = personStops(idx.byId.get('alma-the-younger'), index, sch);
+  assert.ok(alma.length && alma.every(s => s.view !== 'map' || s.event.collection !== 'bom' || Array.isArray(s.place.coord)));
+  assert.equal(stepView(alma, 0), alma[0].view === 'none' ? null : alma[0].view);
+  assert.equal(eventView({ placeId: null }, null, sch), 'none');
+  assert.equal(eventView({ placeId: 'zarahemla', collection: 'bom' }, index.placeById.get('zarahemla'), sch), 'schematic');
+  assert.equal(eventView({ placeId: 'jerusalem', collection: 'nt' }, index.placeById.get('jerusalem'), sch), 'map');
+});
+
+test('personMarks: one badge per mapped place, the current one marked; labels and taps', () => {
+  const moses = personStops(idx.byId.get('moses'), index, sch);
+  const marks = personMarks(moses, 3);
+  const mapped = moses.filter(s => s.view === 'map');
+  assert.equal(marks.length, new Set(mapped.map(s => s.place.id)).size);
+  assert.deepEqual(marks.flatMap(m => m.steps).sort((a, b) => a - b), mapped.map(s => s.n));
+  assert.equal(marks.filter(m => m.state === 'cur').length, moses[3].view === 'map' ? 1 : 0);
+  // schematic events are not drawn on the world map
+  assert.ok(personMarks(personStops(idx.byId.get('alma-the-younger'), index, sch), 0).every(m => Array.isArray(m.coord)));
+  assert.equal(marksLabel([2]), '3');
+  assert.equal(marksLabel([1, 4]), '2·5');
+  assert.equal(marksLabel([3, 4, 5]), '4–6');
+  assert.equal(marksLabel([0, 3, 6, 9]), '1·4 외');
+  assert.equal(stepFromMark([1, 4, 7], 4), 7);
+  assert.equal(stepFromMark([1, 4, 7], 9), 1);
+  assert.equal(countsLabel([1, 2, 3], []), '사건 3');
+  assert.equal(countsLabel([1], [1, 2]), '사건 1 · 여정 2');
+  assert.match(PERSON_FILTER_NOTE, /경전 선택과 연대 범위와 관계없이/);
+});
+
+// ---------- search ----------
+
+const S = (query, over = {}) => ({ ...initialState(ds), query, queryLive: true, ...over });
+const kinds = (rows) => rows.map(r => r.type);
+
+test('search: 「인물」 rows by name and other names, after a place named exactly so, before the other places and events', () => {
+  const moses = searchResults(index, ds, S('모세'), { people: list });
+  assert.equal(moses[0].type, 'person');
+  assert.equal(moses[0].personId, 'moses');
+  assert.equal(moses[0].title, '모세');
+  // 「니파이」: the place named so (오늘날 니파이, 유타주) first, then the two Nephis (not 리하이 「니파이의 아버지」:
+  // a qualifier is no name), then the other places (니파이 땅), journeys and events
+  const nephi = searchResults(index, ds, S('니파이'), { people: list });
+  assert.deepEqual([nephi[0].type, nephi[0].id], ['place', 'nephi-ut']);
+  assert.equal(kinds(nephi).indexOf('person'), 1);
+  assert.deepEqual(nephi.filter(r => r.type === 'person').map(r => r.title).sort(), ['니파이 (리하이의 아들)', '니파이 (힐라맨의 아들)']);
+  assert.ok(nephi.findIndex(r => r.id === 'land-of-nephi') > kinds(nephi).lastIndexOf('person'));
+  const lastPerson = kinds(nephi).lastIndexOf('person');
+  assert.ok(kinds(nephi).slice(lastPerson + 1).every(t => t !== 'person'));
+  assert.ok(kinds(nephi).indexOf('event') === -1 || kinds(nephi).indexOf('event') > lastPerson);
+  // an alias, a shared bare name (both people), an English name
+  assert.equal(searchResults(index, ds, S('그리스도'), { people: list }).find(r => r.type === 'person').personId, 'jesus-christ');
+  assert.deepEqual(searchResults(index, ds, S('요한'), { people: list }).filter(r => r.type === 'person').map(r => r.personId).sort(),
+    ['john-son-of-zebedee', 'john-the-baptist']);
+  assert.equal(searchResults(index, ds, S('brigham'), { people: list }).find(r => r.type === 'person').personId, 'brigham-young');
+  // whatever the eras and the ruler: the person view shows all of a person's events
+  const off = searchResults(index, ds, S('모세', { collections: new Set(['history']), yearRange: [1800, 1900] }), { people: list });
+  assert.equal(off[0].personId, 'moses');
+  // no file yet: no person rows, nothing else changes
+  assert.deepEqual(kinds(searchResults(index, ds, S('니파이'))), kinds(nephi).filter(t => t !== 'person'));
+});
+
+test('search: the hymn-number and temple rules hold with people in the list', () => {
+  const temples = JSON.parse(readFileSync(new URL('../data/temples.json', import.meta.url), 'utf8'));
+  // "30장" is a hymn number first
+  const hymn = searchResults(index, ds, S('30장'), { people: list, temples });
+  const h = kinds(hymn);
+  if (h.includes('hymn') && h.includes('saints')) assert.ok(h.indexOf('hymn') < h.indexOf('saints'));
+  // 「성전」 lists the temples first and keeps rows for the other kinds
+  const temple = searchResults(index, ds, S('성전'), { people: list, temples });
+  assert.equal(temple[0].type, 'temple');
+  assert.ok(temple.some(r => r.type === 'place') && temple.some(r => r.type === 'event'));
+  // any other query keeps its temple rows at the end, and the people are never cut by the limit
+  const young = searchResults(index, ds, S('영'), { people: list, temples });
+  assert.ok(young.length <= 40);
+  assert.ok(young.some(r => r.personId === 'brigham-young'));
+  const tq = young.filter(r => r.type === 'temple').length;
+  assert.ok(tq <= TEMPLE_QUOTA || young.every(r => r.type === 'temple'));
+  assert.deepEqual(matchPeople(list, '', () => true), []);
+  assert.equal(displayName(idx.byId.get('paul')), '바울');
+  assert.equal(displayName(idx.byId.get('john-the-baptist')), '침례 요한');
+});
+
+// ---------- the store ----------
+
+const ctx = {
+  journeyView: (id) => { const j = index.journeyById.get(id); return j ? (isSchematicJourney(j) ? 'schematic' : 'map') : null; },
+  placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
+  personView: (id, step) => stepView(personStops(idx.byId.get(id), index, sch), step),
+  collectionIds: ALL,
+};
+const app = (over = {}) => {
+  const store = createStore({ ...initialState(ds), ...over }, { normalize: (n, p, prev) => surfacePatch(n, p, prev, ctx) });
+  return { store, act: store.act, get: () => store.get() };
+};
+
+test('actions: a person from the search, a card, a link; stepping; closing', () => {
+  const base = initialState(ds);
+  const at = { selectedPersonId: 'moses', personStep: 0, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: null, selectedTempleId: null, intro: false };
+  assert.deepEqual(A.personFromSearch(base, 'moses'), { ...at, queryLive: false });
+  assert.deepEqual(A.personFromCard(base, 'moses'), at);
+  assert.deepEqual(A.personFromLink(base, 'moses'), at);
+  assert.deepEqual(A.personStepTo(base, 9, 4, 'sinai'), { personStep: 4 });
+  assert.deepEqual(A.personStepTo(base, -2, 4, 'sinai'), { personStep: 0 });
+  // a place card left open follows the step (an event with no place closes it)
+  assert.deepEqual(A.personStepTo({ ...base, selectedPlaceId: 'egypt' }, 2, 4, 'sinai'), { personStep: 2, selectedPlaceId: 'sinai' });
+  assert.deepEqual(A.personStepTo({ ...base, selectedPlaceId: 'egypt' }, 2, 4, null), { personStep: 2, selectedPlaceId: null });
+  assert.deepEqual(A.closePerson(base), { selectedPersonId: null, personStep: 0 });
+  // Esc: a card first, then the person, then the schematic
+  assert.deepEqual(A.closeInnermost({ ...base, selectedPersonId: 'moses', selectedPlaceId: 'sinai' }), { selectedPlaceId: null });
+  assert.deepEqual(A.closeInnermost({ ...base, selectedPersonId: 'moses', surface: 'schematic' }), { selectedPersonId: null, personStep: 0 });
+  // Back: the person comes back, at its step when it is the one open
+  const r = A.restoreHistory({ ...base, selectedPersonId: 'moses', personStep: 5 }, { surface: 'map', journey: null }, { placeId: null, journeyId: null, bridge: null, personId: 'moses' });
+  assert.deepEqual([r.selectedPersonId, r.personStep, r.selectedJourneyId], ['moses', 5, null]);
+  assert.equal(A.restoreHistory(base, { surface: 'map', journey: null }, { placeId: null, journeyId: null, bridge: null, personId: 'paul' }).personStep, 0);
+  assert.deepEqual(A.showTab({ ...base, selectedPersonId: 'moses' }, 'places').selectedPersonId, null);
+});
+
+test('rules: a person and a journey replace each other; the view follows the event shown', () => {
+  const { act, get } = app();
+  act.openJourney('paul-journey-1');
+  act.personFromSearch('moses');
+  assert.deepEqual([get().selectedJourneyId, get().selectedPersonId, get().surface], [null, 'moses', 'map']);
+  act.openJourney('ot-exodus');
+  assert.deepEqual([get().selectedJourneyId, get().selectedPersonId, get().personStep], ['ot-exodus', null, 0]);
+  // a Book of Mormon person: the schematic for an event there, the map again for one with a coordinate
+  act.personFromCard('lehi');
+  const lehi = personStops(idx.byId.get('lehi'), index, sch);
+  const onSch = lehi.findIndex(s => s.view === 'schematic');
+  const onMap = lehi.findIndex(s => s.view === 'map');
+  assert.ok(onSch >= 0 && onMap >= 0);
+  act.personStepTo(onSch, lehi.length - 1, lehi[onSch].place.id);
+  assert.equal(get().surface, 'schematic');
+  act.personStepTo(onMap, lehi.length - 1, lehi[onMap].place.id);
+  assert.equal(get().surface, 'map');
+  // the person stays over the schematic's own way out
+  act.personStepTo(onSch, lehi.length - 1, null);
+  act.showMap();
+  assert.deepEqual([get().surface, get().selectedPersonId], ['map', 'lehi']);
+  // a temple card closes when a person opens
+  const t = app({ temples: true, selectedTempleId: 'rome-italy' });
+  t.act.personFromSearch('paul');
+  assert.equal(t.get().selectedTempleId, null);
+});
+
+test('rules: the filters are set aside while a person is open and come back when it closes', () => {
+  const { act, get } = app({ collections: new Set(['history']), yearRange: [1820, 1850] });
+  act.personFromSearch('moses');
+  assert.deepEqual([[...get().collections].sort(), get().yearRange], [[...ALL].sort(), null]);
+  act.personStepTo(3, 29, null);
+  act.closePerson();
+  assert.deepEqual([[...get().collections], get().yearRange, get().personFilters], [['history'], [1820, 1850], null]);
+  // Back over the person restores them the same way; a journey replacing the person too
+  act.personFromCard('paul');
+  act.restoreHistory(BASE_SNAP, { placeId: null, journeyId: null, bridge: null });
+  assert.deepEqual([[...get().collections], get().yearRange], [['history'], [1820, 1850]]);
+  act.personFromCard('paul');
+  act.openJourney('paul-journey-2');
+  assert.deepEqual([[...get().collections], get().yearRange, get().selectedPersonId], [['history'], [1820, 1850], null]);
+  // a filter the reader changes while a person is open is the one that stays
+  act.personFromCard('moses');
+  act.setYearRange([-1500, -1200]);
+  act.closePerson();
+  assert.deepEqual([[...get().collections].sort(), get().yearRange], [[...ALL].sort(), [-1500, -1200]]);
+  // the pure rule
+  assert.equal(personFilterPatch({ ...initialState(ds) }, {}, ALL), null);
+});
+
+// ---------- links and Back ----------
+
+test('#person= both ways: parsed, written (a journey wins), boot state, round trip', () => {
+  assert.equal(parseHash('#person=moses').personId, 'moses');
+  assert.equal(parseHash('#place=sinai').personId, null);
+  const base = initialState(ds);
+  assert.equal(hashFor({ ...base, selectedPersonId: 'moses' }), '#person=moses');
+  assert.equal(hashFor({ ...base, selectedPersonId: 'moses', selectedPlaceId: 'sinai' }), '#person=moses&place=sinai');
+  assert.equal(hashFor({ ...base, surface: 'schematic', selectedPersonId: 'alma-the-younger' }), '#view=schematic&person=alma-the-younger');
+  assert.equal(hashFor({ ...base, selectedPersonId: 'moses', selectedJourneyId: 'ot-exodus' }), '#journey=ot-exodus');
+  for (const id of ['moses', 'alma-the-younger', 'joseph-smith']) {
+    const h = parseHash(hashFor({ ...base, selectedPersonId: id }));
+    assert.equal(h.personId, id);
+    assert.equal(stateFromHash(hashFor({ ...base, selectedPersonId: id }), index).selectedPersonId, id);
+  }
+  assert.equal(stateFromHash('#journey=paul-journey-1&person=moses', index).selectedPersonId, undefined);
+  // a linked Book of Mormon person settles on the schematic, the filters set aside
+  const { store } = { store: createStore({ ...base, ...stateFromHash('#person=alma-the-younger', index) }, { normalize: (n, p, prev) => surfacePatch(n, p, prev, ctx) }) };
+  store.act.settleView(ctx);
+  const alma = personStops(idx.byId.get('alma-the-younger'), index, sch);
+  assert.equal(store.get().surface, stepView(alma, 0) || 'map');
+  assert.ok(store.get().personFilters);
+});
+
+test('Back stack: a person is one layer, as a journey; never with a journey', () => {
+  const S2 = (over) => ({ ...initialState(ds), ...over });
+  const p = snapOf(S2({ selectedPersonId: 'moses' }));
+  assert.equal(p.person, 'moses');
+  assert.equal(depthOf(p), 1);
+  assert.equal(depthOf(snapOf(S2({ selectedPersonId: 'moses', selectedPlaceId: 'sinai' }))), 2);
+  assert.equal(snapOf(S2({ selectedPersonId: 'moses', selectedJourneyId: 'j' })).person, null);
+  assert.ok(!sameSnap(p, snapOf(S2({ selectedPersonId: 'paul' }))));
+  assert.ok(sameSnap(snapOf(S2()), BASE_SNAP));
+  assert.deepEqual(planHistory([0], snapOf(S2()), p), { op: 'push', trail: [0, 1] });
+  assert.deepEqual(planHistory([0, 1], p, snapOf(S2())), { op: 'go', delta: -1, at: 0, trail: [0] });
+  assert.equal(clampBack({ ...BASE_SNAP, person: 'moses' }, BASE_SNAP).person, null);
+  assert.equal(clampBack({ ...BASE_SNAP, person: 'moses' }, p).person, 'moses');
+  // the index shows the person's card where a journey's detail shows
+  assert.deepEqual([layoutOf(S2({ selectedPersonId: 'moses' })).journey, layoutOf(S2({ selectedPersonId: 'moses' })).person], [true, true]);
+  assert.equal(layoutOf(S2()).person, false);
+});

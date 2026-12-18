@@ -6,7 +6,7 @@ import { placeCamera } from '../../core/hash.js';
 import { el } from '../dom.js';
 
 /** `list` is the index's list element; `example` makes a search-example link (start.js). */
-export function createResults({ index, ds, store, act, map, colById, templesDoc = () => ({ status: 'idle', data: null }) }, { list, example }) {
+export function createResults({ index, ds, store, act, map, colById, templesDoc = () => ({ status: 'idle', data: null }), people = () => null }, { list, example }) {
   // ---------- search results (combobox list driven from the search box) ----------
   let results = [];
   let active = -1;
@@ -16,6 +16,8 @@ export function createResults({ index, ds, store, act, map, colById, templesDoc 
     if (r.type === 'journey') { act.journeyFromSearch(r.journeyId); return; }
     // F4 a temple: its card, the 「성전」 layer switched on (the card brings it into view: ui/temple.js)
     if (r.type === 'temple') { act.templeFromSearch(r.templeId); return; }
+    // F3 a person: the person view (their card in the index, their events on the map)
+    if (r.type === 'person') { act.personFromSearch(r.personId); return; }
     // a chapter or hymn tied to no place opens where it is published (복음 자료실)
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
     // a hymn or 「성도들」 chapter opens the card that holds it, scrolled to it (Task 54)
@@ -34,7 +36,8 @@ export function createResults({ index, ds, store, act, map, colById, templesDoc 
   }
   function renderResults(state) {
     const temples = templesDoc();
-    results = searchResults(index, ds, state, { temples: temples.status === 'ready' ? temples.data : null });
+    const idx = people();
+    results = searchResults(index, ds, state, { temples: temples.status === 'ready' ? temples.data : null, people: idx ? idx.list : null });
     active = results.length ? 0 : -1;
     const q = state.query.trim();
     const head = el('div', { class: 'sr__h' }, [

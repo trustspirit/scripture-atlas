@@ -1,0 +1,41 @@
+/* Scripture Atlas — F3 people: the person card in the index (phones: the sheet), its stepper (the journey
+   player's buttons, css/player.css .pl-btn), the names in an event's text that open a person, and the 「인물」
+   search badge. One of the stylesheets index.html links in cascade order (frame … pwa); see css/frame.css. */
+
+/* a name in an event's text: engraved underline, ink on paper, no chip */
+.pname { display: inline; padding: 0; margin: 0; font: inherit; color: inherit; font-weight: 700; text-align: inherit;
+  text-decoration: underline; text-decoration-style: dotted; text-decoration-thickness: 1.5px; text-underline-offset: 4px; cursor: pointer; }
+.pname:hover, .pname:focus-visible { text-decoration-style: solid; background: var(--tint); }
+
+.badge--person { border-color: var(--ink); border-style: double; border-width: 3px; line-height: 14px; }
+
+/* the card's head */
+.pd__name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.pd__q { font-size: 14px; font-weight: 600; color: var(--grey); letter-spacing: 0; }
+.pd__en { margin: -4px 0 10px; font-size: 13px; color: var(--grey); }
+.pd__note { margin: 0 0 4px; padding: 8px 0 0; border-top: 1px dotted var(--hair); font-size: 12.5px; line-height: 1.55; color: var(--grey); }
+
+/* ‹ 이전 · n / N 사건 · 다음 › */
+.pd-step { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: stretch; margin: 4px 0 10px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.pd-step .pl-btn { border: 0; height: 46px; }
+.pd-step .pl-btn:first-child { border-right: 1px solid var(--hair); }
+.pd-step .pl-btn:last-child { border-left: 1px solid var(--hair); }
+.pd-step__at { display: flex; align-items: center; gap: 8px; min-width: 0; padding: 0 12px; font-size: 13.5px; }
+.pd-step__at b { flex: none; font-size: 14px; }
+.pd-step__at span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--grey); }
+
+/* the event shown */
+.pd-now { margin: 0 0 14px; padding: 10px 12px 12px; border: 1px solid var(--ink); box-shadow: inset 3px 0 0 var(--c); }
+.pd-now__t { margin: 4px 0 2px; font-size: 17px; line-height: 1.35; font-weight: 800; }
+.pd-now__w { margin: 0 0 6px; font-size: 13.5px; color: var(--grey); }
+.pd-now .pc-text { font-size: 14.5px; line-height: 1.75; }
+.pd-where { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pd-where--none { font-style: italic; }
+.pd-ev__m { display: block; }
+.pd-evs .stop__nm { font-size: 15px; }
+
+@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
+  .pd-step { margin: 2px 0 8px; }
+  .pd-step .pl-btn { min-width: 52px; }
+  .pd-now { padding: 8px 10px 10px; }
+}

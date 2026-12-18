@@ -1,0 +1,162 @@
+// F3 the person card, in the index where a journey's detail shows (phones: the sheet): the person's name, who
+// they were, how many events and journeys, a note that the filters are set aside, then the event shown with
+// the journey player's ‹ 이전 · 다음 › controls (its text's names open other people), the numbered list of
+// all their events in time order, their journeys and the sources. The marks on the map are js/ui/person.js.
+import { formatYear } from '../../core/commons.js';
+import { displayName, countsLabel, PERSON_FILTER_NOTE } from '../../core/people.js';
+import { el, refEl, detailNote } from '../dom.js';
+import { icon } from '../icons.js';
+import { sourceGroupsEl } from '../sources.js';
+import { sectionNav } from '../sectionnav.js';
+import { eventTextEl } from '../names.js';
+import { schTag } from './common.js';
+
+const WHERE_NONE = { none: '장소 기록 없음', unknown: '위치 미상' };
+
+/** `jd` is the index's detail element (shared with the journey detail). Returns {render, clear}. */
+export function createPersonDetail({ index, act, sch, colById, people, personStops, openList }, { jd, inDrawer }) {
+  let shownFor = null;
+  let shownStep = -1;
+  let nav = null;
+
+  /** Where the event happened, as its row and the event block say it. */
+  function whereEl(s) {
+    if (!s.place) return el('span', { class: 'pd-where pd-where--none', text: WHERE_NONE.none });
+    return el('span', { class: 'pd-where' }, [
+      el('span', { text: s.place.nameKo }),
+      s.view === 'schematic' ? schTag() : s.view === 'none' ? el('small', { class: 'stop__flag', text: WHERE_NONE.unknown }) : null,
+    ]);
+  }
+
+  /** The event shown: its place, title, text (names tappable), refs and the place card. */
+  function nowEl(s, idx, color) {
+    const e = s.event;
+    const col = colById.get(e.collection);
+    const card = s.place ? el('button', { class: 'now__card pd-now__card', type: 'button', text: s.view === 'schematic' ? '개략도의 장소 카드 보기' : '장소 카드 보기' }) : null;
+    if (card) card.addEventListener('click', () => act.placeFromList(s.place.id));
+    return el('article', { class: 'pd-now', style: `--c:${color}`, 'aria-live': 'polite' }, [
+      el('div', { class: 'pc-ev__meta' }, [
+        el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
+        el('span', { text: col ? col.nameKo : e.collection }),
+        el('span', { class: 'pc-ev__year num', text: formatYear(e.year, e.circa) }),
+      ]),
+      el('h3', { class: 'pd-now__t', text: e.title }),
+      el('p', { class: 'pd-now__w' }, [whereEl(s)]),
+      eventTextEl(e, idx, (id) => act.personFromCard(id)),
+      e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
+      card,
+    ]);
+  }
+
+  function render(state) {
+    const idx = people();
+    const p = idx && idx.byId.get(state.selectedPersonId);
+    if (nav) { nav.destroy(); nav = null; }
+    const back = el('button', { class: 'jd__back', type: 'button' }, [icon('back'), el('span', { text: '인물 보기 닫기' })]);
+    back.addEventListener('click', () => {
+      act.closePerson();
+      if (inDrawer() && openList) openList(); // phones: the list is in the drawer, where it was left
+    });
+    if (!p) {
+      // the people file is on its way (a #person= link); an unknown id closes the view once it is in (ui/person.js)
+      jd.replaceChildren(back, detailNote({ status: 'pending' }) || '');
+      shownFor = null;
+      return;
+    }
+    // the same person and event drawn again (text arriving): the reader's place kept; another event: from the
+    // top, where the event shown is
+    const keep = shownFor === p.id && shownStep === (state.personStep || 0) ? jd.scrollTop : 0;
+    const stops = personStops(p.id);
+    const last = Math.max(0, stops.length - 1);
+    const step = Math.min(state.personStep || 0, last);
+    const main = colById.get(p.collections[0]);
+    const color = main ? main.color : '#111';
+    const journeys = (p.journeyIds || []).map(id => index.journeyById.get(id)).filter(Boolean);
+    const go = (n) => { const s = stops[Math.max(0, Math.min(last, n))]; act.personStepTo(n, last, s && s.place ? s.place.id : null); };
+
+    // ‹ 이전 · n / N · 다음 ›: the journey player's controls (css/player.css .pl-btn), at the head so a phone's
+    // sheet shows them at peek
+    const prev = el('button', { class: 'pl-btn', type: 'button', 'aria-label': '이전 사건' }, [icon('prev'), el('span', { class: 'pl-btn__t', text: '이전' })]);
+    const next = el('button', { class: 'pl-btn', type: 'button', 'aria-label': '다음 사건' }, [el('span', { class: 'pl-btn__t', text: '다음' }), icon('next')]);
+    prev.disabled = step <= 0;
+    next.disabled = step >= last;
+    prev.addEventListener('click', () => go(step - 1));
+    next.addEventListener('click', () => go(step + 1));
+    const stepper = el('div', { class: 'pd-step peek-end' }, [
+      prev,
+      el('p', { class: 'pd-step__at' }, [el('b', { class: 'num', text: `${step + 1} / ${stops.length}` }), el('span', { text: stops[step] ? stops[step].event.title : '' })]),
+      next,
+    ]);
+
+    const head = el('header', { class: 'jd__head pd__head sheet-drag' }, [
+      el('div', { class: 'kicker' }, [
+        el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
+        el('span', { text: '인물' }),
+        el('span', { class: 'kicker__m', text: p.collections.map(c => (colById.get(c) || {}).nameKo || c).join(' · ') }),
+      ]),
+      el('h2', { class: 'jd__title pd__name' }, [
+        el('span', { text: p.nameKo }),
+        p.qualifierKo ? el('small', { class: 'pd__q', text: p.qualifierKo }) : null,
+      ]),
+      el('p', { class: 'pd__en', text: p.nameEn }),
+      stepper,
+    ]);
+
+    const intro = el('div', { class: 'jd__intro', 'data-nav': '요약' }, [
+      stops[step] ? nowEl(stops[step], idx, color) : null,
+      el('p', { class: 'jd__sum', text: p.summary }),
+      el('div', { class: 'jd__meta' }, [el('span', { class: 'num', text: countsLabel(stops, journeys) })]),
+      el('p', { class: 'pd__note', text: PERSON_FILTER_NOTE }),
+    ]);
+
+    const rows = stops.map((s, i) => {
+      const cur = i === step;
+      const b = el('button', { class: `stop pd-ev${cur ? ' stop--cur' : ''}`, type: 'button', style: `--c:${color}`, 'aria-current': cur ? 'step' : 'false' }, [
+        el('span', { class: 'stop__rail', 'aria-hidden': 'true' }, [el('span', { class: 'stop__n num', text: String(i + 1) })]),
+        el('span', { class: 'stop__b' }, [
+          el('span', { class: 'stop__nm' }, [el('span', { text: s.event.title })]),
+          el('span', { class: 'stop__nt pd-ev__m' }, [el('span', { class: 'num', text: formatYear(s.event.year, s.event.circa) }), el('span', { text: ' · ' }), whereEl(s)]),
+        ]),
+      ]);
+      b.addEventListener('click', () => go(i));
+      return el('li', {}, [b]);
+    });
+    const list = el('ol', { class: 'stops pd-evs', 'aria-label': `${displayName(p)}의 사건, 시간 순서`, 'data-nav': '사건', 'data-count': String(stops.length) }, rows);
+
+    const sec = (title, navLabel, count, kids) => el('section', { class: 'jd__sec', 'data-nav': navLabel, ...(count ? { 'data-count': String(count) } : {}) }, [
+      el('h3', { class: 'sec-label' }, [el('span', { text: title }), count ? el('span', { class: 'sec-label__num num', text: String(count) }) : null]),
+      ...kids,
+    ]);
+    const journeyBtns = journeys.map((j) => {
+      const jc = colById.get(j.collection);
+      const b = el('button', { class: 'pc-journey', type: 'button', 'data-journey': j.id }, [
+        el('span', { class: 'sw', style: `--c:${jc ? jc.color : '#111'}`, 'aria-hidden': 'true' }),
+        el('span', { class: 'pc-journey__t', text: j.title }),
+        el('span', { class: 'pc-journey__y num', text: formatYear(j.year, j.circa) }),
+      ]);
+      // the journey replaces the person (Back returns to the person)
+      b.addEventListener('click', () => act.openJourney(j.id));
+      return b;
+    });
+    const srcEl = sourceGroupsEl(p.sources, 'd-sources');
+    const body = [
+      list,
+      journeyBtns.length ? sec('이 인물의 여정', '여정', journeyBtns.length, journeyBtns) : null,
+      srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '인물 출처' }), srcEl]) : null,
+    ].filter(Boolean);
+    nav = sectionNav(jd, [intro, ...body], { label: '인물 구역' });
+    jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), intro, ...body);
+    jd.scrollTop = keep;
+    shownFor = p.id;
+    shownStep = state.personStep || 0;
+  }
+
+  return {
+    render,
+    clear() {
+      if (nav) { nav.destroy(); nav = null; }
+      shownFor = null;
+      shownStep = -1;
+    },
+  };
+}

@@ -25,7 +25,7 @@ import { createCamera } from './schematic/camera.js';
 
 const MAX_ZOOM = 2.2; // a played journey is fitted up to this zoom
 
-export function createSchematicView(root, { ds, index, sch, store }) {
+export function createSchematicView(root, { ds, index, sch, store, personFocus = () => null }) {
   const nodeById = new Map(sch.nodes.map(n => [n.placeId, n]));
   const featureById = new Map((sch.features || []).map(f => [f.id, f]));
   const isSchematicId = (id) => nodeById.has(id);
@@ -96,7 +96,9 @@ export function createSchematicView(root, { ds, index, sch, store }) {
   // ---------- full render ----------
   function context() {
     const st = store.get();
-    const focus = st.selectedPlaceId && nodeById.has(st.selectedPlaceId) && !(S.journey && S.playerOpen) ? st.selectedPlaceId : null;
+    // F3: with no card open, the open person's event on the plate is in focus (`personFocus`, main.js)
+    const pick = st.selectedPlaceId || personFocus();
+    const focus = pick && nodeById.has(pick) && !(S.journey && S.playerOpen) ? pick : null;
     const journeyShown = !!S.journey;
     const stopSteps = new Map();
     if (S.journey) S.journey.stops.forEach((x, i) => { if (!stopSteps.has(x.placeId)) stopSteps.set(x.placeId, []); stopSteps.get(x.placeId).push(i); });

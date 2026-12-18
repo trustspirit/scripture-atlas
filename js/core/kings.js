@@ -250,15 +250,23 @@ const HANGUL = /[가-힣]/;
 const AFTER = new Set(['의', '이', '가', '은', '는', '을', '를', '에', '와', '과', '도', '께', '로', '만', '왕', '부', '에게']);
 
 /**
+ * Whether the `len` characters at `i` stand as a word in `text`: no Hangul right before them, and after them a
+ * particle or a non-Hangul character (F3 core/people.js marks names in event text by the same rule).
+ */
+export function wordAt(text, i, len) {
+  if (i > 0 && HANGUL.test(text[i - 1])) return false;
+  const next = text[i + len] || '';
+  return !(next && HANGUL.test(next) && !AFTER.has(next));
+}
+
+/**
  * Whether `text` names `name` as a word: not inside a longer word before it, followed by a particle or a
  * non-Hangul character, and not the start of a longer name of the same set ("아사" is not "아사랴").
  */
 export function namesIn(text, name, longer = []) {
   if (!text || !name) return false;
   for (let i = text.indexOf(name); i !== -1; i = text.indexOf(name, i + 1)) {
-    if (i > 0 && HANGUL.test(text[i - 1])) continue;
-    const next = text[i + name.length] || '';
-    if (next && HANGUL.test(next) && !AFTER.has(next)) continue;
+    if (!wordAt(text, i, name.length)) continue;
     if (longer.some(l => text.startsWith(l, i))) continue;
     return true;
   }

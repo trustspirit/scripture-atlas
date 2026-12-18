@@ -94,5 +94,8 @@ export function initialState(ds) {
     cardFocus: null, // {kind: 'hymn' | 'saints', id}: the card section a search pick or an old link scrolls to
     temples: false, // F4 「성전」 layer on the map (not remembered between visits, as satellite and eras)
     selectedTempleId: null, // F4 the open temple card (data/temples.json id)
+    selectedPersonId: null, // F3 the open person (data/people.json id): their card in the index, their events on the map
+    personStep: 0, // F3 the person's event shown (index into their eventIds)
+    personFilters: null, // F3 the eras and year range set aside while a person is open ({collections, yearRange})
   };
 }

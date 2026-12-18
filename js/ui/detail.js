@@ -15,6 +15,7 @@ import { revelationsAt, narrativeEvents } from '../core/revelations.js';
 import { proposalGroups, CHURCH_GEOGRAPHY, PROPOSALS_FRAME } from '../core/proposals.js';
 import { keyVerses } from '../core/verses.js';
 import { kingsStrip } from './kings.js';
+import { eventTextEl } from './names.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장', inspired: '영감을 받은 곳' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -194,7 +195,7 @@ export function drawerBar(kind, col, onClose, closeLabel, { copy = true } = {}) 
  * Phones put the title first (the photo follows the section chips) so the half-height sheet shows
  * what the card is and how much is below.
  */
-export function renderDetail(root, placeId, ds, index, store, { sch = null, detail = null } = {}) {
+export function renderDetail(root, placeId, ds, index, store, { sch = null, detail = null, people = null } = {}) {
   const place = index.placeById.get(placeId);
   // the same photo already shown (the card is filled in as its detail arrives): keep it, no second fade
   const hero = place && place.photos && place.photos[0];
@@ -209,6 +210,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const { act } = store;
 
   const bar = drawerBar('장소', mainCol, () => act.closeCard(), '장소 카드 닫기');
+  const pickPerson = (id) => act.personFromCard(id);
 
   const frameWidth = root.clientWidth || (mobile ? window.innerWidth : 440);
   // the hero is what a #place link shows largest: fetched at once and first (final review I2)
@@ -306,7 +308,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         ]),
         el('div', { class: 'pc-rev__b' }, r.own ? [
           el('p', { class: 'pc-rev__h', text: e.title.replace(/^교리와 성약 [^—]+— /, '') }),
-          e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
+          eventTextEl(e, people, pickPerson),
           e.refs && e.refs.length > 1 ? el('div', { class: 'pc-refs' }, e.refs.map(x => refEl(x))) : null,
           vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
           r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-rev__gl') : null,
@@ -355,7 +357,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
           el('span', { class: 'pc-ev__year num', text: formatYear(e.year, e.circa) }),
         ]),
         el('h4', { class: 'pc-ev__title', text: e.title }),
-        e.text ? el('p', { class: 'pc-text', text: e.text }) : null,
+        eventTextEl(e, people, pickPerson), // F3: the people's names open the person view
         kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
         e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
         vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,

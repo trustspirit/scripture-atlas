@@ -2,11 +2,15 @@
 import { isMobile, onMobileChange } from '../env.js';
 import { padFromRects } from '../core/padding.js';
 
-/** Which panels are open, derived from the store. Drawer = a selected place or temple (F4), unless the player is up. */
+/**
+ * Which panels are open, derived from the store. Drawer = a selected place or temple (F4), unless the player is up.
+ * `journey`: the index shows a detail instead of the lists — a journey's, or a person's (F3, `person` too).
+ */
 export function layoutOf(state) {
   return {
     view: state.view,
-    journey: !!state.selectedJourneyId,
+    journey: !!(state.selectedJourneyId || state.selectedPersonId),
+    person: !!(state.selectedPersonId && !state.selectedJourneyId),
     player: !!(state.selectedJourneyId && state.player),
     place: !!((state.selectedPlaceId || state.selectedTempleId) && !(state.selectedJourneyId && state.player)),
     // the search is in use: its results show in the index over an open journey, player or card (wide screens)
@@ -18,7 +22,7 @@ export function applyLayout(state) {
   const l = layoutOf(state);
   const ds = document.documentElement.dataset;
   ds.view = l.view;
-  for (const k of ['journey', 'player', 'place', 'search']) {
+  for (const k of ['journey', 'person', 'player', 'place', 'search']) {
     if (l[k]) ds[k] = 'true'; else delete ds[k];
   }
   return l;
