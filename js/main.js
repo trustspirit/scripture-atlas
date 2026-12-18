@@ -243,7 +243,9 @@ async function boot() {
   const drawer = $('drawer');
   // 'detail': this card's own files' status, so detail arriving for anything else leaves the card (and its
   // video frames) alone
-  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface', 'detail', 'cardFocus'];
+  // A new focus alone (another hymn picked on the same card) moves the highlight and scrolls: the card is
+  // not drawn again, so its video frames do not reload.
+  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface', 'detail'];
   const cardFiles = (state) => (state.selectedPlaceId ? placeCardFiles(files, index, state.selectedPlaceId, state.selectedJourneyId) : []);
   let lastDetail = null;
   // A hymn or 「성도들」 pick (Task 54) scrolls the card to its section; again as text above it arrives, until
@@ -253,12 +255,26 @@ async function boot() {
   let focusLive = null;
   let focusUntil = 0;
   let focusOpens = 0; // times the sheet was opened to half for this pick (at most twice: the reader may fold it again)
+  // said through the stage's live region (ui/surface.js) once per pick
+  const focusName = (f) => {
+    if (f.kind === 'hymn') { const h = index.hymnById.get(f.id); return h ? `찬송가 「${h.titleKo}」` : ''; }
+    const c = index.saintsById.get(f.id);
+    return c ? `「성도들」 ${c.volume}권 ${c.chapter}장 「${c.titleKo}」` : '';
+  };
+  function announce(name) {
+    const live = $('stage') && $('stage').querySelector(':scope > [role="status"]');
+    if (live && name) live.textContent = `${name}(으)로 이동했습니다`;
+  }
   function scrollCardTo(f) {
     const card = drawer.querySelector('.drawer__card');
     const target = card && card.querySelector(`[data-focus="${f.kind}:${CSS.escape(f.id)}"]`);
     if (!target) return false;
-    for (const t of card.querySelectorAll('.is-focus')) if (t !== target) t.classList.remove('is-focus');
+    for (const t of card.querySelectorAll('.is-focus')) if (t !== target) { t.classList.remove('is-focus'); t.removeAttribute('aria-current'); }
     target.classList.add('is-focus');
+    // keyboard and screen-reader users land on it too: focusable, marked, and focused without a jump
+    target.setAttribute('aria-current', 'true');
+    if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+    if (document.activeElement !== target) target.focus({ preventScroll: true });
     const nav = card.querySelector('.snav');
     const offset = nav ? nav.getBoundingClientRect().height : 0;
     card.scrollTop += target.getBoundingClientRect().top - card.getBoundingClientRect().top - offset - 8;
@@ -267,8 +283,10 @@ async function boot() {
   function scrollToFocus(state, status) {
     const f = state.cardFocus;
     if (!f || f === focusDone) return;
-    if (f !== focusLive) { focusLive = f; focusUntil = performance.now() + 2000; focusOpens = 0; }
+    const fresh = f !== focusLive;
+    if (fresh) { focusLive = f; focusUntil = performance.now() + 2000; focusOpens = 0; }
     if (!scrollCardTo(f)) { focusDone = f; return; }
+    if (fresh) announce(focusName(f));
     if (isMobile() && getSheet() === 'peek' && focusOpens < 2) { focusOpens++; setSheet('half'); }
     if (status !== 'pending') focusDone = f;
   }
@@ -284,7 +302,10 @@ async function boot() {
   });
   function renderDrawer(state) {
     const keys = DETAIL_KEYS.map(k => (k === 'detail' ? detailKey(cardFiles(state)) : state[k]));
-    if (lastDetail && keys.every((v, i) => v === lastDetail[i])) return;
+    if (lastDetail && keys.every((v, i) => v === lastDetail[i])) {
+      if (state.selectedPlaceId && state.cardFocus !== focusLive && state.cardFocus) scrollToFocus(state, detailOf(cardFiles(state)).status);
+      return;
+    }
     const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
     // only the detail arrived: the same card, filled in where the reader is
     const onlyDetail = !placeChanged && keys.every((v, i) => v === lastDetail[i] || DETAIL_KEYS[i] === 'detail');
