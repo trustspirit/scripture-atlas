@@ -1,6 +1,6 @@
 // Pointer events on the map: hover cursor and clicks on place dots and names (with a tolerance and a
 // zoom-in for dense clusters), numbered journey stops and the Book of Mormon portal.
-import { pickPlace, shouldZoomIn } from '../core/pick.js';
+import { pickPlace, shouldZoomIn, templeWins } from '../core/pick.js';
 import { coarsePointer } from '../env.js';
 import { stateOf } from './state.js';
 import { portalAt, portalState } from './bridge.js';
@@ -62,6 +62,9 @@ export function bindPlaceInteraction(map, st) {
       return;
     }
     const labelIds = labelsAt(map, e.point);
+    // F4: a temple drawn beside a place (a city of Church history) opens when it is the nearer mark
+    const tf = st.onTempleClick ? nearestFeature(map, e.point, isTouch(e) ? 16 : 8, TEMPLE_LAYERS) : null;
+    if (tf && templeWins(e.point, map.project(tf.geometry.coordinates), cands, labelIds)) { st.onTempleClick(tf.properties.id); return; }
     // A label hit exactly means that place, even inside a dense cluster.
     if (!labelIds.length && shouldZoomIn(e.point, cands, tol, map.getZoom())) {
       map.easeTo({ center: e.lngLat, zoom: map.getZoom() + CLUSTER_ZOOM_STEP });

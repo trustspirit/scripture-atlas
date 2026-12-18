@@ -45,3 +45,15 @@ export function pickPlace(point, candidates, labelIds = [], dotRadius = 4) {
   if (labelIds.length) return labelIds[0];
   return pickNearest(point, candidates);
 }
+
+/**
+ * Whether a click means the temple (F4) at `temple` ({x, y}, or null) rather than a place among `candidates`. A label
+ * hit exactly under the pointer (`labelIds`) means that place; otherwise the temple wins when it is at least as near
+ * the pointer as every place dot, so a temple drawn beside a city of Church history can still be opened.
+ */
+export function templeWins(point, temple, candidates, labelIds = []) {
+  if (!temple) return false;
+  if (labelIds.length) return false;
+  const td = dist(point, temple);
+  return candidates.every(c => td <= dist(point, c));
+}

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { pickNearest, countWithin, shouldZoomIn } from '../js/core/pick.js';
+import { pickNearest, countWithin, shouldZoomIn, templeWins } from '../js/core/pick.js';
 
 const c = (id, x, y) => ({ id, x, y });
 
@@ -57,4 +57,17 @@ test('pickNearest: places at one point go to the one with the higher importance 
   // 2 px apart (헤르몬 summit beside 변형의 산 at the Levant zoom): one symbol on screen, the busier one opens
   assert.equal(pickNearest({ x: 0, y: 0 }, [c('hermon', 1, 1), { id: 'mount-of-transfiguration', x: 2, y: 2, w: 2 }]), 'mount-of-transfiguration');
   assert.equal(pickPlace({ x: 0, y: 0 }, [c('hermon', 1, 0), { id: 'mount-of-transfiguration', x: 1, y: 0, w: 1 }]), 'mount-of-transfiguration');
+});
+
+test('templeWins: a temple beside a place opens when it is the nearer mark', () => {
+  // 프랑크푸르트 성전 drawn 20 px above the 프랑크푸르트 dot: a click on the temple opens the temple
+  const frankfurt = [c('frankfurt', 4, 20)];
+  assert.equal(templeWins({ x: 0, y: 0 }, { x: 0, y: 0 }, frankfurt), true);
+  // a click on the place dot still opens the place
+  assert.equal(templeWins({ x: 4, y: 19 }, { x: 0, y: 0 }, frankfurt), false);
+  // an exact hit on a place name means that place
+  assert.equal(templeWins({ x: 0, y: 1 }, { x: 0, y: 0 }, frankfurt, ['frankfurt']), false);
+  // no temple under the pointer, or no place at all
+  assert.equal(templeWins({ x: 0, y: 0 }, null, frankfurt), false);
+  assert.equal(templeWins({ x: 0, y: 0 }, { x: 3, y: 0 }, []), true);
 });
