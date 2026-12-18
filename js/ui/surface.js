@@ -1,7 +1,7 @@
 // Switching between the world map and the Book of Mormon schematic: zoom-through (cross-fade under
 // reduced motion), focus and announcement, the one-time explainer and the
 // Lehi bridge panel.
-import { parseHash, placeCamera, sectionLink } from '../core/hash.js';
+import { parseHash, placeCamera, sectionLink, linkFilters } from '../core/hash.js';
 import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf } from '../core/bridge.js';
 import { relativePadding } from '../map/facade.js';
 import { mapPadding } from './layout.js';
@@ -30,11 +30,12 @@ const rememberIntro = () => { try { localStorage.setItem(INTRO_KEY, '1'); } catc
  */
 export function stateFromHash(hash, index, collectionIds = null) {
   const h = parseHash(hash);
-  const known = collectionIds ? new Set(collectionIds) : null;
-  const cols = h.collections && known ? h.collections.filter(id => known.has(id)) : null;
-  const filters = cols && cols.length ? { collections: new Set(cols), yearRange: null } : undefined;
   const placeId = h.placeId && index.placeById.has(h.placeId) ? h.placeId : null;
-  const sec = placeId ? null : sectionLink(h, index, filters);
+  // the filters at startup: every era on, no year range; the link's section and filters as in a running app
+  // (core/hash.js linkFilters). A place link names no section; collections= still sets the eras.
+  const start = collectionIds ? { collections: new Set(collectionIds), yearRange: null } : undefined;
+  const named = placeId ? { ...h, hymnId: null, saintsId: null } : h;
+  const { link: sec, filters } = start ? linkFilters(named, index, start, collectionIds) : { link: sectionLink(named, index), filters: null };
   return {
     surface: h.surface,
     selectedPlaceId: placeId || (sec ? sec.placeId : null),

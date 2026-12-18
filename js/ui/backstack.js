@@ -4,7 +4,7 @@
 // never left while anything is open. Step changes, place → place and the like rewrite the current entry.
 // A deep link (#place, #journey, #view) is put over a bare-map entry, so Back from it stays in the app;
 // Forward reopens what Back closed.
-import { parseHash, hashFor, sectionLink } from '../core/hash.js';
+import { parseHash, hashFor, linkFilters } from '../core/hash.js';
 import { bridgeFromHistory } from '../core/bridge.js';
 import { snapOf, depthOf, sameSnap, planHistory, refitTrail, clampBack, BASE_SNAP } from '../core/backstack.js';
 
@@ -16,7 +16,7 @@ const LOAD = Math.random().toString(36).slice(2, 10);
  * the returned `setList`); a popover the same way through `setPop` ({isOpen(), close({fromHistory})}). Returns {sync, setList, setPop}: call sync() whenever a layer outside the store opened or
  * closed (the drawer); store changes are followed on their own.
  */
-export function mountBackStack({ store, index, sch, ctx }) {
+export function mountBackStack({ store, index, sch, ctx, collectionIds = null }) {
   const { act } = store;
   let list = { isOpen: () => false, open() {}, close() {} };
   // a popover over a card (F1 「그때의 왕과 선지자」): one entry, closed by Back, never reopened by Forward
@@ -180,8 +180,11 @@ export function mountBackStack({ store, index, sch, ctx }) {
     } else {
       // a hash typed into the address bar, or an entry from before this page: a new entry over ours
       const h = parseHash(location.hash);
-      // an old #hymn= / #saints= link (Task 54) opens the card that holds it, scrolled to it
-      linked = h.placeId ? null : sectionLink(h, index, store.get());
+      // an old #hymn= / #saints= / collections= link (Task 54) opens the card that holds it, scrolled to it,
+      // with the eras and years it needs switched on (as at startup: ui/surface.js stateFromHash)
+      const found = linkFilters(h.placeId ? { ...h, hymnId: null, saintsId: null } : h, index, store.get(), collectionIds);
+      linked = found.link;
+      if (found.filters) act.filtersFromLink(found.filters);
       snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place: h.placeId || (linked ? linked.placeId : null) };
       trail = [...trail, depthOf(snap)];
     }

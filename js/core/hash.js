@@ -88,6 +88,35 @@ export function sectionLink(h, index, state = EVERY) {
   return null;
 }
 
+/**
+ * An old `#hymn=` / `#saints=` link (with any `collections=`) against the filters `state` has: the card it
+ * opens and the filter change that card needs — at startup and when the link is typed in later alike.
+ * `collections=` sets the eras as the link names them (retired ids read as their era; ids not in
+ * `collectionIds` dropped) and clears the year range. A host the filters still hide is looked up with every
+ * era on: its era is switched on, and the year range cleared when its years fall outside.
+ * → {link: sectionLink result or null, filters: {collections: Set, yearRange: null} | {collections: Set} | null}
+ */
+export function linkFilters(h, index, state, collectionIds = null) {
+  let filters = null;
+  let base = state;
+  const known = collectionIds ? new Set(collectionIds) : null;
+  const cols = h.collections ? h.collections.filter(id => !known || known.has(id)) : null;
+  if (cols && cols.length) {
+    filters = { collections: new Set(cols), yearRange: null };
+    base = { ...state, ...filters };
+  }
+  const link = sectionLink(h, index, base);
+  if (link) return { link, filters };
+  const host = h.hymnId && index.hymnById.has(h.hymnId) ? hymnHost(index, index.hymnById.get(h.hymnId), EVERY)
+    : h.saintsId && index.saintsById.has(h.saintsId) ? saintsHost(index, index.saintsById.get(h.saintsId), EVERY)
+      : null;
+  if (!host) return { link: null, filters };
+  const withEra = { ...base, collections: new Set([...base.collections, host.era]) };
+  const kept = sectionLink(h, index, withEra);
+  if (kept) return { link: kept, filters: { ...filters, collections: withEra.collections } };
+  return { link: sectionLink(h, index, { ...withEra, yearRange: null }), filters: { collections: withEra.collections, yearRange: null } };
+}
+
 /** Hash for the parts of `state` worth linking to ('' for the plain map). */
 export function hashFor(state) {
   const parts = [];

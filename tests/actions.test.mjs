@@ -151,6 +151,12 @@ test('focusSection: an old #hymn= / #saints= link typed while the app runs scrol
   assert.deepEqual(A.focusSection(base, { kind: 'saints', id: 'saints-1-30' }), { cardFocus: { kind: 'saints', id: 'saints-1-30' } });
 });
 
+test('filtersFromLink: the eras and year range an old link needs to open its card', () => {
+  assert.deepEqual(A.filtersFromLink(base, { collections: ['nt', 'ot'], yearRange: null }), { collections: new Set(['nt', 'ot']), yearRange: null });
+  assert.deepEqual(A.filtersFromLink(base, { collections: new Set(['nt']) }), { collections: new Set(['nt']) });
+  assert.equal(A.filtersFromLink(base, null), null);
+});
+
 test('placeFromSearch: ends the search use; ends the player only when open', () => {
   assert.deepEqual(A.placeFromSearch(base, 'jerusalem'), { selectedPlaceId: 'jerusalem', queryLive: false });
   assert.deepEqual(A.placeFromSearch({ ...base, player: true }, 'jerusalem'), { selectedPlaceId: 'jerusalem', queryLive: false, player: false });

@@ -239,6 +239,18 @@ export function clearYearRange(_state) {
   return { yearRange: null };
 }
 
+/**
+ * An old `#hymn=` / `#saints=` / `collections=` link typed in while the app runs: the eras and year range it
+ * needs (core/hash.js linkFilters) so its card can open. `filters`: {collections, yearRange?}.
+ */
+export function filtersFromLink(_state, filters) {
+  if (!filters) return null;
+  return {
+    collections: new Set(filters.collections),
+    ...('yearRange' in filters ? { yearRange: filters.yearRange } : {}),
+  };
+}
+
 // ---------- map layers ----------
 
 export function setSatellite(_state, on) { return { satellite: on }; }
@@ -260,7 +272,7 @@ const ACTIONS = {
   placeFromMap, placeFromList, placeFromSearch, sectionFromSearch, focusSection, placeFromLink, placeFromLandfall, closeCard,
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
-  setSatellite, setEras, setEraChoice, detailArrived,
+  filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
 };
 export const ACTION_NAMES = Object.freeze(Object.keys(ACTIONS));
 

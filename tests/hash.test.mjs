@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseHash, hashFor, placeCamera, PLACE_LINK_ZOOM, linkedView, MERGED_IDS, resolveId, sectionLink, linkedCollections } from '../js/core/hash.js';
+import { parseHash, hashFor, placeCamera, PLACE_LINK_ZOOM, linkedView, MERGED_IDS, resolveId, sectionLink, linkedCollections, linkFilters } from '../js/core/hash.js';
+import { stateFromHash } from '../js/ui/surface.js';
 import { buildIndex } from '../js/core/query.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
@@ -155,7 +156,8 @@ const linkDs = {
   journeys: [],
   hymns: [
     { id: 'wayfaring', places: [{ placeId: 'carthage-il', kind: 'history', eventId: 'martyrdom' }] },
-    { id: 'far-away', places: [{ placeId: 'nauvoo-il', kind: 'written', era: 'history' }, { placeId: 'bethlehem', kind: 'setting', eventId: 'birth' }] },
+    { id: 'far-away', places: [{ placeId: 'nauvoo-il', kind: 'written', era: 'history', year: [1869, 1869] }, { placeId: 'bethlehem', kind: 'setting', eventId: 'birth' }] },
+    { id: 'little-town', places: [{ placeId: 'bethlehem', kind: 'setting', eventId: 'birth' }] },
   ],
   saints: [
     { id: 'saints-1-30', year: [1838, 1838], placeIds: ['nauvoo-il', 'far-west-mo'], eventIds: ['exodus-1838'] },
@@ -177,6 +179,49 @@ test('an old #hymn= / #saints= link opens the card that holds it, scrolled to it
   assert.equal(sectionLink(parseHash('#hymn=nope'), idx), null);
   assert.equal(sectionLink(parseHash('#saints=nope'), idx), null);
   assert.equal(sectionLink(parseHash('#place=carthage-il'), idx), null);
+});
+
+test('linkFilters: a link whose card the filters hide switches its era on, or clears the years', () => {
+  const idx = buildIndex(linkDs);
+  const ids = ['ot', 'nt', 'bom', 'history'];
+  const st = (o) => ({ collections: new Set(ids), yearRange: null, ...o });
+  const cols = (r) => [...r.filters.collections].sort();
+  // the filters show it: nothing changes
+  assert.deepEqual(linkFilters(parseHash('#hymn=little-town'), idx, st(), ids), { link: { placeId: 'bethlehem', focus: { kind: 'hymn', id: 'little-town' } }, filters: null });
+  // 신약 off: switched on again, the other eras kept
+  let r = linkFilters(parseHash('#hymn=little-town'), idx, st({ collections: new Set(['ot']) }), ids);
+  assert.equal(r.link.placeId, 'bethlehem');
+  assert.deepEqual(cols(r), ['nt', 'ot']);
+  assert.ok(!('yearRange' in r.filters));
+  // its era on but its years out of range: the range is cleared
+  r = linkFilters(parseHash('#hymn=little-town'), idx, st({ yearRange: [1800, 1900] }), ids);
+  assert.equal(r.link.placeId, 'bethlehem');
+  assert.equal(r.filters.yearRange, null);
+  // collections= names the eras (retired ids read as their era), clears the years; never an empty selection
+  r = linkFilters(parseHash('#collections=ot,hymns&hymn=little-town'), idx, st({ yearRange: [1800, 1900] }), ids);
+  assert.equal(r.link.placeId, 'bethlehem');
+  assert.deepEqual(cols(r), ['nt', 'ot']);
+  assert.equal(r.filters.yearRange, null);
+  r = linkFilters(parseHash('#collections=saints&saints=saints-1-41'), idx, st({ collections: new Set(['nt']) }), ids);
+  assert.deepEqual([r.link.placeId, ...cols(r)], ['nauvoo-il', 'history']);
+  // an unknown id opens nothing; collections= alone still sets the eras
+  assert.deepEqual(linkFilters(parseHash('#hymn=nope'), idx, st(), ids), { link: null, filters: null });
+  r = linkFilters(parseHash('#collections=bom,xx'), idx, st(), ids);
+  assert.deepEqual([r.link, ...cols(r)], [null, 'bom']);
+});
+
+test('stateFromHash: at startup a link opens its card the same way, with the eras it names', () => {
+  const idx = buildIndex(linkDs);
+  const ids = ['ot', 'nt', 'bom', 'history'];
+  let s = stateFromHash('#collections=ot,hymns&hymn=little-town', idx, ids);
+  assert.equal(s.selectedPlaceId, 'bethlehem');
+  assert.deepEqual([...s.collections].sort(), ['nt', 'ot']);
+  assert.deepEqual(s.cardFocus, { kind: 'hymn', id: 'little-town' });
+  s = stateFromHash('#place=nauvoo-il&collections=history', idx, ids);
+  assert.equal(s.selectedPlaceId, 'nauvoo-il');
+  assert.deepEqual([...s.collections], ['history']);
+  assert.ok(!('cardFocus' in s));
+  assert.ok(!('collections' in stateFromHash('#hymn=wayfaring', idx, ids)));
 });
 
 test('on disk: every hymn and 「성도들」 chapter has a card an old link opens', () => {

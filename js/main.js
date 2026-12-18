@@ -163,7 +163,7 @@ async function boot() {
     head: [modesEl(ds, index, store, 'modes--drawer'), ...(sch ? [schRowEl('ldr__sch ldr__sch--head')] : [])], onPick: top.fold,
   });
   // Back closes the innermost layer (drawer, card, player, journey, schematic), as Esc does
-  const back = mountBackStack({ store, index, sch, ctx: surfaceCtx });
+  const back = mountBackStack({ store, index, sch, ctx: surfaceCtx, collectionIds: ds.collections.map(c => c.id) });
   back.setList(listDrawer);
   back.setPop(kingsLayer(back.sync)); // F1: a name's popover in a card is one Back entry
   listDrawer.setOnToggle(back.sync);
