@@ -146,3 +146,16 @@ test('leaderPath: straight across when it can, two bends halfway when not', () =
   const right = { x: 1000, y: 450, w: 384, h: 200 };
   assert.deepEqual(leaderPath(right, 'right', { left: 913, top: 533, right: 947, bottom: 567 }), [[1000, 550], [947, 550]]);
 });
+
+test('wide screens: 「사용법」 in the top bar, just left of the layers button; phones leave it to the menu list', () => {
+  const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
+  assert.match(read('js/ui/topbar.js'), /el\('div', \{ class: 'top__r' \}, \[howtoSlot, layersSlot\]\)/);
+  assert.match(read('js/main.js'), /top\.howtoSlot\.append\(howto\.link\('top__howto', \{ label: '사용법' \}\)\)/);
+  const css = read('css/guide.css');
+  const PHONE = '@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {';
+  assert.ok(css.indexOf(PHONE) > 0);
+  assert.match(css.slice(css.indexOf(PHONE)), /\.start__howto, \.top__howto \{ display: none; \}/);
+  // the 「지형」 button's height and ink rule
+  assert.match(css, /\.top__howto__b \{[^}]*height: 36px;[^}]*border: 1px solid var\(--ink\)/);
+  assert.match(read('css/map.css'), /\.layers__btn \{[^}]*height: 36px;[^}]*border: 1px solid var\(--ink\)/);
+});

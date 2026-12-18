@@ -70,10 +70,10 @@ export function mountHowTo({ map, place, onToggle = () => {}, fallback = () => n
       open({ onEnd, onFail: () => onEnd(null) });
     },
     open,
-    /** 「사용법 다시 보기」: a button, with the failure note under it. `before()` runs first (the phone list closes). */
-    link(cls, { arrow = false, before = () => {} } = {}) {
+    /** 「사용법 다시 보기」 (or `label`: the top bar's 「사용법」): a button, with the failure note under it. `before()` runs first (the phone list closes). */
+    link(cls, { label = '사용법 다시 보기', arrow = false, before = () => {} } = {}) {
       for (const n of [...notes.keys()]) if (!n.isConnected) notes.delete(n);
-      const b = el('button', { class: `howto__b ${cls}__b`, type: 'button' }, [el('span', { text: '사용법 다시 보기' }), arrow ? el('span', { 'aria-hidden': 'true', text: '›' }) : null]);
+      const b = el('button', { class: `howto__b ${cls}__b`, type: 'button' }, [el('span', { text: label }), arrow ? el('span', { 'aria-hidden': 'true', text: '›' }) : null]);
       const note = el('div', { class: 'howto__note' });
       notes.set(note, { button: b, before });
       b.addEventListener('click', () => { before(); open({ returnTo: b }); });

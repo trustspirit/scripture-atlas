@@ -52,7 +52,7 @@ export function modesEl(ds, index, store, cls) {
 
 /**
  * Top bar: mark + title, view tabs, search, and a slot for the layers button.
- * Returns {search, layersSlot}. `onSearchKey(e)` gets the search box's keys first (↑↓ Enter).
+ * Returns {search, layersSlot, howtoSlot, listBtn, fold}. `onSearchKey(e)` gets the search box's keys first (↑↓ Enter).
  */
 export function renderTopbar(root, ds, index, store, { onSearchKey = () => false } = {}) {
   const { act } = store;
@@ -100,6 +100,8 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   });
 
   const layersSlot = el('div', { class: 'top__layers' });
+  // F5 wide screens: 「사용법」 left of the layers button (main.js fills it; phones have it in the menu list)
+  const howtoSlot = el('div', { class: 'top__help' });
 
   root.append(
     listBtn,
@@ -111,7 +113,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
     modesEl(ds, index, store, 'modes--top'),
     searchBox,
     cancel,
-    el('div', { class: 'top__r' }, [layersSlot]),
+    el('div', { class: 'top__r' }, [howtoSlot, layersSlot]),
   );
 
   const render = (s) => {
@@ -129,5 +131,5 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   render(store.get());
   /** Folds the phone bar back to 목록 + mark + box (the query stays). */
   const fold = () => { if (document.activeElement === search) search.blur(); setOpen(false); };
-  return { search, layersSlot, listBtn, fold };
+  return { search, layersSlot, howtoSlot, listBtn, fold };
 }

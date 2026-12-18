@@ -216,6 +216,8 @@ async function boot() {
     map, place: jerusalem && jerusalem.coord, onToggle: back.sync,
     fallback: () => (isMobile() ? top.listBtn : $('topbar').querySelector('.search__input')),
   });
+  // wide screens: 「사용법」 in the top bar, left of 「지형」, always there (the start panel's link goes with the panel)
+  top.howtoSlot.append(howto.link('top__howto', { label: '사용법' }));
   // F1 a name's popover in a card, F5 the guide: each one Back entry (one popover slot; Back closes either)
   const kings = kingsLayer(back.sync);
   back.setPop({

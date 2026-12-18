@@ -47,6 +47,13 @@
 .howto__note:empty { display: none; }
 .howto__note .pend { margin: 6px 0 0; }
 .ldr__howto { display: none; }
+/* the top bar's 「사용법」 (wide screens): the 「지형」 button's height and ink rule, text only; a failed load's
+   note hangs under it on paper */
+.top__howto { position: relative; }
+.top__howto__b { display: flex; align-items: center; height: 36px; padding: 0 12px; border: 1px solid var(--ink); background: var(--paper); font-size: 13.5px; font-weight: 600; }
+.top__howto__b:hover { background: var(--tint); }
+.top__howto .howto__note { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; width: 260px; padding: 8px 12px; background: var(--paper); border: 1px solid var(--ink); }
+.top__howto .howto__note .pend { margin: 0; }
 
 /* ---------- phones (≤ 600px, or ≤ 500px tall by touch) ---------- */
 @media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
@@ -56,7 +63,7 @@
   .guide__t { font-size: 17px; }
   .guide__b { font-size: 14px; line-height: 1.7; }
   .guide__skip, .guide__prev, .guide__next { min-height: 44px; }
-  .start__howto { display: none; }
+  .start__howto, .top__howto { display: none; }
   .ldr__howto { display: block; flex: none; border-bottom: 1px solid var(--rule); }
   .ldr__howto__b { display: flex; align-items: center; gap: 4px; width: 100%; min-height: 44px; padding: 0 16px; font-size: 14.5px; font-weight: 700;
     text-decoration: underline; text-underline-offset: 3px; text-align: left; }
