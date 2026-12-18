@@ -15,6 +15,7 @@ It is a static website with no build step, written in plain ES modules and rende
 
 - Scripture text references (chapter and verse), the Guide to the Scriptures, and the Bible Dictionary
 - Church Bible maps and photographs, Church History materials, *Saints*, and BYU resources
+- The Church's official temple pages ([churchofjesuschrist.org/temples](https://www.churchofjesuschrist.org/temples/list?lang=kor), `lang=kor` and `lang=eng`): temple names, status, dedication and rededication dates and the page each temple links to (`data/temples.json`); the Korean names of dedicators come from General Conference speaker pages (`lang=kor`) and *Saints*
 - The Church takes no official position on Book of Mormon geography. The Book of Mormon view in this site is a schematic of the relative positions described in the text; it does not claim any location on a real-world map.
 
 ## Third-party data and licenses
@@ -33,6 +34,8 @@ It is a static website with no build step, written in plain ES modules and rende
 | [Ancient World Mapping Center (AWMC) geodata](https://github.com/AWMC/geodata) | Era overlay: outlines of the Persian Empire and of Herod's kingdom | ODbL 1.0 (credited on the map) |
 | [Natural Earth](https://www.naturalearthdata.com/) 1:10m land and lakes | Era overlay: coastlines the boundaries are clipped to | Public domain |
 | W. R. Shepherd, *Historical Atlas* (1911), plates 5–8 and 20, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Historical_Atlas_by_William_R._Shepherd) | Era overlay: reference for the hand-traced, simplified boundaries | Public domain |
+| [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (terrarium, zoom 10) | Journey elevation profiles, ascent and descent in `data/journey-metrics.json` (built offline by `scripts/build-journey-metrics.mjs`; no tiles are loaded at run time) | Mapzen / AWS Open Data. Attribution: Terrain Tiles by Mapzen and Amazon Web Services; data from SRTM (NASA), GMTED2010 (USGS), ETOPO1 (NOAA) and [others](https://github.com/tilezen/joerd/blob/master/docs/attribution.md) |
+| [Church News almanac](https://www.thechurchnews.com/almanac/temples/) | Who dedicated each temple and the temple coordinates in `data/temples.json` (dates are from the official temple pages) | Church News (Deseret News); facts cited with a link per temple |
 
 The era overlay (시대 경계, in the layers panel) shows approximate ancient boundaries for eight periods, from the division of the twelve tribes to the Roman provinces of Paul's day. Which kingdoms and provinces appear, and their Korean names, follow the Church's Bible Maps 3–8, 11 and 13; the lines are simplified by hand and are approximate. **`data/overlays/eras.json` is released as a whole under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**: it is a derived database of AWMC data, and the hand-traced shapes in it (all eras, not only the AWMC-based Persian and Herodian outlines) are released under the same licence, unlike the rest of this repository. `scripts/build-eras.py` rebuilds its geometry. It has no Book of Mormon geography.
 

@@ -1,0 +1,2613 @@
+[
+  {
+    "id": "adam",
+    "nameKo": "아담",
+    "nameEn": "Adam",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "아담"
+    ],
+    "summary": "첫 사람. 에덴동산에서 이브와 함께 타락한 뒤 인류의 조상이 되었다.",
+    "eventIds": [
+      "eden-fall",
+      "cain-and-abel"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 아담",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/adam?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "eve",
+    "nameKo": "이브",
+    "nameEn": "Eve",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "이브"
+    ],
+    "summary": "첫 여자이자 아담의 아내, 모든 산 자의 어머니.",
+    "eventIds": [
+      "eden-fall",
+      "cain-and-abel"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이브",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/eve?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "enoch",
+    "nameKo": "에녹",
+    "nameEn": "Enoch",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "에녹"
+    ],
+    "summary": "시온 백성을 세우고 그 성과 함께 하늘로 들려 올라간 족장이자 선지자.",
+    "eventIds": [
+      "enoch-called",
+      "cainan-land-of-promise",
+      "enoch-mahujah",
+      "enoch-mount-simeon",
+      "enoch-zion"
+    ],
+    "journeyIds": [
+      "ot-enoch-ministry"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 에녹",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "noah",
+    "nameKo": "노아",
+    "qualifierKo": "성경의 족장",
+    "nameEn": "Noah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "노아"
+    ],
+    "summary": "방주를 지어 홍수에서 가족을 구한 족장이자 선지자.",
+    "eventIds": [
+      "ark-rests-ararat"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 노아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/noah-bible-patriarch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abraham",
+    "nameKo": "아브라함",
+    "nameEn": "Abraham",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "아브라함",
+      "아브람"
+    ],
+    "summary": "하나님과 성약을 맺은 이스라엘의 조상. 갈대아 우르를 떠나 가나안에 이르렀다.",
+    "eventIds": [
+      "abraham-ur",
+      "abraham-elkenah-altar",
+      "abraham-haran",
+      "abrahamic-covenant",
+      "abraham-shechem",
+      "abraham-bethel",
+      "abraham-egypt",
+      "abraham-jershon-altar",
+      "abraham-egypt-teaching",
+      "abraham-bethel-ai",
+      "abraham-hebron",
+      "melchizedek-salem",
+      "abram-rescues-lot",
+      "three-visitors-mamre",
+      "abraham-beersheba",
+      "abraham-moriah",
+      "sarah-machpelah",
+      "abraham-burial-birthright",
+      "abraham-urim-stars",
+      "hagar-spring-shur",
+      "isaac-born-hagar-sent-away",
+      "abraham-gerar"
+    ],
+    "journeyIds": [
+      "ot-abraham",
+      "ot-abram-rescue-lot"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 아브라함",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "sarah",
+    "nameKo": "사라",
+    "nameEn": "Sarah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "사래"
+    ],
+    "sharedAliases": [
+      "사라"
+    ],
+    "summary": "아브라함의 아내이자 이삭의 어머니.",
+    "eventIds": [
+      "abraham-ur",
+      "three-visitors-mamre",
+      "sarah-machpelah",
+      "hagar-spring-shur",
+      "isaac-born-hagar-sent-away",
+      "abraham-gerar"
+    ],
+    "journeyIds": [
+      "ot-abraham"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 사라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sarah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "isaac",
+    "nameKo": "이삭",
+    "nameEn": "Isaac",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "이삭"
+    ],
+    "summary": "아브라함과 사라에게서 약속대로 태어난 아들. 야곱과 에서의 아버지.",
+    "eventIds": [
+      "abraham-moriah",
+      "isaac-gerar",
+      "abraham-burial-birthright",
+      "jacob-blessing-isaac",
+      "jacob-hebron",
+      "isaac-born-hagar-sent-away"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이삭",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/isaac?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-israel",
+    "nameKo": "야곱",
+    "qualifierKo": "이삭의 아들",
+    "nameEn": "Jacob (son of Isaac)",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "야곱"
+    ],
+    "summary": "이삭의 아들로 이름이 이스라엘로 바뀌었고, 열두 지파의 조상이 되었다.",
+    "eventIds": [
+      "abraham-burial-birthright",
+      "jacob-leaves-beersheba",
+      "jacob-bethel-dream",
+      "jacob-haran",
+      "jacob-blessing-isaac",
+      "jacob-penuel",
+      "jacob-shechem",
+      "jacob-bethel-return",
+      "rachel-bethlehem",
+      "joseph-sent",
+      "joseph-dothan",
+      "jacob-hebron",
+      "jacob-beersheba-sacrifice",
+      "jacob-goshen",
+      "jacob-blesses-sons",
+      "jacob-burial-atad"
+    ],
+    "journeyIds": [
+      "ot-jacob",
+      "ot-jacob-to-egypt"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 야곱",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jacob-son-of-isaac?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-of-egypt",
+    "nameKo": "요셉",
+    "qualifierKo": "야곱의 아들",
+    "nameEn": "Joseph (son of Jacob)",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "애굽의 요셉"
+    ],
+    "sharedAliases": [
+      "요셉"
+    ],
+    "summary": "형들에게 팔려 애굽으로 갔다가 바로 다음가는 통치자가 된 야곱의 아들.",
+    "eventIds": [
+      "joseph-sent",
+      "joseph-shechem",
+      "joseph-dothan",
+      "joseph-egypt",
+      "joseph-potiphar-prison",
+      "jacob-goshen",
+      "jacob-blesses-sons",
+      "jacob-burial-atad"
+    ],
+    "journeyIds": [
+      "ot-joseph"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 요셉",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joseph-son-of-jacob?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "moses",
+    "nameKo": "모세",
+    "nameEn": "Moses",
+    "collections": [
+      "ot",
+      "nt",
+      "history"
+    ],
+    "aliases": [
+      "모세"
+    ],
+    "summary": "이스라엘을 애굽에서 이끌어 내고 시내 산에서 율법을 받은 선지자.",
+    "eventIds": [
+      "moses-in-the-nile",
+      "moses-flees-egypt",
+      "moses-in-midian",
+      "moses-burning-bush",
+      "moses-leaves-midian",
+      "aaron-meets-moses",
+      "moses-gathers-elders",
+      "ten-plagues",
+      "exodus-sinai",
+      "exodus-rephidim",
+      "golden-calf",
+      "jethro-counsel",
+      "tabernacle-built",
+      "quail-kibroth-hattaavah",
+      "miriam-hazeroth",
+      "exodus-kadesh",
+      "korah-aarons-rod",
+      "exodus-edom",
+      "waters-of-meribah",
+      "brass-serpent",
+      "aaron-dies-mount-hor",
+      "exodus-nebo",
+      "joshua-commissioned",
+      "og-of-bashan",
+      "plains-of-moab-charge",
+      "transjordan-tribes",
+      "cities-of-refuge",
+      "transfiguration",
+      "dc-kirtland-temple-keys",
+      "moses-vision-mountain"
+    ],
+    "journeyIds": [
+      "ot-exodus",
+      "ot-moses-midian"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 모세",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moses?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "aaron",
+    "nameKo": "아론",
+    "qualifierKo": "모세의 형제",
+    "nameEn": "Aaron (brother of Moses)",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "아론"
+    ],
+    "summary": "모세의 형이자 대변자, 이스라엘의 첫 대제사장.",
+    "eventIds": [
+      "aaron-meets-moses",
+      "moses-gathers-elders",
+      "ten-plagues",
+      "exodus-rephidim",
+      "golden-calf",
+      "miriam-hazeroth",
+      "exodus-kadesh",
+      "korah-aarons-rod",
+      "waters-of-meribah",
+      "aaron-dies-mount-hor"
+    ],
+    "journeyIds": [
+      "ot-exodus"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 아론",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaron-brother-of-moses?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua",
+    "nameKo": "여호수아",
+    "nameEn": "Joshua",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "여호수아"
+    ],
+    "summary": "모세의 뒤를 이어 이스라엘을 이끌고 가나안 땅에 들어간 지도자.",
+    "eventIds": [
+      "quail-kibroth-hattaavah",
+      "joshua-jericho",
+      "rahab-spies",
+      "joshua-commissioned",
+      "gilgal-captain-of-host",
+      "achan",
+      "joshua-ebal",
+      "joshua-lachish",
+      "joshua-hazor",
+      "caleb-hebron",
+      "shechem-covenant",
+      "altar-of-ed"
+    ],
+    "journeyIds": [
+      "ot-conquest",
+      "ot-joshua-south",
+      "ot-twelve-spies"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 여호수아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joshua?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gideon",
+    "nameKo": "기드온",
+    "qualifierKo": "구약전서",
+    "nameEn": "Gideon (Old Testament)",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "기드온"
+    ],
+    "summary": "삼백 명으로 미디안 사람을 물리쳐 이스라엘을 구한 사사.",
+    "eventIds": [
+      "gideon-called",
+      "gideon-harod",
+      "gideon-moreh",
+      "gideon-pursuit"
+    ],
+    "journeyIds": [
+      "ot-gideon"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 기드온",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gideon-old-testament?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ruth",
+    "nameKo": "룻",
+    "nameEn": "Ruth",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "룻"
+    ],
+    "summary": "시어머니 나오미를 따라 베들레헴에 와서 보아스와 결혼한 모압 여인, 다윗의 증조모.",
+    "eventIds": [
+      "elimelech-to-moab",
+      "ruth-in-moab",
+      "ruth-in-bethlehem"
+    ],
+    "journeyIds": [
+      "ot-ruth"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 룻",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ruth?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "samuel",
+    "nameKo": "사무엘",
+    "qualifierKo": "구약전서의 선지자",
+    "nameEn": "Samuel (Old Testament prophet)",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "사무엘"
+    ],
+    "summary": "한나의 기도로 태어나 사울과 다윗에게 기름 부은 선지자이자 사사.",
+    "eventIds": [
+      "saul-chosen-mizpeh",
+      "israel-asks-king",
+      "saul-anointed",
+      "obey-better-than-sacrifice",
+      "saul-gilgal-sacrifice",
+      "david-anointed",
+      "david-flees-to-ramah",
+      "saul-endor",
+      "samuel-mizpeh",
+      "samuel-circuit",
+      "samuel-born-ramah",
+      "hannah-brings-samuel",
+      "samuel-called-shiloh"
+    ],
+    "journeyIds": [
+      "ot-samuel-circuit"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 사무엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samuel-old-testament-prophet?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "saul-king",
+    "nameKo": "사울",
+    "qualifierKo": "이스라엘의 왕",
+    "nameEn": "Saul (king of Israel)",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "사울 왕"
+    ],
+    "sharedAliases": [
+      "사울"
+    ],
+    "summary": "나라가 나뉘기 전 이스라엘의 첫 번째 왕.",
+    "eventIds": [
+      "saul-chosen-mizpeh",
+      "saul-gibeah",
+      "saul-anointed",
+      "obey-better-than-sacrifice",
+      "jabesh-gilead-saved",
+      "saul-gilgal-sacrifice",
+      "david-ziph",
+      "david-engedi",
+      "saul-gilboa",
+      "saul-endor"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 사울",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/saul-king-of-israel?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "david",
+    "nameKo": "다윗",
+    "nameEn": "David",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "다윗"
+    ],
+    "summary": "골리앗을 쓰러뜨린 목동으로, 예루살렘을 도읍으로 삼은 이스라엘의 왕.",
+    "eventIds": [
+      "david-anointed",
+      "david-goliath",
+      "david-flees-to-ramah",
+      "david-at-nob",
+      "david-at-gath",
+      "david-adullam",
+      "david-keilah",
+      "david-ziph",
+      "david-engedi",
+      "david-ziklag",
+      "david-jonathan-covenant",
+      "abigail-carmel",
+      "ziklag-recovered",
+      "david-hebron",
+      "davids-lament",
+      "david-jerusalem",
+      "david-crosses-kidron",
+      "ark-to-jerusalem",
+      "davidic-covenant",
+      "david-bathsheba",
+      "rabbah-taken",
+      "threshing-floor-araunah",
+      "mephibosheth",
+      "absalom-death",
+      "absalom-rebellion-bahurim",
+      "solomon-anointed-gihon",
+      "david-death"
+    ],
+    "journeyIds": [
+      "ot-david-flight",
+      "ot-david-absalom"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 다윗",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/david?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "solomon",
+    "nameKo": "솔로몬",
+    "nameEn": "Solomon",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "솔로몬"
+    ],
+    "summary": "다윗의 아들로, 예루살렘에 성전을 건축한 이스라엘의 왕.",
+    "eventIds": [
+      "solomon-anointed-gihon",
+      "solomon-dream-gibeon",
+      "david-death",
+      "queen-of-sheba",
+      "solomon-judgment-two-women",
+      "hiram-cedars",
+      "ezion-geber-fleet",
+      "solomon-temple",
+      "temple-dedication-solomon",
+      "ahijah-torn-garment"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 솔로몬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/solomon?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elijah",
+    "nameKo": "엘리야",
+    "nameEn": "Elijah",
+    "collections": [
+      "ot",
+      "nt",
+      "history"
+    ],
+    "aliases": [
+      "엘리야"
+    ],
+    "summary": "갈멜 산에서 바알 선지자들과 맞섰고, 인봉하는 권능의 열쇠를 지닌 선지자.",
+    "eventIds": [
+      "elijah-tishbe",
+      "elijah-cherith",
+      "elijah-zarephath",
+      "elijah-carmel",
+      "elijah-jezreel",
+      "elijah-beersheba",
+      "elijah-horeb",
+      "naboth-vineyard",
+      "elisha-called-abel-meholah",
+      "elijah-ahaziah-captains",
+      "elijah-elisha-gilgal",
+      "elijah-translated",
+      "transfiguration",
+      "dc-kirtland-temple-keys"
+    ],
+    "journeyIds": [
+      "ot-elijah",
+      "ot-elijah-ascension"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 엘리야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elijah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elisha",
+    "nameKo": "엘리사",
+    "nameEn": "Elisha",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "엘리사"
+    ],
+    "summary": "엘리야의 뒤를 이은 북왕국 이스라엘의 선지자.",
+    "eventIds": [
+      "elisha-called-abel-meholah",
+      "elijah-elisha-gilgal",
+      "elijah-translated",
+      "elisha-jericho-waters",
+      "naaman-healed",
+      "elisha-dothan",
+      "shunammite-woman",
+      "siege-of-samaria-lepers",
+      "jehu-anointed",
+      "elisha-death"
+    ],
+    "journeyIds": [
+      "ot-elijah-ascension"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 엘리사",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisha?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "isaiah",
+    "nameKo": "이사야",
+    "nameEn": "Isaiah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "이사야"
+    ],
+    "summary": "히스기야 왕 시대 유다의 선지자.",
+    "eventIds": [
+      "isaiah-ahaz-upper-pool",
+      "isaiah-called",
+      "sennacherib-jerusalem",
+      "hezekiah-illness"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이사야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/isaiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jeremiah",
+    "nameKo": "예레미야",
+    "nameEn": "Jeremiah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "예레미야"
+    ],
+    "summary": "예루살렘의 멸망을 경고한 유다의 선지자.",
+    "eventIds": [
+      "jeremiah-anathoth",
+      "jeremiah-linen-girdle",
+      "jeremiah-temple-sermon",
+      "rechabites",
+      "baruch-scroll-burned",
+      "hananiah-yoke",
+      "jeremiah-freed-ramah",
+      "jeremiah-mizpah",
+      "jeremiah-geruth-chimham",
+      "jeremiah-dungeon",
+      "jeremiah-tahpanhes",
+      "jeremiah-topheth-stocks"
+    ],
+    "journeyIds": [
+      "ot-jeremiah-egypt"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 예레미야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeremiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "daniel",
+    "nameKo": "다니엘",
+    "nameEn": "Daniel",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "다니엘"
+    ],
+    "summary": "바벨론에 포로로 잡혀가서도 신앙을 지킨 선지자.",
+    "eventIds": [
+      "daniel-taken-to-babylon",
+      "nebuchadnezzar-dream",
+      "daniel-vision-shushan",
+      "daniel-lions-den",
+      "writing-on-the-wall"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 다니엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/daniel?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "esther",
+    "nameKo": "에스더",
+    "nameEn": "Esther",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "에스더"
+    ],
+    "summary": "바사 왕의 왕후가 되어 자기 백성을 구한 유대 여인.",
+    "eventIds": [
+      "esther-queen-susa",
+      "esther-before-king"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 에스더",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esther?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ezra",
+    "nameKo": "에스라",
+    "nameEn": "Ezra",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "에스라"
+    ],
+    "summary": "포로에서 돌아온 유대인들에게 율법을 가르친 제사장이자 서기관.",
+    "eventIds": [
+      "ezra-departure",
+      "ezra-arrival",
+      "ezra-mixed-marriages",
+      "ezra-water-gate"
+    ],
+    "journeyIds": [
+      "ot-ezra-return"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 에스라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ezra?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nehemiah",
+    "nameKo": "느헤미야",
+    "nameEn": "Nehemiah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "느헤미야"
+    ],
+    "summary": "아닥사스다 왕의 허락을 받아 예루살렘 성벽을 재건한 유대인 지도자.",
+    "eventIds": [
+      "nehemiah-susa",
+      "nehemiah-jerusalem",
+      "wall-dedication"
+    ],
+    "journeyIds": [
+      "ot-nehemiah-return"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 느헤미야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nehemiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jesus-christ",
+    "nameKo": "예수 그리스도",
+    "nameEn": "Jesus Christ",
+    "collections": [
+      "nt",
+      "bom",
+      "history"
+    ],
+    "aliases": [
+      "예수 그리스도",
+      "예수",
+      "그리스도",
+      "구주"
+    ],
+    "summary": "하나님 아버지의 독생자, 세상의 구주이자 구속주.",
+    "eventIds": [
+      "jesus-birth",
+      "flight-to-egypt",
+      "shepherds-bethlehem",
+      "presentation-simeon-anna",
+      "mary-magdalene-galilee",
+      "baptism-of-jesus",
+      "water-into-wine",
+      "samaritan-woman",
+      "rejected-at-nazareth",
+      "capernaum-ministry",
+      "calling-fishermen",
+      "widow-of-nain",
+      "feeding-five-thousand",
+      "syrophoenician-woman",
+      "deaf-man-decapolis",
+      "temptation-in-wilderness",
+      "nicodemus",
+      "paralytic-capernaum",
+      "jairus-daughter",
+      "first-disciples-bethabara",
+      "noblemans-son",
+      "centurions-servant",
+      "woman-forgiven-simon",
+      "peters-mother-in-law",
+      "peters-testimony",
+      "transfiguration",
+      "sermon-on-the-mount",
+      "calming-the-storm",
+      "twelve-called",
+      "bread-of-life",
+      "blind-man-bethsaida",
+      "mary-and-martha",
+      "walking-on-water",
+      "ten-lepers",
+      "feast-of-tabernacles",
+      "seventy-sent",
+      "rich-young-ruler",
+      "woman-taken-in-adultery",
+      "solomons-porch",
+      "zacchaeus",
+      "anointing-at-bethany",
+      "triumphal-entry",
+      "olivet-discourse",
+      "last-supper",
+      "gethsemane-prayer",
+      "jesus-before-caiaphas",
+      "jesus-before-pilate",
+      "crucifixion",
+      "jesus-burial",
+      "resurrection",
+      "ascension",
+      "lazarus-raised",
+      "risen-lord-sea-of-tiberias",
+      "bartimaeus",
+      "great-commission",
+      "widows-mite",
+      "risen-lord-appears-apostles",
+      "jesus-withdraws-ephraim",
+      "bom-christ-appears-bountiful",
+      "bom-children-blessed",
+      "bom-twelve-baptized",
+      "bom-christ-teaches-second-day",
+      "bom-church-name",
+      "bom-three-nephites",
+      "bom-sacrament-nephites",
+      "js-first-vision",
+      "dc-kirtland-temple-keys"
+    ],
+    "journeyIds": [
+      "jesus-childhood",
+      "nt-jesus-age-twelve",
+      "jesus-galilee-ministry",
+      "nt-tyre-sidon-decapolis",
+      "jesus-perea-ephraim",
+      "jesus-last-week",
+      "nt-road-to-emmaus"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 예수 그리스도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jesus-christ?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mary-mother-of-jesus",
+    "nameKo": "마리아",
+    "qualifierKo": "예수의 어머니",
+    "nameEn": "Mary (mother of Jesus)",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "마리아"
+    ],
+    "summary": "나사렛의 처녀로 하나님의 아들의 어머니가 되었다.",
+    "eventIds": [
+      "mary-annunciation",
+      "jesus-birth",
+      "flight-to-egypt",
+      "shepherds-bethlehem",
+      "presentation-simeon-anna",
+      "return-to-nazareth",
+      "jesus-temple-age-twelve",
+      "water-into-wine",
+      "crucifixion"
+    ],
+    "journeyIds": [
+      "jesus-childhood",
+      "nt-jesus-age-twelve"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 마리아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-mother-of-jesus?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-husband-of-mary",
+    "nameKo": "요셉",
+    "qualifierKo": "마리아의 남편",
+    "nameEn": "Joseph (husband of Mary)",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "요셉"
+    ],
+    "summary": "다윗의 자손으로 마리아의 남편이 된 나사렛의 목수.",
+    "eventIds": [
+      "mary-annunciation",
+      "jesus-birth",
+      "flight-to-egypt",
+      "shepherds-bethlehem",
+      "presentation-simeon-anna",
+      "return-to-nazareth"
+    ],
+    "journeyIds": [
+      "jesus-childhood",
+      "nt-jesus-age-twelve"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 요셉",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joseph-husband-of-mary?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "john-the-baptist",
+    "nameKo": "침례 요한",
+    "nameEn": "John the Baptist",
+    "collections": [
+      "nt",
+      "history"
+    ],
+    "aliases": [
+      "침례 요한"
+    ],
+    "sharedAliases": [
+      "요한"
+    ],
+    "summary": "예수 그리스도의 길을 예비하고 그에게 침례를 준 선지자. 1829년 아론 신권을 회복했다.",
+    "eventIds": [
+      "zacharias-temple",
+      "john-preaches-wilderness",
+      "baptism-of-jesus",
+      "first-disciples-bethabara",
+      "john-baptizes-aenon",
+      "john-baptist-beheaded",
+      "js-aaronic-priesthood"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 침례",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/john-the-baptist?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "peter",
+    "nameKo": "베드로",
+    "nameEn": "Peter",
+    "collections": [
+      "nt",
+      "history"
+    ],
+    "aliases": [
+      "베드로",
+      "시몬 베드로",
+      "게바"
+    ],
+    "sharedAliases": [
+      "시몬"
+    ],
+    "summary": "갈릴리 어부 출신으로 십이사도의 수석이 된 사도.",
+    "eventIds": [
+      "calling-fishermen",
+      "first-disciples-bethabara",
+      "peters-mother-in-law",
+      "peters-testimony",
+      "transfiguration",
+      "twelve-called",
+      "bread-of-life",
+      "walking-on-water",
+      "jesus-before-caiaphas",
+      "day-of-pentecost",
+      "lame-man-beautiful-gate",
+      "risen-lord-sea-of-tiberias",
+      "peter-john-council",
+      "matthias-chosen",
+      "ananias-sapphira",
+      "apostles-freed-prison",
+      "simon-magus",
+      "peter-heals-aeneas",
+      "peter-raises-dorcas",
+      "peters-vision-joppa",
+      "cornelius",
+      "james-martyred-peter-freed",
+      "first-epistle-of-peter",
+      "dc-melchizedek-priesthood-restored"
+    ],
+    "journeyIds": [
+      "peter-lydda-joppa-caesarea"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 베드로",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/peter?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "james-son-of-zebedee",
+    "nameKo": "야고보",
+    "qualifierKo": "세베대의 아들",
+    "nameEn": "James (son of Zebedee)",
+    "collections": [
+      "nt",
+      "history"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "야고보"
+    ],
+    "summary": "요한의 형제로, 베드로·요한과 함께 특별한 일에 함께한 사도.",
+    "eventIds": [
+      "calling-fishermen",
+      "peters-mother-in-law",
+      "transfiguration",
+      "twelve-called",
+      "james-martyred-peter-freed",
+      "dc-melchizedek-priesthood-restored"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 야고보",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/james-son-of-zebedee?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "john-son-of-zebedee",
+    "nameKo": "요한",
+    "qualifierKo": "세베대의 아들",
+    "nameEn": "John (son of Zebedee)",
+    "collections": [
+      "nt",
+      "history"
+    ],
+    "aliases": [
+      "사도 요한"
+    ],
+    "sharedAliases": [
+      "요한"
+    ],
+    "summary": "야고보의 형제이자 예수의 사도. 요한복음과 요한계시록을 기록했다.",
+    "eventIds": [
+      "calling-fishermen",
+      "peters-mother-in-law",
+      "transfiguration",
+      "twelve-called",
+      "lame-man-beautiful-gate",
+      "peter-john-council",
+      "simon-magus",
+      "dc-melchizedek-priesthood-restored",
+      "john-on-patmos"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 요한",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/john-son-of-zebedee?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul",
+    "nameKo": "바울",
+    "nameEn": "Paul",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "바울"
+    ],
+    "sharedAliases": [
+      "사울"
+    ],
+    "summary": "교회를 박해하다 다메섹 길에서 개종하여 이방인에게 복음을 전한 사도.",
+    "eventIds": [
+      "stephen-martyred",
+      "paul-conversion",
+      "paul-flees-damascus",
+      "paul-in-arabia",
+      "paul-first-visit-jerusalem",
+      "paul-sent-to-tarsus",
+      "paul-in-tarsus",
+      "barnabas-brings-saul",
+      "paul1-sent-from-antioch",
+      "paul1-paphos",
+      "paul1-perga",
+      "paul1-antioch-pisidia",
+      "paul1-lystra",
+      "paul1-derbe",
+      "council-letter-antioch",
+      "paul2-departure",
+      "paul2-derbe-lystra",
+      "paul2-troas-vision",
+      "paul2-philippi",
+      "paul2-thessalonica",
+      "paul2-athens",
+      "epistles-to-thessalonians",
+      "paul2-corinth",
+      "paul2-ephesus",
+      "paul2-caesarea",
+      "paul3-departure",
+      "paul3-ephesus",
+      "epistle-to-romans",
+      "epistles-to-corinthians",
+      "epistle-to-galatians",
+      "paul3-greece",
+      "paul3-philippi",
+      "paul3-troas",
+      "paul3-miletus",
+      "paul3-tyre",
+      "paul3-caesarea",
+      "paul3-jerusalem",
+      "paul-arrest-jerusalem",
+      "paul-defense-antonia",
+      "paul-prisoner-caesarea",
+      "paul-before-council",
+      "paul-voyage-sidon",
+      "paul-voyage-fair-havens",
+      "paul-shipwreck-malta",
+      "paul-storm-cauda",
+      "paul-in-rome",
+      "epistle-to-ephesians",
+      "epistle-to-philippians",
+      "epistle-to-colossians",
+      "first-epistle-to-timothy",
+      "epistle-to-titus",
+      "paul-nicopolis-winter",
+      "second-epistle-to-timothy"
+    ],
+    "journeyIds": [
+      "paul-conversion-journey",
+      "paul-journey-1",
+      "nt-jerusalem-council",
+      "paul-journey-2",
+      "paul-journey-3",
+      "paul-to-rome"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 바울",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/paul?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "barnabas",
+    "nameKo": "바나바",
+    "nameEn": "Barnabas",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "바나바"
+    ],
+    "summary": "구브로 출신 레위인으로 바울과 함께 첫 선교 여행을 한 사도.",
+    "eventIds": [
+      "paul-first-visit-jerusalem",
+      "paul-in-tarsus",
+      "barnabas-brings-saul",
+      "paul1-sent-from-antioch",
+      "paul1-lystra",
+      "paul1-derbe",
+      "council-letter-antioch",
+      "paul2-departure"
+    ],
+    "journeyIds": [
+      "paul-journey-1",
+      "nt-jerusalem-council"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 바나바",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/barnabas?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mary-magdalene",
+    "nameKo": "마리아",
+    "qualifierKo": "막달라",
+    "nameEn": "Mary Magdalene",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "막달라 마리아"
+    ],
+    "sharedAliases": [
+      "마리아"
+    ],
+    "summary": "부활하신 그리스도를 처음 본 갈릴리 막달라 출신의 제자.",
+    "eventIds": [
+      "mary-magdalene-galilee",
+      "crucifixion",
+      "resurrection"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 마리아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "stephen",
+    "nameKo": "스데반",
+    "nameEn": "Stephen",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "스데반"
+    ],
+    "summary": "일곱 사람 중 하나로 택함받은 신약 시대의 첫 순교자.",
+    "eventIds": [
+      "stephen-martyred"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스데반",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/stephen?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "philip-the-evangelist",
+    "nameKo": "빌립",
+    "qualifierKo": "전도자",
+    "nameEn": "Philip (the evangelist)",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "전도자 빌립"
+    ],
+    "sharedAliases": [
+      "빌립"
+    ],
+    "summary": "일곱 집사 중 하나로 사마리아와 해안 성읍들에 복음을 전한 전도자.",
+    "eventIds": [
+      "philip-in-samaria",
+      "ethiopian-eunuch",
+      "philip-at-azotus",
+      "simon-magus",
+      "paul3-caesarea"
+    ],
+    "journeyIds": [
+      "philip-samaria-gaza"
+    ],
+    "sources": []
+  },
+  {
+    "id": "timothy",
+    "nameKo": "디모데",
+    "nameEn": "Timothy",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "디모데"
+    ],
+    "summary": "바울의 선교 동반자이자 디모데전후서를 받은 젊은 지도자.",
+    "eventIds": [
+      "paul2-derbe-lystra",
+      "epistles-to-thessalonians",
+      "epistle-to-philippians",
+      "first-epistle-to-timothy",
+      "second-epistle-to-timothy"
+    ],
+    "journeyIds": [
+      "paul-journey-2",
+      "paul-journey-3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 디모데",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/timothy?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi",
+    "nameKo": "리하이",
+    "qualifierKo": "니파이의 아버지",
+    "nameEn": "Lehi (father of Nephi)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "리하이"
+    ],
+    "summary": "주전 600년경 가족을 예루살렘에서 약속의 땅으로 인도한 선지자.",
+    "eventIds": [
+      "lehi-jerusalem",
+      "lehi-valley-of-lemuel",
+      "lehi-sons-brass-plates",
+      "lehi-sons-ishmael",
+      "lehi-shazer",
+      "lehi-nahom",
+      "bom-lehi-dream",
+      "bom-sariah",
+      "bom-lehi-storm-at-sea",
+      "bom-first-inheritance",
+      "bom-lehi-blessings-death"
+    ],
+    "journeyIds": [
+      "bom-lehi-arabia"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 리하이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-father-of-nephi?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "sariah",
+    "nameKo": "새라이아",
+    "nameEn": "Sariah",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "새라이아"
+    ],
+    "summary": "리하이의 아내이자 니파이의 어머니.",
+    "eventIds": [
+      "lehi-jerusalem",
+      "bom-sariah",
+      "bom-lehi-storm-at-sea"
+    ],
+    "journeyIds": [
+      "bom-lehi-arabia"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 새라이아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sariah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nephi-son-of-lehi",
+    "nameKo": "니파이",
+    "qualifierKo": "리하이의 아들",
+    "nameEn": "Nephi (son of Lehi)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "니파이"
+    ],
+    "summary": "놋쇠판을 얻고 배를 지은 리하이의 아들, 니파이인의 첫 지도자.",
+    "eventIds": [
+      "lehi-sons-brass-plates",
+      "lehi-sons-ishmael",
+      "lehi-shazer",
+      "lehi-nahom",
+      "bom-lehi-dream",
+      "bom-nephi-laban",
+      "bom-ship-built",
+      "bom-lehi-storm-at-sea",
+      "bom-land-of-nephi",
+      "bom-lehi-blessings-death"
+    ],
+    "journeyIds": [
+      "bom-lehi-arabia",
+      "bom-nephi-departs"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 니파이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-lehi?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jacob-son-of-lehi",
+    "nameKo": "야곱",
+    "qualifierKo": "리하이의 아들",
+    "nameEn": "Jacob (son of Lehi)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "야곱"
+    ],
+    "summary": "광야에서 태어난 리하이의 아들로, 니파이에게서 판을 받은 선지자.",
+    "eventIds": [
+      "bom-jacob-temple-sermon",
+      "bom-sherem"
+    ],
+    "journeyIds": [
+      "bom-nephi-departs"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 야곱",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jacob-son-of-lehi?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "enos",
+    "nameKo": "이노스",
+    "qualifierKo": "야곱의 아들",
+    "nameEn": "Enos (son of Jacob)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "이노스"
+    ],
+    "summary": "온종일 기도하여 죄 사함을 받은 니파이인 선지자.",
+    "eventIds": [
+      "bom-enos-prayer"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이노스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enos-son-of-jacob?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "king-benjamin",
+    "nameKo": "베냐민",
+    "qualifierKo": "모사이야의 아버지",
+    "nameEn": "King Benjamin",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "베냐민 왕"
+    ],
+    "sharedAliases": [
+      "베냐민"
+    ],
+    "summary": "제이라헤믈라의 의로운 왕. 성전 앞에서 백성에게 설교했다.",
+    "eventIds": [
+      "bom-king-benjamin-address"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 베냐민",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/benjamin-father-of-mosiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mosiah-son-of-benjamin",
+    "nameKo": "모사이야",
+    "qualifierKo": "베냐민의 아들",
+    "nameEn": "Mosiah (son of Benjamin)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "모사이야 왕"
+    ],
+    "sharedAliases": [
+      "모사이야"
+    ],
+    "summary": "베냐민 왕의 아들로, 왕정을 판사 제도로 바꾼 니파이인의 왕.",
+    "eventIds": [
+      "bom-king-benjamin-address",
+      "bom-ammon-finds-limhi",
+      "bom-church-organized-zarahemla",
+      "bom-reign-of-judges",
+      "bom-jaredite-plates-translated"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 모사이야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mosiah-son-of-benjamin?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "abinadi",
+    "nameKo": "아빈아다이",
+    "nameEn": "Abinadi",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "아빈아다이"
+    ],
+    "summary": "노아 왕에게 회개를 외치다 불에 타 순교한 선지자.",
+    "eventIds": [
+      "bom-abinadi"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 아빈아다이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abinadi?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "alma-the-elder",
+    "nameKo": "앨마 일세",
+    "nameEn": "Alma the Elder",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "앨마 일세"
+    ],
+    "sharedAliases": [
+      "앨마"
+    ],
+    "summary": "노아 왕의 제사장이었다가 아빈아다이의 말을 믿고 교회를 세운 선지자.",
+    "eventIds": [
+      "bom-abinadi",
+      "bom-waters-of-mormon",
+      "bom-land-of-helam",
+      "bom-burdens-light-helam",
+      "bom-valley-of-alma",
+      "bom-church-organized-zarahemla",
+      "bom-alma-younger-converted"
+    ],
+    "journeyIds": [
+      "bom-alma-flight"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 앨마 일세",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/alma-the-elder?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "alma-the-younger",
+    "nameKo": "앨마",
+    "qualifierKo": "앨마의 아들",
+    "nameEn": "Alma (son of Alma)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "앨마"
+    ],
+    "summary": "천사의 방문으로 회개하여 첫 대판사이자 대제사가 된 선지자.",
+    "eventIds": [
+      "bom-alma-younger-converted",
+      "bom-reign-of-judges",
+      "bom-jaredite-plates-translated",
+      "bom-nehor-gideon",
+      "bom-ammon-people-wait",
+      "bom-river-sidon",
+      "bom-hill-amnihu",
+      "bom-minon-spies",
+      "bom-valley-of-gideon",
+      "bom-land-of-melek",
+      "bom-ammonihah",
+      "bom-ammonihah-martyrs",
+      "bom-land-of-sidom",
+      "bom-ammonihah-destroyed",
+      "bom-korihor-struck",
+      "bom-antionum",
+      "bom-zoramite-converts-jershon",
+      "bom-alma-departs"
+    ],
+    "journeyIds": [
+      "bom-alma-mission",
+      "bom-alma-zoramites"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 앨마",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/alma-son-of-alma?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ammon-son-of-mosiah",
+    "nameKo": "암몬",
+    "qualifierKo": "모사이야의 아들",
+    "nameEn": "Ammon (son of Mosiah)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "암몬"
+    ],
+    "summary": "라모나이 왕의 양 떼를 지키며 레이맨인에게 복음을 전한 선교사.",
+    "eventIds": [
+      "bom-land-of-ishmael",
+      "bom-ammon-waters-of-sebus",
+      "bom-ammon-people-wait",
+      "bom-middoni-prison",
+      "bom-lamoni-converted",
+      "bom-anti-nephi-lehi-cities"
+    ],
+    "journeyIds": [
+      "bom-sons-mission"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 암몬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ammon-son-of-mosiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "amulek",
+    "nameKo": "앰율레크",
+    "nameEn": "Amulek",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "앰율레크"
+    ],
+    "summary": "앰몬아이하에서 앨마의 선교 동반자가 된 사람.",
+    "eventIds": [
+      "bom-ammonihah",
+      "bom-ammonihah-martyrs",
+      "bom-land-of-sidom"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 앰율레크",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amulek?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lamoni",
+    "nameKo": "라모나이",
+    "nameEn": "Lamoni",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "라모나이"
+    ],
+    "summary": "암몬의 가르침으로 개종한 이스마엘 땅의 레이맨인 왕.",
+    "eventIds": [
+      "bom-ammon-waters-of-sebus",
+      "bom-middoni-prison",
+      "bom-lamoni-converted"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 라모나이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lamoni?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "captain-moroni",
+    "nameKo": "모로나이",
+    "qualifierKo": "대장",
+    "nameEn": "Captain Moroni",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "모로나이 대장"
+    ],
+    "sharedAliases": [
+      "모로나이"
+    ],
+    "summary": "자유의 기치를 세우고 니파이인을 지킨 군대 대장.",
+    "eventIds": [
+      "bom-hill-riplah",
+      "bom-title-of-liberty",
+      "bom-noah-fort",
+      "bom-morianton-stopped",
+      "bom-city-of-mulek",
+      "bom-bountiful-fortified",
+      "bom-gid-retaken",
+      "bom-pachus-defeated",
+      "bom-nephihah-retaken",
+      "bom-pahoran-letter",
+      "bom-teancum-death"
+    ],
+    "journeyIds": [
+      "bom-moroni-campaign",
+      "bom-moroni-gideon-march"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 모로나이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-captain?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "helaman-son-of-alma",
+    "nameKo": "힐라맨",
+    "qualifierKo": "앨마의 아들",
+    "nameEn": "Helaman (son of Alma)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "힐라맨"
+    ],
+    "summary": "이천 명의 청년 병사들을 이끈 앨마의 아들.",
+    "eventIds": [
+      "bom-alma-departs",
+      "bom-city-of-judea",
+      "bom-city-of-antiparah",
+      "bom-city-of-cumeni",
+      "bom-land-of-manti-helaman"
+    ],
+    "journeyIds": [
+      "bom-helaman-2000"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 힐라맨",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/helaman-son-of-alma?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "samuel-the-lamanite",
+    "nameKo": "사무엘",
+    "qualifierKo": "레이맨인",
+    "nameEn": "Samuel the Lamanite",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "레이맨인 사무엘"
+    ],
+    "sharedAliases": [
+      "사무엘"
+    ],
+    "summary": "제이라헤믈라 성벽 위에서 그리스도의 탄생과 죽음의 표적을 예언한 레이맨인 선지자.",
+    "eventIds": [
+      "bom-samuel-on-the-wall"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 사무엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samuel-the-lamanite?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nephi-son-of-helaman",
+    "nameKo": "니파이",
+    "qualifierKo": "힐라맨의 아들",
+    "nameEn": "Nephi (son of Helaman)",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "니파이"
+    ],
+    "summary": "레이맨인에게 복음을 전하고 기근을 구한 대판사 출신의 선지자.",
+    "eventIds": [
+      "bom-lamanites-baptized-zarahemla",
+      "bom-nephi-lehi-prison",
+      "bom-nephi-garden-tower",
+      "bom-sealing-power-nephi",
+      "bom-famine",
+      "bom-samuel-on-the-wall"
+    ],
+    "journeyIds": [
+      "bom-nephi-lehi-mission"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 니파이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-helaman?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mormon",
+    "nameKo": "몰몬",
+    "qualifierKo": "니파이인 선지자",
+    "nameEn": "Mormon",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "몰몬"
+    ],
+    "summary": "니파이인의 군대를 이끌고 판의 기록을 요약한 선지자.",
+    "eventIds": [
+      "bom-hill-shim-ammaron",
+      "bom-mormon-to-zarahemla",
+      "bom-land-of-joshua",
+      "bom-land-of-jashon",
+      "bom-land-of-shem",
+      "bom-city-of-desolation",
+      "bom-city-of-teancum",
+      "bom-hill-shim-mormon",
+      "bom-cumorah-bom"
+    ],
+    "journeyIds": [
+      "bom-nephite-retreat"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 몰몬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mormon-nephite-prophet?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "moroni-son-of-mormon",
+    "nameKo": "모로나이",
+    "qualifierKo": "몰몬의 아들",
+    "nameEn": "Moroni (son of Mormon)",
+    "collections": [
+      "bom",
+      "history"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "모로나이"
+    ],
+    "summary": "몰몬경을 완성해 묻었고, 천사로 조셉 스미스에게 판을 알려 준 선지자.",
+    "eventIds": [
+      "bom-moroni-alone",
+      "js-cumorah-plates",
+      "dc-section-2"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 모로나이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-son-of-mormon?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "brother-of-jared",
+    "nameKo": "야렛의 형제",
+    "nameEn": "Brother of Jared",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "야렛의 형제"
+    ],
+    "summary": "바벨탑 이후 야렛인을 이끌고 주의 손가락과 주를 본 선지자.",
+    "eventIds": [
+      "jaredites-babel",
+      "bom-mount-shelem",
+      "jaredites-valley-of-nimrod",
+      "jaredites-moriancumer"
+    ],
+    "journeyIds": [
+      "bom-jaredites"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 야렛의 형제",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jared-brother-of?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ether",
+    "nameKo": "이더",
+    "nameEn": "Ether",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "이더"
+    ],
+    "summary": "야렛인의 멸망을 지켜보고 그 기록을 남긴 마지막 선지자.",
+    "eventIds": [
+      "bom-jaredite-last-war"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이더",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ether?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-smith",
+    "nameKo": "조셉 스미스",
+    "nameEn": "Joseph Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "조셉 스미스",
+      "선지자 조셉"
+    ],
+    "sharedAliases": [
+      "조셉"
+    ],
+    "summary": "첫번째 시현을 받고 몰몬경을 번역하여 교회를 조직한 회복의 선지자.",
+    "eventIds": [
+      "js-birth-sharon",
+      "js-lebanon-surgery",
+      "js-palmyra-move",
+      "js-first-vision",
+      "js-cumorah-plates",
+      "dc-section-2",
+      "js-harmony-hale",
+      "dc-1826-trial",
+      "js-aaronic-priesthood",
+      "dc-book-of-mormon-printed",
+      "dc-section-4",
+      "dc-section-7",
+      "dc-section-11",
+      "dc-section-12",
+      "dc-melchizedek-priesthood-restored",
+      "dc-three-witnesses",
+      "dc-eight-witnesses",
+      "dc-rochester-printing",
+      "dc-mary-whitmer-plates-1829",
+      "dc-church-organized",
+      "dc-colesville-branch",
+      "dc-section-23",
+      "dc-section-27",
+      "dc-kirtland-headquarters",
+      "dc-zion-independence",
+      "dc-hiram-revelations",
+      "dc-orange-conference",
+      "dc-hiram-mob-attack",
+      "dc-whitney-new-york-1832",
+      "dc-section-75",
+      "dc-greenville-1832",
+      "dc-school-of-prophets",
+      "dc-emma-letter-1834",
+      "twelve-organized-1835",
+      "dc-abraham-papyri-1835",
+      "dc-kirtland-temple-dedication",
+      "dc-kirtland-temple-keys",
+      "dc-kirtland-temple-vision-137",
+      "dc-kirtland-safety-society",
+      "dc-liberty-jail",
+      "dc-far-west",
+      "dc-gallatin-election-1838",
+      "dc-dewitt-siege-1838",
+      "dc-richmond-hearing-1838",
+      "dc-nauvoo",
+      "dc-gallatin-hearing",
+      "dc-joseph-reaches-quincy",
+      "dc-day-of-gods-power",
+      "dc-hyde-call",
+      "dc-first-baptisms-for-dead-1840",
+      "dc-manuscript-cornerstone-1841",
+      "dc-relief-society-organized",
+      "dc-wentworth-letter",
+      "dc-anointed-quorum-1842",
+      "emma-nauvoo-ordinances-1843",
+      "jmj-nauvoo-1843",
+      "dc-springfield-habeas-1843",
+      "dc-dixon-arrest-1843",
+      "dc-carthage-martyrdom",
+      "dc-king-follett-discourse",
+      "dc-nauvoo-expositor",
+      "dc-council-of-fifty-1844",
+      "dc-dan-jones-wales",
+      "dc-emmeline-nauvoo-1844"
+    ],
+    "journeyIds": [
+      "pgp-smith-family-move",
+      "js-life",
+      "dc-bom-translation-1827",
+      "dc-missouri-1831",
+      "dc-missouri-1832",
+      "dc-whitney-east-1832",
+      "dc-zions-camp",
+      "dc-liberty-escape-1839"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-joseph-jr?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "emma-smith",
+    "nameKo": "에머 스미스",
+    "nameEn": "Emma Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "에머 스미스",
+      "에머 헤일",
+      "에머"
+    ],
+    "summary": "조셉 스미스의 아내이자 첫 상호부조회 회장.",
+    "eventIds": [
+      "emma-birth-harmony",
+      "js-harmony-hale",
+      "dc-mary-whitmer-plates-1829",
+      "dc-lamanite-mission-call",
+      "dc-colesville-branch",
+      "dc-sections-24-26",
+      "dc-hiram-revelations",
+      "dc-school-of-prophets",
+      "dc-emma-letter-1834",
+      "emma-hymnbook-kirtland",
+      "dc-quincy-refuge",
+      "dc-joseph-reaches-quincy",
+      "dc-relief-society-organized",
+      "emma-nauvoo-ordinances-1843",
+      "jmj-nauvoo-1843",
+      "dc-dixon-arrest-1843"
+    ],
+    "journeyIds": [
+      "dc-missouri-exodus-1839"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-emma-hale?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hyrum-smith",
+    "nameKo": "하이럼 스미스",
+    "nameEn": "Hyrum Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "하이럼 스미스",
+      "하이럼"
+    ],
+    "summary": "조셉 스미스의 형으로, 함께 카테지 감옥에서 순교한 교회 축복사.",
+    "eventIds": [
+      "dc-book-of-mormon-printed",
+      "dc-section-11",
+      "dc-eight-witnesses",
+      "dc-section-23",
+      "dc-section-94",
+      "dc-section-111",
+      "mfs-kirtland-marriage",
+      "dc-richmond-hearing-1838",
+      "mfs-liberty-jail-1839",
+      "dc-anointed-quorum-1842",
+      "dc-carthage-martyrdom"
+    ],
+    "journeyIds": [
+      "dc-liberty-escape-1839"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-hyrum?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lucy-mack-smith",
+    "nameKo": "루시 맥 스미스",
+    "nameEn": "Lucy Mack Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "루시 맥 스미스",
+      "루시 맥",
+      "루시"
+    ],
+    "summary": "조셉 스미스의 어머니로 가족의 역사를 기록했다.",
+    "eventIds": [
+      "js-birth-sharon",
+      "js-norwich-crop-failure",
+      "lms-buffalo-1831",
+      "lms-history-nauvoo"
+    ],
+    "journeyIds": [
+      "pgp-smith-family-move"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-lucy-mack?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-smith-sr",
+    "nameKo": "조셉 스미스 일세",
+    "nameEn": "Joseph Smith Sr.",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "조셉 스미스 일세",
+      "조셉 스미스 시니어"
+    ],
+    "summary": "조셉 스미스의 아버지이자 교회의 첫 축복사.",
+    "eventIds": [
+      "js-norwich-crop-failure",
+      "dc-section-4",
+      "dc-section-23"
+    ],
+    "journeyIds": [
+      "pgp-smith-family-move"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-joseph-sr?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "oliver-cowdery",
+    "nameKo": "올리버 카우드리",
+    "nameEn": "Oliver Cowdery",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "올리버 카우드리",
+      "올리버",
+      "카우드리"
+    ],
+    "summary": "몰몬경 번역의 서기이자 세 증인 중 한 사람, 회복된 교회의 두 번째 장로.",
+    "eventIds": [
+      "js-aaronic-priesthood",
+      "dc-book-of-mormon-printed",
+      "dc-section-6",
+      "dc-section-7",
+      "dc-section-8",
+      "dc-section-9",
+      "dc-section-18",
+      "dc-melchizedek-priesthood-restored",
+      "dc-three-witnesses",
+      "dc-mary-whitmer-plates-1829",
+      "dc-church-organized",
+      "dc-lamanite-mission-call",
+      "dc-section-23",
+      "dc-section-28",
+      "dc-lamanite-delaware",
+      "dc-section-63",
+      "dc-section-69",
+      "dc-section-102",
+      "dc-kirtland-temple-keys",
+      "dc-section-111",
+      "dc-cowdery-returns",
+      "dc-cowdery-death-1850"
+    ],
+    "journeyIds": [
+      "dc-bom-translation-1827",
+      "dc-lamanite-mission"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 카우드리",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cowdery-oliver?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "martin-harris",
+    "nameKo": "마틴 해리스",
+    "nameEn": "Martin Harris",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "마틴 해리스",
+      "마틴",
+      "해리스"
+    ],
+    "summary": "몰몬경 초판 인쇄 비용을 댄 세 증인 중 한 사람.",
+    "eventIds": [
+      "dc-harmony-revelations",
+      "dc-harris-anthon",
+      "dc-section-10",
+      "dc-book-of-mormon-printed",
+      "dc-section-5",
+      "dc-three-witnesses",
+      "dc-rochester-printing",
+      "dc-section-19"
+    ],
+    "journeyIds": [
+      "dc-harris-scholars-1828"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 해리스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/harris-martin?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "david-whitmer",
+    "nameKo": "데이비드 휘트머",
+    "nameEn": "David Whitmer",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "데이비드 휘트머"
+    ],
+    "summary": "몰몬경의 세 증인 중 한 사람.",
+    "eventIds": [
+      "dc-section-18",
+      "dc-three-witnesses",
+      "dc-section-30",
+      "dc-cowdery-death-1850"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 휘트머",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/whitmer-david?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "sidney-rigdon",
+    "nameKo": "시드니 리그돈",
+    "nameEn": "Sidney Rigdon",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "시드니 리그돈",
+      "리그돈",
+      "시드니"
+    ],
+    "summary": "제일회장단에서 조셉 스미스의 보좌로 봉사한 초기 지도자.",
+    "eventIds": [
+      "dc-lamanite-kirtland",
+      "dc-section-35",
+      "dc-zion-independence",
+      "dc-hiram-revelations",
+      "dc-section-40",
+      "dc-section-44",
+      "dc-section-49",
+      "dc-section-63",
+      "dc-section-71",
+      "dc-hiram-mob-attack",
+      "dc-section-73",
+      "dc-greenville-1832",
+      "dc-section-100",
+      "dc-kirtland-safety-society",
+      "dc-section-111",
+      "dc-liberty-jail",
+      "dc-succession-meeting-1844"
+    ],
+    "journeyIds": [
+      "dc-missouri-1831"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 리그돈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rigdon-sidney?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "brigham-young",
+    "nameKo": "브리검 영",
+    "nameEn": "Brigham Young",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "브리검 영",
+      "브리검"
+    ],
+    "summary": "성도들을 솔트레이크밸리로 이끈 교회의 2대 회장.",
+    "eventIds": [
+      "by-birth-whitingham",
+      "twelve-organized-1835",
+      "dc-far-west-removal-covenant",
+      "dc-section-126",
+      "dc-anointed-quorum-1842",
+      "dc-succession-meeting-1844",
+      "dc-winter-quarters",
+      "dc-battalion-muster",
+      "dc-salt-lake-arrival",
+      "dc-pioneers-fort-laramie",
+      "dc-kanesville-first-presidency",
+      "dc-ensign-peak",
+      "dc-pioneers-scotts-bluff",
+      "dc-hanks-thick-wall",
+      "dc-hanks-beard",
+      "dc-gold-fever-kimball-1849",
+      "dc-slc-temple-cornerstones",
+      "dc-chicken-creek-walkara-1854",
+      "dc-endowment-house",
+      "dc-handcart-rescue-call",
+      "dc-mary-goble-1856",
+      "dc-utah-war",
+      "eliza-relief-society-utah",
+      "dc-tabernacle-dedication",
+      "dc-railroad-1869",
+      "dc-retrenchment-young-ladies-1870",
+      "dc-brigham-young-winter-home",
+      "dc-ymmia-1875",
+      "dc-hamblin-navajo-council-1875",
+      "dc-maeser-academy-1876",
+      "dc-13th-ward-ball-1876"
+    ],
+    "journeyIds": [
+      "dc-twelve-british-mission",
+      "dc-pioneer-trek"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 영",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/young-brigham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "heber-c-kimball",
+    "nameKo": "히버 시 킴볼",
+    "nameEn": "Heber C. Kimball",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "히버 시 킴볼",
+      "히버"
+    ],
+    "summary": "영국 선교를 연 초기 십이사도이자 브리검 영의 제일회장단 보좌.",
+    "eventIds": [
+      "twelve-organized-1835",
+      "dc-british-mission-new-york",
+      "dc-liverpool-arrivals",
+      "dc-preston-first-converts",
+      "dc-chatburn-baptisms",
+      "dc-downham-baptisms",
+      "dc-walkerfold-1837",
+      "dc-anointed-quorum-1842",
+      "dc-kanesville-first-presidency",
+      "dc-ensign-peak",
+      "dc-gold-fever-kimball-1849"
+    ],
+    "journeyIds": [
+      "dc-british-mission-1837",
+      "dc-twelve-british-mission",
+      "dc-pioneer-trek"
+    ],
+    "sources": []
+  },
+  {
+    "id": "parley-p-pratt",
+    "nameKo": "팔리 피 프랫",
+    "nameEn": "Parley P. Pratt",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "팔리 피 프랫",
+      "팔리 프랫",
+      "팔리"
+    ],
+    "summary": "초기 십이사도로 영국에서 「밀레니얼 스타」를 펴낸 선교사.",
+    "eventIds": [
+      "dc-lamanite-mission-call",
+      "dc-lamanite-kirtland",
+      "dc-section-32",
+      "dc-lamanite-delaware",
+      "dc-section-49",
+      "dc-section-103",
+      "twelve-organized-1835",
+      "mfs-canada-conversion",
+      "jt-toronto-conversion",
+      "dc-pratt-columbia-escape",
+      "dc-richmond-hearing-1838",
+      "dc-pratt-chile",
+      "dc-parley-pratt-death"
+    ],
+    "journeyIds": [
+      "dc-lamanite-mission",
+      "dc-pratt-canada-mission-1836",
+      "dc-chile-mission-1851"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pratt-parley-parker?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "john-taylor",
+    "nameKo": "존 테일러",
+    "nameEn": "John Taylor",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "존 테일러"
+    ],
+    "summary": "카테지 감옥에서 살아남아 교회의 3대 회장이 된 사도.",
+    "eventIds": [
+      "jt-birth-milnthorpe",
+      "mfs-canada-conversion",
+      "jt-toronto-conversion",
+      "dc-liverpool-arrivals",
+      "dc-carthage-martyrdom",
+      "dc-taylor-france-1850",
+      "dc-colonia-juarez"
+    ],
+    "journeyIds": [
+      "dc-twelve-british-mission"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 테일러",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/taylor-john?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "wilford-woodruff",
+    "nameKo": "윌포드 우드럽",
+    "nameEn": "Wilford Woodruff",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "윌포드 우드럽",
+      "우드럽"
+    ],
+    "summary": "영국 헤리퍼드셔에서 많은 사람을 개종시킨 선교사, 교회의 4대 회장.",
+    "eventIds": [
+      "ww-birth-farmington",
+      "dc-liverpool-arrivals",
+      "dc-day-of-gods-power",
+      "dc-united-brethren",
+      "dc-ensign-peak",
+      "dc-st-george-temple-dedication",
+      "dc-manti-temple-dedication",
+      "dc-manifesto-1890",
+      "dc-slc-temple-dedication"
+    ],
+    "journeyIds": [
+      "dc-woodruff-fox-islands-1837",
+      "dc-twelve-british-mission",
+      "dc-pioneer-trek"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 우드럽",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/woodruff-wilford?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "eliza-r-snow",
+    "nameKo": "엘리자 알 스노우",
+    "nameEn": "Eliza R. Snow",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "엘리자 알 스노우",
+      "엘리자"
+    ],
+    "summary": "시인이자 상호부조회 회장으로 봉사한 초기 여성 지도자.",
+    "eventIds": [
+      "eliza-kirtland",
+      "dc-relief-society-organized",
+      "eliza-relief-society-utah",
+      "dc-retrenchment-young-ladies-1870",
+      "dc-first-primary-1878"
+    ],
+    "sources": []
+  },
+  {
+    "id": "joseph-f-smith",
+    "nameKo": "조셉 에프 스미스",
+    "nameEn": "Joseph F. Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "조셉 에프 스미스"
+    ],
+    "summary": "하이럼 스미스의 아들로 교회의 6대 회장. 죽은 자의 구속에 관한 시현을 받았다.",
+    "eventIds": [
+      "jfs-birth-far-west",
+      "mfs-oxen-1848",
+      "dc-cowdery-death-1850",
+      "jfs-sharon-monument",
+      "dc-laie-temple",
+      "dc-redemption-of-dead-vision"
+    ],
+    "journeyIds": [
+      "dc-jfs-hawaii-mission-1854",
+      "dc-jfs-europe-1906"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-joseph-f?lang=kor"
+      }
+    ]
+  }
+]
