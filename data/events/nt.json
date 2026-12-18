@@ -598,6 +598,9 @@
   {
     "id": "triumphal-entry",
     "placeId": "jerusalem",
+    "relatedPlaceIds": [
+      "bethphage"
+    ],
     "collection": "nt",
     "year": [
       33,
@@ -966,6 +969,9 @@
   {
     "id": "jesus-burial",
     "placeId": "garden-tomb",
+    "relatedPlaceIds": [
+      "arimathea"
+    ],
     "collection": "nt",
     "year": [
       33,
@@ -2320,6 +2326,30 @@
     "text": "일행이 보디올에 이르러 형제들의 청으로 이레를 함께 머물렀다.",
     "refs": [
       "행 28:13–14"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "paul-appii-forum",
+    "placeId": "appii-forum",
+    "relatedPlaceIds": [
+      "three-taverns"
+    ],
+    "collection": "nt",
+    "year": [
+      59,
+      59
+    ],
+    "circa": true,
+    "title": "압비오 광장과 트레이스 타베르네의 형제들",
+    "text": "바울 일행이 보디올에서 로마로 가는 길에, 로마의 형제들이 소식을 듣고 압비오 광장과 트레이스 타베르네까지 맞으러 왔다. 바울은 그들을 보고 하나님께 감사하고 담대한 마음을 얻었다(행 28:15).",
+    "refs": [
+      "행 28:15"
     ],
     "sources": [
       {

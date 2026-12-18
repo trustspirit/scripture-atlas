@@ -3866,7 +3866,8 @@
         "placeId": "appii-forum",
         "note": "로마의 형제들이 압비오 광장까지 맞으러 나옴 (행 28:15)",
         "mode": "land",
-        "via": []
+        "via": [],
+        "eventId": "paul-appii-forum"
       },
       {
         "placeId": "three-taverns",
