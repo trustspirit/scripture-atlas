@@ -1,0 +1,78 @@
+// F3 data/people.json: key people of the four collections, each tagged to the events that are about them.
+// The tags were made by name match and then checked one by one against the event text (see
+// scripts/people-candidates.mjs); these tests keep the file well formed and its ids resolving.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { loadAllFromDisk } from './helpers.mjs';
+
+const root = fileURLToPath(new URL('..', import.meta.url));
+const people = JSON.parse(readFileSync(new URL('../data/people.json', import.meta.url), 'utf8'));
+const ds = loadAllFromDisk(root);
+const events = new Map(ds.events.map(e => [e.id, e]));
+const journeys = new Map(ds.journeys.map(j => [j.id, j]));
+const COLLECTIONS = ['ot', 'nt', 'bom', 'history'];
+const display = (p) => p.qualifierKo ? `${p.nameKo} (${p.qualifierKo})` : p.nameKo;
+
+test('people: shape of every entry', () => {
+  assert.ok(people.length >= 60 && people.length <= 90, `count ${people.length}`);
+  for (const p of people) {
+    assert.match(p.id, /^[a-z0-9-]+$/, p.id);
+    for (const k of ['nameKo', 'nameEn', 'summary']) assert.ok(typeof p[k] === 'string' && p[k].trim(), `${p.id}.${k}`);
+    assert.ok(p.qualifierKo === undefined || (typeof p.qualifierKo === 'string' && p.qualifierKo.trim()), `${p.id}.qualifierKo`);
+    assert.ok(Array.isArray(p.collections) && p.collections.length, `${p.id}.collections`);
+    for (const c of p.collections) assert.ok(COLLECTIONS.includes(c), `${p.id}: collection ${c}`);
+    assert.ok(Array.isArray(p.aliases), `${p.id}.aliases`);
+    assert.ok(Array.isArray(p.eventIds) && p.eventIds.length, `${p.id}: no eventIds`);
+    for (const s of p.sources || []) assert.match(s.url, /^https:\/\/www\.churchofjesuschrist\.org\/.+lang=kor/, `${p.id} source`);
+  }
+});
+
+test('people: ids and display names are unique', () => {
+  const ids = people.map(p => p.id);
+  assert.equal(new Set(ids).size, ids.length);
+  const names = people.map(display);
+  assert.deepEqual(names.filter((n, i) => names.indexOf(n) !== i), []);
+});
+
+test('people: every eventId and journeyId resolves, no repeats, events within the person\'s collections', () => {
+  for (const p of people) {
+    assert.equal(new Set(p.eventIds).size, p.eventIds.length, `${p.id}: repeated eventId`);
+    for (const id of p.eventIds) {
+      assert.ok(events.has(id), `${p.id}: unknown event ${id}`);
+      assert.ok(p.collections.includes(events.get(id).collection), `${p.id}: ${id} is ${events.get(id).collection}`);
+    }
+    for (const id of p.journeyIds || []) {
+      assert.ok(journeys.has(id), `${p.id}: unknown journey ${id}`);
+      assert.ok(p.collections.includes(journeys.get(id).collection), `${p.id}: journey ${id}`);
+    }
+  }
+});
+
+test('people: eventIds in time order (dated events by first year; undated keep their place)', () => {
+  for (const p of people) {
+    const years = p.eventIds.map(id => events.get(id).year).filter(Array.isArray).map(y => y[0]);
+    for (let i = 1; i < years.length; i++) assert.ok(years[i] >= years[i - 1], `${p.id}: ${years[i - 1]} then ${years[i]}`);
+  }
+});
+
+test('people: an alias belongs to one person; a bare name two people share is a sharedAlias, never an alias', () => {
+  const owner = new Map();
+  const shared = new Set(people.flatMap(p => p.sharedAliases || []));
+  for (const p of people) {
+    for (const a of [p.nameKo, ...p.aliases]) {
+      if (shared.has(a)) {
+        assert.ok((p.sharedAliases || []).includes(a), `${p.id}: ${a} is shared by others — list it in sharedAliases`);
+        continue;
+      }
+      assert.ok(!owner.has(a) || owner.get(a) === p.id, `alias ${a}: ${owner.get(a)} and ${p.id}`);
+      owner.set(a, p.id);
+    }
+  }
+  // a shared name used by two or more people must be told apart by a qualifier on all but at most one of them
+  for (const a of shared) {
+    const users = people.filter(p => (p.sharedAliases || []).includes(a));
+    if (users.length > 1) assert.ok(users.filter(p => !p.qualifierKo).length <= 1, `${a}: ${users.map(p => p.id)}`);
+  }
+});
