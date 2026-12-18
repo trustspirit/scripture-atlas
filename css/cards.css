@@ -257,7 +257,7 @@ a.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .pc-row__s::-webkit-details-marker { display: none; }
 .pc-row__s:hover .pc-row__t, .pc-row__x[open] > .pc-row__s .pc-row__t { border-bottom-width: 2.5px; }
 .pc-row__s:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
-.pc-row__t { font-size: 15px; font-weight: 700; line-height: 1.45; justify-self: start; border-bottom: 1.5px solid var(--c, #A8205E); }
+.pc-row__t { font-size: 15px; font-weight: 700; line-height: 1.45; justify-self: start; border-bottom: 1.5px solid var(--c, #7B2D8E); }
 .pc-row__t::before { content: '+'; display: inline-block; width: 1.1em; font-weight: 500; color: var(--grey); }
 .pc-row__x[open] > .pc-row__s .pc-row__t::before { content: '−'; }
 /* an event row's title stays a heading (h4) for screen readers, drawn as the plain row title */

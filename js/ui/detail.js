@@ -345,7 +345,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const revs = revelationsAt(items.events, placeId);
   if (revs.length) {
     const hist = colorOf.get('history');
-    const histColor = hist ? hist.color : '#A8205E';
+    const histColor = hist ? hist.color : '#7B2D8E';
     const row = (r) => {
       const e = r.event;
       const vids = r.own ? videoList(e.videos, seenVideos) : [];

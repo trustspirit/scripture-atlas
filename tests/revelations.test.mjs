@@ -38,7 +38,7 @@ test('revelationsAt: one row per section at the place, in section order, declara
 test('validate checks received: shape, a matching ref, and no `where` on an unplaced event', () => {
   const src = [{ label: 's', url: 'https://example.com' }];
   const ds = (e) => ({
-    collections: [{ id: 'history', nameKo: '교회 역사', color: '#A8205E' }],
+    collections: [{ id: 'history', nameKo: '교회 역사', color: '#7B2D8E' }],
     places: [{ id: 'p1', nameKo: '가', nameEn: 'A', kind: 'city', coord: [35, 31], certainty: 'known', summary: '', background: '', photos: [], sources: src }],
     events: [{ id: 'e1', placeId: 'p1', collection: 'history', year: [1831, 1831], title: 't', text: '', refs: ['교성 37:3'], sources: src, ...e }],
     journeys: [], hymns: [], saints: [],
@@ -61,7 +61,7 @@ test('validate checks received: shape, a matching ref, and no `where` on an unpl
 test('validate: ids are unique across every kind, not only within one', () => {
   const src = [{ label: 's', url: 'https://example.com' }];
   const errs = validate({
-    collections: [{ id: 'history', nameKo: '교회 역사', color: '#A8205E' }],
+    collections: [{ id: 'history', nameKo: '교회 역사', color: '#7B2D8E' }],
     places: [{ id: 'same', nameKo: '가', nameEn: 'A', kind: 'city', coord: [35, 31], certainty: 'known', summary: '', background: '', photos: [], sources: src }],
     events: [{ id: 'same', placeId: 'same', collection: 'history', year: [1831, 1831], title: 't', text: '', refs: ['교성 1'], sources: src }],
     journeys: [], hymns: [], saints: [],

@@ -63,7 +63,7 @@ test('Church history, D&C included, lives in one collection; moved items keep th
   assert.equal(ds.collections.some(c => c.id === 'dc'), false, 'no 교리와 성약 collection');
   assert.equal([...ds.events, ...ds.journeys].some(x => x.collection === 'dc'), false);
   const col = new Map([...ds.events, ...ds.journeys].map(x => [x.id, x.collection]));
-  assert.deepEqual(ds.collections.find(c => c.id === 'history'), { id: 'history', nameKo: '교회 역사', color: '#A8205E' });
+  assert.deepEqual(ds.collections.find(c => c.id === 'history'), { id: 'history', nameKo: '교회 역사', color: '#7B2D8E' });
   for (const id of ['dc-mckay-world-tour-1920', 'dc-binene-tithing-1995', 'pgp-smith-family-move', 'js-lebanon-surgery', 'js-norwich-crop-failure', 'dc-salt-lake-arrival']) {
     assert.equal(col.get(id), 'history', id);
   }
