@@ -110,3 +110,13 @@ export function planHistory(trail, cur, next) {
   if (at === n) return { op: 'replace', trail: [...trail.slice(0, n), d] };
   return { op: 'go', delta: at - n, at, trail: [...trail.slice(0, at), d] };
 }
+
+/**
+ * A step back (history.go) has landed on an entry of depth `landed`; `now` is what is open by then. Something
+ * opened while the step was on its way (a popover closed by the tap that opened the guide, F5) and goes deeper
+ * than that entry: it is pushed over it ('push'), so Back returns there. Otherwise the entry is rewritten with
+ * what is open ('replace'). `landed` null (no entry of ours, or the step never came): 'replace'.
+ */
+export function settleOp(landed, now) {
+  return Number.isFinite(landed) && depthOf(now) > landed ? 'push' : 'replace';
+}
