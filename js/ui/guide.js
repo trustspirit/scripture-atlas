@@ -5,7 +5,7 @@
 // page (and the sample place's point off the map, through the facade) and draws.
 // Keyboard: the focus moves into the box and Tab stays there, ←/→ step, Esc closes (as 건너뛰기); on close
 // the focus goes back where it was. A step change is said politely.
-import { guideSteps, stepAfter, unionRect, placeBox, leaderPath } from '../core/guide.js';
+import { guideSteps, isTyping, stepAfter, unionRect, placeBox, leaderPath } from '../core/guide.js';
 import { screenPoint, onMapMove } from '../map/facade.js';
 import { el, svgEl } from './dom.js';
 import { mapPadding } from './layout.js';
@@ -183,9 +183,11 @@ export function openGuide({ map, place, returnTo = null, fallback = () => null, 
     if (!open) return;
     const a = document.activeElement;
     const inBox = box.contains(a);
-    // Esc is the guide's from inside its box, or with the focus nowhere; in the search box (the box is not
-    // modal) it stays the field's own
-    if (e.key === 'Escape' && (inBox || !a || a === document.body)) { e.preventDefault(); e.stopPropagation(); close({ reason: 'skip' }); return; }
+    // Esc closes the guide, and only the guide (not the card under it), wherever the focus is — the page, the
+    // map's canvas — except in a field being typed in (the search box clears itself) or in another open dialog
+    // or popover (the menu list, a name's popover, the layers panel close first)
+    const elsewhere = !inBox && a && (isTyping(a) || !!a.closest('[role="dialog"], .layers'));
+    if (e.key === 'Escape' && !elsewhere) { e.preventDefault(); e.stopPropagation(); close({ reason: 'skip' }); return; }
     if (!inBox) return;
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
       e.preventDefault();
