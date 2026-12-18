@@ -1,10 +1,11 @@
 // Checks data/temples.json against the live Church site (F4): every temple's official page (lang=kor) must
-// answer 200 and still show the temple, and every temple marked OPERATING on the official list must be in
-// the file (a newly dedicated temple shows up here first). The status of each page is cached in
+// answer 200, every temple marked OPERATING or RENOVATION on the official list must be in the file (a newly
+// dedicated temple shows up here first), and each entry's status must match the list (OPERATING = no
+// `status` field, RENOVATION = `status: "renovation"`; a temple that closes or reopens shows up here). The status of each page is cached in
 // tests/fixtures/temple-urls.json, which tests/temples.test.mjs reads offline, so npm test needs no network.
 //   npm run check:temples             compare the cache and the file with the live site
 //   npm run check:temples -- --update rewrite the cache from the live site (then review the diff)
-// Exits 1 when a page is not 200, the cache differs, or the official list has an operating temple we lack.
+// Exits 1 when a page is not 200, the cache differs, a temple is missing or its status differs from the list.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
@@ -43,9 +44,18 @@ const html = await (await fetch(LIST, { headers: UA })).text();
 const next = JSON.parse(html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)[1]);
 const find = (o) => Array.isArray(o) ? (o.length && o[0] && o[0].templeNameId ? o : o.map(find).find(Boolean))
   : o && typeof o === 'object' ? Object.values(o).map(find).find(Boolean) : null;
-const have = new Set(temples.map(t => t.url.match(/details\/([^?]+)/)[1]));
+const STATUS = { OPERATING: undefined, RENOVATION: 'renovation' };
+const have = new Map(temples.map(t => [t.url.match(/details\/([^?]+)/)[1], t]));
+const listed = new Set();
 for (const t of find(next) || []) {
-  if (t.status === 'OPERATING' && !have.has(t.templeNameId)) { bad++; console.log(`missing operating temple: ${t.templeNameId} (${t.name})`); }
+  if (!(t.status in STATUS)) continue;
+  listed.add(t.templeNameId);
+  const ours = have.get(t.templeNameId);
+  if (!ours) { bad++; console.log(`missing ${t.status.toLowerCase()} temple: ${t.templeNameId} (${t.name})`); continue; }
+  if (ours.status !== STATUS[t.status]) { bad++; console.log(`status differs: ${ours.id} is ${ours.status || 'operating'}, list says ${t.status}`); }
+}
+for (const [slug, t] of have) {
+  if (!listed.has(slug)) { bad++; console.log(`no longer operating or in renovation on the list: ${t.id}`); }
 }
 
 if (update) {

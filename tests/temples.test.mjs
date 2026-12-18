@@ -1,4 +1,5 @@
-// F4 data/temples.json: the dedicated temples in operation, from the official temple list. The live check of
+// F4 data/temples.json: the dedicated temples, from the official temple list — those in operation (no
+// `status` field) and those closed for renovation (`status: "renovation"`). The live check of
 // every page URL is scripts/check-temple-urls.mjs; its result is cached in tests/fixtures/temple-urls.json.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -12,6 +13,13 @@ test('temples: document shape and count', () => {
   assert.equal(typeof doc.about, 'string');
   assert.match(doc.asOf, /^\d{4}-\d{2}-\d{2}$/);
   assert.ok(temples.length >= 200, `count ${temples.length}`);
+});
+
+test('temples: status is absent (operating) or "renovation"; the five temples closed for renovation', () => {
+  for (const t of temples) assert.ok(t.status === undefined || t.status === 'renovation', `${t.id} status ${t.status}`);
+  assert.deepEqual(temples.filter(t => t.status === 'renovation').map(t => t.id).sort(),
+    ['kona-hawaii', 'manhattan-new-york', 'orlando-florida', 'provo-utah-rock-canyon', 'stockholm-sweden']);
+  assert.equal(temples.filter(t => !t.status).length, 226);
 });
 
 test('temples: every entry has names, a coordinate, a dedication and its official page', () => {
