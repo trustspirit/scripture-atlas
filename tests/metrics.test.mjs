@@ -2,7 +2,7 @@
 // scripts/build-journey-metrics.mjs writes (data/journey-metrics.json).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
   haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY,
@@ -99,7 +99,7 @@ test('labels and lookup for the UI', () => {
 });
 
 const FILE = fileURLToPath(new URL('../data/journey-metrics.json', import.meta.url));
-test('data/journey-metrics.json: every mapped journey, no schematic, compact profiles', { skip: !existsSync(FILE) }, () => {
+test('data/journey-metrics.json: every mapped journey, no schematic, compact profiles', () => {
   const doc = JSON.parse(readFileSync(FILE, 'utf8'));
   const ds = loadAllFromDisk(fileURLToPath(new URL('..', import.meta.url)));
   const journeys = new Map(ds.journeys.map(j => [j.id, j]));
