@@ -9,7 +9,7 @@ import { freeCamera } from '../core/padding.js';
 import { setPersonMarks } from '../map/facade.js';
 import { mapPadding } from './layout.js';
 import { isMobile } from '../env.js';
-import { el } from './dom.js';
+import { mapNote } from './mapnotes.js';
 
 const HOME_VIEW = [[20, 27.5], [48.5, 41.5]]; // the Bible lands (main.js first view)
 
@@ -24,24 +24,9 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
   let framed = null;
   let seen = null; // the person id last seen open
   let waiting = null; // a person opened before the file was in: settled once it is (review M2)
-  // the note, as the tile note (css/pwa.css .map-offline): ink on paper, in the free part of the map
-  const note = el('p', { class: 'person-note', role: 'status', text: NO_PLACE_NOTE });
-  note.hidden = true;
-  if (stage) stage.append(note);
-  const placeNote = () => {
-    if (note.hidden) return;
-    const pad = mapPadding(0);
-    note.style.left = `${pad.left}px`;
-    note.style.right = `${pad.right}px`;
-    note.style.top = `${pad.top + 12}px`;
-  };
-  addEventListener('sheet:snap', placeNote);
-  new ResizeObserver(() => placeNote()).observe(stage || document.body);
-  function showNote(on) {
-    if (note.hidden === !on) return;
-    note.hidden = !on;
-    requestAnimationFrame(placeNote);
-  }
+  // the note, in the column of map notes under the tile note (js/ui/mapnotes.js): over the map or the schematic
+  const note = stage ? mapNote(stage, { cls: 'person-note', order: 1, text: NO_PLACE_NOTE }) : null;
+  const showNote = (on) => { if (note) { if (on) note.show(); else note.hide(); } };
   function sync(s) {
     const id = s.selectedPersonId;
     if (id) need();
