@@ -13,6 +13,7 @@ import { sourceGroupsEl } from '../sources.js';
 import { icon } from '../icons.js';
 import { videoList, relatedEl, relatedCount } from '../media.js';
 import { sectionNav } from '../sectionnav.js';
+import { collapsibleList } from '../collapse.js';
 import { schTag } from './common.js';
 
 /**
@@ -132,15 +133,17 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
       el('h3', { class: 'sec-label' }, [el('span', { text: title }), count ? el('span', { class: 'sec-label__num num', text: String(count) }) : null]),
       ...kids,
     ]);
-    // other routes scholars propose (drawn faint on the map, never played), each with its note and sources
-    const alts = (j.alternates || []).map(a => el('div', { class: 'jd-alt', style: `--c:${color}` }, [
-      el('p', { class: 'jd-alt__h' }, [el('span', { class: 'ln ln--alt', 'aria-hidden': 'true' }), el('span', { text: a.nameKo })]),
-      a.note ? el('p', { class: 'jd-alt__nt', text: a.note }) : null,
-      sourceGroupsEl(a.sources, 'd-sources'),
-    ]));
+    // other routes scholars propose (drawn faint on the map, never played), each with its note and sources: rows
+    // under the card rule (Task 62, ui/collapse.js) — 3 or fewer all open, else the first 3 open, the rest folded
+    const altList = j.alternates || [];
+    const alts = altList.length ? [collapsibleList(altList, a => ({
+      title: a.nameKo, color, cls: 'jd-alt',
+      meta: [el('span', { class: 'ln ln--alt', 'aria-hidden': 'true' }), el('span', { text: '지도에 흐린 선' })],
+      body: [a.note ? el('p', { class: 'jd-alt__nt', text: a.note }) : null, sourceGroupsEl(a.sources, 'd-sources')],
+    }))] : [];
     const body = [
       el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color, entry, lib))),
-      alts.length ? jsec('다른 학설 경로', '다른 학설', alts.length, alts) : null,
+      altList.length ? jsec('다른 학설 경로', '다른 학설', altList.length, alts) : null,
       alsoTold.length ? jsec('함께 보기', '함께 보기', alsoTold.length, alsoTold) : null,
       vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
       related ? jsec('관련 자료', '관련 자료', relatedCount(further), [related]) : null,

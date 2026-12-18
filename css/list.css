@@ -106,8 +106,6 @@ html[data-journey][data-search] .jd { display: none; }
 .jd__title { margin: 4px 0 6px; font-size: 23px; line-height: 1.25; letter-spacing: -0.02em; font-weight: 800; }
 .jd__sum { font-size: 14px; line-height: 1.6; color: #2B2F33; margin-bottom: 12px; }
 .jd__order { font-size: 13px; line-height: 1.5; color: var(--ink); font-weight: 600; margin-bottom: 10px; }
-.jd-alt { margin-bottom: 12px; }
-.jd-alt__h { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; }
 .jd-alt__nt { font-size: 13.5px; line-height: 1.6; color: #2B2F33; margin: 4px 0 6px; }
 .jd__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: 14px; color: var(--grey); margin-bottom: 14px; }
 .jd__play { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 48px; background: var(--ink); color: var(--paper); font-size: 16px; font-weight: 700; }
