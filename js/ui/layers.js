@@ -132,6 +132,7 @@ function templeSection({ store, templesDoc }) {
     const doc = templesDoc();
     let text;
     if (!s.temples) text = '오늘날 헌납된 성전을 지도에 표시합니다. 눈금자의 연대 끝 해까지 헌납된 성전만 보입니다.';
+    else if (s.selectedJourneyId) text = '여정을 보는 동안에는 그 여정의 정거장 가까이에, 여정이 끝난 해까지 헌납된 성전만 표시합니다.';
     else if (doc.status === 'failed') text = '성전 목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 켜 주세요.';
     else if (doc.status !== 'ready') text = '성전 목록을 불러오는 중…';
     else {

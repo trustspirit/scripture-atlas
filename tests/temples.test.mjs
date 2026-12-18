@@ -94,3 +94,20 @@ test('temples: the Salt Lake Temple, closed for renovation since 2019 (review I4
   assert.match(sl.sources.renovation, /thechurchnews\.com\/temples\/2026\/11\/23\//);
   assert.equal(temples.find(t => t.id === 'logan-utah').status, undefined);
 });
+
+test('journeyTemples: only the temples of the open journey — by its last year, near its stops', async () => {
+  const { journeyTemples } = await import('../js/core/temples.js');
+  const doc = { temples: [
+    { id: 'salt-lake', coord: [-111.891, 40.770], dedicated: { year: 1893 } },
+    { id: 'logan', coord: [-111.828, 41.735], dedicated: { year: 1884 } },
+    { id: 'rome', coord: [12.53, 41.97], dedicated: { year: 2019 } },
+  ] };
+  const pioneers = { year: [1846, 1847], coords: [[-91.38, 40.55], [-111.89, 40.76]] };
+  assert.deepEqual(journeyTemples(doc, pioneers), []); // Salt Lake 1893 is after the trek
+  const later = { year: [1880, 1900], coords: [[-111.89, 40.76]] };
+  assert.deepEqual(journeyTemples(doc, later).map(t => t.id), ['salt-lake']); // Logan is ~107 km from the stop
+  const paul = { year: [57, 61], coords: [[12.48, 41.89]] };
+  assert.deepEqual(journeyTemples(doc, paul), []); // Rome's temple is from 2019
+  assert.deepEqual(journeyTemples(doc, paul, 'rome').map(t => t.id), ['rome']); // its open card keeps it drawn
+  assert.deepEqual(journeyTemples(doc, { year: 2000, coords: [] }), []);
+});

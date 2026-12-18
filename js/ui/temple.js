@@ -2,7 +2,7 @@
 // a quiet 「개보수 중」 mark for one closed for renovation, its dedication (date, by whom), where it is, and
 // the Church's own page for it. No photos (copyright). The model is js/core/temples.js; the card is drawn
 // by js/main.js whenever `selectedTempleId` is set.
-import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, visibleTemples, templeOf, templesNeeded } from '../core/temples.js';
+import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, visibleTemples, journeyTemples, templeOf, templesNeeded } from '../core/temples.js';
 import { setTemples, setSelectedTemple } from '../map/facade.js';
 import { googleMapsUrl } from '../core/commons.js';
 import { formatCoord } from '../core/placefacts.js';
@@ -69,7 +69,7 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
  * brings it into view (`show(temple)`), one tapped on the map does not; an unknown id closes its card once the file is in.
  * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path.
  */
-export function mountTempleLayer({ store, map, docs, file, show }) {
+export function mountTempleLayer({ store, map, docs, file, show, journeyOf = () => null }) {
   const { act } = store;
   let drawn = null;
   let ringed;
@@ -78,10 +78,13 @@ export function mountTempleLayer({ store, map, docs, file, show }) {
   function sync(s) {
     const doc = templesNeeded(s) ? docs.need(file) : docs.get(file);
     const data = doc.status === 'ready' ? doc.data : null;
-    const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}`;
+    // a journey open: only its own temples (core/temples.js journeyTemples); else the ruler's range
+    const journey = s.selectedJourneyId ? journeyOf(s.selectedJourneyId) : null;
+    const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}|${journey ? s.selectedJourneyId : ''}|${s.selectedTempleId || ''}`;
     if (key !== drawn) {
       drawn = key;
-      setTemples(map, s.temples && data ? visibleTemples(data, s.yearRange) : [], (id) => { tapped = id; act.templeFromMap(id); });
+      const list = !s.temples || !data ? [] : journey ? journeyTemples(data, journey, s.selectedTempleId) : visibleTemples(data, s.yearRange);
+      setTemples(map, list, (id) => { tapped = id; act.templeFromMap(id); });
     }
     if (s.selectedTempleId !== ringed) { ringed = s.selectedTempleId; setSelectedTemple(map, ringed); }
     // A ruler range that no longer reaches the open temple drops it from the layer (its crosshair goes with

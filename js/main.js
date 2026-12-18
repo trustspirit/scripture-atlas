@@ -388,7 +388,16 @@ async function boot() {
   // ui/temple.js (the card and the layer) with the first need of the temples (core/temples.js templesNeeded, below);
   // its layer is mounted when it lands, after boot has run (so showTemple, further down, is there)
   const templeUi = lazyModule(() => import('./ui/temple.js'), (m) => {
-    m.mountTempleLayer({ store, map, docs, file: TEMPLES_FILE, show: showTemple });
+    m.mountTempleLayer({
+      store, map, docs, file: TEMPLES_FILE, show: showTemple,
+      // the open journey's years and mapped stops: the layer keeps only its own temples
+      journeyOf: (id) => {
+        const j = index.journeyById.get(id);
+        if (!j) return null;
+        const coords = j.stops.map(st => index.placeById.get(st.placeId)).filter(p => p && p.coord).map(p => p.coord);
+        return { year: j.year, coords };
+      },
+    });
     lastTemple = null;
     renderDrawer(store.get());
   }, () => { lastTemple = null; renderDrawer(store.get()); });

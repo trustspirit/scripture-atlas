@@ -19,6 +19,23 @@ export function visibleTemples(doc, yearRange) {
   return all.filter(t => Array.isArray(t.coord) && templeInRange(t, yearRange));
 }
 
+const NEAR_STOP_KM = 30;
+const km = (a, b) => Math.hypot((a[0] - b[0]) * Math.cos(((a[1] + b[1]) / 2) * Math.PI / 180), a[1] - b[1]) * 111.2;
+
+/**
+ * While a journey is open the 「성전」 layer draws only the temples that belong to it (owner 12-18): dedicated by the
+ * journey's last year and standing within NEAR_STOP_KM of one of its stops. `journey`: {year: [from, to] or a year,
+ * coords: [[lng, lat]] of its mapped stops}. An open temple card's temple (`keepId`) stays drawn.
+ */
+export function journeyTemples(doc, journey, keepId = null) {
+  const all = (doc && doc.temples) || [];
+  const y = journey && journey.year;
+  const end = Array.isArray(y) ? y[y.length - 1] : y;
+  const coords = (journey && journey.coords) || [];
+  return all.filter(t => Array.isArray(t.coord) && (t.id === keepId || (
+    Number.isFinite(end) && !!t.dedicated && t.dedicated.year <= end && coords.some(c => km(c, t.coord) <= NEAR_STOP_KM))));
+}
+
 /** The temple with `id`, or null (also while the file is not loaded). */
 export function templeOf(doc, id) {
   if (!doc || !id) return null;
