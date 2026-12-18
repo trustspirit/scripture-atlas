@@ -83,11 +83,12 @@ const RING_SAMPLES = [[0, 0], ...[7, 14].flatMap(r => Array.from({ length: r ===
 function namesInRing(map, p, id) {
   const R = RING_PX;
   const other = (g) => g.id !== undefined && g.id !== id;
+  const layers = LABELS.filter(l => map.getLayer(l)); // a lifted temple's name counts too
   // one box query first: most of the time no other name is near
-  if (!map.queryRenderedFeatures([[p.x - R, p.y - R], [p.x + R, p.y + R]], { layers: ['places-label'] }).some(other)) return [];
+  if (!map.queryRenderedFeatures([[p.x - R, p.y - R], [p.x + R, p.y + R]], { layers }).some(other)) return [];
   const ids = new Set();
   for (const [dx, dy] of RING_SAMPLES) {
-    for (const g of map.queryRenderedFeatures([p.x + dx, p.y + dy], { layers: ['places-label'] })) if (other(g)) ids.add(g.id);
+    for (const g of map.queryRenderedFeatures([p.x + dx, p.y + dy], { layers })) if (other(g)) ids.add(g.id);
   }
   return [...ids];
 }
@@ -177,7 +178,7 @@ function addPlaceLayers(map) {
     },
     // a solid halo in the sea colour: water lines and coasts never cross the glyphs (and it is barely seen on land)
     paint: { ...LABEL_PAINT, 'text-translate': LIFT_TRANSLATE },
-  });
+  }, 'places-label'); // under the place names: a city's own name wins a collision (placed first)
   // The selected place's name when its own label is not drawn (lost the collision, or, with a journey
   // open, no stop name of that place alone is drawn): larger and bold beside the crosshair, clear of a journey badge, always
   // shown. No label of that place is on screen when it shows, so nothing jumps. Its layout never changes
