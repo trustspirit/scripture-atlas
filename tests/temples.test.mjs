@@ -61,6 +61,22 @@ test('temples: one dedicator, one Korean spelling', () => {
   }
 });
 
+test('temples: a dedicator\'s Korean name keeps every part of the English one (middle initials too: 대니얼 에이치 웰스)', () => {
+  for (const { dedicatedBy: d } of temples) {
+    assert.equal(d.nameKo.split(/\s+/).length, d.nameEn.split(/\s+/).length, `${d.nameEn}: ${d.nameKo}`);
+  }
+});
+
+test('temples: the location names a city after the country (and the state in the United States); one spelling per country', () => {
+  const countryOf = new Map();
+  for (const t of temples) {
+    const words = t.locationKo.split(/\s+/);
+    assert.ok(words.length >= (t.country === 'United States' ? 3 : 2), `${t.id}: ${t.locationKo}`);
+    assert.ok(!countryOf.has(words[0]) || countryOf.get(words[0]) === t.country, `${t.id}: ${t.country} / ${countryOf.get(words[0])}`);
+    countryOf.set(words[0], t.country);
+  }
+});
+
 test('temples: every official page answered 200 at the last check (npm run check:temples)', () => {
   assert.deepEqual(Object.keys(urls).sort(), temples.map(t => t.url).sort());
   for (const [u, s] of Object.entries(urls)) assert.equal(s, 200, u);
