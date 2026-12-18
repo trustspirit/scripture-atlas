@@ -45,12 +45,21 @@
     bar.style.left = `${Math.round((left + right) / 2)}px`;
   }
 
+  // One reload, however many ways ask for it: a new release taking over this page (controllerchange), or
+  // 새로고침 when it never takes over.
+  let reloading = false;
+  const reload = () => { if (!reloading) { reloading = true; location.reload(); } };
+  let listening = false;
+  const reloadOnTakeover = () => {
+    if (listening) return;
+    listening = true;
+    navigator.serviceWorker.addEventListener('controllerchange', reload);
+  };
+
   function showUpdateBar(worker) {
     const host = region();
     if (host.firstChild) return;
-    let reloading = false;
-    const reload = () => { if (!reloading) { reloading = true; location.reload(); } };
-    navigator.serviceWorker.addEventListener('controllerchange', reload);
+    reloadOnTakeover();
 
     const bar = document.createElement('div');
     bar.className = 'update-bar';
@@ -82,6 +91,10 @@
   }
 
   async function register() {
+    // A page a release already controls reloads whenever a newer one takes over (another tab's 새로고침), bar
+    // shown or not, so it never runs on with modules of one release and files of the next. A first install
+    // (no controller yet) takes over without a reload: the page already came from the network.
+    if (navigator.serviceWorker.controller) reloadOnTakeover();
     let reg;
     try {
       reg = await navigator.serviceWorker.register('sw.js', { scope: './' });

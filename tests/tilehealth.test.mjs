@@ -140,7 +140,9 @@ async function withDriver(fn, { onLine = true, probe = async () => true } = {}) 
   const saved = { navigator: Object.getOwnPropertyDescriptor(g, 'navigator'), document: g.document, add: g.addEventListener, remove: g.removeEventListener };
   const winListeners = {};
   Object.defineProperty(g, 'navigator', { value: { onLine }, configurable: true, writable: true });
-  g.document = { visibilityState: 'visible', addEventListener() {}, removeEventListener() {} };
+  const docListeners = {};
+  g.document = { visibilityState: 'visible', addEventListener: (t, f) => { (docListeners[t] ||= []).push(f); }, removeEventListener() {} };
+  const setVisible = (on) => { g.document.visibilityState = on ? 'visible' : 'hidden'; for (const f of docListeners.visibilitychange || []) f(); };
   g.addEventListener = (t, f) => { (winListeners[t] ||= []).push(f); };
   g.removeEventListener = () => {};
   try {
@@ -149,7 +151,7 @@ async function withDriver(fn, { onLine = true, probe = async () => true } = {}) 
     const notes = [];
     const stop = watchTiles(map, (k) => notes.push(k), { probe });
     const flush = async (ms) => { mock.timers.tick(ms); for (let i = 0; i < 5; i++) await Promise.resolve(); };
-    await fn({ map, notes, flush, win: winListeners });
+    await fn({ map, notes, flush, win: winListeners, setVisible });
     stop();
   } finally {
     mock.timers.reset();
@@ -292,4 +294,75 @@ test('driver: once some of the round has loaded, going idle ends it (the rest le
     assert.equal(map.calls.length, 2);
     assert.deepEqual(notes, []);
   });
+});
+
+test('driver: nothing is probed or retried while the tab is hidden; seen again, it goes on', async () => {
+  let probes = 0;
+  await withDriver(async ({ map, notes, flush, setVisible }) => {
+    setVisible(false);
+    map.emit('error', tileError('ofm', 5, 17, 11)); // a burst while hidden: its check is put off
+    await flush(60000);
+    assert.equal(probes, 0);
+    setVisible(true); // the check runs now, then the round as usual
+    await flush(BURST_MS);
+    assert.equal(probes, 1);
+    // waiting for the round's retry when the tab is hidden: nothing happens until it is seen again
+    setVisible(false);
+    await flush(60000);
+    assert.equal(map.calls.length, 0);
+    setVisible(true); // wake: check at once, then the retry
+    await flush(0);
+    assert.equal(probes, 2);
+    await flush(1000);
+    assert.equal(map.calls.length, 1);
+    assert.deepEqual(notes, []);
+  }, { probe: async () => { probes++; return true; } });
+});
+
+test('driver: while offline in a hidden tab the probe stops; seen again it probes at once', async () => {
+  let probes = 0;
+  await withDriver(async ({ map, notes, flush, setVisible }) => {
+    map.emit('error', tileError('ofm', 5, 17, 11));
+    await flush(BURST_MS);
+    assert.deepEqual(notes, ['offline']);
+    assert.equal(probes, 1);
+    setVisible(false);
+    await flush(10 * 60000);
+    assert.equal(probes, 1, 'no probe every 30s in the background');
+    setVisible(true);
+    await flush(0);
+    assert.equal(probes, 2);
+  }, { probe: async () => { probes++; return false; } });
+});
+
+test('driver: the raster layer goes back as the app wants it now (a 지형/위성 switch made meanwhile stands)', async () => {
+  const { showLayer } = await import('../js/map/visibility.js');
+  await withDriver(async ({ map, flush }) => {
+    map.emit('error', tileError('imagery', 6, 30, 20));
+    await flush(BURST_MS);
+    await flush(1000);
+    assert.deepEqual(map.calls, [['visibility', 'relief', 'none']]);
+    showLayer(map, 'relief', false); // the reader switches before the next frame (or while the tab is hidden)
+    map.emit('render');
+    assert.deepEqual(map.calls.at(-1), ['visibility', 'relief', 'none'], 'not shown again over the switch');
+    showLayer(map, 'relief', true);
+    assert.deepEqual(map.calls.at(-1), ['visibility', 'relief', 'visible']);
+  });
+});
+
+test('driver: a round with nothing to reload is judged at once — the note does not linger', async () => {
+  await withDriver(async ({ map, notes, flush, win }) => {
+    // the failed tile's raster layer is not drawn (the other mode is on) and a source has gone away
+    map.getLayer('relief').visibility = 'none';
+    map.emit('error', tileError('imagery', 6, 30, 20));
+    map.emit('error', tileError('gone', 1, 1, 1));
+    await flush(BURST_MS);
+    assert.deepEqual(notes, ['offline']);
+    globalThis.navigator.onLine = true;
+    for (const f of win.online) f();
+    await flush(0); // check
+    await flush(0); // retry at once: nothing to reload, so the round is over
+    assert.deepEqual(notes, ['offline', null]);
+    assert.deepEqual(map.calls, []);
+  }, { onLine: false });
 });

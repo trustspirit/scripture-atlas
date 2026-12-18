@@ -6,6 +6,7 @@ import { baseStyle, VECTOR_LAYER_IDS } from './style.js';
 import { stateOf, whenReady } from './state.js';
 import { AttributionToggle, setCreditsSatellite } from './credits.js';
 import { paintEras } from './eras.js';
+import { showLayer } from './visibility.js';
 
 // Every map-attached visual (dots, labels, rings, routes) is a GL layer, so it moves in the same frame
 // as the map. No DOM overlays that track coordinates.
@@ -29,9 +30,8 @@ export function createMap(container) {
 export function setSatellite(map, on) {
   setCreditsSatellite(map, on);
   whenReady(map, () => {
-    const set = (id, show) => { if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', show ? 'visible' : 'none'); };
-    set('imagery', on);
-    for (const id of VECTOR_LAYER_IDS) set(id, !on);
+    showLayer(map, 'imagery', on);
+    for (const id of VECTOR_LAYER_IDS) showLayer(map, id, !on);
     if (map.getLayer('era-fill')) paintEras(map, on);
   });
 }
