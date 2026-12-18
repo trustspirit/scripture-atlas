@@ -212,8 +212,8 @@ export function validate(ds) {
     // (query.js listedOnItsOwn) — an event or journey collection, as on the place cards' 경전 row
     if (p.collection !== undefined && !(['ot', 'nt', 'bom', 'history'].includes(p.collection) && collectionIds.has(p.collection))) errs.push(`invalid place collection: ${p.id}`);
     if (p.temple === true && p.kind === 'temple') errs.push(`temple badge on a temple: ${p.id}`);
-    // templeId: the temple of today (data/temples.json) the badge stands for; its own marker replaces the badge
-    // while the 「성전」 layer is on (js/map/places.js)
+    // templeId: the temple of today (data/temples.json) the badge stands for; the city draws no badge, the 「성전」
+    // layer shows that temple (core/symbols.js symbolKey)
     if (p.templeId !== undefined && !(p.temple === true && typeof p.templeId === 'string' && p.templeId)) errs.push(`invalid templeId: ${p.id}`);
     if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);

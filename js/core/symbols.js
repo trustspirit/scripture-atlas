@@ -64,11 +64,15 @@ export function labelRank(tier, n = 0, high = false) {
   return high ? (4 - Math.min(3, t + 1)) - 0.5 - items : (4 - t) - items;
 }
 
-/** Image key for a place symbol: "<kind>-<tier>" plus "-t" for a temple badge (temples carry none). */
+/**
+ * Image key for a place symbol: "<kind>-<tier>" plus "-t" for a temple badge (temples carry none). A badge that stands
+ * for a temple of today (`templeId`) is not drawn: the 「성전」 layer shows that temple at its own place (owner 12-18);
+ * a temple of old (Jerusalem, Kirtland) keeps its badge.
+ */
 export function symbolKey(place, tier) {
   const kind = KINDS.includes(place && place.kind) ? place.kind : 'city';
   const t = Math.min(3, Math.max(1, Math.round(tier) || 1));
-  const badge = place && place.temple === true && kind !== 'temple' ? '-t' : '';
+  const badge = place && place.temple === true && !place.templeId && kind !== 'temple' ? '-t' : '';
   return `${kind}-${t}${badge}`;
 }
 
@@ -93,7 +97,7 @@ export function legendRows(places) {
   for (const p of places || []) {
     if (!p || !p.coord) continue;
     kinds.add(KINDS.includes(p.kind) ? p.kind : 'city');
-    if (p.temple === true && p.kind !== 'temple') badge = true;
+    if (p.temple === true && !p.templeId && p.kind !== 'temple') badge = true;
   }
   const LABEL = { city: '도시·마을', mountain: '산', river: '강·시내', sea: '바다·호수', region: '땅·지역', temple: '성전', site: '건물·유적' };
   const rows = KINDS.filter(k => kinds.has(k)).map(k => ({ key: `${k}-2`, label: LABEL[k] }));

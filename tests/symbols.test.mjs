@@ -52,6 +52,8 @@ test('symbol keys: kind, tier, temple badge', () => {
   assert.equal(symbolKey({ kind: 'city' }, 3), 'city-3');
   assert.equal(symbolKey({ kind: 'mountain', temple: true }, 2), 'mountain-2-t');
   assert.equal(symbolKey({ kind: 'temple', temple: true }, 1), 'temple-1'); // a temple needs no badge
+  // a city whose badge stands for a temple of today draws none: the 성전 layer shows that temple (owner 12-18)
+  assert.equal(symbolKey({ kind: 'city', temple: true, templeId: 'kyiv-ukraine' }, 2), 'city-2');
   assert.equal(symbolKey({ kind: 'castle' }, 9), 'city-3'); // unknown kind, tier clamped
   assert.equal(symbolKey(null, 0), 'city-1');
   assert.deepEqual(parseSymbolKey('sea-2'), { kind: 'sea', tier: 2, temple: false });

@@ -22,7 +22,7 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weig
       return {
         type: 'Feature',
         geometry: { type: 'Point', coordinates: p.coord },
-        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), symB: symbolKey({ ...p, temple: false }, tier), tb: !!p.templeId, tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id), lk: labelRank(tier, weightOf(p.id), p.labelPriority === 'high') },
+        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id), lk: labelRank(tier, weightOf(p.id), p.labelPriority === 'high') },
       };
     }),
   };
@@ -42,10 +42,7 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weig
 // below their zoom, so they neither clutter nor take label room from the region view. A filter (evaluated per
 // tile zoom), not opacity: a transparent name would still win collisions. The selection layers stay unfiltered.
 const IN_ZOOM = ['>=', ['zoom'], ['get', 'mz']];
-// A city's temple badge stands for a temple of today (`templeId`): while the 「성전」 layer draws that temple's own
-// marker (global state `templesOn`, js/map/temples.js), the city shows its plain symbol, not a second temple.
-const PLACE_SYM = ['case', ['all', ['to-boolean', ['global-state', 'templesOn']], ['get', 'tb']], ['get', 'symB'], ['get', 'sym']];
-const PLACE_ICON = ['concat', 'atl:sym:', PLACE_SYM, ':', ['get', 'color']];
+const PLACE_ICON = ['concat', 'atl:sym:', ['get', 'sym'], ':', ['get', 'color']];
 const LABEL_COLOR = ['match', ['get', 'lab'], 'water', WATER, 'region', '#6B706F', INK];
 
 // Selection is feature-state only (core/selection.js): changing a filter or a layout property on a
