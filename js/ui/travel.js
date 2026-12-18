@@ -1,6 +1,6 @@
 // Travel along journey legs during playback, by the leg's recorded vehicle (Task 61, js/core/vehicles.js):
-// footprints only where a walk (or a handcart) is recorded, hoof prints for a rider, wheel ruts for a wagon or
-// stagecoach; a ship (sea) or boat (river) on water; a small train, car or plane at the head of the line; and
+// footprints only where a walk (or a handcart) is recorded, hoof prints and a rider glyph for a rider, wheel ruts for a wagon or
+// stagecoach; a ship (sea) or boat (river) on water; a small train, car, plane or rider at the head of the line; and
 // where the vehicle is unknown only the progress line and a neutral ink dot.
 // Geometry comes from js/core/path.js; everything drawn is a GL layer (map.js setJourneyTravel /
 // setJourneyProgress). One requestAnimationFrame loop at a time; cancel() stops it for good.
@@ -13,7 +13,7 @@ const PRINT_PX = 22; // footprint spacing on screen
 const MAX_PRINTS = 160; // per part
 const SHIP_REST_PX = 24; // distance from the stop where an arrived ship waits
 const SHIP_LEAVE_PX = 46; // a ship leaving the last stop appears clear of its badge ring and label
-const LAND_REST_PX = 36; // a train, car or plane (drawn beside the line, not above it) waits clear of the ring
+const LAND_REST_PX = 36; // a train, car, plane or rider (drawn beside the line, not above it) waits clear of the ring
 const LEG_MS_MIN = 1800;
 const LEG_MS_MAX = 4000;
 
@@ -44,6 +44,17 @@ function printsOf(seg, zoom) {
   return entry;
 }
 
+// A land traveller glyph at `t` along `seg`; all but the dot stop short of the stop.
+function landTraveler(seg, t, kind, zoom) {
+  const end = seg.coords[seg.open ? 0 : seg.coords.length - 1];
+  const tt = kind === 'dot' ? t : shipRestT(t, kmOf(seg), (seg.open ? SHIP_LEAVE_PX : LAND_REST_PX) * kmPerPx(zoom, end[1]), {
+    arriving: !seg.open && seg.part === seg.parts - 1,
+    leaving: !!seg.open && seg.part === 0,
+  });
+  const p = pointAlong(seg.coords, tt);
+  return { coord: p.coord, bearing: p.bearing, kind };
+}
+
 /**
  * (Exported for tests: pure, no map.) Reached route at `step`. `tOf(seg)` gives how far along each part arriving at `step` the
  * traveller is (0..1); earlier parts are complete. Returns the progress lines, footprints (with a
@@ -62,7 +73,8 @@ export function frame(segs, step, tOf, zoom) {
     const coords = t >= 1 ? seg.coords : pathUpTo(seg.coords, t);
     if (coords.length >= 2) lines.push({ type: 'Feature', properties: segmentProps(seg), geometry: { type: 'LineString', coordinates: coords } });
     const track = seg.mode === 'land' ? trackOf(seg.vehicle) : '';
-    const kind = track ? null : travellerOf(seg.vehicle, seg.mode);
+    // a rider keeps the hoof prints behind and also travels as a glyph
+    const kind = track && track !== 'hoof' ? null : travellerOf(seg.vehicle, seg.mode);
     if (seg.mode === 'sea' || seg.mode === 'river') {
       if (arriving) {
         // A ship that has reached the stop waits just off the port so the numbered badge stays
@@ -83,15 +95,10 @@ export function frame(segs, step, tOf, zoom) {
       // ruts are one mark down the middle; feet and hooves alternate left and right
       for (let k = 0; k < n; k++) foot.push({ ...prints[k], side: track === 'rut' ? 'C' : prints[k].side, mark: track, cur: arriving, back: !!seg.back, pass: seg.pass || 0 });
       key.push(`${seg.index}.${seg.part}.${n}.${arriving ? 1 : 0}`);
+      if (kind === 'rider' && arriving) traveler = landTraveler(seg, t, kind, zoom);
     } else if (arriving && (kind !== 'dot' || t < 1)) {
       // a train, car or plane waits just short of the stop, as a ship does; the dot only shows while moving
-      const end = seg.coords[seg.open ? 0 : seg.coords.length - 1];
-      const tt = kind === 'dot' ? t : shipRestT(t, kmOf(seg), (seg.open ? SHIP_LEAVE_PX : LAND_REST_PX) * kmPerPx(zoom, end[1]), {
-        arriving: !seg.open && seg.part === seg.parts - 1,
-        leaving: !!seg.open && seg.part === 0,
-      });
-      const p = pointAlong(seg.coords, tt);
-      traveler = { coord: p.coord, bearing: p.bearing, kind };
+      traveler = landTraveler(seg, t, kind, zoom);
     }
   }
   return { progress: { type: 'FeatureCollection', features: lines }, foot, footKey: `${zoom}|${key.join(',')}`, traveler };

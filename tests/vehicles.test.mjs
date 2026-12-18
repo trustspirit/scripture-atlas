@@ -49,11 +49,15 @@ test('vehicles: words, marks and travellers — footprints only for a recorded w
   assert.equal(travellerOf('steamboat', 'river'), 'boat');
   assert.equal(travellerOf('unknown', 'sea'), 'ship');
   assert.equal(travellerOf('foot', 'land'), null);
+  assert.equal(travellerOf('mount', 'land'), 'rider');
+  assert.equal(travellerOf('horse', 'land'), 'rider');
+  assert.deepEqual(vehicleRows(['horse', 'mount']), [{ mark: 'rider', label: '말·짐승을 타고' }]);
+  assert.ok(GLYPHS.rider.d.length && GLYPHS.rider.fill.length);
   assert.deepEqual(vehicleRows(['unknown', 'handcart', 'train', 'steamboat', 'foot', 'plane', 'handcart']), [
     { mark: 'foot', label: '도보·손수레' }, { mark: 'ship', label: '증기선' },
   ]);
   assert.deepEqual(vehicleRows(['unknown']), []);
-  assert.deepEqual(vehicleRows(['mount', 'sleigh', 'wagon']), [{ mark: 'hoof', label: '짐승을 타고' }, { mark: 'rut', label: '우마차·썰매' }]);
+  assert.deepEqual(vehicleRows(['mount', 'sleigh', 'wagon']), [{ mark: 'rider', label: '짐승을 타고' }, { mark: 'rut', label: '우마차·썰매' }]);
 });
 
 test('vehicles: climb counts only ground travel on land (F2 metrics)', () => {

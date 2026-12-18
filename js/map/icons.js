@@ -76,7 +76,9 @@ function drawIcon(name) {
     case 'car-L':
     case 'car-R':
     case 'plane-L':
-    case 'plane-R': {
+    case 'plane-R':
+    case 'rider-L':
+    case 'rider-R': {
       const [gk, face] = kind.split('-');
       return canvasImage(GLYPHS[gk].w, GLYPHS[gk].h, g => drawGlyphCanvas(g, gk, color, INK, face));
     }

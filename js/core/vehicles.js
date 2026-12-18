@@ -88,21 +88,23 @@ export function trackOf(vehicle) {
 
 /**
  * The traveller drawn at the head of a moving part: 'ship' / 'boat' on water (whatever the vessel: a
- * steamboat is drawn as the ship), 'train', 'car', 'plane', or 'dot' (a neutral ink dot) for a land part
- * whose vehicle is unknown. Walkers, riders and wagons have their track instead (null).
+ * steamboat is drawn as the ship), 'train', 'car', 'plane', 'rider' (horse, mount: drawn with the hoof prints
+ * left behind), or 'dot' (a neutral ink dot) for a land part
+ * whose vehicle is unknown. Walkers and wagons have their track only (null).
  */
 export function travellerOf(vehicle, mode) {
   if (mode === 'sea') return 'ship';
   if (mode === 'river') return 'boat';
   if (mode === 'air' || vehicle === 'plane') return 'plane';
   if (vehicle === 'train' || vehicle === 'car') return vehicle;
+  if (vehicle === 'horse' || vehicle === 'mount') return 'rider';
   if (!vehicle || vehicle === 'unknown') return 'dot';
   return null;
 }
 
 /**
  * Legend rows for the vehicles present (`vehicles`: values in any order, repeats and 'unknown' ignored),
- * one per mark: walkers and handcarts share the footprints, wagons and stagecoaches the ruts, ships and
+ * one per mark (horse and mount show the rider): walkers and handcarts share the footprints, wagons and stagecoaches the ruts, ships and
  * steamboats the ship. Trains and planes are named by their own line style (routeKey), not here.
  * [{mark, label}] in a fixed order.
  */
@@ -110,7 +112,7 @@ export function vehicleRows(vehicles) {
   const has = new Set(vehicles);
   const rows = [
     ['foot', ['foot', 'handcart']],
-    ['hoof', ['horse', 'mount']],
+    ['rider', ['horse', 'mount']],
     ['rut', ['wagon', 'stagecoach', 'sleigh']],
     ['ship', ['ship', 'steamboat']],
     ['car', ['car']],
@@ -124,6 +126,9 @@ export function vehicleRows(vehicles) {
  * marks are drawn toes/front up (north) and rotate with the leg; travellers are side views facing east
  * (mirror for westward travel). Each: {w, h, d: [path…], fill: [path…] (ink-filled), stroke width}.
  */
+// glyphs whose closed outlines are paper-filled over the halo
+const BODY = new Set(['train', 'car', 'plane', 'rider']);
+
 export const GLYPHS = {
   // a horseshoe print, toe up, open at the heel
   hoof: { w: 10, h: 13, d: ['M2.6 11.6 Q1.6 2 5 2 Q8.4 2 7.4 11.6'], fill: [], sw: 1.7 },
@@ -145,6 +150,16 @@ export const GLYPHS = {
     d: ['M2.5 7 Q2.5 5.6 4.5 5.6 H19.5 Q23.4 6 24 7.2 Q23 8.6 19.5 8.6 H4.5 Q2.5 8.6 2.5 7 Z', 'M10.5 7.4 L14.2 12.4 H16.2 L14.8 7.4', 'M3.6 5.7 L2.6 1.6 H4.6 L7.6 5.6'],
     fill: [],
   },
+  // a rider seated on a four-legged beast (mount, horse): ink hairlines, no mane, ears and tail only
+  rider: {
+    w: 26, h: 19, sw: 1.2,
+    d: ['M6 9 Q6 7.4 8 7.4 H18 Q20 7.4 20 9 V11.6 Q20 12.6 18.6 12.6 H8 Q6 12.6 6 11.6 Z',
+      'M19.6 8.2 L22.4 5.8 L24.8 7 L24.4 9 L22.2 9.2 L19.8 11',
+      'M22.2 5.8 L22.4 4.2', 'M6 8.4 Q3.6 9.4 4 13',
+      'M8 12.6 V17.6', 'M10.6 12.6 V17.6', 'M16 12.6 V17.6', 'M18.4 12.6 V17.6',
+      'M12.4 7.4 L12.8 4.4', 'M12.8 4.8 L16.4 6.4', 'M12.6 7.4 L14.6 10.4'],
+    fill: ['M12.9 2.6 m-1.7 0 a1.7 1.7 0 1 0 3.4 0 a1.7 1.7 0 1 0 -3.4 0'],
+  },
   // the traveller of an unknown land part: a neutral ink dot
   dot: { w: 10, h: 10, d: [], fill: ['M5 5 m-3 0 a3 3 0 1 0 6 0 a3 3 0 1 0 -6 0'], sw: 1 },
   // the footprint (sandal sole, toes up), as the map's foot icon draws it
@@ -161,7 +176,7 @@ export function glyphSvgParts(key, color, ink) {
   const c = key === 'hoof' || key === 'rut' || key === 'foot' ? color : ink;
   return [
     ...[...g.d, ...g.fill].map(d => ({ tag: 'path', attrs: { d, ...halo } })),
-    ...g.d.map(d => ({ tag: 'path', attrs: { d, fill: key === 'train' || key === 'car' || key === 'plane' ? '#fff' : 'none', stroke: c, 'stroke-width': g.sw, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' } })),
+    ...g.d.map(d => ({ tag: 'path', attrs: { d, fill: BODY.has(key) ? '#fff' : 'none', stroke: c, 'stroke-width': g.sw, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' } })),
     ...g.fill.map(d => ({ tag: 'path', attrs: { d, fill: c } })),
   ];
 }
@@ -176,7 +191,7 @@ export function drawGlyphCanvas(g2, key, color, ink, face = 'R') {
   g2.strokeStyle = '#fff'; g2.lineWidth = g.sw + 2.4;
   for (const p of [...ds, ...fs]) g2.stroke(p);
   const c = key === 'hoof' || key === 'rut' || key === 'foot' ? color : ink;
-  const body = key === 'train' || key === 'car' || key === 'plane';
+  const body = BODY.has(key);
   for (const p of ds) {
     if (body) { g2.fillStyle = '#fff'; g2.fill(p); }
     g2.strokeStyle = c; g2.lineWidth = g.sw; g2.stroke(p);

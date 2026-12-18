@@ -21,9 +21,9 @@ function markSample(mark, color) {
     const v = VESSELS.ship;
     return svgEl('svg', { class: 'route-key__mk', width: 20, height: 18, viewBox: `0 0 ${v.w} ${v.h}`, 'aria-hidden': 'true' }, parts(vesselSvgParts('ship', color)));
   }
-  if (mark === 'car' || mark === 'dot') {
+  if (mark === 'car' || mark === 'dot' || mark === 'rider') {
     const g = GLYPHS[mark];
-    return svgEl('svg', { class: 'route-key__mk', width: mark === 'dot' ? 10 : 20, height: mark === 'dot' ? 10 : 12, viewBox: `0 0 ${g.w} ${g.h}`, 'aria-hidden': 'true' }, parts(glyphSvgParts(mark, color, INK)));
+    return svgEl('svg', { class: 'route-key__mk', width: mark === 'dot' ? 10 : mark === 'rider' ? 24 : 20, height: mark === 'dot' ? 10 : mark === 'rider' ? 17 : 12, viewBox: `0 0 ${g.w} ${g.h}`, 'aria-hidden': 'true' }, parts(glyphSvgParts(mark, color, INK)));
   }
   // track marks: drawn toes up, turned to head right like the legend's lines; two of them (one for ruts)
   const g = GLYPHS[mark];

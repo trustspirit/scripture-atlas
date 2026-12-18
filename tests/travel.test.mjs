@@ -18,9 +18,21 @@ test('frame: track marks by vehicle — footprints only for a walk or handcart',
     const f = at({ mode: 'land', vehicle: v }, 1);
     assert.ok(f.foot.length > 2, v);
     assert.ok(f.foot.every(p => p.mark === mark), v);
-    assert.equal(f.traveler, null, v);
+    if (mark === 'hoof') assert.equal(f.traveler.kind, 'rider', v); else assert.equal(f.traveler, null, v);
   }
   for (const v of ['train', 'car', 'unknown', undefined]) assert.deepEqual(at({ mode: 'land', vehicle: v }, 0.5).foot, [], String(v));
+});
+
+test('frame: a mount or horse leg keeps its hoof marks and also moves a rider, which stops short of the stop', () => {
+  for (const v of ['mount', 'horse']) {
+    const mid = at({ vehicle: v }, 0.5);
+    assert.equal(mid.traveler.kind, 'rider', v);
+    assert.ok(mid.foot.length > 0 && mid.foot.every(p => p.mark === 'hoof'), v);
+    const end = at({ vehicle: v }, 1);
+    assert.equal(end.traveler.kind, 'rider', v);
+    assert.ok(end.traveler.coord[0] < 1, v);
+    assert.equal(at({ vehicle: v }, 0).traveler, null, v);
+  }
 });
 
 test('frame: ruts run down the middle; feet and hooves alternate sides', () => {
