@@ -43,6 +43,8 @@ A journey's card shows its approximate total distance (총 약 n km), the climb 
 
 The 성전 switch in the layers panel shows today's dedicated temples (those closed for renovation included, marked 개보수 중 on their card). A temple appears once the era ruler's range reaches its dedication year, so none show in scripture-era views. Each card gives the dedication date, who dedicated it, and a link to the temple's official page; there are no photos. Temples can be searched by name (「성전」 lists them all), and `#temple=<id>` links to a card.
 
+Key people of the scriptures and Church history (`data/people.json`) have a person view: search a name (「인물」 results), or tap a name in an event's text. Their card lists all their events in time order, which you can step through like a journey; the events show as numbered marks on the map, and Book of Mormon events in the New World show on the schematic. The person view shows every event whatever the era and year filters are, and the filters come back when it closes. `#person=<id>` links to a person.
+
 ## Running locally
 
     python3 -m http.server 8000
