@@ -4,13 +4,16 @@
 // service-worker bootstrap), the manifest's icons, and the version-pinned CDN files the page loads
 // (MapLibre from unpkg, the Pretendard stylesheet from jsDelivr), and the data fetched only on demand
 // (LAZY_DATA_DIRS: the era overlay, Task 32; LAZY_FILES: the source files that fill in a card's detail,
-// final review I1; KINGS_FILE: the 「그때의 왕과 선지자」 strip, F1), so it works offline too once the app is installed.
+// final review I1; KINGS_FILE: the 「그때의 왕과 선지자」 strip, F1; METRICS_FILE: journey distance and elevation,
+// F2, ~125 KB; TEMPLES_FILE: the temple layer, F4, ~165 KB), so it works offline too once the app is installed.
 // Used by scripts/build-sw.mjs (writes them into sw.js) and tests/pwa.test.mjs (checks sw.js is current).
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import { LAZY_FILES } from '../../js/core/load.js';
 import { KINGS_FILE } from '../../js/core/kings.js';
+import { METRICS_FILE } from '../../js/core/metrics.js';
+import { TEMPLES_FILE } from '../../js/core/temples.js';
 
 /** Every <link> and <script> tag in `html` as {tag, attrs}, attributes in any order and quoting. */
 export function headTags(html) {
@@ -43,7 +46,7 @@ export function precacheList(root) {
   const manifest = JSON.parse(readFileSync(join(root, 'manifest.webmanifest'), 'utf8'));
   const lazy = LAZY_DATA_DIRS.flatMap(d => (existsSync(join(root, d))
     ? readdirSync(join(root, d)).filter(f => f.endsWith('.json')).sort().map(f => `${d}/${f}`) : []));
-  const urls = [...pageUrls(html), ...manifest.icons.map(i => i.src), ...lazy, ...LAZY_FILES, KINGS_FILE];
+  const urls = [...pageUrls(html), ...manifest.icons.map(i => i.src), ...lazy, ...LAZY_FILES, KINGS_FILE, METRICS_FILE, TEMPLES_FILE];
   const local = ['./', ...new Set(urls.filter(u => !isRemote(u)))];
   const remote = [...new Set(urls.filter(u => isRemote(u) && isPinned(u)))];
   return { local, remote };

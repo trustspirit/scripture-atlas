@@ -18,7 +18,7 @@ import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }) }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -208,7 +208,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const searchLive = (s) => !!(s.queryLive && (s.query || '').trim());
 
   // ---------- the parts ----------
-  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList };
+  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc };
   const { prophetsBox, womenBox, spend } = createBoxes(ctx);
   const { renderStart, example } = createStart(ctx);
   const results = createResults(ctx, { list, example });
@@ -218,9 +218,12 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive'];
   // 'detail' is what this panel shows of it: the open journey's files, else the list boxes' text — detail
   // arriving for a place card leaves the list and the journey (and its video frames) alone
+  // F2 / F4: the journey's metrics and the temples file (search results) arriving draw it again too
   const detailKey = (state) => {
     const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
-    return j && journeyDetail ? journeyDetail(j).key : listDetail().key;
+    const m = j ? journeyMetrics(j) : null;
+    const extra = `|${m ? m.status : ''}|${templesDoc().status}`;
+    return (j && journeyDetail ? journeyDetail(j).key : listDetail().key) + extra;
   };
   let last = null;
   function render(state) {

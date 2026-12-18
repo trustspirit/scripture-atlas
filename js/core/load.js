@@ -98,3 +98,35 @@ export function createDetailLoader(ds, fetchJson) {
   };
 }
 
+
+/**
+ * Whole files fetched once on first need and kept as they are (F2 journey metrics, F4 temples): no merge into
+ * the dataset. get(path) → {status: 'idle' | 'pending' | 'ready' | 'failed', data}; ensure(path) starts the
+ * fetch (once; again after a failure) and resolves with the data. `onChange` runs when a file lands or fails,
+ * so the views that show it can draw again (js/main.js: act.detailArrived).
+ */
+export function createDocLoader(fetchJson, onChange = () => {}) {
+  const docs = new Map();
+  const get = (path) => docs.get(path) || { status: 'idle', data: null };
+  function ensure(path) {
+    const cur = docs.get(path);
+    if (cur && cur.promise && cur.status !== 'failed') return cur.promise;
+    const entry = { status: 'pending', data: null, promise: null };
+    entry.promise = Promise.resolve()
+      .then(() => fetchJson(path))
+      .then((data) => { entry.status = 'ready'; entry.data = data; onChange(path); return data; },
+        (err) => { entry.status = 'failed'; onChange(path); throw err; });
+    docs.set(path, entry);
+    return entry.promise;
+  }
+  return {
+    get: (path) => { const d = get(path); return { status: d.status, data: d.data }; },
+    ensure,
+    /** The file's state, fetching it first if no one has asked yet (a failure is fetched again only by ensure). */
+    need(path) {
+      if (get(path).status === 'idle') ensure(path).catch(() => {}); // the status says it failed
+      const d = get(path);
+      return { status: d.status, data: d.data };
+    },
+  };
+}

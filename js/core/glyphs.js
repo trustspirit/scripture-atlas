@@ -29,9 +29,15 @@ const wave = (y) => `M-9 ${y}q2.25 -3.4 4.5 0t4.5 0t4.5 0t4.5 0`;
 
 /**
  * Parts for a symbol key ("city-3", "mountain-2-t", …) or 'speck' (a place outside the open journey)
- * or 'focus' (the selected place). Each part: {d, fill?, stroke?, width?, dash?, rule?}.
+ * or 'focus' (the selected place) or 'mtemple' (a temple of today, F4). Each part: {d, fill?, stroke?, width?, dash?, rule?}.
  */
 export function symbolParts(key) {
+  // F4 a temple of today (the 「성전」 layer): the same in-house silhouette, small, engraved in ink on paper —
+  // an outline, so it never reads as a scripture place's filled temple symbol
+  if (key === 'mtemple') {
+    const d = templePath(0.72, 0, 1.4);
+    return [{ d, stroke: PAPER, width: 3.4, rule: 'evenodd' }, { d, fill: PAPER, stroke: INK, width: 1.15, rule: 'evenodd' }];
+  }
   if (key === 'speck') return [{ d: circle(2.2), fill: PAPER, stroke: SPECK, width: 1.1 }];
   if (key === 'focus') {
     return [

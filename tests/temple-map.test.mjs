@@ -1,0 +1,87 @@
+// F4 temple map, model side (js/core/temples.js): the ruler's year filter, the card's labels, the search,
+// and the whole-file loader both F2 and F4 use (js/core/load.js createDocLoader).
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { templeInRange, visibleTemples, templeOf, dedicationLabel, isRenovating, matchTemples, TEMPLES_FILE } from '../js/core/temples.js';
+import { searchResults } from '../js/core/search.js';
+import { buildIndex } from '../js/core/query.js';
+import { createDocLoader } from '../js/core/load.js';
+import { loadAllFromDisk } from './helpers.mjs';
+
+const doc = JSON.parse(readFileSync(new URL(`../${TEMPLES_FILE}`, import.meta.url), 'utf8'));
+const T = (year, extra = {}) => ({ id: `t${year}`, coord: [0, 0], dedicated: { date: `${year}-01-01`, year }, ...extra });
+
+test('year filter: shown when dedicated by the range end; every temple with no range', () => {
+  assert.equal(templeInRange(T(1877), null), true);
+  assert.equal(templeInRange(T(1877), [1800, 1877]), true);
+  assert.equal(templeInRange(T(1877), [1800, 1876]), false);
+  // the range start does not hide a temple dedicated before it (it still stands)
+  assert.equal(templeInRange(T(1877), [1900, 2000]), true);
+  assert.equal(templeInRange(T(2020), [-4000, 1836]), false);
+  assert.deepEqual(visibleTemples({ temples: [T(1877), T(1900), { ...T(1950), coord: null }] }, [0, 1890]).map(t => t.id), ['t1877']);
+  assert.deepEqual(visibleTemples(null, null), []);
+});
+
+test('year filter on the data: none in a scripture-era view; St. George first; renovations shown', () => {
+  assert.equal(visibleTemples(doc, [-2000, 100]).length, 0);
+  assert.equal(visibleTemples(doc, [1820, 1836]).length, 0, 'no temple before Kirtland (1836) in the data');
+  assert.deepEqual(visibleTemples(doc, [1830, 1877]).map(t => t.id), ['st-george-utah']);
+  assert.equal(visibleTemples(doc, null).length, doc.temples.length);
+  const all = visibleTemples(doc, null);
+  assert.equal(all.filter(isRenovating).length, 5, 'temples closed for renovation stay on the map');
+});
+
+test('card labels and lookup', () => {
+  assert.equal(dedicationLabel('1877-04-06'), '1877년 4월 6일');
+  assert.equal(dedicationLabel('2023-12-10'), '2023년 12월 10일');
+  assert.equal(dedicationLabel('bad'), '');
+  assert.equal(templeOf(doc, 'st-george-utah').nameKo, '유타 세인트조지 성전');
+  assert.equal(templeOf(doc, 'nope'), null);
+  assert.equal(templeOf(null, 'st-george-utah'), null);
+  assert.equal(isRenovating(templeOf(doc, 'manhattan-new-york')), true);
+  assert.equal(isRenovating(templeOf(doc, 'st-george-utah')), false);
+});
+
+test('search: temples answer by Korean, English or place name, whatever the filters; 「성전」 finds them all', async () => {
+  const has = (s, q) => typeof s === 'string' && s.toLowerCase().includes(q);
+  assert.equal(matchTemples(doc, '성전', has).length, doc.temples.length);
+  assert.ok(matchTemples(doc, '세인트조지', has).some(t => t.id === 'st-george-utah'));
+  assert.deepEqual(matchTemples(doc, 'st. george utah temple', has).map(t => t.id), ['st-george-utah']);
+  assert.ok(matchTemples(doc, 'seoul', has).some(t => t.id === 'seoul-korea'));
+  assert.deepEqual(matchTemples(null, '성전', has), []);
+
+  const ds = loadAllFromDisk('.');
+  const index = buildIndex(ds);
+  // only the Old Testament on and a scripture-era range: a temple is still found
+  const state = { query: '서울', collections: new Set(['ot']), yearRange: [-1000, -500] };
+  const rows = searchResults(index, ds, state, { temples: doc });
+  const t = rows.find(r => r.type === 'temple');
+  assert.ok(t, 'a temple row');
+  assert.equal(t.templeId, 'seoul-korea');
+  assert.match(t.meta, /헌납/);
+  // without the file loaded there are no temple rows
+  assert.equal(searchResults(index, ds, state).filter(r => r.type === 'temple').length, 0);
+});
+
+test('createDocLoader: one fetch, statuses, a failure fetched again by ensure', async () => {
+  let calls = 0;
+  let fail = true;
+  const changes = [];
+  const docs = createDocLoader(async (p) => { calls++; if (p === 'bad' && fail) throw new Error('x'); return { p }; }, (p) => changes.push(p));
+  assert.deepEqual(docs.get('a'), { status: 'idle', data: null });
+  assert.equal(docs.need('a').status, 'pending');
+  docs.need('a');
+  await docs.ensure('a');
+  assert.equal(calls, 1);
+  assert.deepEqual(docs.get('a'), { status: 'ready', data: { p: 'a' } });
+  docs.need('bad');
+  await new Promise(r => setTimeout(r, 0));
+  assert.equal(docs.get('bad').status, 'failed');
+  docs.need('bad'); // need does not retry a failure on its own
+  assert.equal(calls, 2);
+  fail = false;
+  await docs.ensure('bad');
+  assert.equal(docs.get('bad').status, 'ready');
+  assert.deepEqual(changes, ['a', 'bad', 'bad']);
+});

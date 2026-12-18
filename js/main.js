@@ -1,4 +1,6 @@
-import { loadCore, createDetailLoader, DATA_FILES } from './core/load.js';
+import { loadCore, createDetailLoader, createDocLoader, DATA_FILES } from './core/load.js';
+import { METRICS_FILE, journeyMetricsOf } from './core/metrics.js';
+import { TEMPLES_FILE, templeOf } from './core/temples.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
 import { createMap, setSatellite, setPlaces, setSelectedPlace, mountChrome } from './map/facade.js';
@@ -25,6 +27,7 @@ import { mountOfflineNote } from './ui/offline.js';
 import { mountListDrawer } from './ui/listdrawer.js';
 import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
+import { renderTempleCard, mountTempleLayer, templesRemembered } from './ui/temple.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -67,9 +70,10 @@ async function boot() {
   const INTRO_KEY = 'scripture-atlas.intro.v1';
   let introSeen = false;
   try { introSeen = localStorage.getItem(INTRO_KEY) === '1'; } catch { /* private mode */ }
-  const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && fromHash.surface !== 'schematic';
+  const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && !fromHash.selectedTempleId && fromHash.surface !== 'schematic';
   const store = createStore(
-    { ...initialState(ds), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
+    // F4: the 「성전」 layer as the reader left it (or on for a #temple= link)
+    { ...initialState(ds), temples: templesRemembered(), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
     { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
   );
   const { act } = store;
@@ -96,6 +100,15 @@ async function boot() {
   const detailKey = (paths) => `${loader.status(paths)}:${loader.doneCount(paths)}`;
   const detailOf = (paths) => ({ status: need(paths), key: detailKey(paths), retry: () => { loader.retry(paths).catch(() => {}); need(paths); bump(); } });
   const journeyDetail = (j) => detailOf(journeyFiles(files, j));
+  // F2 / F4: whole files fetched on first need (journey metrics with the first journey opened, temples with
+  // the 「성전」 layer, a temple card or the search); each landing draws the views that show it again
+  const docs = createDocLoader(fetchJson, () => bump());
+  const journeyMetrics = (j) => {
+    if (!j || isSchematicJourney(j)) return null;
+    const d = docs.need(METRICS_FILE);
+    return { status: d.status, entry: d.status === 'ready' ? journeyMetricsOf(d.data, j.id) : null };
+  };
+  const templesDoc = () => docs.get(TEMPLES_FILE);
   const LIST_FILES = [...DATA_FILES.prophets, ...DATA_FILES.women];
   // {status, key} with no fetch: that starts after the first frame
   const listDetail = () => ({ status: loader.status(LIST_FILES), key: detailKey(LIST_FILES) });
@@ -167,7 +180,7 @@ async function boot() {
   back.setList(listDrawer);
   back.setPop(kingsLayer(back.sync)); // F1: a name's popover in a card is one Back entry
   listDrawer.setOnToggle(back.sync);
-  browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open() });
+  browse = renderBrowse($('index'), ds, index, store, { map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc });
   renderRuler($('ruler'), ds, index, store);
   {
     // the list part of the index moves into the drawer on phones, back above the journey detail elsewhere
@@ -190,7 +203,7 @@ async function boot() {
   // drawer that holds it. Deep links (#place, #journey, #view) leave the map full-screen.
   // The check runs again on that frame: a link that arrived meanwhile (a hash change while the page booted)
   // has opened a card or a journey, and the drawer must not cover it — `intro` alone stays true for a card.
-  const startScreen = (s) => s.intro && !s.selectedPlaceId && !s.selectedJourneyId && s.surface === 'map' && !/[#&](place|journey|view|hymn|saints)=/.test(location.hash);
+  const startScreen = (s) => s.intro && !s.selectedPlaceId && !s.selectedJourneyId && !s.selectedTempleId && s.surface === 'map' && !/[#&](place|journey|view|hymn|saints|temple)=/.test(location.hash);
   if (isMobile() && startScreen(store.get())) requestAnimationFrame(() => { if (isMobile() && startScreen(store.get())) listDrawer.open(); });
 
   // ---------- mobile sheet: grab handle, then the same panels as desktop (the list is in the drawer) ----------
@@ -206,7 +219,7 @@ async function boot() {
   $('ruler').classList.add('peek-end');
   mountSheet({ sheet, grab, topbar: $('topbar') });
   // The layers button sits in the top bar; on phones it floats over the map, top right.
-  const layers = createLayers({ store, map, places: ds.places, index });
+  const layers = createLayers({ store, map, places: ds.places, index, templesDoc });
   mountResponsive(layersSlot, [[layers, $('map-tools')]]);
 
   // ---------- map ----------
@@ -300,7 +313,24 @@ async function boot() {
     }
     scrollCardTo(f);
   });
+  // F4: a temple card takes the drawer when one is open (a place card and a temple card never show together)
+  let lastTemple = null;
+  function renderTempleDrawer(state) {
+    const doc = templesDoc();
+    const key = `${state.selectedTempleId}|${doc.status}`;
+    if (key === lastTemple) return;
+    lastTemple = key;
+    renderTempleCard(drawer, {
+      temple: doc.status === 'ready' ? templeOf(doc.data, state.selectedTempleId) : null,
+      doc, store, retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}),
+    });
+    const card = drawer.querySelector('.drawer__card');
+    if (card) card.scrollTop = 0;
+    if (isMobile() && getSheet() === 'peek') setSheet('half');
+  }
   function renderDrawer(state) {
+    if (state.selectedTempleId && !state.selectedPlaceId) { lastDetail = null; renderTempleDrawer(state); return; }
+    lastTemple = null;
     const keys = DETAIL_KEYS.map(k => (k === 'detail' ? detailKey(cardFiles(state)) : state[k]));
     if (lastDetail && keys.every((v, i) => v === lastDetail[i])) {
       if (state.selectedPlaceId && state.cardFocus !== focusLive && state.cardFocus) scrollToFocus(state, detailOf(cardFiles(state)).status);
@@ -332,9 +362,21 @@ async function boot() {
   store.subscribe(renderDrawer);
   renderDrawer(store.get());
 
+  // ---------- F4 temples ----------
+  // a temple opened from a link, the search or Back comes to the middle of the free map
+  const showTemple = (t) => {
+    if (store.get().surface !== 'map') return false;
+    const ease = () => map.easeTo(freeCamera({ center: t.coord, zoom: Math.max(map.getZoom(), 6), duration: map.atlasLoaded ? 600 : 0 }, mapPadding()));
+    ease();
+    // phones: the card's sheet is still rising; frame it again in the map it leaves free
+    if (isMobile()) addEventListener('sheet:snap', () => { if (store.get().selectedTempleId === t.id) ease(); }, { once: true });
+    return true;
+  };
+  mountTempleLayer({ store, map, docs, file: TEMPLES_FILE, show: showTemple });
+
   // ---------- Book of Mormon schematic (SVG, not a map) ----------
   const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store }) : null;
-  renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch, journeyDetail });
+  renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch, journeyDetail, journeyMetrics });
   if (schematicView) {
     const SCH_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'view', 'collections', 'yearRange', 'query', 'queryLive', 'bridge'];
     let lastSch = null;
@@ -389,7 +431,9 @@ async function boot() {
     if (cam) map.easeTo(freeCamera({ ...cam, duration }, mapPadding()));
   }
   addEventListener('hashchange', () => {
-    const { placeId, journeyId } = parseHash(location.hash);
+    const { placeId, journeyId, templeId } = parseHash(location.hash);
+    // F4 a #temple= link typed in: its card (the layer brings it into view once the file is in)
+    if (templeId && !placeId && !journeyId) { if (store.get().selectedTempleId !== templeId) act.templeFromLink(templeId); return; }
     if (!placeId || journeyId || !index.placeById.has(placeId)) return;
     if (store.get().selectedPlaceId !== placeId) act.placeFromLink(placeId);
     // before the first load the startup framing below shows the selected place
@@ -402,6 +446,13 @@ async function boot() {
     // A journey picked before the style finished loading has already framed the map.
     const s = store.get();
     if (s.selectedJourneyId) return;
+    // a #temple= link: framed by the temple layer once its file is in (ui/temple.js)
+    if (s.selectedTempleId && !s.selectedPlaceId) {
+      const d = templesDoc();
+      const t = d.status === 'ready' ? templeOf(d.data, s.selectedTempleId) : null;
+      if (t) map.easeTo(freeCamera({ center: t.coord, zoom: Math.max(map.getZoom(), 6), duration: 0 }, mapPadding()));
+      return;
+    }
     if (s.selectedPlaceId && placeCamera(index.placeById.get(s.selectedPlaceId))) { showLinkedPlace(s.selectedPlaceId, 0); return; }
     if (s.selectedPlaceId) return;
     map.fitBounds([[20, 27.5], [48.5, 41.5]], { padding: mapPadding(16), duration: 0 });

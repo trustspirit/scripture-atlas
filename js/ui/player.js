@@ -1,3 +1,5 @@
+import { legFrom, kmLabel, STRAIGHT_LINE_NOTE } from '../core/metrics.js';
+import { profileEl } from './profile.js';
 import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
 import { formatYear } from '../core/commons.js';
@@ -32,7 +34,7 @@ const isActivatable = (t) => !!t && (['BUTTON', 'A', 'SUMMARY'].includes(t.tagNa
  * route turns grey and the part reached so far is drawn in colour, the current stop ringed.
  * Driven by store.selectedJourneyId / step / player.
  */
-export function renderPlayer(root, ds, index, store, map, { schematic = null, sch = null, journeyDetail = null } = {}) {
+export function renderPlayer(root, ds, index, store, map, { schematic = null, sch = null, journeyDetail = null, journeyMetrics = () => null } = {}) {
   const eventById = new Map(ds.events.map(e => [e.id, e]));
   const colorById = new Map(ds.collections.map(c => [c.id, c.color]));
   const { act } = store;
@@ -53,7 +55,9 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   // Last stop of a journey that crosses the sea (Lehi, …): it continues on the Book of Mormon schematic.
   const bridgeBtn = el('button', { class: 'now__bridge', type: 'button' }, [el('span', { text: '바다를 건너 — 개략도에서 이어 보기 →' })]);
   const photoSlot = el('div', { class: 'now__photo' });
-  const text = el('div', { class: 'now__text' }, [warn, evTitle, noteEl, quoteEl, refsEl, certEl, cardBtn]);
+  // F2: the journey's elevation profile, the current stop marked (filled in by renderNow)
+  const profSlot = el('div', { class: 'now__prof' });
+  const text = el('div', { class: 'now__text' }, [warn, evTitle, noteEl, quoteEl, refsEl, certEl, profSlot, cardBtn]);
   // Head (which stop, from where): on phones it is what the peeking sheet shows above the controls.
   // The route legend and note sit in the head too (on phones: visible at peek), not over the map.
   const keySlot = el('div', { class: 'now__key' });
@@ -273,7 +277,15 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const word = step > 0 ? legHowKo(journey.stops[step - 1]) : '';
     const how = word ? ` ${word}` : '';
     const from = step > 0 ? journey.stops[step - 1] : null;
-    const legNote = from ? [from.duration, from.legNote].filter(Boolean).join(' · ') : '';
+    // F2: the leg just travelled, measured (약 n km, 직선 거리 기준)
+    const m = journeyMetrics(journey);
+    const entry = m && m.entry;
+    const leg = from ? legFrom(entry, step - 1) : null;
+    const legKm = leg ? [kmLabel(leg.km), leg.straightLine ? STRAIGHT_LINE_NOTE : ''].filter(Boolean).join(' ') : '';
+    const legNote = from ? [legKm, from.duration, from.legNote].filter(Boolean).join(' · ') : '';
+    const prof = entry ? profileEl(entry, journey.stops.length, step) : null;
+    profSlot.replaceChildren(...(prof ? [prof] : []));
+    profSlot.hidden = !prof;
     kicker.textContent = step === 0 ? '출발' : `${prev ? prev.nameKo : ''}에서${how} 이동${legNote ? ` · ${legNote}` : ''}${step === last ? ' · 도착' : ''}`;
     warn.textContent = journey.certainty === 'probable' && journey.collection === 'bom' ? PROBABLE_JOURNEY_NOTE : '';
     quoteEl.replaceChildren(...(from && from.legQuote ? [el('span', { text: `“${from.legQuote}” ` }), from.legRef ? refEl(from.legRef) : null].filter(Boolean) : []));

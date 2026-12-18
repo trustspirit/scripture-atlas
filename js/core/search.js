@@ -6,9 +6,10 @@ import { placeItems, includesAtBoundary, hymnNumberLabel, hymnNumberKeys, listed
 import { formatYear } from './commons.js';
 import { normalizeQuery, refMatches } from './aliases.js';
 import { scriptureUrl } from './refs.js';
+import { matchTemples, dedicationLabel } from './temples.js';
 
-export const RESULT_TYPES = ['place', 'journey', 'event', 'saints', 'hymn'];
-export const TYPE_KO = { place: '장소', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가' };
+export const RESULT_TYPES = ['place', 'journey', 'event', 'saints', 'hymn', 'temple'];
+export const TYPE_KO = { place: '장소', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가', temple: '성전' };
 
 const HYMN_NUMBER = /^\d+(장|번)$/;
 const inRange = (year, range) => !range || !year || (year[0] <= range[1] && year[1] >= range[0]);
@@ -17,14 +18,17 @@ const has = (s, q) => typeof s === 'string' && includesAtBoundary(s.toLowerCase(
 const rank = (title, q) => (String(title).toLowerCase().startsWith(q) || String(title).toLowerCase().includes(` ${q}`) ? 0 : 1);
 
 /**
- * Results for `state.query`: [{type, id, title, meta, collection, placeId?, journeyId?, url?, focus?}], places first,
- * then journeys, events, 「성도들」 chapters and hymns (hymns before chapters for a bare "30장" / "1009번"); within a type, titles that start with the query first.
+ * Results for `state.query`: [{type, id, title, meta, collection, placeId?, journeyId?, templeId?, coord?, url?, focus?}],
+ * places first, then journeys, events, 「성도들」 chapters, hymns (hymns before chapters for a bare "30장" /
+ * "1009번") and temples (F4: `temples` is data/temples.json once loaded; every temple answers, whatever the
+ * eras and the ruler show — picking one switches the 「성전」 layer on); within a type, titles that start with
+ * the query first.
  */
-export function searchResults(index, ds, state, { limit = 40 } = {}) {
+export function searchResults(index, ds, state, { limit = 40, temples = null } = {}) {
   const q = normalizeQuery(state.query);
   if (!q) return [];
   const on = (c) => state.collections.has(c);
-  const out = { place: [], journey: [], event: [], saints: [], hymn: [] };
+  const out = { place: [], journey: [], event: [], saints: [], hymn: [], temple: [] };
   // refs a journey carries: its own, its stops' and its stop events' (교성 103 finds 시온 진영)
   const eventById = new Map(ds.events.map(e => [e.id, e]));
   const journeyRefs = (j) => [...(j.refs || []), ...j.stops.flatMap(s => [...(s.refs || []), ...((eventById.get(s.eventId) || {}).refs || [])])];
@@ -89,6 +93,13 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
     out.hymn.push({
       type: 'hymn', id: h.id, placeId: host.placeId, url: h.url || null, title: h.titleKo,
       meta: [hymnNumberLabel(h), h.titleEn, where(host)].filter(Boolean).join(' · '), collection: host.era, focus: { kind: 'hymn', id: h.id },
+    });
+  }
+  for (const t of matchTemples(temples, q, has)) {
+    out.temple.push({
+      type: 'temple', id: t.id, templeId: t.id, coord: t.coord, title: t.nameKo,
+      meta: [t.locationKo, dedicationLabel(t.dedicated.date) ? `${dedicationLabel(t.dedicated.date)} 헌납` : null].filter(Boolean).join(' · '),
+      collection: 'history',
     });
   }
   const list = [];

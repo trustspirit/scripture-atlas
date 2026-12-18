@@ -190,10 +190,14 @@ test('closeInnermost: card, then player, then journey, then the schematic; null 
 test('restoreHistory: the snapshot; the step resets only for another journey', () => {
   const s = { ...base, selectedJourneyId: 'j', step: 4 };
   assert.deepEqual(A.restoreHistory(s, { surface: 'map', journey: 'j', player: 1 }, { placeId: null, journeyId: 'j', bridge: null }), {
-    surface: 'map', selectedPlaceId: null, selectedJourneyId: 'j', player: true, bridge: null,
+    surface: 'map', selectedPlaceId: null, selectedTempleId: null, selectedJourneyId: 'j', player: true, bridge: null,
   });
   assert.deepEqual(A.restoreHistory(s, { surface: 'schematic', journey: null, place: 'z' }, { placeId: 'z', journeyId: null, bridge: 'b' }), {
-    surface: 'schematic', selectedPlaceId: 'z', selectedJourneyId: null, player: false, step: 0, bridge: 'b',
+    surface: 'schematic', selectedPlaceId: 'z', selectedTempleId: null, selectedJourneyId: null, player: false, step: 0, bridge: 'b',
+  });
+  // F4: a temple card comes back with its layer
+  assert.deepEqual(A.restoreHistory(base, { surface: 'map', journey: null, temple: 't' }, { placeId: null, journeyId: null, bridge: null, templeId: 't' }), {
+    surface: 'map', selectedPlaceId: null, selectedTempleId: 't', temples: true, selectedJourneyId: null, player: false, bridge: null,
   });
 });
 
@@ -244,6 +248,49 @@ test('map layers', () => {
   assert.deepEqual(A.setSatellite(base, true), { satellite: true });
   assert.deepEqual(A.setEras(base, false), { eras: false });
   assert.deepEqual(A.setEraChoice(base, 'auto'), { eraChoice: 'auto' });
+});
+
+// ---------- temples (F4) ----------
+
+test('temples: the 「성전」 switch; off closes an open temple card', () => {
+  assert.equal(base.temples, false);
+  assert.equal(base.selectedTempleId, null);
+  assert.deepEqual(A.setTemples(base, true), { temples: true });
+  assert.deepEqual(A.setTemples({ ...base, temples: true, selectedTempleId: 't' }, false), { temples: false, selectedTempleId: null });
+});
+
+test('temples: a card from the map, the search, a link; closeTemple', () => {
+  assert.deepEqual(A.templeFromMap(base, 't'), { selectedTempleId: 't', selectedPlaceId: null, player: false });
+  assert.deepEqual(A.templeFromSearch(base, 't'), { surface: 'map', temples: true, selectedTempleId: 't', selectedPlaceId: null, queryLive: false });
+  assert.deepEqual(A.templeFromSearch({ ...base, player: true }, 't'), { surface: 'map', temples: true, selectedTempleId: 't', selectedPlaceId: null, queryLive: false, player: false });
+  assert.deepEqual(A.templeFromLink(base, 't'), { surface: 'map', temples: true, selectedTempleId: 't', selectedPlaceId: null, player: false });
+  assert.deepEqual(A.closeTemple(base), { selectedTempleId: null });
+});
+
+test('temples: Escape closes the temple card first', () => {
+  assert.deepEqual(A.closeInnermost({ ...base, selectedTempleId: 't', selectedJourneyId: 'j' }), { selectedTempleId: null });
+});
+
+test('rule: a temple card and a place card share the drawer; a journey pick and the schematic close a temple card', () => {
+  const { store, act } = app({ temples: true });
+  act.templeFromMap('st-george-utah');
+  assert.equal(store.get().selectedTempleId, 'st-george-utah');
+  act.placeFromMap('jerusalem');
+  assert.deepEqual([store.get().selectedPlaceId, store.get().selectedTempleId], ['jerusalem', null]);
+  act.templeFromMap('st-george-utah');
+  assert.deepEqual([store.get().selectedPlaceId, store.get().selectedTempleId], [null, 'st-george-utah']);
+  act.openJourney('paul-journey-1');
+  assert.equal(store.get().selectedTempleId, null);
+  act.templeFromMap('st-george-utah');
+  assert.equal(store.get().selectedJourneyId, 'paul-journey-1', 'a temple picked over a journey keeps the journey');
+  act.showSchematic();
+  assert.equal(store.get().selectedTempleId, null);
+  // a search pick over the schematic comes back to the map with its card
+  act.templeFromSearch('seoul-korea');
+  assert.deepEqual([store.get().surface, store.get().selectedTempleId, store.get().temples], ['map', 'seoul-korea', true]);
+  // the switch through the store
+  act.setTemples(false);
+  assert.equal(store.get().temples, false);
 });
 
 test('detailArrived bumps the counter', () => {

@@ -53,7 +53,7 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
     curBridge = s.bridge || null;
     curDup = false;
   }
-  const snapUrl = (snap) => hashFor({ surface: snap.surface, selectedJourneyId: snap.journey, selectedPlaceId: snap.place })
+  const snapUrl = (snap) => hashFor({ surface: snap.surface, selectedJourneyId: snap.journey, selectedPlaceId: snap.place, selectedTempleId: snap.temple || null })
     || `${location.pathname}${location.search}`;
 
   /**
@@ -145,6 +145,8 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
       act.restoreHistory(snap, {
         placeId: snap.place && index.placeById.has(snap.place) ? snap.place : null,
         journeyId: snap.journey && index.journeyById.has(snap.journey) ? snap.journey : null,
+        // a temple id unknown to the file is dropped by the card once the file is in (main.js)
+        templeId: snap.temple && !snap.place ? snap.temple : null,
         bridge: bridgeFromHistory(st, snap.surface, sch),
       });
       act.settleView(ctx);
@@ -185,7 +187,8 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
       const found = linkFilters(h.placeId ? { ...h, hymnId: null, saintsId: null } : h, index, store.get(), collectionIds);
       linked = found.link;
       if (found.filters) act.filtersFromLink(found.filters);
-      snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place: h.placeId || (linked ? linked.placeId : null) };
+      const place = h.placeId || (linked ? linked.placeId : null);
+      snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place, temple: place ? null : h.templeId };
       trail = [...trail, depthOf(snap)];
     }
     apply(snap, st);

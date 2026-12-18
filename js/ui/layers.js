@@ -5,6 +5,7 @@ import { googleSatelliteUrl, formatYear } from '../core/commons.js';
 import { legendRows } from '../core/symbols.js';
 import { ERA_OVERLAY_URL, AUTO, activeEra } from '../core/overlays.js';
 import { symbolParts, SYMBOL_BOX } from '../core/glyphs.js';
+import { visibleTemples } from '../core/temples.js';
 import { setEraOverlay } from '../map/facade.js';
 import { el, svgEl } from './dom.js';
 
@@ -114,7 +115,39 @@ function eraSection({ store, map, index }) {
   return [el('p', { class: 'layers__h', text: '시대 경계' }), toggle, pick, key, note];
 }
 
-export function createLayers({ store, map, places, index }) {
+/**
+ * F4 the 「성전」 switch: today's dedicated temples on the map, those dedicated by the ruler's last year.
+ * `templesDoc()` is data/temples.json's {status, data} (main.js loads it when the switch goes on).
+ */
+function templeSection({ store, templesDoc }) {
+  const { act } = store;
+  const box = el('input', { type: 'checkbox', class: 'layers__cb', id: 'temple-toggle' });
+  const toggle = el('label', { class: 'layers__chk', for: 'temple-toggle' }, [box, symbolSvg('mtemple'), el('span', { text: '성전' })]);
+  const note = el('p', { class: 'legend__note temple-note' });
+  box.addEventListener('change', () => act.setTemples(box.checked));
+  let last = '';
+  function render(s) {
+    box.checked = !!s.temples;
+    const doc = templesDoc();
+    let text;
+    if (!s.temples) text = '오늘날 헌납된 성전을 지도에 표시합니다. 눈금자의 연대 끝 해까지 헌납된 성전만 보입니다.';
+    else if (doc.status === 'failed') text = '성전 목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 켜 주세요.';
+    else if (doc.status !== 'ready') text = '성전 목록을 불러오는 중…';
+    else {
+      const all = doc.data.temples.length;
+      const shown = visibleTemples(doc.data, s.yearRange).length;
+      text = s.yearRange
+        ? `헌납된 성전 ${all}곳 가운데 ${s.yearRange[1]}년까지 헌납된 ${shown}곳을 표시합니다.`
+        : `헌납된 성전 ${all}곳 (개보수 중 포함, ${doc.data.asOf} 기준). 연대를 좁히면 그 끝 해까지 헌납된 성전만 보입니다.`;
+    }
+    if (text !== last) { last = text; note.textContent = text; }
+  }
+  store.subscribe(render);
+  render(store.get());
+  return [el('p', { class: 'layers__h', text: '성전' }), toggle, note];
+}
+
+export function createLayers({ store, map, places, index, templesDoc = () => ({ status: 'idle', data: null }) }) {
   const { act } = store;
   const label = el('span', { class: 'layers__t' });
   const btn = el('button', { class: 'layers__btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'layers-panel' }, [LAYERS_ICON(), label]);
@@ -127,10 +160,11 @@ export function createLayers({ store, map, places, index }) {
   for (const ev of ['click', 'focus', 'pointerenter']) google.addEventListener(ev, refresh);
 
   const legend = el('ul', { class: 'legend', 'aria-label': '기호' }, legendRows(places).map(r => el('li', { class: 'legend__r' }, [symbolSvg(r.key), el('span', { text: r.label })])));
-  const panel = el('div', { class: 'layers__pop', id: 'layers-panel', role: 'group', 'aria-label': '바탕 지도, 시대 경계와 기호', hidden: true }, [
+  const panel = el('div', { class: 'layers__pop', id: 'layers-panel', role: 'group', 'aria-label': '바탕 지도, 시대 경계, 성전과 기호', hidden: true }, [
     el('p', { class: 'layers__h', text: '바탕 지도' }),
     el('div', { class: 'layers__seg', role: 'group', 'aria-label': '바탕 지도' }, [terrainBtn, satBtn]),
     ...eraSection({ store, map, index }),
+    ...templeSection({ store, templesDoc }),
     el('p', { class: 'layers__h', text: '기호' }),
     legend,
     el('p', { class: 'legend__note', text: '기호 크기는 사건과 정거장 수에 따릅니다. 선 색은 경전·교회 역사 구분이며, 교리와 성약은 교회 역사에 들어 있습니다.' }),

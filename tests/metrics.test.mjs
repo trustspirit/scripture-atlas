@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import {
   haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY,
 } from '../scripts/lib/metrics-build.mjs';
-import { journeyMetricsOf, kmLabel, climbLabel } from '../js/core/metrics.js';
+import { journeyMetricsOf, kmLabel, climbLabel, legFrom, legLabel, totalLabel, stopKm, profileShape, elevationAt, STRAIGHT_LINE_NOTE } from '../js/core/metrics.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
 const near = (a, b, eps, msg) => assert.ok(Math.abs(a - b) <= eps, `${msg ?? ''} ${a} vs ${b}`);
@@ -133,4 +133,67 @@ test('data/journey-metrics.json: every mapped journey, no schematic, compact pro
   for (const j of journeys.values()) {
     if (j.view === 'schematic') assert.ok(!(j.id in doc.journeys), `${j.id} schematic`);
   }
+});
+
+// ---------- the card side (F2 UI) ----------
+
+const ui = JSON.parse(readFileSync(new URL('../data/journey-metrics.json', import.meta.url), 'utf8'));
+const E = {
+  totalKm: 1234.4, pathKm: 1300, ascent: 900, descent: 400, minM: 10, maxM: 510,
+  legs: [
+    { from: 0, to: 1, km: 924.9, pathKm: 989.5, atKm: 0, ascent: 660, descent: 300, straightLine: true },
+    { from: 1, to: 2, km: 8.44, pathKm: 8.5, atKm: 989.5, ascent: 0, descent: 40 },
+    { from: 3, to: 4, km: 302, pathKm: 302, atKm: 998, ascent: 240, descent: 60 },
+  ],
+  profile: [[0, 10], [500, 510], [1000, 210], [1300, 110]],
+};
+
+test('card labels: total, per-leg distance and climb, straight-line legs', () => {
+  assert.equal(totalLabel(E), '총 약 1,234 km');
+  assert.equal(totalLabel(null), '');
+  assert.equal(legLabel(E, 0), `다음 정거장까지 약 925 km · 약 ↑660 m · ${STRAIGHT_LINE_NOTE}`);
+  assert.equal(legLabel(E, 1), '다음 정거장까지 약 8.4 km', 'no climb: the distance alone');
+  assert.equal(legLabel(E, 2), '', 'a stop no measured leg leaves');
+  assert.equal(legLabel(null, 0), '');
+  assert.equal(legFrom(E, 3).to, 4);
+});
+
+test('card labels on the data: every metrics journey has a total; BoM schematic journeys have none', async () => {
+  const ds = loadAllFromDisk('.');
+  for (const j of ds.journeys) {
+    const e = journeyMetricsOf(ui, j.id);
+    if (j.view === 'schematic') { assert.equal(e, null, j.id); continue; }
+    if (!e) continue;
+    assert.match(totalLabel(e), /^총 약 [\d,.]+ km$/, j.id);
+    for (const leg of e.legs) {
+      assert.ok(j.stops[leg.from] && j.stops[leg.to], `${j.id} leg ${leg.from}`);
+      assert.match(legLabel(e, leg.from), /^다음 정거장까지 약 [\d,.]+ km/, `${j.id} ${leg.from}`);
+      assert.equal(legLabel(e, leg.from).endsWith(STRAIGHT_LINE_NOTE), !!leg.straightLine);
+    }
+  }
+  assert.match(legLabel(journeyMetricsOf(ui, 'ot-abraham'), 0), /직선 거리 기준$/);
+});
+
+test('profile: stop positions, the line in its box, elevation read off the line', () => {
+  assert.equal(stopKm(E, 0), 0);
+  assert.equal(stopKm(E, 1), 989.5);
+  assert.equal(stopKm(E, 2), 998, 'the end of the leg that reaches it');
+  assert.equal(stopKm(E, 4), 1300);
+  assert.equal(stopKm(E, 5), null);
+  const s = profileShape(E, { w: 100, h: 50, pad: 0 });
+  assert.equal(s.minM, 10);
+  assert.equal(s.maxM, 510);
+  assert.equal(s.x(0), 0);
+  assert.equal(s.x(1300), 100);
+  assert.equal(s.y(10), 50);
+  assert.equal(s.y(510), 0);
+  assert.match(s.d, /^M0 50L38\.5 0L76\.9 30L100 40$/);
+  // a flat journey still spans 100 m: it reads flat, not as a cliff
+  const flat = profileShape({ profile: [[0, 5], [10, 15]] }, { w: 10, h: 100, pad: 0 });
+  assert.equal(flat.y(15), 90);
+  assert.equal(profileShape({ profile: [[0, 1]] }, { w: 10, h: 10 }), null);
+  assert.equal(elevationAt(E, 250), 260);
+  assert.equal(elevationAt(E, -5), 10);
+  assert.equal(elevationAt(E, 9999), 110);
+  assert.equal(elevationAt(null, 1), null);
 });

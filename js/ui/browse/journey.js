@@ -3,7 +3,9 @@
 import { relatedJourneys } from '../../core/query.js';
 import { formatYear } from '../../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../../core/journey.js';
-import { journeyTotals } from '../../core/totals.js';
+import { journeyTotals, LINE_KM_PREFIX } from '../../core/totals.js';
+import { legLabel, totalLabel, climbLabel, STRAIGHT_LINE_NOTE } from '../../core/metrics.js';
+import { profileEl } from '../profile.js';
 import { isSchematicJourney, nodeOf } from '../../core/schematic.js';
 import { notCited } from '../../core/related.js';
 import { el, detailNote } from '../dom.js';
@@ -22,9 +24,27 @@ function legText(stop, isLast) {
 }
 
 /** `jd` is the detail's element; `inDrawer()` says the list lives in the phone drawer. Returns {render, clear}. */
-export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetail, openList }, { jd, inDrawer }) {
+export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetail, openList, journeyMetrics = () => null }, { jd, inDrawer }) {
   // ---------- journey detail ----------
-  function stopRow(j, i, state, color) {
+  /**
+   * F2 distance and elevation under the summary: 「총 약 n km」, the climb, a note when some legs are measured
+   * in a straight line, and the elevation profile (the current stop marked while stepped or played). Nothing
+   * for a journey with no metrics (the Book of Mormon schematic).
+   */
+  function metricsEl(j, entry, state) {
+    if (!entry) return null;
+    const current = state.player || state.step > 0 ? state.step : null;
+    return el('div', { class: 'jd-km' }, [
+      el('p', { class: 'jd-km__t' }, [
+        el('b', { class: 'num', text: totalLabel(entry) }),
+        climbLabel(entry.ascent, entry.descent) ? el('span', { class: 'num', text: climbLabel(entry.ascent, entry.descent) }) : null,
+        entry.straightLineLegs ? el('span', { class: 'jd-km__note', text: `${entry.straightLineLegs}개 구간은 ${STRAIGHT_LINE_NOTE}` }) : null,
+      ]),
+      profileEl(entry, j.stops.length, current),
+    ]);
+  }
+
+  function stopRow(j, i, state, color, entry = null) {
     const stop = j.stops[i];
     const place = index.placeById.get(stop.placeId);
     const last = j.stops.length - 1;
@@ -45,6 +65,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
         ]),
         stop.note ? el('span', { class: 'stop__nt', text: stop.note }) : null,
         legText(stop, i === last) ? el('span', { class: 'stop__leg', text: legText(stop, i === last) }) : null,
+        legLabel(entry, i) ? el('span', { class: 'stop__km num', text: legLabel(entry, i) }) : null,
       ]),
     ]);
     b.addEventListener('click', () => {
@@ -69,6 +90,8 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
     const play = el('button', { class: 'jd__play', type: 'button' }, [icon('play'), el('span', { text: '여정 재생' })]);
     play.addEventListener('click', () => act.openPlayer());
     const segs = journeySegments(j, index.placeById);
+    const metrics = journeyMetrics(j);
+    const entry = metrics && metrics.entry;
     // route legend + note: in the header (seen without scrolling; on phones at peek), not over the map
     const key = routeKeyEl(routeKey(j, segs), color);
     const srcEl = sourceGroupsEl(j.sources, 'd-sources');
@@ -97,7 +120,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
       sourceGroupsEl(a.sources, 'd-sources'),
     ]));
     const body = [
-      el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color))),
+      el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color, entry))),
       alts.length ? jsec('다른 학설 경로', '다른 학설', alts.length, alts) : null,
       alsoTold.length ? jsec('함께 보기', '함께 보기', alsoTold.length, alsoTold) : null,
       vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
@@ -121,8 +144,10 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
       // stop count, then the approximate length of the drawn route and the documented duration
       el('div', { class: 'jd__meta' }, [
         el('span', { text: `${j.stops.length}곳` }),
-        ...journeyTotals(j, segs).map(t => el('span', { class: 'num', text: t })),
+        // with F2 metrics the measured total below stands for the drawn line's length
+        ...journeyTotals(j, segs).filter(t => !(entry && t.startsWith(LINE_KM_PREFIX))).map(t => el('span', { class: 'num', text: t })),
       ]),
+      metricsEl(j, entry, state),
       play,
       // sources, videos and links arrive with the journey's own file (js/core/lazy.js)
       detailNote(journeyDetail && journeyDetail(j)),

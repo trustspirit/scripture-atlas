@@ -52,7 +52,7 @@ export function linkedCollections(params) {
 }
 
 /**
- * {surface, placeId, journeyId, hymnId, saintsId, collections} from a location hash; anything unknown falls
+ * {surface, placeId, journeyId, hymnId, saintsId, templeId, collections} from a location hash; anything unknown falls
  * back to the map. Merged ids resolve. `#hymn=` and `#saints=` (Task 54: no longer collections of their own)
  * name a hymn or 「성도들」 chapter, opened on the card that holds it (ui/surface.js stateFromHash).
  */
@@ -65,6 +65,8 @@ export function parseHash(hash, aliases = MERGED_IDS) {
     journeyId: resolveId(params.get('journey') || null, aliases.journey),
     hymnId: params.get('hymn') || null,
     saintsId: params.get('saints') || null,
+    // F4: a temple card (data/temples.json id; checked against the file once it is loaded)
+    templeId: params.get('temple') || null,
     collections: linkedCollections(params),
   };
 }
@@ -123,6 +125,7 @@ export function hashFor(state) {
   if (state.surface === 'schematic') parts.push(['view', 'schematic']);
   if (state.selectedJourneyId) parts.push(['journey', state.selectedJourneyId]);
   if (state.selectedPlaceId) parts.push(['place', state.selectedPlaceId]);
+  else if (state.selectedTempleId) parts.push(['temple', state.selectedTempleId]);
   if (!parts.length) return '';
   return `#${parts.map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&')}`;
 }

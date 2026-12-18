@@ -159,11 +159,12 @@ export function showSchematic(_state) { return { surface: 'schematic' }; }
 export function showMap(_state) { return { surface: 'map' }; }
 
 /**
- * Escape: closes the innermost layer the store holds — the card (unless it is the player's stop), then
+ * Escape: closes the innermost layer the store holds — a temple card, the card (unless it is the player's stop), then
  * the player, then the journey, then the schematic (back to the map; not while it is still unfolding,
  * `zooming`). null when nothing is open.
  */
 export function closeInnermost(state, { zooming = false } = {}) {
+  if (state.selectedTempleId && !(state.selectedJourneyId && state.player)) return { selectedTempleId: null };
   if (state.selectedPlaceId && !(state.selectedJourneyId && state.player)) return { selectedPlaceId: null };
   if (state.player) return { player: false };
   if (state.selectedJourneyId) return { selectedJourneyId: null, step: 0 };
@@ -173,13 +174,16 @@ export function closeInnermost(state, { zooming = false } = {}) {
 
 /**
  * Back / Forward onto a history snapshot (ui/backstack.js). `placeId` / `journeyId` are the snapshot's ids
- * the index still knows (else null), `bridge` the bridge state to restore. The step resets when the
+ * the index still knows (else null), `templeId` its temple card (F4), `bridge` the bridge state to restore. The step resets when the
  * snapshot names another journey than the one open.
  */
-export function restoreHistory(state, snap, { placeId, journeyId, bridge }) {
+export function restoreHistory(state, snap, { placeId, journeyId, bridge, templeId = null }) {
   return {
     surface: snap.surface,
     selectedPlaceId: placeId,
+    selectedTempleId: templeId,
+    // a temple card comes back with the layer that holds it
+    ...(templeId && !state.temples ? { temples: true } : {}),
     selectedJourneyId: journeyId,
     player: !!snap.player,
     ...(snap.journey !== state.selectedJourneyId ? { step: 0 } : {}),
@@ -257,6 +261,37 @@ export function setSatellite(_state, on) { return { satellite: on }; }
 export function setEras(_state, on) { return { eras: on }; }
 export function setEraChoice(_state, choice) { return { eraChoice: choice }; }
 
+// ---------- temples (F4) ----------
+// A temple card is a card of its own (`selectedTempleId`), never at the same time as a place card
+// (core/surface.js closes the one the other replaces). Temples are drawn only while the 「성전」 layer is on.
+
+/** 「성전」 in the 지형 menu. Switching it off closes an open temple card with it. */
+export function setTemples(_state, on) {
+  return on ? { temples: true } : { temples: false, selectedTempleId: null };
+}
+
+/** A temple marker on the map: its card (the place card closes), the player ends. */
+export function templeFromMap(_state, id) {
+  return { selectedTempleId: id, selectedPlaceId: null, player: false };
+}
+
+/**
+ * A temple search result: its card with the layer switched on, on the map (also when picked over the
+ * schematic); the pick ends the search's use and the player.
+ */
+export function templeFromSearch(state, id) {
+  return { surface: 'map', temples: true, selectedTempleId: id, selectedPlaceId: null, queryLive: false, ...(state.player ? { player: false } : {}) };
+}
+
+/** A `#temple=` link arriving while the app runs: its card with the layer on, on the map. */
+export function templeFromLink(_state, id) {
+  return { surface: 'map', temples: true, selectedTempleId: id, selectedPlaceId: null, player: false };
+}
+
+export function closeTemple(_state) {
+  return { selectedTempleId: null };
+}
+
 // ---------- data ----------
 
 /** Card-only detail arrived (js/core/load.js): the views that show it draw again. */
@@ -273,6 +308,7 @@ const ACTIONS = {
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
   filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
+  setTemples, templeFromMap, templeFromSearch, templeFromLink, closeTemple,
 };
 export const ACTION_NAMES = Object.freeze(Object.keys(ACTIONS));
 

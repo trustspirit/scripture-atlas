@@ -2,7 +2,7 @@
    drawer, bottom era ruler / journey player. Plate-white paper, blue-black engraving ink, hairline rules,
    double rules where a plate would have them, flat colour. Phones (≤ 600px, and short touch screens): map + one bottom sheet + the list drawer. */
 /* The stylesheets, in the order index.html links them — the cascade depends on it: frame, topbar, map, list,
-   cards, ruler, player, schematic, sheet (the phone sheet resets every panel, so it follows their rules), pwa.
+   cards, ruler, player, metrics, temple, schematic, sheet (the phone sheet resets every panel, so it follows their rules), pwa.
    Each file keeps its own tablet / phone blocks (tests/css.test.mjs). */
 :root {
   --ink: #1B1E23;

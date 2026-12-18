@@ -95,8 +95,8 @@ function onImageMissing(map) {
 /** Symbols that do not depend on a place's colour: the dimmed speck and the selection crosshair. */
 export function addImages(map) {
   if (map.hasImage('atl:speck')) return;
-  for (const key of ['speck', 'focus']) {
-    const size = key === 'focus' ? SYMBOL_BOX.focus : 16;
+  for (const key of ['speck', 'focus', 'mtemple']) {
+    const size = key === 'focus' ? SYMBOL_BOX.focus : key === 'mtemple' ? 24 : 16;
     map.addImage(`atl:${key}`, canvasImage(size, size, g => paintParts(g, symbolParts(key), INK, size)), { pixelRatio: PR });
   }
 }

@@ -12,6 +12,7 @@
  *   is the journey already open (a stop's card, then the journey again from the list, ruler or search);
  *   picking a place while a journey is open keeps the journey. Every non-null selectedJourneyId in a
  *   patch is a pick: the history restore (ui/backstack.js) names the place in the same patch.
+ * - A temple card (F4) closes when a place or a journey is picked, and on the schematic.
  */
 export function surfacePatch(next, patch, prev, ctx) {
   const out = {};
@@ -36,6 +37,13 @@ export function surfacePatch(next, patch, prev, ctx) {
       out.step = 0;
     }
   }
+  // F4: a temple card and a place card are one card slot: the newer pick closes the other; a journey pick
+  // closes a temple card as it closes a place card; the schematic has no temples
+  if (next.selectedTempleId && !('selectedTempleId' in patch)) {
+    const placePicked = 'selectedPlaceId' in patch && next.selectedPlaceId;
+    const journeyPicked = 'selectedJourneyId' in patch && next.selectedJourneyId;
+    if (placePicked || journeyPicked || surface === 'schematic') out.selectedTempleId = null;
+  } else if (next.selectedTempleId && surface === 'schematic') out.selectedTempleId = null;
   const bridge = 'bridge' in out ? out.bridge : next.bridge;
   if (bridge && (surface === 'map' || ('selectedJourneyId' in patch && next.selectedJourneyId))) out.bridge = null;
   return Object.keys(out).length ? out : null;

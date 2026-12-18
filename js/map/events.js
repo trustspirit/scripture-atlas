@@ -4,6 +4,7 @@ import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { coarsePointer } from '../env.js';
 import { stateOf } from './state.js';
 import { portalAt, portalState } from './bridge.js';
+import { TEMPLE_LAYERS } from './temples.js';
 
 const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
 // The fallback name layer holds an invisible name for every place; only a shown one is a hit.
@@ -39,7 +40,7 @@ export function bindPlaceInteraction(map, st) {
     raf = requestAnimationFrame(() => {
       raf = 0;
       if (!pending || map.isMoving()) return;
-      const hit = badgeAt(map, pending, TOL_MOUSE) || candidatesAt(map, pending, TOL_MOUSE).some(c => !isDimmed(st, c.id)) || portalAt(map, pending, 4);
+      const hit = badgeAt(map, pending, TOL_MOUSE) || candidatesAt(map, pending, TOL_MOUSE).some(c => !isDimmed(st, c.id)) || templeAt(map, pending, 6) || portalAt(map, pending, 4);
       map.getCanvas().style.cursor = hit ? 'pointer' : '';
     });
   });
@@ -51,6 +52,9 @@ export function bindPlaceInteraction(map, st) {
     if (badge && st.onStopClick) { st.onStopClick(JSON.parse(badge.properties.steps)); return; }
     const cands = candidatesAt(map, e.point, tol);
     if (!cands.length) {
+      // F4: a temple of today, when no scripture place is under the tap
+      const temple = st.onTempleClick ? templeAt(map, e.point, isTouch(e) ? 16 : 8) : null;
+      if (temple) { st.onTempleClick(temple); return; }
       if (portalAt(map, e.point, isTouch(e) ? 10 : 4)) portalState(map).onClick?.(e);
       return;
     }
@@ -87,6 +91,16 @@ function labelsAt(map, point) {
   if (!layers.length) return [];
   const box = [[point.x - 1, point.y - 1], [point.x + 1, point.y + 1]];
   return map.queryRenderedFeatures(box, { layers }).filter(shownHit).map(f => f.properties.id);
+}
+
+/** The id of the temple (F4 layer) nearest `point` within `tol` px, or null. */
+function templeAt(map, point, tol) {
+  const layers = TEMPLE_LAYERS.filter(id => map.getLayer(id));
+  if (!layers.length) return null;
+  const feats = map.queryRenderedFeatures([[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]], { layers });
+  if (!feats.length) return null;
+  const d = (f) => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - point.x, p.y - point.y); };
+  return feats.sort((a, b) => d(a) - d(b))[0].properties.id;
 }
 
 /** Called with the clicked badge's step indices (sorted). */

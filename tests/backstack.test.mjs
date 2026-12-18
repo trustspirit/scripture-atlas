@@ -81,3 +81,19 @@ test('a popover over a card (F1) is one layer: opened → push, closed → one s
   assert.deepEqual(planHistory([0, 1, 2], pop, snapOf(S({ selectedPlaceId: 'jerusalem' }))), { op: 'go', delta: -1, at: 1, trail: [0, 1] });
   assert.equal(clampBack(pop, card).pop, false);
 });
+
+test('F4 a temple card is one card layer: depth, equality, the player hides it', () => {
+  const t = snapOf(S({ selectedTempleId: 'st-george-utah' }));
+  assert.equal(t.temple, 'st-george-utah');
+  assert.equal(depthOf(t), 1);
+  assert.equal(depthOf(snapOf(S({ selectedJourneyId: 'j', selectedTempleId: 't' }))), 2);
+  assert.equal(snapOf(S({ selectedJourneyId: 'j', player: true, selectedTempleId: 't' })).temple, null);
+  assert.ok(!sameSnap(t, snapOf(S({ selectedTempleId: 'other' }))));
+  assert.ok(sameSnap(snapOf(S()), BASE_SNAP));
+  assert.deepEqual(planHistory([0], snapOf(S()), t), { op: 'push', trail: [0, 1] });
+  assert.deepEqual(planHistory([0, 1], t, snapOf(S())), { op: 'go', delta: -1, at: 0, trail: [0] });
+  // temple → place: the same card slot, replaced
+  assert.deepEqual(planHistory([0, 1], t, snapOf(S({ selectedPlaceId: 'jerusalem' }))), { op: 'replace', trail: [0, 1] });
+  assert.equal(clampBack({ ...BASE_SNAP, temple: 't' }, BASE_SNAP).temple, null);
+  assert.equal(clampBack({ ...BASE_SNAP, temple: 't' }, t).temple, 't');
+});

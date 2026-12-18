@@ -1,0 +1,23 @@
+/* Scripture Atlas — F4 temples: the temple card in the right drawer (phones: the sheet), the 「성전」 search
+   badge and the switch's note in the layers menu. One of the stylesheets index.html links in cascade order
+   (frame … pwa); see css/frame.css. */
+.tc-head { align-items: baseline; }
+/* the card's mark: the map's engraved outline, drawn in CSS (no stock pin) */
+.tc-glyph { flex: none; align-self: center; width: 14px; height: 22px; background: var(--ink);
+  clip-path: polygon(0 100%, 0 52%, 15% 52%, 15% 41%, 38% 41%, 38% 24%, 50% 0, 62% 24%, 62% 41%, 85% 41%, 85% 52%, 100% 52%, 100% 100%); }
+.tc-reno-row { margin: -2px 0 10px; }
+.tc-reno { display: inline-block; padding: 0 7px; border: 1px dashed var(--grey); color: var(--grey); font-size: 13px; font-weight: 700; }
+.tc-facts { grid-template-columns: 64px minmax(0, 1fr); }
+.tc-en { color: var(--grey); font-size: 13px; }
+.tc-coord { color: var(--grey); font-size: 13px; }
+.tc-note { margin: 0 0 12px; font-size: 14px; line-height: 1.6; color: #33383D; }
+.tc-page { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border: 1px solid var(--ink); font-size: 14px; font-weight: 700; text-decoration: none; }
+.tc-page:hover, .tc-page:focus-visible { background: var(--ink); color: var(--paper); }
+.tc-src { margin-top: 20px; }
+
+.badge--temple { border-style: solid; border-color: var(--ink); }
+.temple-note { margin: 0 0 10px; }
+
+@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
+  .tc-page { width: 100%; justify-content: center; }
+}

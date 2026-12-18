@@ -236,3 +236,29 @@ test('on disk: every hymn and 「성도들」 chapter has a card an old link ope
     assert.ok(s && idx.placeById.has(s.placeId), `saints ${c.id} opens no card`);
   }
 });
+
+test('F4 #temple= link: parsed, written back (a place link wins), round trip', () => {
+  assert.equal(parseHash('#temple=st-george-utah').templeId, 'st-george-utah');
+  assert.equal(parseHash('#place=jerusalem').templeId, null);
+  assert.equal(hashFor({ surface: 'map', selectedPlaceId: null, selectedJourneyId: null, selectedTempleId: 'st-george-utah' }), '#temple=st-george-utah');
+  assert.equal(hashFor({ surface: 'map', selectedPlaceId: 'jerusalem', selectedJourneyId: null, selectedTempleId: 't' }), '#place=jerusalem');
+  assert.equal(hashFor({ surface: 'map', selectedPlaceId: null, selectedJourneyId: 'paul-journey-1', selectedTempleId: 'rome-italy' }), '#journey=paul-journey-1&temple=rome-italy');
+  for (const state of [
+    { surface: 'map', selectedPlaceId: null, selectedJourneyId: null, selectedTempleId: 'manhattan-new-york' },
+    { surface: 'map', selectedPlaceId: null, selectedJourneyId: 'paul-journey-1', selectedTempleId: 'rome-italy' },
+  ]) {
+    const h = parseHash(hashFor(state));
+    assert.deepEqual([h.journeyId, h.placeId, h.templeId], [state.selectedJourneyId, null, state.selectedTempleId]);
+  }
+});
+
+test('F4 stateFromHash: a temple link opens its card with the layer on; a place link names no temple', async () => {
+  const index = buildIndex(loadAllFromDisk('.'));
+  assert.deepEqual(
+    (({ selectedTempleId, temples, selectedPlaceId }) => ({ selectedTempleId, temples, selectedPlaceId }))(stateFromHash('#temple=st-george-utah', index)),
+    { selectedTempleId: 'st-george-utah', temples: true, selectedPlaceId: null },
+  );
+  const placed = stateFromHash('#place=jerusalem&temple=x', index);
+  assert.equal(placed.selectedPlaceId, 'jerusalem');
+  assert.equal(placed.selectedTempleId, undefined);
+});
