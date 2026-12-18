@@ -433,6 +433,7 @@
     "nameEn": "Copenhagen",
     "kind": "city",
     "temple": true,
+    "templeId": "copenhagen-denmark",
     "coord": [
       12.56833,
       55.67611
@@ -1564,6 +1565,7 @@
     "nameEn": "Freiberg",
     "kind": "city",
     "temple": true,
+    "templeId": "freiberg-germany",
     "coord": [
       13.34278,
       50.91194
@@ -1885,6 +1887,7 @@
     "nameEn": "Kyiv",
     "kind": "city",
     "temple": true,
+    "templeId": "kyiv-ukraine",
     "coord": [
       30.52361,
       50.45

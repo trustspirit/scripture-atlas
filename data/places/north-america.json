@@ -877,6 +877,7 @@
     "nameEn": "Nauvoo, Illinois",
     "kind": "city",
     "temple": true,
+    "templeId": "nauvoo-illinois",
     "coord": [
       -91.375,
       40.54444
@@ -1101,6 +1102,7 @@
     "nameEn": "Salt Lake Valley",
     "kind": "city",
     "temple": true,
+    "templeId": "salt-lake",
     "coord": [
       -111.8925,
       40.77056
@@ -2772,6 +2774,7 @@
     "nameEn": "Mesa, Arizona",
     "kind": "city",
     "temple": true,
+    "templeId": "mesa-arizona",
     "coord": [
       -111.83139,
       33.415
@@ -3325,6 +3328,7 @@
     "nameEn": "Logan",
     "kind": "city",
     "temple": true,
+    "templeId": "logan-utah",
     "coord": [
       -111.83083,
       41.73778
@@ -3580,6 +3584,7 @@
     "nameEn": "Cardston",
     "kind": "city",
     "temple": true,
+    "templeId": "cardston-alberta",
     "coord": [
       -113.30194,
       49.2025

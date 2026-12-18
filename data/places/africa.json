@@ -202,6 +202,7 @@
     "nameEn": "Johannesburg",
     "kind": "city",
     "temple": true,
+    "templeId": "johannesburg-south-africa",
     "coord": [
       28.03919,
       -26.17805
@@ -528,6 +529,7 @@
     "nameEn": "Accra",
     "kind": "city",
     "temple": true,
+    "templeId": "accra-ghana",
     "coord": [
       -0.1969,
       5.55602

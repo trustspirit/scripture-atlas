@@ -54,6 +54,7 @@
     "nameEn": "Seoul",
     "kind": "city",
     "temple": true,
+    "templeId": "seoul-korea",
     "coord": [
       126.99,
       37.56
@@ -104,6 +105,7 @@
     "nameEn": "Laie, Hawaii",
     "kind": "city",
     "temple": true,
+    "templeId": "laie-hawaii",
     "coord": [
       -157.93058,
       21.64711
@@ -1312,6 +1314,7 @@
     "nameEn": "Hong Kong",
     "kind": "city",
     "temple": true,
+    "templeId": "hong-kong-china",
     "coord": [
       114.15861,
       22.27833
@@ -1686,6 +1689,7 @@
     "nameEn": "Suva",
     "kind": "city",
     "temple": true,
+    "templeId": "suva-fiji",
     "coord": [
       178.44,
       -18.12667
@@ -2032,6 +2036,7 @@
     "nameEn": "Tokyo",
     "kind": "city",
     "temple": true,
+    "templeId": "tokyo-japan",
     "coord": [
       139.69167,
       35.68944

@@ -64,6 +64,8 @@ export function setTemples(map, temples, onClick = null) {
   const st = stateOf(map);
   st.onTempleClick = onClick;
   whenReady(map, () => {
+    // the cities whose badge stands for one of these temples drop the badge (js/map/places.js PLACE_SYM)
+    map.setGlobalStateProperty('templesOn', data !== EMPTY);
     if (map.getSource('temples')) map.getSource('temples').setData(data);
     else {
       map.addSource('temples', { type: 'geojson', data, promoteId: 'id' });

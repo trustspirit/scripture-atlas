@@ -123,6 +123,7 @@
     "nameEn": "Mexico City",
     "kind": "city",
     "temple": true,
+    "templeId": "mexico-city-mexico",
     "coord": [
       -99.13333,
       19.43333
@@ -176,6 +177,7 @@
     "nameEn": "Colonia Juárez, Chihuahua",
     "kind": "city",
     "temple": true,
+    "templeId": "colonia-juarez-chihuahua-mexico",
     "coord": [
       -108.07639,
       30.30944
@@ -263,6 +265,7 @@
     "nameEn": "Buenos Aires",
     "kind": "city",
     "temple": true,
+    "templeId": "buenos-aires-argentina",
     "coord": [
       -58.38194,
       -34.59972
@@ -304,6 +307,7 @@
     "nameEn": "São Paulo",
     "kind": "city",
     "temple": true,
+    "templeId": "sao-paulo-brazil",
     "coord": [
       -46.63395,
       -23.55039
@@ -758,6 +762,7 @@
     "nameEn": "Monterrey",
     "kind": "city",
     "temple": true,
+    "templeId": "monterrey-mexico",
     "coord": [
       -100.31806,
       25.68444
@@ -912,6 +917,7 @@
     "nameEn": "Santiago",
     "kind": "city",
     "temple": true,
+    "templeId": "santiago-chile",
     "coord": [
       -70.65,
       -33.4375
@@ -1081,6 +1087,7 @@
     "nameEn": "San Salvador",
     "kind": "city",
     "temple": true,
+    "templeId": "san-salvador-el-salvador",
     "coord": [
       -89.19116,
       13.6976
