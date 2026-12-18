@@ -86,12 +86,18 @@ test('terrariumMetres / groundMetres / tileXY', () => {
   near(tileXY([180, 0], 2).x, 0, 1e-9, 'wraps at the antimeridian');
 });
 
+test('climbLabel always reads as approximate (estimates), kmLabel too', () => {
+  for (const [a, d] of [[1, 0], [0, 1], [5000, 4000], [49.6, 0.4]]) assert.match(climbLabel(a, d), /^약 [↑↓]/);
+  for (const km of [0.4, 9.99, 10, 54788.5]) assert.match(kmLabel(km), /^약 [\d,.]+ km$/);
+});
+
 test('labels and lookup for the UI', () => {
   assert.equal(kmLabel(1234.4), '약 1,234 km');
   assert.equal(kmLabel(3.44), '약 3.4 km');
   assert.equal(kmLabel(NaN), '');
-  assert.equal(climbLabel(120.4, 80), '↑120 m ↓80 m');
-  assert.equal(climbLabel(0, 1500), '↓1,500 m');
+  assert.equal(climbLabel(120.4, 80), '약 ↑120 m ↓80 m');
+  assert.equal(climbLabel(1200, 0), '약 ↑1,200 m');
+  assert.equal(climbLabel(0, 1500), '약 ↓1,500 m');
   assert.equal(climbLabel(0, 0), '');
   const m = { journeys: { a: { totalKm: 1 } } };
   assert.deepEqual(journeyMetricsOf(m, 'a'), { totalKm: 1 });

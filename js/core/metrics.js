@@ -16,10 +16,13 @@ export function kmLabel(km) {
   return `약 ${v.toLocaleString('en-US')} km`;
 }
 
-/** "↑120 m ↓80 m" (a zero side is left out; both zero → ""). */
+/**
+ * "약 ↑120 m ↓80 m" (a zero side is left out; both zero → ""). Ascent and descent are estimates from a
+ * smoothed DEM along an approximate drawn line, so the label always reads as approximate.
+ */
 export function climbLabel(ascent, descent) {
   const parts = [];
   if (ascent > 0) parts.push(`↑${Math.round(ascent).toLocaleString('en-US')} m`);
   if (descent > 0) parts.push(`↓${Math.round(descent).toLocaleString('en-US')} m`);
-  return parts.join(' ');
+  return parts.length ? `약 ${parts.join(' ')}` : '';
 }
