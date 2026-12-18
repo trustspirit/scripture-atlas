@@ -10,7 +10,7 @@ import { loadAllFromDisk } from './helpers.mjs';
 import { buildIndex } from '../js/core/query.js';
 import {
   PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, marksLabel, stepFromMark, matchPeople, displayName,
-  countsLabel, personFilterPatch, eventView, PERSON_FILTER_NOTE,
+  countsLabel, personFilterPatch, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, NO_PLACE_NOTE,
 } from '../js/core/people.js';
 import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
 import * as A from '../js/core/actions.js';
@@ -80,7 +80,7 @@ test('personStops: time order, the Book of Mormon New World events on the schema
   }
   const alma = personStops(idx.byId.get('alma-the-younger'), index, sch);
   assert.ok(alma.length && alma.every(s => s.view !== 'map' || s.event.collection !== 'bom' || Array.isArray(s.place.coord)));
-  assert.equal(stepView(alma, 0), alma[0].view === 'none' ? null : alma[0].view);
+  assert.equal(stepView(alma, 0), alma.find(s => s.view !== 'none').view);
   assert.equal(eventView({ placeId: null }, null, sch), 'none');
   assert.equal(eventView({ placeId: 'zarahemla', collection: 'bom' }, index.placeById.get('zarahemla'), sch), 'schematic');
   assert.equal(eventView({ placeId: 'jerusalem', collection: 'nt' }, index.placeById.get('jerusalem'), sch), 'map');
@@ -164,7 +164,7 @@ test('search: the hymn-number and temple rules hold with people in the list', ()
 const ctx = {
   journeyView: (id) => { const j = index.journeyById.get(id); return j ? (isSchematicJourney(j) ? 'schematic' : 'map') : null; },
   placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
-  personView: (id, step) => stepView(personStops(idx.byId.get(id), index, sch), step),
+  personView: (id, step) => stepView(personStops(idx.byId.get(id), index, sch), step, idx.byId.get(id)),
   collectionIds: ALL,
 };
 const app = (over = {}) => {
@@ -176,7 +176,8 @@ test('actions: a person from the search, a card, a link; stepping; closing', () 
   const base = initialState(ds);
   const at = { selectedPersonId: 'moses', personStep: 0, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: null, selectedTempleId: null, intro: false };
   assert.deepEqual(A.personFromSearch(base, 'moses'), { ...at, queryLive: false });
-  assert.deepEqual(A.personFromCard(base, 'moses'), at);
+  assert.deepEqual(A.personFromCard(base, 'moses'), { ...at, stacked: true });
+  assert.deepEqual(A.journeyFromPerson(base, 'ot-exodus'), { selectedJourneyId: 'ot-exodus', step: 0, player: false, view: 'journeys', stacked: true });
   assert.deepEqual(A.personFromLink(base, 'moses'), at);
   assert.deepEqual(A.personStepTo(base, 9, 4, 'sinai'), { personStep: 4 });
   assert.deepEqual(A.personStepTo(base, -2, 4, 'sinai'), { personStep: 0 });
@@ -235,11 +236,17 @@ test('rules: the filters are set aside while a person is open and come back when
   act.personFromCard('paul');
   act.openJourney('paul-journey-2');
   assert.deepEqual([[...get().collections], get().yearRange, get().selectedPersonId], [['history'], [1820, 1850], null]);
-  // a filter the reader changes while a person is open is the one that stays
+  // review I1: anything changed while a person is open is dropped on close — the filters from before come back
+  // exactly (교회 역사 only → 모세 → the range moved → closed: 교회 역사 only, the old range)
   act.personFromCard('moses');
   act.setYearRange([-1500, -1200]);
   act.closePerson();
-  assert.deepEqual([[...get().collections].sort(), get().yearRange], [[...ALL].sort(), [-1500, -1200]]);
+  assert.deepEqual([[...get().collections], get().yearRange], [['history'], [1820, 1850]]);
+  act.personFromSearch('moses');
+  act.toggleCollection('ot');
+  act.setYearRange([-1500, -1200]);
+  act.restoreHistory(BASE_SNAP, { placeId: null, journeyId: null, bridge: null });
+  assert.deepEqual([[...get().collections], get().yearRange, get().personFilters], [['history'], [1820, 1850], null]);
   // the pure rule
   assert.equal(personFilterPatch({ ...initialState(ds) }, {}, ALL), null);
 });
@@ -284,4 +291,121 @@ test('Back stack: a person is one layer, as a journey; never with a journey', ()
   // the index shows the person's card where a journey's detail shows
   assert.deepEqual([layoutOf(S2({ selectedPersonId: 'moses' })).journey, layoutOf(S2({ selectedPersonId: 'moses' })).person], [true, true]);
   assert.equal(layoutOf(S2()).person, false);
+});
+
+// ---------- review round 1 ----------
+
+const store_ = (over = {}) => createStore({ ...initialState(ds), ...over }, { normalize: (n, p, prev) => surfacePatch(n, p, prev, ctx) });
+
+test('review I2: Back onto a person stepped onto the schematic keeps the view the entry remembers', () => {
+  const store = store_();
+  const { act } = store;
+  // a step from a mapped event onto the schematic (a new Back entry: the schematic is a layer). 앨마 (앨마의
+  // 아들), the review's case, now opens on the schematic already (M1: his first event has no place), so 리하이
+  // stands in: Jerusalem, then an event on the plate
+  const lehi = personStops(idx.byId.get('lehi'), index, sch);
+  const m = lehi.findIndex(s => s.view === 'map');
+  const k = lehi.findIndex((s, i) => i > m && s.view === 'schematic');
+  act.personFromSearch('lehi');
+  act.personStepTo(m, lehi.length - 1, null);
+  assert.equal(store.get().surface, 'map');
+  const before = snapOf(store.get());
+  act.personStepTo(k, lehi.length - 1, null);
+  assert.equal(store.get().surface, 'schematic');
+  const after = snapOf(store.get());
+  assert.ok(depthOf(after) > depthOf(before));
+  // Back: the entry before (its view and step), and the settle on Back does not pick the schematic again
+  act.restoreHistory(before, { placeId: null, journeyId: null, bridge: null, personId: before.person });
+  act.settleView(ctx, { fromHistory: true });
+  assert.deepEqual([store.get().surface, store.get().personStep, store.get().selectedPersonId], ['map', m, 'lehi']);
+  // the entry's view wins even where its step's own view is the other one (the settle never re-switches on Back)
+  act.restoreHistory({ ...before, pstep: k }, { placeId: null, journeyId: null, bridge: null, personId: 'lehi' });
+  act.settleView(ctx, { fromHistory: true });
+  assert.deepEqual([store.get().surface, store.get().personStep], ['map', k]);
+  // a typed link (not an entry of ours) settles as at startup
+  const typed = store_({ selectedPersonId: 'lehi', personStep: k });
+  typed.act.settleView(ctx);
+  assert.equal(typed.get().surface, 'schematic');
+});
+
+test('review I3: a name tapped in a card, and a journey from a person card, are Back entries of their own', () => {
+  const store = store_();
+  const { act } = store;
+  let trail = [0];
+  let cur = snapOf(store.get());
+  const step = () => { const next = snapOf(store.get()); const plan = planHistory(trail, cur, next); if (plan.trail) trail = plan.trail; cur = next; return plan.op; };
+  act.placeFromList('bethany-beyond-jordan');
+  assert.equal(step(), 'push');
+  const card = cur;
+  // the name in the card: pushed over the card, so Back returns to it
+  act.personFromCard('john-the-baptist');
+  assert.equal(step(), 'push');
+  assert.deepEqual(trail, [0, 1, 2]);
+  act.personStepTo(3, 6, null);
+  assert.equal(step(), 'replace');
+  const person = cur;
+  assert.equal(person.pstep, 3);
+  // a journey from the person card: pushed over the person
+  const paul = store_();
+  paul.act.personFromSearch('paul');
+  paul.act.personStepTo(4, 52, null);
+  const p4 = snapOf(paul.get());
+  paul.act.journeyFromPerson('paul-journey-1');
+  const j = snapOf(paul.get());
+  assert.ok(depthOf(j) > depthOf(p4));
+  assert.deepEqual(planHistory([0, depthOf(p4)], p4, j).op, 'push');
+  // Back from the journey: the person at the same step
+  paul.act.restoreHistory(p4, { placeId: null, journeyId: null, bridge: null, personId: p4.person });
+  paul.act.settleView(ctx, { fromHistory: true });
+  assert.deepEqual([paul.get().selectedPersonId, paul.get().personStep, paul.get().selectedJourneyId], ['paul', 4, null]);
+  // Back from the person: the card again
+  act.restoreHistory(card, { placeId: card.place, journeyId: null, bridge: null });
+  assert.deepEqual([store.get().selectedPlaceId, store.get().selectedPersonId, store.get().stacked], ['bethany-beyond-jordan', null, false]);
+  // a person from the search is not stacked; stepping keeps a stacked person stacked; closing ends it
+  act.personFromCard('moses');
+  act.personStepTo(2, 29, null);
+  assert.equal(store.get().stacked, true);
+  act.closePerson();
+  assert.equal(store.get().stacked, false);
+  act.personFromSearch('moses');
+  assert.equal(store.get().stacked, false);
+});
+
+test('review M1: a step with no place takes the view of the next that has one; a person with none, their era', () => {
+  const alma = personStops(idx.byId.get('alma-the-younger'), index, sch);
+  assert.equal(alma[0].view, 'none');
+  assert.equal(stepView(alma, 0, idx.byId.get('alma-the-younger')), alma.find(s => s.view !== 'none').view);
+  // after the last placed event: the one before it
+  const fake = [{ view: 'map' }, { view: 'none' }];
+  assert.equal(stepView(fake, 1), 'map');
+  // nothing to show at all: the era's view
+  const none = ['adam', 'eve', 'enoch', 'enos', 'ether'];
+  for (const id of none) assert.ok(!hasShownEvent(personStops(idx.byId.get(id), index, sch)), id);
+  assert.equal(stepView(personStops(idx.byId.get('enos'), index, sch), 0, idx.byId.get('enos')), 'schematic');
+  assert.equal(stepView(personStops(idx.byId.get('ether'), index, sch), 0, idx.byId.get('ether')), 'schematic');
+  assert.equal(stepView(personStops(idx.byId.get('adam'), index, sch), 0, idx.byId.get('adam')), 'map');
+  assert.equal(NO_PLACE_NOTE, '지도에 표시할 장소가 없는 사건입니다');
+  // through the store: 이노스 opens on the schematic, 아담 on the map
+  const s = store_({ surface: 'schematic' });
+  s.act.personFromSearch('adam');
+  assert.equal(s.get().surface, 'map');
+  s.act.personFromSearch('enos');
+  assert.equal(s.get().surface, 'schematic');
+  const a = store_();
+  a.act.personFromSearch('alma-the-younger');
+  assert.equal(a.get().surface, 'schematic');
+});
+
+test('review M2: #person=…&place=… settles on the first of the person\'s events at that place', () => {
+  const moses = personStops(idx.byId.get('moses'), index, sch);
+  const sinai = moses.find(s => s.place && s.place.id === 'mount-sinai') || moses.find((s, i) => i > 0 && s.place);
+  const at = stepForPlace(moses, sinai.place.id);
+  assert.equal(moses[at].place.id, sinai.place.id);
+  assert.ok(moses.slice(0, at).every(s => !s.place || s.place.id !== sinai.place.id));
+  assert.equal(stepForPlace(moses, 'nowhere'), -1);
+  assert.equal(stepForPlace(moses, null), -1);
+  // the settle a link makes: the step moves there and the card stays
+  const store = store_(stateFromHash(`#person=moses&place=${sinai.place.id}`, index));
+  store.act.personStepTo(at, moses.length - 1, store.get().selectedPlaceId);
+  assert.deepEqual([store.get().personStep, store.get().selectedPlaceId], [at, sinai.place.id]);
 });

@@ -96,6 +96,7 @@ export function initialState(ds) {
     selectedTempleId: null, // F4 the open temple card (data/temples.json id)
     selectedPersonId: null, // F3 the open person (data/people.json id): their card in the index, their events on the map
     personStep: 0, // F3 the person's event shown (index into their eventIds)
+    stacked: false, // F3 the open person or journey was opened over the card or person it replaced (a name in a card, a journey on a person card): one more Back entry, so Back returns there
     personFilters: null, // F3 the eras and year range set aside while a person is open ({collections, yearRange})
   };
 }

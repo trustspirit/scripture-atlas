@@ -28,6 +28,8 @@ export function surfacePatch(next, patch, prev, ctx) {
     out.selectedPersonId = null;
     out.personStep = 0;
   }
+  // `stacked` belongs to the person or journey picked with it: any other pick or close ends it
+  if (next.stacked && !('stacked' in patch) && ('selectedPersonId' in patch || 'selectedJourneyId' in patch)) out.stacked = false;
   let surface = next.surface;
   const personMoved = next.selectedPersonId && !('selectedPersonId' in out) && ('selectedPersonId' in patch || 'personStep' in patch);
   if (personMoved && !('surface' in patch) && !('selectedPlaceId' in patch && next.selectedPlaceId) && ctx.personView) {
@@ -69,14 +71,14 @@ export function surfacePatch(next, patch, prev, ctx) {
  * Extra patch for a state read from a deep link: the view follows the linked journey or place, so
  * `#journey=<schematic journey>` opens the schematic and `#view=schematic&place=<mapped place>` the map.
  */
-export function settleInitial(state, ctx) {
+export function settleInitial(state, ctx, { fromHistory = false } = {}) {
   const patch = {};
   if (state.selectedJourneyId) patch.selectedJourneyId = state.selectedJourneyId;
   if (state.selectedPlaceId) patch.selectedPlaceId = state.selectedPlaceId;
   // a linked temple card stays open over the linked journey (#journey=…&temple=…), as a temple picked
   // over an open journey does (actions.js templeFromMap)
   if (state.selectedTempleId) patch.selectedTempleId = state.selectedTempleId;
-  // F3 a linked person: the view of its first event
-  if (state.selectedPersonId) patch.selectedPersonId = state.selectedPersonId;
+  // F3 a linked person: the view of its event shown; not on Back / Forward, where the entry's view wins (review I2)
+  if (state.selectedPersonId && !fromHistory) patch.selectedPersonId = state.selectedPersonId;
   return surfacePatch(state, patch, state, ctx);
 }

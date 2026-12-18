@@ -39,3 +39,9 @@
   .pd-step .pl-btn { min-width: 52px; }
   .pd-now { padding: 8px 10px 10px; }
 }
+
+/* over the map or the schematic while the event shown has no place (js/ui/person.js; the tile note's look,
+   css/pwa.css .map-offline) */
+.person-note { position: absolute; z-index: 4; width: fit-content; max-width: calc(100% - 24px); margin: 0 auto; padding: 6px 12px; pointer-events: none;
+  background: var(--paper); border: 1px solid var(--ink); font-size: 13.5px; font-weight: 700; line-height: 1.4; }
+.person-note[hidden] { display: none; }

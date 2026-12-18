@@ -134,8 +134,8 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
         el('span', { class: 'pc-journey__t', text: j.title }),
         el('span', { class: 'pc-journey__y num', text: formatYear(j.year, j.circa) }),
       ]);
-      // the journey replaces the person (Back returns to the person)
-      b.addEventListener('click', () => act.openJourney(j.id));
+      // the journey replaces the person in a Back entry of its own: Back returns to the person, at this step
+      b.addEventListener('click', () => act.journeyFromPerson(j.id));
       return b;
     });
     const srcEl = sourceGroupsEl(p.sources, 'd-sources');

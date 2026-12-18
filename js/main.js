@@ -80,7 +80,7 @@ async function boot() {
   };
   const surfaceCtx = {
     // F3: the view a person's event is shown in, and every era (the person view sets the filters aside)
-    personView: (id, step) => stepView(personStopsOf(id), step),
+    personView: (id, step) => { const idx = people(); return idx && idx.byId.has(id) ? stepView(personStopsOf(id), step, idx.byId.get(id)) : null; },
     collectionIds: ds.collections.map(c => c.id),
     journeyView: (id) => { const j = index.journeyById.get(id); return j ? (isSchematicJourney(j) ? 'schematic' : 'map') : null; },
     placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
@@ -399,7 +399,7 @@ async function boot() {
   // ---------- F3 people ----------
   mountPersonLayer({
     store, map, people, need: () => docs.need(PEOPLE_FILE), personStops: personStopsOf,
-    colorOf: (p) => colorById.get(p.collections[0]) || '#111111',
+    colorOf: (p) => colorById.get(p.collections[0]) || '#111111', stage: $('stage'),
   });
 
   // ---------- Book of Mormon schematic (SVG, not a map) ----------

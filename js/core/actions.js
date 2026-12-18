@@ -180,9 +180,11 @@ export function closeInnermost(state, { zooming = false } = {}) {
  */
 export function restoreHistory(state, snap, { placeId, journeyId, bridge, templeId = null, personId = null }) {
   return {
-    // F3: the person comes back at the step it was left on when it is the one open, else at its first event
+    // F3: the person comes back at the step the entry remembers (`pstep`; else the step it is on when it is the
+    // one open), and an entry stacked over a card or a person stays stacked
     selectedPersonId: personId,
-    personStep: personId && personId === state.selectedPersonId ? state.personStep : 0,
+    personStep: !personId ? 0 : Number.isInteger(snap.pstep) ? snap.pstep : personId === state.selectedPersonId ? state.personStep : 0,
+    stacked: !!(snap.stacked && (personId || journeyId)),
     surface: snap.surface,
     selectedPlaceId: placeId,
     selectedTempleId: templeId,
@@ -195,9 +197,12 @@ export function restoreHistory(state, snap, { placeId, journeyId, bridge, temple
   };
 }
 
-/** The view a linked or restored selection needs (core/surface.js settleInitial), or null. */
-export function settleView(state, ctx) {
-  return settleInitial(state, ctx);
+/**
+ * The view a linked or restored selection needs (core/surface.js settleInitial), or null. `fromHistory`: Back or
+ * Forward onto an entry, whose view is the one it remembers (an open person does not pick it again).
+ */
+export function settleView(state, ctx, opts = {}) {
+  return settleInitial(state, ctx, opts);
 }
 
 /** The start panel is over (seen, or a journey opened). */
@@ -313,9 +318,17 @@ export function personFromSearch(_state, id) {
   return { ...personAt(id), queryLive: false };
 }
 
-/** A name tapped in an event's text (a place card, the person card, the unplaced events). */
+/**
+ * A name tapped in an event's text (a place card, the person card, the unplaced events): `stacked`, so it is a
+ * Back entry of its own over the card it replaces (as F1's popover is) and Back returns to that card.
+ */
 export function personFromCard(_state, id) {
-  return personAt(id);
+  return { ...personAt(id), stacked: true };
+}
+
+/** 「이 인물의 여정」 on a person card: the journey, stacked over the person (Back returns to it, at its step). */
+export function journeyFromPerson(_state, id) {
+  return { ...journeyAt(id), view: 'journeys', stacked: true };
 }
 
 /** A `#person=` link arriving while the app runs. */
@@ -352,7 +365,7 @@ const ACTIONS = {
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
   filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
   setTemples, templeFromMap, templeFromSearch, templeFromLink, closeTemple,
-  personFromSearch, personFromCard, personFromLink, personStepTo, closePerson,
+  personFromSearch, personFromCard, personFromLink, personStepTo, closePerson, journeyFromPerson,
 };
 export const ACTION_NAMES = Object.freeze(Object.keys(ACTIONS));
 

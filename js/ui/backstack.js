@@ -151,7 +151,9 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
         personId: snap.person && !snap.journey ? snap.person : null,
         bridge: bridgeFromHistory(st, snap.surface, sch),
       });
-      act.settleView(ctx);
+      // an entry of ours keeps the view it remembers (a person stepped onto the schematic, review I2); a typed
+      // link settles as at startup
+      act.settleView(ctx, { fromHistory: !!(st && st.atlas) });
       if (snap.list && !list.isOpen()) list.open({ fromHistory: true });
     } finally { applying = false; }
   }

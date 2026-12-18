@@ -107,10 +107,30 @@ export function personStops(person, index, sch) {
   return out;
 }
 
-/** The view step `step` is shown in ('map' | 'schematic'), or null when that event has no place to show. */
-export function stepView(stops, step) {
-  const s = stops[step];
-  return s && s.view !== 'none' ? s.view : null;
+/**
+ * The view step `step` is shown in: 'map' | 'schematic'. An event with no place to show takes the view of the next
+ * event that has one (else of the last one before it), so stepping through it does not jump the view; a person
+ * with no event to show at all (아담, 이노스, …) takes the view of their era: the schematic for a Book of Mormon
+ * person (`person.collections` only 'bom'), else the world map. null with no person and no event to show.
+ */
+export function stepView(stops, step, person = null) {
+  const shown = (s) => s && s.view !== 'none';
+  if (shown(stops[step])) return stops[step].view;
+  for (let i = step + 1; i < stops.length; i++) if (shown(stops[i])) return stops[i].view;
+  for (let i = Math.min(step, stops.length) - 1; i >= 0; i--) if (shown(stops[i])) return stops[i].view;
+  if (!person) return null;
+  return (person.collections || []).length && person.collections.every(c => c === 'bom') ? 'schematic' : 'map';
+}
+
+/** Whether the person has any event to show on the map or the schematic. */
+export const hasShownEvent = (stops) => stops.some(s => s.view !== 'none');
+
+/** The note over the map while the event shown has no place to show. */
+export const NO_PLACE_NOTE = '지도에 표시할 장소가 없는 사건입니다';
+
+/** The first of the person's events at place `placeId` (a #person=…&place=… link), or -1. */
+export function stepForPlace(stops, placeId) {
+  return placeId ? stops.findIndex(s => s.place && s.place.id === placeId) : -1;
 }
 
 /** A badge's number: 「3」, 「2·5」, 「4–6」; a long run is cut after two parts (「1·4 외」). */
@@ -170,20 +190,18 @@ export function matchPeople(list, q, has) {
 
 /**
  * The store rule for the filters in person mode (core/surface.js): opening a person sets the eras and the year
- * range aside (every era on, no range) and keeps them in `personFilters`; closing it puts them back. A filter
- * the reader changes while a person is open applies at once and is what stays when the person closes.
+ * range aside (every era on, no range) and keeps them in `personFilters`; closing it always puts back exactly
+ * those (the card says so: 「닫으면 이전 선택으로 돌아갑니다」) — a filter changed while the person is open
+ * applies only while it is open.
  * `next` is the state after the patch, `allIds` every collection id. Returns the extra patch, or null.
  */
-export function personFilterPatch(next, patch, allIds) {
+export function personFilterPatch(next, _patch, allIds) {
   if (next.selectedPersonId && !next.personFilters) {
     return {
       personFilters: Object.freeze({ collections: Object.freeze([...next.collections]), yearRange: next.yearRange || null }),
       ...(allIds ? { collections: new Set(allIds) } : {}),
       yearRange: null,
     };
-  }
-  if (next.selectedPersonId && ('collections' in patch || 'yearRange' in patch) && !('personFilters' in patch)) {
-    return { personFilters: Object.freeze({ collections: Object.freeze([...next.collections]), yearRange: next.yearRange || null }) };
   }
   if (!next.selectedPersonId && next.personFilters) {
     return { collections: new Set(next.personFilters.collections), yearRange: next.personFilters.yearRange, personFilters: null };
