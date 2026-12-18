@@ -797,6 +797,14 @@
     "id": "adam-ondi-ahman",
     "nameKo": "아담-온다이-아만",
     "nameEn": "Adam-ondi-Ahman",
+    "altNames": [
+      {
+        "name": "스프링힐",
+        "refs": [
+          "교성 116:1"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       -93.97672,
@@ -7052,6 +7060,15 @@
     "id": "south-carolina",
     "nameKo": "사우스캐롤라이나주",
     "nameEn": "South Carolina",
+    "altNames": [
+      {
+        "name": "사우스 케롤라이나",
+        "refs": [
+          "교성 87:1"
+        ],
+        "note": "교리와 성약 87편의 표기"
+      }
+    ],
     "kind": "region",
     "coord": [
       -79.874444,

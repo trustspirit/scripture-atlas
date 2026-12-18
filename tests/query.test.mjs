@@ -379,3 +379,14 @@ test('on-disk data: events drawn in the 교리와 성약 rows or the unplaced li
   assert.ok(unplaced.includes('cities-of-refuge'));
   assert.ok(['kedesh', 'shechem', 'hebron', 'bezer', 'ramoth-gilead', 'golan'].every(p => rel('cities-of-refuge').includes(p)));
 });
+
+test('on-disk data: the other scriptural names the owner asked for are on their places', () => {
+  const d = loadAllFromDisk('.');
+  const alts = (id) => (d.places.find(p => p.id === id).altNames || []).map(a => `${a.name} ${a.refs.join(', ')}`);
+  assert.ok(alts('gerasenes').includes('가다라 마 8:28'));
+  assert.ok(alts('hebron').includes('마므레 창 23:19') && alts('hebron').includes('기럇아르바 창 23:2'));
+  assert.ok(alts('azekah').includes('엘라 골짜기 삼상 17:2') && alts('azekah').includes('소고 삼상 17:1'));
+  assert.ok(alts('penuel').includes('얍복 나루 창 32:22'));
+  assert.ok(alts('bethany-beyond-jordan').includes('베다바라 니전 10:9')); // the Korean JST of 요 1:28 does not give it
+  assert.ok(alts('aphek').includes('안디바드리 행 23:31'));
+});

@@ -3,6 +3,14 @@
     "id": "jerusalem",
     "nameKo": "예루살렘",
     "nameEn": "Jerusalem",
+    "altNames": [
+      {
+        "name": "여부스",
+        "refs": [
+          "삿 19:10"
+        ]
+      }
+    ],
     "kind": "city",
     "temple": true,
     "coord": [
@@ -64,6 +72,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/19?lang=kor"
       }
     ],
     "modern": {
@@ -77,6 +89,14 @@
     "id": "bethlehem",
     "nameKo": "베들레헴",
     "nameEn": "Bethlehem",
+    "altNames": [
+      {
+        "name": "에브랏",
+        "refs": [
+          "창 35:19"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.2025,
@@ -145,6 +165,10 @@
       {
         "label": "교회 · 성경 사진 7. 베들레헴",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
       }
     ],
     "modern": {
@@ -411,6 +435,26 @@
     "id": "sea-of-galilee",
     "nameKo": "갈릴리 바다",
     "nameEn": "Sea of Galilee",
+    "altNames": [
+      {
+        "name": "게네사렛 호수",
+        "refs": [
+          "눅 5:1"
+        ]
+      },
+      {
+        "name": "디베랴 호수",
+        "refs": [
+          "요 21:1"
+        ]
+      },
+      {
+        "name": "긴네렛 바다",
+        "refs": [
+          "수 13:27"
+        ]
+      }
+    ],
     "kind": "sea",
     "coord": [
       35.590033,
@@ -471,6 +515,10 @@
       {
         "label": "BYU · RSC: Pierce, \"Understanding the Physical and Metaphysical Geography of the New Testament\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/understanding-physical-metaphysical-geography-new-testament"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/5?lang=kor"
       }
     ],
     "modern": {
@@ -727,6 +775,14 @@
     "id": "bethany-beyond-jordan",
     "nameKo": "요단 강 건너편 베다니",
     "nameEn": "Bethany beyond the Jordan (Bethabara)",
+    "altNames": [
+      {
+        "name": "베다바라",
+        "refs": [
+          "니전 10:9"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.550301,
@@ -774,6 +830,10 @@
       {
         "label": "교회 · 성경 지도 11. 신약 시대의 성지",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/10?lang=kor"
       }
     ],
     "modern": {
@@ -1198,6 +1258,14 @@
     "id": "golgotha",
     "nameKo": "골고다",
     "nameEn": "Golgotha",
+    "altNames": [
+      {
+        "name": "해골",
+        "refs": [
+          "요 19:17"
+        ]
+      }
+    ],
     "kind": "site",
     "coord": [
       35.22975,
@@ -1273,6 +1341,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
       }
     ],
     "modern": {
@@ -1610,6 +1682,14 @@
     "id": "city-of-david",
     "nameKo": "다윗 성",
     "nameEn": "City of David",
+    "altNames": [
+      {
+        "name": "시온",
+        "refs": [
+          "왕상 8:1"
+        ]
+      }
+    ],
     "kind": "site",
     "minzoom": 13,
     "coord": [
@@ -1651,6 +1731,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/8?lang=kor"
       }
     ],
     "modern": {
@@ -2326,6 +2410,14 @@
     "id": "bethel",
     "nameKo": "벧엘",
     "nameEn": "Bethel",
+    "altNames": [
+      {
+        "name": "루스",
+        "refs": [
+          "창 28:19"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.241389,
@@ -2460,6 +2552,20 @@
     "id": "hebron",
     "nameKo": "헤브론",
     "nameEn": "Hebron",
+    "altNames": [
+      {
+        "name": "기럇아르바",
+        "refs": [
+          "창 23:2"
+        ]
+      },
+      {
+        "name": "마므레",
+        "refs": [
+          "창 23:19"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.10222,
@@ -2722,6 +2828,15 @@
     "id": "penuel",
     "nameKo": "브니엘",
     "nameEn": "Penuel",
+    "altNames": [
+      {
+        "name": "얍복 나루",
+        "refs": [
+          "창 32:22"
+        ],
+        "note": "야곱이 건넌 나루"
+      }
+    ],
     "kind": "city",
     "coord": [
       35.69211,
@@ -2777,6 +2892,15 @@
     "id": "edom",
     "nameKo": "에돔",
     "nameEn": "Edom",
+    "altNames": [
+      {
+        "name": "세일 산",
+        "refs": [
+          "창 36:8"
+        ],
+        "note": "에서 곧 에돔이 거주한 산지"
+      }
+    ],
     "kind": "region",
     "coord": [
       35.603919,
@@ -2815,6 +2939,10 @@
       {
         "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 36장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/36?lang=kor"
       }
     ],
     "modern": {
@@ -3040,6 +3168,14 @@
     "id": "jericho-ot",
     "nameKo": "여리고 (구약)",
     "nameEn": "Jericho (Tell es-Sultan)",
+    "altNames": [
+      {
+        "name": "종려나무의 성읍",
+        "refs": [
+          "신 34:3"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.444564,
@@ -3096,6 +3232,10 @@
       {
         "label": "BYU · RSC: Calabro, \"'Thou Shalt Utterly Destroy': Understanding the Biblical Ḥērem\" (영문)",
         "url": "https://rsc.byu.edu/wilderness-monarchy/thou-shalt-utterly-destroy"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 34장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/34?lang=kor"
       }
     ],
     "modern": {
@@ -3675,6 +3815,22 @@
     "id": "azekah",
     "nameKo": "아세가",
     "nameEn": "Azekah",
+    "altNames": [
+      {
+        "name": "엘라 골짜기",
+        "refs": [
+          "삼상 17:2"
+        ],
+        "note": "다윗과 골리앗이 싸운 골짜기"
+      },
+      {
+        "name": "소고",
+        "refs": [
+          "삼상 17:1"
+        ],
+        "note": "블레셋이 진 친 이웃 성읍"
+      }
+    ],
     "kind": "city",
     "coord": [
       34.935696,
@@ -4011,6 +4167,15 @@
     "id": "aphek",
     "nameKo": "아벡",
     "nameEn": "Aphek",
+    "altNames": [
+      {
+        "name": "안디바드리",
+        "refs": [
+          "행 23:31"
+        ],
+        "note": "같은 언덕에 헤롯이 세운 성"
+      }
+    ],
     "kind": "city",
     "coord": [
       34.930417,
@@ -4269,6 +4434,26 @@
     "id": "kiriath-jearim",
     "nameKo": "기럇여아림",
     "nameEn": "Kirjath-jearim",
+    "altNames": [
+      {
+        "name": "바알라",
+        "refs": [
+          "수 15:9"
+        ]
+      },
+      {
+        "name": "기럇 바알",
+        "refs": [
+          "수 15:60"
+        ]
+      },
+      {
+        "name": "바알레유다",
+        "refs": [
+          "삼하 6:2"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.10378,
@@ -4307,6 +4492,10 @@
       {
         "label": "교회 · 복음 자료실: 사무엘하 6장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/15?lang=kor"
       }
     ],
     "modern": {
@@ -4668,6 +4857,14 @@
     "id": "en-gedi",
     "nameKo": "엔게디",
     "nameEn": "En-gedi",
+    "altNames": [
+      {
+        "name": "하사손다말",
+        "refs": [
+          "대하 20:2"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.383333,
@@ -4714,6 +4911,10 @@
       {
         "label": "교회 · 성경 지도 10. 구약 시대의 가나안",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/20?lang=kor"
       }
     ],
     "modern": {
@@ -5080,6 +5281,20 @@
     "id": "dan",
     "nameKo": "단",
     "nameEn": "Dan (Laish)",
+    "altNames": [
+      {
+        "name": "라이스",
+        "refs": [
+          "삿 18:29"
+        ]
+      },
+      {
+        "name": "레셈",
+        "refs": [
+          "수 19:47"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.652,
@@ -5254,6 +5469,14 @@
     "id": "gerasenes",
     "nameKo": "거라사인의 땅",
     "nameEn": "Country of the Gerasenes (Gadarenes)",
+    "altNames": [
+      {
+        "name": "가다라",
+        "refs": [
+          "마 8:28"
+        ]
+      }
+    ],
     "kind": "region",
     "coord": [
       35.650378,
@@ -6525,6 +6748,20 @@
     "id": "dead-sea",
     "nameKo": "사해(염해)",
     "nameEn": "Dead Sea (Salt Sea)",
+    "altNames": [
+      {
+        "name": "염해",
+        "refs": [
+          "창 14:3"
+        ]
+      },
+      {
+        "name": "아라바 바다",
+        "refs": [
+          "신 3:17"
+        ]
+      }
+    ],
     "kind": "sea",
     "collection": "ot",
     "coord": [
@@ -6785,6 +7022,14 @@
     "id": "debir",
     "nameKo": "드빌",
     "nameEn": "Debir",
+    "altNames": [
+      {
+        "name": "기럇 세벨",
+        "refs": [
+          "수 15:15"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       35.01485,
@@ -8343,6 +8588,27 @@
     "id": "hermon",
     "nameKo": "헤르몬 산",
     "nameEn": "Mount Hermon",
+    "altNames": [
+      {
+        "name": "시룐",
+        "refs": [
+          "신 3:9"
+        ]
+      },
+      {
+        "name": "스닐",
+        "refs": [
+          "신 3:9"
+        ]
+      },
+      {
+        "name": "시온 산",
+        "refs": [
+          "신 4:48"
+        ],
+        "note": "예루살렘의 시온과는 다른 산"
+      }
+    ],
     "kind": "mountain",
     "coord": [
       35.8575,

@@ -3,6 +3,14 @@
     "id": "egypt",
     "nameKo": "애굽",
     "nameEn": "Egypt",
+    "altNames": [
+      {
+        "name": "함의 땅",
+        "refs": [
+          "시 105:23"
+        ]
+      }
+    ],
     "kind": "region",
     "coord": [
       31.3075,
@@ -67,6 +75,10 @@
       {
         "label": "교회 · 성경 사진 1. 나일 강과 애굽",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 시편 105편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/105?lang=kor"
       }
     ],
     "modern": {
@@ -330,6 +342,15 @@
     "id": "mount-sinai",
     "nameKo": "시내 산 (호렙)",
     "nameEn": "Mount Sinai (Horeb)",
+    "altNames": [
+      {
+        "name": "호렙 산",
+        "refs": [
+          "출 3:1",
+          "신 4:15"
+        ]
+      }
+    ],
     "kind": "mountain",
     "coord": [
       33.973333,
@@ -403,6 +424,10 @@
       {
         "label": "BYU · RSC: Hardison, \"Theophany on Sinai\" (영문)",
         "url": "https://rsc.byu.edu/ascending-mountain-lord/theophany-sinai"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/3?lang=kor"
       }
     ],
     "modern": {
@@ -419,6 +444,14 @@
     "id": "kadesh-barnea",
     "nameKo": "가데스 바네아",
     "nameEn": "Kadesh-barnea",
+    "altNames": [
+      {
+        "name": "엔미스밧",
+        "refs": [
+          "창 14:7"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       34.422222,
@@ -465,6 +498,10 @@
       {
         "label": "교회 · 성경 사진 4. 가데스바네아",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=kor"
       }
     ],
     "modern": {

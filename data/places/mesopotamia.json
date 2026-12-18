@@ -153,6 +153,15 @@
     "id": "babylon",
     "nameKo": "바벨론",
     "nameEn": "Babylon",
+    "altNames": [
+      {
+        "name": "세삭",
+        "refs": [
+          "렘 25:26",
+          "렘 51:41"
+        ]
+      }
+    ],
     "kind": "city",
     "coord": [
       44.422222,
@@ -214,6 +223,10 @@
       {
         "label": "교회 · 복음 자료실: 에스겔 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/25?lang=kor"
       }
     ],
     "modern": {
