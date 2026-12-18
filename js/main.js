@@ -1,4 +1,4 @@
-import { loadCore, createDetailLoader, createDocLoader, lazyModule, DATA_FILES, METRICS_FILE } from './core/load.js';
+import { loadCore, createDetailLoader, createDocLoader, lazyModule, retryModules, DATA_FILES, METRICS_FILE } from './core/load.js';
 import { TEMPLES_FILE, templeOf, templesNeeded } from './core/temples.js';
 import { closesStacked } from './core/backstack.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
@@ -14,7 +14,7 @@ import { applyLayout, mountResponsive, mapPadding, snapFramer } from './ui/layou
 import { freeCamera, HOME_VIEW } from './core/padding.js';
 import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
-import { el, detailNote } from './ui/dom.js';
+import { el, moduleNote } from './ui/dom.js';
 import { createLayers } from './ui/layers.js';
 import { surfacePatch } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
@@ -125,11 +125,14 @@ async function boot() {
   const metricsLib = lazyModule(
     () => Promise.all([import('./core/metrics.js'), import('./ui/profile.js')]).then(([m, p]) => ({ ...m, profileEl: p.profileEl })),
     () => bump(),
+    () => bump(),
   );
   const journeyMetrics = (j) => {
     if (!j || isSchematicJourney(j)) return null;
     const d = docs.need(METRICS_FILE);
     const lib = metricsLib.need();
+    // the modules did not load: the journey says so, with 다시 시도 (fix-wave re-review)
+    if (metricsLib.status() === 'failed') return { status: 'failed', entry: null, lib: null, retry: () => { retryModules(); bump(); } };
     if (d.status === 'ready' && !lib) return { status: 'pending', entry: null, lib: null };
     return { status: d.status, entry: d.status === 'ready' ? lib.journeyMetricsOf(d.data, j.id) : null, lib };
   };
@@ -348,18 +351,18 @@ async function boot() {
     m.mountTempleLayer({ store, map, docs, file: TEMPLES_FILE, show: showTemple });
     lastTemple = null;
     renderDrawer(store.get());
-  });
+  }, () => { lastTemple = null; renderDrawer(store.get()); });
   // F4: a temple card takes the drawer when one is open (a place card and a temple card never show together)
   let lastTemple = null;
   let saidTemple = null; // the temple card last announced
   function renderTempleDrawer(state) {
     const doc = templesDoc();
     const ui = templeUi.need();
-    const key = `${state.selectedTempleId}|${doc.status}|${ui ? 1 : 0}`;
+    const key = `${state.selectedTempleId}|${doc.status}|${templeUi.status()}`;
     if (key === lastTemple) return;
     lastTemple = key;
     const temple = doc.status === 'ready' ? templeOf(doc.data, state.selectedTempleId) : null;
-    if (!ui) drawer.replaceChildren(el('div', { class: 'drawer__card' }, [detailNote({ status: 'pending' })]));
+    if (!ui) drawer.replaceChildren(el('div', { class: 'drawer__card' }, [moduleNote(templeUi, () => renderDrawer(store.get()))]));
     else ui.renderTempleCard(drawer, { temple, doc, store, retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}) });
     // the card opens far down the tab order (a search pick leaves the focus in the search box): said through
     // the stage's live region once per temple (review M8; a person picked is said by its own, browse/person.js)

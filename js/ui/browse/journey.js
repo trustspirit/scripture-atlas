@@ -6,7 +6,7 @@ import { journeySegments, legHowKo, routeKey } from '../../core/journey.js';
 import { headerTotals } from '../../core/totals.js';
 import { isSchematicJourney, nodeOf } from '../../core/schematic.js';
 import { notCited } from '../../core/related.js';
-import { el, detailNote, focusKey, refocus } from '../dom.js';
+import { el, detailNote, focusKey, refocus, MODULE_FAILED } from '../dom.js';
 import { routeKeyEl } from '../routekey.js';
 import { sourceGroupsEl } from '../sources.js';
 import { icon } from '../icons.js';
@@ -29,7 +29,9 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
    * in a straight line, and the elevation profile (the current stop marked, stop 0 before any step). Nothing
    * for a journey with no metrics (the Book of Mormon schematic).
    */
-  function metricsEl(j, entry, state, lib) {
+  function metricsEl(j, entry, state, lib, metrics = null) {
+    // the measuring modules did not load (a dynamic import): said, with 다시 시도
+    if (metrics && metrics.status === 'failed' && metrics.retry) return detailNote(metrics, MODULE_FAILED);
     if (!entry || !lib) return null;
     const { markedStop, totalLabel, climbLabel, STRAIGHT_LINE_NOTE, profileEl } = lib;
     const current = markedStop(state.step, j.stops.length);
@@ -148,7 +150,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
         // with F2 metrics the measured total below stands for the drawn line's length
         ...headerTotals(j, segs, { measured: !!entry }).map(t => el('span', { class: 'num', text: t })),
       ]),
-      metricsEl(j, entry, state, lib),
+      metricsEl(j, entry, state, lib, metrics),
       play,
       // sources, videos and links arrive with the journey's own file (js/core/lazy.js)
       detailNote(journeyDetail && journeyDetail(j)),

@@ -110,24 +110,44 @@ export function createDetailLoader(ds, fetchJson) {
  */
 /**
  * A module fetched with a dynamic import() the first time it is needed (review I2: the F2 / F3 / F4 views stay off
- * the first load). `load()` returns the import's promise; `onReady(module)` runs once it is in. `need()` starts
- * it and returns the module, or null while it is on its way (a failed import is tried again at the next need).
+ * the first load). `load()` returns the import's promise; `onReady(module)` runs once it is in, `onFail(err)` when
+ * the import fails. `need()` starts it and returns the module, or null while it is on its way or failed;
+ * `status()` is 'idle' | 'pending' | 'ready' | 'failed'. A failed import is not tried again by `need()` (the views
+ * that draw on every change would fetch it over and over): only by `retry()`, the failed notice's 다시 시도
+ * (fix-wave re-review), which fetches every module that failed — they fail together when the network is gone.
  */
-export function lazyModule(load, onReady = () => {}) {
+const failedModules = new Set();
+
+/** Fetches again every module whose import failed (a failed notice's 다시 시도). */
+export function retryModules() {
+  for (const m of [...failedModules]) m.retry();
+}
+
+export function lazyModule(load, onReady = () => {}, onFail = () => {}) {
   let mod = null;
   let pending = null;
-  return {
+  let failed = false;
+  const self = {
     get: () => mod,
+    status: () => (mod ? 'ready' : pending ? 'pending' : failed ? 'failed' : 'idle'),
     need() {
-      if (!mod && !pending) {
+      if (!mod && !pending && !failed) {
         pending = Promise.resolve().then(load).then(
           (m) => { mod = m; pending = null; onReady(m); return m; },
-          (err) => { pending = null; console.warn(err); },
+          (err) => { pending = null; failed = true; failedModules.add(self); console.warn(err); onFail(err); },
         );
       }
       return mod;
     },
+    /** Fetches the module again after a failed import (nothing when it is in or on its way). */
+    retry() {
+      if (!failed) return;
+      failed = false;
+      failedModules.delete(self);
+      self.need();
+    },
   };
+  return self;
 }
 
 export function createDocLoader(fetchJson, onChange = () => {}) {

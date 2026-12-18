@@ -5,7 +5,8 @@
 // the chips, the journey and place lists, and decides what the list shows.
 import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection } from '../core/query.js';
 import { formatYear, rangeLabel } from '../core/commons.js';
-import { el, refEl, detailNote } from './dom.js';
+import { el, refEl, moduleNote } from './dom.js';
+import { lazyModule } from '../core/load.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
 import { freeCamera } from '../core/padding.js';
@@ -215,19 +216,16 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const results = createResults(ctx, { list, example });
   const journeyView = createJourneyDetail(ctx, { jd, inDrawer });
   // F3 the person card: js/ui/browse/person.js is fetched the first time a person opens (review I2); until it is
-  // in, the detail says it is on its way
+  // in, the detail says it is on its way (or, when it did not load, says so with 다시 시도)
   let personView = null;
-  let personLoading = false;
+  const redraw = () => { last = null; render(store.get()); };
+  const personMod = lazyModule(() => import('./browse/person.js'), (m) => {
+    personView = m.createPersonDetail(ctx, { jd, inDrawer });
+    redraw();
+  }, redraw);
   const personDetail = () => {
-    if (!personView && !personLoading) {
-      personLoading = true;
-      import('./browse/person.js').then((m) => {
-        personView = m.createPersonDetail(ctx, { jd, inDrawer });
-        last = null;
-        render(store.get());
-      }, (err) => console.warn(err)).finally(() => { personLoading = false; });
-    }
-    return personView || { render: () => jd.replaceChildren(detailNote({ status: 'pending' })), clear() {} };
+    personMod.need();
+    return personView || { render: () => jd.replaceChildren(moduleNote(personMod, redraw)), clear() {} };
   };
 
   // ---------- render ----------
