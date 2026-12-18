@@ -1,0 +1,59 @@
+// F4 data/temples.json: the dedicated temples in operation, from the official temple list. The live check of
+// every page URL is scripts/check-temple-urls.mjs; its result is cached in tests/fixtures/temple-urls.json.
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const doc = JSON.parse(readFileSync(new URL('../data/temples.json', import.meta.url), 'utf8'));
+const urls = JSON.parse(readFileSync(new URL('./fixtures/temple-urls.json', import.meta.url), 'utf8'));
+const { temples } = doc;
+
+test('temples: document shape and count', () => {
+  assert.equal(typeof doc.about, 'string');
+  assert.match(doc.asOf, /^\d{4}-\d{2}-\d{2}$/);
+  assert.ok(temples.length >= 200, `count ${temples.length}`);
+});
+
+test('temples: every entry has names, a coordinate, a dedication and its official page', () => {
+  for (const t of temples) {
+    assert.match(t.id, /^[a-z0-9-]+$/, t.id);
+    assert.match(t.nameKo, /성전$/, `${t.id} nameKo`);
+    assert.match(t.nameEn, /Temple$/, `${t.id} nameEn`);
+    assert.ok(t.locationKo && t.country, `${t.id} location`);
+    const [lng, lat] = t.coord;
+    assert.ok(Number.isFinite(lng) && lng >= -180 && lng <= 180, `${t.id} lng`);
+    assert.ok(Number.isFinite(lat) && lat >= -90 && lat <= 90, `${t.id} lat`);
+    assert.ok(t.coordSource, `${t.id} coordSource`);
+    assert.match(t.dedicated.date, /^\d{4}-\d{2}-\d{2}$/, `${t.id} date`);
+    assert.equal(t.dedicated.year, Number(t.dedicated.date.slice(0, 4)), `${t.id} year`);
+    assert.ok(t.dedicated.date <= doc.asOf, `${t.id} dedicated after asOf`);
+    assert.ok(/[가-힣]/.test(t.dedicatedBy.nameKo) && t.dedicatedBy.nameEn, `${t.id} dedicatedBy`);
+    assert.match(t.url, /^https:\/\/www\.churchofjesuschrist\.org\/temples\/details\/[a-z0-9.'-]+-temple\?lang=kor$/, `${t.id} url`);
+    assert.match(t.sources.dedicatedBy, /^https:\/\//, `${t.id} source`);
+    for (const d of t.rededicated || []) {
+      assert.match(d, /^\d{4}-\d{2}-\d{2}$/);
+      assert.ok(d > t.dedicated.date && d <= doc.asOf, `${t.id} rededicated ${d}`);
+    }
+  }
+});
+
+test('temples: ids, names, URLs unique; sorted by dedication date', () => {
+  for (const k of ['id', 'nameKo', 'nameEn', 'url']) {
+    const v = temples.map(t => t[k]);
+    assert.equal(new Set(v).size, v.length, k);
+  }
+  for (let i = 1; i < temples.length; i++) assert.ok(temples[i].dedicated.date >= temples[i - 1].dedicated.date, temples[i].id);
+});
+
+test('temples: one dedicator, one Korean spelling', () => {
+  const ko = new Map();
+  for (const { dedicatedBy: d } of temples) {
+    assert.ok(!ko.has(d.nameEn) || ko.get(d.nameEn) === d.nameKo, `${d.nameEn}: ${ko.get(d.nameEn)} / ${d.nameKo}`);
+    ko.set(d.nameEn, d.nameKo);
+  }
+});
+
+test('temples: every official page answered 200 at the last check (npm run check:temples)', () => {
+  assert.deepEqual(Object.keys(urls).sort(), temples.map(t => t.url).sort());
+  for (const [u, s] of Object.entries(urls)) assert.equal(s, 200, u);
+});
