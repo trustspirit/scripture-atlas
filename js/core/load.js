@@ -27,6 +27,9 @@ export const CORE_FILE = 'data/core.json';
 // What boot() fetches before the first frame (index.html preloads exactly these).
 export const BOOT_FILES = [...DATA_FILES.collections, CORE_FILE, ...DATA_FILES.schematics];
 
+// F2 journey distance and elevation (core/metrics.js), fetched with the first journey opened.
+export const METRICS_FILE = 'data/journey-metrics.json';
+
 // The source files, fetched only for their detail once a card or list shows it (precached for offline).
 export const LAZY_FILES = LAZY_KEYS.flatMap(k => DATA_FILES[k]);
 
@@ -105,6 +108,28 @@ export function createDetailLoader(ds, fetchJson) {
  * fetch (once; again after a failure) and resolves with the data. `onChange` runs when a file lands or fails,
  * so the views that show it can draw again (js/main.js: act.detailArrived).
  */
+/**
+ * A module fetched with a dynamic import() the first time it is needed (review I2: the F2 / F3 / F4 views stay off
+ * the first load). `load()` returns the import's promise; `onReady(module)` runs once it is in. `need()` starts
+ * it and returns the module, or null while it is on its way (a failed import is tried again at the next need).
+ */
+export function lazyModule(load, onReady = () => {}) {
+  let mod = null;
+  let pending = null;
+  return {
+    get: () => mod,
+    need() {
+      if (!mod && !pending) {
+        pending = Promise.resolve().then(load).then(
+          (m) => { mod = m; pending = null; onReady(m); return m; },
+          (err) => { pending = null; console.warn(err); },
+        );
+      }
+      return mod;
+    },
+  };
+}
+
 export function createDocLoader(fetchJson, onChange = () => {}) {
   const docs = new Map();
   const get = (path) => docs.get(path) || { status: 'idle', data: null };

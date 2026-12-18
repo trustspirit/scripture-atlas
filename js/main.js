@@ -1,6 +1,5 @@
-import { loadCore, createDetailLoader, createDocLoader, DATA_FILES } from './core/load.js';
-import { METRICS_FILE, journeyMetricsOf } from './core/metrics.js';
-import { TEMPLES_FILE, templeOf } from './core/temples.js';
+import { loadCore, createDetailLoader, createDocLoader, lazyModule, DATA_FILES, METRICS_FILE } from './core/load.js';
+import { TEMPLES_FILE, templeOf, templesNeeded } from './core/temples.js';
 import { closesStacked } from './core/backstack.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
@@ -15,7 +14,7 @@ import { applyLayout, mountResponsive, mapPadding, snapFramer } from './ui/layou
 import { freeCamera, HOME_VIEW } from './core/padding.js';
 import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
-import { el } from './ui/dom.js';
+import { el, detailNote } from './ui/dom.js';
 import { createLayers } from './ui/layers.js';
 import { surfacePatch } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
@@ -28,9 +27,7 @@ import { mountOfflineNote } from './ui/offline.js';
 import { mountListDrawer } from './ui/listdrawer.js';
 import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
-import { renderTempleCard, mountTempleLayer } from './ui/temple.js';
 import { PEOPLE_FILE, peopleIndex, personStops, stepView } from './core/people.js';
-import { mountPersonLayer } from './ui/person.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -122,10 +119,19 @@ async function boot() {
   const detailKey = (paths) => `${loader.status(paths)}:${loader.doneCount(paths)}`;
   const detailOf = (paths) => ({ status: need(paths), key: detailKey(paths), retry: () => { loader.retry(paths).catch(() => {}); need(paths); bump(); } });
   const journeyDetail = (j) => detailOf(journeyFiles(files, j));
+  // F2 / F3 / F4 views: their modules come with their first use (dynamic import, review I2), not with the app;
+  // sw.js precaches them all for offline use. Each landing draws what shows it again.
+  // F2: core/metrics.js and ui/profile.js with the metrics file, as `lib` (both in: 'ready')
+  const metricsLib = lazyModule(
+    () => Promise.all([import('./core/metrics.js'), import('./ui/profile.js')]).then(([m, p]) => ({ ...m, profileEl: p.profileEl })),
+    () => bump(),
+  );
   const journeyMetrics = (j) => {
     if (!j || isSchematicJourney(j)) return null;
     const d = docs.need(METRICS_FILE);
-    return { status: d.status, entry: d.status === 'ready' ? journeyMetricsOf(d.data, j.id) : null };
+    const lib = metricsLib.need();
+    if (d.status === 'ready' && !lib) return { status: 'pending', entry: null, lib: null };
+    return { status: d.status, entry: d.status === 'ready' ? lib.journeyMetricsOf(d.data, j.id) : null, lib };
   };
   const templesDoc = () => docs.get(TEMPLES_FILE);
   const LIST_FILES = [...DATA_FILES.prophets, ...DATA_FILES.women];
@@ -336,16 +342,25 @@ async function boot() {
     }
     scrollCardTo(f);
   });
+  // ui/temple.js (the card and the layer) with the first need of the temples (core/temples.js templesNeeded, below);
+  // its layer is mounted when it lands, after boot has run (so showTemple, further down, is there)
+  const templeUi = lazyModule(() => import('./ui/temple.js'), (m) => {
+    m.mountTempleLayer({ store, map, docs, file: TEMPLES_FILE, show: showTemple });
+    lastTemple = null;
+    renderDrawer(store.get());
+  });
   // F4: a temple card takes the drawer when one is open (a place card and a temple card never show together)
   let lastTemple = null;
   let saidTemple = null; // the temple card last announced
   function renderTempleDrawer(state) {
     const doc = templesDoc();
-    const key = `${state.selectedTempleId}|${doc.status}`;
+    const ui = templeUi.need();
+    const key = `${state.selectedTempleId}|${doc.status}|${ui ? 1 : 0}`;
     if (key === lastTemple) return;
     lastTemple = key;
     const temple = doc.status === 'ready' ? templeOf(doc.data, state.selectedTempleId) : null;
-    renderTempleCard(drawer, { temple, doc, store, retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}) });
+    if (!ui) drawer.replaceChildren(el('div', { class: 'drawer__card' }, [detailNote({ status: 'pending' })]));
+    else ui.renderTempleCard(drawer, { temple, doc, store, retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}) });
     // the card opens far down the tab order (a search pick leaves the focus in the search box): said through
     // the stage's live region once per temple (review M8; a person picked is said by its own, browse/person.js)
     if (temple && saidTemple !== temple.id) { saidTemple = temple.id; say(`${temple.nameKo} 카드를 열었습니다`); }
@@ -401,13 +416,19 @@ async function boot() {
     );
     return true;
   };
-  mountTempleLayer({ store, map, docs, file: TEMPLES_FILE, show: showTemple });
+  const wantTemples = (s) => { if (templesNeeded(s)) templeUi.need(); };
+  store.subscribe(wantTemples);
+  wantTemples(store.get());
 
   // ---------- F3 people ----------
-  mountPersonLayer({
+  // ui/person.js (the badges on the map) with the first person opened
+  const personUi = lazyModule(() => import('./ui/person.js'), (m) => m.mountPersonLayer({
     store, map, people, need: () => docs.need(PEOPLE_FILE), personStops: personStopsOf,
     colorOf: (p) => colorById.get(p.collections[0]) || '#111111', stage: $('stage'),
-  });
+  }));
+  const wantPerson = (s) => { if (s.selectedPersonId) personUi.need(); };
+  store.subscribe(wantPerson);
+  wantPerson(store.get());
 
   // ---------- Book of Mormon schematic (SVG, not a map) ----------
   // F3: on the schematic, the open person's event (when it is there and no card is open) is the place in focus

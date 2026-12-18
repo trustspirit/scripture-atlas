@@ -4,6 +4,9 @@
 
 export const TEMPLES_FILE = 'data/temples.json';
 
+/** Whether the temples are needed (and with them data/temples.json and the temple layer): the 「성전」 layer on, a temple card open, the search in use. */
+export const templesNeeded = (s) => !!(s.temples || s.selectedTempleId || (s.queryLive && (s.query || '').trim()));
+
 /** A temple is drawn while the ruler's range reaches its dedication year; with no range every temple shows. */
 export function templeInRange(temple, yearRange) {
   if (!yearRange) return true;

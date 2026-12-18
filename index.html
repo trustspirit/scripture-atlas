@@ -47,7 +47,9 @@
   <link rel="stylesheet" href="css/pwa.css">
   <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
   <!-- Every module js/main.js imports, fetched in parallel rather than one import level at a time
-       (kept in step with the imports by tests/preload.test.mjs). -->
+       (kept in step with the imports by tests/preload.test.mjs). The F2 / F3 / F4 views (the person view,
+       the temple layer and card, the journey metrics) are imported on first use instead, and not listed:
+       sw.js precaches them (scripts/lib/precache.mjs follows the dynamic imports too). -->
   <link rel="modulepreload" href="js/core/load.js">
   <link rel="modulepreload" href="js/core/query.js">
   <link rel="modulepreload" href="js/core/lazy.js">
@@ -80,9 +82,6 @@
   <link rel="modulepreload" href="js/ui/browse/journey.js">
   <link rel="modulepreload" href="js/core/people.js">
   <link rel="modulepreload" href="js/ui/names.js">
-  <link rel="modulepreload" href="js/ui/browse/person.js">
-  <link rel="modulepreload" href="js/ui/person.js">
-  <link rel="modulepreload" href="js/map/person.js">
   <link rel="modulepreload" href="js/ui/kings.js">
   <link rel="modulepreload" href="js/core/kings.js">
   <link rel="modulepreload" href="js/core/totals.js">
@@ -142,14 +141,11 @@
   <link rel="modulepreload" href="js/map/events.js">
   <link rel="modulepreload" href="js/map/bridge.js">
   <link rel="modulepreload" href="js/map/facade.js">
+  <link rel="modulepreload" href="js/map/features.js">
   <link rel="modulepreload" href="js/map/tiles.js">
   <link rel="modulepreload" href="js/map/visibility.js">
   <link rel="modulepreload" href="js/core/tilehealth.js">
-  <link rel="modulepreload" href="js/core/metrics.js">
   <link rel="modulepreload" href="js/core/temples.js">
-  <link rel="modulepreload" href="js/map/temples.js">
-  <link rel="modulepreload" href="js/ui/profile.js">
-  <link rel="modulepreload" href="js/ui/temple.js">
   <!-- The data boot() fetches before the first frame (js/core/load.js BOOT_FILES), requested alongside the
        modules instead of after them. The source files with each card's detail are fetched when shown. -->
   <link rel="preload" href="data/collections.json" as="fetch" crossorigin>

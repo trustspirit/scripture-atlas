@@ -6,7 +6,6 @@ import { PAPER, INK } from '../core/glyphs.js';
 import { stateOf, whenReady, EMPTY, FONT } from './state.js';
 import { bindIcons } from './icons.js';
 
-export const TEMPLE_LAYERS = ['temples-symbol', 'temples-label'];
 const SELECTED = ['boolean', ['feature-state', 'selected'], false];
 
 function addTempleLayers(map) {

@@ -4,8 +4,7 @@ import { pickPlace, shouldZoomIn } from '../core/pick.js';
 import { coarsePointer } from '../env.js';
 import { stateOf } from './state.js';
 import { portalAt, portalState } from './bridge.js';
-import { TEMPLE_LAYERS } from './temples.js';
-import { PERSON_LAYERS } from './person.js';
+import { TEMPLE_LAYERS, PERSON_LAYERS } from './state.js';
 
 const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
 // The fallback name layer holds an invisible name for every place; only a shown one is a hit.

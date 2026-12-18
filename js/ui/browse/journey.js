@@ -4,8 +4,6 @@ import { relatedJourneys } from '../../core/query.js';
 import { formatYear } from '../../core/commons.js';
 import { journeySegments, legHowKo, routeKey } from '../../core/journey.js';
 import { headerTotals } from '../../core/totals.js';
-import { legLabel, totalLabel, climbLabel, markedStop, STRAIGHT_LINE_NOTE } from '../../core/metrics.js';
-import { profileEl } from '../profile.js';
 import { isSchematicJourney, nodeOf } from '../../core/schematic.js';
 import { notCited } from '../../core/related.js';
 import { el, detailNote, focusKey, refocus } from '../dom.js';
@@ -31,8 +29,9 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
    * in a straight line, and the elevation profile (the current stop marked, stop 0 before any step). Nothing
    * for a journey with no metrics (the Book of Mormon schematic).
    */
-  function metricsEl(j, entry, state) {
-    if (!entry) return null;
+  function metricsEl(j, entry, state, lib) {
+    if (!entry || !lib) return null;
+    const { markedStop, totalLabel, climbLabel, STRAIGHT_LINE_NOTE, profileEl } = lib;
     const current = markedStop(state.step, j.stops.length);
     return el('div', { class: 'jd-km' }, [
       el('p', { class: 'jd-km__t' }, [
@@ -44,7 +43,8 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
     ]);
   }
 
-  function stopRow(j, i, state, color, entry = null) {
+  function stopRow(j, i, state, color, entry = null, lib = null) {
+    const km = entry && lib ? lib.legLabel(entry, i) : '';
     const stop = j.stops[i];
     const place = index.placeById.get(stop.placeId);
     const last = j.stops.length - 1;
@@ -65,7 +65,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
         ]),
         stop.note ? el('span', { class: 'stop__nt', text: stop.note }) : null,
         legText(stop, i === last) ? el('span', { class: 'stop__leg', text: legText(stop, i === last) }) : null,
-        legLabel(entry, i) ? el('span', { class: 'stop__km num', text: legLabel(entry, i) }) : null,
+        km ? el('span', { class: 'stop__km num', text: km }) : null,
       ]),
     ]);
     b.addEventListener('click', () => {
@@ -92,6 +92,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
     const segs = journeySegments(j, index.placeById);
     const metrics = journeyMetrics(j);
     const entry = metrics && metrics.entry;
+    const lib = metrics && metrics.lib; // core/metrics.js and ui/profile.js, loaded with the metrics file
     // route legend + note: in the header (seen without scrolling; on phones at peek), not over the map
     const key = routeKeyEl(routeKey(j, segs), color);
     const srcEl = sourceGroupsEl(j.sources, 'd-sources');
@@ -120,7 +121,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
       sourceGroupsEl(a.sources, 'd-sources'),
     ]));
     const body = [
-      el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color, entry))),
+      el('ol', { class: 'stops', 'aria-label': '정거장 순서', 'data-nav': '정거장', 'data-count': String(j.stops.length) }, j.stops.map((_, i) => stopRow(j, i, state, color, entry, lib))),
       alts.length ? jsec('다른 학설 경로', '다른 학설', alts.length, alts) : null,
       alsoTold.length ? jsec('함께 보기', '함께 보기', alsoTold.length, alsoTold) : null,
       vids.length ? jsec('관련 영상', '영상', vids.length, vids) : null,
@@ -147,7 +148,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
         // with F2 metrics the measured total below stands for the drawn line's length
         ...headerTotals(j, segs, { measured: !!entry }).map(t => el('span', { class: 'num', text: t })),
       ]),
-      metricsEl(j, entry, state),
+      metricsEl(j, entry, state, lib),
       play,
       // sources, videos and links arrive with the journey's own file (js/core/lazy.js)
       detailNote(journeyDetail && journeyDetail(j)),

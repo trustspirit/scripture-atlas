@@ -5,7 +5,7 @@
 // the chips, the journey and place lists, and decides what the list shows.
 import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection } from '../core/query.js';
 import { formatYear, rangeLabel } from '../core/commons.js';
-import { el, refEl } from './dom.js';
+import { el, refEl, detailNote } from './dom.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
 import { freeCamera } from '../core/padding.js';
@@ -18,7 +18,6 @@ import { createBoxes } from './browse/boxes.js';
 import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
-import { createPersonDetail } from './browse/person.js';
 
 export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], peopleStatus = () => 'idle', stepBack = () => false }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
@@ -215,7 +214,22 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const { renderStart, example } = createStart(ctx);
   const results = createResults(ctx, { list, example });
   const journeyView = createJourneyDetail(ctx, { jd, inDrawer });
-  const personView = createPersonDetail(ctx, { jd, inDrawer });
+  // F3 the person card: js/ui/browse/person.js is fetched the first time a person opens (review I2); until it is
+  // in, the detail says it is on its way
+  let personView = null;
+  let personLoading = false;
+  const personDetail = () => {
+    if (!personView && !personLoading) {
+      personLoading = true;
+      import('./browse/person.js').then((m) => {
+        personView = m.createPersonDetail(ctx, { jd, inDrawer });
+        last = null;
+        render(store.get());
+      }, (err) => console.warn(err)).finally(() => { personLoading = false; });
+    }
+    return personView || { render: () => jd.replaceChildren(detailNote({ status: 'pending' })), clear() {} };
+  };
+
 
   // ---------- render ----------
   const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive', 'selectedPersonId', 'personStep'];
@@ -246,9 +260,9 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     // `selectedPersonId` (12): the list, hidden behind a person's card, is drawn again when it closes
     const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12].some(i => prev[i] !== keys[i]);
     // the index's detail: the open journey's, else the open person's (F3; the two are never open together)
-    if (state.selectedJourneyId) { personView.clear(); journeyView.render(state); }
-    else if (state.selectedPersonId) { journeyView.clear({ keep: true }); personView.render(state); }
-    else { journeyView.clear(); personView.clear(); }
+    if (state.selectedJourneyId) { if (personView) personView.clear(); journeyView.render(state); }
+    else if (state.selectedPersonId) { journeyView.clear({ keep: true }); personDetail().render(state); }
+    else { journeyView.clear(); if (personView) personView.clear(); }
     // the list is hidden behind an open journey on wide screens, except for results while the search is in
     // use (layout.js data-search); on phones it stays in the drawer
     if (listChanged && (!(state.selectedJourneyId || state.selectedPersonId) || inDrawer() || searchLive(state))) {

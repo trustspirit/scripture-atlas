@@ -7,8 +7,6 @@ import { PAPER, INK } from '../core/glyphs.js';
 import { stateOf, whenReady, putSource, EMPTY, FONT_BOLD } from './state.js';
 import { bindIcons } from './icons.js';
 
-export const PERSON_LAYERS = ['person-badge'];
-
 function addPersonLayers(map) {
   bindIcons(map);
   map.addLayer({

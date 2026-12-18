@@ -1,5 +1,3 @@
-import { legFrom, kmLabel, markedStop, STRAIGHT_LINE_NOTE } from '../core/metrics.js';
-import { profileEl } from './profile.js';
 import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
 import { formatYear } from '../core/commons.js';
@@ -278,12 +276,14 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const how = word ? ` ${word}` : '';
     const from = step > 0 ? journey.stops[step - 1] : null;
     // F2: the leg just travelled, measured (약 n km, 직선 거리 기준)
+    // (core/metrics.js and ui/profile.js come with the metrics file: `m.lib`)
     const m = journeyMetrics(journey);
-    const entry = m && m.entry;
-    const leg = from ? legFrom(entry, step - 1) : null;
-    const legKm = leg ? [kmLabel(leg.km), leg.straightLine ? STRAIGHT_LINE_NOTE : ''].filter(Boolean).join(' ') : '';
+    const lib = m && m.lib;
+    const entry = lib && m.entry;
+    const leg = from && entry ? lib.legFrom(entry, step - 1) : null;
+    const legKm = leg ? [lib.kmLabel(leg.km), leg.straightLine ? lib.STRAIGHT_LINE_NOTE : ''].filter(Boolean).join(' ') : '';
     const legNote = from ? [legKm, from.duration, from.legNote].filter(Boolean).join(' · ') : '';
-    const prof = entry ? profileEl(entry, journey.stops.length, markedStop(step, journey.stops.length)) : null;
+    const prof = entry ? lib.profileEl(entry, journey.stops.length, lib.markedStop(step, journey.stops.length)) : null;
     profSlot.replaceChildren(...(prof ? [prof] : []));
     profSlot.hidden = !prof;
     kicker.textContent = step === 0 ? '출발' : `${prev ? prev.nameKo : ''}에서${how} 이동${legNote ? ` · ${legNote}` : ''}${step === last ? ' · 도착' : ''}`;
