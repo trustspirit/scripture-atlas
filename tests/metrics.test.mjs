@@ -1,0 +1,129 @@
+// F2 journey distance and elevation: the pure helpers in js/core/metrics.js and the shape of the file
+// scripts/build-journey-metrics.mjs writes (data/journey-metrics.json).
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import {
+  haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY,
+  journeyMetricsOf, kmLabel, climbLabel,
+} from '../js/core/metrics.js';
+import { loadAllFromDisk } from './helpers.mjs';
+
+const near = (a, b, eps, msg) => assert.ok(Math.abs(a - b) <= eps, `${msg ?? ''} ${a} vs ${b}`);
+
+test('haversineKm: known distances, symmetric, zero for one point', () => {
+  near(haversineKm([0, 0], [1, 0]), 111.195, 0.01, 'one degree of longitude on the equator');
+  near(haversineKm([0, 0], [0, 1]), 111.195, 0.01, 'one degree of latitude');
+  near(haversineKm([35.2316, 31.7767], [35.4444, 31.8667]), 22.1, 0.5, 'Jerusalem–Jericho');
+  near(haversineKm([-0.1276, 51.5072], [2.3522, 48.8566]), 343.5, 1, 'London–Paris');
+  assert.equal(haversineKm([10, 20], [10, 20]), 0);
+  near(haversineKm([0, 0], [180, 0]), Math.PI * 6371.0088, 0.001, 'antipodes');
+  assert.equal(haversineKm([1, 2], [3, 4]), haversineKm([3, 4], [1, 2]));
+});
+
+test('polylineKm: sum of the segments; 0 for empty or single points', () => {
+  assert.equal(polylineKm([]), 0);
+  assert.equal(polylineKm(null), 0);
+  assert.equal(polylineKm([[0, 0]]), 0);
+  near(polylineKm([[0, 0], [1, 0], [1, 1]]), haversineKm([0, 0], [1, 0]) + haversineKm([1, 0], [1, 1]), 1e-9);
+});
+
+test('resample: even steps, both ends, km from the start', () => {
+  const line = [[0, 0], [1, 0], [2, 0]];
+  const pts = resample(line, 10);
+  const total = polylineKm(line);
+  assert.equal(pts.length, Math.ceil(total / 10) + 1);
+  assert.deepEqual(pts[0].coord, [0, 0]);
+  near(pts.at(-1).coord[0], 2, 1e-9);
+  near(pts.at(-1).km, total, 1e-9);
+  for (let i = 1; i < pts.length; i++) near(pts[i].km - pts[i - 1].km, total / (pts.length - 1), 1e-9);
+  near(pts[Math.floor(pts.length / 2)].coord[1], 0, 1e-12, 'stays on the line');
+  assert.deepEqual(resample([[5, 5]], 1), [{ coord: [5, 5], km: 0 }]);
+  assert.deepEqual(resample([], 1), []);
+});
+
+test('climb: hysteresis ignores small wiggles, counts real rises and falls', () => {
+  assert.deepEqual(climb([0, 5, 0, 5, 0], 10), { ascent: 0, descent: 0 });
+  assert.deepEqual(climb([0, 50, 100, 60, 20], 10), { ascent: 100, descent: 80 });
+  assert.deepEqual(climb([100, 80, 60, 0], 30), { ascent: 0, descent: 100 });
+  assert.deepEqual(climb([], 10), { ascent: 0, descent: 0 });
+  assert.deepEqual(climb([1, NaN, 50], 10), { ascent: 49, descent: 0 });
+});
+
+test('smooth: moving average with shrinking ends; radius 0 copies', () => {
+  assert.deepEqual(smooth([1, 2, 3], 0), [1, 2, 3]);
+  assert.deepEqual(smooth([0, 3, 0, 3], 1), [1.5, 1, 2, 1.5]);
+  assert.deepEqual(smooth([], 2), []);
+  // smoothing then climbing removes a gully but keeps a long rise
+  const gully = [100, 100, 40, 100, 100, 100, 160, 220, 280, 340, 400, 400];
+  const raw = climb(gully, 30), sm = climb(smooth(gully, 1), 30);
+  assert.ok(sm.descent < raw.descent && sm.ascent >= 200);
+});
+
+test('downsampleProfile: at most max points, ends kept, values interpolated', () => {
+  const pts = Array.from({ length: 1001 }, (_, i) => ({ km: i / 10, m: i }));
+  const out = downsampleProfile(pts, 64);
+  assert.equal(out.length, 64);
+  assert.deepEqual(out[0], { km: 0, m: 0 });
+  near(out.at(-1).km, 100, 1e-9);
+  near(out.at(-1).m, 1000, 1e-9);
+  for (const p of out) near(p.m, p.km * 10, 1e-6, 'linear');
+  assert.deepEqual(downsampleProfile(pts.slice(0, 3), 64), pts.slice(0, 3));
+});
+
+test('terrariumMetres / groundMetres / tileXY', () => {
+  assert.equal(terrariumMetres(128, 0, 0), 0);
+  assert.equal(terrariumMetres(128, 100, 128), 100.5);
+  assert.equal(terrariumMetres(126, 76, 0), -436);
+  assert.equal(groundMetres(-430), -430, 'Dead Sea shore stays');
+  assert.equal(groundMetres(-4000), 0, 'sea floor reads as sea level');
+  assert.equal(groundMetres(800), 800);
+  assert.deepEqual(tileXY([0, 0], 1), { x: 1, y: 1 });
+  const t = tileXY([-180, 85.0511], 3);
+  near(t.x, 0, 1e-9); near(t.y, 0, 1e-3);
+  near(tileXY([180, 0], 2).x, 0, 1e-9, 'wraps at the antimeridian');
+});
+
+test('labels and lookup for the UI', () => {
+  assert.equal(kmLabel(1234.4), '약 1,234 km');
+  assert.equal(kmLabel(3.44), '약 3.4 km');
+  assert.equal(kmLabel(NaN), '');
+  assert.equal(climbLabel(120.4, 80), '↑120 m ↓80 m');
+  assert.equal(climbLabel(0, 1500), '↓1,500 m');
+  assert.equal(climbLabel(0, 0), '');
+  const m = { journeys: { a: { totalKm: 1 } } };
+  assert.deepEqual(journeyMetricsOf(m, 'a'), { totalKm: 1 });
+  assert.equal(journeyMetricsOf(m, 'b'), null);
+  assert.equal(journeyMetricsOf(null, 'a'), null);
+});
+
+const FILE = fileURLToPath(new URL('../data/journey-metrics.json', import.meta.url));
+test('data/journey-metrics.json: every mapped journey, no schematic, compact profiles', { skip: !existsSync(FILE) }, () => {
+  const doc = JSON.parse(readFileSync(FILE, 'utf8'));
+  const ds = loadAllFromDisk(fileURLToPath(new URL('..', import.meta.url)));
+  const journeys = new Map(ds.journeys.map(j => [j.id, j]));
+  assert.ok(doc.dem && doc.dem.attribution && doc.about);
+  const ids = Object.keys(doc.journeys);
+  assert.ok(ids.length >= 80, `count ${ids.length}`);
+  for (const id of ids) {
+    const j = journeys.get(id);
+    assert.ok(j, `unknown journey ${id}`);
+    assert.notEqual(j.view, 'schematic', `${id} is a schematic`);
+    const m = doc.journeys[id];
+    assert.ok(m.legs.length >= 1, id);
+    near(m.totalKm, m.legs.reduce((s, l) => s + l.km, 0), 0.6, `${id} total`);
+    assert.ok(m.profile.length >= 2 && m.profile.length <= 64, `${id} profile ${m.profile.length}`);
+    for (let i = 1; i < m.profile.length; i++) assert.ok(m.profile[i][0] >= m.profile[i - 1][0], `${id} profile order`);
+    assert.equal(m.straightLineLegs, m.legs.filter(l => l.straightLine).length, `${id} straightLineLegs`);
+    for (const l of m.legs) {
+      assert.ok(l.km > 0 && l.ascent >= 0 && l.descent >= 0, `${id} leg ${l.from}→${l.to}`);
+      if (!l.straightLine) assert.ok(l.km >= l.pathKm - 0.6 && l.km <= l.pathKm + 0.6, `${id} path leg km`);
+    }
+    assert.ok(m.maxM >= m.minM, id);
+  }
+  // journeys left out: schematic ones and those with no mapped leg
+  for (const j of journeys.values()) {
+    if (j.view === 'schematic') assert.ok(!(j.id in doc.journeys), `${j.id} schematic`);
+  }
+});
