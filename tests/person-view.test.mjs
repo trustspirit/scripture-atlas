@@ -10,13 +10,13 @@ import { loadAllFromDisk } from './helpers.mjs';
 import { buildIndex } from '../js/core/query.js';
 import {
   PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, marksLabel, stepFromMark, matchPeople, displayName,
-  countsLabel, personFilterPatch, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, NO_PLACE_NOTE,
+  countsLabel, personFilterPatch, outsidePerson, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, NO_PLACE_NOTE,
 } from '../js/core/people.js';
 import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
 import * as A from '../js/core/actions.js';
 import { surfacePatch } from '../js/core/surface.js';
 import { createStore, initialState } from '../js/ui/state.js';
-import { parseHash, hashFor } from '../js/core/hash.js';
+import { parseHash, hashFor, linkFilters } from '../js/core/hash.js';
 import { stateFromHash } from '../js/ui/surface.js';
 import { snapOf, depthOf, sameSnap, planHistory, clampBack, BASE_SNAP, closesStacked } from '../js/core/backstack.js';
 import { layoutOf } from '../js/ui/layout.js';
@@ -251,6 +251,27 @@ test('rules: the filters are set aside while a person is open and come back when
   assert.deepEqual([[...get().collections], get().yearRange, get().personFilters], [['history'], [1820, 1850], null]);
   // the pure rule
   assert.equal(personFilterPatch({ ...initialState(ds) }, ALL), null);
+});
+
+test('an old #hymn= link typed in over a person: worked out from the filters before it, applied after the close (review M1)', () => {
+  const { act, get } = app({ collections: new Set(['ot']) });
+  const h = parseHash('#hymn=come-come-ye-saints');
+  // without a person: 구약 + the hymn's era
+  const plain = linkFilters(h, index, get(), ALL);
+  act.personFromSearch('brigham-young');
+  assert.deepEqual(outsidePerson(get()).collections, new Set(['ot']));
+  // as ui/backstack.js does: the filters from the state before the person, the close, then the link's filters
+  const found = linkFilters(h, index, outsidePerson(get()), ALL);
+  assert.deepEqual(found, plain);
+  act.restoreHistory({ ...BASE_SNAP, place: found.link.placeId }, { placeId: found.link.placeId, journeyId: null, bridge: null });
+  act.filtersFromLink(found.filters);
+  assert.deepEqual([get().selectedPersonId, [...get().collections].sort(), get().personFilters], [null, ['history', 'ot'], null]);
+  // read against the person view's own filters (every era on) the link would ask for nothing, and the close
+  // would put back 구약 alone, hiding the hymn's card section
+  assert.equal(linkFilters(h, index, { ...get(), collections: new Set(ALL), yearRange: null }, ALL).filters, null);
+  // no person open: the state itself
+  const s = get();
+  assert.equal(outsidePerson(s), s);
 });
 
 // ---------- links and Back ----------

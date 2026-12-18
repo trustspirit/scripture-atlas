@@ -190,6 +190,16 @@ export function matchPeople(list, q, has) {
 }
 
 /**
+ * The state as the reader left it before opening a person: `state` with the filters the person view set aside
+ * (`personFilters`) put back; `state` itself when no person is open. A link typed in over a person view that
+ * closes it (an old #hymn= / #saints= / collections= link) works out its filters from these (review M1).
+ */
+export function outsidePerson(state) {
+  const f = state.personFilters;
+  return f ? { ...state, collections: new Set(f.collections), yearRange: f.yearRange } : state;
+}
+
+/**
  * The store rule for the filters in person mode (core/surface.js): opening a person sets the eras and the year
  * range aside (every era on, no range) and keeps them in `personFilters`; closing it always puts back exactly
  * those (the card says so: 「닫으면 이전 선택으로 돌아갑니다」) — a filter changed while the person is open

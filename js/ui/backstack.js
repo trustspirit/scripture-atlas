@@ -7,6 +7,7 @@
 import { parseHash, hashFor, linkFilters } from '../core/hash.js';
 import { bridgeFromHistory } from '../core/bridge.js';
 import { snapOf, depthOf, sameSnap, planHistory, refitTrail, clampBack, BASE_SNAP } from '../core/backstack.js';
+import { outsidePerson } from '../core/people.js';
 
 // this page load: entries stamped with another one were made before a reload
 const LOAD = Math.random().toString(36).slice(2, 10);
@@ -167,6 +168,7 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
     }
     let snap;
     let linked = null;
+    let linkedFilters = null;
     const fromN = trail.length - 1;
     const leftDup = curDup;
     curDup = !!(st && st.dup);
@@ -188,14 +190,20 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
       const h = parseHash(location.hash);
       // an old #hymn= / #saints= / collections= link (Task 54) opens the card that holds it, scrolled to it,
       // with the eras and years it needs switched on (as at startup: ui/surface.js stateFromHash)
-      const found = linkFilters(h.placeId ? { ...h, hymnId: null, saintsId: null } : h, index, store.get(), collectionIds);
+      // a link that closes an open person is read against the filters the reader had before it (the person
+      // view's are set aside), and its own filters are applied after the close, which puts those back: the
+      // link's win (review M1)
+      const person = h.journeyId ? null : h.personId;
+      const base = person ? store.get() : outsidePerson(store.get());
+      const found = linkFilters(h.placeId ? { ...h, hymnId: null, saintsId: null } : h, index, base, collectionIds);
       linked = found.link;
-      if (found.filters) act.filtersFromLink(found.filters);
+      linkedFilters = found.filters;
       const place = h.placeId || (linked ? linked.placeId : null);
-      snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place, temple: place ? null : h.templeId, person: h.journeyId ? null : h.personId };
+      snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place, temple: place ? null : h.templeId, person };
       trail = [...trail, depthOf(snap)];
     }
     apply(snap, st);
+    if (linkedFilters) act.filtersFromLink(linkedFilters);
     if (linked) act.focusSection(linked.focus);
     // what actually opened (unknown ids dropped, the view settled): written back when it differs
     const real = now();
