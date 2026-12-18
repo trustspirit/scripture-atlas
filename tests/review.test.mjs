@@ -19,5 +19,8 @@ test('buildReview covers real data and tolerates empty collections', () => {
   assert.match(md, /## 직접 인용/);
   assert.ok(!md.includes('undefined'));
   // Every collection has data now; an emptied one must still render a placeholder.
-  assert.match(buildReview({ ...ds, hymns: [] }, ds.collections), /v1에 데이터 없음/);
+  assert.match(buildReview(ds, [...ds.collections, { id: 'empty', nameKo: '빈 컬렉션' }]), /v1에 데이터 없음/);
+  // Task 54: hymns and 「성도들」 are listed under their era, not as collections
+  assert.match(md, /## 교회 역사 \(history\)[\s\S]*### 성도들/);
+  assert.match(md, /### 찬송가/);
 });

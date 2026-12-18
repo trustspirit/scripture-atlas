@@ -45,14 +45,14 @@ async function boot() {
   // With nothing linked, the map (style, tiles) starts while the data loads: it needs none of it, and the
   // start view is framed once both are there. A #place / #journey link waits, so its first frame is the link.
   const linked = parseHash(location.hash);
-  const early = !linked.placeId && !linked.journeyId ? startMap() : null;
+  const early = !linked.placeId && !linked.journeyId && !linked.hymnId && !linked.saintsId ? startMap() : null;
   // The core: every item without its card-only detail (js/core/lazy.js); the detail is fetched when shown.
   const { ds: core, files } = await loadCore(fetchJson);
   const ds = withContent(core);
   const loader = createDetailLoader(ds, fetchJson);
   console.log(
     `loaded: ${ds.places.length} places, ${ds.events.length} events, ${ds.journeys.length} journeys, ` +
-    `${ds.hymns.length} hymns, ${ds.saints.length} saints`,
+    `${ds.hymns.length} hymns and ${ds.saints.length} 「성도들」 chapters on their cards`,
   );
 
   const index = buildIndex(ds);
@@ -62,7 +62,7 @@ async function boot() {
     journeyView: (id) => { const j = index.journeyById.get(id); return j ? (isSchematicJourney(j) ? 'schematic' : 'map') : null; },
     placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
   };
-  const fromHash = stateFromHash(location.hash, index);
+  const fromHash = stateFromHash(location.hash, index, ds.collections.map(c => c.id));
   // First visit (and nothing linked): the index opens on the start panel.
   const INTRO_KEY = 'scripture-atlas.intro.v1';
   let introSeen = false;
@@ -190,7 +190,7 @@ async function boot() {
   // drawer that holds it. Deep links (#place, #journey, #view) leave the map full-screen.
   // The check runs again on that frame: a link that arrived meanwhile (a hash change while the page booted)
   // has opened a card or a journey, and the drawer must not cover it — `intro` alone stays true for a card.
-  const startScreen = (s) => s.intro && !s.selectedPlaceId && !s.selectedJourneyId && s.surface === 'map' && !/[#&](place|journey|view)=/.test(location.hash);
+  const startScreen = (s) => s.intro && !s.selectedPlaceId && !s.selectedJourneyId && s.surface === 'map' && !/[#&](place|journey|view|hymn|saints)=/.test(location.hash);
   if (isMobile() && startScreen(store.get())) requestAnimationFrame(() => { if (isMobile() && startScreen(store.get())) listDrawer.open(); });
 
   // ---------- mobile sheet: grab handle, then the same panels as desktop (the list is in the drawer) ----------
@@ -243,9 +243,45 @@ async function boot() {
   const drawer = $('drawer');
   // 'detail': this card's own files' status, so detail arriving for anything else leaves the card (and its
   // video frames) alone
-  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface', 'detail'];
+  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', ...FILTER_KEYS, 'surface', 'detail', 'cardFocus'];
   const cardFiles = (state) => (state.selectedPlaceId ? placeCardFiles(files, index, state.selectedPlaceId, state.selectedJourneyId) : []);
   let lastDetail = null;
+  // A hymn or 「성도들」 pick (Task 54) scrolls the card to its section; again as text above it arrives, until
+  // the card's detail is all in (then the reader's own scrolling is left alone). On phones the sheet opens to
+  // half first; for a moment after a pick, the sheet settling (which may reset the card) scrolls it again.
+  let focusDone = null;
+  let focusLive = null;
+  let focusUntil = 0;
+  let focusOpens = 0; // times the sheet was opened to half for this pick (at most twice: the reader may fold it again)
+  function scrollCardTo(f) {
+    const card = drawer.querySelector('.drawer__card');
+    const target = card && card.querySelector(`[data-focus="${f.kind}:${CSS.escape(f.id)}"]`);
+    if (!target) return false;
+    for (const t of card.querySelectorAll('.is-focus')) if (t !== target) t.classList.remove('is-focus');
+    target.classList.add('is-focus');
+    const nav = card.querySelector('.snav');
+    const offset = nav ? nav.getBoundingClientRect().height : 0;
+    card.scrollTop += target.getBoundingClientRect().top - card.getBoundingClientRect().top - offset - 8;
+    return true;
+  }
+  function scrollToFocus(state, status) {
+    const f = state.cardFocus;
+    if (!f || f === focusDone) return;
+    if (f !== focusLive) { focusLive = f; focusUntil = performance.now() + 2000; focusOpens = 0; }
+    if (!scrollCardTo(f)) { focusDone = f; return; }
+    if (isMobile() && getSheet() === 'peek' && focusOpens < 2) { focusOpens++; setSheet('half'); }
+    if (status !== 'pending') focusDone = f;
+  }
+  addEventListener('sheet:snap', () => {
+    const f = store.get().cardFocus;
+    if (!f || f !== focusLive || performance.now() > focusUntil) return;
+    if (isMobile() && getSheet() === 'peek') {
+      // the place card's own snap (peek) came after the pick: open it once more, and its snap scrolls again
+      if (focusOpens < 2) { focusOpens++; setSheet('half'); }
+      return;
+    }
+    scrollCardTo(f);
+  });
   function renderDrawer(state) {
     const keys = DETAIL_KEYS.map(k => (k === 'detail' ? detailKey(cardFiles(state)) : state[k]));
     if (lastDetail && keys.every((v, i) => v === lastDetail[i])) return;
@@ -269,6 +305,7 @@ async function boot() {
         if (card) card.scrollTop = 0;
         if (isMobile() && getSheet() === 'peek') setSheet('half');
       }
+      scrollToFocus(state, detail.status);
     } else drawer.replaceChildren();
   }
   store.subscribe(renderDrawer);

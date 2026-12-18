@@ -7,15 +7,21 @@ test('collections in display order and the event year span', () => {
     events: [{ collection: 'nt', year: [30, 33] }, { collection: 'ot', year: [-1047, -1047], circa: true }, { collection: 'nt', year: [70, 70] }],
     journeys: [{ collection: 'bom' }], saints: [{}], hymns: [],
   };
-  const f = placeFacts(items, ['ot', 'nt', 'bom', 'history', 'saints', 'hymns']);
-  assert.deepEqual(f.collections, ['ot', 'nt', 'bom', 'saints']);
+  const f = placeFacts(items, ['ot', 'nt', 'bom', 'history']);
+  assert.deepEqual(f.collections, ['ot', 'nt', 'bom', 'history']); // a 「성도들」 chapter counts as 교회 역사 (Task 54)
   assert.deepEqual(f.year, [-1047, 70]);
   assert.equal(f.circa, true);
 });
 
 test('no dated events: no span', () => {
-  assert.deepEqual(placeFacts({ events: [{ collection: 'history', year: null }], journeys: [], saints: [], hymns: [{}] }, ['history', 'hymns']),
-    { collections: ['history', 'hymns'], year: null, circa: false });
+  assert.deepEqual(placeFacts({ events: [{ collection: 'history', year: null }], journeys: [], saints: [], hymns: [{}] }, ['history']),
+    { collections: ['history'], year: null, circa: false });
+});
+
+test('a hymn counts in the era of its link here (Task 54)', () => {
+  const items = { events: [], journeys: [], saints: [], hymns: [{ id: 'h' }] };
+  assert.deepEqual(placeFacts(items, ['ot', 'nt', 'bom', 'history'], () => 'nt').collections, ['nt']);
+  assert.deepEqual(placeFacts(items, ['ot', 'nt', 'bom', 'history']).collections, ['history']); // no era given: 교회 역사
 });
 
 test('modern name: no nested brackets', () => {

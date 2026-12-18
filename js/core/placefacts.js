@@ -1,16 +1,18 @@
 // The place card's info table (d3 「박물관 도록」): which scriptures the place appears in, the span of its
 // events, its modern name and where it is. Pure — js/ui/detail.js draws the rows.
+import { SAINTS_ERA } from './collections.js';
 
 /**
- * `items` = query.placeItems(...) for the place; `order` = collection ids in display order.
+ * `items` = query.placeItems(...) for the place; `order` = collection ids in display order; `hymnEra(h)` =
+ * the era of a hymn's link here (Task 54: a hymn counts in its era, a 「성도들」 chapter in 교회 역사).
  * Returns {collections: [id] (in `order`), year: [first, last] | null, circa}.
  */
-export function placeFacts(items, order = []) {
+export function placeFacts(items, order = [], hymnEra = () => 'history') {
   const seen = new Set();
   for (const e of items.events || []) seen.add(e.collection);
   for (const j of items.journeys || []) seen.add(j.collection);
-  if ((items.saints || []).length) seen.add('saints');
-  if ((items.hymns || []).length) seen.add('hymns');
+  if ((items.saints || []).length) seen.add(SAINTS_ERA);
+  for (const h of items.hymns || []) seen.add(hymnEra(h));
   const collections = [...order.filter(id => seen.has(id)), ...[...seen].filter(id => !order.includes(id))];
   let lo = Infinity, hi = -Infinity, circa = false;
   for (const e of items.events || []) {

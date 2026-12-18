@@ -1,7 +1,7 @@
 // Switching between the world map and the Book of Mormon schematic: zoom-through (cross-fade under
 // reduced motion), focus and announcement, the one-time explainer and the
 // Lehi bridge panel.
-import { parseHash, placeCamera } from '../core/hash.js';
+import { parseHash, placeCamera, sectionLink } from '../core/hash.js';
 import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf } from '../core/bridge.js';
 import { relativePadding } from '../map/facade.js';
 import { mapPadding } from './layout.js';
@@ -22,13 +22,25 @@ const PLATE_SCALE = 0.06; // the plate's size at the portal (folded)
 const seenIntro = () => { try { return localStorage.getItem(INTRO_KEY) === '1'; } catch { return false; } };
 const rememberIntro = () => { try { localStorage.setItem(INTRO_KEY, '1'); } catch { /* private mode */ } };
 
-/** Initial {surface, selectedPlaceId, selectedJourneyId} from the URL hash (unknown ids dropped). */
-export function stateFromHash(hash, index) {
+/**
+ * Initial {surface, selectedPlaceId, selectedJourneyId} from the URL hash (unknown ids dropped). An old
+ * `#hymn=` / `#saints=` link (Task 54) selects the card that holds it and names the section to scroll to
+ * (`cardFocus`); a link naming collections (`#collections=ot,saints`, retired ids read as their era) sets
+ * the scripture filter to the ones `collectionIds` knows.
+ */
+export function stateFromHash(hash, index, collectionIds = null) {
   const h = parseHash(hash);
+  const known = collectionIds ? new Set(collectionIds) : null;
+  const cols = h.collections && known ? h.collections.filter(id => known.has(id)) : null;
+  const filters = cols && cols.length ? { collections: new Set(cols), yearRange: null } : undefined;
+  const placeId = h.placeId && index.placeById.has(h.placeId) ? h.placeId : null;
+  const sec = placeId ? null : sectionLink(h, index, filters);
   return {
     surface: h.surface,
-    selectedPlaceId: h.placeId && index.placeById.has(h.placeId) ? h.placeId : null,
+    selectedPlaceId: placeId || (sec ? sec.placeId : null),
     selectedJourneyId: h.journeyId && index.journeyById.has(h.journeyId) ? h.journeyId : null,
+    ...(sec ? { cardFocus: sec.focus } : {}),
+    ...(filters ? { collections: filters.collections } : {}),
   };
 }
 

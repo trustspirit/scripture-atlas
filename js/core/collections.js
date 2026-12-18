@@ -1,4 +1,4 @@
-// Collection rule (Task 38, 40, 44): items are classified by era, not by the book that records them.
+// Collection rule (Task 38, 40, 44, 54): items are classified by era, not by the book that records them.
 // 구약 (ot) holds the Old Testament era, the books of Moses and Abraham (Enoch included); 신약 (nt) the New
 // Testament era, Joseph Smith—Matthew included; 교회 역사 (history) the Restoration on, Joseph Smith—History
 // and the Doctrine and Covenants included. There is no `pgp` or `dc` collection: a ref into those books
@@ -8,8 +8,21 @@
 
 import { parseScriptureRef } from './refs.js';
 
-/** Collections that no longer exist (merged by era); the validator rejects them. */
-export const RETIRED_COLLECTIONS = Object.freeze(['dc', 'pgp']);
+/**
+ * Collections that no longer exist (merged by era); the validator rejects them. Task 54: 「성도들」 and 찬송가
+ * are no longer collections but information attached to the event and place cards of their era (a chapter
+ * to 교회 역사, a hymn to the era of the event or place it belongs to).
+ */
+export const RETIRED_COLLECTIONS = Object.freeze(['dc', 'pgp', 'saints', 'hymns']);
+
+/**
+ * Where a retired collection's items now are, for old links that name it (`#collections=saints`): the era
+ * collection, or null when they spread over every era (찬송가) and the link's other collections decide.
+ */
+export const COLLECTION_SUCCESSOR = Object.freeze({ dc: 'history', saints: 'history', pgp: null, hymns: null });
+
+/** The era collection a 「성도들」 chapter belongs to. */
+export const SAINTS_ERA = 'history';
 
 /** The era collection of each Pearl of Great Price book (모세/아브 → 구약, 조마 → 신약, 조역/신개 → 교회 역사). */
 export const PGP_BOOK_ERA = Object.freeze({ 모세: 'ot', 아브: 'ot', 조마: 'nt', 조역: 'history', 신개: 'history' });

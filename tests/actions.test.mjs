@@ -138,6 +138,19 @@ test('placeFromList: only the place', () => {
   assert.deepEqual(A.placeFromList(base, 'jerusalem'), { selectedPlaceId: 'jerusalem' });
 });
 
+test('sectionFromSearch: a hymn or 「성도들」 pick opens its card and names the section to scroll to (Task 54)', () => {
+  const p = A.sectionFromSearch(base, 'carthage-il', { kind: 'hymn', id: 'a-poor-wayfaring-man-of-grief', extra: 1 });
+  assert.deepEqual(p, { selectedPlaceId: 'carthage-il', queryLive: false, cardFocus: { kind: 'hymn', id: 'a-poor-wayfaring-man-of-grief' } });
+  assert.ok(Object.isFrozen(p.cardFocus));
+  assert.deepEqual(A.sectionFromSearch({ ...base, player: true }, 'x', { kind: 'saints', id: 's' }), { selectedPlaceId: 'x', queryLive: false, player: false, cardFocus: { kind: 'saints', id: 's' } });
+  // a new object each pick: picking the same one again scrolls again
+  assert.notEqual(A.sectionFromSearch(base, 'x', { kind: 'saints', id: 's' }).cardFocus, A.sectionFromSearch(base, 'x', { kind: 'saints', id: 's' }).cardFocus);
+});
+
+test('focusSection: an old #hymn= / #saints= link typed while the app runs scrolls the card it opened', () => {
+  assert.deepEqual(A.focusSection(base, { kind: 'saints', id: 'saints-1-30' }), { cardFocus: { kind: 'saints', id: 'saints-1-30' } });
+});
+
 test('placeFromSearch: ends the search use; ends the player only when open', () => {
   assert.deepEqual(A.placeFromSearch(base, 'jerusalem'), { selectedPlaceId: 'jerusalem', queryLive: false });
   assert.deepEqual(A.placeFromSearch({ ...base, player: true }, 'jerusalem'), { selectedPlaceId: 'jerusalem', queryLive: false, player: false });

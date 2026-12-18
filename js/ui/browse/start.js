@@ -25,7 +25,7 @@ export function createStart({ ds, index, act, colById }) {
     all.addEventListener('click', () => act.showAllJourneys());
     return [el('div', { class: 'start' }, [
       el('h2', { class: 'start__t', text: '경전의 장소와 여정을 지도에서 따라가 보세요' }),
-      el('p', { class: 'start__p', text: `구약부터 「성도들」까지, 장소 ${nPlaces}곳과 여정 ${ds.journeys.length}개를 담았습니다.` }),
+      el('p', { class: 'start__p', text: `구약부터 교회 역사까지, 장소 ${nPlaces}곳과 여정 ${ds.journeys.length}개를 담았습니다.` }),
       el('ol', { class: 'ways' }, [
         el('li', { class: 'way' }, [
           el('h3', { class: 'way__t', text: '여정 따라가기' }),

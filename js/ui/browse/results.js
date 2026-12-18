@@ -16,7 +16,8 @@ export function createResults({ index, ds, store, act, map, colById }, { list, e
     if (r.type === 'journey') { act.journeyFromSearch(r.journeyId); return; }
     // a chapter or hymn tied to no place opens where it is published (복음 자료실)
     if (!r.placeId) { if (r.url) window.open(r.url, '_blank', 'noopener'); return; }
-    act.placeFromSearch(r.placeId);
+    // a hymn or 「성도들」 chapter opens the card that holds it, scrolled to it (Task 54)
+    if (r.focus) act.sectionFromSearch(r.placeId, r.focus); else act.placeFromSearch(r.placeId);
     const p = index.placeById.get(r.placeId);
     if (p && p.coord && store.get().surface === 'map') map.easeTo(freeCamera({ ...placeCamera(p, map.getZoom()), duration: 600 }, mapPadding()));
   }

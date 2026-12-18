@@ -17,7 +17,7 @@ const ds = {
   saints: [{ id: 's1', volume: 4, chapter: 15, titleKo: '영원한 성약', year: [1840, 1841], placeIds: ['jerusalem'] }],
   hymns: [{ id: 'h1', titleKo: '예루살렘 찬가', titleEn: 'Jerusalem', numbers: { ko: 16 }, places: [{ placeId: 'jerusalem', kind: 'setting' }] }],
 };
-const all = new Set(['ot', 'nt', 'bom', 'history', 'saints', 'hymns']);
+const all = new Set(['ot', 'nt', 'bom', 'history']);
 const st = (o = {}) => ({ collections: all, yearRange: null, query: '', ...o });
 
 test('results across types, places first, prefix matches first within a type', () => {
@@ -181,7 +181,7 @@ test('hymn numbers: 1985 Korean hymnbook "16장", Hymns—For Home and Church "1
   assert.deepEqual(find('1009번'), ['h9']);
   assert.deepEqual(find('1009장'), ['h9']);
   assert.deepEqual(find('009'), []);
-  assert.equal(searchResults(idx, d, st({ query: '1009' })).find(x => x.id === 'h9').meta, '1009번 · Gethsemane');
+  assert.equal(searchResults(idx, d, st({ query: '1009' })).find(x => x.id === 'h9').meta, '1009번 · Gethsemane · 예루살렘');
 });
 
 test('on disk: a place reached only by 함께 보기 is found by its name (Task 47 review m-1)', async () => {
@@ -192,5 +192,76 @@ test('on disk: a place reached only by 함께 보기 is found by its name (Task 
   for (const [q, id] of [['시내 광야', 'wilderness-of-sinai'], ['앗시리아', 'assyria'], ['모압 평지', 'plains-of-moab'], ['비하히롯', 'pi-hahiroth']]) {
     const hits = searchResults(idx, d, { ...state, query: q }).filter(r => r.type === 'place').map(r => r.placeId);
     assert.ok(hits.includes(id), `${q} → ${id}`);
+  }
+});
+
+// ---------- Task 54: hymn and 「성도들」 results open the card that holds them ----------
+
+const eraDs = {
+  places: [place('carthage', '카테지'), place('bethlehem', '베들레헴'), place('st-george', '세인트조지'), place('nauvoo', '나부')],
+  events: [
+    { id: 'martyrdom', placeId: 'carthage', collection: 'history', year: [1844, 1844], title: '순교' },
+    { id: 'birth', placeId: 'bethlehem', collection: 'nt', year: [-5, -5], title: '탄생' },
+  ],
+  journeys: [],
+  saints: [
+    { id: 'saints-1-44', volume: 1, chapter: 44, titleKo: '내 마음을 다 바쳐', year: [1844, 1844], placeIds: ['nauvoo', 'carthage'], eventIds: ['martyrdom'] },
+    { id: 'saints-9-9', volume: 9, chapter: 9, titleKo: '어디에도 없는 장', year: [1900, 1900], placeIds: [], url: 'https://www.churchofjesuschrist.org/x' },
+  ],
+  hymns: [
+    { id: 'wayfaring', titleKo: '슬픔에 잠긴 나그네', titleEn: 'A Poor Wayfaring Man of Grief', numbers: { ko: 30 }, places: [{ placeId: 'carthage', kind: 'history', eventId: 'martyrdom' }] },
+    { id: 'far-away', titleKo: '저 멀리 유대의 넓은 들에', titleEn: 'Far, Far Away on Judea’s Plains', numbers: { ko: 128 }, places: [{ placeId: 'st-george', kind: 'written', era: 'history' }, { placeId: 'bethlehem', kind: 'setting', eventId: 'birth' }] },
+    { id: 'adam', titleKo: '아담-온다이-아만', titleEn: 'Adam-ondi-Ahman', numbers: { en: 49 }, places: [{ placeId: 'nauvoo', kind: 'setting', era: 'history' }] },
+  ],
+};
+
+test('"30장" finds the hymn and opens its event card, scrolled to it, in that event\'s era colour', () => {
+  const idx = buildIndex(eraDs);
+  const r = searchResults(idx, eraDs, st({ query: '30장' }));
+  assert.deepEqual(r.map(x => `${x.type}:${x.id}`), ['hymn:wayfaring']);
+  assert.equal(r[0].placeId, 'carthage');
+  assert.deepEqual(r[0].focus, { kind: 'hymn', id: 'wayfaring' });
+  assert.equal(r[0].collection, 'history');
+  assert.equal(r[0].meta, '30장 · A Poor Wayfaring Man of Grief · 카테지 · 순교');
+});
+
+test('a hymn result follows the era filter: the first link that shows decides the card', () => {
+  const idx = buildIndex(eraDs);
+  const hit = (cols) => searchResults(idx, eraDs, st({ query: '128장', collections: new Set(cols) }))[0];
+  assert.equal(hit(['ot', 'nt', 'bom', 'history']).placeId, 'st-george');
+  assert.equal(hit(['nt']).placeId, 'bethlehem');
+  assert.equal(hit(['nt']).collection, 'nt');
+  assert.equal(hit(['ot']), undefined);
+  // "49장" is a different Korean hymn: the English-only hymn is not found by it, but by its titles
+  assert.deepEqual(searchResults(idx, eraDs, st({ query: '49장' })), []);
+  assert.deepEqual(searchResults(idx, eraDs, st({ query: 'Adam-ondi' })).map(x => x.id), ['adam']);
+});
+
+test('a 「성도들」 result is 교회 역사 and opens its event\'s card; one with no place opens 복음 자료실', () => {
+  const idx = buildIndex(eraDs);
+  const [c] = searchResults(idx, eraDs, st({ query: '1권 44장' }));
+  assert.equal(c.type, 'saints');
+  assert.equal(c.placeId, 'carthage'); // the citing event is set at one of its places
+  assert.deepEqual(c.focus, { kind: 'saints', id: 'saints-1-44' });
+  assert.equal(c.collection, 'history');
+  assert.equal(c.meta, '1권 44장 · 카테지 · 순교');
+  assert.deepEqual(searchResults(idx, eraDs, st({ query: '1권 44장', collections: new Set(['nt']) })), []);
+  const [none] = searchResults(idx, eraDs, st({ query: '어디에도' }));
+  assert.equal(none.placeId, null);
+  assert.equal(none.focus, undefined);
+  assert.ok(none.url);
+});
+
+test('on disk: "30장" finds 「슬픔에 잠긴 나그네」 on the Carthage martyrdom card', async () => {
+  const { loadAllFromDisk } = await import('./helpers.mjs');
+  const d = loadAllFromDisk('.');
+  const idx = buildIndex(d);
+  const state = { query: '30장', collections: new Set(d.collections.map(c => c.id)), yearRange: null };
+  const hymn = searchResults(idx, d, state).find(r => r.type === 'hymn');
+  assert.equal(hymn.id, 'a-poor-wayfaring-man-of-grief');
+  assert.equal(hymn.placeId, 'carthage-il');
+  assert.equal(hymn.collection, 'history');
+  for (const r of searchResults(idx, d, { ...state, query: '장' }, { limit: 10000 })) {
+    if (r.type === 'hymn' || r.type === 'saints') assert.ok(d.collections.some(c => c.id === r.collection), `${r.id}: ${r.collection}`);
   }
 });

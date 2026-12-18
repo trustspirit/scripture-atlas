@@ -359,3 +359,42 @@ test('a place background may not repeat a sentence of its own event (Task 46)', 
     events: [event({ placeId: 'p2', text })],
   })), []);
 });
+
+// ---------- Task 54: hymns and 「성도들」 chapters attached to their era's events ----------
+
+test('a hymn link names an event at its own place, or an era; never both disagreeing', () => {
+  const h = (link) => ({ id: 'h1', titleKo: '', titleEn: '', numbers: { ko: 1 }, places: [{ placeId: 'p1', kind: 'history', ...link }], sources: src });
+  const errs = (link) => validate(ds({ hymns: [h(link)] })).filter(e => e.includes('hymn h1'));
+  assert.deepEqual(errs({ eventId: 'e1' }), []);
+  assert.deepEqual(errs({ era: 'history' }), []);
+  assert.deepEqual(errs({ eventId: 'e1', era: 'nt' }), []);
+  assert.ok(has(errs({ eventId: 'nope' }), 'unknown event: nope in hymn h1'));
+  assert.ok(has(errs({ era: 'hymns' }), 'invalid era: hymns in hymn h1'));
+  assert.ok(has(errs({ eventId: 'e1', era: 'ot' }), 'hymn h1: era ot differs from event e1'));
+  const other = validate(ds({ places: [place(), place({ id: 'p2' })], hymns: [{ ...h({ eventId: 'e1' }), places: [{ placeId: 'p2', kind: 'history', eventId: 'e1' }] }] }));
+  assert.ok(has(other, 'hymn h1: event e1 is not at p2'));
+  assert.deepEqual(errs({ kind: 'inspired', era: 'history' }), []); // 영감을 받은 곳 (높은 산 언덕 위 → 엔사인피크)
+});
+
+test('hymn numbers: Korean, HFHC or English hymnbook, positive integers', () => {
+  const h = (numbers) => ({ id: 'h1', titleKo: '', titleEn: '', numbers, places: [], sources: src });
+  const bad = (numbers) => has(validate(ds({ hymns: [h(numbers)] })), 'invalid numbers in hymn h1');
+  assert.ok(!bad({ ko: 16 }) && !bad({ hfhc: 1009 }) && !bad({ en: 49 }));
+  assert.ok(bad({ ko: '16' }) && bad({ jp: 3 }) && bad({ ko: 0 }) && bad([16]));
+});
+
+test('a 「성도들」 chapter names only 교회 역사 events that exist (eventIds)', () => {
+  const c = (eventIds) => ({ id: 'saints-1-01', volume: 1, chapter: 1, titleKo: '', year: [1805, 1805], placeIds: ['p1'], eventIds, summary: '', url: 'https://x', sources: src });
+  const hist = { collections: [{ id: 'nt' }, { id: 'history' }], events: [event(), event({ id: 'e2', collection: 'history', refs: [] })] };
+  const errs = (ids) => validate(ds({ ...hist, saints: [c(ids)] })).filter(e => e.includes('saints-1-01') && !e.includes('summary'));
+  assert.deepEqual(errs(['e2']), []);
+  assert.ok(has(errs(['zz']), 'unknown event: zz in saints saints-1-01'));
+  assert.ok(has(errs(['e1']), 'saints saints-1-01: event e1 is not 교회 역사'));
+  assert.ok(has(errs('e2'), 'invalid eventIds in saints saints-1-01'));
+});
+
+test('「성도들」 and 찬송가 are retired collections (Task 54)', () => {
+  for (const id of ['saints', 'hymns']) {
+    assert.ok(validate(ds({ collections: [{ id: 'nt' }, { id }] })).includes(`retired collection: ${id}`), id);
+  }
+});

@@ -1,18 +1,22 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseHash, hashFor, placeCamera, PLACE_LINK_ZOOM, linkedView, MERGED_IDS, resolveId } from '../js/core/hash.js';
+import { parseHash, hashFor, placeCamera, PLACE_LINK_ZOOM, linkedView, MERGED_IDS, resolveId, sectionLink, linkedCollections } from '../js/core/hash.js';
+import { buildIndex } from '../js/core/query.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
+// the selection a link names (the hymn / 「성도들」 / collection parts are tested on their own below)
+const pick = (h) => ({ surface: h.surface, placeId: h.placeId, journeyId: h.journeyId });
+
 test('parseHash reads view, place and journey', () => {
-  assert.deepEqual(parseHash('#view=schematic&place=zarahemla'), { surface: 'schematic', placeId: 'zarahemla', journeyId: null });
-  assert.deepEqual(parseHash('#view=schematic&journey=bom-alma-flight'), { surface: 'schematic', placeId: null, journeyId: 'bom-alma-flight' });
-  assert.deepEqual(parseHash('#journey=paul-journey-1'), { surface: 'map', placeId: null, journeyId: 'paul-journey-1' });
+  assert.deepEqual(pick(parseHash('#view=schematic&place=zarahemla')), { surface: 'schematic', placeId: 'zarahemla', journeyId: null });
+  assert.deepEqual(pick(parseHash('#view=schematic&journey=bom-alma-flight')), { surface: 'schematic', placeId: null, journeyId: 'bom-alma-flight' });
+  assert.deepEqual(pick(parseHash('#journey=paul-journey-1')), { surface: 'map', placeId: null, journeyId: 'paul-journey-1' });
 });
 
 test('parseHash falls back to the map for empty or unknown input', () => {
-  assert.deepEqual(parseHash(''), { surface: 'map', placeId: null, journeyId: null });
-  assert.deepEqual(parseHash('#view=globe&place='), { surface: 'map', placeId: null, journeyId: null });
-  assert.deepEqual(parseHash('#s=overview'), { surface: 'map', placeId: null, journeyId: null });
+  assert.deepEqual(pick(parseHash('')), { surface: 'map', placeId: null, journeyId: null });
+  assert.deepEqual(pick(parseHash('#view=globe&place=')), { surface: 'map', placeId: null, journeyId: null });
+  assert.deepEqual(pick(parseHash('#s=overview')), { surface: 'map', placeId: null, journeyId: null });
 });
 
 test('parseHash decodes values', () => {
@@ -29,7 +33,7 @@ test('hashFor writes only what is set, view first', () => {
 test('hashFor and parseHash round-trip', () => {
   const s = { surface: 'schematic', selectedPlaceId: 'land-of-nephi', selectedJourneyId: 'bom-limhi-escape' };
   const p = parseHash(hashFor(s));
-  assert.deepEqual(p, { surface: 'schematic', placeId: 'land-of-nephi', journeyId: 'bom-limhi-escape' });
+  assert.deepEqual(pick(p), { surface: 'schematic', placeId: 'land-of-nephi', journeyId: 'bom-limhi-escape' });
 });
 
 test('placeCamera centres a linked place at the link zoom, never zooming out', () => {
@@ -75,8 +79,8 @@ test('resolveId: a merged id resolves to its survivor (chains followed), anythin
 
 test('merged ids in #journey / #place links open the survivor (parseHash and linkedView)', () => {
   const aliases = { journey: { 'dc-old-trip': 'dc-trip', town: 'dc-trip' }, place: { 'old-town': 'town' } };
-  assert.deepEqual(parseHash('#journey=dc-old-trip', aliases), { surface: 'map', placeId: null, journeyId: 'dc-trip' });
-  assert.deepEqual(parseHash('#view=schematic&place=old-town', aliases), { surface: 'schematic', placeId: 'town', journeyId: null });
+  assert.deepEqual(pick(parseHash('#journey=dc-old-trip', aliases)), { surface: 'map', placeId: null, journeyId: 'dc-trip' });
+  assert.deepEqual(pick(parseHash('#view=schematic&place=old-town', aliases)), { surface: 'schematic', placeId: 'town', journeyId: null });
   const ctx = {
     placeById: new Map([['town', { id: 'town', coord: [-91, 40] }], ['b', { id: 'b', coord: [-90, 41] }]]),
     journeyById: new Map([['dc-trip', { id: 'dc-trip', stops: [{ placeId: 'town' }, { placeId: 'b' }] }]]),
@@ -121,4 +125,69 @@ test('Task 44 links: 바벨 opens 바벨론, the 아브라함서 journey opens t
   assert.equal(parseHash('#journey=pgp-abraham').journeyId, 'ot-abraham');
   assert.equal(resolveId('js-matthew-olivet', MERGED_IDS.event), 'olivet-discourse');
   assert.equal(parseHash('#journey=babel').journeyId, 'babel');
+});
+
+// ---------- Task 54: 「성도들」 and 찬송가 are no longer collections; their old links still open ----------
+
+test('parseHash reads #hymn= and #saints= links and the collections a link names', () => {
+  const h = parseHash('#hymn=a-poor-wayfaring-man-of-grief');
+  assert.equal(h.hymnId, 'a-poor-wayfaring-man-of-grief');
+  assert.equal(h.saintsId, null);
+  assert.equal(h.placeId, null);
+  assert.equal(parseHash('#saints=saints-1-30').saintsId, 'saints-1-30');
+  assert.equal(parseHash('#place=x').collections, null);
+  // retired collections read as their era: 「성도들」 → 교회 역사; 찬송가 spreads over every era (names none)
+  assert.deepEqual(parseHash('#collections=ot,saints').collections, ['ot', 'history']);
+  assert.deepEqual(parseHash('#collections=saints,history').collections, ['history']);
+  assert.deepEqual(parseHash('#collection=hymns&collection=nt').collections, ['nt']);
+  assert.equal(parseHash('#collections=hymns').collections, null); // only 찬송가: every era stays on
+  assert.deepEqual(parseHash('#collections=dc,pgp').collections, ['history']);
+  assert.deepEqual(linkedCollections(new URLSearchParams('collections=%20ot%20,,bom')), ['ot', 'bom']);
+});
+
+const linkDs = {
+  places: [{ id: 'carthage-il' }, { id: 'nauvoo-il' }, { id: 'far-west-mo' }, { id: 'bethlehem' }],
+  events: [
+    { id: 'martyrdom', placeId: 'carthage-il', collection: 'history', year: [1844, 1844] },
+    { id: 'birth', placeId: 'bethlehem', collection: 'nt', year: [-5, -5] },
+    { id: 'exodus-1838', placeId: 'far-west-mo', collection: 'history', year: [1838, 1839] },
+  ],
+  journeys: [],
+  hymns: [
+    { id: 'wayfaring', places: [{ placeId: 'carthage-il', kind: 'history', eventId: 'martyrdom' }] },
+    { id: 'far-away', places: [{ placeId: 'nauvoo-il', kind: 'written', era: 'history' }, { placeId: 'bethlehem', kind: 'setting', eventId: 'birth' }] },
+  ],
+  saints: [
+    { id: 'saints-1-30', year: [1838, 1838], placeIds: ['nauvoo-il', 'far-west-mo'], eventIds: ['exodus-1838'] },
+    { id: 'saints-1-41', year: [1843, 1843], placeIds: ['nauvoo-il'] },
+  ],
+};
+
+test('an old #hymn= / #saints= link opens the card that holds it, scrolled to it (sectionLink)', () => {
+  const idx = buildIndex(linkDs);
+  assert.deepEqual(sectionLink(parseHash('#hymn=wayfaring'), idx), { placeId: 'carthage-il', focus: { kind: 'hymn', id: 'wayfaring' } });
+  // the first link is the main one; under a filter that hides it, the next one that shows
+  assert.equal(sectionLink(parseHash('#hymn=far-away'), idx).placeId, 'nauvoo-il');
+  assert.equal(sectionLink(parseHash('#hymn=far-away'), idx, { collections: new Set(['nt']), yearRange: null }).placeId, 'bethlehem');
+  // a chapter opens at the citing event set at one of its places, else at its first place
+  assert.deepEqual(sectionLink(parseHash('#saints=saints-1-30'), idx), { placeId: 'far-west-mo', focus: { kind: 'saints', id: 'saints-1-30' } });
+  assert.equal(sectionLink(parseHash('#saints=saints-1-41'), idx).placeId, 'nauvoo-il');
+  assert.ok(Object.isFrozen(sectionLink(parseHash('#saints=saints-1-41'), idx).focus));
+  // unknown ids and plain links name no section
+  assert.equal(sectionLink(parseHash('#hymn=nope'), idx), null);
+  assert.equal(sectionLink(parseHash('#saints=nope'), idx), null);
+  assert.equal(sectionLink(parseHash('#place=carthage-il'), idx), null);
+});
+
+test('on disk: every hymn and 「성도들」 chapter has a card an old link opens', () => {
+  const ds = loadAllFromDisk('.');
+  const idx = buildIndex(ds);
+  for (const h of ds.hymns) {
+    const s = sectionLink(parseHash(`#hymn=${encodeURIComponent(h.id)}`), idx);
+    assert.ok(s && idx.placeById.has(s.placeId), `hymn ${h.id} opens no card`);
+  }
+  for (const c of ds.saints) {
+    const s = sectionLink(parseHash(`#saints=${c.id}`), idx);
+    assert.ok(s && idx.placeById.has(s.placeId), `saints ${c.id} opens no card`);
+  }
 });

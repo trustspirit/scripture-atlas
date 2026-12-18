@@ -124,6 +124,21 @@ export function placeFromSearch(state, id) {
   return { selectedPlaceId: id, queryLive: false, ...(state.player ? { player: false } : {}) };
 }
 
+// A hymn or 「성도들」 chapter (Task 54) is a section of a card: picking one opens the card that holds it and
+// names the section the card scrolls to (`cardFocus`: {kind: 'hymn' | 'saints', id}; a new object each
+// pick, so picking the same one again scrolls again).
+const focusOf = (focus) => Object.freeze({ kind: focus.kind, id: focus.id });
+
+/** A hymn or 「성도들」 search result: the card that holds it, scrolled to it; as placeFromSearch otherwise. */
+export function sectionFromSearch(state, placeId, focus) {
+  return { ...placeFromSearch(state, placeId), cardFocus: focusOf(focus) };
+}
+
+/** An old `#hymn=` / `#saints=` link typed while the app runs (ui/backstack.js): scroll the card it opened to it. */
+export function focusSection(_state, focus) {
+  return { cardFocus: focusOf(focus) };
+}
+
 /** A `#place=` link arriving while the app runs. */
 export function placeFromLink(_state, id) {
   return { selectedPlaceId: id, player: false, view: 'places' };
@@ -242,7 +257,7 @@ const ACTIONS = {
   openJourney, journeyFromRuler, journeyFromStart, journeyFromSearch, journeyFromCard, closeJourney, showTab,
   openPlayer, closePlayer, goToStep, nextStep, stopFromMap, stopFromList, stopCardFromPlayer, releaseHold,
   crossToSchematic, returnFromBridge,
-  placeFromMap, placeFromList, placeFromSearch, placeFromLink, placeFromLandfall, closeCard,
+  placeFromMap, placeFromList, placeFromSearch, sectionFromSearch, focusSection, placeFromLink, placeFromLandfall, closeCard,
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
   setSatellite, setEras, setEraChoice, detailArrived,

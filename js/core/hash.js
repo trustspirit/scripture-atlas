@@ -3,6 +3,8 @@
 
 import { unwrapLngs } from './path.js';
 import { minZoomOf } from './symbols.js';
+import { COLLECTION_SUCCESSOR } from './collections.js';
+import { hymnHost, saintsHost } from './query.js';
 
 const SURFACES = ['map', 'schematic'];
 
@@ -36,7 +38,24 @@ export function resolveId(id, aliases = {}) {
   return cur;
 }
 
-/** {surface, placeId, journeyId} from a location hash; anything unknown falls back to the map. Merged ids resolve. */
+/**
+ * Collection ids a link names (`collections=ot,saints` or `collection=hymns`), with each retired collection
+ * read as its successor (core/collections.js: 「성도들」 → 교회 역사; 찬송가 spreads over every era, so it
+ * names none of its own). null when the link names no collection, or only ones that leave nothing (a bare
+ * `collection=hymns`: every era stays on).
+ */
+export function linkedCollections(params) {
+  const raw = [...params.getAll('collections'), ...params.getAll('collection')].flatMap(v => v.split(',')).map(v => v.trim()).filter(Boolean);
+  if (!raw.length) return null;
+  const ids = [...new Set(raw.map(id => (Object.prototype.hasOwnProperty.call(COLLECTION_SUCCESSOR, id) ? COLLECTION_SUCCESSOR[id] : id)).filter(Boolean))];
+  return ids.length ? ids : null;
+}
+
+/**
+ * {surface, placeId, journeyId, hymnId, saintsId, collections} from a location hash; anything unknown falls
+ * back to the map. Merged ids resolve. `#hymn=` and `#saints=` (Task 54: no longer collections of their own)
+ * name a hymn or 「성도들」 chapter, opened on the card that holds it (ui/surface.js stateFromHash).
+ */
 export function parseHash(hash, aliases = MERGED_IDS) {
   const params = new URLSearchParams(String(hash || '').replace(/^#/, ''));
   const view = params.get('view');
@@ -44,7 +63,29 @@ export function parseHash(hash, aliases = MERGED_IDS) {
     surface: SURFACES.includes(view) ? view : 'map',
     placeId: resolveId(params.get('place') || null, aliases.place),
     journeyId: resolveId(params.get('journey') || null, aliases.journey),
+    hymnId: params.get('hymn') || null,
+    saintsId: params.get('saints') || null,
+    collections: linkedCollections(params),
   };
+}
+
+const EVERY = { collections: { has: () => true }, yearRange: null };
+
+/**
+ * The card an old `#hymn=` / `#saints=` link opens and the section it scrolls to: {placeId, focus:
+ * {kind, id}}, the host the search would open (core/query.js hymnHost / saintsHost) under `state`'s filters
+ * (every era by default). null when the link names neither, or an id the data does not have.
+ */
+export function sectionLink(h, index, state = EVERY) {
+  if (h.hymnId && index.hymnById.has(h.hymnId)) {
+    const host = hymnHost(index, index.hymnById.get(h.hymnId), state);
+    return host ? { placeId: host.placeId, focus: Object.freeze({ kind: 'hymn', id: h.hymnId }) } : null;
+  }
+  if (h.saintsId && index.saintsById.has(h.saintsId)) {
+    const host = saintsHost(index, index.saintsById.get(h.saintsId), state);
+    return host ? { placeId: host.placeId, focus: Object.freeze({ kind: 'saints', id: h.saintsId }) } : null;
+  }
+  return null;
 }
 
 /** Hash for the parts of `state` worth linking to ('' for the plain map). */

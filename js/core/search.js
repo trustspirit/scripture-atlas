@@ -1,6 +1,8 @@
 // Search results across kinds (장소, 여정, 사건, 「성도들」, 찬송가) for the search box: one ordered list with a
 // type badge per row, opened with ↑↓ and Enter. Pure, no DOM. Respects the scripture and era filters.
-import { placeItems, includesAtBoundary, hymnNumber, hymnNumberKeys, listedOnItsOwn, linkedCount, placeCollection } from './query.js';
+// A hymn or 「성도들」 chapter is information on a card (Task 54): its row opens the card that holds it
+// (`placeId`), scrolled to it (`focus`), and carries that card's era colour.
+import { placeItems, includesAtBoundary, hymnNumber, hymnNumberKeys, listedOnItsOwn, linkedCount, placeCollection, hymnHost, saintsHost } from './query.js';
 import { formatYear } from './commons.js';
 import { normalizeQuery, refMatches } from './aliases.js';
 import { scriptureUrl } from './refs.js';
@@ -14,7 +16,7 @@ const has = (s, q) => typeof s === 'string' && includesAtBoundary(s.toLowerCase(
 const rank = (title, q) => (String(title).toLowerCase().startsWith(q) || String(title).toLowerCase().includes(` ${q}`) ? 0 : 1);
 
 /**
- * Results for `state.query`: [{type, id, title, meta, collection, placeId?, journeyId?, url?}], places first,
+ * Results for `state.query`: [{type, id, title, meta, collection, placeId?, journeyId?, url?, focus?}], places first,
  * then journeys, events, 「성도들」 chapters and hymns; within a type, titles that start with the query first.
  */
 export function searchResults(index, ds, state, { limit = 40 } = {}) {
@@ -42,7 +44,7 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
     out.place.push({
       type: 'place', id: p.id, placeId: p.id, title: p.nameKo,
       meta: [p.nameEn, m.nameKo ? `오늘날 ${m.nameKo}` : null].filter(Boolean).join(' · '),
-      collection: first ? first.collection : items.hymns.length ? 'hymns' : items.saints.length ? 'saints' : via ? placeCollection(index, via, state) : p.collection,
+      collection: first ? first.collection : linked ? placeCollection(index, p.id, state) : via ? placeCollection(index, via, state) : p.collection,
     });
   }
   for (const j of ds.journeys) {
@@ -61,19 +63,33 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
       ...(e.placeId === null ? { url: scriptureUrl((e.refs || [])[0]) } : {}),
     });
   }
-  if (on('saints')) {
-    for (const c of ds.saints) {
-      const label = `${c.volume}권 ${c.chapter}장`;
-      if (!inRange(c.year, state.yearRange) || !(has(c.titleKo, q) || has(`${label} ${c.titleKo}`, q))) continue;
-      out.saints.push({ type: 'saints', id: c.id, placeId: (c.placeIds || [])[0] || null, url: c.url || null, title: c.titleKo, meta: label, collection: 'saints' });
-    }
+  // the card a chapter or hymn opens on, by name for the row (null: no card; the row opens 복음 자료실)
+  const where = (host) => {
+    if (!host) return null;
+    const e = host.eventId ? index.eventById.get(host.eventId) : null;
+    const p = index.placeById.get(host.placeId);
+    return [p && p.nameKo, e && e.title].filter(Boolean).join(' · ');
+  };
+  for (const c of ds.saints || []) {
+    const label = `${c.volume}권 ${c.chapter}장`;
+    if (!(has(c.titleKo, q) || has(`${label} ${c.titleKo}`, q))) continue;
+    const host = saintsHost(index, c, state);
+    // a chapter tied to no place (or to none the filters show) still answers while 교회 역사 is on
+    if (!host && !(on('history') && inRange(c.year, state.yearRange))) continue;
+    out.saints.push({
+      type: 'saints', id: c.id, placeId: host ? host.placeId : null, url: c.url || null, title: c.titleKo,
+      meta: [label, where(host)].filter(Boolean).join(' · '), collection: 'history', ...(host ? { focus: { kind: 'saints', id: c.id } } : {}),
+    });
   }
-  if (on('hymns')) {
-    for (const h of ds.hymns) {
-      const no = hymnNumber(h);
-      if (![h.titleKo, h.titleEn, ...hymnNumberKeys(h)].some(s => has(s, q))) continue;
-      out.hymn.push({ type: 'hymn', id: h.id, placeId: ((h.places || [])[0] || {}).placeId || null, url: h.url || null, title: h.titleKo, meta: [no, h.titleEn].filter(Boolean).join(' · '), collection: 'hymns' });
-    }
+  for (const h of ds.hymns || []) {
+    const no = hymnNumber(h);
+    if (![h.titleKo, h.titleEn, ...hymnNumberKeys(h)].some(s => has(s, q))) continue;
+    const host = hymnHost(index, h, state);
+    if (!host) continue;
+    out.hymn.push({
+      type: 'hymn', id: h.id, placeId: host.placeId, url: h.url || null, title: h.titleKo,
+      meta: [no, h.titleEn, where(host)].filter(Boolean).join(' · '), collection: host.era, focus: { kind: 'hymn', id: h.id },
+    });
   }
   const list = [];
   for (const t of RESULT_TYPES) {

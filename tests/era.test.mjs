@@ -50,13 +50,14 @@ test('fractionsFromRange maps store ranges back to handles', () => {
   assert.equal(b, yearToFraction(50));
 });
 
-test('collectionSpans covers dated events, journeys and saints', () => {
+test('collectionSpans covers dated events, journeys and 「성도들」 chapters (in 교회 역사, Task 54)', () => {
   const spans = collectionSpans({
     events: [{ collection: 'ot', year: [-1000, -970] }, { collection: 'ot', year: null }, { collection: 'nt', year: [30, 33] }],
     journeys: [{ collection: 'ot', year: [-1992, -1855] }],
     saints: [{ year: [1830, 1846] }],
   });
-  assert.deepEqual(spans, { ot: [-1992, -970], nt: [30, 33], saints: [1830, 1846] });
+  assert.deepEqual(spans, { ot: [-1992, -970], nt: [30, 33], history: [1830, 1846] });
+  assert.deepEqual(collectionSpans({ events: [{ collection: 'history', year: [1820, 1820] }], journeys: [], saints: [{ year: [1815, 1819] }] }), { history: [1815, 1820] });
 });
 
 test('eras and ticks lie on the ruler in order', () => {

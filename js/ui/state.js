@@ -91,5 +91,6 @@ export function initialState(ds) {
     playerHold: false, // open the player paused (returning over the bridge)
     intro: false, // first-visit start panel in the index (what you can do here)
     detail: 0, // bumped whenever card-only detail arrives (js/core/load.js createDetailLoader)
+    cardFocus: null, // {kind: 'hymn' | 'saints', id}: the card section a search pick or an old link scrolls to
   };
 }

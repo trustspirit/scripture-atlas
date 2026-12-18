@@ -1,5 +1,6 @@
 // Pure helpers for the era ruler (no DOM): a piecewise-linear time scale, era bands and year-range
 // conversion (journey lanes: lanes.js). Years are integers, BC negative, there is no year 0.
+import { SAINTS_ERA } from './collections.js';
 
 /** Ruler segments: each spans years [a, b] and gets relative width w (dense periods get more room). */
 export const SEGMENTS = [
@@ -116,7 +117,7 @@ export function fractionsFromRange(range) {
   return [Number.isFinite(a) ? yearToFraction(a) : 0, Number.isFinite(b) ? yearToFraction(b) : 1];
 }
 
-/** Year span covered by each collection's dated events/journeys/saints chapters: {id: [min, max]}. */
+/** Year span covered by each collection's dated events/journeys (and 「성도들」 chapters, in 교회 역사): {id: [min, max]}. */
 export function collectionSpans(ds) {
   const spans = {};
   const add = (id, year) => {
@@ -127,6 +128,6 @@ export function collectionSpans(ds) {
   };
   for (const e of ds.events || []) add(e.collection, e.year);
   for (const j of ds.journeys || []) add(j.collection, j.year);
-  for (const s of ds.saints || []) add('saints', s.year);
+  for (const s of ds.saints || []) add(SAINTS_ERA, s.year); // a 「성도들」 chapter is 교회 역사 (Task 54)
   return spans;
 }

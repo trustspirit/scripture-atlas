@@ -83,16 +83,18 @@ const uniq = (xs) => [...new Set(xs.filter(Boolean))];
 
 /**
  * Source files a place card reads: the place's own file, the files of every event there (all of them, so
- * a filter change needs nothing new), the hymn and 「성도들」 files when the place has any, and the open
- * journey's file (its sources join the card's).
+ * a filter change needs nothing new), the hymn and 「성도들」 files when the place or one of its events has
+ * any (Task 54: they show inside the events too), and the open journey's file (its sources join the card's).
  */
 export function placeCardFiles(files, index, placeId, journeyId = null) {
   const of = (key, id) => files.get(`${key}:${id}`);
+  const events = index.eventsByPlace.get(placeId) || [];
+  const at = (byPlace, byEvent) => [...(byPlace.get(placeId) || []), ...events.flatMap(e => (byEvent && byEvent.get(e.id)) || [])];
   return uniq([
     of('places', placeId),
-    ...(index.eventsByPlace.get(placeId) || []).map(e => of('events', e.id)),
-    ...(index.hymnsByPlace.get(placeId) || []).map(h => of('hymns', h.id)),
-    ...(index.saintsByPlace.get(placeId) || []).map(s => of('saints', s.id)),
+    ...events.map(e => of('events', e.id)),
+    ...at(index.hymnsByPlace, index.hymnsByEvent).map(h => of('hymns', h.id)),
+    ...at(index.saintsByPlace, index.saintsByEvent).map(s => of('saints', s.id)),
     journeyId ? of('journeys', journeyId) : null,
   ]);
 }

@@ -10,8 +10,11 @@ import { collectionRuleErrors } from './collections.js';
 
 const CERTAINTIES = ['known', 'probable', 'unknown'];
 // written: the text was written here; setting: the text is set here; history: a documented moment of the hymn
-// happened here (first sung, first published, sung at an event).
-const HYMN_KINDS = ['written', 'setting', 'history'];
+// happened here (first sung, first published, sung at an event); inspired: the place that inspired the text
+// (a Church source says so), where it was not necessarily written.
+const HYMN_KINDS = ['written', 'setting', 'history', 'inspired'];
+// The era a hymn's link (with no event) or a 「성도들」 chapter can sit in (Task 54: no collections of their own).
+const ERAS = ['ot', 'nt', 'bom', 'history'];
 const MODES = ['land', 'sea', 'river'];
 const VIEWS = ['map', 'schematic'];
 // What a place is on the map (its symbol); `temple: true` adds a temple badge to a city/mountain that has one.
@@ -162,6 +165,7 @@ export function validate(ds) {
   const collectionIds = new Set(collections.map(c => c.id));
   const placeIds = new Set(places.map(p => p.id));
   const eventIds = new Set(events.map(e => e.id));
+  const eventById = new Map(events.map(e => [e.id, e]));
   const journeyIds = new Set(journeys.map(j => j.id));
   const journeyById = new Map(journeys.map(j => [j.id, j]));
   const seen = new Set();
@@ -328,7 +332,17 @@ export function validate(ds) {
       if (!isObj(hp)) { errs.push(`invalid place entry ${i} in hymn ${h.id}`); return; }
       checkPlace(hp.placeId, 'hymn', h.id);
       checkEnum(hp.kind, HYMN_KINDS, 'kind', `hymn ${h.id}`);
+      // Task 54: a link shows inside its event (same place) and takes its era; one with no event names its era
+      if (hp.era !== undefined) checkEnum(hp.era, ERAS, 'era', `hymn ${h.id}`);
+      if (hp.eventId !== undefined) {
+        const e = eventById.get(hp.eventId);
+        if (!e) errs.push(`unknown event: ${hp.eventId} in hymn ${h.id}`);
+        else if (e.placeId !== hp.placeId) errs.push(`hymn ${h.id}: event ${hp.eventId} is not at ${hp.placeId}`);
+        else if (hp.era !== undefined && hp.era !== e.collection) errs.push(`hymn ${h.id}: era ${hp.era} differs from event ${hp.eventId}`);
+      }
     });
+    const n = h.numbers;
+    if (n !== undefined && !(isObj(n) && Object.entries(n).every(([k, v]) => ['ko', 'hfhc', 'en'].includes(k) && Number.isInteger(v) && v > 0))) errs.push(`invalid numbers in hymn ${h.id}`);
   }
 
   for (const c of saints) {
@@ -337,6 +351,13 @@ export function validate(ds) {
     checkYears(errs, `saints ${c.id}`, c.year);
     if (!Array.isArray(c.placeIds)) errs.push(`invalid placeIds in saints ${c.id}`);
     for (const pid of arr(c.placeIds)) checkPlace(pid, 'saints', c.id);
+    // Task 54: the 교회 역사 events whose own sources cite the chapter; it shows inside them
+    if (c.eventIds !== undefined && !Array.isArray(c.eventIds)) errs.push(`invalid eventIds in saints ${c.id}`);
+    for (const eid of arr(c.eventIds)) {
+      const e = eventById.get(eid);
+      if (!e) errs.push(`unknown event: ${eid} in saints ${c.id}`);
+      else if (e.collection !== 'history') errs.push(`saints ${c.id}: event ${eid} is not 교회 역사`);
+    }
   }
 
   // 후기의 선지자 (Task 34): optional list; every id it names must exist.

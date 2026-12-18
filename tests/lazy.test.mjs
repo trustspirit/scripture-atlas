@@ -83,6 +83,13 @@ test('placeCardFiles and journeyFiles name the source files a card or a journey 
   const both = ds.places.find(p => index.hymnsByPlace.has(p.id) && index.saintsByPlace.has(p.id));
   const fb = placeCardFiles(files, index, both.id);
   assert.ok(fb.includes('data/saints.json') && fb.includes('data/hymns.json'));
+  // Task 54: a chapter cited by an event shows inside it, so the card reads 「성도들」 for an event of
+  // another place too (1권 1장 is set at 팔마이라; it tells of the Lebanon surgery)
+  const leb = ds.places.find(p => !index.saintsByPlace.has(p.id) && !index.hymnsByPlace.has(p.id)
+    && (index.eventsByPlace.get(p.id) || []).some(e => index.saintsByEvent.has(e.id)));
+  assert.ok(leb, 'a place whose event hosts a chapter set elsewhere');
+  assert.ok(placeCardFiles(files, index, leb.id).includes('data/saints.json'));
+  assert.ok(!placeCardFiles(files, index, leb.id).includes('data/hymns.json'));
   const jf = journeyFiles(files, index.journeyById.get('paul-journey-1'));
   assert.equal(jf[0], 'data/journeys/nt.json');
   assert.ok(jf.includes('data/places/mediterranean.json') && jf.includes('data/places/levant.json'));
@@ -141,4 +148,23 @@ test('a failed file does not keep the others of a card from landing (fix-wave m1
   assert.equal(loader.status(paths), 'failed');
   assert.equal(loader.doneCount(paths), paths.length - 1, 'every other file merged before ensure settles');
   assert.ok(index.placeById.get('nauvoo-il').summary, 'the place text is there to draw');
+});
+
+test('a hymn and a chapter attached to a card arrive with its detail: core first, story and summary later (Task 54)', async () => {
+  const { ds, files } = await loadCore(readJson);
+  const index = buildIndex(ds);
+  const hymn = index.hymnById.get('how-firm-a-foundation');
+  const chapter = index.saintsByEvent.get('dc-hauns-mill-massacre')[0];
+  // the core holds what lists, search and the event's section need
+  assert.equal(hymn.places[0].eventId, 'dc-hauns-mill-massacre');
+  assert.equal(hymn.story, undefined);
+  assert.equal(chapter.summary, undefined);
+  assert.ok(chapter.titleKo && chapter.url && chapter.eventIds.includes('dc-hauns-mill-massacre'));
+  const need = placeCardFiles(files, index, 'hauns-mill-mo');
+  assert.ok(need.includes('data/hymns.json') && need.includes('data/saints.json'));
+  const loader = createDetailLoader(ds, readJson);
+  await loader.ensure(need);
+  assert.equal(loader.status(need), 'ready');
+  assert.ok(hymn.story && hymn.author && hymn.sources.length);
+  assert.ok(chapter.summary);
 });

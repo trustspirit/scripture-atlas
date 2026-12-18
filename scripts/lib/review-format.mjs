@@ -156,11 +156,13 @@ export function buildReview(ds, collections, { generated = '' } = {}) {
   const flagged = ds.places.filter(p => p.certainty !== 'known');
   const out = ['# 경전 지도 검증 문서', '', generated ? `생성: ${generated}` : '', '', '## 검증 체크리스트', ''];
 
+  // Task 54: a hymn sits in the era of its first place link (its event's, else its own), a 「성도들」 chapter in 교회 역사
+  const hymnEra = (h) => { const l = list(h.places)[0] || {}; const e = l.eventId && eventById.get(l.eventId); return e ? e.collection : l.era || 'history'; };
   out.push(fmtMd([['컬렉션', '사건', '여정', '찬송가', '성도들'], ...collections.map(c => [
     `${c.nameKo} (${c.id})`,
     ds.events.filter(e => e.collection === c.id).length,
     ds.journeys.filter(j => j.collection === c.id).length,
-    c.id === 'hymns' ? ds.hymns.length : '-', c.id === 'saints' ? ds.saints.length : '-'])]));
+    ds.hymns.filter(h => hymnEra(h) === c.id).length || '-', c.id === 'history' ? ds.saints.length : '-'])]));
   out.push('', `- 전체: 장소 ${ds.places.length}, 사건 ${ds.events.length}, 여정 ${ds.journeys.length}, 찬송가 ${ds.hymns.length}, 성도들 ${ds.saints.length}, 개략도 ${list(ds.schematics).length}`);
   out.push(`- 직접 인용 ${quotes.length}건 (아래 "직접 인용" 참조)`, '', '### 확실성이 "추정" 또는 "미상"인 장소', '');
   out.push(...(flagged.length ? flagged.map(p => `- [ ] ${p.nameKo} (\`${p.id}\`) — ${CERT_LABEL[p.certainty]}${p.certaintyNote ? `: ${p.certaintyNote}` : ''}`) : ['- 없음']));
@@ -171,8 +173,8 @@ export function buildReview(ds, collections, { generated = '' } = {}) {
   for (const c of collections) {
     const evs = ds.events.filter(e => e.collection === c.id);
     const js = ds.journeys.filter(j => j.collection === c.id);
-    const hs = c.id === 'hymns' ? ds.hymns : [];
-    const ss = c.id === 'saints' ? ds.saints : [];
+    const hs = ds.hymns.filter(h => hymnEra(h) === c.id);
+    const ss = c.id === 'history' ? ds.saints : [];
     out.push(`## ${c.nameKo} (${c.id})`, '');
     if (!evs.length && !js.length && !hs.length && !ss.length) { out.push('_v1에 데이터 없음_', ''); continue; }
     if (js.length) out.push('### 여정', '', ...js.flatMap(j => [fmtJourney(j, byId, eventById), '']));

@@ -2409,5 +2409,42 @@
       "country": "네덜란드",
       "note": "북홀란트주."
     }
+  },
+  {
+    "id": "oberndorf-at",
+    "nameKo": "오베른도르프",
+    "nameEn": "Oberndorf bei Salzburg",
+    "kind": "city",
+    "coord": [
+      12.941667,
+      47.941667
+    ],
+    "certainty": "known",
+    "summary": "1818년 성탄 전야에 찬송가 「고요한 밤」이 처음 불린 오스트리아의 마을.",
+    "background": "오스트리아 잘츠부르크주의 작은 마을이다. 「프렌드」 1971년 12월호에 따르면 이 마을의 젊은 사제 요제프 모어와 교사이자 교회 오르간 연주자였던 프란츠 그루버가 1818년 성탄 전야 교회 예배에서 이 노래를 처음 함께 불렀다.",
+    "photos": [
+      {
+        "file": "Chapel2.jpg",
+        "author": "Gakuro",
+        "license": "CC BY-SA 3.0",
+        "caption": "오베른도르프의 ‘고요한 밤’ 예배당 (Stille-Nacht-Kapelle)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 「프렌드」 1971년 12월: “The Tyrolese Song” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/1971/12/the-tyrolese-song?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Oberndorf bei Salzburg (Q255524)",
+        "url": "https://www.wikidata.org/wiki/Q255524"
+      }
+    ],
+    "modern": {
+      "nameKo": "오베른도르프 바이 잘츠부르크",
+      "nameEn": "Oberndorf bei Salzburg",
+      "country": "오스트리아",
+      "note": "잘츠부르크주."
+    }
   }
 ]

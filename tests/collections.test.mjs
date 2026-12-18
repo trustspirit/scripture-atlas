@@ -23,7 +23,7 @@ test('a journey carries its own refs, its stops\' refs and its stop events\' ref
 });
 
 test('items are classified by era: PGP books go to 구약, 신약 or 교회 역사; no pgp or dc collection', () => {
-  assert.deepEqual([...RETIRED_COLLECTIONS], ['dc', 'pgp']);
+  assert.deepEqual([...RETIRED_COLLECTIONS], ['dc', 'pgp', 'saints', 'hymns']);
   assert.equal(refEra('모세 1:1'), 'ot');
   assert.equal(refEra('아브 1:16'), 'ot');
   assert.equal(refEra('조마 1:4'), 'nt');
@@ -52,7 +52,7 @@ test('items are classified by era: PGP books go to 구약, 신약 or 교회 역�
 test('on disk: no pgp collection or item, and every PGP-grounded item sits in its era', () => {
   const ds = loadAllFromDisk('.');
   assert.deepEqual(collectionRuleErrors(ds), []);
-  assert.deepEqual(ds.collections.map(c => c.id), ['ot', 'nt', 'bom', 'history', 'saints', 'hymns']);
+  assert.deepEqual(ds.collections.map(c => c.id), ['ot', 'nt', 'bom', 'history']);
   assert.equal([...ds.events, ...ds.journeys].some(x => x.collection === 'pgp'), false);
   assert.deepEqual(ds.collections.slice(0, 2).map(c => c.nameKo), ['구약', '신약']);
   assert.equal(ds.collections.some(c => c.color === '#B5590B'), false, 'the pgp colour is not reused');

@@ -4,7 +4,7 @@
 // never left while anything is open. Step changes, place → place and the like rewrite the current entry.
 // A deep link (#place, #journey, #view) is put over a bare-map entry, so Back from it stays in the app;
 // Forward reopens what Back closed.
-import { parseHash, hashFor } from '../core/hash.js';
+import { parseHash, hashFor, sectionLink } from '../core/hash.js';
 import { bridgeFromHistory } from '../core/bridge.js';
 import { snapOf, depthOf, sameSnap, planHistory, refitTrail, clampBack, BASE_SNAP } from '../core/backstack.js';
 
@@ -160,6 +160,7 @@ export function mountBackStack({ store, index, sch, ctx }) {
       pending = null;
     }
     let snap;
+    let linked = null;
     const fromN = trail.length - 1;
     const leftDup = curDup;
     curDup = !!(st && st.dup);
@@ -179,10 +180,13 @@ export function mountBackStack({ store, index, sch, ctx }) {
     } else {
       // a hash typed into the address bar, or an entry from before this page: a new entry over ours
       const h = parseHash(location.hash);
-      snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place: h.placeId };
+      // an old #hymn= / #saints= link (Task 54) opens the card that holds it, scrolled to it
+      linked = h.placeId ? null : sectionLink(h, index, store.get());
+      snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place: h.placeId || (linked ? linked.placeId : null) };
       trail = [...trail, depthOf(snap)];
     }
     apply(snap, st);
+    if (linked) act.focusSection(linked.focus);
     // what actually opened (unknown ids dropped, the view settled): written back when it differs
     const real = now();
     if (!sameSnap(real, snap) || !(st && st.atlas)) {

@@ -23,7 +23,7 @@ const ds = {
   hymns: [{ id: 'h1', titleKo: '찬송', places: [{ placeId: 'rome', kind: 'written' }] }],
   saints: [{ id: 's1', year: [1830, 1831], placeIds: ['zarahemla'] }],
 };
-const all = new Set(['ot', 'nt', 'bom', 'history', 'saints', 'hymns']);
+const all = new Set(['ot', 'nt', 'bom', 'history']);
 const st = (o = {}) => ({ collections: all, yearRange: null, query: '', ...o });
 const ids = ps => ps.map(p => p.id).sort();
 
@@ -84,8 +84,9 @@ test('placeCollection priority and null', () => {
   const idx = buildIndex(ds);
   assert.equal(placeCollection(idx, 'jerusalem', st()), 'ot');
   assert.equal(placeCollection(idx, 'jerusalem', st({ collections: new Set(['nt']) })), 'nt');
-  assert.equal(placeCollection(idx, 'rome', st({ collections: new Set(['hymns']) })), 'hymns');
-  assert.equal(placeCollection(idx, 'zarahemla', st({ collections: new Set(['saints']) })), 'saints');
+  // Task 54: a hymn link with no event is 교회 역사 by default; a 「성도들」 chapter is 교회 역사
+  assert.equal(placeCollection(idx, 'rome', st({ collections: new Set(['history']) })), 'history');
+  assert.equal(placeCollection(idx, 'zarahemla', st({ collections: new Set(['history']) })), 'history');
   assert.equal(placeCollection(idx, 'lonely', st()), null);
 });
 
@@ -167,13 +168,14 @@ test('groupByCollection keeps order, drops empty groups, collects the rest', () 
 test('withContent hides collections that have nothing yet', async () => {
   const { withContent } = await import('../js/core/query.js');
   const ds = {
-    collections: ['ot', 'nt', 'history', 'saints', 'hymns'].map(id => ({ id })),
+    collections: ['ot', 'nt', 'bom', 'history'].map(id => ({ id })),
     events: [{ collection: 'ot' }], journeys: [{ collection: 'nt' }], hymns: [], saints: [],
   };
   assert.deepEqual(withContent(ds).collections.map(c => c.id), ['ot', 'nt']);
   assert.equal(withContent(ds).events, ds.events);
-  const more = { ...ds, saints: [{}], hymns: [{}] };
-  assert.deepEqual(withContent(more).collections.map(c => c.id), ['ot', 'nt', 'saints', 'hymns']);
+  // a 「성도들」 chapter fills 교회 역사; a hymn the era of its link (Task 54)
+  assert.deepEqual(withContent({ ...ds, saints: [{}] }).collections.map(c => c.id), ['ot', 'nt', 'history']);
+  assert.deepEqual(withContent({ ...ds, hymns: [{ places: [{ placeId: 'x', era: 'bom' }] }] }).collections.map(c => c.id), ['ot', 'nt', 'bom']);
 });
 
 test('search matches 「성도들」 chapter titles and volume/chapter of chapters set at a place', () => {
@@ -220,4 +222,86 @@ test('map markers follow the query only while the search is in use (UI audit, UX
   assert.equal(mapFilterState(live), live);
   assert.equal(mapFilterState({ query: '예루', queryLive: false }).query, '');
   assert.equal(mapFilterState({ query: '', queryLive: false }).query, '');
+});
+
+// ---------- Task 54: hymns and 「성도들」 chapters are attached to their era's events and places ----------
+import { hymnLinkEra, hymnLinkAt, hymnHost, saintsHost, hymnNumberLabel } from '../js/core/query.js';
+
+const eraDs = {
+  collections: [],
+  places: [place('bethlehem', [35.2, 31.7]), place('st-george', [-113.6, 37.1]), place('carthage', [-91.1, 40.4]), place('nauvoo', [-91.4, 40.5])],
+  events: [
+    { id: 'birth', placeId: 'bethlehem', collection: 'nt', year: [-5, -5], title: '탄생' },
+    { id: 'martyrdom', placeId: 'carthage', collection: 'history', year: [1844, 1844], title: '순교' },
+  ],
+  journeys: [],
+  hymns: [
+    { id: 'far-away', titleKo: '저 멀리', places: [{ placeId: 'st-george', kind: 'written', era: 'history' }, { placeId: 'bethlehem', kind: 'setting', eventId: 'birth' }] },
+    { id: 'wayfaring', titleKo: '나그네', places: [{ placeId: 'carthage', kind: 'history', eventId: 'martyrdom' }] },
+  ],
+  saints: [{ id: 'c1', year: [1844, 1844], placeIds: ['nauvoo'], eventIds: ['martyrdom'] }],
+};
+
+test('a hymn link takes the era and years of its event, else its own era (Task 54)', () => {
+  const idx = buildIndex(eraDs);
+  const [stg, beth] = eraDs.hymns[0].places;
+  assert.equal(hymnLinkEra(idx, stg), 'history');
+  assert.equal(hymnLinkEra(idx, beth), 'nt');
+  assert.equal(hymnLinkEra(idx, { placeId: 'x' }), 'history');
+  // 신약 only: the Bethlehem link shows (it is the nativity's), the St. George one does not
+  const nt = st({ collections: new Set(['nt']) });
+  assert.deepEqual(placeItems(idx, 'bethlehem', nt).hymns.map(h => h.id), ['far-away']);
+  assert.deepEqual(placeItems(idx, 'st-george', nt).hymns, []);
+  assert.equal(placeCollection(idx, 'st-george', st()), 'history');
+  // the event's years: an era that leaves the nativity out leaves its hymn out too
+  assert.deepEqual(placeItems(idx, 'bethlehem', st({ yearRange: [1800, 1900] })).hymns, []);
+  assert.deepEqual(placeItems(idx, 'st-george', st({ yearRange: [1800, 1900] })).hymns.map(h => h.id), ['far-away']);
+  assert.equal(hymnLinkAt(idx, eraDs.hymns[0], 'bethlehem', nt), beth);
+  assert.equal(hymnLinkAt(idx, eraDs.hymns[0], 'st-george', nt), null);
+});
+
+test('the index lists hymns and chapters by the event they belong to (Task 54)', () => {
+  const idx = buildIndex(eraDs);
+  assert.deepEqual(idx.hymnsByEvent.get('birth').map(h => h.id), ['far-away']);
+  assert.deepEqual(idx.hymnsByEvent.get('martyrdom').map(h => h.id), ['wayfaring']);
+  assert.deepEqual(idx.saintsByEvent.get('martyrdom').map(c => c.id), ['c1']);
+  assert.equal(idx.hymnById.get('wayfaring').titleKo, '나그네');
+  assert.equal(idx.saintsById.get('c1').year[0], 1844);
+  // a place named only by a 「성도들」 chapter is a 교회 역사 place
+  assert.equal(placeCollection(idx, 'nauvoo', st()), 'history');
+  assert.equal(placeCollection(idx, 'nauvoo', st({ collections: new Set(['ot', 'nt', 'bom']) })), null);
+});
+
+test('hymnHost / saintsHost: the card a search pick opens (Task 54)', () => {
+  const idx = buildIndex(eraDs);
+  assert.deepEqual(hymnHost(idx, eraDs.hymns[0], st()), { placeId: 'st-george', eventId: null, era: 'history' });
+  assert.deepEqual(hymnHost(idx, eraDs.hymns[0], st({ collections: new Set(['nt']) })), { placeId: 'bethlehem', eventId: 'birth', era: 'nt' });
+  assert.equal(hymnHost(idx, eraDs.hymns[1], st({ collections: new Set(['nt']) })), null);
+  // a chapter cited by an event elsewhere opens at its own place when no citing event is set there
+  assert.deepEqual(saintsHost(idx, eraDs.saints[0], st()), { placeId: 'nauvoo', eventId: null, era: 'history' });
+  const cited = { ...eraDs.saints[0], placeIds: ['carthage'] };
+  assert.deepEqual(saintsHost(idx, cited, st()), { placeId: 'carthage', eventId: 'martyrdom', era: 'history' });
+  assert.deepEqual(saintsHost(idx, { ...eraDs.saints[0], placeIds: [] }, st()), { placeId: 'carthage', eventId: 'martyrdom', era: 'history' });
+  assert.equal(saintsHost(idx, eraDs.saints[0], st({ collections: new Set(['nt']) })), null);
+  assert.equal(saintsHost(idx, eraDs.saints[0], st({ yearRange: [1900, 2000] })), null);
+});
+
+test('a hymn only in the English hymnbook shows its English number, never a bare Korean "49장"', () => {
+  assert.equal(hymnNumberLabel({ numbers: { en: 49 } }), '영어 찬송가 49장 (한국어 찬송가에는 없음)');
+  assert.equal(hymnNumberLabel({ numbers: { ko: 16 } }), '16장');
+  assert.equal(hymnNumberLabel({ numbers: { hfhc: 1009 } }), '1009번');
+  assert.equal(hymnNumberLabel({}), '');
+});
+
+test('on disk: hymns and 「성도들」 chapters are attached to events at their own place and of their era', () => {
+  const d = loadAllFromDisk('.');
+  const idx = buildIndex(d);
+  for (const h of d.hymns) {
+    for (const l of h.places) {
+      assert.ok(l.eventId || l.era, `hymn ${h.id} at ${l.placeId} names neither an event nor an era`);
+      if (l.eventId) assert.equal(idx.eventById.get(l.eventId).placeId, l.placeId, `hymn ${h.id}: ${l.eventId}`);
+    }
+  }
+  for (const c of d.saints) for (const id of c.eventIds || []) assert.equal(idx.eventById.get(id).collection, 'history', `${c.id}: ${id}`);
+  assert.ok(d.saints.some(c => (c.eventIds || []).length), 'chapters are attached to events');
 });
