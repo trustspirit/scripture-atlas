@@ -3,7 +3,7 @@
 // schematic instead: core/surface.js switches the view, js/ui/schematic.js marks its place). A tap on a badge
 // goes to that event. data/people.json is fetched for a person opened before it was in (a #person= link); an
 // id the file does not have closes the view once it is in, and a linked person's first event settles its view.
-import { personMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
+import { personMarks, mergeMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
 import { placeCamera } from '../core/hash.js';
 import { freeCamera, HOME_VIEW } from '../core/padding.js';
 import { setPersonMarks } from '../map/facade.js';
@@ -25,6 +25,14 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
   // the note, in the column of map notes under the tile note (js/ui/mapnotes.js): over the map or the schematic
   const note = stage ? mapNote(stage, { cls: 'person-note', order: 1, text: NO_PLACE_NOTE }) : null;
   const showNote = (on) => { if (note) { if (on) note.show(); else note.hide(); } };
+  // badges that would overlap at this zoom are combined (core/people.js mergeMarks), again after each zoom
+  let shown = null;
+  function placeMarks() {
+    if (!shown) { setPersonMarks(map, null); return; }
+    const screen = shown.marks.map(m => { const pt = map.project(m.coord); return { ...m, x: pt.x, y: pt.y }; });
+    setPersonMarks(map, mergeMarks(screen), shown.color, shown.onClick);
+  }
+  map.on('zoomend', () => { if (shown) placeMarks(); });
   function sync(s) {
     const id = s.selectedPersonId;
     if (id) need();
@@ -37,11 +45,16 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     const key = p ? `${p.id}|${step}` : '';
     if (key !== drawn) {
       drawn = key;
-      setPersonMarks(map, p ? personMarks(stops, step) : null, p ? colorOf(p) : undefined, (steps) => {
-        const n = stepFromMark(steps, store.get().personStep || 0);
-        const t = stops[n];
-        act.personStepTo(n, last, t && t.place ? t.place.id : null);
-      });
+      shown = p ? {
+        marks: personMarks(stops, step),
+        color: colorOf(p),
+        onClick: (steps) => {
+          const n = stepFromMark(steps, store.get().personStep || 0);
+          const t = stops[n];
+          act.personStepTo(n, last, t && t.place ? t.place.id : null);
+        },
+      } : null;
+      placeMarks();
     }
     if (id !== seen) { seen = id; waiting = id && !idx ? id : null; }
     showNote(!!p && !!stops.length && (!stops[step] || stops[step].view === 'none'));

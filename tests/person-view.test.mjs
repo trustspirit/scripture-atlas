@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
 import { buildIndex } from '../js/core/query.js';
 import {
-  PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, marksLabel, stepFromMark, matchPeople, displayName,
+  PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, mergeMarks, marksLabel, stepFromMark, matchPeople, displayName,
   countsLabel, personFilterPatch, outsidePerson, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, NO_PLACE_NOTE,
 } from '../js/core/people.js';
 import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
@@ -104,6 +104,24 @@ test('personMarks: one badge per mapped place, the current one marked; labels an
   assert.equal(countsLabel([1, 2, 3], []), '사건 3');
   assert.equal(countsLabel([1], [1, 2]), '사건 1 · 여정 2');
   assert.match(PERSON_FILTER_NOTE, /경전 선택과 연대 범위와 관계없이/);
+});
+
+test('mergeMarks: badges that would overlap on screen become one, the event shown in front (review M3)', () => {
+  const at = (placeId, x, y, steps, state = 'all') => ({ coord: [x, y], placeId, name: placeId, steps, label: marksLabel(steps), state, x, y });
+  const merged = mergeMarks([at('a', 100, 100, [0, 4]), at('b', 108, 104, [2], 'cur'), at('c', 300, 300, [5])]);
+  assert.equal(merged.length, 2);
+  const front = merged.find(m => m.state === 'cur');
+  assert.deepEqual([front.placeId, front.steps, front.label, front.coord], ['b', [0, 2, 4], '1·3·5', [108, 104]]);
+  assert.equal(front.name, 'b');
+  assert.ok(!('x' in front) && !('members' in front));
+  assert.deepEqual(merged.find(m => m.placeId === 'c').label, '6');
+  // apart, nothing changes
+  assert.equal(mergeMarks([at('a', 0, 0, [0]), at('b', 200, 0, [1])]).length, 2);
+  // Jesus Christ's 67 events, all at one point (fully zoomed out): one badge holding every mapped step
+  const jesus = personMarks(personStops(idx.byId.get('jesus-christ'), index, sch), 0);
+  const one = mergeMarks(jesus.map(m => ({ ...m, x: 0, y: 0 })));
+  assert.equal(one.length, 1);
+  assert.equal(one[0].steps.length, jesus.flatMap(m => m.steps).length);
 });
 
 // ---------- search ----------

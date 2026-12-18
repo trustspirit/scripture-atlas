@@ -4,7 +4,7 @@
 // Pure, no DOM, no fetch: js/main.js loads the file (js/core/load.js createDocLoader) after the first frame,
 // or at once for a #person= link or the search.
 import { wordAt } from './kings.js';
-import { formatSteps } from './journey.js';
+import { formatSteps, mergeBadges } from './journey.js';
 import { isSchematicPlace } from './schematic.js';
 
 export const PEOPLE_FILE = 'data/people.json';
@@ -154,6 +154,19 @@ export function personMarks(stops, step) {
     byPlace.set(s.place.id, m);
   }
   return [...byPlace.values()].map(m => ({ ...m, label: marksLabel(m.steps), state: m.steps.includes(step) ? 'cur' : 'all' }));
+}
+
+/**
+ * The marks as they would sit on screen (`screen`: personMarks entries with their projected `x`, `y` in px)
+ * with those that would overlap combined into one badge, as a journey's stop badges are (core/journey.js
+ * mergeBadges, review M3): the badge holding the event shown stays the one in front and keeps its place; a
+ * combined badge lists every step it holds (a tap steps through them), is labelled as personMarks labels and
+ * keeps its lead's place name (the name shown beside the ringed badge is the event's own place).
+ */
+export function mergeMarks(screen) {
+  const nameOf = new Map(screen.map(m => [m.placeId, m.name]));
+  return mergeBadges(screen.map(m => ({ ...m, role: 'mid' })))
+    .map(({ x, y, role, members, ...m }) => ({ ...m, name: nameOf.get(m.placeId), label: marksLabel(m.steps) }));
 }
 
 /** The step a tap on a badge goes to: the next of its steps after the current one, else its first. */
