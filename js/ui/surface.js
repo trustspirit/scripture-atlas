@@ -5,7 +5,7 @@ import { parseHash, placeCamera, sectionLink, linkFilters } from '../core/hash.j
 import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf } from '../core/bridge.js';
 import { relativePadding } from '../map/facade.js';
 import { mapPadding } from './layout.js';
-import { freeCamera, NO_PADDING } from '../core/padding.js';
+import { freeCamera, NO_PADDING, HOME_VIEW } from '../core/padding.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
 import { reducedMotion } from '../env.js';
@@ -16,7 +16,6 @@ const INTRO_KEY = 'scripture-atlas.schematic-intro.v1';
 const INTRO_TEXT = '몰몬경 미 대륙 장소는 실제 위치가 알려져 있지 않아, 본문의 묘사로 그린 개략도에서 보여 드립니다. 교회는 구체적인 지리적 위치에 대해 어떤 입장도 취하지 않습니다.';
 const ANNOUNCE = { schematic: '몰몬경 개략도로 전환됨', map: '세계 지도로 전환됨' };
 
-const HOME_VIEW = [[20, 27.5], [48.5, 41.5]]; // the Bible lands (main.js first view)
 const THROUGH_ZOOM = 1.4; // how far the map zooms on into the portal while the plate unfolds
 const PLATE_SCALE = 0.06; // the plate's size at the portal (folded)
 const seenIntro = () => { try { return localStorage.getItem(INTRO_KEY) === '1'; } catch { return false; } };

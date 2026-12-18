@@ -11,8 +11,8 @@ import { renderBrowse } from './ui/browse.js';
 import { renderRuler } from './ui/ruler.js';
 import { renderDetail } from './ui/detail.js';
 import { renderPlayer } from './ui/player.js';
-import { applyLayout, mountResponsive, mapPadding } from './ui/layout.js';
-import { freeCamera } from './core/padding.js';
+import { applyLayout, mountResponsive, mapPadding, snapFramer } from './ui/layout.js';
+import { freeCamera, HOME_VIEW } from './core/padding.js';
 import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
 import { el } from './ui/dom.js';
@@ -387,12 +387,14 @@ async function boot() {
 
   // ---------- F4 temples ----------
   // a temple opened from a link, the search or Back comes to the middle of the free map
+  const frameTemple = snapFramer();
   const showTemple = (t) => {
     if (store.get().surface !== 'map') return false;
-    const ease = () => map.easeTo(freeCamera({ center: t.coord, zoom: Math.max(map.getZoom(), 6), duration: map.atlasLoaded ? 600 : 0 }, mapPadding()));
-    ease();
-    // phones: the card's sheet is still rising; frame it again in the map it leaves free
-    if (isMobile()) addEventListener('sheet:snap', () => { if (store.get().selectedTempleId === t.id) ease(); }, { once: true });
+    // phones: the card's sheet is still rising; framed again in the map it leaves free
+    frameTemple(
+      () => map.easeTo(freeCamera({ center: t.coord, zoom: Math.max(map.getZoom(), 6), duration: map.atlasLoaded ? 600 : 0 }, mapPadding())),
+      () => store.get().selectedTempleId === t.id,
+    );
     return true;
   };
   mountTempleLayer({ store, map, docs, file: TEMPLES_FILE, show: showTemple });
@@ -499,7 +501,7 @@ async function boot() {
     }
     if (s.selectedPlaceId && placeCamera(index.placeById.get(s.selectedPlaceId))) { showLinkedPlace(s.selectedPlaceId, 0); return; }
     if (s.selectedPlaceId) return;
-    map.fitBounds([[20, 27.5], [48.5, 41.5]], { padding: mapPadding(16), duration: 0 });
+    map.fitBounds(HOME_VIEW, { padding: mapPadding(16), duration: 0 });
   });
 
   // The list boxes' text (후기의 선지자, 여성들의 이야기) once the first frame is drawn; their rows and counts

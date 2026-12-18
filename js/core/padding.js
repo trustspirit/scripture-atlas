@@ -32,6 +32,9 @@ export function padFromRects(map, overlays, { extra = 32, min = 120 } = {}) {
 
 export const NO_PADDING = Object.freeze({ top: 0, right: 0, bottom: 0, left: 0 });
 
+/** The Bible lands, [[west, south], [east, north]]: the map's first view, and the view a reader comes back to. */
+export const HOME_VIEW = Object.freeze([Object.freeze([20, 27.5]), Object.freeze([48.5, 41.5])]);
+
 /**
  * Camera options (easeTo / flyTo) that put the camera's `center` in the middle of the free area `pad`
  * through a one-off `offset` instead of `padding`. MapLibre keeps an easeTo/flyTo `padding` on the map

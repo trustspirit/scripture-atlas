@@ -5,13 +5,10 @@
 // id the file does not have closes the view once it is in, and a linked person's first event settles its view.
 import { personMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
 import { placeCamera } from '../core/hash.js';
-import { freeCamera } from '../core/padding.js';
+import { freeCamera, HOME_VIEW } from '../core/padding.js';
 import { setPersonMarks } from '../map/facade.js';
-import { mapPadding } from './layout.js';
-import { isMobile } from '../env.js';
+import { mapPadding, snapFramer } from './layout.js';
 import { mapNote } from './mapnotes.js';
-
-const HOME_VIEW = [[20, 27.5], [48.5, 41.5]]; // the Bible lands (main.js first view)
 
 /**
  * `people()`: the people index or null while the file is not in; `need()` fetches it; `personStops(id)`: the
@@ -23,7 +20,8 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
   let drawn = null;
   let framed = null;
   let seen = null; // the person id last seen open
-  let waiting = null; // a person opened before the file was in: settled once it is (review M2)
+  let waiting = null;
+  const frame = snapFramer(); // the event's place, framed again on phones once the sheet settles // a person opened before the file was in: settled once it is (review M2)
   // the note, in the column of map notes under the tile note (js/ui/mapnotes.js): over the map or the schematic
   const note = stage ? mapNote(stage, { cls: 'person-note', order: 1, text: NO_PLACE_NOTE }) : null;
   const showNote = (on) => { if (note) { if (on) note.show(); else note.hide(); } };
@@ -63,12 +61,10 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     framed = key;
     if (!hasShownEvent(stops)) { map.fitBounds(HOME_VIEW, { padding: mapPadding(16), duration: map.atlasLoaded ? 600 : 0 }); return; }
     if (!t || t.view !== 'map') return;
-    const ease = () => {
+    frame(() => {
       const cam = placeCamera(t.place, map.getZoom(), 5);
       if (cam) map.easeTo(freeCamera({ ...cam, duration: map.atlasLoaded ? 600 : 0 }, mapPadding()));
-    };
-    ease();
-    if (isMobile()) addEventListener('sheet:snap', () => { if (drawn === key) ease(); }, { once: true });
+    }, () => drawn === key);
   }
   store.subscribe(sync);
   sync(store.get());
