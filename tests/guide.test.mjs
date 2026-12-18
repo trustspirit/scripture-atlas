@@ -3,7 +3,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { MENU, bodyText, GUIDE_KEY, isAppHash, shouldAutoShow, markSeen, guideSteps, stepAfter, unionRect, placeBox, leaderPath } from '../js/core/guide.js';
+import { MENU, bodyText, mergeRequests, isTyping, GUIDE_KEY, isAppHash, shouldAutoShow, markSeen, guideSteps, stepAfter, unionRect, placeBox, leaderPath } from '../js/core/guide.js';
 
 const store = (init = {}) => {
   const m = new Map(Object.entries(init));
@@ -158,4 +158,28 @@ test('wide screens: 「사용법」 in the top bar, just left of the layers butt
   // the 「지형」 button's height and ink rule
   assert.match(css, /\.top__howto__b \{[^}]*height: 36px;[^}]*border: 1px solid var\(--ink\)/);
   assert.match(read('css/map.css'), /\.layers__btn \{[^}]*height: 36px;[^}]*border: 1px solid var\(--ink\)/);
+});
+
+test('mergeRequests: a tap while the first visit\'s guide is on its way keeps the first visit\'s end', () => {
+  const ended = [];
+  const auto = { auto: true, returnTo: null, onEnd: (r) => ended.push(['auto', r]) };
+  const tap = { returnTo: 'row', before: 'close-list', onEnd: (r) => ended.push(['tap', r]) };
+  const m = mergeRequests([auto, tap]);
+  assert.equal(m.returnTo, 'row');
+  assert.equal(m.before, 'close-list'); // the phone list closes only as the guide opens
+  for (const end of m.ends) end('finish');
+  assert.deepEqual(ended, [['auto', 'finish'], ['tap', 'finish']]);
+  // the first visit gave up waiting (its start list opened): only the tap is left
+  auto.live = false;
+  assert.equal(mergeRequests([auto, tap]).ends.length, 1);
+  assert.equal(mergeRequests([auto]), null);
+  assert.equal(mergeRequests([]), null);
+  // the first visit's own: no focus move while the reader types
+  assert.equal(mergeRequests([{ focus: false }]).focus, false);
+  assert.equal(mergeRequests([{}]).focus, true);
+});
+
+test('isTyping: text fields keep the focus, buttons and the page do not', () => {
+  for (const n of [{ tagName: 'INPUT', type: 'search' }, { tagName: 'input' }, { tagName: 'TEXTAREA' }, { tagName: 'DIV', isContentEditable: true }]) assert.equal(isTyping(n), true, JSON.stringify(n));
+  for (const n of [null, { tagName: 'BODY' }, { tagName: 'BUTTON' }, { tagName: 'INPUT', type: 'checkbox' }, { tagName: 'INPUT', type: 'range' }]) assert.equal(isTyping(n), false, JSON.stringify(n));
 });

@@ -43,11 +43,12 @@ const grow = (b, d) => ({ left: Math.max(1, b.left - d), top: Math.max(1, b.top 
 
 /**
  * Opens the guide. `map` (the place step's point), `place` = [lng, lat] of the sample place; `returnTo`: the
- * element the focus goes back to (else `fallback()`, when the focus was in the box and that one is gone);
+ * element the focus goes back to when it was in the box (else `fallback()`, when that one is gone); `focus`:
+ * move the focus into the box (false: the reader is typing somewhere, it stays there);
  * `onClose({reason, fromHistory})` once it closed: reason 'finish' | 'skip' | 'back'.
  * Returns {close({reason, fromHistory}), isOpen()}.
  */
-export function openGuide({ map, place, returnTo = null, fallback = () => null, onClose = () => {} }) {
+export function openGuide({ map, place, returnTo = null, fallback = () => null, focus = true, onClose = () => {} }) {
   let i = 0;
   let open = true;
   let mobile = isMobile();
@@ -180,8 +181,12 @@ export function openGuide({ map, place, returnTo = null, fallback = () => null, 
   // ---------- keys, events ----------
   function onKey(e) {
     if (!open) return;
-    if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close({ reason: 'skip' }); return; }
-    if (!box.contains(document.activeElement)) return;
+    const a = document.activeElement;
+    const inBox = box.contains(a);
+    // Esc is the guide's from inside its box, or with the focus nowhere; in the search box (the box is not
+    // modal) it stays the field's own
+    if (e.key === 'Escape' && (inBox || !a || a === document.body)) { e.preventDefault(); e.stopPropagation(); close({ reason: 'skip' }); return; }
+    if (!inBox) return;
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
       e.preventDefault();
       go(stepAfter(i, steps.length, e.key === 'ArrowRight' ? 1 : -1));
@@ -220,17 +225,18 @@ export function openGuide({ map, place, returnTo = null, fallback = () => null, 
     const inside = box.contains(document.activeElement);
     box.remove();
     marks.remove();
-    // back where the focus was: a control still there and usable, else the fallback (the menu button when the
-    // guide was opened from the closed list)
-    const usable = (n) => n && n.isConnected && n !== document.body && !n.closest('[inert]') && n.getClientRects().length > 0;
-    const to = usable(returnTo) ? returnTo : fallback();
-    if (usable(to)) to.focus({ preventScroll: true });
-    else if (inside && document.activeElement && document.activeElement !== document.body) document.activeElement.blur();
+    // the focus was in the box: back where it was, a control still there and usable, else the fallback (the
+    // menu button when the guide was opened from the closed list); focus anywhere else is left there
+    if (inside) {
+      const usable = (n) => n && n.isConnected && n !== document.body && !n.closest('[inert]') && n.getClientRects().length > 0;
+      const to = usable(returnTo) ? returnTo : fallback();
+      if (usable(to)) to.focus({ preventScroll: true });
+    }
     onClose({ reason, fromHistory });
   }
 
   fill();
   layout();
-  next.focus({ preventScroll: true });
+  if (focus) next.focus({ preventScroll: true });
   return { close, isOpen: () => open };
 }

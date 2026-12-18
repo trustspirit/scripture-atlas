@@ -146,3 +146,26 @@ export function leaderPath(box, side, target, { inset = 18 } = {}) {
   const mid = (x0 + x1) / 2;
   return [[x0, y0], [mid, y0], [mid, cy], [x1, cy]];
 }
+
+/**
+ * The guide asked to open while its module is on its way, perhaps more than once (the first visit's own, then
+ * a 「사용법 다시 보기」 tap): `requests` [{auto, returnTo, before, onEnd, live}], oldest first. What opens once
+ * it is in: the latest live request's focus target and `before` (the phone list closes only then), and every
+ * live request's `onEnd` (the first visit's deferred start list is not lost to a later tap). Null: none is live.
+ */
+export function mergeRequests(requests) {
+  const live = requests.filter(r => r && r.live !== false);
+  if (!live.length) return null;
+  const last = live[live.length - 1];
+  return { returnTo: last.returnTo || null, before: last.before || null, ends: live.map(r => r.onEnd).filter(Boolean), focus: last.focus !== false };
+}
+
+/** Whether `node` ({tagName, isContentEditable, type}) is a field being typed in: the guide then leaves the focus there. */
+export function isTyping(node) {
+  if (!node) return false;
+  if (node.isContentEditable) return true;
+  const tag = String(node.tagName || '').toUpperCase();
+  if (tag === 'TEXTAREA') return true;
+  if (tag !== 'INPUT') return false;
+  return !['button', 'checkbox', 'radio', 'range', 'submit', 'reset', 'file', 'color', 'image'].includes(String(node.type || 'text').toLowerCase());
+}

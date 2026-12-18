@@ -212,14 +212,19 @@ async function boot() {
   // F5 「사용법」: the first-visit guide (js/ui/howto.js), pointing at Jerusalem on the map step; opened from
   // the closed menu list, the focus comes back to the menu button
   const jerusalem = index.placeById.get('jerusalem');
+  // F1 a name's popover in a card and F5 the guide share the Back stack's one popover slot, so only one is
+  // open at a time and one Back closes just that one: each closes the other as it opens
+  let kings = null;
   const howto = mountHowTo({
-    map, place: jerusalem && jerusalem.coord, onToggle: back.sync,
+    map, place: jerusalem && jerusalem.coord, onToggle: back.sync, onOpen: () => { if (kings && kings.isOpen()) kings.close(); },
     fallback: () => (isMobile() ? top.listBtn : $('topbar').querySelector('.search__input')),
   });
   // wide screens: 「사용법」 in the top bar, left of 「지형」, always there (the start panel's link goes with the panel)
   top.howtoSlot.append(howto.link('top__howto', { label: '사용법' }));
-  // F1 a name's popover in a card, F5 the guide: each one Back entry (one popover slot; Back closes either)
-  const kings = kingsLayer(back.sync);
+  kings = kingsLayer(() => {
+    if (kings && kings.isOpen() && howto.layer.isOpen()) howto.layer.close({ reason: 'skip' });
+    back.sync();
+  });
   back.setPop({
     isOpen: () => kings.isOpen() || howto.layer.isOpen(),
     close: (o) => { howto.layer.close(o); kings.close(o); },
@@ -256,7 +261,8 @@ async function boot() {
   const openStart = () => { if (isMobile() && startScreen(store.get())) listDrawer.open(); };
   if (howto.wanted()) {
     // F5 a plain first visit: the guide, over the framed start view; on phones the start drawer waits for it
-    // to end (시작하기 or 건너뛰기) and then opens as it would have
+    // to end (시작하기 or 건너뛰기) and then opens as it would have — or, when the guide's module does not come
+    // (failed, or not in within a few seconds: js/ui/howto.js), at once without it
     let shown = false;
     const show = () => { if (!shown) { shown = true; howto.autoShow(() => setTimeout(openStart, 0)); } };
     whenMapLoaded(map, () => requestAnimationFrame(show));
