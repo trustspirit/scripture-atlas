@@ -124,6 +124,8 @@
         "eventId": "abraham-beersheba",
         "note": "브엘세바의 언약 (창 21:22–34)",
         "mode": "land",
+        "vehicle": "mount",
+        "legNote": "나귀에 안장을 지우고 떠남 (창 22:3)",
         "via": [
           [35.02, 31.45],
           [35.15, 31.65],
@@ -287,6 +289,8 @@
         "eventId": "jacob-haran",
         "note": "하란에서 라반을 섬김 (창 29–31장)",
         "mode": "land",
+        "vehicle": "mount",
+        "legNote": "자식들과 아내들을 낙타들에게 태우고 떠남 (창 31:17)",
         "via": [
           [38.55, 36.78],
           [38.02, 36.82],
@@ -525,6 +529,8 @@
         "note": "라암셋을 떠남 (출 12:37)",
         "certainty": "probable",
         "mode": "land",
+        "vehicle": "foot",
+        "legNote": "보행하는 장정이 육십만 가량 (출 12:37)",
         "via": [
           [31.95, 30.68]
         ]
@@ -535,6 +541,8 @@
         "note": "숙곳에서 에담으로 (출 13:20)",
         "certainty": "probable",
         "mode": "land",
+        "vehicle": "foot",
+        "legNote": "바다 가운데를 육지로 걸어감 (출 14:22)",
         "via": [
           [32.25, 30.45]
         ]
@@ -545,6 +553,8 @@
         "note": "바다를 건넘 (출 14:21–31). 지점은 불확실하다.",
         "certainty": "probable",
         "mode": "land",
+        "vehicle": "foot",
+        "legNote": "바다를 육지로 건너 (출 14:22) 수르 광야에서 사흘길을 걸음 (출 15:22)",
         "via": [
           [32.55, 30.12],
           [32.7, 29.85],
@@ -618,6 +628,8 @@
         "note": "가데스의 정탐꾼 보고 (민 13–14장)",
         "certainty": "probable",
         "mode": "land",
+        "vehicle": "foot",
+        "legNote": "에돔 왕에게 도보로 지나갈 뿐이라고 청함 (민 20:19)",
         "via": [
           [34.75, 30.5],
           [35.05, 30.45],
@@ -643,6 +655,8 @@
         "note": "아르논 강을 건넘 (민 21:13; 신 2:24)",
         "certainty": "probable",
         "mode": "land",
+        "vehicle": "foot",
+        "legNote": "시혼에게 걸어서 지날 뿐이라고 청함 (신 2:28)",
         "via": [
           [35.7, 31.6]
         ]
@@ -1061,6 +1075,8 @@
         "eventId": "elijah-carmel",
         "note": "갈멜 산의 대결 (왕상 18:17–40)",
         "mode": "land",
+        "vehicle": "foot",
+        "legNote": "아합은 마차를 타고, 엘리야는 그 앞에서 달려감 (왕상 18:45–46)",
         "via": [
           [35.17, 32.62]
         ]
@@ -2140,6 +2156,8 @@
         "note": "이드로에게 돌아가 허락을 받음 (출 4:18–20)",
         "certainty": "probable",
         "mode": "land",
+        "vehicle": "mount",
+        "legNote": "아내와 아들들을 나귀에 태우고 애굽으로 돌아감 (출 4:20)",
         "via": [
           [35, 28.8],
           [34.97, 29.15],
@@ -2159,6 +2177,8 @@
         "note": "하나님의 산에서 아론을 만남 (출 4:27–28)",
         "certainty": "probable",
         "mode": "land",
+        "vehicle": "mount",
+        "legNote": "아내와 아들들을 나귀에 태우고 애굽으로 돌아감 (출 4:20)",
         "via": [
           [33.85, 28.65],
           [33.62, 28.7],
@@ -3003,6 +3023,8 @@
         "placeId": "kidron",
         "eventId": "david-crosses-kidron",
         "mode": "land",
+        "vehicle": "foot",
+        "legNote": "맨발로 울며 감람 산 길로 올라감 (삼하 15:30)",
         "note": "모든 백성이 울며 앞서 건너가고 왕도 기드론 시내를 건넘 (삼하 15:23)"
       },
       {
