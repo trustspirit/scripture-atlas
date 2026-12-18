@@ -1979,7 +1979,15 @@
       "nameEn": "Manuae (Scilly Atoll)",
       "country": "프랑스령 폴리네시아",
       "note": "소시에테 제도 리워드 제도"
-    }
+    },
+    "photos": [
+      {
+        "file": "Manuae.JPG",
+        "author": "NASA",
+        "license": "Public domain",
+        "caption": "국제 우주 정거장에서 본 마누아에(실리 환초)"
+      }
+    ]
   },
   {
     "id": "huahine",
@@ -2046,7 +2054,15 @@
       "nameEn": "Tokyo",
       "country": "일본",
       "note": "일본의 수도."
-    }
+    },
+    "photos": [
+      {
+        "file": "Tokyo Japan Temple 2.jpg",
+        "author": "Syced",
+        "license": "CC0",
+        "caption": "도쿄 히로오의 일본 도쿄 성전"
+      }
+    ]
   },
   {
     "id": "ulaanbaatar",
@@ -2075,7 +2091,15 @@
       "nameEn": "Ulaanbaatar",
       "country": "몽골",
       "note": "몽골의 수도."
-    }
+    },
+    "photos": [
+      {
+        "file": "Sükhbaatar Square.jpg",
+        "author": "Bernard Gagnon",
+        "license": "CC0",
+        "caption": "울란바토르 수흐바타르 광장"
+      }
+    ]
   },
   {
     "id": "tonga",
@@ -2143,7 +2167,15 @@
       "nameEn": "Busan",
       "country": "대한민국",
       "note": "부산광역시"
-    }
+    },
+    "photos": [
+      {
+        "file": "Korea-Busan-Busan Tower-01.jpg",
+        "author": "lwy",
+        "license": "CC BY 2.0",
+        "caption": "부산타워에서 본 부산 시내"
+      }
+    ]
   },
   {
     "id": "lanai",

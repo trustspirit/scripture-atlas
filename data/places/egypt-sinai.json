@@ -144,7 +144,14 @@
     "certaintyNote": "OpenBible은 텔 엘-마스쿠타를 최선 후보로 제시하나 텔 에르-레타바(비돔 후보) 등 다른 후보도 있다. 이 항목은 요단 건너편의 숙곳(창 33:17)과 다른 곳이다.",
     "summary": "출애굽 행렬의 첫 번째 진 친 곳.",
     "background": "성경 사전은 숙곳을 이스라엘이 처음 진 친 곳으로 설명한다. 출애굽기는 이스라엘 자손이 라암셋을 떠나 숙곳에 이르렀고, 거기서 에담에 진 쳤다고 기록한다. 성경 사전은 출애굽 때 이스라엘이 두 국고성 라암셋과 비돔(또는 숙곳)에서 출발했다고 본다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Mashuta (Pithom), Egypt LOC matpc.23182.jpg",
+        "author": "Matson Collection",
+        "license": "Public domain",
+        "caption": "텔 엘-마스쿠타 유적(숙곳 추정지), 20세기 전반 매트슨 사진"
+      }
+    ],
     "links": [],
     "sources": [
       {
