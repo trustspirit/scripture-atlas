@@ -8599,5 +8599,91 @@
       "country": "팔레스타인 (서안 지구)",
       "note": "추정 위치"
     }
+  },
+  {
+    "id": "bezer",
+    "nameKo": "베셀",
+    "nameEn": "Bezer",
+    "kind": "city",
+    "coord": [
+      35.90168,
+      31.78603
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 메드바 동북쪽의 움 엘아마드다. 그보다 남서쪽의 텔 잘룰을 베셀로 보는 견해도 있다.",
+    "summary": "요단 동쪽 광야 평원에 있던 르우벤 지파의 성읍. 여섯 도피성 가운데 하나.",
+    "background": "베셀은 요단 동쪽, 광야 평원에 있던 르우벤 지파의 성읍이다. 모세는 요단 이쪽 해 돋는 쪽에서 베셀과 길르앗 라못과 바산 골란, 세 성읍을 도피성으로 구별했다(신 4:41–43). 여호수아 때에도 베셀은 요단 동쪽의 도피성으로 다시 구별되었고, 레위 사람에게 목초지와 함께 주어졌다(수 20:8; 21:36).",
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/21?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "움 엘아마드 (유적)",
+      "nameEn": "Umm el-Amad",
+      "country": "요르단",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "golan",
+    "nameKo": "골란",
+    "nameEn": "Golan",
+    "kind": "city",
+    "coord": [
+      35.934722,
+      32.781111
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 야르묵 강 북쪽의 사함 알자울란이다. 정확한 위치는 확인되지 않았다.",
+    "summary": "바산 땅에 있던 므낫세 지파의 성읍. 여섯 도피성 가운데 하나.",
+    "background": "골란은 요단 동쪽 바산 땅에 있던 성읍이자 그 일대의 이름이다. 모세는 바산 골란을 므낫세 지파를 위한 도피성으로 구별했고, 여호수아 때 이 성읍은 목초지와 함께 레위 가족의 게르손 자손에게 주어졌다(신 4:43; 수 20:8; 21:27). 성경 사전은 신약 시대에 이 지역이 가울라니티스라고 불렸다고 설명한다.",
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Golan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/golan?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/21?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "사함 알자울란",
+      "nameEn": "Saham al-Jawlan",
+      "country": "시리아",
+      "note": "추정 위치"
+    }
   }
 ]

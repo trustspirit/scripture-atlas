@@ -376,5 +376,5 @@ test('on-disk data: events drawn in the 교리와 성약 rows or the unplaced li
   assert.ok(unplaced.includes('dc-section-87'));
   assert.ok(rel('dc-section-87').includes('south-carolina'));
   assert.ok(unplaced.includes('cities-of-refuge'));
-  assert.ok(['kedesh', 'shechem', 'hebron', 'ramoth-gilead'].every(p => rel('cities-of-refuge').includes(p)));
+  assert.ok(['kedesh', 'shechem', 'hebron', 'bezer', 'ramoth-gilead', 'golan'].every(p => rel('cities-of-refuge').includes(p)));
 });
