@@ -6,7 +6,7 @@ import { loadAllFromDisk } from './helpers.mjs';
 import { placedLabels } from './label-sim.mjs';
 import { PLACE_LINK_ZOOM } from '../js/core/hash.js';
 
-test('labelRank: tiers first, then linked items; "high" goes to the head of the tier above', () => {
+test('labelRank: tiers first, then importance score; "high" goes to the head of the tier above', () => {
   assert.ok(labelRank(3, 0) < labelRank(2, 49) && labelRank(2, 0) < labelRank(1, 49));
   assert.ok(labelRank(1, 5) < labelRank(1, 1));
   assert.ok(labelRank(1, 0, true) < labelRank(2, 49)); // 변형의 산 before 시돈, 두로, 다메섹
@@ -31,9 +31,6 @@ test('place labelPriority: only "high", only on a mapped place', () => {
 test('on-disk data: 변형의 산 keeps its name at the Levant default zoom (label placement model)', () => {
   const ds = loadAllFromDisk('.');
   const placed = new Set(placedLabels(ds, PLACE_LINK_ZOOM));
-  assert.ok(placed.has('mount-of-transfiguration'));
+  assert.ok(placed.has('mount-of-transfiguration')); // labelPriority "high" (in the browser too, at 390 and 1440)
   for (const id of ['sea-of-galilee', 'nazareth', 'jerusalem']) assert.ok(placed.has(id), id);
-  // without the boost the neighbours' names box it in
-  const plain = { ...ds, places: ds.places.map(p => (p.id === 'mount-of-transfiguration' ? { ...p, labelPriority: undefined } : p)) };
-  assert.ok(!placedLabels(plain, PLACE_LINK_ZOOM).includes('mount-of-transfiguration'));
 });

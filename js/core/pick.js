@@ -8,7 +8,7 @@ const TIE_PX = 3;
 
 /**
  * Id of the candidate closest to `point`, or null when there are none. On a tie (within TIE_PX) the candidate
- * with more linked items (`w`, absent = 0) wins, so a busy place is not hidden by a quiet one drawn on top of
+ * with the higher importance score (`w`: events plus journey stops, absent = 0) wins, so a busy place is not hidden by a quiet one drawn on top of
  * it; on a full tie the first wins.
  */
 export function pickNearest(point, candidates) {

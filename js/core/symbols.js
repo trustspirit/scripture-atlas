@@ -53,7 +53,7 @@ export const placeTier = (scores, id) => importanceTier(scores.get(id) || 0, isM
 
 /**
  * Label placement order (MapLibre symbol-sort-key: lower is placed first, so it wins the collision): by tier,
- * then by linked items (`n`). A place with `labelPriority: "high"` (a hand-set boost for a core place boxed
+ * then by importance score (`n`: events plus journey stops, importanceScores). A place with `labelPriority: "high"` (a hand-set boost for a core place boxed
  * in by busier neighbours, e.g. 변형의 산 among 시돈, 두로 and 다메섹) is placed at the head of the tier
  * above its own: its name claims a spot before those neighbours', while its symbol and lettering keep its
  * own tier. The count stays under 0.5, so it never reorders the tiers.

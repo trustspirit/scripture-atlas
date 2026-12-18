@@ -11,7 +11,8 @@ import { bindPlaceInteraction } from './events.js';
 /**
  * Place symbols: `places` with a coordinate; `colorFor(id)` their scripture colour; `tierOf(id)` their
  * importance tier 1–3 (core/symbols.js) — the symbol's shape follows the place's `kind`; `weightOf(id)` its
- * linked item count, which settles a click between places drawn at one point (core/pick.js).
+ * importance score (its events plus journey stops, core/symbols.js importanceScores), which settles a click
+ * between places drawn at one point (core/pick.js) and orders names inside a tier (labelRank).
  */
 export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weightOf = () => 0) {
   const data = {
@@ -126,7 +127,7 @@ function addPlaceLayers(map) {
       'text-justify': 'auto',
       'text-allow-overlap': false,
       'text-padding': 3,
-      // busier places claim their label spot first: by tier, then a hand-set labelPriority, then linked items
+      // busier places claim their label spot first: by tier, then a hand-set labelPriority, then importance score
       // (core/symbols.js labelRank), so a quiet region or a place with only related events never hides a
       // neighbour's name
       'symbol-sort-key': ['get', 'lk'],
