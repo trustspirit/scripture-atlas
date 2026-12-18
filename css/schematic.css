@@ -6,6 +6,8 @@
    meanwhile. Reduced motion: a plain 220ms cross-fade, no camera move, no scaling. */
 #map, #schematic { transition: opacity 0.38s ease, visibility 0s linear 0s; }
 #schematic { position: absolute; inset: 0; background: #DCE6EC; opacity: 0; visibility: hidden; transition: opacity 0.38s ease, visibility 0s linear 0.38s; }
+/* a drag pans the plate, never selects its names (as on the map); long-press shows no callout */
+#schematic { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 html[data-surface="schematic"] #schematic { opacity: 1; visibility: visible; transition: opacity 0.38s ease, visibility 0s linear 0s; }
 html[data-surface="schematic"] #map { opacity: 0; visibility: hidden; transition: opacity 0.38s ease, visibility 0s linear 0.38s; }
 html.surface-instant #map, html.surface-instant #schematic { transition: none !important; }
