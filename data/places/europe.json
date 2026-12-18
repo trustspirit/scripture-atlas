@@ -1907,7 +1907,15 @@
       "nameEn": "Kyiv",
       "country": "우크라이나",
       "note": "우크라이나의 수도."
-    }
+    },
+    "photos": [
+      {
+        "file": "Kyiv Temple.jpg",
+        "author": "Nckdrmn",
+        "license": "CC BY 4.0",
+        "caption": "우크라이나 키이우 성전"
+      }
+    ]
   },
   {
     "id": "moscow",
@@ -1940,7 +1948,15 @@
       "nameEn": "Moscow",
       "country": "러시아",
       "note": "러시아의 수도."
-    }
+    },
+    "photos": [
+      {
+        "file": "Moscow 05-2012 Kremlin 22.jpg",
+        "author": "A.Savin",
+        "license": "CC BY-SA 3.0",
+        "caption": "모스크바강 건너편에서 본 크렘린"
+      }
+    ]
   },
   {
     "id": "gorlitz",
@@ -1969,7 +1985,15 @@
       "nameEn": "Görlitz",
       "country": "독일",
       "note": "작센주. 나이세강 건너편은 폴란드 즈고젤레츠."
-    }
+    },
+    "photos": [
+      {
+        "file": "Altstadtbrücke und Peterskirche in Görlitz.jpg",
+        "author": "Schläsinger",
+        "license": "CC BY-SA 3.0",
+        "caption": "괴를리츠 구시가 다리와 성 베드로 바울 교회"
+      }
+    ]
   },
   {
     "id": "wales",

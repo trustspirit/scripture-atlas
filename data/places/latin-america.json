@@ -1286,7 +1286,14 @@
     "certainty": "known",
     "summary": "파라과이의 수도.",
     "background": "파라과이강 동쪽 기슭에 자리한 도시다. 「성도들」 4권 27장에는 얼리드 부부가 아순시온에 도착해 그곳 교회의 성장을 살핀 이야기가 나온다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Palacio de los López Asunción 2.jpg",
+        "author": "MosheA",
+        "license": "CC0",
+        "caption": "아순시온의 로페스 궁(대통령궁)"
+      }
+    ],
     "sources": [
       {
         "label": "좌표 · Wikidata: Asunción (Q2933)",
