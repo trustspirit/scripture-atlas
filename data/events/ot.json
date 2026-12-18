@@ -4131,6 +4131,47 @@
     ]
   },
   {
+    "id": "tirhakah-cush",
+    "placeId": "cush",
+    "relatedPlaceIds": [
+      "libnah"
+    ],
+    "collection": "ot",
+    "year": [
+      -713,
+      -701
+    ],
+    "circa": true,
+    "title": "구스 왕 디르하가가 앗수르와 싸우려 나옴",
+    "text": "앗수르 왕 산헤립이 라기스를 떠나 립나를 치고 있을 때, 구스 왕 디르하가가 그와 싸우고자 나왔다는 말을 들었다(왕하 19:8–9; 사 37:8–9). 이 말을 들은 산헤립은 다시 히스기야에게 사자를 보내, 네가 믿는 하나님이 예루살렘을 앗수르 왕의 손에 넘기지 않겠다는 말에 속지 말라고 했다(왕하 19:10). 디르하가는 애굽도 다스린 구스 왕조의 왕이었다. 연대는 산헤립의 침공과 같은 대략값이다.",
+    "refs": [
+      "왕하 19:8–10",
+      "사 37:8–9"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이사야 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/37?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ethiopia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ethiopia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sennacherib",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sennacherib?lang=eng"
+      },
+      {
+        "label": "기타 · Wikipedia: Taharqa (영문)",
+        "url": "https://en.wikipedia.org/wiki/Taharqa"
+      }
+    ]
+  },
+  {
     "id": "solomon-anointed-gihon",
     "placeId": "gihon-spring",
     "collection": "ot",
@@ -5842,6 +5883,9 @@
   {
     "id": "miriam-hazeroth",
     "placeId": "hazeroth",
+    "relatedPlaceIds": [
+      "cush"
+    ],
     "collection": "ot",
     "year": [
       -1486,
@@ -6660,6 +6704,9 @@
   {
     "id": "jeremiah-dungeon",
     "placeId": "jerusalem",
+    "relatedPlaceIds": [
+      "cush"
+    ],
     "collection": "ot",
     "year": [
       -587,

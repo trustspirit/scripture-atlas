@@ -1076,6 +1076,9 @@
   {
     "id": "ethiopian-eunuch",
     "placeId": "gaza",
+    "relatedPlaceIds": [
+      "cush"
+    ],
     "collection": "nt",
     "year": [
       34,

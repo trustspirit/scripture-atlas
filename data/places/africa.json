@@ -707,5 +707,72 @@
       "country": "가나",
       "note": "동부주."
     }
+  },
+  {
+    "id": "cush",
+    "nameKo": "구스 (누비아)",
+    "nameEn": "Cush (Ethiopia, Nubia)",
+    "kind": "region",
+    "coord": [
+      33.75075,
+      16.935139
+    ],
+    "certainty": "known",
+    "certaintyNote": "넓은 지역을 나타내는 대표점이다. 점은 OpenBible이 구스의 대표점으로 정한 메로에 유적이며, 지역의 경계는 시대마다 달랐다.",
+    "summary": "경전이 구스 또는 에디오피아라 부르는 애굽 남쪽 나일 강 유역의 땅으로, 오늘날의 수단에 해당한다.",
+    "background": "성경 사전은 에디오피아를 구스와 같은 땅으로 보고, 애굽 남쪽 국경의 수에네에서 청나일과 백나일이 만나는 카르툼 부근까지 이르렀다고 설명한다. 오늘날의 누비아와 그 남쪽을 포함하고 아비시니아(오늘날의 에티오피아) 일부도 들었을 수 있어, 경전의 구스와 에디오피아는 대체로 애굽 남쪽의 나일 강 유역, 곧 오늘날의 수단 땅을 가리킨다. 에스더서는 아하수에로가 인도로부터 구스까지 다스렸다고 적고(에 1:1), 이사야와 스바냐는 구스 강 건너편에서 예물을 가지고 주께 나아오리라고 예언했다(사 18:1, 7; 습 3:10). 지도의 점인 메로에는 주전 590년 무렵부터 여러 세기 동안 구스 왕국의 도성이었다.",
+    "photos": [
+      {
+        "file": "Meröe (2) (34756992040).jpg",
+        "author": "Hans Birger Nilsen",
+        "license": "CC BY-SA 2.0",
+        "caption": "구스 왕국의 도성이었던 메로에의 피라미드"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ethiopia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ethiopia?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Cush",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cush?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이사야 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 스바냐 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/zeph/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스겔 29장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/29?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/1?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Meroë (Q5780)",
+        "url": "https://www.wikidata.org/wiki/Q5780"
+      },
+      {
+        "label": "기타 · Wikipedia: Meroë (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mero%C3%AB"
+      }
+    ],
+    "modern": {
+      "nameKo": "메로에 (유적)",
+      "nameEn": "Meroë",
+      "country": "수단",
+      "note": "지역의 대표점이며, 수단 북부 셴디 북동쪽의 구스 왕국 도성 유적."
+    }
   }
 ]
