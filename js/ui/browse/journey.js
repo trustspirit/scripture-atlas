@@ -163,9 +163,11 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
 
   return {
     render: renderJourneyDetail,
-    clear() {
+    /** `keep`: the person card is drawn into the detail next — left as it is, so the control with the focus keeps it (review I1). */
+    clear({ keep = false } = {}) {
       if (jdNav) { jdNav.destroy(); jdNav = null; }
-      jd.replaceChildren(); jdFor = null;
+      if (!keep || jdFor) jd.replaceChildren();
+      jdFor = null;
     },
   };
 }

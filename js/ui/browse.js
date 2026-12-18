@@ -247,7 +247,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12].some(i => prev[i] !== keys[i]);
     // the index's detail: the open journey's, else the open person's (F3; the two are never open together)
     if (state.selectedJourneyId) { personView.clear(); journeyView.render(state); }
-    else if (state.selectedPersonId) { journeyView.clear(); personView.render(state); }
+    else if (state.selectedPersonId) { journeyView.clear({ keep: true }); personView.render(state); }
     else { journeyView.clear(); personView.clear(); }
     // the list is hidden behind an open journey on wide screens, except for results while the search is in
     // use (layout.js data-search); on phones it stays in the drawer
