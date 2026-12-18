@@ -1330,6 +1330,7 @@
     "stops": [
       {
         "placeId": "zarahemla",
+        "vehicle": "foot",
         "note": "제이라헤믈라 땅으로 인도되어 와 밀렉 땅으로 옮겨 간 암몬 백성의 아들 이천 명이 성약을 맺고 힐라맨에게 지휘관이 되어 주기를 원함. 떠난 자리는 본문에 없음",
         "refs": [
           "앨 35:13",
@@ -1342,6 +1343,7 @@
       },
       {
         "placeId": "city-of-judea",
+        "vehicle": "foot",
         "eventId": "bom-city-of-judea",
         "note": "앤티푸스의 군대에 합류함",
         "refs": [
@@ -1841,6 +1843,7 @@
       },
       {
         "placeId": "zarahemla",
+        "vehicle": "foot",
         "eventId": "bom-pachus-defeated",
         "note": "페이쿠스가 죽고 페이호랜이 판사직에 회복됨",
         "refs": [

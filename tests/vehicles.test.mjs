@@ -72,8 +72,8 @@ test('vehicles: engraved glyphs are ink and paper only (track marks take the jou
 
 // Words in a stop's note, legNote or legQuote that name how people travelled. A leg whose text names one must
 // say which vehicle that was (`vehicle`, or "unknown" when the text mixes several in one drawn leg or names
-// only how the stop was reached). 운하 (a canal) and 행군 (a march: on foot, as the Mormon Battalion's) too.
-const VEHICLE_WORDS = /증기선|열차|기차|철로|역마차|승합 ?마차|우마차|짐마차|소달구지|손수레|수레|마차(?! 길)|썰매|기병|짐승을 준비|말을 타|버스|승합차|자동차|비행기|카누|나룻배|뗏목|거룻배|운하|여객선|(?:^|[^가-힣])배(?:로|를|에|가|편)|[가-힣]호로 |출항|항해|승선|걸어서|걸음|행군/;
+// only how the stop was reached). 운하 (a canal), 행군 and 진군 (an army marching: on foot, as the Mormon Battalion's) too.
+const VEHICLE_WORDS = /증기선|열차|기차|철로|역마차|승합 ?마차|우마차|짐마차|소달구지|손수레|수레|마차(?! 길)|썰매|기병|짐승을 준비|말을 타|버스|승합차|자동차|비행기|카누|나룻배|뗏목|거룻배|운하|여객선|(?:^|[^가-힣])배(?:로|를|에|가|편)|[가-힣]호로 |출항|항해|승선|걸어서|걸음|행군|진군/;
 
 test('every leg whose note names a vehicle records one (Task 61; "unknown" when it cannot be told)', () => {
   const ds = loadAllFromDisk(root);
@@ -110,8 +110,8 @@ test('the owner\'s rulings hold in the data (fix round 1)', () => {
   const stop = (id, i) => ds.journeys.find(j => j.id === id).stops[i];
   // 행 23: the Korean text says 짐승 and 기병, never 말
   assert.deepEqual([stop('paul-to-rome', 0).vehicle, stop('paul-to-rome', 1).vehicle], ['mount', 'mount']);
-  // a march (행군하여) is on foot, on the Book of Mormon plate as for the Mormon Battalion
-  for (const [id, i] of [['bom-moroni-campaign', 0], ['bom-helaman-2000', 2], ['bom-amalickiah-march', 2]]) assert.equal(stop(id, i).vehicle, 'foot', `${id}#${i}`);
+  // a march (행군하여, 진군하여) is on foot, on the Book of Mormon plate as for the Mormon Battalion
+  for (const [id, i] of [['bom-moroni-campaign', 0], ['bom-helaman-2000', 0], ['bom-helaman-2000', 1], ['bom-helaman-2000', 2], ['bom-amalickiah-march', 2], ['bom-moroni-gideon-march', 1]]) assert.equal(stop(id, i).vehicle, 'foot', `${id}#${i}`);
   // a handcart company met by rescue wagons still pulls its handcarts
   for (const i of [0, 1, 2, 3, 4, 5]) assert.equal(stop('dc-handcart-1856', i).vehicle, 'handcart', `handcart #${i}`);
   // the Smith family's move: Lucy's wagon (「성도들」 1권 1장), shared with js-life by legOf
