@@ -107,3 +107,16 @@ test('settleOp: a layer opened while a step back was on its way goes over the en
   assert.equal(settleOp(1, BASE_SNAP), 'replace');
   assert.equal(settleOp(undefined, { ...card, pop: true }), 'replace');
 });
+
+test('settleOp at the root: Android Back onto the bare map with something opened meanwhile', () => {
+  const card = snapOf({ selectedPlaceId: 'a' });
+  // landed on the root entry (depth 0, the bare map) while the guide (the popover slot) opened: pushed over it,
+  // so the next Back returns to the bare map instead of leaving the app
+  assert.equal(settleOp(0, { ...BASE_SNAP, pop: true }), 'push');
+  assert.equal(settleOp(0, card), 'push');
+  // landed on the root with nothing open: the root entry is rewritten, never pushed (no extra entry at the root)
+  assert.equal(settleOp(0, BASE_SNAP), 'replace');
+  // no entry of ours (null), or a step that never came: rewritten
+  assert.equal(settleOp(null, { ...BASE_SNAP, pop: true }), 'replace');
+  assert.equal(settleOp(null, BASE_SNAP), 'replace');
+});
