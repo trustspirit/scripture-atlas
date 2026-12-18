@@ -25,7 +25,12 @@
         "eventId": "dc-church-organized",
         "note": "교회 조직 (교성 21) · 1831년 오하이오로 (교성 37; 38)",
         "mode": "land",
-        "vehicle": "unknown",
+        "vehicle": [
+          "unknown",
+          "ship",
+          "steamboat",
+          "unknown"
+        ],
         "modes": [
           "land",
           "river",
@@ -76,7 +81,7 @@
             41.77
           ]
         ],
-        "legNote": "뉴욕의 세 지부는 이리 운하와 이리 호를 거쳐 이주 (지도 3)"
+        "legNote": "뉴욕의 세 지부는 이리 운하를 운하선으로, 이리 호를 증기선으로 건너 이주 (지도 3; 「성도들」 1권 11장)"
       },
       {
         "placeId": "kirtland-oh",
@@ -120,6 +125,11 @@
         "eventId": "dc-zion-independence",
         "note": "시온의 중심지 (교성 57:1–3) · 1833년 추방",
         "mode": "land",
+        "vehicle": [
+          "foot",
+          "ship",
+          "foot"
+        ],
         "modes": [
           "land",
           "river",
@@ -135,7 +145,7 @@
             39.17
           ]
         ],
-        "legNote": "미주리강을 건너 북쪽 클레이 군으로"
+        "legNote": "걸어서 북쪽으로, 미주리강을 배로 건너 클레이 군으로 (「성도들」 1권 17장)"
       },
       {
         "placeId": "liberty-mo",
@@ -158,6 +168,11 @@
         "eventId": "dc-far-west",
         "note": "1838년 교회 본부 (교성 115; 118)",
         "mode": "land",
+        "vehicle": [
+          "wagon",
+          "unknown",
+          "unknown"
+        ],
         "modes": [
           "land",
           "land",
@@ -193,7 +208,7 @@
             40.45
           ]
         ],
-        "legNote": "1838~1839년 퀸시에서 미시시피강을 건너 일리노이로"
+        "legNote": "1838~1839년 우마차로 동쪽으로 가 퀸시에서 미시시피강을 건너 일리노이로 (「성도들」 1권 32장)"
       },
       {
         "placeId": "nauvoo-il",
@@ -233,6 +248,18 @@
       {
         "label": "BYU · RSC: “Quincy, Illinois: A Temporary Refuge” (영문)",
         "url": "https://rsc.byu.edu/mormon-thoroughfare/quincy-illinois-temporary-refuge"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 11장 “나의 율법을 받으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 17장 “폭도들에게 목숨을 잃을지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/17-though-the-mob-kill-us?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
       }
     ]
   },
@@ -275,6 +302,11 @@
           "교성 103:29–40"
         ],
         "mode": "land",
+        "vehicle": [
+          "foot",
+          "ship",
+          "foot"
+        ],
         "modes": [
           "land",
           "land",
@@ -350,19 +382,21 @@
             39.3
           ]
         ],
-        "legNote": "5월 19일 인디애나 리치먼드 · 6월 5~6일 미시시피강 도하 · 6월 7~8일 솔트강"
+        "legNote": "대원 대부분이 걸어서 행군 (「엔사인」 2005) · 5월 19일 인디애나 리치먼드 · 6월 5~6일 배 한 척으로 미시시피강 도하 · 6월 7~8일 솔트강"
       },
       {
         "placeId": "fishing-river-mo",
         "eventId": "dc-fishing-river",
         "note": "폭풍으로 공격을 면하고 계시를 받음 (교성 105)",
         "mode": "land",
+        "vehicle": "foot",
         "via": [
           [
             -94.3,
             39.22
           ]
-        ]
+        ],
+        "legNote": "걸어서 클레이 군으로"
       },
       {
         "placeId": "liberty-mo",
@@ -557,6 +591,7 @@
         "placeId": "liverpool",
         "eventId": "dc-liverpool-arrivals",
         "note": "1840년 1월 11일 우드럽과 테일러 도착",
+        "vehicle": "train",
         "via": [
           [
             -2.95,
@@ -566,7 +601,8 @@
             -2.8,
             53.68
           ]
-        ]
+        ],
+        "legNote": "우드럽과 테일러가 기차로 (「성도들」 1권 34장)"
       },
       {
         "placeId": "preston",
@@ -939,6 +975,7 @@
         "placeId": "fayette-ny",
         "eventId": "dc-lamanite-mission-call",
         "note": "1830년 9–10월 부름 (교성 28, 30, 32)",
+        "vehicle": "foot",
         "via": [
           [
             -77.3,
@@ -956,7 +993,8 @@
             -78.88,
             42.85
           ]
-        ]
+        ],
+        "legNote": "걸어서 출발 (팔리 피 프랫 자서전)"
       },
       {
         "placeId": "cattaraugus-ny",
@@ -979,25 +1017,68 @@
       },
       {
         "placeId": "kirtland-oh",
-        "vehicle": "unknown",
         "eventId": "dc-lamanite-kirtland",
         "note": "시드니 리그돈 등 개종 · 프레드릭 지 윌리엄스 합류",
+        "vehicle": [
+          "foot",
+          "steamboat",
+          "foot"
+        ],
+        "modes": [
+          "land",
+          "land",
+          "land",
+          "river",
+          "river",
+          "river",
+          "river",
+          "land",
+          "land",
+          "land",
+          "land",
+          "land",
+          "land"
+        ],
         "via": [
           [
             -82.6,
-            41
+            41.0
           ],
           [
-            -83.4,
-            40.6
+            -83.28,
+            40.83
           ],
           [
-            -86,
-            39.7
+            -84.51,
+            39.1
           ],
           [
-            -89,
-            39
+            -85.76,
+            38.25
+          ],
+          [
+            -87.57,
+            37.97
+          ],
+          [
+            -88.6,
+            37.08
+          ],
+          [
+            -89.17,
+            37.0
+          ],
+          [
+            -89.9,
+            38.3
+          ],
+          [
+            -90.2,
+            38.63
+          ],
+          [
+            -90.48,
+            38.78
           ],
           [
             -91.8,
@@ -1005,10 +1086,10 @@
           ],
           [
             -93.6,
-            39
+            39.0
           ]
         ],
-        "legNote": "오하이오주 중부에서 와이언도트 인디언에게 전도 · 미주리로 가는 증기선을 탐 (경유 항구와 증기선 구간은 확인한 기록에 없어 선은 대략적) · 1830년 12월 13일 인디펜던스 도착"
+        "legNote": "눈 덮인 땅을 걸어 오하이오주 중부의 와이언도트 인디언에게 전도 · 신시내티에서 증기선을 탔으나 오하이오강 어귀에서 얼음에 막혀 내림 · 세인트루이스를 지나 걸어서 1830년 12월 13일 인디펜던스 도착 (「성도들」 1권 10장; 팔리 피 프랫 자서전, 선은 대략적)"
       },
       {
         "placeId": "independence-mo",
@@ -1052,6 +1133,10 @@
       {
         "label": "기타 · Joseph Smith Papers: Letter to Hyrum Smith, 3–4 March 1831 (영문)",
         "url": "https://www.josephsmithpapers.org/paper-summary/letter-to-hyrum-smith-3-4-march-1831/2"
+      },
+      {
+        "label": "기타 · Parley P. Pratt, Autobiography of Parley Parker Pratt (1874; Project Gutenberg, 영문)",
+        "url": "https://www.gutenberg.org/ebooks/44896"
       }
     ]
   },
@@ -1950,6 +2035,27 @@
       {
         "placeId": "rotterdam",
         "note": "1841년 6월 상륙 · 네덜란드어 소책자를 펴냄",
+        "vehicle": [
+          "stagecoach",
+          "ship",
+          "unknown"
+        ],
+        "modes": [
+          "land",
+          "land",
+          "land",
+          "land",
+          "land",
+          "land",
+          "land",
+          "river",
+          "river",
+          "river",
+          "land",
+          "land",
+          "land",
+          "land"
+        ],
         "via": [
           [
             4.49,
@@ -2004,7 +2110,7 @@
             49.45
           ]
         ],
-        "legNote": "암스테르담 · 아른험 · 마인츠 · 프랑크푸르트 (조셉 스미스 문서 지도)"
+        "legNote": "역마차로 암스테르담·아른험, 배로 라인 강을 거슬러 사흘 만에 마인츠, 철도로 프랑크푸르트 (1841년 7월 17일 편지) · 레겐스부르크까지의 수단은 기록되지 않음 (조셉 스미스 문서 지도)"
       },
       {
         "placeId": "regensburg",
@@ -2401,7 +2507,8 @@
         "placeId": "jerusalem",
         "note": "1841년 10월 21일 도착 · 서쪽 문에서 처음 도시를 바라봄",
         "mode": "land",
-        "legNote": "해 뜨기 전 키드론 골짜기를 건너"
+        "vehicle": "foot",
+        "legNote": "해 뜨기 전 키드론 골짜기를 건너 걸어 올라감 (「엔사인」 1991)"
       },
       {
         "placeId": "mount-of-olives",
@@ -2642,6 +2749,7 @@
         "placeId": "lahaina-hi",
         "note": "마우이섬에서 하와이어를 배움",
         "mode": "land",
+        "vehicle": "foot",
         "via": [
           [
             -156.69,
@@ -2660,7 +2768,7 @@
             20.95
           ]
         ],
-        "legNote": "1851년 3월 4일 라하이나를 나서 해안을 따라 북쪽으로 · 3월 8일 이아오밸리의 계곡물을 건넘 (해안길은 대략적)"
+        "legNote": "1851년 3월 4일 라하이나를 나서 해안을 따라 걸어서 북쪽으로 · 3월 8일 이아오밸리의 계곡물을 건넘 (해안길은 대략적)"
       },
       {
         "placeId": "wailuku-hi",
@@ -3251,12 +3359,128 @@
       {
         "placeId": "maine",
         "note": "피비가 친정에 머묾",
-        "certainty": "probable"
+        "certainty": "probable",
+        "vehicle": [
+          "foot",
+          "ship"
+        ],
+        "modes": [
+          "land",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea"
+        ],
+        "via": [
+          [
+            -70.25,
+            43.65
+          ],
+          [
+            -70.0,
+            43.6
+          ],
+          [
+            -69.75,
+            43.68
+          ],
+          [
+            -69.3,
+            43.85
+          ],
+          [
+            -69.05,
+            44.08
+          ]
+        ],
+        "legNote": "1837년 8월 포틀랜드까지 걸어가 증기선 뱅고어호로 오울스헤드, 다시 슬루프로 노스폭스섬에 (우드럽 일지)"
       },
       {
         "placeId": "fox-islands-me",
         "note": "1837년 8월 마지막 주 도착 · 저스터스와 벳시 에임스가 첫 침례",
-        "legNote": "지부를 조직한 뒤 본토로 · 보스턴과 뉴욕을 비롯한 동부 해안 도시들에서 설교함 (거친 도시와 순서는 기록되지 않음)"
+        "vehicle": [
+          "ship",
+          "foot",
+          "steamboat",
+          "unknown"
+        ],
+        "modes": [
+          "sea",
+          "land",
+          "land",
+          "land",
+          "land",
+          "land",
+          "land",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "land"
+        ],
+        "via": [
+          [
+            -69.05,
+            44.08
+          ],
+          [
+            -69.6,
+            44.05
+          ],
+          [
+            -70.35,
+            43.58
+          ],
+          [
+            -70.76,
+            43.07
+          ],
+          [
+            -70.9,
+            42.72
+          ],
+          [
+            -71.06,
+            42.36
+          ],
+          [
+            -71.41,
+            41.82
+          ],
+          [
+            -71.38,
+            41.5
+          ],
+          [
+            -71.6,
+            41.28
+          ],
+          [
+            -72.1,
+            41.22
+          ],
+          [
+            -72.9,
+            41.12
+          ],
+          [
+            -73.5,
+            40.98
+          ],
+          [
+            -73.8,
+            40.8
+          ],
+          [
+            -74.0,
+            40.7
+          ]
+        ],
+        "legNote": "1838년 4월 돛단배로 오울스헤드에 건너가 걸어서 스카버러·포츠머스·보스턴을 거쳐 프로비던스까지 · 증기선으로 뉴욕 · 뉴저지를 거쳐 코네티컷으로 (우드럽 일지, 선은 대략적)"
       },
       {
         "placeId": "connecticut",
@@ -3287,7 +3511,8 @@
         "placeId": "ohio",
         "note": "피비가 오하이오 서부의 노변 여관에서 앓다 다시 살아남",
         "certainty": "probable",
-        "legNote": "일리노이주에 이름"
+        "vehicle": "wagon",
+        "legNote": "우마차로 계속 가서 일리노이주에 이름 (우드럽 일지)"
       },
       {
         "placeId": "quincy-il",
@@ -3314,6 +3539,14 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      },
+      {
+        "label": "기타 · Matthias F. Cowley, Wilford Woodruff (1909, 우드럽 일지 인용; Project Gutenberg, 영문)",
+        "url": "https://www.gutenberg.org/ebooks/47703"
+      },
+      {
+        "label": "BYU · RSC: Thompson, “‘The Lord Told Me to Go and I Went’: Wilford Woodruff’s Missions to the Fox Islands” (영문)",
+        "url": "https://rsc.byu.edu/banner-gospel-wilford-woodruff/lord-told-me-go-i-went"
       }
     ]
   },
@@ -3628,6 +3861,7 @@
       {
         "placeId": "honolulu-hi",
         "note": "1854년 9월 27일 도착",
+        "mode": "sea",
         "via": [
           [
             -157.75,
@@ -3826,57 +4060,416 @@
     "stops": [
       {
         "placeId": "salt-lake-valley",
-        "note": "1920년 12월 4일 솔트레이크시티를 떠남"
+        "note": "1920년 12월 4일 솔트레이크시티를 떠남",
+        "vehicle": [
+          "train",
+          "ship"
+        ],
+        "modes": [
+          "land",
+          "land",
+          "land",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea"
+        ],
+        "via": [
+          [
+            -117.0,
+            46.0
+          ],
+          [
+            -122.3,
+            47.6
+          ],
+          [
+            -123.12,
+            49.28
+          ],
+          [
+            -123.3,
+            49.05
+          ],
+          [
+            -123.2,
+            48.35
+          ],
+          [
+            -124.1,
+            48.3
+          ],
+          [
+            -124.9,
+            48.45
+          ],
+          [
+            -135,
+            50
+          ],
+          [
+            -150,
+            51
+          ],
+          [
+            -165,
+            50
+          ],
+          [
+            178,
+            46
+          ],
+          [
+            160,
+            40
+          ],
+          [
+            147,
+            36.5
+          ],
+          [
+            140.6,
+            35.0
+          ],
+          [
+            139.75,
+            35.25
+          ]
+        ],
+        "legNote": "기차로 밴쿠버까지 간 뒤 엠프리스 오브 재팬호로 태평양을 건너 12월 23일 일본 도착 (선은 대략적)"
       },
       {
         "placeId": "japan",
         "note": "약 130명의 성도가 있던 일본을 먼저 방문",
-        "certainty": "probable"
+        "certainty": "probable",
+        "vehicle": [
+          "ship",
+          "train"
+        ],
+        "modes": [
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "land",
+          "land"
+        ],
+        "via": [
+          [
+            137.0,
+            34.55
+          ],
+          [
+            135.0,
+            33.9
+          ],
+          [
+            132.5,
+            32.9
+          ],
+          [
+            130.3,
+            33.95
+          ],
+          [
+            129.04,
+            35.1
+          ],
+          [
+            127.0,
+            37.5
+          ]
+        ],
+        "legNote": "1921년 1월 4일 배로 대륙에 건너가 기차로 한반도를 지남 (항구는 기록되지 않아 선은 대략적)"
       },
       {
         "placeId": "korea-peninsula",
         "note": "한반도를 둘러봄",
-        "certainty": "probable"
+        "certainty": "probable",
+        "vehicle": "train",
+        "via": [
+          [
+            125.4,
+            40.0
+          ],
+          [
+            123.43,
+            41.8
+          ],
+          [
+            116.4,
+            39.9
+          ]
+        ],
+        "legNote": "기차로 한반도와 만주를 지나 1월 8일 베이징에 이름 (선은 대략적)"
       },
       {
         "placeId": "china",
         "note": "미래의 선교 사업을 위해 중국 땅을 헌납",
-        "certainty": "probable"
+        "certainty": "probable",
+        "vehicle": [
+          "unknown",
+          "ship"
+        ],
+        "modes": [
+          "land",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea"
+        ],
+        "via": [
+          [
+            121.5,
+            31.2
+          ],
+          [
+            123.5,
+            31.0
+          ],
+          [
+            129.5,
+            32.6
+          ],
+          [
+            135.0,
+            33.4
+          ],
+          [
+            140.0,
+            34.6
+          ],
+          [
+            150,
+            31
+          ],
+          [
+            170,
+            25
+          ],
+          [
+            -170,
+            22.5
+          ],
+          [
+            -158.3,
+            21.8
+          ]
+        ],
+        "legNote": "1월 16일 배로 중국을 떠나 일본에 며칠 머문 뒤 2월 4일 호놀룰루 도착 (출항지와 항로는 기록되지 않아 선은 대략적)"
       },
       {
         "placeId": "laie-hi",
-        "note": "라이에 미션 스쿨의 국기 게양식을 봄"
+        "note": "라이에 미션 스쿨의 국기 게양식을 봄",
+        "mode": "sea",
+        "vehicle": "ship",
+        "via": [
+          [
+            -157.6,
+            21.45
+          ],
+          [
+            -150,
+            26
+          ],
+          [
+            -135,
+            33
+          ],
+          [
+            -123.0,
+            37.7
+          ]
+        ],
+        "legNote": "2월 23일 마우이호로 엿새 항해"
+      },
+      {
+        "placeId": "san-francisco-ca",
+        "note": "3월 1일 도착해 잠시 집에 다녀옴 · 3월 29일 다시 출항",
+        "mode": "sea",
+        "vehicle": "ship",
+        "via": [
+          [
+            -123.0,
+            37.7
+          ],
+          [
+            -130,
+            25
+          ],
+          [
+            -142,
+            5
+          ]
+        ],
+        "legNote": "마라마호로 타히티 파페에테까지"
       },
       {
         "placeId": "tahiti",
-        "vehicle": "unknown",
         "note": "하와이에서 타히티로",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "sea",
+        "vehicle": "ship",
+        "via": [
+          [
+            -160,
+            -25
+          ],
+          [
+            -175,
+            -33
+          ],
+          [
+            176,
+            -36.0
+          ],
+          [
+            175.0,
+            -36.8
+          ]
+        ],
+        "legNote": "마라마호로 계속 항해해 4월 21일 북섬 도착 (내린 항구는 기록되지 않아 선은 대략적)"
       },
       {
         "placeId": "huntly-nz",
-        "vehicle": "unknown",
-        "note": "북섬 테 이카-아-마우이에서 기차로 헌틀리에 감 · 마오리족 성도 대회에서 말씀을 전함"
+        "note": "북섬 테 이카-아-마우이에서 기차로 헌틀리에 감 · 마오리족 성도 대회에서 말씀을 전함",
+        "mode": "sea",
+        "vehicle": "ship",
+        "via": [
+          [
+            174.8,
+            -36.7
+          ],
+          [
+            176.5,
+            -30
+          ],
+          [
+            178.42,
+            -18.2
+          ],
+          [
+            -175.2,
+            -21.13
+          ]
+        ],
+        "legNote": "투포아호로 피지 수바와 통가 누쿠알로파를 거쳐 5월 10일 아피아 도착 (선은 대략적)"
       },
       {
         "placeId": "samoa",
         "note": "1921년 5월 사모아의 성도들을 만남",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "sea",
+        "vehicle": "ship",
+        "legNote": "투포아호로 (선은 대략적)"
       },
       {
         "placeId": "fiji",
         "note": "피지를 방문",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "sea",
+        "vehicle": "ship",
+        "legNote": "7월 18일 오클랜드에서 캐넌과 다시 만남 (선은 대략적)"
       },
       {
         "placeId": "new-zealand",
         "note": "다시 뉴질랜드를 거침",
-        "certainty": "probable"
+        "certainty": "probable",
+        "vehicle": [
+          "ship",
+          "unknown"
+        ],
+        "modes": [
+          "sea",
+          "sea",
+          "land"
+        ],
+        "via": [
+          [
+            160,
+            -37
+          ],
+          [
+            151.3,
+            -33.85
+          ]
+        ],
+        "legNote": "8월 1일 출항해 8월 7일 오스트레일리아 도착 · 내린 항구와 이후의 길은 기록되지 않음 (선은 대략적)"
       },
       {
         "placeId": "australia",
         "note": "오스트레일리아를 방문",
-        "certainty": "probable"
+        "certainty": "probable",
+        "vehicle": [
+          "unknown",
+          "ship"
+        ],
+        "modes": [
+          "land",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea"
+        ],
+        "via": [
+          [
+            153.1,
+            -27.4
+          ],
+          [
+            153.8,
+            -24.5
+          ],
+          [
+            147.5,
+            -17
+          ],
+          [
+            142.3,
+            -10.6
+          ],
+          [
+            130,
+            -9.6
+          ],
+          [
+            115.5,
+            -8.6
+          ],
+          [
+            107.5,
+            -5.5
+          ],
+          [
+            106.5,
+            3
+          ],
+          [
+            106.3,
+            9.5
+          ]
+        ],
+        "legNote": "9월 6일 브리즈번을 떠나 자와로 (선은 대략적)"
       },
       {
         "placeId": "southeast-asia",
@@ -3886,7 +4479,52 @@
       {
         "placeId": "india",
         "note": "인도를 방문",
-        "certainty": "probable"
+        "certainty": "probable",
+        "vehicle": [
+          "train",
+          "ship"
+        ],
+        "modes": [
+          "land",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea",
+          "sea"
+        ],
+        "via": [
+          [
+            72.85,
+            18.95
+          ],
+          [
+            65,
+            14
+          ],
+          [
+            52,
+            13
+          ],
+          [
+            43.4,
+            12.6
+          ],
+          [
+            38.5,
+            19.5
+          ],
+          [
+            34.5,
+            27
+          ],
+          [
+            32.55,
+            29.9
+          ]
+        ],
+        "legNote": "기차로 인도를 가로지른 뒤 봄베이에서 증기선으로 홍해 끝 이집트 해안까지 (선은 대략적)"
       },
       {
         "placeId": "egypt",
@@ -3901,7 +4539,9 @@
       {
         "placeId": "syria",
         "note": "시리아를 방문",
-        "certainty": "probable"
+        "certainty": "probable",
+        "vehicle": "car",
+        "legNote": "11월 8일 알레포에서 자동차로 아인타브에 (조셉 윌포드 부스 일지)"
       },
       {
         "placeId": "aintab",
@@ -3916,6 +4556,18 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/15-no-greater-reward?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Cowan, “An Apostle in Oceania: Elder David O. McKay’s 1921 Trip around the Pacific” (영문)",
+        "url": "https://rsc.byu.edu/pioneers-pacific/apostle-oceania-elder-david-o-mckays-1921-trip-around-pacific"
+      },
+      {
+        "label": "BYU · RSC: Neilson, “Elder David O. McKay’s 1920–21 Travels in the Pacific Basin” (영문)",
+        "url": "https://rsc.byu.edu/regional-studies-latter-day-saint-church-history-pacific-isles/elder-david-o-mckays-1920-21-travels-pacific-basin"
+      },
+      {
+        "label": "BYU · RSC: Toronto & Schull, “Reopening the Mission after World War I” (조셉 윌포드 부스 일지, 영문)",
+        "url": "https://rsc.byu.edu/missionary-middle-east/reopening-mission-after-world-war-i"
       }
     ]
   },
@@ -4186,29 +4838,38 @@
     "stops": [
       {
         "placeId": "rio-de-janeiro",
-        "vehicle": "unknown",
         "note": "원양 여객선으로 도착 · 순방의 첫 방문지",
+        "mode": "air",
+        "vehicle": "plane",
         "legNote": "브라질에 잠시 머문 뒤"
       },
       {
         "placeId": "argentina",
         "note": "25개 지부, 약 2,700명의 회원",
         "certainty": "probable",
+        "mode": "air",
+        "vehicle": "plane",
         "legNote": "며칠 뒤 서쪽의 칠레로"
       },
       {
         "placeId": "chile",
         "note": "7개 지부, 약 300명의 회원",
-        "certainty": "probable"
+        "certainty": "probable",
+        "mode": "air",
+        "vehicle": "plane"
       },
       {
         "placeId": "montevideo",
         "note": "우루과이의 여러 도시와 마을에서 성도들을 만남",
+        "mode": "air",
+        "vehicle": "plane",
         "legNote": "브라질로 돌아와 남부를 두루 다님"
       },
       {
         "placeId": "joinville",
-        "note": "교회가 브라질에서 처음 뿌리내린 도시 · 신권을 가질 수 없는 회원을 위로함"
+        "note": "교회가 브라질에서 처음 뿌리내린 도시 · 신권을 가질 수 없는 회원을 위로함",
+        "mode": "air",
+        "vehicle": "plane"
       },
       {
         "placeId": "sao-paulo",
@@ -4599,6 +5260,7 @@
         "placeId": "escalante-ut",
         "note": "1879년 가을~겨울 출발",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -111.5,
@@ -4621,7 +5283,7 @@
             37.33
           ]
         ],
-        "legNote": "4주를 이동해 포티마일 스프링에 이른 뒤 길이 끊김 · 중간 야영지는 정거장으로 넣지 않음 (선은 대략적)"
+        "legNote": "우마차 83대로 4주를 이동해 포티마일 스프링에 이른 뒤 길이 끊김 · 중간 야영지는 정거장으로 넣지 않음 (선은 대략적)"
       },
       {
         "placeId": "hole-in-the-rock-ut",
@@ -4699,6 +5361,7 @@
         "placeId": "aintab",
         "note": "53명의 여권을 마련해 출발",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             37.12,
@@ -4713,7 +5376,7 @@
             36.4
           ]
         ],
-        "legNote": "계속되는 비 속에 나흘, 110킬로미터 이상 · 경로는 기록되지 않음 (선은 대략적)"
+        "legNote": "빌린 우마차 열 대로 · 계속되는 비 속에 나흘, 110킬로미터 이상 · 경로는 기록되지 않음 (선은 대략적)"
       },
       {
         "placeId": "aleppo",
@@ -4729,6 +5392,10 @@
       {
         "label": "교회 · 교회 역사 주제: 터키 선교부",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/turkish-mission?lang=kor"
+      },
+      {
+        "label": "BYU · RSC: Toronto & Schull, “Reopening the Mission after World War I” (조셉 윌포드 부스 일지, 영문)",
+        "url": "https://rsc.byu.edu/missionary-middle-east/reopening-mission-after-world-war-i"
       }
     ]
   },
@@ -4938,6 +5605,7 @@
         "placeId": "salt-lake-valley",
         "note": "1849년 10월 출발 · 일행 32명",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -111.3,
@@ -4992,7 +5660,7 @@
             41.2
           ]
         ],
-        "legNote": "평원을 건너 미주리강에 이름 · 래러미 요새 근처에서 샤이엔족과 만남 (선은 대략적)"
+        "legNote": "우마차로 평원을 건너 미주리강에 이름 · 래러미 요새 근처에서 샤이엔족과 만남 (선은 대략적)"
       },
       {
         "placeId": "council-bluffs-ia",
@@ -5511,6 +6179,7 @@
         "eventId": "dc-kirtland-temple-dedication",
         "note": "1831~1838년 교회 본부 · 성전 헌납 (1836년)",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -82.7,
@@ -5545,13 +6214,14 @@
             39.7
           ]
         ],
-        "legNote": "가족과 두 달여의 여정 끝에 1838년 3월 14일 파웨스트 도착"
+        "legNote": "밤에 말을 타고 커틀랜드를 빠져나간 뒤 가족과 합류해 우마차로 · 두 달여의 여정 끝에 1838년 3월 14일 파웨스트 도착 (「성도들」 1권 25장)"
       },
       {
         "placeId": "far-west-mo",
         "eventId": "dc-far-west",
         "note": "1838년 교회 본부 · 그해 가을 체포",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -94.3,
@@ -5570,13 +6240,14 @@
             39.28
           ]
         ],
-        "legNote": "잭슨 군으로 호송된 뒤 리치먼드의 심리를 거쳐 리버티 감옥으로"
+        "legNote": "우마차에 실려 잭슨 군으로 호송된 뒤 리치먼드의 심리를 거쳐 리버티 감옥으로 (「성도들」 1권 31장)"
       },
       {
         "placeId": "liberty-mo",
         "eventId": "dc-liberty-jail",
         "note": "1838년 12월~1839년 4월 수감 (교성 121–123)",
         "mode": "land",
+        "vehicle": "horse",
         "via": [
           [
             -94.2,
@@ -5607,20 +6278,21 @@
             40.25
           ]
         ],
-        "legNote": "1839년 4월 갤러틴 대배심 뒤 다른 군으로 옮겨지다 탈출 · 일리노이에서 성도들과 재회하고 커머스(나부) 땅을 살핌"
+        "legNote": "1839년 4월 갤러틴 대배심 뒤 다른 군으로 옮겨지다 말 두 마리를 나눠 타고 탈출 · 일리노이에서 성도들과 재회하고 커머스(나부) 땅을 살핌"
       },
       {
         "placeId": "nauvoo-il",
         "eventId": "dc-nauvoo",
         "note": "1839~1844년 나부 건설 (교성 124)",
         "mode": "land",
+        "vehicle": "horse",
         "via": [
           [
             -91.3,
             40.49
           ]
         ],
-        "legNote": "1844년 6월 고발에 응하려고 군청 소재지 카테지로"
+        "legNote": "1844년 6월 고발에 응하려고 말을 타고 군청 소재지 카테지로"
       },
       {
         "placeId": "carthage-il",
@@ -5680,6 +6352,10 @@
       {
         "label": "교회 · 교회 역사 지도 5. 미국 미주리 주, 일리노이 주 및 아이오와 주 지역",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
       }
     ],
     "videos": [
@@ -5831,11 +6507,29 @@
     "stops": [
       {
         "placeId": "kirtland-oh",
-        "vehicle": "unknown",
         "eventId": "dc-section-52",
         "note": "1831년 6월 7일 미주리로 여행하라는 계시 (교성 52)",
         "refs": [
           "교성 52:3"
+        ],
+        "vehicle": [
+          "unknown",
+          "steamboat",
+          "foot"
+        ],
+        "modes": [
+          "land",
+          "land",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "river",
+          "land",
+          "land",
+          "land"
         ],
         "via": [
           [
@@ -5843,16 +6537,36 @@
             40.6
           ],
           [
-            -84.5,
-            39.15
+            -84.51,
+            39.1
           ],
           [
-            -87.5,
-            38.3
+            -85.76,
+            38.25
+          ],
+          [
+            -87.57,
+            37.97
+          ],
+          [
+            -88.6,
+            37.08
+          ],
+          [
+            -89.17,
+            37.0
+          ],
+          [
+            -89.52,
+            37.31
+          ],
+          [
+            -89.95,
+            37.85
           ],
           [
             -90.2,
-            38.65
+            38.63
           ],
           [
             -92.2,
@@ -5860,10 +6574,10 @@
           ],
           [
             -93.5,
-            39
+            39.0
           ]
         ],
-        "legNote": "일부는 배로 가고, 미주리에 들어와서는 걸어서 감 (교리와 성약 이야기 22장) · 경로는 대략적"
+        "legNote": "신시내티에서 증기선으로 오하이오강·미시시피강을 따라 세인트루이스에 이른 뒤 걸어서 인디펜던스로 (「때가 찬 경륜의 시대의 교회 역사」 9장) · 경로는 대략적"
       },
       {
         "placeId": "independence-mo",
@@ -5915,6 +6629,7 @@
         "placeId": "chariton-mo",
         "eventId": "dc-section-62",
         "note": "8월 13일 시온으로 가던 장로들을 만남 (교성 62)",
+        "vehicle": "stagecoach",
         "via": [
           [
             -92,
@@ -5937,7 +6652,7 @@
             40.2
           ]
         ],
-        "legNote": "경로는 기록되지 않음 (선은 대략적)"
+        "legNote": "육로로 세인트루이스에 간 뒤 역마차로 커틀랜드에 (조셉 스미스 문서) · 경로는 기록되지 않음 (선은 대략적)"
       },
       {
         "placeId": "kirtland-oh",
@@ -5973,6 +6688,14 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 1권 12장 “많은 환난 후에”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/12-after-much-tribulation?lang=kor"
+      },
+      {
+        "label": "교회 · 「때가 찬 경륜의 시대의 교회 역사」(영문) 9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/church-history-in-the-fulness-of-times/chapter-nine?lang=eng"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: Revelation, 12 August 1831 [D&C 61] 역사적 배경 (영문)",
+        "url": "https://www.josephsmithpapers.org/paper-summary/revelation-12-august-1831-dc-61/1"
       }
     ]
   },
@@ -6189,9 +6912,9 @@
     "stops": [
       {
         "placeId": "far-west-mo",
-        "vehicle": "unknown",
         "eventId": "dc-far-west-removal-covenant",
         "note": "1월 29일 서로 돕겠다는 서약과 이주 위원회. 2월 초 에머가 네 아이와 조셉의 서류를 가지고 떠남",
+        "vehicle": "wagon",
         "via": [
           [
             -93.5,
@@ -6206,7 +6929,7 @@
             39.9
           ]
         ],
-        "legNote": "얼어붙은 미주리 땅을 일주일 넘게 달려 미시시피 강 얼음 위를 걸어서 건넘 · 경로는 대략적"
+        "legNote": "얼어붙은 미주리 땅을 우마차로 일주일 넘게 달려 미시시피 강 얼음 위를 걸어서 건넘 · 경로는 대략적"
       },
       {
         "placeId": "quincy-il",
@@ -6276,6 +6999,7 @@
         "placeId": "gallatin-mo",
         "eventId": "dc-gallatin-hearing",
         "note": "대배심 앞에 섬. 재판지 변경이 받아들여짐",
+        "vehicle": "horse",
         "via": [
           [
             -93.5,
@@ -6294,7 +7018,7 @@
             39.85
           ]
         ],
-        "legNote": "분 군으로 가던 중 탈출해 뒷길로 미시시피 강에 이름 · 경로는 대략적"
+        "legNote": "분 군으로 가던 중 말 두 마리를 나눠 타고 탈출 · 뒷길로 미시시피 강에 이름 · 경로는 대략적"
       },
       {
         "placeId": "quincy-il",
@@ -7029,6 +7753,7 @@
         "eventId": "dc-gold-discovery-1848",
         "note": "서터 제재소와 몰몬 아일랜드 · 1848년 1월 금 발견",
         "mode": "land",
+        "vehicle": "wagon",
         "via": [
           [
             -120,
@@ -7055,7 +7780,7 @@
             41.2
           ]
         ],
-        "legNote": "시에라 네바다를 넘는 새 길 · 이후 길은 대략"
+        "legNote": "1848년 우마차로 시에라 네바다를 넘는 새 길 (「성도들」 2권 7장) · 이후 길은 대략"
       },
       {
         "placeId": "salt-lake-valley",

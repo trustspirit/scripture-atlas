@@ -122,6 +122,9 @@ test('the owner\'s rulings hold in the data (fix round 1)', () => {
   assert.equal(stop('pgp-smith-family-move', 2).vehicle, 'wagon');
   assert.equal(stop('js-life', 2).vehicle, 'wagon');
   assert.equal(stop('js-life', 5).vehicle, 'sleigh');
-  // horse stays only where the text says 말: none in the data today
-  assert.ok(!ds.journeys.some(j => j.stops.some(s => [].concat(s.vehicle).includes('horse'))));
+  // horse stays only where the text says 말: the Liberty escape and the ride to Carthage (「성도들」 1권 33장
+  // 「말 두 마리를 나눠 타고」, 44장 「말에 올라탄 후」; Task 64)
+  const horses = ds.journeys.flatMap(j => j.stops.map((s, i) => [`${j.id}#${i}`, s]))
+    .filter(([, s]) => [].concat(s.vehicle).includes('horse')).map(([k]) => k).sort();
+  assert.deepEqual(horses, ['dc-liberty-escape-1839#1', 'js-life#8', 'js-life#9']);
 });
