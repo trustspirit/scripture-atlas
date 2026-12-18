@@ -322,6 +322,9 @@
   {
     "id": "abraham-elkenah-altar",
     "placeId": "ur",
+    "relatedPlaceIds": [
+      "olishem"
+    ],
     "collection": "ot",
     "year": [
       -1992,
@@ -7489,6 +7492,9 @@
   {
     "id": "ezion-geber-fleet",
     "placeId": "ezion-geber",
+    "relatedPlaceIds": [
+      "ophir"
+    ],
     "collection": "ot",
     "year": [
       -1015,
@@ -8087,6 +8093,41 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/31?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "job-uz",
+    "placeId": "uz",
+    "collection": "ot",
+    "year": null,
+    "title": "우스 땅의 욥",
+    "text": "우스 땅에 사는 욥은 온전하고 정직하여 하나님을 경외하며 악에서 떠난 자였다(욥 1:1). 잇따른 재앙으로 재산과 자녀를 잃었을 때 그는 “주신 이도 여호와시요 거두신 이도 여호와시오니 여호와의 이름이 찬송을 받으실지니이다”라고 하며 범죄하지 않았다(욥 1:21–22). 온몸에 종기가 난 뒤에도 입술로 범죄하지 않았고(욥 2:7–10), 데만 사람 엘리바스와 수아 사람 빌닷과 나아마 사람 소발이 위로하러 왔다(욥 2:11). 욥이 친구들을 위하여 기도할 때 여호와께서 그의 곤경을 돌이키시고 이전 모든 소유보다 갑절을 주셨다(욥 42:10).",
+    "refs": [
+      "욥 1:1–22",
+      "욥 2:7–13",
+      "욥 42:10–17"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 욥기 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/job/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 욥기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/job/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 욥기 42장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/job/42?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 욥",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/job?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Uz",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/uz?lang=eng"
       }
     ]
   }
