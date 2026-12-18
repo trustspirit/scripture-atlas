@@ -3,13 +3,23 @@
 
 const dist = (p, c) => Math.hypot(c.x - p.x, c.y - p.y);
 
-/** Id of the candidate closest to `point`, or null when there are none. First wins ties. */
+// Two candidates this close (px) count as the same distance: places drawn at one point (or nearly).
+const TIE_PX = 0.5;
+
+/**
+ * Id of the candidate closest to `point`, or null when there are none. On a tie (within TIE_PX) the candidate
+ * with more linked items (`w`, absent = 0) wins, so a busy place is not hidden by a quiet one drawn on top of
+ * it; on a full tie the first wins.
+ */
 export function pickNearest(point, candidates) {
   let best = null;
   let bestD = Infinity;
   for (const c of candidates) {
     const d = dist(point, c);
-    if (d < bestD) { best = c; bestD = d; }
+    if (d < bestD - TIE_PX || (Math.abs(d - bestD) <= TIE_PX && (c.w || 0) > (best.w || 0))) {
+      best = c;
+      bestD = Math.min(d, bestD);
+    }
   }
   return best ? best.id : null;
 }

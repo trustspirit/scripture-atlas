@@ -10,9 +10,10 @@ import { bindPlaceInteraction } from './events.js';
 
 /**
  * Place symbols: `places` with a coordinate; `colorFor(id)` their scripture colour; `tierOf(id)` their
- * importance tier 1–3 (core/symbols.js) — the symbol's shape follows the place's `kind`.
+ * importance tier 1–3 (core/symbols.js) — the symbol's shape follows the place's `kind`; `weightOf(id)` its
+ * linked item count, which settles a click between places drawn at one point (core/pick.js).
  */
-export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1) {
+export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weightOf = () => 0) {
   const data = {
     type: 'FeatureCollection',
     features: places.filter(p => p.coord).map(p => {
@@ -20,7 +21,7 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1) {
       return {
         type: 'Feature',
         geometry: { type: 'Point', coordinates: p.coord },
-        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p) },
+        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id) },
       };
     }),
   };

@@ -47,3 +47,12 @@ test('pickPlace: falls back to nearest candidate without label hits', () => {
   assert.equal(pickPlace({ x: 62, y: 50 }, cands, []), 'b');
   assert.equal(pickPlace({ x: 0, y: 0 }, [], []), null);
 });
+
+test('pickNearest: places at one point go to the one with more linked items', () => {
+  // 엘람 drawn on 수산: the click opens 수산 (4 events), not the region with none
+  assert.equal(pickNearest({ x: 0, y: 0 }, [c('elam', 3, 0), { id: 'susa', x: 3, y: 0, w: 4 }]), 'susa');
+  assert.equal(pickNearest({ x: 0, y: 0 }, [{ id: 'susa', x: 3, y: 0, w: 4 }, c('elam', 3, 0)]), 'susa');
+  // a nearer candidate still wins over a busier one further away
+  assert.equal(pickNearest({ x: 0, y: 0 }, [c('a', 2, 0), { id: 'b', x: 5, y: 0, w: 9 }]), 'a');
+  assert.equal(pickPlace({ x: 0, y: 0 }, [c('hermon', 1, 0), { id: 'mount-of-transfiguration', x: 1, y: 0, w: 1 }]), 'mount-of-transfiguration');
+});

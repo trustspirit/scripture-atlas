@@ -26,7 +26,7 @@ function candidatesAt(map, point, tol) {
   if (!layers.length) return [];
   return map.queryRenderedFeatures(box, { layers }).filter(shownHit).map(f => {
     const p = map.project(f.geometry.coordinates);
-    return { id: f.properties.id, x: p.x, y: p.y };
+    return { id: f.properties.id, x: p.x, y: p.y, w: f.properties.n || 0 };
   });
 }
 

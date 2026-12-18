@@ -255,7 +255,7 @@ async function boot() {
     if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
     lastFilters = filters;
     // after a search pick the query keeps filtering the list only: the picked place keeps its surroundings
-    setPlaces(map, visiblePlaces(index, ds, mapFilterState(state)).mapped, (id) => colorFor(id, state), onPlaceClick, tierOf);
+    setPlaces(map, visiblePlaces(index, ds, mapFilterState(state)).mapped, (id) => colorFor(id, state), onPlaceClick, tierOf, (id) => scores.get(id) || 0);
   }
   store.subscribe(renderMap);
   renderMap(store.get());
