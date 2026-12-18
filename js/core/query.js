@@ -129,6 +129,11 @@ export function relatedEventsAt(index, placeId, state) {
   return ((index.relatedEventsByPlace && index.relatedEventsByPlace.get(placeId)) || []).filter(e => passes(e.collection, e.year, state));
 }
 
+/** The places an event names as related (relatedPlaceIds), in data order; unknown ids are skipped. */
+export function relatedPlacesOf(index, event) {
+  return ((event && event.relatedPlaceIds) || []).map(id => index.placeById.get(id)).filter(Boolean);
+}
+
 export function placeItems(index, placeId, state) {
   const get = (map) => map.get(placeId) || [];
   return {

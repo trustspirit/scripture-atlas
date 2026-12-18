@@ -349,3 +349,32 @@ test('on-disk data: 구스 is the related place of the eunuch (pinned at 가사)
   assert.ok(placeItems(idx, 'cush', st()).events.some(e => e.id === 'tirhakah-cush'));
   assert.ok(!d.places.some(p => p.id === 'garden-of-eden' && p.coord)); // 창 2:13's 구스 is never pinned
 });
+
+import { relatedPlacesOf, unplacedEvents } from '../js/core/query.js';
+import { revelationsAt } from '../js/core/revelations.js';
+
+test('relatedPlacesOf: the related places of an event in data order, unknown ids skipped', () => {
+  const idx = { placeById: new Map([['a', { id: 'a' }], ['b', { id: 'b' }]]) };
+  assert.deepEqual(relatedPlacesOf(idx, { relatedPlaceIds: ['b', 'zz', 'a'] }).map(p => p.id), ['b', 'a']);
+  assert.deepEqual(relatedPlacesOf(idx, { id: 'x' }), []);
+});
+
+test('on-disk data: events drawn in the 교리와 성약 rows or the unplaced list carry their related places', () => {
+  const d = loadAllFromDisk('.');
+  const idx = buildIndex(d);
+  const ev = (id) => d.events.find(e => e.id === id);
+  const rel = (id) => relatedPlacesOf(idx, ev(id)).map(p => p.id);
+  // drawn whole as a 교리와 성약 row on its own place's card (detail.js), which now lists them
+  for (const [id, place] of [['dc-section-125', 'montrose-ia'], ['dc-section-130', 'south-carolina']]) {
+    const e = ev(id);
+    const row = revelationsAt(d.events, e.placeId).find(r => r.eventId === id);
+    assert.ok(row && row.own, `${id} is an own row`);
+    assert.ok(rel(id).includes(place), `${id} → ${place}`);
+  }
+  // no recorded place: drawn in the unplaced list (browse.js)
+  const unplaced = unplacedEvents(d, st()).map(e => e.id);
+  assert.ok(unplaced.includes('dc-section-87'));
+  assert.ok(rel('dc-section-87').includes('south-carolina'));
+  assert.ok(unplaced.includes('cities-of-refuge'));
+  assert.ok(['kedesh', 'shechem', 'hebron', 'ramoth-gilead'].every(p => rel('cities-of-refuge').includes(p)));
+});

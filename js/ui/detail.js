@@ -3,6 +3,7 @@ import { googleMapsUrl, formatYear } from '../core/commons.js';
 import { placeFacts, modernLabel, formatCoord } from '../core/placefacts.js';
 import { collectSources } from '../core/sources.js';
 import { el, refEl, detailNote } from './dom.js';
+import { relatedPlacesEl } from './related.js';
 import { sourceGroupsEl } from './sources.js';
 import { photoFigure } from './photo.js';
 import { icon } from './icons.js';
@@ -311,6 +312,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
           eventTextEl(e, people, pickPerson),
           e.refs && e.refs.length > 1 ? el('div', { class: 'pc-refs' }, e.refs.map(x => refEl(x))) : null,
           vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
+          relatedPlacesEl(index, e),
           r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-rev__gl') : null,
         ] : [
           el('p', { class: 'pc-rev__h', text: `경전 사건 「${e.title}」에 함께 실려 있습니다.` }),
@@ -363,8 +365,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
         attachedEl('이 일을 담은 「성도들」', saintsOf(e)),
         attachedEl('이 일과 함께하는 찬송가', hymnsOf(e)),
-        attachedEl('이 일과 관련된 곳', (e.relatedPlaceIds || []).map(id => index.placeById.get(id)).filter(Boolean)
-          .map(p => el('li', { class: 'pc-att' }, [el('a', { class: 'link', href: `#place=${encodeURIComponent(p.id)}`, text: p.nameKo })]))),
+        relatedPlacesEl(index, e),
       ]);
     }), events.length, '사건'));
   }

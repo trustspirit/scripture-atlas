@@ -13,6 +13,7 @@ import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { kingsStrip } from './kings.js';
 import { eventTextEl } from './names.js';
+import { relatedPlacesEl } from './related.js';
 import { schTag } from './browse/common.js';
 import { createBoxes } from './browse/boxes.js';
 import { createStart } from './browse/start.js';
@@ -194,6 +195,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       eventTextEl(e, people(), (id) => act.personFromCard(id)), // F3: tappable names
       kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
       e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
+      relatedPlacesEl(index, e),
     ]);
   }
   let lastUnmappedOpen = false;
