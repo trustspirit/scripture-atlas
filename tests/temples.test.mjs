@@ -122,6 +122,9 @@ test('temples: coordinates checked against a second source (OpenStreetMap or Wik
   for (const t of temples) {
     assert.ok(['churchnews', 'osm', 'wikidata'].includes(t.coordSource), `${t.id} coordSource ${t.coordSource}`);
     if (t.coordSource !== 'churchnews') assert.ok(t.sources.coord, `${t.id}: a coordinate moved off Church News says where from`);
+    // coordCheck: what in the second source the coordinate was compared with (building outline, point, site)
+    assert.equal(t.coordCheck !== undefined, t.sources.coord !== undefined, `${t.id} coordCheck with sources.coord`);
+    if (t.sources.coord !== undefined) assert.ok(['building', 'point', 'site'].includes(t.coordCheck) && (!/wikidata/.test(t.sources.coord) || t.coordCheck === 'point'), `${t.id} coordCheck ${t.coordCheck}`);
     if (t.sources.coord !== undefined) assert.match(t.sources.coord, /^https:\/\/(www\.openstreetmap\.org\/(node|way|relation)|www\.wikidata\.org\/wiki)\/\w+$/, `${t.id} sources.coord`);
   }
 });
