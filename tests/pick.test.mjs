@@ -53,6 +53,8 @@ test('pickNearest: places at one point go to the one with more linked items', ()
   assert.equal(pickNearest({ x: 0, y: 0 }, [c('elam', 3, 0), { id: 'susa', x: 3, y: 0, w: 4 }]), 'susa');
   assert.equal(pickNearest({ x: 0, y: 0 }, [{ id: 'susa', x: 3, y: 0, w: 4 }, c('elam', 3, 0)]), 'susa');
   // a nearer candidate still wins over a busier one further away
-  assert.equal(pickNearest({ x: 0, y: 0 }, [c('a', 2, 0), { id: 'b', x: 5, y: 0, w: 9 }]), 'a');
+  assert.equal(pickNearest({ x: 0, y: 0 }, [c('a', 2, 0), { id: 'b', x: 8, y: 0, w: 9 }]), 'a');
+  // 2 px apart (헤르몬 summit beside 변형의 산 at the Levant zoom): one symbol on screen, the busier one opens
+  assert.equal(pickNearest({ x: 0, y: 0 }, [c('hermon', 1, 1), { id: 'mount-of-transfiguration', x: 2, y: 2, w: 2 }]), 'mount-of-transfiguration');
   assert.equal(pickPlace({ x: 0, y: 0 }, [c('hermon', 1, 0), { id: 'mount-of-transfiguration', x: 1, y: 0, w: 1 }]), 'mount-of-transfiguration');
 });
