@@ -1,0 +1,64 @@
+/* Scripture Atlas — F5 the first-visit guide 「사용법」 (js/ui/guide.js, js/ui/howto.js): coachmarks over the
+   live UI, no scrim. The box is the map cartouche's paper with a double ink rule; its target is framed in ink and
+   a thin leader line (ink over a paper under-stroke) runs to it. One of the stylesheets index.html links in
+   cascade order (frame … pwa); see css/frame.css. */
+.guide { position: fixed; z-index: 35; width: 384px; padding: 16px 20px 14px; background: var(--paper); border: 1px solid var(--ink);
+  box-shadow: inset 0 0 0 3px var(--paper), inset 0 0 0 4px var(--ink); }
+.guide:focus { outline: 0; }
+.guide__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.guide__k { font-size: 11.5px; color: var(--grey); letter-spacing: 0.6em; }
+.guide__prog { display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--grey); letter-spacing: 0.08em; }
+/* the progress as a scale bar: a cell inked per step reached */
+.guide__bar { display: flex; width: 72px; height: 6px; border: 1px solid var(--ink); }
+.guide__bar i { flex: 1; }
+.guide__bar i + i { border-left: 1px solid var(--ink); }
+.guide__bar i.is-on { background: var(--ink); }
+.guide__t { margin-top: 10px; font-size: 18px; font-weight: 800; line-height: 1.35; letter-spacing: 0.02em; }
+.guide__b { margin-top: 8px; font-size: 14px; line-height: 1.75; }
+.guide__ic { display: inline-flex; vertical-align: -4px; margin: 0 1px; }
+.guide__ic svg { width: 18px; height: 18px; }
+.guide__foot { display: flex; align-items: center; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--hair); }
+.guide__skip { min-height: 32px; font-size: 13.5px; color: var(--grey); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.guide__skip:hover { color: var(--ink); }
+.guide__kbd { padding: 0 5px; font: inherit; font-size: 11.5px; line-height: 20px; color: var(--grey); border: 1px solid var(--hair); }
+.guide__sp { flex: 1; }
+.guide__prev, .guide__next { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 14px; font-size: 14px; font-weight: 700; border: 1px solid var(--ink); }
+.guide__next { background: var(--ink); color: var(--paper); }
+.guide__prev[hidden], .guide__arrow[hidden] { display: none; }
+.guide__next:focus-visible { outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .guide { animation: guide-in 0.16s ease-out; }
+  @keyframes guide-in { from { opacity: 0; } to { opacity: 1; } }
+}
+/* the marks: frames, rings, leader lines — never in the way of a tap */
+.guide-marks { position: fixed; left: 0; top: 0; z-index: 34; pointer-events: none; overflow: visible; }
+.guide-marks rect, .guide-marks circle, .guide-marks polyline { fill: none; }
+.guide-marks__under { stroke: var(--paper); stroke-width: 5; stroke-linejoin: miter; }
+.guide-marks__frame { stroke: var(--ink); stroke-width: 2; }
+.guide-marks__lead { stroke-width: 4; }
+.guide-marks__line { stroke: var(--ink); stroke-width: 1.5; }
+.guide-marks__tick { stroke: var(--ink); stroke-width: 1.5; }
+.guide-marks__dash { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.guide-marks .guide-marks__node { fill: var(--ink); }
+
+/* 「사용법 다시 보기」: under the start panel's intro (wide screens); a row in the menu list (phones) */
+.start__howto { margin-top: 10px; }
+.start__howto__b { min-height: 32px; font-size: 13.5px; font-weight: 600; color: var(--ink); border-bottom: 1px solid var(--ink); }
+.howto__note:empty { display: none; }
+.howto__note .pend { margin: 6px 0 0; }
+.ldr__howto { display: none; }
+
+/* ---------- phones (≤ 600px, or ≤ 500px tall by touch) ---------- */
+@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
+  .guide { width: auto; max-width: calc(100vw - 16px); right: auto; padding: 14px 16px 12px; }
+  .guide--mobile { width: calc(100vw - 16px); }
+  .guide__kbd { display: none; }
+  .guide__t { font-size: 17px; }
+  .guide__b { font-size: 14px; line-height: 1.7; }
+  .guide__skip, .guide__prev, .guide__next { min-height: 44px; }
+  .start__howto { display: none; }
+  .ldr__howto { display: block; flex: none; border-bottom: 1px solid var(--rule); }
+  .ldr__howto__b { display: flex; align-items: center; gap: 4px; width: 100%; min-height: 44px; padding: 0 16px; font-size: 14.5px; font-weight: 700;
+    text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+  .ldr__howto .howto__note .pend { margin: 0 16px 10px; }
+}

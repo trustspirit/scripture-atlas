@@ -24,3 +24,20 @@ export function fitTo(map, coords, options = {}) {
   const opts = { padding: 60, maxZoom: 9, duration: 600, ...options };
   map.fitBounds(b, { ...opts, padding: relativePadding(map, opts.padding) });
 }
+
+/**
+ * Where `coord` [lng, lat] is on screen (viewport px, {x, y}), for UI that points at a place on the map (F5 the
+ * guide); null when it is not inside the map's box.
+ */
+export function screenPoint(map, coord) {
+  const box = map.getContainer().getBoundingClientRect();
+  const p = map.project(coord);
+  if (!(p.x >= 0 && p.y >= 0 && p.x <= box.width && p.y <= box.height)) return null;
+  return { x: box.left + p.x, y: box.top + p.y };
+}
+
+/** Calls `fn` while the camera moves; returns the function that stops it. */
+export function onMapMove(map, fn) {
+  map.on('move', fn);
+  return () => map.off('move', fn);
+}

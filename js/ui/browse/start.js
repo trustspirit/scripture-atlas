@@ -5,7 +5,7 @@ import { formatYear } from '../../core/commons.js';
 import { el } from '../dom.js';
 
 /** Returns {renderStart, example}; `example(q)` is a link that runs the search `q` (also under no results). */
-export function createStart({ ds, index, act, colById }) {
+export function createStart({ ds, index, act, colById, howto = null }) {
   // ---------- first-visit start panel (d1): what you can do here ----------
   const FEATURED = ['paul-journey-2', 'ot-exodus', 'dc-pioneer-trek', 'bom-lehi-arabia'];
   /** A search example (행 17, 나부, 시내 산): a link that runs it. */
@@ -26,6 +26,8 @@ export function createStart({ ds, index, act, colById }) {
     return [el('div', { class: 'start' }, [
       el('h2', { class: 'start__t', text: '경전의 장소와 여정을 지도에서 따라가 보세요' }),
       el('p', { class: 'start__p', text: `구약부터 교회 역사까지, 장소 ${nPlaces}곳과 여정 ${ds.journeys.length}개를 담았습니다.` }),
+      // F5 the first-visit guide again (wide screens; phones have it as a row in the menu list)
+      howto ? howto.link('start__howto') : null,
       el('ol', { class: 'ways' }, [
         el('li', { class: 'way' }, [
           el('h3', { class: 'way__t', text: '여정 따라가기' }),

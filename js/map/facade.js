@@ -6,7 +6,7 @@ export { createMap, setSatellite } from './map.js';
 export { setPlaces, setSelectedPlace, setPlaceFocus } from './places.js';
 export { onJourneyStopClick } from './events.js';
 export { setJourney, setJourneyBadges, setJourneyCurrent, setJourneyProgress, setJourneyTravel } from './journey.js';
-export { fitTo, relativePadding } from './camera.js';
+export { fitTo, relativePadding, screenPoint, onMapMove } from './camera.js';
 export { setCrossing, setPortal } from './bridge.js';
 export { setEraOverlay } from './eras.js';
 export { setTemples, setSelectedTemple, setPersonMarks } from './features.js'; // loaded on first use

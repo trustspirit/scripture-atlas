@@ -2,7 +2,7 @@
    drawer, bottom era ruler / journey player. Plate-white paper, blue-black engraving ink, hairline rules,
    double rules where a plate would have them, flat colour. Phones (≤ 600px, and short touch screens): map + one bottom sheet + the list drawer. */
 /* The stylesheets, in the order index.html links them — the cascade depends on it: frame, topbar, map, list,
-   cards, ruler, player, metrics, temple, person, schematic, sheet (the phone sheet resets every panel, so it follows their rules), pwa.
+   cards, ruler, player, metrics, temple, person, schematic, sheet (the phone sheet resets every panel, so it follows their rules), guide, pwa.
    Each file keeps its own tablet / phone blocks (tests/css.test.mjs). */
 /* The text font: Atlas Sans, the app's fixed subset of Pretendard (SIL OFL 1.1, fonts/OFL.txt; renamed, as the
    licence asks of a modified version), one variable file for weights 400–800 — every character of the data and the

@@ -14,7 +14,7 @@ const SEARCH_ICON = () => svg(18, 18, '0 0 18 18', [
   ['path', { d: 'M12 12l5 5', stroke: 'currentColor', 'stroke-width': 1.7 }],
 ], 'search__ic');
 /** 「목록」: three ruled lines, as an index page. */
-const LIST_ICON = () => svg(22, 22, '0 0 22 22', [
+export const LIST_ICON = () => svg(22, 22, '0 0 22 22', [
   ['path', { d: 'M3 6h16M3 11h16M3 16h16', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8 }],
 ], 'list-btn__ic');
 /**
