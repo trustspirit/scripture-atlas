@@ -1,0 +1,24 @@
+// The 「지형」 menu's switches the reader set (바탕 지도, 옛 경계 and its era, 성전), remembered between visits.
+// Pure: parsing what was stored and adding one choice to it; js/ui/prefs.js reads and writes the storage.
+
+export const LAYER_PREFS_KEY = 'scripture-atlas.layers.v1';
+
+const BOOL_KEYS = ['satellite', 'eras', 'temples'];
+
+/** The remembered switches in `raw` (the stored JSON text, or null) as a state patch; anything malformed is dropped. */
+export function readLayerPrefs(raw) {
+  let v;
+  try { v = JSON.parse(raw); } catch { return {}; }
+  if (!v || typeof v !== 'object' || Array.isArray(v)) return {};
+  const out = {};
+  for (const k of BOOL_KEYS) if (typeof v[k] === 'boolean') out[k] = v[k];
+  if (typeof v.eraChoice === 'string' && /^[a-z0-9-]{1,40}$/.test(v.eraChoice)) out.eraChoice = v.eraChoice;
+  return out;
+}
+
+/** The stored JSON text after the reader sets `key` to `value` (unknown keys and bad values leave it as it was). */
+export function withLayerPref(raw, key, value) {
+  const prefs = readLayerPrefs(raw);
+  if (BOOL_KEYS.includes(key) ? typeof value !== 'boolean' : key !== 'eraChoice' || typeof value !== 'string') return JSON.stringify(prefs);
+  return JSON.stringify(readLayerPrefs(JSON.stringify({ ...prefs, [key]: value })));
+}

@@ -16,6 +16,7 @@ import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
 import { el, moduleNote } from './ui/dom.js';
 import { openRowTo, rowStates, restoreRows } from './ui/collapse.js';
+import { loadLayerPrefs } from './ui/prefs.js';
 import { createLayers } from './ui/layers.js';
 import { surfacePatch } from './core/surface.js';
 import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
@@ -92,8 +93,8 @@ async function boot() {
   const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && !fromHash.selectedTempleId && !fromHash.selectedPersonId && fromHash.surface !== 'schematic';
   if (fromHash.selectedPersonId) docs.need(PEOPLE_FILE);
   const store = createStore(
-    // F4: the 「성전」 layer starts off (not remembered, as the other map switches), on for a #temple= link
-    { ...initialState(ds), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
+    // the 「지형」 menu's switches start as the reader last set them (js/ui/prefs.js); a #temple= link turns 성전 on
+    { ...initialState(ds), ...loadLayerPrefs(), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
     { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
   );
   const { act } = store;

@@ -3,6 +3,7 @@
 // A disclosure: the button toggles the panel; Escape or a click outside closes it.
 import { googleSatelliteUrl, formatYear } from '../core/commons.js';
 import { legendRows } from '../core/symbols.js';
+import { saveLayerPref } from './prefs.js';
 import { ERA_OVERLAY_URL, AUTO, activeEra } from '../core/overlays.js';
 import { symbolParts, SYMBOL_BOX } from '../core/glyphs.js';
 import { visibleTemples } from '../core/temples.js';
@@ -48,8 +49,8 @@ function eraSection({ store, map, index }) {
   const key = el('p', { class: 'legend__r era-key' }, [ERA_SWATCH(), el('span', { class: 'era-key__t' })]);
   const note = el('p', { class: 'legend__note era-note' });
   // a failed load stays on screen (switch off, notice kept) until the reader toggles the overlay again
-  box.addEventListener('change', () => { failed = false; act.setEras(box.checked); });
-  pick.addEventListener('change', () => act.setEraChoice(pick.value));
+  box.addEventListener('change', () => { failed = false; act.setEras(box.checked); saveLayerPref('eras', box.checked); });
+  pick.addEventListener('change', () => { act.setEraChoice(pick.value); saveLayerPref('eraChoice', pick.value); });
 
   let doc = null; // the loaded overlay file
   let loading = null;
@@ -124,7 +125,7 @@ function templeSection({ store, templesDoc }) {
   const box = el('input', { type: 'checkbox', class: 'layers__cb', id: 'temple-toggle' });
   const toggle = el('label', { class: 'layers__chk', for: 'temple-toggle' }, [box, symbolSvg('mtemple'), el('span', { text: '성전' })]);
   const note = el('p', { class: 'legend__note temple-note' });
-  box.addEventListener('change', () => act.setTemples(box.checked));
+  box.addEventListener('change', () => { act.setTemples(box.checked); saveLayerPref('temples', box.checked); });
   let last = '';
   function render(s) {
     box.checked = !!s.temples;
@@ -153,7 +154,7 @@ export function createLayers({ store, map, places, index, templesDoc = () => ({ 
   const btn = el('button', { class: 'layers__btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'layers-panel' }, [LAYERS_ICON(), label]);
   const terrainBtn = el('button', { class: 'layers__opt', type: 'button', 'data-sat': 'false', text: '지형' });
   const satBtn = el('button', { class: 'layers__opt', type: 'button', 'data-sat': 'true', text: '위성' });
-  for (const b of [terrainBtn, satBtn]) b.addEventListener('click', () => act.setSatellite(b.dataset.sat === 'true'));
+  for (const b of [terrainBtn, satBtn]) b.addEventListener('click', () => { const on = b.dataset.sat === 'true'; act.setSatellite(on); saveLayerPref('satellite', on); });
   // Opens Google's satellite view at the current map centre. MapLibre zoom uses 512px tiles, Google 256px: +1.
   const google = el('a', { class: 'layers__google', href: '#', target: '_blank', rel: 'noopener', text: '현재 위치를 Google 위성에서 열기 ↗' });
   const refresh = () => { const c = map.getCenter(); google.href = googleSatelliteUrl([c.lng, c.lat], map.getZoom() + 1); };
