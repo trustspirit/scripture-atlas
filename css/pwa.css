@@ -24,6 +24,6 @@
   background: var(--paper); border: 1px solid var(--ink); font-size: 13.5px; font-weight: 700; line-height: 1.4; }
 .map-offline[hidden] { display: none; }
 @media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
-  .update-bar { top: 60px; }
+  .update-bar { top: calc(50px + var(--sat) + 10px); } /* 10px under the fixed phone top bar (50px + --sat, topbar.css) */
 }
 [data-surface="schematic"] .map-offline { display: none; }

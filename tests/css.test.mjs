@@ -36,3 +36,14 @@ test('phones: the sheet puts the panels back in flow after their own rules, then
   assert.ok(reset > 0 && ruler > reset);
   for (const f of ['list', 'cards', 'ruler', 'player']) assert.ok(ORDER.indexOf(f) < ORDER.indexOf('sheet'));
 });
+
+test('the phone update bar clears the fixed top bar, notch included (--sat)', () => {
+  const PHONE = '@media (max-width: 600px), (max-height: 500px) and (pointer: coarse)';
+  const block = (css) => css.slice(css.indexOf(PHONE));
+  const topbar = block(read('css/topbar.css')).match(/#topbar \{[^}]*\bheight: calc\(50px \+ var\(--sat\)\)/);
+  assert.ok(topbar, 'phone #topbar is 50px + --sat tall');
+  const bar = block(read('css/pwa.css')).match(/\.update-bar \{ top: ([^;]+);/);
+  assert.ok(bar, 'phone .update-bar sets its top');
+  assert.match(bar[1], /var\(--sat\)/, 'the bar moves down with the safe-area inset');
+  assert.equal(bar[1], 'calc(50px + var(--sat) + 10px)');
+});
