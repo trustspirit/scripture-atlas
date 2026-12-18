@@ -126,8 +126,9 @@ function addPlaceLayers(map) {
       'text-justify': 'auto',
       'text-allow-overlap': false,
       'text-padding': 3,
-      // busier places claim their label spot first
-      'symbol-sort-key': ['-', 4, ['get', 'tier']],
+      // busier places claim their label spot first: by tier, then (within a tier) by linked items, so a quiet
+      // region or a place with only related events never hides a neighbour's name (변형의 산 next to 헤르몬)
+      'symbol-sort-key': ['-', ['-', 4, ['get', 'tier']], ['/', ['min', ['coalesce', ['get', 'n'], 0], 99], 100]],
     },
     // a solid halo in the sea colour: water lines and coasts never cross the glyphs (and it is barely seen on land)
     paint: LABEL_PAINT,

@@ -4,7 +4,7 @@
 const dist = (p, c) => Math.hypot(c.x - p.x, c.y - p.y);
 
 // Two candidates this close (px) count as the same distance: places drawn at one point (or nearly).
-const TIE_PX = 0.5;
+const TIE_PX = 1;
 
 /**
  * Id of the candidate closest to `point`, or null when there are none. On a tie (within TIE_PX) the candidate
