@@ -225,6 +225,19 @@ test('"30장" finds the hymn and opens its event card, scrolled to it, in that e
   assert.equal(r[0].meta, '30장 · A Poor Wayfaring Man of Grief · 카테지 · 순교');
 });
 
+test('"N장" / "N번" is a hymn number first: hymns before 「성도들」 "N권 N장"; titles keep the usual order', () => {
+  const d = { ...eraDs, saints: [...eraDs.saints, { id: 'saints-2-30', volume: 2, chapter: 30, titleKo: '서른째 장', year: [1844, 1844], placeIds: ['nauvoo'] }] };
+  const idx = buildIndex(d);
+  const kinds = (query) => searchResults(idx, d, st({ query })).map(x => `${x.type}:${x.id}`);
+  assert.deepEqual(kinds('30장'), ['hymn:wayfaring', 'saints:saints-2-30']);
+  assert.deepEqual(kinds('2권 30장'), ['saints:saints-2-30']);
+});
+
+test('an English-only hymn shows its English number in the row, not its title twice', () => {
+  const [r] = searchResults(buildIndex(eraDs), eraDs, st({ query: 'Adam-ondi' }));
+  assert.equal(r.meta, '영어 찬송가 49장 (한국어 찬송가에는 없음) · Adam-ondi-Ahman · 나부');
+});
+
 test('a hymn result follows the era filter: the first link that shows decides the card', () => {
   const idx = buildIndex(eraDs);
   const hit = (cols) => searchResults(idx, eraDs, st({ query: '128장', collections: new Set(cols) }))[0];

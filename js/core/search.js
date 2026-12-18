@@ -2,7 +2,7 @@
 // type badge per row, opened with ↑↓ and Enter. Pure, no DOM. Respects the scripture and era filters.
 // A hymn or 「성도들」 chapter is information on a card (Task 54): its row opens the card that holds it
 // (`placeId`), scrolled to it (`focus`), and carries that card's era colour.
-import { placeItems, includesAtBoundary, hymnNumber, hymnNumberKeys, listedOnItsOwn, linkedCount, placeCollection, hymnHost, saintsHost } from './query.js';
+import { placeItems, includesAtBoundary, hymnNumberLabel, hymnNumberKeys, listedOnItsOwn, linkedCount, placeCollection, hymnHost, saintsHost } from './query.js';
 import { formatYear } from './commons.js';
 import { normalizeQuery, refMatches } from './aliases.js';
 import { scriptureUrl } from './refs.js';
@@ -10,6 +10,7 @@ import { scriptureUrl } from './refs.js';
 export const RESULT_TYPES = ['place', 'journey', 'event', 'saints', 'hymn'];
 export const TYPE_KO = { place: '장소', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가' };
 
+const HYMN_NUMBER = /^\d+(장|번)$/;
 const inRange = (year, range) => !range || !year || (year[0] <= range[1] && year[1] >= range[0]);
 const has = (s, q) => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q);
 /** 0 when the title starts with the query (or a word in it does), 1 otherwise: prefix matches first. */
@@ -17,7 +18,7 @@ const rank = (title, q) => (String(title).toLowerCase().startsWith(q) || String(
 
 /**
  * Results for `state.query`: [{type, id, title, meta, collection, placeId?, journeyId?, url?, focus?}], places first,
- * then journeys, events, 「성도들」 chapters and hymns; within a type, titles that start with the query first.
+ * then journeys, events, 「성도들」 chapters and hymns (hymns before chapters for a bare "30장" / "1009번"); within a type, titles that start with the query first.
  */
 export function searchResults(index, ds, state, { limit = 40 } = {}) {
   const q = normalizeQuery(state.query);
@@ -82,17 +83,18 @@ export function searchResults(index, ds, state, { limit = 40 } = {}) {
     });
   }
   for (const h of ds.hymns || []) {
-    const no = hymnNumber(h);
     if (![h.titleKo, h.titleEn, ...hymnNumberKeys(h)].some(s => has(s, q))) continue;
     const host = hymnHost(index, h, state);
     if (!host) continue;
     out.hymn.push({
       type: 'hymn', id: h.id, placeId: host.placeId, url: h.url || null, title: h.titleKo,
-      meta: [no, h.titleEn, where(host)].filter(Boolean).join(' · '), collection: host.era, focus: { kind: 'hymn', id: h.id },
+      meta: [hymnNumberLabel(h), h.titleEn, where(host)].filter(Boolean).join(' · '), collection: host.era, focus: { kind: 'hymn', id: h.id },
     });
   }
   const list = [];
-  for (const t of RESULT_TYPES) {
+  // "30장" / "1009번" is a hymn number first: hymns before the 「성도들」 "N권 30장" chapters
+  const types = HYMN_NUMBER.test(q) ? RESULT_TYPES.filter(t => t !== 'saints').concat('saints') : RESULT_TYPES;
+  for (const t of types) {
     const xs = out[t].map((r, i) => ({ r, k: rank(r.title, q), i }));
     xs.sort((a, b) => a.k - b.k || a.i - b.i);
     list.push(...xs.map(x => x.r));
