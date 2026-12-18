@@ -296,10 +296,11 @@ async function boot() {
     const c = index.saintsById.get(f.id);
     return c ? `「성도들」 ${c.volume}권 ${c.chapter}장 「${c.titleKo}」` : '';
   };
-  function announce(name) {
+  function say(text) {
     const live = $('stage') && $('stage').querySelector(':scope > [role="status"]');
-    if (live && name) live.textContent = `${name}(으)로 이동했습니다`;
+    if (live && text) live.textContent = text;
   }
+  const announce = (name) => { if (name) say(`${name}(으)로 이동했습니다`); };
   function scrollCardTo(f) {
     const card = drawer.querySelector('.drawer__card');
     const target = card && card.querySelector(`[data-focus="${f.kind}:${CSS.escape(f.id)}"]`);
@@ -337,15 +338,17 @@ async function boot() {
   });
   // F4: a temple card takes the drawer when one is open (a place card and a temple card never show together)
   let lastTemple = null;
+  let saidTemple = null; // the temple card last announced
   function renderTempleDrawer(state) {
     const doc = templesDoc();
     const key = `${state.selectedTempleId}|${doc.status}`;
     if (key === lastTemple) return;
     lastTemple = key;
-    renderTempleCard(drawer, {
-      temple: doc.status === 'ready' ? templeOf(doc.data, state.selectedTempleId) : null,
-      doc, store, retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}),
-    });
+    const temple = doc.status === 'ready' ? templeOf(doc.data, state.selectedTempleId) : null;
+    renderTempleCard(drawer, { temple, doc, store, retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}) });
+    // the card opens far down the tab order (a search pick leaves the focus in the search box): said through
+    // the stage's live region once per temple (review M8; a person picked is said by its own, browse/person.js)
+    if (temple && saidTemple !== temple.id) { saidTemple = temple.id; say(`${temple.nameKo} 카드를 열었습니다`); }
     const card = drawer.querySelector('.drawer__card');
     if (card) card.scrollTop = 0;
     if (isMobile() && getSheet() === 'peek') setSheet('half');
@@ -353,6 +356,7 @@ async function boot() {
   function renderDrawer(state) {
     if (state.selectedTempleId && !state.selectedPlaceId) { lastDetail = null; renderTempleDrawer(state); return; }
     lastTemple = null;
+    saidTemple = null;
     // 'people': the names in the events' text become buttons once data/people.json is in (F3)
     const keys = DETAIL_KEYS.map(k => (k === 'detail' ? detailKey(cardFiles(state)) : k === 'people' ? peopleDoc().status : state[k]));
     if (lastDetail && keys.every((v, i) => v === lastDetail[i])) {
