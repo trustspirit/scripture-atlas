@@ -24,9 +24,41 @@ export function pickNearest(point, candidates) {
   return best ? best.id : null;
 }
 
-/** Number of distinct place ids within `radius` px of `point`. */
+/**
+ * Number of distinct place ids within `radius` px of `point`. A lifted temple of old (`lifted`) is not counted: it
+ * stands on its host place's point and belongs with it, so it never turns a tap on that place into a zoom (Task 66).
+ */
 export function countWithin(point, candidates, radius) {
-  return new Set(candidates.filter(c => dist(point, c) <= radius).map(c => c.id)).size;
+  return new Set(candidates.filter(c => !c.lifted && dist(point, c) <= radius).map(c => c.id)).size;
+}
+
+// ---- Task 66: a temple of old lifted above another place's point (js/map/places.js) ----
+/** The place symbols' icon-size by zoom (js/map/places.js: interpolate linear, 3 → 0.86, 8 → 1.08, clamped). */
+export const PLACE_ICON_SIZE = Object.freeze([[3, 0.86], [8, 1.08]]);
+/** The lift in icon units (js/map/places.js icon-offset [0, -LIFT]); MapLibre multiplies it by icon-size. */
+export const LIFT = 12;
+export function iconSizeAt(zoom) {
+  const [[z0, s0], [z1, s1]] = PLACE_ICON_SIZE;
+  if (zoom <= z0) return s0;
+  if (zoom >= z1) return s1;
+  return s0 + ((zoom - z0) / (z1 - z0)) * (s1 - s0);
+}
+/** How many px a lifted mark is drawn above its point at `zoom` (the icon-offset times the icon-size). */
+export const liftPx = (zoom) => LIFT * iconSizeAt(zoom);
+/**
+ * Whether a place with `liftz` (core/temples.js templeLiftZooms; 0: never) is lifted at map zoom `zoom`: below
+ * that zoom, as the map's step on whole zooms draws it (lifted while liftz > floor(zoom)).
+ */
+export const liftedAt = (liftz, zoom) => (Number(liftz) || 0) > Math.floor(zoom);
+
+/**
+ * A rendered place feature as a screen candidate ({id, x, y, w}): a lifted temple of old — its mark and its name
+ * alike — stands where its mark is drawn, `liftPx` above its point, and is marked `lifted`. So a tap on the host
+ * place's dot opens the host, and a tap on the temple's mark opens the temple.
+ */
+export function placeCandidate({ id, x, y, w = 0, liftz = 0 }, zoom) {
+  if (!liftedAt(liftz, zoom)) return { id, x, y, w };
+  return { id, x, y: y - liftPx(zoom), w, lifted: true };
 }
 
 /** A dense cluster (3+ places inside the tolerance) at a low zoom should zoom in, not select. */

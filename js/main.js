@@ -1,5 +1,5 @@
 import { loadCore, createDetailLoader, createDocLoader, lazyModule, retryModules, DATA_FILES, METRICS_FILE } from './core/load.js';
-import { TEMPLES_FILE, templeOf, templesNeeded, templeStandIns, layerTemples, oldTemplesOnMap, isOldTemple, liftedTemples } from './core/temples.js';
+import { TEMPLES_FILE, templeOf, templesNeeded, templeStandIns, layerTemples, oldTemplesOnMap, oldTempleMarks } from './core/temples.js';
 import { closesStacked } from './core/backstack.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
@@ -297,7 +297,8 @@ async function boot() {
   // ---------- map ----------
   // Task 66: the temples of old follow the 「성전」 switch and the open journey too, and step back for a rebuilt
   // temple of today the 「성전」 layer draws on their site (so the temples file's arrival counts)
-  const FILTER_KEYS = ['collections', 'yearRange', 'query', 'queryLive', 'temples', 'selectedJourneyId'];
+  // (and the open temple card: with a journey open, the 「성전」 layer keeps it drawn — core/temples.js journeyTemples)
+  const FILTER_KEYS = ['collections', 'yearRange', 'query', 'queryLive', 'temples', 'selectedJourneyId', 'selectedTempleId'];
   let lastFilters = null;
   function onPlaceClick(id) {
     act.placeFromMap(id);
@@ -316,14 +317,9 @@ async function boot() {
     lastFilters = filters;
     // after a search pick the query keeps filtering the list only: the picked place keeps its surroundings
     const mapped = visiblePlaces(index, ds, mapFilterState(state)).mapped;
-    const old = oldTemplesShown(state);
-    const shown = new Set(old.map(p => p.id));
-    const hidden = new Set(mapped.filter(p => isOldTemple(p) && !shown.has(p.id)).map(p => p.id));
-    // a temple on another drawn place's point stands just above it (with a journey open, above its stops)
     const stops = state.selectedJourneyId ? new Set((journeyOf(state.selectedJourneyId) || { placeIds: [] }).placeIds) : null;
-    const beside = mapped.filter(p => (stops ? stops.has(p.id) : !hidden.has(p.id)));
-    const lifted = liftedTemples(old, beside);
-    setPlaces(map, mapped, (id) => colorFor(id, state), onPlaceClick, tierOf, (id) => scores.get(id) || 0, { hidden, kept: state.selectedJourneyId ? shown : null, lifted });
+    const marks = oldTempleMarks(mapped, oldTemplesShown(state), stops);
+    setPlaces(map, mapped, (id) => colorFor(id, state), onPlaceClick, tierOf, (id) => scores.get(id) || 0, marks);
   }
   store.subscribe(renderMap);
   renderMap(store.get());

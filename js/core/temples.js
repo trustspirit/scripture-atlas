@@ -173,14 +173,44 @@ export function templeYearsLabel(p) {
 /** The card's line for a temple of scripture times (owner 12-18). */
 export const SCRIPTURE_TEMPLE_NOTE = '경전 시대의 성전입니다. 오늘날 예수 그리스도 후기 성도 교회의 성전이 아닙니다.';
 
-const LIFT_KM = 2;
+const EARTH_M = 40075016.686; // the equator, in metres
+const APART_PX = 24; // a temple's mark is lifted while it is nearer than this to another drawn place's point
+const ALWAYS = 99;
 /**
- * The temples of old in `shown` that stand on (or within LIFT_KM of) another place drawn now (`drawn`: the place
- * layer's places) — 커틀랜드 성전 on 커틀랜드's own point, the Mount Moriah temples on 모리아 산 by 예루살렘: the map
- * lifts their mark just above that point, so the city's dot and the temple both show (as the temple badge did).
+ * The zoom below which each temple of old in `temples` is lifted above its point (0: never): while another place
+ * drawn now (`drawn`, the place layer's) stands nearer than APART_PX on screen — 커틀랜드 성전 on 커틀랜드's own
+ * point (always), the Mount Moriah temples beside 예루살렘 (until about z13). Whole zooms: the map lifts a mark
+ * while liftz > floor(zoom) (core/pick.js liftedAt). MapLibre's 512 px tiles.
  */
-export function liftedTemples(shown, drawn) {
-  const ids = new Set((shown || []).map(p => p.id));
+export function templeLiftZooms(temples, drawn) {
+  const ids = new Set((temples || []).map(p => p.id));
   const others = (drawn || []).filter(p => !ids.has(p.id) && Array.isArray(p.coord));
-  return new Set((shown || []).filter(t => others.some(p => km(p.coord, t.coord) <= LIFT_KM)).map(t => t.id));
+  const out = new Map();
+  for (const t of temples || []) {
+    if (!Array.isArray(t.coord)) continue;
+    let z = 0;
+    for (const p of others) {
+      const m = km(p.coord, t.coord) * 1000;
+      if (m > 50000) continue;
+      const apart = m < 5 ? ALWAYS : Math.ceil(Math.log2((APART_PX * EARTH_M * Math.cos(t.coord[1] * Math.PI / 180)) / (512 * m)));
+      z = Math.max(z, Math.min(ALWAYS, apart));
+    }
+    if (z > 0) out.set(t.id, z);
+  }
+  return out;
+}
+
+/**
+ * What the place layer needs for the temples of old (js/main.js renderMap): `mapped` (visiblePlaces' mapped), `shown`
+ * (oldTemplesOnMap), `stops` (the open journey's stop ids, or null). {hidden: ids in the source but off the dot and
+ * name layers, kept: ids kept drawn while a journey is open, liftz: id → the zoom below which it is lifted}. The lift
+ * is worked out for every temple of old in `mapped`, shown or not, so one opened from the list is ringed where its
+ * mark stands; its neighbours are the places drawn now (with a journey open, its stops).
+ */
+export function oldTempleMarks(mapped, shown, stops = null) {
+  const on = new Set((shown || []).map(p => p.id));
+  const old = (mapped || []).filter(isOldTemple);
+  const hidden = new Set(old.filter(p => !on.has(p.id)).map(p => p.id));
+  const beside = (mapped || []).filter(p => !isOldTemple(p) && (stops ? stops.has(p.id) : true));
+  return { hidden, kept: stops ? on : null, liftz: templeLiftZooms(old, beside) };
 }

@@ -71,3 +71,34 @@ test('templeWins: a temple beside a place opens when it is the nearer mark', () 
   assert.equal(templeWins({ x: 0, y: 0 }, null, frankfurt), false);
   assert.equal(templeWins({ x: 0, y: 0 }, { x: 3, y: 0 }, []), true);
 });
+
+import { placeCandidate, liftPx, liftedAt, iconSizeAt } from '../js/core/pick.js';
+
+test('a lifted temple of old: its mark and its name are candidates where the mark is drawn (Task 66 review I1)', () => {
+  // 모리아 산's dot at (100, 100); 헤롯 성전 on the same point, lifted, both its mark and its name feature
+  const z = 14;
+  const cands = [
+    placeCandidate({ id: 'mount-moriah', x: 100, y: 100, w: 4 }, z),
+    placeCandidate({ id: 'herods-temple', x: 100, y: 100, w: 8, liftz: 99 }, z), // places-symbol
+    placeCandidate({ id: 'herods-temple', x: 100, y: 100, w: 8, liftz: 99 }, z), // places-lifted-label
+  ];
+  assert.equal(pickPlace({ x: 100, y: 101 }, cands, []), 'mount-moriah', 'a tap on the dot opens the mountain');
+  assert.equal(pickPlace({ x: 100, y: 100 - liftPx(z) }, cands, []), 'herods-temple', 'a tap on the mark opens the temple');
+  // not lifted from its liftz on: then it is an ordinary candidate on its point
+  assert.deepEqual(placeCandidate({ id: 't', x: 5, y: 5, w: 1, liftz: 12 }, 12.5), { id: 't', x: 5, y: 5, w: 1 });
+  assert.equal(placeCandidate({ id: 't', x: 5, y: 5, w: 1, liftz: 13 }, 12.5).y, 5 - liftPx(12.5));
+  // the lift is the icon offset (12) times the icon size at that zoom, as MapLibre draws it
+  assert.equal(liftPx(3), 12 * 0.86);
+  assert.equal(liftPx(8), 12 * 1.08);
+  assert.equal(liftPx(20), 12 * 1.08);
+  assert.ok(Math.abs(iconSizeAt(5.5) - 0.97) < 1e-9);
+  assert.ok(liftedAt(99, 22) && !liftedAt(0, 0) && liftedAt(13, 12.9) && !liftedAt(13, 13));
+});
+
+test('a lifted temple never makes a tap on its host a cluster zoom (review m7)', () => {
+  const host = { id: 'kirtland-oh', x: 100, y: 100 };
+  const temple = placeCandidate({ id: 'kirtland-temple', x: 100, y: 100, liftz: 99 }, 5);
+  const nb = { id: 'mentor', x: 108, y: 104 };
+  assert.equal(countWithin({ x: 100, y: 100 }, [host, temple, nb], 22), 2);
+  assert.ok(!shouldZoomIn({ x: 100, y: 100 }, [host, temple, nb], 22, 5));
+});

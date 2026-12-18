@@ -1,6 +1,7 @@
 // Place dots and names: the symbol and label layers, the selection (ring, emphasised name, the fallback
 // name when its own is not drawn) and the focus while a journey is open (places outside it hidden).
 import { symbolKey, labelClass, minZoomOf, labelRank } from '../core/symbols.js';
+import { LIFT, PLACE_ICON_SIZE } from '../core/pick.js';
 import { selectionPatch, fallbackFor, badgeSelection } from '../core/selection.js';
 import { reducedMotion } from '../env.js';
 import { PAPER, WATER, INK } from '../core/glyphs.js';
@@ -15,10 +16,10 @@ import { bindPlaceInteraction } from './events.js';
  * between places drawn at one point (core/pick.js) and orders names inside a tier (labelRank).
  * Task 66: `hidden` (ids) are in the source but leave the dot and name layers — a temple of old the 「성전」 switch or
  * the years leave out, so it still shows ringed when its card is open; `kept` (ids) stay drawn while a journey is
- * open (the temples of old core/temples.js oldTemplesOnMap keeps for it); `lifted` (ids) stand just above their
- * point, on another place's dot (core/temples.js liftedTemples).
+ * open (the temples of old core/temples.js oldTemplesOnMap keeps for it); `liftz` (id → zoom) are drawn just above
+ * their point, over another place's dot, below that zoom (core/temples.js templeLiftZooms) — mark, ring and name.
  */
-export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weightOf = () => 0, { hidden = null, kept = null, lifted = null } = {}) {
+export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weightOf = () => 0, { hidden = null, kept = null, liftz = null } = {}) {
   const data = {
     type: 'FeatureCollection',
     features: places.filter(p => p.coord).map(p => {
@@ -26,7 +27,7 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weig
       return {
         type: 'Feature',
         geometry: { type: 'Point', coordinates: p.coord },
-        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id), lk: labelRank(tier, weightOf(p.id), p.labelPriority === 'high'), off: hidden && hidden.has(p.id) ? 1 : 0, keep: kept && kept.has(p.id) ? 1 : 0, lift: lifted && lifted.has(p.id) ? 1 : 0 },
+        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id), lk: labelRank(tier, weightOf(p.id), p.labelPriority === 'high'), off: hidden && hidden.has(p.id) ? 1 : 0, keep: kept && kept.has(p.id) ? 1 : 0, liftz: (liftz && liftz.get(p.id)) || 0 },
       };
     }),
   };
@@ -48,8 +49,17 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weig
 // tile zoom), not opacity: a transparent name would still win collisions. The selection layers stay unfiltered.
 const IN_ZOOM = ['all', ['>=', ['zoom'], ['get', 'mz']], ['!=', ['get', 'off'], 1]];
 const PLACE_ICON = ['concat', 'atl:sym:', ['get', 'sym'], ':', ['get', 'color']];
-// a temple of old on another place's point stands above that point, its base at the top of the dot (Task 66)
-const ICON_OFFSET = ['case', ['==', ['get', 'lift'], 1], ['literal', [0, -12]], ['literal', [0, 0]]];
+// Task 66: a temple of old on another place's point stands above that point while they would overlap — below its
+// `liftz` (core/temples.js templeLiftZooms): a step on whole zooms, lifted while liftz > floor(zoom) (core/pick.js
+// liftedAt, which the hit-testing in events.js shares). The icon offset is in icon units (times icon-size); its name is
+// moved by the same px with text-translate (PLACE_ICON_SIZE), so mark and name always agree.
+const liftStep = (on, off) => ['step', ['zoom'], ['case', ['>', ['get', 'liftz'], 0], on, off],
+  ...Array.from({ length: 24 }, (_, i) => [i + 1, ['case', ['>', ['get', 'liftz'], i + 1], on, off]]).flat()];
+const ICON_OFFSET = liftStep(['literal', [0, -LIFT]], ['literal', [0, 0]]);
+const ICON_SIZE = ['interpolate', ['linear'], ['zoom'], ...PLACE_ICON_SIZE.flat()];
+// in filters ['zoom'] is the tile's whole zoom: the same test as the step above
+const LIFTED = ['>', ['get', 'liftz'], ['zoom']];
+const LIFT_TRANSLATE = ['interpolate', ['linear'], ['zoom'], ...PLACE_ICON_SIZE.flatMap(([z, k]) => [z, ['literal', [0, -LIFT * k]]])];
 const LABEL_COLOR = ['match', ['get', 'lab'], 'water', WATER, 'region', '#6B706F', INK];
 
 // Selection is feature-state only (core/selection.js): changing a filter or a layout property on a
@@ -82,6 +92,7 @@ function namesInRing(map, p, id) {
   return [...ids];
 }
 // Selected name: ink on a paper-white, wider halo. Paint only, so its glyphs, size and side stay put.
+const LABELS = ['places-label', 'places-lifted-label'];
 const LABEL_PAINT = {
   'text-color': ['case', SELECTED, INK, LABEL_COLOR],
   'text-halo-color': ['case', SELECTED, PAPER, SEA_HALO],
@@ -96,7 +107,7 @@ function addPlaceLayers(map) {
     id: 'places-symbol', type: 'symbol', source: 'places', filter: IN_ZOOM,
     layout: {
       'icon-image': PLACE_ICON,
-      'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.86, 8, 1.08],
+      'icon-size': ICON_SIZE,
       'icon-offset': ICON_OFFSET,
       'icon-allow-overlap': true,
       'icon-ignore-placement': true,
@@ -109,7 +120,7 @@ function addPlaceLayers(map) {
     id: 'places-selected-dot', type: 'symbol', source: 'places',
     layout: {
       'icon-image': PLACE_ICON,
-      'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.86, 8, 1.08],
+      'icon-size': ICON_SIZE,
       'icon-offset': ICON_OFFSET,
       'icon-allow-overlap': true,
       'icon-ignore-placement': true,
@@ -119,11 +130,11 @@ function addPlaceLayers(map) {
   // Selected place: a crosshair ring (d1), under its name. Every place has one; only the selected is opaque.
   map.addLayer({
     id: 'places-selected', type: 'symbol', source: 'places',
-    layout: { 'icon-image': 'atl:focus', 'icon-allow-overlap': true, 'icon-ignore-placement': true },
+    layout: { 'icon-image': 'atl:focus', 'icon-offset': ICON_OFFSET, 'icon-allow-overlap': true, 'icon-ignore-placement': true },
     paint: { 'icon-opacity': ['case', SELECTED, 1, 0] },
   });
   map.addLayer({
-    id: 'places-label', type: 'symbol', source: 'places', filter: IN_ZOOM,
+    id: 'places-label', type: 'symbol', source: 'places', filter: ['all', IN_ZOOM, ['!', LIFTED]],
     layout: {
       'text-field': ['get', 'nameKo'],
       'text-font': ['case', ['==', ['get', 'tier'], 3], ['literal', FONT_BOLD], ['literal', FONT]],
@@ -144,6 +155,29 @@ function addPlaceLayers(map) {
     // a solid halo in the sea colour: water lines and coasts never cross the glyphs (and it is barely seen on land)
     paint: LABEL_PAINT,
   });
+  // a lifted temple's name, moved up with its mark (Task 66)
+  map.addLayer({
+    id: 'places-lifted-label', type: 'symbol', source: 'places', filter: ['all', IN_ZOOM, LIFTED],
+    layout: {
+      'text-field': ['get', 'nameKo'],
+      'text-font': ['case', ['==', ['get', 'tier'], 3], ['literal', FONT_BOLD], ['literal', FONT]],
+      'text-size': ['interpolate', ['linear'], ['zoom'],
+        3, ['match', ['get', 'tier'], 3, 15, 2, 12.5, 12],
+        8, ['match', ['get', 'tier'], 3, 17, 2, 14, 13]],
+      'text-letter-spacing': ['match', ['get', 'lab'], 'region', 0.3, 'water', 0.08, 0],
+      'text-variable-anchor': ['left', 'right', 'top', 'bottom'],
+      'text-radial-offset': ['match', ['get', 'tier'], 3, 0.95, 2, 0.8, 0.7],
+      'text-justify': 'auto',
+      'text-allow-overlap': false,
+      'text-padding': 3,
+      // busier places claim their label spot first: by tier, then a hand-set labelPriority, then importance score
+      // (core/symbols.js labelRank), so a quiet region or a place with only related events never hides a
+      // neighbour's name
+      'symbol-sort-key': ['get', 'lk'],
+    },
+    // a solid halo in the sea colour: water lines and coasts never cross the glyphs (and it is barely seen on land)
+    paint: { ...LABEL_PAINT, 'text-translate': LIFT_TRANSLATE },
+  });
   // The selected place's name when its own label is not drawn (lost the collision, or, with a journey
   // open, no stop name of that place alone is drawn): larger and bold beside the crosshair, clear of a journey badge, always
   // shown. No label of that place is on screen when it shows, so nothing jumps. Its layout never changes
@@ -155,7 +189,7 @@ function addPlaceLayers(map) {
       'text-font': FONT_BOLD,
       'text-size': 18,
       'text-anchor': 'left',
-      'text-offset': [1.35, 0],
+      'text-offset': liftStep(['literal', [1.35, -0.7]], ['literal', [1.35, 0]]),
       'text-allow-overlap': true,
       'text-ignore-placement': true,
     },
@@ -231,7 +265,7 @@ function refreshFallbackNow(map) {
   let namesHidden = false;
   if (!journey) {
     // rendered symbol features are the placed ones (collision losers are left out)
-    placed = map.queryRenderedFeatures({ layers: ['places-label'], filter: ['==', ['get', 'id'], id] }).length > 0;
+    placed = map.queryRenderedFeatures({ layers: LABELS.filter(l => map.getLayer(l)), filter: ['==', ['get', 'id'], id] }).length > 0;
   } else if (!map.getLayer('journey-badge-label')) {
     namesHidden = true;
   } else if (onScreen) {
@@ -281,7 +315,7 @@ function applyFocus(map) {
     map.setPaintProperty('places-symbol', 'icon-opacity', ['case', ['in', ['get', 'id'], ['literal', half]], 0.5, 1]);
   }
   // Names of places outside the journey are hidden; stop names come from journey-badge-label.
-  map.setLayoutProperty('places-label', 'visibility', st.focus ? 'none' : 'visible');
+  for (const l of LABELS) if (map.getLayer(l)) map.setLayoutProperty(l, 'visibility', st.focus ? 'none' : 'visible');
   refreshFallback(map);
 }
 

@@ -1,15 +1,15 @@
 // Pointer events on the map: hover cursor and clicks on place dots and names (with a tolerance and a
 // zoom-in for dense clusters), numbered journey stops and the Book of Mormon portal.
-import { pickPlace, shouldZoomIn, templeWins } from '../core/pick.js';
+import { pickPlace, shouldZoomIn, templeWins, placeCandidate } from '../core/pick.js';
 import { coarsePointer } from '../env.js';
 import { stateOf } from './state.js';
 import { portalAt, portalState } from './bridge.js';
 import { TEMPLE_LAYERS, PERSON_LAYERS } from './state.js';
 
-const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-selected-label'];
+const PLACE_LAYERS = ['places-symbol', 'places-label', 'places-lifted-label', 'places-selected-label'];
 // The fallback name layer holds an invisible name for every place; only a shown one is a hit.
 const shownHit = (f) => (f.layer.id !== 'places-selected-label' || !!(f.state && f.state.selected && f.state.fallback))
-  && !(f.layer.id === 'places-label' && f.state && f.state.inRing);
+  && !((f.layer.id === 'places-label' || f.layer.id === 'places-lifted-label') && f.state && f.state.inRing);
 const TOL_MOUSE = 12;
 const TOL_TOUCH = 22;
 const CLUSTER_ZOOM_STEP = 2;
@@ -18,18 +18,16 @@ const isTouch = (e) =>
   (e.originalEvent && e.originalEvent.pointerType === 'touch') ||
   coarsePointer();
 
-const LIFT_PX = 12; // js/map/places.js ICON_OFFSET
-
-/** Rendered place features (dots and labels) within `tol` px of `point`, as screen-space candidates. */
+/** Rendered place features (dots and labels) within `tol` px of `point`, as screen-space candidates; a lifted temple
+ * of old, mark and name, where its mark is drawn (core/pick.js placeCandidate). */
 function candidatesAt(map, point, tol) {
   const box = [[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]];
   const layers = PLACE_LAYERS.filter(id => map.getLayer(id));
   if (!layers.length) return [];
+  const zoom = map.getZoom();
   return map.queryRenderedFeatures(box, { layers }).filter(shownHit).map(f => {
     const p = map.project(f.geometry.coordinates);
-    // a lifted temple of old (js/map/places.js ICON_OFFSET) is drawn above its point: its mark is where it is hit
-    const up = f.layer.id === 'places-symbol' && f.properties.lift === 1 ? LIFT_PX : 0;
-    return { id: f.properties.id, x: p.x, y: p.y - up, w: f.properties.n || 0 };
+    return placeCandidate({ id: f.properties.id, x: p.x, y: p.y, w: f.properties.n || 0, liftz: f.properties.liftz || 0 }, zoom);
   });
 }
 
@@ -99,7 +97,7 @@ const JOURNEY_BADGE_LAYERS = ['journey-badge', 'journey-badge-label'];
 const badgeAt = (map, point, tol) => nearestFeature(map, point, tol, JOURNEY_BADGE_LAYERS);
 const personBadgeAt = (map, point, tol) => nearestFeature(map, point, tol, PERSON_LAYERS);
 
-const LABEL_LAYERS = ['places-selected-label', 'places-label'];
+const LABEL_LAYERS = ['places-selected-label', 'places-label', 'places-lifted-label'];
 
 /** Ids of place labels drawn exactly under `point` (1px box), topmost first. */
 function labelsAt(map, point) {

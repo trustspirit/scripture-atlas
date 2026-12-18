@@ -77,7 +77,7 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
 /**
  * The 「성전」 layer on the map: data/temples.json is fetched the first time it is needed (the layer on, a temple
  * card open, the search in use), then the temples the ruler's range reaches are drawn while the layer is on,
- * the open one ringed. Like the satellite and era switches, it is not remembered between visits. A temple picked from the search or a link
+ * the open one ringed. It starts on, as the reader last set it (js/ui/prefs.js). A temple picked from the search or a link
  * brings it into view (`show(temple)`), one tapped on the map does not; an unknown id closes its card once the file is in.
  * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path; `standIns(state)`: the temples a
  * temple-place drawn on the map now already marks (core/temples.js templeStandIns), left off the layer.

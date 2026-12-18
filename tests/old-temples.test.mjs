@@ -33,7 +33,7 @@ test('on disk: the five temples of old, their years and their glyphs', () => {
   assert.deepEqual(by('zerubbabels-temple').years, [-515, -17]);
   assert.deepEqual(by('herods-temple').years, [-17, 70]);
   assert.deepEqual(by('kirtland-temple').years, [1836, null]);
-  assert.deepEqual(by('nauvoo-temple-1846').years, [1846, 1848]);
+  assert.deepEqual(by('nauvoo-temple-1846').years, [1845, 1848]); // in use for the ordinances from December 1845 (review m5)
   // the three on Mount Moriah stand there one after another, on its point
   for (const id of ['solomons-temple', 'zerubbabels-temple', 'herods-temple']) assert.deepEqual(by(id).coord, by('mount-moriah').coord, id);
   // scripture times: their own glyph; the restored Church's: the temple outline
@@ -62,6 +62,8 @@ test('visibility: the 「성전」 switch, the years, the collections', () => {
   assert.deepEqual(shown(on([1835, 1835])), []);
   assert.deepEqual(shown(on([1840, 1840])), ['kirtland-temple']);
   assert.deepEqual(shown(on([1846, 1846])), ['kirtland-temple', 'nauvoo-temple-1846']);
+  assert.deepEqual(shown(on([1845, 1845])), ['kirtland-temple', 'nauvoo-temple-1846']);
+  assert.deepEqual(shown(on([1844, 1844])), ['kirtland-temple']);
   assert.deepEqual(shown(on([1900, 1900])), ['kirtland-temple']);
   assert.deepEqual(shown(on([30, 30], { collections: new Set(['ot']) })), []);
   assert.deepEqual(shown(on([-700, -700], { collections: new Set(['ot']) })), ['solomons-temple']);
@@ -136,11 +138,25 @@ test('the temple events moved to the temples, and their city or mountain still l
   assert.equal(index.eventById.get('return-temple-foundation').placeId, 'jerusalem');
 });
 
-test('a temple of old on another drawn place\'s point is lifted above it', async () => {
-  const { liftedTemples } = await import('../js/core/temples.js');
+test('the lift: a temple of old on another drawn place\'s point is lifted while they would overlap', async () => {
+  const { templeLiftZooms, oldTempleMarks } = await import('../js/core/temples.js');
   const by = (id) => index.placeById.get(id);
-  assert.deepEqual([...liftedTemples([by('kirtland-temple')], [by('kirtland-oh'), by('kirtland-temple')])], ['kirtland-temple']);
-  assert.deepEqual([...liftedTemples([by('herods-temple')], [by('jerusalem')])], ['herods-temple']);
-  assert.deepEqual([...liftedTemples([by('herods-temple')], [by('babylon')])], []);
-  assert.deepEqual([...liftedTemples([], [by('jerusalem')])], []);
+  // on the very point: always; beside 예루살렘 (~350 m): until about z12–13; far: never
+  assert.equal(templeLiftZooms([by('kirtland-temple')], [by('kirtland-oh')]).get('kirtland-temple'), 99);
+  assert.equal(templeLiftZooms([by('herods-temple')], [by('mount-moriah')]).get('herods-temple'), 99);
+  const jz = templeLiftZooms([by('herods-temple')], [by('jerusalem')]).get('herods-temple');
+  assert.ok(jz >= 11 && jz <= 14, String(jz));
+  assert.equal(templeLiftZooms([by('herods-temple')], [by('babylon')]).size, 0);
+  // the marks for the place layer: hidden, kept with a journey, and a lift for every temple of old (shown or not)
+  const mapped = [by('jerusalem'), by('mount-moriah'), by('solomons-temple'), by('herods-temple'), by('kirtland-oh'), by('kirtland-temple')];
+  const m = oldTempleMarks(mapped, [by('herods-temple')]);
+  assert.deepEqual([...m.hidden].sort(), ['kirtland-temple', 'solomons-temple']);
+  assert.equal(m.kept, null);
+  assert.equal(m.liftz.get('solomons-temple'), 99, 'a hidden one, opened from the list, is ringed where its mark stands');
+  assert.equal(m.liftz.get('kirtland-temple'), 99);
+  // with a journey open only its stops count as neighbours
+  const j = oldTempleMarks(mapped, [by('herods-temple')], new Set(['jerusalem']));
+  assert.deepEqual([...j.kept], ['herods-temple']);
+  assert.ok(j.liftz.get('herods-temple') < 99);
+  assert.equal(j.liftz.get('kirtland-temple'), undefined);
 });
