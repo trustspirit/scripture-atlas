@@ -112,3 +112,11 @@ test('churchPhotoUrl: the Church IIIF image at a width; anything else null', asy
   assert.equal(churchPhotoUrl('https://example.com/imgs/abc/full/800%2C/0/default', 500), null);
   assert.equal(churchPhotoUrl(undefined, 500), null);
 });
+
+test('churchPhotoWidths: never past 960 (the host refuses to upscale), then smaller ones to fall back to (review M1)', async () => {
+  const { churchPhotoWidths } = await import('../js/core/commons.js');
+  assert.deepEqual(churchPhotoWidths(1280), [960, 500, 330]);
+  assert.deepEqual(churchPhotoWidths(960), [960, 500, 330]);
+  assert.deepEqual(churchPhotoWidths(500), [500, 330]);
+  assert.deepEqual(churchPhotoWidths(330), [330]);
+});

@@ -15,10 +15,13 @@ export function templeInRange(temple, yearRange) {
 
 /**
  * The temples a place of kind "temple" stands for (its `templeId`: new-zealand-temple, st-george-ut …): the
- * same building at the same coordinate, already a marker of its own. The 「성전」 layer leaves them out.
+ * same building at the same coordinate, a marker of its own. `places`: the places the map draws now (js/main.js
+ * passes core/query.js visiblePlaces(…mapFilterState(state)).mapped, the place layer's own list), so a temple
+ * whose stand-in the filters or the ruler hide keeps its own marker. `keepId`, the open temple card's temple, is
+ * never a stand-in: the layer draws it, ringed, so the card always has something marked on the map.
  */
-export function templeStandIns(places) {
-  return new Set((places || []).filter(p => p.kind === 'temple' && p.templeId && Array.isArray(p.coord)).map(p => p.templeId));
+export function templeStandIns(places, keepId = null) {
+  return new Set((places || []).filter(p => p.kind === 'temple' && p.templeId && Array.isArray(p.coord) && p.templeId !== keepId).map(p => p.templeId));
 }
 
 /**
@@ -28,6 +31,17 @@ export function templeStandIns(places) {
 export function visibleTemples(doc, yearRange, skip = null) {
   const all = (doc && doc.temples) || [];
   return all.filter(t => Array.isArray(t.coord) && templeInRange(t, yearRange) && !(skip && skip.has(t.id)));
+}
+
+/**
+ * What the 「성전」 layer draws for state `s` ({temples, yearRange, selectedTempleId}): nothing while it is off or
+ * the file is not in; with a journey open (`journey`, as journeyTemples takes it) that journey's temples, else
+ * the ruler's; never one in `skip` (templeStandIns of the places drawn).
+ */
+export function layerTemples(doc, s, { journey = null, skip = null } = {}) {
+  if (!s.temples || !doc) return [];
+  const list = journey ? journeyTemples(doc, journey, s.selectedTempleId) : visibleTemples(doc, s.yearRange);
+  return skip ? list.filter(t => !skip.has(t.id)) : list;
 }
 
 const NEAR_STOP_KM = 30;
@@ -61,6 +75,19 @@ export function dedicationLabel(date) {
 
 /** A temple closed for renovation (status "renovation"; operating temples have no status). */
 export const isRenovating = (t) => !!t && t.status === 'renovation';
+
+/**
+ * The temple card's source line for its coordinate check (`sources.coord`, `coordCheck`): what Church News'
+ * coordinate was compared with, exactly — a building outline, a point or a site boundary in OpenStreetMap, or
+ * the temple's Wikidata coordinate. Null for a temple with no second source.
+ */
+export function coordCheckLabel(t) {
+  const url = t && t.sources && t.sources.coord;
+  if (typeof url !== 'string') return null;
+  if (/wikidata\.org/.test(url)) return '좌표 · Wikidata: 성전 항목의 좌표와 대조';
+  const [what, and] = { building: ['건물 윤곽', '과'], point: ['성전 지점', '과'], site: ['부지 경계', '와'] }[t.coordCheck] || ['위치', '와'];
+  return t.coordSource === 'churchnews' ? `좌표 · OpenStreetMap: ${what}${and} 대조` : `좌표 · OpenStreetMap: ${what}`;
+}
 
 /** The card's note for a temple closed for renovation. */
 export const RENOVATION_LABEL = '개보수 중';

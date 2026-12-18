@@ -3,9 +3,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { templeInRange, visibleTemples, templeStandIns, templeOf, dedicationLabel, isRenovating, matchTemples, TEMPLES_FILE } from '../js/core/temples.js';
+import { fileURLToPath } from 'node:url';
+import { templeInRange, visibleTemples, templeStandIns, layerTemples, journeyTemples, coordCheckLabel, templeOf, dedicationLabel, isRenovating, matchTemples, TEMPLES_FILE } from '../js/core/temples.js';
 import { searchResults, TEMPLE_QUOTA, OTHER_QUOTA } from '../js/core/search.js';
-import { buildIndex } from '../js/core/query.js';
+import { buildIndex, visiblePlaces, mapFilterState } from '../js/core/query.js';
+import { initialState } from '../js/ui/state.js';
 import { createDocLoader } from '../js/core/load.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
@@ -33,6 +35,60 @@ test('a temple a temple-place stands for is left off the layer (no second marker
   assert.deepEqual([...skip], ['a']);
   assert.deepEqual(visibleTemples({ temples: [T('a'), T('b'), T('c')] }, null, skip).map(t => t.id), ['b', 'c']);
   assert.deepEqual(visibleTemples({ temples: [T('a'), T('b')] }, null).map(t => t.id), ['a', 'b']);
+});
+
+test('the open temple is never a stand-in: the layer draws it, ringed (review I1)', () => {
+  const places = [{ id: 'nz', kind: 'temple', templeId: 'a', coord: [0, 0] }, { id: 'sg', kind: 'temple', templeId: 'b', coord: [1, 1] }];
+  assert.deepEqual([...templeStandIns(places, 'a')], ['b']);
+  assert.deepEqual([...templeStandIns(places, null)], ['a', 'b']);
+});
+
+test('layerTemples: off, the ruler, a journey; the stand-ins left out of either (review I1, M4)', () => {
+  const T = (id, year, coord = [0, 0]) => ({ id, coord, dedicated: { year } });
+  const d = { temples: [T('a', 1900), T('b', 1950), T('c', 2000), T('far', 1900, [50, 50])] };
+  const on = { temples: true, yearRange: null, selectedTempleId: null };
+  assert.deepEqual(layerTemples(d, { ...on, temples: false }), []);
+  assert.deepEqual(layerTemples(null, on), []);
+  assert.deepEqual(layerTemples(d, { ...on, yearRange: [1800, 1960] }, { skip: new Set(['a']) }).map(t => t.id), ['b', 'far']);
+  // a journey open: its own temples (dedicated by its end, near a stop), the stand-ins still left out
+  const journey = { year: [1940, 1960], coords: [[0, 0]] };
+  assert.deepEqual(layerTemples(d, on, { journey }).map(t => t.id), ['a', 'b']);
+  assert.deepEqual(layerTemples(d, on, { journey, skip: new Set(['a']) }).map(t => t.id), ['b']);
+  // the open temple stays with the journey (journeyTemples keepId); its stand-in set never holds it
+  assert.deepEqual(layerTemples(d, { ...on, selectedTempleId: 'c' }, { journey, skip: templeStandIns([{ kind: 'temple', templeId: 'c', coord: [0, 0] }], 'c') }).map(t => t.id), ['a', 'b', 'c']);
+  assert.deepEqual(journeyTemples(d, journey).map(t => t.id), ['a', 'b']);
+});
+
+test('on the data: a modern ruler range hides the temple-places, so St. George and Manti draw their own markers (review I1)', () => {
+  const ds = loadAllFromDisk(fileURLToPath(new URL('..', import.meta.url)));
+  const index = buildIndex(ds);
+  const base = initialState(ds);
+  const layer = (state) => {
+    const s = { ...state, temples: true };
+    const skip = templeStandIns(visiblePlaces(index, ds, mapFilterState(s)).mapped, s.selectedTempleId);
+    return layerTemples(doc, s, { skip }).map(t => t.id);
+  };
+  // every scripture on, no range: the seven temple-places are drawn, their temples are not
+  const all = layer(base);
+  for (const id of ['st-george-utah', 'manti-utah', 'idaho-falls-idaho', 'bern-switzerland', 'hamilton-new-zealand', 'manila-philippines', 'jordan-river-utah']) assert.ok(!all.includes(id), id);
+  assert.equal(all.length, doc.temples.length - 7);
+  // 1990–2025: the places' events are earlier, so the places go and the temples come back
+  const modern = layer({ ...base, yearRange: [1990, 2025] });
+  for (const id of ['st-george-utah', 'manti-utah', 'idaho-falls-idaho', 'bern-switzerland', 'hamilton-new-zealand']) assert.ok(modern.includes(id), id);
+  // the Book of Mormon alone: no temple-place drawn, every temple drawn
+  assert.equal(layer({ ...base, collections: new Set(['bom']) }).length, doc.temples.length);
+  // the open temple's card: drawn (ringed) even while its place is
+  assert.ok(layer({ ...base, selectedTempleId: 'st-george-utah' }).includes('st-george-utah'));
+});
+
+test('coordCheckLabel says what Church News was compared with (review M5)', () => {
+  const t = (coordCheck, url = 'https://www.openstreetmap.org/way/1') => ({ coordSource: 'churchnews', coordCheck, sources: { coord: url } });
+  assert.equal(coordCheckLabel(t('building')), '좌표 · OpenStreetMap: 건물 윤곽과 대조');
+  assert.equal(coordCheckLabel(t('point', 'https://www.openstreetmap.org/node/1')), '좌표 · OpenStreetMap: 성전 지점과 대조');
+  assert.equal(coordCheckLabel(t('site')), '좌표 · OpenStreetMap: 부지 경계와 대조');
+  assert.equal(coordCheckLabel(t('point', 'https://www.wikidata.org/wiki/Q1')), '좌표 · Wikidata: 성전 항목의 좌표와 대조');
+  assert.equal(coordCheckLabel({ coordSource: 'churchnews', sources: {} }), null);
+  assert.equal(coordCheckLabel(doc.temples.find(x => x.id === 'modesto-california')), '좌표 · OpenStreetMap: 부지 경계와 대조');
 });
 
 test('year filter on the data: none in a scripture-era view; St. George first; renovations shown', () => {

@@ -45,8 +45,10 @@ class FakeEl {
   getAttribute(k) { return k in this.attrs ? this.attrs[k] : null; }
   hasAttribute(k) { return k in this.attrs; }
   removeAttribute(k) { delete this.attrs[k]; }
-  addEventListener() {}
+  // listeners are kept so a test can fire one (`dispatch('error')`); nothing else dispatches events
+  addEventListener(type, fn) { (this._on ||= {})[type] = [...((this._on || {})[type] || []), fn]; }
   removeEventListener() {}
+  dispatch(type) { for (const fn of (this._on && this._on[type]) || []) fn({ type, target: this }); }
   getBoundingClientRect() { return { top: 0, left: 0, right: 0, bottom: 0, width: 0, height: 0 }; }
   scrollTo() {}
   scrollBy() {}

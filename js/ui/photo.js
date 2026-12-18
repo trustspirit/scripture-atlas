@@ -1,4 +1,4 @@
-import { commonsInfoUrl, thumbFromInfo, commonsPageUrl, photoWidth, commonsDirectThumb, churchPhotoUrl } from '../core/commons.js';
+import { commonsInfoUrl, thumbFromInfo, commonsPageUrl, photoWidth, commonsDirectThumb, churchPhotoUrl, churchPhotoWidths } from '../core/commons.js';
 import { el } from './dom.js';
 
 const RATIO = { wide: [3, 2], square: [1, 1] };
@@ -64,6 +64,23 @@ export function photoFigure(photo, { frameWidth = 440, shape = 'wide', caption =
   return el('figure', { class: `ph ph--${shape} ${cls}`.trim(), 'data-file': photo.file }, [frame, cap]);
 }
 
+/** After `tried` failed loads of `srcs` (largest first): the next URL to try, or null (hide the figure). */
+export function churchFallback(srcs, tried) {
+  return tried < srcs.length ? srcs[tried] : null;
+}
+
+/**
+ * The figure already in `root` that shows `photo` (same file, same caption, so the same credit too), to be kept
+ * across a redraw rather than faded in again; null otherwise (a place card's figure of a file its temple card
+ * also shows has a caption of its own: the temple card builds its own, task 65 review M2).
+ */
+export function keptFigure(root, photo) {
+  if (!photo) return null;
+  const key = photo.file || photo.url;
+  return [...root.querySelectorAll('.pc-photo')].find(f => f.dataset.file === key
+    && ((f.querySelector('.ph__caption') || {}).textContent || '') === (photo.caption || '')) || null;
+}
+
 /**
  * A temple with no free photo on Commons shows the Church's own (data/temples.json `source: "church"`; owner
  * ruling 12-18): the picture on the temple's page, loaded straight from the Church's image host (no CORS
@@ -74,8 +91,8 @@ export function photoFigure(photo, { frameWidth = 440, shape = 'wide', caption =
 function churchFigure(photo, { frameWidth, shape, caption, cls, priority }) {
   const [rw, rh] = RATIO[shape] || RATIO.wide;
   const w = photoWidth(frameWidth, window.devicePixelRatio || 1);
-  const src = churchPhotoUrl(photo.url, w);
-  if (!src) return null;
+  const srcs = churchPhotoWidths(w).map(x => churchPhotoUrl(photo.url, x));
+  if (!srcs[0]) return null;
   const img = el('img', {
     class: 'ph__img',
     width: String(w), height: String(Math.round((w * rh) / rw)),
@@ -98,7 +115,12 @@ function churchFigure(photo, { frameWidth, shape, caption, cls, priority }) {
     : null;
   const fig = el('figure', { class: `ph ph--${shape} ${cls}`.trim(), 'data-file': photo.url }, [frame, cap]);
   img.addEventListener('load', () => { frame.dataset.state = 'loaded'; });
-  img.addEventListener('error', () => { fig.hidden = true; });
-  img.src = src;
+  // a width the host refuses: the next smaller one; when none loads, the figure goes (churchFallback)
+  let tried = 0;
+  img.addEventListener('error', () => {
+    const next = churchFallback(srcs, ++tried);
+    if (next) img.src = next; else fig.hidden = true;
+  });
+  img.src = srcs[0];
   return fig;
 }

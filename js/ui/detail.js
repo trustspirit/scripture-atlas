@@ -5,7 +5,7 @@ import { collectSources } from '../core/sources.js';
 import { el, refEl, detailNote } from './dom.js';
 import { relatedPlacesEl } from './related.js';
 import { sourceGroupsEl } from './sources.js';
-import { photoFigure } from './photo.js';
+import { photoFigure, keptFigure } from './photo.js';
 import { icon } from './icons.js';
 import { isMobile } from '../env.js';
 import { relationsOf, nodeOf, unplacedOf } from '../core/schematic.js';
@@ -245,7 +245,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const place = index.placeById.get(placeId);
   // the same photo already shown (the card is filled in as its detail arrives): keep it, no second fade
   const hero = place && place.photos && place.photos[0];
-  const kept = hero ? [...root.querySelectorAll('.pc-photo')].find(f => f.dataset.file === hero.file) : null;
+  const kept = keptFigure(root, hero);
   root.textContent = '';
   if (!place) return;
   const state = store.get();

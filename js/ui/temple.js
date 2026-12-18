@@ -3,24 +3,17 @@
 // card's hero (Wikimedia Commons, free licences only; where Commons has no photo verified to show it, the
 // Church's own from the temple's page, hotlinked: js/ui/photo.js churchFigure), its dedication (date, by whom), where it is, and the Church's own page for it. The model
 // is js/core/temples.js; the card is drawn by js/main.js whenever `selectedTempleId` is set.
-import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, visibleTemples, journeyTemples, templeOf, templesNeeded } from '../core/temples.js';
+import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, layerTemples, coordCheckLabel, templeOf, templesNeeded } from '../core/temples.js';
 import { setTemples, setSelectedTemple } from '../map/facade.js';
 import { googleMapsUrl } from '../core/commons.js';
 import { formatCoord } from '../core/placefacts.js';
 import { drawerBar } from './detail.js';
-import { photoFigure } from './photo.js';
+import { photoFigure, keptFigure } from './photo.js';
 import { isMobile } from '../env.js';
 import { sourceGroupsEl } from './sources.js';
 import { el, detailNote } from './dom.js';
 
 const link = (label, url, cls = 'link') => el('a', { class: cls, href: url, target: '_blank', rel: 'noopener', text: label });
-// `sources.coord`: the building in OpenStreetMap (or the temple's Wikidata item) its coordinate was checked
-// against — Church News' own (`coordSource` "churchnews") within ~150 m of it — or, when Church News was
-// farther off, taken from (`coordSource` "osm" / "wikidata")
-function coordSourceLabel(temple) {
-  const where = /openstreetmap\.org/.test(temple.sources.coord) ? 'OpenStreetMap' : 'Wikidata';
-  return temple.coordSource === 'churchnews' ? `좌표 · ${where}: 건물 위치와 대조` : `좌표 · ${where}: 건물 위치`;
-}
 const row = (k, v) => [el('dt', { text: k }), el('dd', {}, v)];
 
 /**
@@ -29,9 +22,10 @@ const row = (k, v) => [el('dt', { text: k }), el('dd', {}, v)];
  */
 export function renderTempleCard(root, { temple, doc, store, retry }) {
   const { act } = store;
-  // the same photo already shown (the file arrived again, a retry): keep it, no second fade
+  // the same photo already shown with the same caption (the file arrived again, a retry): kept, no second
+  // fade; a place card's figure of the same file (a temple-place) has its own caption, so it is built anew
   const hero = temple && temple.photos && temple.photos[0];
-  const kept = hero ? [...root.querySelectorAll('.pc-photo')].find(f => f.dataset.file === (hero.file || hero.url)) : null;
+  const kept = keptFigure(root, hero);
   root.textContent = '';
   const bar = drawerBar('성전', null, () => act.closeTemple(), '성전 카드 닫기');
   bar.classList.add('tc-bar');
@@ -70,7 +64,7 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
     { label: `${TEMPLE_PAGE_LABEL}: ${temple.nameKo}`, url: temple.url },
     ...(temple.sources && /^https:\/\//.test(temple.sources.dedicatedBy || '') ? [{ label: '기타 · Church News 성전 연감 (헌납자)', url: temple.sources.dedicatedBy }] : []),
     ...(temple.sources && /^https:\/\//.test(temple.sources.dedicatedByNameKo || '') ? [{ label: '교회 · 헌납자 한국어 표기', url: temple.sources.dedicatedByNameKo }] : []),
-    ...(temple.sources && /^https:\/\//.test(temple.sources.coord || '') ? [{ label: coordSourceLabel(temple), url: temple.sources.coord }] : []),
+    ...(temple.sources && /^https:\/\//.test(temple.sources.coord || '') ? [{ label: coordCheckLabel(temple), url: temple.sources.coord }] : []),
   ];
   const src = sourceGroupsEl(sources);
   const card = el('div', { class: 'drawer__card tc' }, [
@@ -85,10 +79,10 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
  * card open, the search in use), then the temples the ruler's range reaches are drawn while the layer is on,
  * the open one ringed. Like the satellite and era switches, it is not remembered between visits. A temple picked from the search or a link
  * brings it into view (`show(temple)`), one tapped on the map does not; an unknown id closes its card once the file is in.
- * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path; `skip`: the ids of the temples a
- * temple-place already marks (core/temples.js templeStandIns), left off the layer.
+ * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path; `standIns(state)`: the temples a
+ * temple-place drawn on the map now already marks (core/temples.js templeStandIns), left off the layer.
  */
-export function mountTempleLayer({ store, map, docs, file, show, skip = null, journeyOf = () => null }) {
+export function mountTempleLayer({ store, map, docs, file, show, standIns = () => null, journeyOf = () => null }) {
   const { act } = store;
   let drawn = null;
   let ringed;
@@ -99,11 +93,11 @@ export function mountTempleLayer({ store, map, docs, file, show, skip = null, jo
     const data = doc.status === 'ready' ? doc.data : null;
     // a journey open: only its own temples (core/temples.js journeyTemples); else the ruler's range
     const journey = s.selectedJourneyId ? journeyOf(s.selectedJourneyId) : null;
-    const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}|${journey ? s.selectedJourneyId : ''}|${s.selectedTempleId || ''}`;
+    const skip = s.temples && data ? standIns(s) : null;
+    const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}|${journey ? s.selectedJourneyId : ''}|${s.selectedTempleId || ''}|${skip ? [...skip].sort().join(',') : ''}`;
     if (key !== drawn) {
       drawn = key;
-      const list = !s.temples || !data ? [] : journey ? journeyTemples(data, journey, s.selectedTempleId).filter(t => !(skip && skip.has(t.id))) : visibleTemples(data, s.yearRange, skip);
-      setTemples(map, list, (id) => { tapped = id; act.templeFromMap(id); });
+      setTemples(map, layerTemples(data, s, { journey, skip }), (id) => { tapped = id; act.templeFromMap(id); });
     }
     if (s.selectedTempleId !== ringed) { ringed = s.selectedTempleId; setSelectedTemple(map, ringed); }
     // A ruler range that no longer reaches the open temple drops it from the layer (its crosshair goes with

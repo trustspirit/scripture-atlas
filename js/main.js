@@ -389,7 +389,9 @@ async function boot() {
   // its layer is mounted when it lands, after boot has run (so showTemple, further down, is there)
   const templeUi = lazyModule(() => import('./ui/temple.js'), (m) => {
     m.mountTempleLayer({
-      store, map, docs, file: TEMPLES_FILE, show: showTemple, skip: templeStandIns(ds.places),
+      store, map, docs, file: TEMPLES_FILE, show: showTemple,
+      // a temple-place drawn now (the place layer's own list) stands for its temple; the open temple never does
+      standIns: (s) => templeStandIns(visiblePlaces(index, ds, mapFilterState(s)).mapped, s.selectedTempleId),
       // the open journey's years and mapped stops: the layer keeps only its own temples
       journeyOf: (id) => {
         const j = index.journeyById.get(id);

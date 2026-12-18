@@ -57,6 +57,16 @@ export function churchPhotoUrl(url, width) {
   return m ? `${m[1]}${Math.round(width)}%2C${m[2]}` : null;
 }
 
+// The Church's image host serves a temple photo no wider than the original (Seoul's is 1033 px: 1280 is a 400),
+// and every one of the 55 at 960: the widths asked for, largest first, the next one tried when one fails.
+const CHURCH_WIDTHS = [960, 500, 330];
+
+/** The widths to ask the Church's image host for a frame needing `width` px: at most 960, then the smaller ones to fall back to. */
+export function churchPhotoWidths(width) {
+  const first = Math.min(Math.max(1, Math.round(width) || 0), CHURCH_WIDTHS[0]);
+  return [first, ...CHURCH_WIDTHS.filter(w => w < first)];
+}
+
 export function commonsPageUrl(file) {
   return `${COMMONS}/File:${encodeURIComponent(file)}`;
 }
