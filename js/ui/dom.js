@@ -43,3 +43,21 @@ export function detailNote(detail) {
   }
   return el('p', { class: 'pend', role: 'status' }, [el('span', { text: '자세한 내용을 불러오는 중입니다' }), el('span', { class: 'ph__bar', 'aria-hidden': 'true' })]);
 }
+
+/**
+ * Keeping the keyboard focus across a view drawn again from scratch (review I1): `focusKey(root)` before, the
+ * `data-refocus` key of the control in `root` that has the focus (null when the focus is elsewhere);
+ * `refocus(root, keys)` after, focuses the first of `keys` whose control is there and enabled.
+ */
+export function focusKey(root) {
+  const a = document.activeElement;
+  return a && a !== root && root.contains(a) && a.dataset ? a.dataset.refocus || null : null;
+}
+
+export function refocus(root, keys, { preventScroll = false } = {}) {
+  for (const k of keys) {
+    const b = k && root.querySelector(`[data-refocus="${CSS.escape(k)}"]`);
+    if (b && !b.disabled) { b.focus({ preventScroll }); return b; }
+  }
+  return null;
+}

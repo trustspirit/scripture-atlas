@@ -8,7 +8,7 @@ import { legLabel, totalLabel, climbLabel, markedStop, STRAIGHT_LINE_NOTE } from
 import { profileEl } from '../profile.js';
 import { isSchematicJourney, nodeOf } from '../../core/schematic.js';
 import { notCited } from '../../core/related.js';
-import { el, detailNote } from '../dom.js';
+import { el, detailNote, focusKey, refocus } from '../dom.js';
 import { routeKeyEl } from '../routekey.js';
 import { sourceGroupsEl } from '../sources.js';
 import { icon } from '../icons.js';
@@ -53,7 +53,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
     const cur = state.step === i && (state.player || state.step > 0);
     const b = el('button', {
       class: `stop${i === 0 ? ' stop--start' : ''}${i === last ? ' stop--end' : ''}${cur ? ' stop--cur' : ''}`,
-      type: 'button', style: `--c:${color}`, 'aria-current': cur ? 'step' : 'false',
+      type: 'button', style: `--c:${color}`, 'aria-current': cur ? 'step' : 'false', 'data-refocus': `stop:${i}`,
     }, [
       el('span', { class: 'stop__rail', 'aria-hidden': 'true' }, [el('span', { class: 'stop__n num', text: String(i + 1) })]),
       el('span', { class: 'stop__b' }, [
@@ -154,8 +154,10 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
     ]);
     if (jdNav) jdNav.destroy();
     const nav = jdNav = sectionNav(jd, [intro, ...body], { label: '여정 구역' });
+    const had = focusKey(jd); // a stop row pressed keeps the focus (review I1)
     jd.replaceChildren(back, head, ...(nav ? [nav.nav] : []), intro, ...body);
     jd.scrollTop = keepScroll;
+    if (had) refocus(jd, [had], { preventScroll: true });
     jdFor = j.id;
   }
 
