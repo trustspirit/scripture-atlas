@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { templeInRange, visibleTemples, templeOf, dedicationLabel, isRenovating, matchTemples, TEMPLES_FILE } from '../js/core/temples.js';
-import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
+import { searchResults, TEMPLE_QUOTA, OTHER_QUOTA } from '../js/core/search.js';
 import { buildIndex } from '../js/core/query.js';
 import { createDocLoader } from '../js/core/load.js';
 import { loadAllFromDisk } from './helpers.mjs';
@@ -94,8 +94,26 @@ test('search with the limit: 「성전」 / "temple" list temples first; other q
   for (const q of ['성전', 'temple', 'Temple']) {
     const rows = searchResults(index, ds, { ...every, query: q }, { temples: doc, limit: 40 });
     assert.equal(rows.length, 40, q);
-    assert.ok(rows.slice(0, 40).every(r => r.type === 'temple'), `${q}: temples first`);
+    const lead = rows.findIndex(r => r.type !== 'temple');
+    assert.ok(lead >= 40 - OTHER_QUOTA, `${q}: temples lead (${lead})`);
+    assert.ok(rows.slice(lead).every(r => r.type !== 'temple'), `${q}: then the rest`);
   }
+  // review N1: 「성전」 keeps places and events after the temples, in their usual order
+  const temple = searchResults(index, ds, { ...every, query: '성전' }, { temples: doc, limit: 40 });
+  assert.equal(temple[0].type, 'temple');
+  assert.ok(temple.some(r => r.type === 'place'), 'a place');
+  assert.ok(temple.some(r => r.type === 'event'), 'an event');
+  assert.equal(temple.filter(r => r.type !== 'temple').length, OTHER_QUOTA);
+  assert.ok(temple.some(r => r.type === 'place' && r.title.startsWith('세인트조지')), 'the best-ranked place');
+  // each kind keeps its own ranking: the rows kept are the top rows of that kind without temples
+  const plain = searchResults(index, ds, { ...every, query: '성전' }, { limit: 500 });
+  for (const t of ['place', 'journey', 'event']) {
+    const kept = temple.filter(r => r.type === t).map(r => r.id);
+    assert.deepEqual(kept, plain.filter(r => r.type === t).slice(0, kept.length).map(r => r.id), t);
+  }
+  // few other answers: temples take the slots they leave
+  const ko = searchResults(index, ds, { ...every, query: '한국 서울 성전' }, { temples: doc, limit: 40 });
+  assert.equal(ko[0].templeId, 'seoul-korea');
   // a query with many other answers and a few temples: the temples are not cut off by the limit
   const many = { ...every, query: 'an' };
   const others = searchResults(index, ds, many, { limit: 1000 }).length;

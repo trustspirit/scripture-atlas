@@ -106,11 +106,25 @@ export function searchResults(index, ds, state, { limit = 40, temples = null } =
   const list = [];
   // "30장" / "1009번" is a hymn number first: hymns before the 「성도들」 "N권 30장" chapters
   const types = HYMN_NUMBER.test(q) ? RESULT_TYPES.filter(t => t !== 'saints').concat('saints') : RESULT_TYPES;
-  for (const t of types) if (t !== 'temple') list.push(...ranked(t));
+  const byType = new Map(types.filter(t => t !== 'temple').map(t => [t, ranked(t)]));
+  for (const rows of byType.values()) list.push(...rows);
   const temples_ = ranked('temple');
   // F4: a search that asks for temples (「성전」, "temple") lists them first; any other keeps a few temple
   // rows (TEMPLE_QUOTA) however many other results there are, so the cut at `limit` never drops them all
-  if (TEMPLE_QUERY.test(q)) return [...temples_, ...list].slice(0, limit);
+  if (TEMPLE_QUERY.test(q)) {
+    // temples lead; the last OTHER_QUOTA slots stay with the other kinds (the Kirtland Temple, the Nauvoo
+    // temple's events), shared out a row at a time over the kinds that have answers so a long list of places
+    // cannot crowd out the events, then shown in the usual order (places, journeys, events, …), each ranked
+    const room = Math.min(list.length, Math.max(OTHER_QUOTA, limit - temples_.length));
+    const take = new Map([...byType.keys()].map(t => [t, 0]));
+    for (let left = room; left > 0;) {
+      let moved = false;
+      for (const [t, rows] of byType) if (left > 0 && take.get(t) < rows.length) { take.set(t, take.get(t) + 1); left--; moved = true; }
+      if (!moved) break;
+    }
+    const others = [...byType].flatMap(([t, rows]) => rows.slice(0, take.get(t)));
+    return [...temples_.slice(0, limit - others.length), ...others];
+  }
   const keep = Math.min(TEMPLE_QUOTA, temples_.length, limit);
   const head = list.slice(0, limit - keep);
   return [...head, ...temples_.slice(0, limit - head.length)];
@@ -118,6 +132,8 @@ export function searchResults(index, ds, state, { limit = 40, temples = null } =
 
 /** Temple rows kept at the end of a long result list (F4). */
 export const TEMPLE_QUOTA = 8;
+/** Rows kept for places, events, … under a temple query (「성전」), after the temples (F4). */
+export const OTHER_QUOTA = 10;
 const TEMPLE_QUERY = /성전|temple/;
 
 /** Next highlighted row for ↑/↓ from `cur` (-1 = none) in a list of `n`, wrapping around. */
