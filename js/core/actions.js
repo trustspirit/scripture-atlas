@@ -336,7 +336,6 @@ export function journeyFromPerson(state, id) {
   return { ...journeyAt(id), view: 'journeys', stacked: stackOn(state) };
 }
 
-
 /** A `#person=` link arriving while the app runs. */
 export function personFromLink(_state, id) {
   return personAt(id);

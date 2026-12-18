@@ -196,7 +196,7 @@ export function matchPeople(list, q, has) {
  * applies only while it is open.
  * `next` is the state after the patch, `allIds` every collection id. Returns the extra patch, or null.
  */
-export function personFilterPatch(next, _patch, allIds) {
+export function personFilterPatch(next, allIds) {
   if (next.selectedPersonId && !next.personFilters) {
     return {
       personFilters: Object.freeze({ collections: Object.freeze([...next.collections]), yearRange: next.yearRange || null }),

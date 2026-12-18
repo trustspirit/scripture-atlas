@@ -250,7 +250,7 @@ test('rules: the filters are set aside while a person is open and come back when
   act.restoreHistory(BASE_SNAP, { placeId: null, journeyId: null, bridge: null });
   assert.deepEqual([[...get().collections], get().yearRange, get().personFilters], [['history'], [1820, 1850], null]);
   // the pure rule
-  assert.equal(personFilterPatch({ ...initialState(ds) }, {}, ALL), null);
+  assert.equal(personFilterPatch({ ...initialState(ds) }, ALL), null);
 });
 
 // ---------- links and Back ----------
