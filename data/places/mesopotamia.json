@@ -357,6 +357,9 @@
     "certainty": "known",
     "summary": "페르시아 제국의 수도 가운데 하나. 느헤미야가 왕의 궁에서 일하던 곳.",
     "background": "성경 사전은 수산(수산 궁)을 옛 엘람의 수도이자 고레스 때 페르시아 제국의 수도로 설명한다. 느헤미야는 아닥사스다 왕 제이십년에 수산 궁에서 예루살렘의 소식을 들었다.",
+    "seeAlso": [
+      "elam"
+    ],
     "verses": [
       {
         "ref": "에 4:16",
@@ -772,5 +775,106 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
       }
     ]
+  },
+  {
+    "id": "persia",
+    "nameKo": "바사",
+    "nameEn": "Persia",
+    "kind": "region",
+    "coord": [
+      52.89,
+      29.935
+    ],
+    "certainty": "known",
+    "certaintyNote": "넓은 제국을 나타내는 대표점이다. 점은 바사 제국의 수도 가운데 하나인 페르세폴리스이며, OpenBible은 바사의 대표점을 메대의 엑바타나에 둔다.",
+    "summary": "고레스가 세운 제국. 유다 포로의 귀환을 허락했고, 에스더와 느헤미야가 그 궁에서 살았다.",
+    "background": "성경 사전에 따르면 바사 사람들은 주전 8세기에 엘람 동쪽 지역에 살던 부족이었다. 고레스가 메대와 바사를 합치고 바벨론을 정복해(주전 538년) 아프가니스탄에서 지중해까지 이르는 제국을 세웠고, 수도는 페르세폴리스, 바벨론, 수산, 엑바타나였다. 유대는 주전 530년부터 334년까지 바사 제국의 속주였다.",
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Persepolis (Q129072)",
+        "url": "https://www.wikidata.org/wiki/Q129072"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Persia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/persia?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스라 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 다니엘 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 7. 바사 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-7?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "페르세폴리스 (유적)",
+      "nameEn": "Persepolis",
+      "country": "이란",
+      "note": "제국의 대표점. 파르스 주 마르브다슈트 평원."
+    }
+  },
+  {
+    "id": "elam",
+    "nameKo": "엘람",
+    "nameEn": "Elam",
+    "kind": "region",
+    "coord": [
+      48.25778,
+      32.18922
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점으로, OpenBible이 엘람의 대표점으로 정한 수산(수사) 유적과 같은 자리다.",
+    "summary": "바벨론 동쪽의 산지 나라. 아브람과 싸운 그돌라오멜의 나라이며, 수산이 그 중심 성읍이었다.",
+    "background": "성경 사전은 엘람을 바벨론 동쪽의 산이 많은 나라로, 남쪽과 남서쪽으로 페르시아 만에 닿았다고 설명하며, 그 중심 성읍은 수산이었다. 이사야와 예레미야와 에스겔이 엘람에 대해 예언했다(사 11:11; 렘 49:34–39; 겔 32:24). 오순절에 예루살렘에 있던 사람들 가운데 엘람인도 있었다(행 2:9).",
+    "seeAlso": [
+      "susa"
+    ],
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elam",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elam?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 49장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/49?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 7. 바사 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "후제스탄 (수사 일대)",
+      "nameEn": "Khuzestan (around Susa)",
+      "country": "이란",
+      "note": "지역의 대표점."
+    }
   }
 ]

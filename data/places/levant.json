@@ -617,6 +617,9 @@
     "certaintyNote": "성경은 산 이름을 밝히지 않는다. 교회 성경 지도는 헤르몬 산으로 보는 사람도, 다볼 산으로 보는 사람도 있다고 하고, 교회 교재 Jesus the Christ 23장은 다볼 산이 전통적 지목이었으나 지금은 헤르몬 산이 일반적으로 여겨진다고 한다. 지도의 점은 제안된 장소 중 헤르몬 산을 편집상 선택해 표시한 것이며(좌표는 OpenBible의 헤르몬 산), OpenBible이 변형의 산을 식별한 것은 아니다.",
     "summary": "예수 그리스도께서 베드로, 야고보, 요한 앞에서 영광스러운 모습으로 변형되신 높은 산.",
     "background": "복음서는 산의 이름을 밝히지 않고 ‘높은 산’이라고만 기록한다. 마태복음은 이 일을 가이사랴 빌립보에서의 사건 직후에 기록한다. 성경 사전은 베드로가 하늘 왕국의 열쇠를 약속받은 지 약 일주일 뒤의 일이며, 십자가 약 여섯 달 전인 10월경으로 본다.",
+    "seeAlso": [
+      "hermon"
+    ],
     "photos": [
       {
         "file": "Hermonsnow.jpg",
@@ -8242,5 +8245,141 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/13?lang=kor"
       }
     ]
+  },
+  {
+    "id": "riblah",
+    "nameKo": "리블라",
+    "nameEn": "Riblah",
+    "kind": "city",
+    "coord": [
+      36.572623,
+      34.459547
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 시리아 쪽 레바논 국경 가까이, 오론테스 강가의 리블레 마을 부근이다.",
+    "summary": "하맛 땅 오론테스 강가의 성읍. 바벨론 왕이 시드기야의 아들들을 죽이고 그의 눈을 뺀 곳.",
+    "background": "리블라는 하맛 땅에 있던 성읍이다(렘 39:5). 애굽 왕 바로 느고는 유다 왕 여호아하스를 하맛 땅 리블라에 가두어 예루살렘에서 왕이 되지 못하게 했다(왕하 23:33). 예루살렘이 함락된 뒤 시위대장 느부사라단은 사로잡은 제사장과 관리들을 리블라의 바벨론 왕에게 데려갔고, 왕은 그들을 그곳에서 쳐 죽였다(왕하 25:20–21).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 39장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/39?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 52장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/52?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시드기야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zedekiah?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Riblah (영문)",
+        "url": "https://en.wikipedia.org/wiki/Riblah"
+      }
+    ],
+    "modern": {
+      "nameKo": "리블레 부근 (유적 언덕)",
+      "nameEn": "Ribleh (Rableh)",
+      "country": "시리아",
+      "note": "추정 위치. 레바논 국경 가까이의 오론테스 강가."
+    }
+  },
+  {
+    "id": "lebanon",
+    "nameKo": "레바논 (산지)",
+    "nameEn": "Lebanon (mountains)",
+    "kind": "mountain",
+    "coord": [
+      35.583611,
+      33.54
+    ],
+    "certainty": "known",
+    "certaintyNote": "산맥을 나타내는 대표점이다(OpenBible).",
+    "summary": "팔레스타인 북쪽 끝의 석회암 산맥. 솔로몬이 성전을 지을 백향목을 베어 온 곳.",
+    "background": "성경 사전은 레바논을 팔레스타인 북쪽 끝에 길게 뻗은 석회암 산맥으로, 높이가 8,000~9,000피트에 이른다고 설명한다. 지금도 숲이 있으나 백향목 숲은 거의 사라졌고, 나란히 뻗은 안티레바논 산맥에 헤르몬 산이 있다. 솔로몬은 두로 왕 히람에게 레바논에서 백향목을 베어 달라고 청했다(왕상 5:6).",
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Lebanon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/lebanon?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "레바논 산맥",
+      "nameEn": "Mount Lebanon range",
+      "country": "레바논",
+      "note": "산맥의 대표점."
+    }
+  },
+  {
+    "id": "hermon",
+    "nameKo": "헤르몬 산",
+    "nameEn": "Mount Hermon",
+    "kind": "mountain",
+    "coord": [
+      35.85,
+      33.4
+    ],
+    "certainty": "known",
+    "summary": "성지 북동쪽 끝의 높은 산. 모세 때 요단 동편 땅의 북쪽 경계였다.",
+    "background": "성경 사전은 헤르몬 산을 성지 북동쪽 끝, 안티레바논 산맥 남쪽 끝의 높이 9,400피트 산으로 설명하며, 갈릴리의 넓은 지역과 멀리 여리고에서도 보인다고 한다. 이스라엘은 아모리 족속의 두 왕에게서 아르논 골짜기부터 헤르몬 산까지의 땅을 빼앗았다(신 3:8). 성경 사전은 주님의 변형이 헤르몬 산이나 다볼 산에서 있었을 수 있다고 본다.",
+    "seeAlso": [
+      "mount-of-transfiguration"
+    ],
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hermon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hermon?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 신명기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/deut/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 11. 신약 시대의 성지",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-11?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "헤르몬 산",
+      "nameEn": "Mount Hermon",
+      "country": "레바논·시리아 국경 (남쪽 사면은 골란 고원)",
+      "note": "골란 고원은 이스라엘이 통치하지만 국제적으로는 시리아 영토로 본다."
+    }
   }
 ]

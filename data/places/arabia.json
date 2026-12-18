@@ -358,5 +358,54 @@
       "country": "요르단",
       "note": "지역의 대표점이며 특정 유적이 아니다. 페트라에서 남남서쪽으로 약 30 km."
     }
+  },
+  {
+    "id": "sheba",
+    "nameKo": "스바",
+    "nameEn": "Sheba (Saba)",
+    "kind": "region",
+    "coord": [
+      44.206389,
+      15.348333
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성경 사전은 스바를 남부 아라비아의 한 지역으로 본다. 점은 OpenBible이 정한 스바의 대표점이며, 스바 왕국의 중심지는 이보다 동쪽의 마리브 일대였다.",
+    "summary": "솔로몬을 찾아온 스바 여왕의 나라. 성경 사전은 남부 아라비아(오늘날의 예멘)의 한 지역으로 본다.",
+    "background": "성경 사전에 따르면 욕단의 자손이 남부 아라비아의 한 지역에 스바라는 이름을 남겼고, 그곳은 뒤에 아라비아 펠릭스라 불렸다. 스바 왕국은 오늘날의 예멘에 있었고 마리브 일대가 그 중심지였다. 이사야는 스바 사람들이 금과 유향을 가지고 와서 여호와의 찬송을 전파하리라고 예언했다(사 60:6).",
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sheba",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sheba?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이사야 60장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/60?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 9. 구약의 세계",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Sheba (영문)",
+        "url": "https://en.wikipedia.org/wiki/Sheba"
+      }
+    ],
+    "modern": {
+      "nameKo": "예멘 서부 고원",
+      "nameEn": "Sheba (Saba), Yemen",
+      "country": "예멘",
+      "note": "지역의 대표점. 스바 왕국의 중심지 마리브는 동쪽으로 약 120 km."
+    }
   }
 ]

@@ -1509,6 +1509,9 @@
   {
     "id": "jerusalem-fall",
     "placeId": "jerusalem",
+    "relatedPlaceIds": [
+      "riblah"
+    ],
     "collection": "ot",
     "year": [
       -587,
@@ -1530,6 +1533,53 @@
         "youtubeId": "_k4_KgkGoeU",
         "title": "6세기의 목격자 뉴스(주전 586년)",
         "channel": "예수 그리스도 교회"
+      }
+    ]
+  },
+  {
+    "id": "zedekiah-riblah",
+    "placeId": "riblah",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
+    "collection": "ot",
+    "year": [
+      -587,
+      -587
+    ],
+    "circa": true,
+    "title": "리블라에서 시드기야의 눈을 뺌",
+    "text": "갈대아인의 군대가 여리고 평원에서 시드기야를 잡아 하맛 땅 리블라에 있는 바벨론 왕 느부갓네살에게로 끌고 갔다. 바벨론 왕은 리블라에서 시드기야의 눈앞에서 그의 아들들과 유다의 모든 귀족을 죽였고, 시드기야의 눈을 빼고 사슬로 결박하여 바벨론으로 옮기려 했다(렘 39:5–7; 왕하 25:6–7). 힐라맨서는 시드기야의 아들들이 뮬레크를 제외하고 모두 죽임을 당했다고 증언한다(힐 8:21).",
+    "refs": [
+      "왕하 25:6–7",
+      "렘 39:5–7",
+      "렘 52:9–11",
+      "힐 8:21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 39장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/39?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 52장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/52?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 시드기야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zedekiah?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 뮬레크",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mulek?lang=kor"
       }
     ]
   },
@@ -1592,6 +1642,9 @@
   {
     "id": "return-decree",
     "placeId": "babylon",
+    "relatedPlaceIds": [
+      "persia"
+    ],
     "collection": "ot",
     "year": [
       -538,
@@ -1936,6 +1989,9 @@
   {
     "id": "jonah-joppa",
     "placeId": "joppa",
+    "relatedPlaceIds": [
+      "tarshish"
+    ],
     "collection": "ot",
     "year": [
       -826,
@@ -3124,6 +3180,9 @@
   {
     "id": "fall-of-samaria",
     "placeId": "samaria",
+    "relatedPlaceIds": [
+      "media"
+    ],
     "collection": "ot",
     "year": [
       -721,
@@ -3638,6 +3697,9 @@
   {
     "id": "daniel-vision-shushan",
     "placeId": "susa",
+    "relatedPlaceIds": [
+      "elam"
+    ],
     "collection": "ot",
     "year": [
       -555,
@@ -5659,6 +5721,10 @@
   {
     "id": "writing-on-the-wall",
     "placeId": "babylon",
+    "relatedPlaceIds": [
+      "persia",
+      "media"
+    ],
     "collection": "ot",
     "year": [
       -538,
@@ -5730,6 +5796,9 @@
   {
     "id": "abram-rescues-lot",
     "placeId": "dan",
+    "relatedPlaceIds": [
+      "elam"
+    ],
     "collection": "ot",
     "year": [
       -1915,
@@ -6388,6 +6457,9 @@
   {
     "id": "queen-of-sheba",
     "placeId": "jerusalem",
+    "relatedPlaceIds": [
+      "sheba"
+    ],
     "collection": "ot",
     "year": [
       -1015,
@@ -7051,6 +7123,9 @@
   {
     "id": "og-of-bashan",
     "placeId": "edrei",
+    "relatedPlaceIds": [
+      "hermon"
+    ],
     "collection": "ot",
     "year": [
       -1447,
@@ -7382,6 +7457,9 @@
   {
     "id": "hiram-cedars",
     "placeId": "tyre",
+    "relatedPlaceIds": [
+      "lebanon"
+    ],
     "collection": "ot",
     "year": [
       -1015,
