@@ -18,7 +18,7 @@ import { surfacePatch } from '../js/core/surface.js';
 import { createStore, initialState } from '../js/ui/state.js';
 import { parseHash, hashFor } from '../js/core/hash.js';
 import { stateFromHash } from '../js/ui/surface.js';
-import { snapOf, depthOf, sameSnap, planHistory, clampBack, BASE_SNAP } from '../js/core/backstack.js';
+import { snapOf, depthOf, sameSnap, planHistory, clampBack, BASE_SNAP, closesStacked } from '../js/core/backstack.js';
 import { layoutOf } from '../js/ui/layout.js';
 import { isSchematicJourney, isSchematicPlace } from '../js/core/schematic.js';
 
@@ -176,8 +176,10 @@ test('actions: a person from the search, a card, a link; stepping; closing', () 
   const base = initialState(ds);
   const at = { selectedPersonId: 'moses', personStep: 0, selectedJourneyId: null, player: false, step: 0, selectedPlaceId: null, selectedTempleId: null, intro: false };
   assert.deepEqual(A.personFromSearch(base, 'moses'), { ...at, queryLive: false });
-  assert.deepEqual(A.personFromCard(base, 'moses'), { ...at, stacked: true });
-  assert.deepEqual(A.journeyFromPerson(base, 'ot-exodus'), { selectedJourneyId: 'ot-exodus', step: 0, player: false, view: 'journeys', stacked: true });
+  assert.deepEqual(A.personFromCard(base, 'moses'), { ...at, stacked: 1 });
+  assert.deepEqual(A.personFromCard({ ...base, selectedPlaceId: 'sinai' }, 'moses'), { ...at, stacked: 1 });
+  assert.deepEqual(A.personFromCard({ ...base, selectedPersonId: 'aaron', stacked: 1 }, 'moses'), { ...at, stacked: 2 });
+  assert.deepEqual(A.journeyFromPerson({ ...base, selectedPersonId: 'moses' }, 'ot-exodus'), { selectedJourneyId: 'ot-exodus', step: 0, player: false, view: 'journeys', stacked: 1 });
   assert.deepEqual(A.personFromLink(base, 'moses'), at);
   assert.deepEqual(A.personStepTo(base, 9, 4, 'sinai'), { personStep: 4 });
   assert.deepEqual(A.personStepTo(base, -2, 4, 'sinai'), { personStep: 0 });
@@ -360,15 +362,15 @@ test('review I3: a name tapped in a card, and a journey from a person card, are 
   assert.deepEqual([paul.get().selectedPersonId, paul.get().personStep, paul.get().selectedJourneyId], ['paul', 4, null]);
   // Back from the person: the card again
   act.restoreHistory(card, { placeId: card.place, journeyId: null, bridge: null });
-  assert.deepEqual([store.get().selectedPlaceId, store.get().selectedPersonId, store.get().stacked], ['bethany-beyond-jordan', null, false]);
+  assert.deepEqual([store.get().selectedPlaceId, store.get().selectedPersonId, store.get().stacked], ['bethany-beyond-jordan', null, 0]);
   // a person from the search is not stacked; stepping keeps a stacked person stacked; closing ends it
   act.personFromCard('moses');
   act.personStepTo(2, 29, null);
-  assert.equal(store.get().stacked, true);
+  assert.equal(store.get().stacked, 1);
   act.closePerson();
-  assert.equal(store.get().stacked, false);
+  assert.equal(store.get().stacked, 0);
   act.personFromSearch('moses');
-  assert.equal(store.get().stacked, false);
+  assert.equal(store.get().stacked, 0);
 });
 
 test('review M1: a step with no place takes the view of the next that has one; a person with none, their era', () => {
@@ -408,4 +410,77 @@ test('review M2: #person=…&place=… settles on the first of the person\'s eve
   const store = store_(stateFromHash(`#person=moses&place=${sinai.place.id}`, index));
   store.act.personStepTo(at, moses.length - 1, store.get().selectedPlaceId);
   assert.deepEqual([store.get().personStep, store.get().selectedPlaceId], [at, sinai.place.id]);
+});
+
+// ---------- review round 2 ----------
+
+test('review r2-1: a name tapped in a stacked person\'s card stacks again; Back returns to that person at its step', () => {
+  const store = store_();
+  const { act } = store;
+  let trail = [0];
+  let cur = snapOf(store.get());
+  const step = () => { const next = snapOf(store.get()); const plan = planHistory(trail, cur, next); if (plan.trail) trail = plan.trail; cur = next; return plan; };
+  act.placeFromList('bethany-beyond-jordan');
+  step();
+  const card = cur;
+  act.personFromCard('john-the-baptist'); // B over the card
+  assert.equal(step().op, 'push');
+  act.personStepTo(2, 6, null);
+  step();
+  const b = cur;
+  act.personFromCard('jesus-christ'); // C over B: a push again, never a replace
+  assert.equal(step().op, 'push');
+  assert.ok(depthOf(cur) > depthOf(b) && depthOf(b) > depthOf(card));
+  act.personFromCard('peter'); // D over C
+  assert.equal(step().op, 'push');
+  assert.equal(trail.length, 5);
+  // Back from D, C: C, then B at its step; then the card
+  const c = { ...cur };
+  act.restoreHistory(b, { placeId: null, journeyId: null, bridge: null, personId: b.person });
+  act.settleView(ctx, { fromHistory: true });
+  assert.deepEqual([store.get().selectedPersonId, store.get().personStep, store.get().stacked], ['john-the-baptist', 2, b.stacked]);
+  assert.ok(sameSnap(snapOf(store.get()), b));
+  assert.notEqual(c.person, b.person);
+  // a stacked person's own step onto the schematic is still one entry deeper (the layers add up)
+  assert.ok(depthOf({ ...b, surface: 'schematic' }) > depthOf(b));
+  // entries from before a reload: the count is clamped as the other layers are
+  assert.equal(clampBack({ ...b, stacked: 2 }, { ...b, stacked: 0 }).stacked, 0);
+  assert.equal(clampBack({ ...b, stacked: 2 }, { ...b, stacked: 3 }).stacked, 2);
+});
+
+test('review r2-2: in a person\'s own card their name is no button; the others\' still are', () => {
+  let checked = 0;
+  for (const p of idx.list) {
+    for (const s of personStops(p, index, sch)) {
+      const own = nameRuns(s.event.text, s.event.id, idx).filter(r => r.personId);
+      const runs = nameRuns(s.event.text, s.event.id, idx, { exclude: p.id });
+      assert.ok(runs.every(r => r.personId !== p.id), `${p.id} ${s.event.id}`);
+      assert.equal(runs.map(r => r.text).join(''), s.event.text);
+      if (own.some(r => r.personId === p.id) && own.some(r => r.personId !== p.id)) {
+        // the others keep their buttons
+        const others = runs.filter(r => r.personId).map(r => r.personId);
+        assert.ok(others.length >= 1);
+        checked++;
+      }
+    }
+  }
+  assert.ok(checked > 10, `events with the person and another named: ${checked}`);
+});
+
+test('review r2-3: closing a stacked person (Esc, 「인물 보기 닫기」) steps Back one entry; an unstacked one closes', () => {
+  const s0 = initialState(ds);
+  assert.equal(closesStacked({ ...s0, selectedPersonId: 'moses', stacked: 0 }), false);
+  assert.equal(closesStacked({ ...s0, selectedPersonId: 'moses', stacked: 1 }), true);
+  // a card open over the stacked person closes first, as Esc does (closeInnermost)
+  assert.equal(closesStacked({ ...s0, selectedPersonId: 'moses', stacked: 1, selectedPlaceId: 'sinai' }), false);
+  assert.equal(closesStacked({ ...s0, selectedPersonId: 'moses', stacked: 1, selectedTempleId: 'provo' }), false);
+  // a journey from a person card: the player first, then Back to the person
+  assert.equal(closesStacked({ ...s0, selectedJourneyId: 'j', player: true, stacked: 1 }), false);
+  assert.equal(closesStacked({ ...s0, selectedJourneyId: 'j', stacked: 1 }), true);
+  // the close button and Escape both take it (ui/browse/person.js, main.js)
+  const personJs = readFileSync(new URL('../js/ui/browse/person.js', import.meta.url), 'utf8');
+  assert.match(personJs, /if \(state\.stacked && stepBack\(\)\) return;/);
+  assert.match(personJs, /'인물 보기 닫기'/);
+  const mainJs = readFileSync(new URL('../js/main.js', import.meta.url), 'utf8');
+  assert.match(mainJs, /if \(closesStacked\(store\.get\(\)\) && back\.back\(\)\) return;/);
 });

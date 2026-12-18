@@ -1,6 +1,7 @@
 import { loadCore, createDetailLoader, createDocLoader, DATA_FILES } from './core/load.js';
 import { METRICS_FILE, journeyMetricsOf } from './core/metrics.js';
 import { TEMPLES_FILE, templeOf } from './core/temples.js';
+import { closesStacked } from './core/backstack.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
 import { createMap, setSatellite, setPlaces, setSelectedPlace, mountChrome } from './map/facade.js';
@@ -200,7 +201,7 @@ async function boot() {
   listDrawer.setOnToggle(back.sync);
   browse = renderBrowse($('index'), ds, index, store, {
     map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc,
-    people, personStops: personStopsOf, peopleStatus: () => peopleDoc().status,
+    people, personStops: personStopsOf, peopleStatus: () => peopleDoc().status, stepBack: () => back.back(),
   });
   renderRuler($('ruler'), ds, index, store);
   {
@@ -455,7 +456,11 @@ async function boot() {
     if (isMobile() && getSheet() === 'full') { setSheet('half'); return; }
     // card, player, journey; nothing left open on the plate: Escape leaves it, folding back to the map (as
     // 「← 세계 지도로」), not while it is still unfolding
-    act.closeInnermost({ zooming: document.documentElement.classList.contains('surface-zoom-in') });
+    const zooming = document.documentElement.classList.contains('surface-zoom-in');
+    // a stacked person or journey (a name tapped, a journey from a person card): one step Back, to what it was
+    // opened over
+    if (closesStacked(store.get()) && back.back()) return;
+    act.closeInnermost({ zooming });
   });
 
   // A `#place=<id>` link shows that place on the map, on startup and when the hash changes later.

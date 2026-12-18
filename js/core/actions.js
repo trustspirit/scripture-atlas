@@ -11,6 +11,7 @@
 // surface picks the view), and the bridge watches named keys (core/bridge.js SAIL_CANCEL_KEYS). So each
 // action names exactly the keys it means to.
 import { settleInitial } from './surface.js';
+import { snapOf, depthOf } from './backstack.js';
 
 // ---------- journeys ----------
 
@@ -184,7 +185,7 @@ export function restoreHistory(state, snap, { placeId, journeyId, bridge, temple
     // one open), and an entry stacked over a card or a person stays stacked
     selectedPersonId: personId,
     personStep: !personId ? 0 : Number.isInteger(snap.pstep) ? snap.pstep : personId === state.selectedPersonId ? state.personStep : 0,
-    stacked: !!(snap.stacked && (personId || journeyId)),
+    stacked: personId || journeyId ? Number(snap.stacked) || 0 : 0,
     surface: snap.surface,
     selectedPlaceId: placeId,
     selectedTempleId: templeId,
@@ -318,18 +319,23 @@ export function personFromSearch(_state, id) {
   return { ...personAt(id), queryLive: false };
 }
 
+/** What a stacked pick sits on: the depth of what is open now (core/backstack.js), at least one layer. */
+const stackOn = (state) => Math.max(1, depthOf(snapOf(state)));
+
 /**
  * A name tapped in an event's text (a place card, the person card, the unplaced events): `stacked`, so it is a
- * Back entry of its own over the card it replaces (as F1's popover is) and Back returns to that card.
+ * Back entry of its own over what it replaces (as F1's popover is) and Back returns there — the card, or the
+ * person whose card held the name, at its step.
  */
-export function personFromCard(_state, id) {
-  return { ...personAt(id), stacked: true };
+export function personFromCard(state, id) {
+  return { ...personAt(id), stacked: stackOn(state) };
 }
 
 /** 「이 인물의 여정」 on a person card: the journey, stacked over the person (Back returns to it, at its step). */
-export function journeyFromPerson(_state, id) {
-  return { ...journeyAt(id), view: 'journeys', stacked: true };
+export function journeyFromPerson(state, id) {
+  return { ...journeyAt(id), view: 'journeys', stacked: stackOn(state) };
 }
+
 
 /** A `#person=` link arriving while the app runs. */
 export function personFromLink(_state, id) {

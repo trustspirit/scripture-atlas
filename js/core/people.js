@@ -38,11 +38,12 @@ export function peopleIndex(list) {
  * so a bare 「요한」 in an event about the apostle never points at the Baptist), each marked once, where the
  * text first names them. A name stands as a word (core/kings.js wordAt: 「니파이인」 is not 니파이); a bare name
  * two people share is not one when another word follows it (「조셉 나이트」, 「니파이 백성」); where two names
- * start together the longer wins (「조셉 스미스 일세」 over 「조셉 스미스」).
+ * start together the longer wins (「조셉 스미스 일세」 over 「조셉 스미스」). `exclude`: a person never marked (the
+ * one whose card it is: their own name is no link to where the reader already is).
  */
-export function nameRuns(text, eventId, idx) {
+export function nameRuns(text, eventId, idx, { exclude = null } = {}) {
   const s = String(text || '');
-  const people = (idx && idx.byEvent.get(eventId)) || [];
+  const people = ((idx && idx.byEvent.get(eventId)) || []).filter(p => p.id !== exclude);
   if (!s || !people.length) return s ? [{ text: s }] : [];
   const hits = [];
   for (const p of people) {

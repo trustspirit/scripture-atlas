@@ -207,6 +207,12 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
 
   return {
     sync: schedule,
+    /** One step Back, as the browser's (a stacked person's close, Esc over it); false when there is no entry to step back to. */
+    back() {
+      if (pending || trail.length < 2) return false;
+      history.back();
+      return true;
+    },
     setList(l) { list = l; },
     setPop(p) { pop = p; },
   };

@@ -20,7 +20,7 @@ import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
 import { createPersonDetail } from './browse/person.js';
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], peopleStatus = () => 'idle' }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], peopleStatus = () => 'idle', stepBack = () => false }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -210,7 +210,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const searchLive = (s) => !!(s.queryLive && (s.query || '').trim());
 
   // ---------- the parts ----------
-  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc, people, personStops };
+  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc, people, personStops, stepBack };
   const { prophetsBox, womenBox, spend } = createBoxes(ctx);
   const { renderStart, example } = createStart(ctx);
   const results = createResults(ctx, { list, example });

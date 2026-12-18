@@ -14,7 +14,7 @@ import { schTag } from './common.js';
 const WHERE_NONE = { none: '장소 기록 없음', unknown: '위치 미상' };
 
 /** `jd` is the index's detail element (shared with the journey detail). Returns {render, clear}. */
-export function createPersonDetail({ index, act, sch, colById, people, personStops, openList }, { jd, inDrawer }) {
+export function createPersonDetail({ index, act, sch, colById, people, personStops, openList, stepBack = () => false }, { jd, inDrawer }) {
   let shownFor = null;
   let shownStep = -1;
   let nav = null;
@@ -29,7 +29,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
   }
 
   /** The event shown: its place, title, text (names tappable), refs and the place card. */
-  function nowEl(s, idx, color) {
+  function nowEl(s, idx, color, self) {
     const e = s.event;
     const col = colById.get(e.collection);
     const card = s.place ? el('button', { class: 'now__card pd-now__card', type: 'button', text: s.view === 'schematic' ? '개략도의 장소 카드 보기' : '장소 카드 보기' }) : null;
@@ -42,7 +42,8 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       ]),
       el('h3', { class: 'pd-now__t', text: e.title }),
       el('p', { class: 'pd-now__w' }, [whereEl(s)]),
-      eventTextEl(e, idx, (id) => act.personFromCard(id)),
+      // the person's own name stays text: it would open the card it is in
+      eventTextEl(e, idx, (id) => act.personFromCard(id), 'pc-text', { exclude: self }),
       e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
       card,
     ]);
@@ -54,6 +55,9 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
     if (nav) { nav.destroy(); nav = null; }
     const back = el('button', { class: 'jd__back', type: 'button' }, [icon('back'), el('span', { text: '인물 보기 닫기' })]);
     back.addEventListener('click', () => {
+      // stacked (opened from a name in a card): one step Back, as Back and Esc do — to the previous person at
+      // its step, or the card the name was in
+      if (state.stacked && stepBack()) return;
       act.closePerson();
       if (inDrawer() && openList) openList(); // phones: the list is in the drawer, where it was left
     });
@@ -103,7 +107,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
     ]);
 
     const intro = el('div', { class: 'jd__intro', 'data-nav': '요약' }, [
-      stops[step] ? nowEl(stops[step], idx, color) : null,
+      stops[step] ? nowEl(stops[step], idx, color, p.id) : null,
       el('p', { class: 'jd__sum', text: p.summary }),
       el('div', { class: 'jd__meta' }, [el('span', { class: 'num', text: countsLabel(stops, journeys) })]),
       el('p', { class: 'pd__note', text: PERSON_FILTER_NOTE }),

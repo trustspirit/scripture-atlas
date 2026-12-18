@@ -19,28 +19,39 @@ export function snapOf(state, list = false, pop = false) {
     // F4: a temple card is a card layer of its own
     temple: player ? null : state.selectedTempleId || null,
     // F3: a person is a layer as a journey is (never both open), at its step; one opened over a card or a
-    // person it replaced (a name tapped, a journey from a person card) is `stacked`: one layer more, so Back
-    // returns to what it replaced
+    // person it replaced (a name tapped, a journey from a person card) is `stacked`: the depth of what it
+    // replaced, counted as layers under it, so it is always deeper and Back returns there — a name tapped
+    // in a stacked person's card stacks again (B over a card, C over B, …)
     person: journey ? null : state.selectedPersonId || null,
     pstep: !journey && state.selectedPersonId ? state.personStep || 0 : 0,
-    stacked: !!((journey || state.selectedPersonId) && state.stacked),
+    stacked: journey || state.selectedPersonId ? Number(state.stacked) || 0 : 0,
     list: !!list,
     pop: !!pop,
   };
 }
 
-export const BASE_SNAP = Object.freeze({ surface: 'map', journey: null, player: false, place: null, temple: null, person: null, pstep: 0, stacked: false, list: false, pop: false });
+export const BASE_SNAP = Object.freeze({ surface: 'map', journey: null, player: false, place: null, temple: null, person: null, pstep: 0, stacked: 0, list: false, pop: false });
 
 /** How many layers are open: the schematic, a journey or a person, its player, a card (place or temple), the drawer, a popover — one each. */
 export function depthOf(snap) {
   if (!snap) return 0;
-  return (snap.surface === 'schematic' ? 1 : 0) + (snap.journey || snap.person ? 1 : 0) + (snap.stacked ? 1 : 0) + (snap.player ? 1 : 0) + (snap.place || snap.temple ? 1 : 0) + (snap.list ? 1 : 0) + (snap.pop ? 1 : 0);
+  return (snap.surface === 'schematic' ? 1 : 0) + (snap.journey || snap.person ? 1 : 0) + (Number(snap.stacked) || 0) + (snap.player ? 1 : 0) + (snap.place || snap.temple ? 1 : 0) + (snap.list ? 1 : 0) + (snap.pop ? 1 : 0);
+}
+
+/**
+ * Whether Escape's next close (core/actions.js closeInnermost: a card, then the player, then the journey or
+ * person) is a stacked person or journey's: that steps Back one entry instead, to what it was opened over
+ * (closing it would drop that too).
+ */
+export function closesStacked(state) {
+  if (!state.stacked || state.player || state.selectedTempleId || state.selectedPlaceId) return false;
+  return !!(state.selectedJourneyId || state.selectedPersonId);
 }
 
 export function sameSnap(a, b) {
   return !!a && !!b && a.surface === b.surface && a.journey === b.journey && a.player === b.player && a.place === b.place
     && (a.temple || null) === (b.temple || null) && (a.person || null) === (b.person || null)
-    && (a.pstep || 0) === (b.pstep || 0) && !!a.stacked === !!b.stacked && a.list === b.list && !!a.pop === !!b.pop;
+    && (a.pstep || 0) === (b.pstep || 0) && (Number(a.stacked) || 0) === (Number(b.stacked) || 0) && a.list === b.list && !!a.pop === !!b.pop;
 }
 
 /**
@@ -70,7 +81,7 @@ export function clampBack(target, cur) {
     temple: cur.temple ? target.temple || null : null,
     person: cur.person ? target.person || null : null,
     pstep: cur.person ? target.pstep || 0 : 0,
-    stacked: !!(cur.stacked && target.stacked),
+    stacked: cur.stacked && target.stacked ? Number(target.stacked) || 0 : 0,
     list: !!(cur.list && target.list),
     pop: !!(cur.pop && target.pop),
   };

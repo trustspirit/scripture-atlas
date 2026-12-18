@@ -29,7 +29,7 @@ export function surfacePatch(next, patch, prev, ctx) {
     out.personStep = 0;
   }
   // `stacked` belongs to the person or journey picked with it: any other pick or close ends it
-  if (next.stacked && !('stacked' in patch) && ('selectedPersonId' in patch || 'selectedJourneyId' in patch)) out.stacked = false;
+  if (next.stacked && !('stacked' in patch) && ('selectedPersonId' in patch || 'selectedJourneyId' in patch)) out.stacked = 0;
   let surface = next.surface;
   const personMoved = next.selectedPersonId && !('selectedPersonId' in out) && ('selectedPersonId' in patch || 'personStep' in patch);
   if (personMoved && !('surface' in patch) && !('selectedPlaceId' in patch && next.selectedPlaceId) && ctx.personView) {
