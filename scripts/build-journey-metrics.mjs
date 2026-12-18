@@ -21,7 +21,8 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { DATA_FILES } from '../js/core/load.js';
 import { journeySegments, resolveSharedLegs } from '../js/core/journey.js';
-import { haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY, METRICS_FILE } from '../js/core/metrics.js';
+import { METRICS_FILE } from '../js/core/metrics.js';
+import { haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY } from './lib/metrics-build.mjs';
 import { decodePng } from './lib/png.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');

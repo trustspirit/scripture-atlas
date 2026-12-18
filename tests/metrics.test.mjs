@@ -1,4 +1,5 @@
-// F2 journey distance and elevation: the pure helpers in js/core/metrics.js and the shape of the file
+// F2 journey distance and elevation: the build helpers (scripts/lib/metrics-build.mjs), the UI helpers
+// (js/core/metrics.js) and the shape of the file
 // scripts/build-journey-metrics.mjs writes (data/journey-metrics.json).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -6,8 +7,8 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
   haversineKm, polylineKm, resample, climb, smooth, downsampleProfile, terrariumMetres, groundMetres, tileXY,
-  journeyMetricsOf, kmLabel, climbLabel,
-} from '../js/core/metrics.js';
+} from '../scripts/lib/metrics-build.mjs';
+import { journeyMetricsOf, kmLabel, climbLabel } from '../js/core/metrics.js';
 import { loadAllFromDisk } from './helpers.mjs';
 
 const near = (a, b, eps, msg) => assert.ok(Math.abs(a - b) <= eps, `${msg ?? ''} ${a} vs ${b}`);
