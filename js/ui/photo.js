@@ -91,11 +91,13 @@ export function keptFigure(root, photo) {
 function churchFigure(photo, { frameWidth, shape, caption, cls, priority }) {
   const [rw, rh] = RATIO[shape] || RATIO.wide;
   const w = photoWidth(frameWidth, window.devicePixelRatio || 1);
-  const srcs = churchPhotoWidths(w).map(x => churchPhotoUrl(photo.url, x));
+  const widths = churchPhotoWidths(w);
+  const srcs = widths.map(x => churchPhotoUrl(photo.url, x));
   if (!srcs[0]) return null;
+  const iw = widths[0]; // the width actually asked for (capped where the host refuses more)
   const img = el('img', {
     class: 'ph__img',
-    width: String(w), height: String(Math.round((w * rh) / rw)),
+    width: String(iw), height: String(Math.round((iw * rh) / rw)),
     alt: photo.caption || '',
     loading: priority ? 'eager' : 'lazy', fetchpriority: priority ? 'high' : 'auto',
     decoding: 'async', referrerpolicy: 'no-referrer',
