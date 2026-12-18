@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
+import { namesIn } from '../js/core/kings.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const people = JSON.parse(readFileSync(new URL('../data/people.json', import.meta.url), 'utf8'));
@@ -74,5 +75,43 @@ test('people: an alias belongs to one person; a bare name two people share is a 
   for (const a of shared) {
     const users = people.filter(p => (p.sharedAliases || []).includes(a));
     if (users.length > 1) assert.ok(users.filter(p => !p.qualifierKo).length <= 1, `${a}: ${users.map(p => p.id)}`);
+  }
+});
+
+// Tagged events whose title and text do not name the person. Each was checked by hand; most come from the
+// already verified eventIds of data/women.json and data/prophets.json.
+const UNNAMED = {
+  ruth: ['elimelech-to-moab'], // Ruth's story begins with Naomi's family leaving for Moab, where she marries in (Ruth 1:1–4); women.json
+  'mary-mother-of-jesus': [
+    'return-to-nazareth', // "요셉의 가족" — Mary returns with Joseph and the child (Matt 2:21–23); women.json
+    'jesus-temple-age-twelve', // "부모" — Mary is the mother who finds him (Luke 2:48); women.json
+    'water-into-wine', // the text names only Christ; Mary is there and speaks (John 2:1–5); women.json
+    'crucifixion', // Mary stands by the cross (John 19:25); women.json
+  ],
+  'mary-magdalene': ['crucifixion'], // she stands by the cross (John 19:25); women.json
+  sariah: ['lehi-jerusalem'], // the family leaving Jerusalem includes Sariah (1 Ne 2:4–5); women.json
+  'joseph-smith': [
+    'dc-kirtland-temple-dedication', // "선지자" — Joseph offered the dedicatory prayer (D&C 109 heading); prophets.json
+    'dc-nauvoo', // Joseph led the founding of Nauvoo and received D&C 124 there; prophets.json
+  ],
+  'lucy-mack-smith': ['js-birth-sharon'], // her son's birth; she is the mother; women.json
+  'eliza-r-snow': ['dc-relief-society-organized'], // she was the first secretary of the Relief Society; women.json
+};
+
+test('people: every tagged event names the person (title or text), but for the listed exceptions', () => {
+  const people_ = new Map(people.map(p => [p.id, p]));
+  for (const [id, evs] of Object.entries(UNNAMED)) {
+    assert.ok(people_.has(id), `allow-list: unknown person ${id}`);
+    for (const e of evs) assert.ok(people_.get(id).eventIds.includes(e), `allow-list: ${id} is not tagged with ${e}`);
+  }
+  for (const p of people) {
+    const words = [p.nameKo, ...p.aliases, ...(p.sharedAliases || [])];
+    const allowed = new Set(UNNAMED[p.id] || []);
+    for (const id of p.eventIds) {
+      const e = events.get(id);
+      const named = words.some(w => namesIn(`${e.title} ${e.text || ''}`, w));
+      if (allowed.has(id)) assert.ok(!named, `${p.id}: ${id} names the person — drop it from the allow-list`);
+      else assert.ok(named, `${p.id}: ${id} does not name ${display(p)}`);
+    }
   }
 });
