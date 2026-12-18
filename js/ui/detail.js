@@ -371,13 +371,15 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
 
   // events pinned where they happened that are about this place too (relatedPlaceIds): title, year and a
   // link to the place that holds the full event
-  const elsewhere = relatedEventsAt(index, placeId, state).filter(e => index.placeById.has(e.placeId));
+  // an event with no recorded place (placeId null, e.g. 교성 87) is listed too, without a link
+  const elsewhere = relatedEventsAt(index, placeId, state).filter(e => e.placeId === null || index.placeById.has(e.placeId));
   if (elsewhere.length) {
     parts.push(section('다른 곳에 표시된 관련 사건', el('ul', { class: 'pc-list' }, elsewhere.map((e) => {
-      const at = index.placeById.get(e.placeId);
+      const at = e.placeId === null ? null : index.placeById.get(e.placeId);
+      const year = formatYear(e.year, e.circa);
       return el('li', { class: 'pc-att' }, [
-        el('a', { class: 'link', href: `#place=${encodeURIComponent(at.id)}`, text: e.title }),
-        el('span', { class: 'pc-list__m' }, [el('span', { text: `${at.nameKo}에서 · ` }), el('span', { class: 'num', text: formatYear(e.year, e.circa) })]),
+        at ? el('a', { class: 'link', href: `#place=${encodeURIComponent(at.id)}`, text: e.title }) : el('span', { class: 'pc-list__t', text: e.title }),
+        el('span', { class: 'pc-list__m' }, [el('span', { text: `${at ? `${at.nameKo}에서` : '기록된 장소 없음'}${year ? ' · ' : ''}` }), year ? el('span', { class: 'num', text: year }) : null]),
         e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
       ]);
     })), elsewhere.length, '관련 사건'));
