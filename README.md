@@ -59,4 +59,4 @@ Validates the data in `data/` (ids, references, coordinates, sources, dates) and
 
 ## License
 
-Not yet decided (all rights reserved).
+All rights reserved.
