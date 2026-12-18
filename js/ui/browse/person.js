@@ -21,12 +21,14 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
   // the one live region that says the event shown, 「n / N · 제목」, as the reader steps (review I1): made once,
   // beside the detail (not in it, which is drawn again on every step), so it is never a new node
   const live = el('p', { class: 'sr-only', role: 'status', 'aria-live': 'polite' });
-  let said = '';
-  const say = (text) => {
+  let said = null; // {id, at}: the person and event last said
+  /** Says the event shown, with the person's name the first time for that person; nothing when it is the same. */
+  const say = (p, at) => {
     if (!live.isConnected && jd.parentNode) jd.after(live);
-    if (text === said) return;
-    said = text;
-    live.textContent = text;
+    const id = p ? p.id : null;
+    if (said && said.id === id && said.at === at) return;
+    live.textContent = !p ? '' : said && said.id === id ? at : [displayName(p), at].filter(Boolean).join(' · ');
+    said = { id, at };
   };
 
   /** Where the event happened, as its row and the event block say it. */
@@ -165,7 +167,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
     jd.scrollTop = keep;
     if (had) refocus(jd, had === 'next' ? ['next', 'prev'] : had === 'prev' ? ['prev', 'next'] : [had], { preventScroll: !had.startsWith('row:') });
     const at = stops[step] ? `${step + 1} / ${stops.length} · ${stops[step].event.title}` : '';
-    say(shownFor === p.id ? at : [displayName(p), at].filter(Boolean).join(' · '));
+    say(p, at);
     shownFor = p.id;
     shownStep = state.personStep || 0;
   }
@@ -176,7 +178,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       if (nav) { nav.destroy(); nav = null; }
       shownFor = null;
       shownStep = -1;
-      say('');
+      say(null, '');
     },
   };
 }
