@@ -39,6 +39,10 @@ It is a static website with no build step, written in plain ES modules and rende
 
 The era overlay (시대 경계, in the layers panel) shows approximate ancient boundaries for eight periods, from the division of the twelve tribes to the Roman provinces of Paul's day. Which kingdoms and provinces appear, and their Korean names, follow the Church's Bible Maps 3–8, 11 and 13; the lines are simplified by hand and are approximate. **`data/overlays/eras.json` is released as a whole under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**: it is a derived database of AWMC data, and the hand-traced shapes in it (all eras, not only the AWMC-based Persian and Herodian outlines) are released under the same licence, unlike the rest of this repository. `scripts/build-eras.py` rebuilds its geometry. It has no Book of Mormon geography.
 
+A journey's card shows its approximate total distance (총 약 n km), the climb and an elevation profile, and each stop the distance and climb to the next one; legs with no drawn route are measured stop to stop and say so (직선 거리 기준). Elevations are estimates. Book of Mormon schematic journeys have none.
+
+The 성전 switch in the layers panel shows today's dedicated temples (those closed for renovation included, marked 개보수 중 on their card). A temple appears once the era ruler's range reaches its dedication year, so none show in scripture-era views. Each card gives the dedication date, who dedicated it, and a link to the temple's official page; there are no photos. Temples can be searched by name (「성전」 lists them all), and `#temple=<id>` links to a card.
+
 ## Running locally
 
     python3 -m http.server 8000
