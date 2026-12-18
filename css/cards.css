@@ -61,6 +61,7 @@ html[data-place] #drawer { display: flex; }
 
 /* photo frame: reserved before load, quiet loading bar, fade in, in-frame error message */
 .ph { margin: 0; }
+.ph[hidden] { display: none; } /* a Church photo that failed to load goes whole (js/ui/photo.js churchFigure) */
 .ph__frame { position: relative; width: 100%; overflow: hidden; background: var(--tint); }
 .ph__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; opacity: 0; transition: opacity 0.2s ease; }
 .ph__frame[data-state="loaded"] .ph__img { opacity: 1; }

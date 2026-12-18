@@ -1,12 +1,15 @@
 // F4 the temple card, in the right drawer (phones: the sheet) where a place card shows: the temple's name,
-// a quiet 「개보수 중」 mark for one closed for renovation, its dedication (date, by whom), where it is, and
-// the Church's own page for it. No photos (copyright). The model is js/core/temples.js; the card is drawn
-// by js/main.js whenever `selectedTempleId` is set.
+// a quiet 「개보수 중」 mark for one closed for renovation, the building's photo framed and credited as a place
+// card's hero (Wikimedia Commons, free licences only; where Commons has no photo verified to show it, the
+// Church's own from the temple's page, hotlinked: js/ui/photo.js churchFigure), its dedication (date, by whom), where it is, and the Church's own page for it. The model
+// is js/core/temples.js; the card is drawn by js/main.js whenever `selectedTempleId` is set.
 import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, visibleTemples, templeOf, templesNeeded } from '../core/temples.js';
 import { setTemples, setSelectedTemple } from '../map/facade.js';
 import { googleMapsUrl } from '../core/commons.js';
 import { formatCoord } from '../core/placefacts.js';
 import { drawerBar } from './detail.js';
+import { photoFigure } from './photo.js';
+import { isMobile } from '../env.js';
 import { sourceGroupsEl } from './sources.js';
 import { el, detailNote } from './dom.js';
 
@@ -26,6 +29,9 @@ const row = (k, v) => [el('dt', { text: k }), el('dd', {}, v)];
  */
 export function renderTempleCard(root, { temple, doc, store, retry }) {
   const { act } = store;
+  // the same photo already shown (the file arrived again, a retry): keep it, no second fade
+  const hero = temple && temple.photos && temple.photos[0];
+  const kept = hero ? [...root.querySelectorAll('.pc-photo')].find(f => f.dataset.file === (hero.file || hero.url)) : null;
   root.textContent = '';
   const bar = drawerBar('성전', null, () => act.closeTemple(), '성전 카드 닫기');
   bar.classList.add('tc-bar');
@@ -54,6 +60,10 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
     link('Google 지도 ↗', googleMapsUrl(temple.coord), 'link pc-facts__g'),
   ]));
   const facts = el('dl', { class: 'pc-facts tc-facts' }, rows);
+  // the hero, as on a place card: under the name (phones: after the table, so the half snap shows it)
+  const mobile = isMobile();
+  const frameWidth = root.clientWidth || (mobile ? window.innerWidth : 440);
+  const photo = kept || photoFigure(hero, { frameWidth, cls: 'pc-photo', priority: true });
   const note = temple.note ? el('p', { class: 'tc-note', text: temple.note }) : null;
   const page = link(`${TEMPLE_PAGE_LABEL} ↗`, temple.url, 'tc-page');
   const sources = [
@@ -64,7 +74,7 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
   ];
   const src = sourceGroupsEl(sources);
   const card = el('div', { class: 'drawer__card tc' }, [
-    head, reno, facts, note, page,
+    head, reno, mobile ? null : photo, facts, mobile ? photo : null, note, page,
     src ? el('section', { class: 'pc-sec tc-src' }, [el('h3', { class: 'sec-label', text: '출처' }), src]) : null,
   ]);
   root.append(bar, card);

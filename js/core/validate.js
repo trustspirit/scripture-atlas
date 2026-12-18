@@ -45,14 +45,28 @@ const PHOTO_LICENSE = /^(Public domain|PD(-[\w-]+)?|CC0( 1\.0)?|CC BY(-SA)? \d\.
 // Bare Commons file title (no "File:" prefix); ':' and '/' are legal in titles, #?|[]{}<> are not.
 const PHOTO_FILE = /^(?!(File|Image):)[^#?|[\]{}<>]+\.(jpe?g|png|tiff?|webp)$/i;
 
+/**
+ * The Church's own temple photo, used on a temple card only where Commons has none (owner ruling 12-18):
+ * {source: "church", url: its image on the Church's IIIF host, page: the temple's page, caption}.
+ */
+export function isChurchPhoto(ph) {
+  return isObj(ph) && ph.source === 'church' && typeof ph.url === 'string'
+    && /^https:\/\/www\.churchofjesuschrist\.org\/imgs\/[a-z0-9]+\/full\/[^/]+\/0\/default$/.test(ph.url)
+    && typeof ph.page === 'string' && /^https:\/\/www\.churchofjesuschrist\.org\/temples\/details\//.test(ph.page) && isStr(ph.caption);
+}
+
+/** A photo record {file, author, license, caption} (places; data/temples.json too: tests/temples.test.mjs). */
+export function isPhoto(ph) {
+  return isObj(ph) && typeof ph.file === 'string' && PHOTO_FILE.test(ph.file)
+    && isStr(ph.author) && typeof ph.license === 'string' && PHOTO_LICENSE.test(ph.license) && isStr(ph.caption);
+}
+
 function checkPhotos(errs, p) {
   if (p.photos === undefined) return;
   if (!Array.isArray(p.photos)) { errs.push(`invalid photos: ${p.id}`); return; }
   if (p.coord === null && p.photos.length) errs.push(`photo on unmapped place: ${p.id}`);
   p.photos.forEach((ph, i) => {
-    const ok = isObj(ph) && typeof ph.file === 'string' && PHOTO_FILE.test(ph.file)
-      && isStr(ph.author) && typeof ph.license === 'string' && PHOTO_LICENSE.test(ph.license) && isStr(ph.caption);
-    if (!ok) errs.push(`invalid photo: ${p.id}#${i}`);
+    if (!isPhoto(ph)) errs.push(`invalid photo: ${p.id}#${i}`);
   });
 }
 

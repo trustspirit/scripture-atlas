@@ -6,6 +6,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
+import { isPhoto, isChurchPhoto } from '../js/core/validate.js';
+import { photoHash } from '../scripts/lib/core-data.mjs';
 
 const doc = JSON.parse(readFileSync(new URL('../data/temples.json', import.meta.url), 'utf8'));
 const urls = JSON.parse(readFileSync(new URL('./fixtures/temple-urls.json', import.meta.url), 'utf8'));
@@ -121,4 +123,24 @@ test('places: a templeId names a temple of data/temples.json; a temple-place sit
   for (const p of ds.places.filter(p => p.kind === 'temple' && p.coord)) assert.ok(p.templeId, `${p.id} templeId`);
   const ids = withId.map(p => p.templeId);
   assert.equal(new Set(ids).size, ids.length, 'one place per temple');
+});
+
+test('temples: a photo of the building, from Commons (as a place photo, with its storage hash) or else the Church\'s own', () => {
+  // data/temples.json is fetched whole (not through data/core.json, which adds the hash to place photos), so
+  // the hash commonsDirectThumb needs is written into the file and kept true to the name here. Where Commons
+  // has no photo verified to show the temple, the one on the temple's own page (owner ruling 12-18).
+  for (const t of temples) {
+    if (t.photos === undefined) continue;
+    assert.ok(Array.isArray(t.photos) && t.photos.length === 1, `${t.id} photos`);
+    const [ph] = t.photos;
+    assert.equal(ph.caption, t.nameKo, `${t.id} caption`);
+    if (ph.source === 'church') {
+      assert.ok(isChurchPhoto(ph), `${t.id} church photo`);
+      assert.equal(ph.page, t.url, `${t.id}: credited to its own page`);
+    } else {
+      assert.ok(isPhoto(ph), `${t.id} photo`);
+      assert.equal(ph.hash, photoHash(ph.file), `${t.id} hash`);
+    }
+  }
+  assert.ok(temples.filter(t => t.photos && !t.photos[0].source).length >= 150, 'most from Commons');
 });

@@ -105,3 +105,10 @@ test('commonsDirectThumb builds the Commons thumbnail URL from the storage hash 
   assert.equal(commonsDirectThumb('a.jpg', undefined, 800), null);
   assert.equal(commonsDirectThumb('a.jpg', '../x', 800), null);
 });
+
+test('churchPhotoUrl: the Church IIIF image at a width; anything else null', async () => {
+  const { churchPhotoUrl } = await import('../js/core/commons.js');
+  assert.equal(churchPhotoUrl('https://www.churchofjesuschrist.org/imgs/abc123/full/800%2C/0/default', 500), 'https://www.churchofjesuschrist.org/imgs/abc123/full/500%2C/0/default');
+  assert.equal(churchPhotoUrl('https://example.com/imgs/abc/full/800%2C/0/default', 500), null);
+  assert.equal(churchPhotoUrl(undefined, 500), null);
+});
