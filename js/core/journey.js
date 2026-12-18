@@ -304,7 +304,7 @@ export function routeKey(journey, segs, { crossing = false } = {}) {
   const water = (s) => s.mode === 'sea' || s.mode === 'river';
   const shown = segs.map(s => (water(s) && (!s.vehicle || s.vehicle === 'unknown') ? 'ship' : s.vehicle));
   for (const r of vehicleRows(shown)) rows.push({ kind: 'mark', mark: r.mark, label: r.label });
-  if (segs.some(s => s.mode === 'land' && (!s.vehicle || s.vehicle === 'unknown'))) rows.push({ kind: 'mark', mark: 'dot', label: '기록 없음 · 점' });
+  if (segs.some(s => s.mode === 'land' && (!s.vehicle || s.vehicle === 'unknown'))) rows.push({ kind: 'mark', mark: 'dot', label: '이동 수단 미상' });
   return { rows, note: ROUTE_NOTE };
 }
 

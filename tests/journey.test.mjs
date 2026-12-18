@@ -250,7 +250,7 @@ test('routeKey: the legend rows and note shown with a route (journey panel and p
   ];
   assert.deepEqual(routeKey({ stops: [] }, segs), {
     rows: [{ kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실 · 길 미상' },
-      { kind: 'mark', mark: 'ship', label: '배' }, { kind: 'mark', mark: 'dot', label: '기록 없음 · 점' }],
+      { kind: 'mark', mark: 'ship', label: '배' }, { kind: 'mark', mark: 'dot', label: '이동 수단 미상' }],
     note: ROUTE_NOTE,
   });
   assert.deepEqual(routeKey({ stops: [] }, [{ mode: 'sea', dashed: false }], { crossing: true }).rows,
@@ -266,7 +266,7 @@ test('routeKey: the legend rows and note shown with a route (journey panel and p
     { kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실 · 길 미상' },
     { kind: 'rail', label: '철도 · 열차' }, { kind: 'air', label: '항공 · 비행기' },
     { kind: 'mark', mark: 'rut', label: '우마차·역마차' }, { kind: 'mark', mark: 'ship', label: '증기선' },
-    { kind: 'mark', mark: 'dot', label: '기록 없음 · 점' },
+    { kind: 'mark', mark: 'dot', label: '이동 수단 미상' },
   ]);
   // a ship is drawn on every water leg, recorded or not; a land leg with no vehicle gets the dot row
   assert.deepEqual(routeKey({ stops: [] }, [{ mode: 'sea', dashed: false }, { mode: 'land', vehicle: 'foot', dashed: false }]).rows.slice(2),

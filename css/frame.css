@@ -97,8 +97,8 @@ a { color: inherit; }
   #app { display: block; }
   #app { padding: 0; }
   #stage { position: fixed; inset: var(--sat) 0 var(--sab) 0; }
-  /* route key: one compact line in the sheet head (seen at peek) */
-  .route-key { flex-wrap: nowrap; gap: 8px; margin-top: 4px; font-size: 11.5px; overflow: hidden; }
+  /* route key: compact in the sheet head (seen at peek); wraps to a second line rather than clipping a row */
+  .route-key { gap: 2px 8px; margin-top: 4px; font-size: 11.5px; }
   .route-key__r { gap: 4px; }
   .route-key .ln { width: 16px; }
   .route-key__long { display: none; }
