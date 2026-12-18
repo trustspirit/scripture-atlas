@@ -5,7 +5,7 @@ import { parseHash, placeCamera, sectionLink, linkFilters } from '../core/hash.j
 import { zoomTimeline, AMERICAS_VIEW, PORTAL_ANCHOR, nearestCopy, arrivalOf } from '../core/bridge.js';
 import { relativePadding } from '../map/facade.js';
 import { mapPadding } from './layout.js';
-import { freeCamera, NO_PADDING, HOME_VIEW } from '../core/padding.js';
+import { freeCamera } from '../core/padding.js';
 import { el } from './dom.js';
 import { icon } from './icons.js';
 import { reducedMotion } from '../env.js';
@@ -103,13 +103,13 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   // ---------- switching ----------
   // Zoom-through: entering, the map flies toward the Americas and the plate unfolds from the portal while
   // the map zooms on into it; leaving, the plate folds back into the portal and the map zooms out to
-  // where it was (or to the place/journey just chosen). Reduced motion: a plain cross-fade.
+  // the Americas around it (or to the place/journey just chosen) — never back to where the map was before,
+  // far from the portal (owner 12-19). Reduced motion: a plain cross-fade.
   const plate = view.root;
   let applied = null;
   let token = 0; // bumps on every switch: stale timers and animations stop
   let timers = [];
   let anim = null;
-  let saved = null; // map camera before zooming in, restored on the way out
   let pendingOrigin = null; // [lng, lat] the user clicked (the portal)
   let zoomedIn = false; // the map sits zoomed into the portal (left that way by zoomIn)
 
@@ -122,7 +122,6 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     html.classList.remove('surface-zoom-in', 'surface-zoom-out');
     plate.style.transformOrigin = '';
   }
-  const cameraNow = () => ({ center: map.getCenter().toArray(), zoom: map.getZoom(), bearing: map.getBearing(), pitch: map.getPitch(), padding: { ...NO_PADDING } });
 
   /** Camera framing both continents (and the portal) in the free map area. */
   function americasCamera() {
@@ -160,7 +159,6 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   function zoomIn(s) {
     const tl = zoomTimeline('in', { reduced: reducedMotion() });
     if (tl.kind === 'fade') return tl.total;
-    saved = saved || cameraNow();
     zoomedIn = true;
     html.classList.add('surface-zoom-in');
     const cam = americasCamera();
@@ -175,23 +173,19 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
   }
 
   /** Where the map ends up after leaving the schematic: null when the player frames a journey itself. */
-  function returnCamera(s, { reduced }) {
+  function returnCamera(s) {
     if (s.selectedJourneyId) return null;
     const place = s.selectedPlaceId && index.placeById.get(s.selectedPlaceId);
     const pc = place && placeCamera(place, 0);
     if (pc) return freeCamera({ ...pc, bearing: 0, pitch: 0 }, mapPadding());
-    if (saved) return saved;
-    if (reduced) return null; // the camera never moved
-    const b = new maplibregl.LngLatBounds(HOME_VIEW[0], HOME_VIEW[1]);
-    return map.cameraForBounds(b, { padding: relativePadding(map, mapPadding(16)) });
+    return americasCamera() || null;
   }
 
   /** `midway`: the plate's state when a zoom-in was cut short (plateMidway), so the fold starts there. */
   function zoomOut(s, midway = null) {
     const reduced = reducedMotion();
     const tl = zoomTimeline('out', { reduced });
-    const target = returnCamera(s, { reduced });
-    saved = null;
+    const target = returnCamera(s);
     if (tl.kind === 'fade') {
       zoomedIn = false;
       // jumpTo ignores `offset`, so an instant easeTo: unlike jumpTo it fires movestart/move/moveend (once
