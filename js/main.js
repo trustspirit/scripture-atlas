@@ -293,6 +293,7 @@ async function boot() {
   // said through the stage's live region (ui/surface.js) once per pick
   const focusName = (f) => {
     if (f.kind === 'hymn') { const h = index.hymnById.get(f.id); return h ? `찬송가 「${h.titleKo}」` : ''; }
+    if (f.kind === 'event') { const e = index.eventById && index.eventById.get(f.id); return e ? `사건 「${e.title}」` : ''; }
     const c = index.saintsById.get(f.id);
     return c ? `「성도들」 ${c.volume}권 ${c.chapter}장 「${c.titleKo}」` : '';
   };
@@ -304,6 +305,9 @@ async function boot() {
     const card = drawer.querySelector('.drawer__card');
     const target = card && card.querySelector(`[data-focus="${f.kind}:${CSS.escape(f.id)}"]`);
     if (!target) return false;
+    // a 교리와 성약 row (and the 나머지 편 list holding it) folds its event away: open it to show it
+    const own = target.querySelector(':scope > details');
+    for (let d = own || target.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true;
     for (const t of card.querySelectorAll('.is-focus')) if (t !== target) { t.classList.remove('is-focus'); t.removeAttribute('aria-current'); }
     target.classList.add('is-focus');
     // keyboard and screen-reader users land on it too: focusable, marked, and focused without a jump
@@ -369,7 +373,7 @@ async function boot() {
       // rows the reader opened while the detail was on its way stay open when it lands (fix-wave m4)
       const opened = was ? openRows(was) : null;
       const detail = detailOf(cardFiles(state));
-      renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch, detail, people: people() });
+      renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch, detail, people: people(), showPlace: (id) => { if (mapReady) showLinkedPlace(id, 600); } });
       if (was) {
         const card = drawer.querySelector('.drawer__card');
         if (card) { reopenRows(card, opened); card.scrollTop = top; }

@@ -126,7 +126,7 @@ export function placeFromSearch(state, id) {
 }
 
 // A hymn or 「성도들」 chapter (Task 54) is a section of a card: picking one opens the card that holds it and
-// names the section the card scrolls to (`cardFocus`: {kind: 'hymn' | 'saints', id}; a new object each
+// names the section the card scrolls to (`cardFocus`: {kind: 'hymn' | 'saints' | 'event', id}; a new object each
 // pick, so picking the same one again scrolls again).
 const focusOf = (focus) => Object.freeze({ kind: focus.kind, id: focus.id });
 
@@ -138,6 +138,14 @@ export function sectionFromSearch(state, placeId, focus) {
 /** An old `#hymn=` / `#saints=` link typed while the app runs (ui/backstack.js): scroll the card it opened to it. */
 export function focusSection(_state, focus) {
   return { cardFocus: focusOf(focus) };
+}
+
+/**
+ * A related event on a place card (다른 곳에 표시된 관련 사건): the card of the place it is pinned at, scrolled to
+ * that event (`cardFocus` {kind: 'event', id}); as a `#place=` link otherwise.
+ */
+export function eventOnCard(state, placeId, eventId) {
+  return { ...placeFromLink(state, placeId), cardFocus: focusOf({ kind: 'event', id: eventId }) };
 }
 
 /** A `#place=` link arriving while the app runs. */
@@ -366,7 +374,7 @@ const ACTIONS = {
   openJourney, journeyFromRuler, journeyFromStart, journeyFromSearch, journeyFromCard, closeJourney, showTab,
   openPlayer, closePlayer, goToStep, nextStep, stopFromMap, stopFromList, stopCardFromPlayer, releaseHold,
   crossToSchematic, returnFromBridge,
-  placeFromMap, placeFromList, placeFromSearch, sectionFromSearch, focusSection, placeFromLink, placeFromLandfall, closeCard,
+  placeFromMap, placeFromList, placeFromSearch, sectionFromSearch, focusSection, eventOnCard, placeFromLink, placeFromLandfall, closeCard,
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
   filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,

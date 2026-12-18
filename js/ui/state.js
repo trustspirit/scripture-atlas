@@ -91,7 +91,7 @@ export function initialState(ds) {
     playerHold: false, // open the player paused (returning over the bridge)
     intro: false, // first-visit start panel in the index (what you can do here)
     detail: 0, // bumped whenever card-only detail arrives (js/core/load.js createDetailLoader)
-    cardFocus: null, // {kind: 'hymn' | 'saints', id}: the card section a search pick or an old link scrolls to
+    cardFocus: null, // {kind: 'hymn' | 'saints' | 'event', id}: the card section a search pick or an old link scrolls to
     temples: false, // F4 「성전」 layer on the map (not remembered between visits, as satellite and eras)
     selectedTempleId: null, // F4 the open temple card (data/temples.json id)
     selectedPersonId: null, // F3 the open person (data/people.json id): their card in the index, their events on the map

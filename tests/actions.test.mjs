@@ -383,3 +383,10 @@ test('every subscriber is handed the same frozen patch: one cannot change what t
   assert.ok(got.at(-1).collections instanceof ReadonlySet);
   assert.equal(got.at(-1).collections, store.get().collections);
 });
+
+test('eventOnCard: a related event opens the card it is pinned at, scrolled to that event', () => {
+  const p = A.eventOnCard({ ...base, player: true }, 'libnah', 'tirhakah-libnah');
+  assert.deepEqual(p, { selectedPlaceId: 'libnah', player: false, view: 'places', cardFocus: { kind: 'event', id: 'tirhakah-libnah' } });
+  assert.ok(Object.isFrozen(p.cardFocus));
+  assert.notEqual(A.eventOnCard(base, 'x', 'e').cardFocus, A.eventOnCard(base, 'x', 'e').cardFocus); // the same pick again scrolls again
+});

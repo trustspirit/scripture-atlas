@@ -196,7 +196,7 @@ export function drawerBar(kind, col, onClose, closeLabel, { copy = true } = {}) 
  * Phones put the title first (the photo follows the section chips) so the half-height sheet shows
  * what the card is and how much is below.
  */
-export function renderDetail(root, placeId, ds, index, store, { sch = null, detail = null, people = null } = {}) {
+export function renderDetail(root, placeId, ds, index, store, { sch = null, detail = null, people = null, showPlace = () => {} } = {}) {
   const place = index.placeById.get(placeId);
   // the same photo already shown (the card is filled in as its detail arrives): keep it, no second fade
   const hero = place && place.photos && place.photos[0];
@@ -301,7 +301,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
     const row = (r) => {
       const e = r.event;
       const vids = r.own ? videoList(e.videos, seenVideos) : [];
-      return el('li', { class: 'pc-rev' }, [el('details', { class: 'pc-rev__x' }, [
+      return el('li', { class: 'pc-rev', 'data-focus': `event:${e.id}` }, [el('details', { class: 'pc-rev__x' }, [
         el('summary', { class: 'pc-rev__s' }, [
           el('span', { class: 'pc-rev__t', text: r.label }),
           el('span', { class: 'pc-rev__d num', text: r.date }),
@@ -352,7 +352,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
     parts.push(section('경전 사건', events.map(e => {
       const col = colorOf.get(e.collection);
       const vids = videoList(e.videos, seenVideos);
-      return el('article', { class: 'pc-ev', style: `--c:${col ? col.color : '#1B1E23'}` }, [
+      return el('article', { class: 'pc-ev', 'data-focus': `event:${e.id}`, style: `--c:${col ? col.color : '#1B1E23'}` }, [
         el('div', { class: 'pc-ev__meta' }, [
           el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
           el('span', { text: col ? col.nameKo : e.collection }),
@@ -373,13 +373,24 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   // events pinned where they happened that are about this place too (relatedPlaceIds): title, year and a
   // link to the place that holds the full event
   // an event with no recorded place (placeId null, e.g. 교성 87) is listed too, without a link
+  // the link opens the card it is pinned at, scrolled to the event (cardFocus); the href stays for a new tab
+  const eventLink = (e, at) => {
+    const a = el('a', { class: 'link', href: `#place=${encodeURIComponent(at.id)}`, text: e.title, 'aria-label': `${e.title} — ${at.nameKo}에서 보기` });
+    a.addEventListener('click', (ev) => {
+      if (ev.button !== 0 || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+      ev.preventDefault();
+      act.eventOnCard(at.id, e.id);
+      showPlace(at.id); // as a #place= link would: the map goes there too
+    });
+    return a;
+  };
   const elsewhere = relatedEventsAt(index, placeId, state).filter(e => e.placeId === null || index.placeById.has(e.placeId));
   if (elsewhere.length) {
     parts.push(section('다른 곳에 표시된 관련 사건', el('ul', { class: 'pc-list' }, elsewhere.map((e) => {
       const at = e.placeId === null ? null : index.placeById.get(e.placeId);
       const year = formatYear(e.year, e.circa);
       return el('li', { class: 'pc-att' }, [
-        at ? el('a', { class: 'link', href: `#place=${encodeURIComponent(at.id)}`, text: e.title }) : el('span', { class: 'pc-list__t', text: e.title }),
+        at ? eventLink(e, at) : el('span', { class: 'pc-list__t', text: e.title }),
         el('span', { class: 'pc-list__m' }, [el('span', { text: `${at ? `${at.nameKo}에서` : '기록된 장소 없음'}${year ? ' · ' : ''}` }), year ? el('span', { class: 'num', text: year }) : null]),
         e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
       ]);
