@@ -6,7 +6,7 @@
 // Forward reopens what Back closed.
 import { parseHash, hashFor, linkFilters } from '../core/hash.js';
 import { bridgeFromHistory } from '../core/bridge.js';
-import { snapOf, depthOf, sameSnap, planHistory, refitTrail, clampBack, BASE_SNAP } from '../core/backstack.js';
+import { snapOf, depthOf, sameSnap, planHistory, refitTrail, clampBack, settleOp, BASE_SNAP } from '../core/backstack.js';
 import { outsidePerson } from '../core/people.js';
 
 // this page load: entries stamped with another one were made before a reload
@@ -129,6 +129,11 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
       if (st && st.atlas && st.snap) { cur = st.snap; curBridge = st.bridge || null; }
       trail = base;
       write('push', snap, [...base, depthOf(snap)]);
+    } else if (st && st.atlas && st.snap && Array.isArray(st.trail) && settleOp(st.trail[at], snap) === 'push') {
+      // something opened while stepping back (F5: the tap that closed a popover opened the guide): the entry
+      // landed on keeps what it was, and what is open now goes over it
+      cur = st.snap; curBridge = st.bridge || null; trail = st.trail.slice(0, at + 1);
+      write('push', snap, [...trail, depthOf(snap)]);
     } else write('replace', snap, [...base, depthOf(snap)]);
     if (dirty) { dirty = false; sync(); }
   }

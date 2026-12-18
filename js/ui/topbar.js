@@ -14,7 +14,7 @@ const SEARCH_ICON = () => svg(18, 18, '0 0 18 18', [
   ['path', { d: 'M12 12l5 5', stroke: 'currentColor', 'stroke-width': 1.7 }],
 ], 'search__ic');
 /** 「목록」: three ruled lines, as an index page. */
-const LIST_ICON = () => svg(22, 22, '0 0 22 22', [
+export const LIST_ICON = () => svg(22, 22, '0 0 22 22', [
   ['path', { d: 'M3 6h16M3 11h16M3 16h16', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8 }],
 ], 'list-btn__ic');
 /**
@@ -52,7 +52,7 @@ export function modesEl(ds, index, store, cls) {
 
 /**
  * Top bar: mark + title, view tabs, search, and a slot for the layers button.
- * Returns {search, layersSlot}. `onSearchKey(e)` gets the search box's keys first (↑↓ Enter).
+ * Returns {search, layersSlot, howtoSlot, listBtn, fold}. `onSearchKey(e)` gets the search box's keys first (↑↓ Enter).
  */
 export function renderTopbar(root, ds, index, store, { onSearchKey = () => false } = {}) {
   const { act } = store;
@@ -100,6 +100,8 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   });
 
   const layersSlot = el('div', { class: 'top__layers' });
+  // F5 wide screens: 「사용법」 left of the layers button (main.js fills it; phones have it in the menu list)
+  const howtoSlot = el('div', { class: 'top__help' });
 
   root.append(
     listBtn,
@@ -111,7 +113,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
     modesEl(ds, index, store, 'modes--top'),
     searchBox,
     cancel,
-    el('div', { class: 'top__r' }, [layersSlot]),
+    el('div', { class: 'top__r' }, [howtoSlot, layersSlot]),
   );
 
   const render = (s) => {
@@ -129,5 +131,5 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
   render(store.get());
   /** Folds the phone bar back to 목록 + mark + box (the query stays). */
   const fold = () => { if (document.activeElement === search) search.blur(); setOpen(false); };
-  return { search, layersSlot, listBtn, fold };
+  return { search, layersSlot, howtoSlot, listBtn, fold };
 }

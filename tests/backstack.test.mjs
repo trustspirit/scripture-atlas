@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { snapOf, depthOf, sameSnap, planHistory, BASE_SNAP, refitTrail, clampBack } from '../js/core/backstack.js';
+import { snapOf, depthOf, sameSnap, planHistory, BASE_SNAP, refitTrail, clampBack, settleOp } from '../js/core/backstack.js';
 
 const S = (o = {}) => ({ surface: 'map', selectedJourneyId: null, selectedPlaceId: null, player: false, ...o });
 
@@ -96,4 +96,27 @@ test('F4 a temple card is one card layer: depth, equality, the player hides it',
   assert.deepEqual(planHistory([0, 1], t, snapOf(S({ selectedPlaceId: 'jerusalem' }))), { op: 'replace', trail: [0, 1] });
   assert.equal(clampBack({ ...BASE_SNAP, temple: 't' }, BASE_SNAP).temple, null);
   assert.equal(clampBack({ ...BASE_SNAP, temple: 't' }, t).temple, 't');
+});
+
+test('settleOp: a layer opened while a step back was on its way goes over the entry landed on', () => {
+  const card = snapOf({ selectedPlaceId: 'a' });
+  // a card's popover closed by the tap that opened the guide (both the popover slot): landed on the card (1)
+  assert.equal(settleOp(1, { ...card, pop: true }), 'push');
+  // landed on the card with the card still all that is open, or less: the entry is rewritten
+  assert.equal(settleOp(1, card), 'replace');
+  assert.equal(settleOp(1, BASE_SNAP), 'replace');
+  assert.equal(settleOp(undefined, { ...card, pop: true }), 'replace');
+});
+
+test('settleOp at the root: Android Back onto the bare map with something opened meanwhile', () => {
+  const card = snapOf({ selectedPlaceId: 'a' });
+  // landed on the root entry (depth 0, the bare map) while the guide (the popover slot) opened: pushed over it,
+  // so the next Back returns to the bare map instead of leaving the app
+  assert.equal(settleOp(0, { ...BASE_SNAP, pop: true }), 'push');
+  assert.equal(settleOp(0, card), 'push');
+  // landed on the root with nothing open: the root entry is rewritten, never pushed (no extra entry at the root)
+  assert.equal(settleOp(0, BASE_SNAP), 'replace');
+  // no entry of ours (null), or a step that never came: rewritten
+  assert.equal(settleOp(null, { ...BASE_SNAP, pop: true }), 'replace');
+  assert.equal(settleOp(null, BASE_SNAP), 'replace');
 });

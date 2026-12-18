@@ -29,6 +29,7 @@ import { mountOfflineNote } from './ui/offline.js';
 import { mountListDrawer } from './ui/listdrawer.js';
 import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
+import { mountHowTo } from './ui/howto.js';
 import { PEOPLE_FILE, peopleIndex, personStops, stepView } from './core/people.js';
 
 async function fetchJson(p) {
@@ -208,11 +209,30 @@ async function boot() {
   // Back closes the innermost layer (drawer, card, player, journey, schematic), as Esc does
   const back = mountBackStack({ store, index, sch, ctx: surfaceCtx, collectionIds: ds.collections.map(c => c.id) });
   back.setList(listDrawer);
-  back.setPop(kingsLayer(back.sync)); // F1: a name's popover in a card is one Back entry
   listDrawer.setOnToggle(back.sync);
+  // F5 「사용법」: the first-visit guide (js/ui/howto.js), pointing at Jerusalem on the map step; opened from
+  // the closed menu list, the focus comes back to the menu button
+  const jerusalem = index.placeById.get('jerusalem');
+  // F1 a name's popover in a card and F5 the guide share the Back stack's one popover slot, so only one is
+  // open at a time and one Back closes just that one: each closes the other as it opens
+  let kings = null;
+  const howto = mountHowTo({
+    map, place: jerusalem && jerusalem.coord, onToggle: back.sync, onOpen: () => { if (kings && kings.isOpen()) kings.close(); },
+    fallback: () => (isMobile() ? top.listBtn : $('topbar').querySelector('.search__input')),
+  });
+  // wide screens: 「사용법」 in the top bar, left of 「지형」, always there (the start panel's link goes with the panel)
+  top.howtoSlot.append(howto.link('top__howto', { label: '사용법' }));
+  kings = kingsLayer(() => {
+    if (kings && kings.isOpen() && howto.layer.isOpen()) howto.layer.close({ reason: 'skip' });
+    back.sync();
+  });
+  back.setPop({
+    isOpen: () => kings.isOpen() || howto.layer.isOpen(),
+    close: (o) => { howto.layer.close(o); kings.close(o); },
+  });
   browse = renderBrowse($('index'), ds, index, store, {
     map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc,
-    people, personStops: personStopsOf, peopleStatus: () => peopleDoc().status, stepBack: () => back.back(),
+    people, personStops: personStopsOf, peopleStatus: () => peopleDoc().status, stepBack: () => back.back(), howto,
   });
   renderRuler($('ruler'), ds, index, store);
   {
@@ -222,6 +242,8 @@ async function boot() {
     if (sch) {
       browseEl.insertBefore(schRowEl('ldr__sch'), browseEl.querySelector('.list'));
     }
+    // F5 phones: 「사용법 다시 보기」 under it in the menu list; the list closes first and stays closed after
+    browseEl.insertBefore(howto.link('ldr__howto', { arrow: true, before: () => listDrawer.close({ restore: false }) }), browseEl.querySelector('.list'));
     // (moved into the drawer, the list is drawn even behind an open journey: draw it now, not at the next change)
     // on phones #index holds only the journey detail; the drawer is the list
     const placeList = () => {
@@ -237,7 +259,16 @@ async function boot() {
   // The check runs again on that frame: a link that arrived meanwhile (a hash change while the page booted)
   // has opened a card or a journey, and the drawer must not cover it — `intro` alone stays true for a card.
   const startScreen = (s) => s.intro && !s.selectedPlaceId && !s.selectedJourneyId && !s.selectedTempleId && !s.selectedPersonId && s.surface === 'map' && !/[#&](place|journey|view|hymn|saints|temple|person)=/.test(location.hash);
-  if (isMobile() && startScreen(store.get())) requestAnimationFrame(() => { if (isMobile() && startScreen(store.get())) listDrawer.open(); });
+  const openStart = () => { if (isMobile() && startScreen(store.get())) listDrawer.open(); };
+  if (howto.wanted()) {
+    // F5 a plain first visit: the guide, over the framed start view; on phones the start drawer waits for it
+    // to end (시작하기 or 건너뛰기) and then opens as it would have — or, when the guide's module does not come
+    // (failed, or not in within a few seconds: js/ui/howto.js), at once without it
+    let shown = false;
+    const show = () => { if (!shown) { shown = true; howto.autoShow(() => setTimeout(openStart, 0)); } };
+    whenMapLoaded(map, () => requestAnimationFrame(show));
+    setTimeout(show, 4000); // the map is slow (or offline): the guide all the same
+  } else if (isMobile() && startScreen(store.get())) requestAnimationFrame(openStart);
 
   // ---------- mobile sheet: grab handle, then the same panels as desktop (the list is in the drawer) ----------
   const sheet = $('sheet');

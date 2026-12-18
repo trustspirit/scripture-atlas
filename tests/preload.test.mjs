@@ -43,10 +43,10 @@ test('index.html preloads exactly the data files boot() fetches', async () => {
   assert.deepEqual([...listed].sort(), [...BOOT_FILES].sort());
 });
 
-test('the F2 / F3 / F4 views load on first use: not modulepreloaded, but precached for offline (review I2)', async () => {
+test('the F2 / F3 / F4 / F5 views load on first use: not modulepreloaded, but precached for offline (review I2)', async () => {
   const { moduleGraph } = await import('../scripts/lib/precache.mjs');
   const { all, dynamicOnly } = moduleGraph(root);
-  const lazy = ['js/core/metrics.js', 'js/ui/profile.js', 'js/ui/temple.js', 'js/map/temples.js', 'js/ui/person.js', 'js/ui/browse/person.js', 'js/map/person.js'];
+  const lazy = ['js/core/metrics.js', 'js/ui/profile.js', 'js/ui/temple.js', 'js/map/temples.js', 'js/ui/person.js', 'js/ui/browse/person.js', 'js/map/person.js', 'js/ui/guide.js'];
   assert.deepEqual([...dynamicOnly].sort(), [...lazy].sort());
   const html = read('index.html');
   const listed = new Set([...html.matchAll(/<link rel="modulepreload" href="([^"]+)">/g)].map(m => m[1]));
