@@ -1365,9 +1365,10 @@
     "nameKo": "세인트조지 (유타 세인트조지 성전)",
     "nameEn": "St. George, Utah",
     "kind": "temple",
+    "templeId": "st-george-utah",
     "coord": [
-      -113.57806,
-      37.10056
+      -113.578041,
+      37.100535
     ],
     "certainty": "known",
     "summary": "유타 남부의 성도 정착지. 1877년 이곳 성전에서 처음으로 죽은 자를 위한 엔다우먼트가 행해졌다.",
@@ -1394,8 +1395,8 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/26-for-the-best-good-of-zion?lang=kor"
       },
       {
-        "label": "좌표 · Wikipedia: St. George Utah Temple (영문)",
-        "url": "https://en.wikipedia.org/wiki/St._George_Utah_Temple"
+        "label": "좌표 · Church News 성전 연감: St. George Utah Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/st-george-utah/"
       }
     ],
     "modern": {
@@ -3378,9 +3379,10 @@
     "nameKo": "맨타이 성전",
     "nameEn": "Manti Utah Temple",
     "kind": "temple",
+    "templeId": "manti-utah",
     "coord": [
-      -111.63306,
-      39.27306
+      -111.63376,
+      39.272906
     ],
     "certainty": "known",
     "summary": "유타 샌피트밸리 맨타이에 있는 성전. 1888년 5월 윌포드 우드럽이 헌납했다.",
@@ -3403,8 +3405,8 @@
         "url": "https://www.churchofjesuschrist.org/temples/details/manti-utah-temple?lang=kor"
       },
       {
-        "label": "좌표 · Wikidata: Manti Utah Temple (Q1549220)",
-        "url": "https://www.wikidata.org/wiki/Q1549220"
+        "label": "좌표 · Church News 성전 연감: Manti Utah Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/manti-utah/"
       }
     ],
     "modern": {
@@ -6433,9 +6435,10 @@
     "nameKo": "아이다호폴스 성전",
     "nameEn": "Idaho Falls Idaho Temple",
     "kind": "temple",
+    "templeId": "idaho-falls-idaho",
     "coord": [
-      -112.041,
-      43.4998
+      -112.0415,
+      43.499819
     ],
     "certainty": "known",
     "summary": "아이다호 남동부 아이다호폴스의 성전.",
@@ -6450,8 +6453,8 @@
     ],
     "sources": [
       {
-        "label": "좌표 · Wikidata: Idaho Falls Idaho Temple (Q845150)",
-        "url": "https://www.wikidata.org/wiki/Q845150"
+        "label": "좌표 · Church News 성전 연감: Idaho Falls Idaho Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/idaho-falls-idaho/"
       },
       {
         "label": "교회 · 복음 자료실: 「성도들」 3권 31장 “올바른 방향”",
@@ -6766,9 +6769,10 @@
     "nameKo": "조던리버 성전",
     "nameEn": "Jordan River Utah Temple",
     "kind": "temple",
+    "templeId": "jordan-river-utah",
     "coord": [
-      -111.932,
-      40.5661
+      -111.931417,
+      40.566354
     ],
     "certainty": "known",
     "summary": "데리어스 그레이와 마리 테일러가 프리드먼 은행 기록에 있는 가족들의 인봉을 행한 유타 사우스조던의 성전.",
@@ -6787,8 +6791,8 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/28-the-lords-path?lang=kor"
       },
       {
-        "label": "좌표 · Wikidata: Jordan River Utah Temple (Q1001098)",
-        "url": "https://www.wikidata.org/wiki/Q1001098"
+        "label": "좌표 · Church News 성전 연감: Jordan River Utah Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/jordan-river-utah/"
       }
     ],
     "modern": {

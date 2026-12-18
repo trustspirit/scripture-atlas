@@ -4,6 +4,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { loadAllFromDisk } from './helpers.mjs';
 
 const doc = JSON.parse(readFileSync(new URL('../data/temples.json', import.meta.url), 'utf8'));
 const urls = JSON.parse(readFileSync(new URL('./fixtures/temple-urls.json', import.meta.url), 'utf8'));
@@ -103,4 +105,20 @@ test('temples: coordinates checked against a second source (OpenStreetMap or Wik
     if (t.coordSource !== 'churchnews') assert.ok(t.sources.coord, `${t.id}: a coordinate moved off Church News says where from`);
     if (t.sources.coord !== undefined) assert.match(t.sources.coord, /^https:\/\/(www\.openstreetmap\.org\/(node|way|relation)|www\.wikidata\.org\/wiki)\/\w+$/, `${t.id} sources.coord`);
   }
+});
+
+test('places: a templeId names a temple of data/temples.json; a temple-place sits on its temple', () => {
+  const ds = loadAllFromDisk(fileURLToPath(new URL('..', import.meta.url)));
+  const byId = new Map(temples.map(t => [t.id, t]));
+  const withId = ds.places.filter(p => p.templeId !== undefined);
+  assert.ok(withId.length > 0);
+  for (const p of withId) {
+    const t = byId.get(p.templeId);
+    assert.ok(t, `${p.id}: no temple ${p.templeId}`);
+    if (p.kind === 'temple') assert.deepEqual(p.coord, t.coord, `${p.id} coord`);
+  }
+  // every mapped temple-place is one of today's temples (the layer leaves it out: core/temples.js templeStandIns)
+  for (const p of ds.places.filter(p => p.kind === 'temple' && p.coord)) assert.ok(p.templeId, `${p.id} templeId`);
+  const ids = withId.map(p => p.templeId);
+  assert.equal(new Set(ids).size, ids.length, 'one place per temple');
 });

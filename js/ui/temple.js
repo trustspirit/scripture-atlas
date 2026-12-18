@@ -75,9 +75,10 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
  * card open, the search in use), then the temples the ruler's range reaches are drawn while the layer is on,
  * the open one ringed. Like the satellite and era switches, it is not remembered between visits. A temple picked from the search or a link
  * brings it into view (`show(temple)`), one tapped on the map does not; an unknown id closes its card once the file is in.
- * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path.
+ * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path; `skip`: the ids of the temples a
+ * temple-place already marks (core/temples.js templeStandIns), left off the layer.
  */
-export function mountTempleLayer({ store, map, docs, file, show }) {
+export function mountTempleLayer({ store, map, docs, file, show, skip = null }) {
   const { act } = store;
   let drawn = null;
   let ringed;
@@ -89,7 +90,7 @@ export function mountTempleLayer({ store, map, docs, file, show }) {
     const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}`;
     if (key !== drawn) {
       drawn = key;
-      setTemples(map, s.temples && data ? visibleTemples(data, s.yearRange) : [], (id) => { tapped = id; act.templeFromMap(id); });
+      setTemples(map, s.temples && data ? visibleTemples(data, s.yearRange, skip) : [], (id) => { tapped = id; act.templeFromMap(id); });
     }
     if (s.selectedTempleId !== ringed) { ringed = s.selectedTempleId; setSelectedTemple(map, ringed); }
     // A ruler range that no longer reaches the open temple drops it from the layer (its crosshair goes with

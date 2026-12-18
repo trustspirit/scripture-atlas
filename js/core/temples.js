@@ -13,10 +13,21 @@ export function templeInRange(temple, yearRange) {
   return !!(temple && temple.dedicated) && temple.dedicated.year <= yearRange[1];
 }
 
-/** The temples the 「성전」 layer draws under the ruler's range (`doc`: the loaded file, or null). */
-export function visibleTemples(doc, yearRange) {
+/**
+ * The temples a place of kind "temple" stands for (its `templeId`: new-zealand-temple, st-george-ut …): the
+ * same building at the same coordinate, already a marker of its own. The 「성전」 layer leaves them out.
+ */
+export function templeStandIns(places) {
+  return new Set((places || []).filter(p => p.kind === 'temple' && p.templeId && Array.isArray(p.coord)).map(p => p.templeId));
+}
+
+/**
+ * The temples the 「성전」 layer draws under the ruler's range (`doc`: the loaded file, or null), but for the
+ * ids in `skip` (templeStandIns: a temple-place is drawn there already, no second marker).
+ */
+export function visibleTemples(doc, yearRange, skip = null) {
   const all = (doc && doc.temples) || [];
-  return all.filter(t => Array.isArray(t.coord) && templeInRange(t, yearRange));
+  return all.filter(t => Array.isArray(t.coord) && templeInRange(t, yearRange) && !(skip && skip.has(t.id)));
 }
 
 /** The temple with `id`, or null (also while the file is not loaded). */
