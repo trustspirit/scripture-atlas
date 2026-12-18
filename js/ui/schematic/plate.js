@@ -295,8 +295,11 @@ export function createPlate(S) {
   return { drawBase, drawRiver, drawNodes, drawArrival, drawLanding, drawRelations };
 }
 
-/** The legend (symbols) and the 높낮이 inset beside the plate. */
-export function buildLegend(legend, inset) {
+/**
+ * The legend (symbols) and the 높낮이 inset beside the plate. `footprints`: some journey on the plate has a leg the
+ * text says was travelled on foot (Task 61 fix round 1), which alone earns the footprint row.
+ */
+export function buildLegend(legend, inset, { footprints = false } = {}) {
   const sv = (w, h, kids, vb) => s('svg', { width: w, height: h, viewBox: vb || `0 0 ${w} ${h}`, 'aria-hidden': 'true' }, kids);
   const row = (icon, label) => [icon, el('span', { text: label })];
   legend.replaceChildren(
@@ -305,7 +308,10 @@ export function buildLegend(legend, inset) {
     ...row(sv(26, 14, [s('text', { x: 0, y: 11, 'font-size': 11, 'font-weight': 700, 'letter-spacing': 2, fill: '#444' }, [t('땅')])]), '땅 (자간을 벌린 이름)'),
     ...row(sv(26, 16, [s('path', { d: 'M-11 5 Q-4 -9 0 -8 Q5 -8 11 5 Z', fill: '#E1DFD8', stroke: '#555', 'stroke-width': 1.2 })], '-13 -9 26 16'), '언덕·산'),
     ...row(sv(26, 14, [s('ellipse', { cx: 13, cy: 7, rx: 10, ry: 4.8, fill: '#DCE6EC', stroke: SEA, 'stroke-width': 1.3 })]), '물'),
-    ...row(sv(26, 10, [s('path', { d: 'M1 5h24', stroke: BOM, 'stroke-width': 3.4, 'stroke-linecap': 'round', 'stroke-dasharray': '0.1 7' })]), '여정 경로 (걸어서)'),
+    ...row(sv(26, 10, [s('path', { d: 'M1 5h24', stroke: BOM, 'stroke-width': 3.4, 'stroke-linecap': 'round', 'stroke-dasharray': '0.1 7' })]), '여정 경로'),
+    ...(footprints ? row(sv(26, 12, [-1, 1].map((side, k) => s('g', { transform: `translate(${8 + k * 10} ${6 + side * 2.6}) rotate(90)` }, [
+      s('ellipse', { cx: 0, cy: -1, rx: 1.7, ry: 2.6, fill: '#3B3B36' }), s('ellipse', { cx: 0, cy: 2.6, rx: 1.2, ry: 1.2, fill: '#3B3B36' }),
+    ]))), '발자국 (본문이 행군했다고 한 길)') : []),
     ...row(sv(26, 8, [s('path', { d: 'M0 4h26', stroke: BOM, 'stroke-width': 2, 'stroke-dasharray': '5 4' })]), '해석에 따라 다름 · 위치 추정'),
     ...row(sv(26, 14, [s('rect', { x: 1, y: 2, width: 24, height: 10, fill: 'url(#sch-stp)', stroke: '#777', 'stroke-dasharray': '1 2' })]), '광야'),
     ...row(sv(26, 14, [s('path', { d: 'M4 12 L13 3 L22 12', fill: 'none', stroke: '#555', 'stroke-width': 1.2 })]), '높은 땅 (‘올라가다’)'),

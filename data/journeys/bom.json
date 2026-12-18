@@ -772,6 +772,7 @@
     "stops": [
       {
         "placeId": "land-of-jershon",
+        "vehicle": "foot",
         "note": "니파이인의 군대가 여어숀 땅에 모여 앤티오눔에서 온 레이맨인들을 맞음",
         "refs": [
           "앨 43:4",
@@ -853,6 +854,7 @@
     "stops": [
       {
         "placeId": "city-of-angola",
+        "vehicle": "foot",
         "eventId": "bom-city-of-angola",
         "note": "제327년 북쪽으로 퇴각하다 앤골라 성을 점령해 방비했으나 쫓겨남",
         "refs": [
@@ -1352,6 +1354,7 @@
       },
       {
         "placeId": "city-of-antiparah",
+        "vehicle": "foot",
         "eventId": "bom-city-of-antiparah",
         "note": "레이맨인들의 가장 강한 군대를 북쪽 광야로 유인한 뒤 돌이켜 앤티푸스의 군대와 함께 이김",
         "refs": [
@@ -2177,6 +2180,7 @@
       },
       {
         "placeId": "mount-antipas",
+        "vehicle": "foot",
         "eventId": "bom-mount-antipas",
         "note": "리혼타이가 내려와 아맬리카이아의 병사들을 포위하고, 아맬리카이아가 부지휘관이 됨",
         "refs": [

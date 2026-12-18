@@ -18,7 +18,7 @@ import { el } from './dom.js';
 import { reducedMotion } from '../env.js';
 import { s, plane } from './schematic/svg.js';
 import { createPlate, buildLegend } from './schematic/plate.js';
-import { createTrails } from './schematic/trails.js';
+import { createTrails, onFoot } from './schematic/trails.js';
 import { createLayout } from './schematic/layout.js';
 import { mountGestures } from './schematic/gestures.js';
 import { createCamera } from './schematic/camera.js';
@@ -58,7 +58,8 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
   root.replaceChildren(svg, heading, exitBtn, banners, caption, legend, inset, zoomBox, exitHint, originBtn);
   // the plate is fitted below the banners: refit when one appears or is dismissed
   { let seenH = -1; new ResizeObserver(() => { const h = banners.offsetHeight; if (h !== seenH) { seenH = h; requestAnimationFrame(render); } }).observe(banners); }
-  buildLegend(legend, inset);
+  // footprints only where the text says a leg was travelled on foot (Task 61 fix round 1)
+  buildLegend(legend, inset, { footprints: ds.journeys.some(j => j.view === 'schematic' && j.stops.some(onFoot)) });
 
   let raf = 0;
   const pointArrivals = (sch.arrivals || []).filter(a => a.x !== undefined);

@@ -183,6 +183,15 @@ test('legHowKo words a leg in travel order, by its recorded vehicle; an unrecord
   assert.equal(legHowKo({ mode: 'air', vehicle: 'plane' }), '비행기로');
 });
 
+test('legHowUnlessNoted: the player headline leaves the how out when the note already says it (fix round 1)', async () => {
+  const { legHowUnlessNoted } = await import('../js/core/journey.js');
+  assert.equal(legHowUnlessNoted({ vehicle: 'train', legNote: '열차로 멕시코시티까지 (철도 노선은 대략적)' }), '');
+  assert.equal(legHowUnlessNoted({ vehicle: 'train', legNote: '노선은 대략적' }), '열차로');
+  assert.equal(legHowUnlessNoted({ vehicle: 'train' }), '열차로');
+  assert.equal(legHowUnlessNoted({ mode: 'land', legNote: '육로로 가다' }), '육로로');
+  assert.equal(legHowUnlessNoted({ via: [[1, 1]], modes: ['land', 'river'], vehicle: ['wagon', 'steamboat'], legNote: '마차로 … 증기선으로 오하이오강' }), '');
+});
+
 test('journeySegments: each part carries the vehicle of its mode run; legVehicles (Task 61)', async () => {
   const { legVehicles } = await import('../js/core/journey.js');
   const places = new Map([['a', { id: 'a', coord: [0, 0], certainty: 'known' }], ['b', { id: 'b', coord: [2, 0], certainty: 'known' }]]);
@@ -240,11 +249,12 @@ test('routeKey: the legend rows and note shown with a route (journey panel and p
     { mode: 'land', dashed: false }, { mode: 'sea', dashed: false }, { mode: 'river', dashed: false }, { mode: 'land', dashed: true },
   ];
   assert.deepEqual(routeKey({ stops: [] }, segs), {
-    rows: [{ kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실 · 길 미상' }],
+    rows: [{ kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실 · 길 미상' },
+      { kind: 'mark', mark: 'ship', label: '배' }, { kind: 'mark', mark: 'dot', label: '기록 없음 · 점' }],
     note: ROUTE_NOTE,
   });
   assert.deepEqual(routeKey({ stops: [] }, [{ mode: 'sea', dashed: false }], { crossing: true }).rows,
-    [{ kind: 'sea', label: '뱃길' }, { kind: 'unknown', label: '경로 미상 (그림으로만)' }]);
+    [{ kind: 'sea', label: '뱃길' }, { kind: 'unknown', label: '경로 미상 (그림으로만)' }, { kind: 'mark', mark: 'ship', label: '배' }]);
   // nothing drawn: no key at all
   assert.equal(routeKey({ stops: [] }, []), null);
   // Task 61: railway and flight line styles, then one row per mark of the recorded vehicles (unknown: none)
@@ -256,7 +266,11 @@ test('routeKey: the legend rows and note shown with a route (journey panel and p
     { kind: 'land', label: '육로' }, { kind: 'sea', label: '뱃길' }, { kind: 'dashed', label: '불확실 · 길 미상' },
     { kind: 'rail', label: '철도 · 열차' }, { kind: 'air', label: '항공 · 비행기' },
     { kind: 'mark', mark: 'rut', label: '우마차·역마차' }, { kind: 'mark', mark: 'ship', label: '증기선' },
+    { kind: 'mark', mark: 'dot', label: '기록 없음 · 점' },
   ]);
+  // a ship is drawn on every water leg, recorded or not; a land leg with no vehicle gets the dot row
+  assert.deepEqual(routeKey({ stops: [] }, [{ mode: 'sea', dashed: false }, { mode: 'land', vehicle: 'foot', dashed: false }]).rows.slice(2),
+    [{ kind: 'mark', mark: 'foot', label: '도보' }, { kind: 'mark', mark: 'ship', label: '배' }]);
   // a train-only journey has no plain land row
   assert.deepEqual(routeKey({ stops: [] }, [{ mode: 'land', vehicle: 'train', dashed: false }]).rows.map(r => r.kind), ['rail']);
   // schematic journeys: the plate's trail, the disputed direction, and the plate note
@@ -292,7 +306,7 @@ test('alternate routes: faint lines before the route, only with the whole route;
   assert.equal(segs[0].loose, true);
   const kinds = routeKey(j, segs).rows.map(r => r.kind);
   assert.ok(kinds.includes('loose') && kinds.includes('alt'));
-  assert.deepEqual(routeKey(J([{ placeId: 'a' }, { placeId: 'c' }]), journeySegments(J([{ placeId: 'a' }, { placeId: 'c' }]), placeById)).rows.map(r => r.kind), ['land']);
+  assert.deepEqual(routeKey(J([{ placeId: 'a' }, { placeId: 'c' }]), journeySegments(J([{ placeId: 'a' }, { placeId: 'c' }]), placeById)).rows.map(r => r.kind), ['land', 'mark']);
 });
 
 test('stripNames: the current stop never shares a row with a named neighbour (final review M1)', async () => {

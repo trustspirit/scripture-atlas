@@ -6,11 +6,13 @@
 // e.g. ["wagon", "steamboat", "stagecoach"] for 마차 → 증기선 → 역마차. Only what the leg's note, its
 // sources or a cited verse records is set; anything else stays unset (= "unknown").
 
-export const VEHICLES = ['foot', 'handcart', 'horse', 'wagon', 'stagecoach', 'train', 'steamboat', 'ship', 'car', 'plane', 'unknown'];
+// mount (fix round 1): a ridden beast the text does not name as a horse (행 23:24 「짐승을 준비하여 … 태워」);
+// horse only where the text says 말. sleigh: 썰매 (js-life, 1831).
+export const VEHICLES = ['foot', 'handcart', 'horse', 'mount', 'wagon', 'stagecoach', 'sleigh', 'train', 'steamboat', 'ship', 'car', 'plane', 'unknown'];
 
 /** The Korean name shown in the stop list and the legend ('' for unknown). */
 export const VEHICLE_KO = {
-  foot: '도보', handcart: '손수레', horse: '말', wagon: '우마차', stagecoach: '역마차',
+  foot: '도보', handcart: '손수레', horse: '말', mount: '짐승을 타고', wagon: '우마차', stagecoach: '역마차', sleigh: '썰매',
   train: '열차', steamboat: '증기선', ship: '배', car: '자동차', plane: '비행기', unknown: '',
 };
 
@@ -56,12 +58,12 @@ export function vehicleError(stop, runs) {
  * or air part, adds its distance but no ascent or descent.
  */
 export function countsClimb(mode, vehicle) {
-  return mode === 'land' && ['foot', 'handcart', 'horse', 'wagon', 'stagecoach', 'unknown'].includes(vehicle || 'unknown');
+  return mode === 'land' && ['foot', 'handcart', 'horse', 'mount', 'wagon', 'stagecoach', 'sleigh', 'unknown'].includes(vehicle || 'unknown');
 }
 
 // how a run reads in a sentence ("…에서 열차로 이동"); an unknown land run is only "육로로", never "걸어서"
 const HOW = {
-  foot: '걸어서', handcart: '손수레를 끌고', horse: '말을 타고', wagon: '우마차로', stagecoach: '역마차로',
+  foot: '걸어서', handcart: '손수레를 끌고', horse: '말을 타고', mount: '짐승을 타고', wagon: '우마차로', stagecoach: '역마차로', sleigh: '썰매로',
   train: '열차로', steamboat: '증기선으로', ship: '배로', car: '자동차로', plane: '비행기로',
 };
 const HOW_MODE = { land: '육로로', sea: '배로', river: '강으로', air: '비행기로' };
@@ -73,14 +75,14 @@ export function runHowKo(vehicle, mode, { mixed = false } = {}) {
 }
 
 /**
- * The mark the player leaves for a part of a leg: 'foot' (footprints: foot, handcart), 'hoof' (horse),
- * 'rut' (wheel ruts: wagon, stagecoach), or none ('') — a train, car, plane or ship is only the
+ * The mark the player leaves for a part of a leg: 'foot' (footprints: foot, handcart), 'hoof' (horse, mount),
+ * 'rut' (wheel or runner ruts: wagon, stagecoach, sleigh), or none ('') — a train, car, plane or ship is only the
  * traveller, and an unknown land part only the progress line.
  */
 export function trackOf(vehicle) {
   if (vehicle === 'foot' || vehicle === 'handcart') return 'foot';
-  if (vehicle === 'horse') return 'hoof';
-  if (vehicle === 'wagon' || vehicle === 'stagecoach') return 'rut';
+  if (vehicle === 'horse' || vehicle === 'mount') return 'hoof';
+  if (vehicle === 'wagon' || vehicle === 'stagecoach' || vehicle === 'sleigh') return 'rut';
   return '';
 }
 
@@ -108,8 +110,8 @@ export function vehicleRows(vehicles) {
   const has = new Set(vehicles);
   const rows = [
     ['foot', ['foot', 'handcart']],
-    ['hoof', ['horse']],
-    ['rut', ['wagon', 'stagecoach']],
+    ['hoof', ['horse', 'mount']],
+    ['rut', ['wagon', 'stagecoach', 'sleigh']],
     ['ship', ['ship', 'steamboat']],
     ['car', ['car']],
   ];

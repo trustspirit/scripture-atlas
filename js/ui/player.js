@@ -1,4 +1,4 @@
-import { journeyToGeoJSON, journeySegments, legHowKo, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments, legHowUnlessNoted, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
 import { formatYear } from '../core/commons.js';
 import {
@@ -272,7 +272,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const prev = step > 0 ? index.placeById.get(journey.stops[step - 1].placeId) : null;
     const ev = stop.eventId ? eventById.get(stop.eventId) : null;
     const last = lastStep();
-    const word = step > 0 ? legHowKo(journey.stops[step - 1]) : '';
+    // the leg's how, unless its note (shown right after) already says it (fix round 1)
+    const word = step > 0 ? legHowUnlessNoted(journey.stops[step - 1]) : '';
     const how = word ? ` ${word}` : '';
     const from = step > 0 ? journey.stops[step - 1] : null;
     // F2: the leg just travelled, measured (약 n km, 직선 거리 기준)

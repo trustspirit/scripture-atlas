@@ -25,6 +25,7 @@
         "eventId": "dc-church-organized",
         "note": "교회 조직 (교성 21) · 1831년 오하이오로 (교성 37; 38)",
         "mode": "land",
+        "vehicle": "unknown",
         "modes": [
           "land",
           "river",
@@ -1662,7 +1663,7 @@
         "eventId": "dc-martins-cove",
         "note": "마틴 부대, 11월 4~9일 골짜기에 머묾",
         "mode": "land",
-        "vehicle": "unknown",
+        "vehicle": "handcart",
         "via": [
           [
             -107.55,
@@ -1673,7 +1674,7 @@
             42.47
           ]
         ],
-        "legNote": "스위트워터 계곡을 따라 서쪽으로"
+        "legNote": "스위트워터 계곡을 따라 서쪽으로 · 구조대의 우마차와 함께 손수레를 끌고 감"
       },
       {
         "placeId": "sixth-crossing-wy",
@@ -1691,14 +1692,14 @@
             42.46
           ]
         ],
-        "legNote": "10월 23일 눈보라 속 로키리지를 넘어"
+        "legNote": "10월 23일 눈보라 속 로키리지를 넘어 · 구조대의 우마차와 함께 손수레를 끌고 감"
       },
       {
         "placeId": "rock-creek-hollow-wy",
         "eventId": "dc-willie-rock-creek",
         "note": "윌리 부대 야영, 10월 25일까지 15명을 묻음",
         "mode": "land",
-        "vehicle": "unknown",
+        "vehicle": "handcart",
         "via": [
           [
             -108.974,
@@ -1721,7 +1722,7 @@
             40.77
           ]
         ],
-        "legNote": "사우스패스 · 포트브리저 · 에코 캐니언 · 윌리 부대 11월 9일, 마틴 부대 11월 30일 도착"
+        "legNote": "사우스패스 · 포트브리저 · 에코 캐니언 · 윌리 부대 11월 9일, 마틴 부대 11월 30일 도착 · 구조대의 우마차와 함께 손수레를 끌고 감"
       },
       {
         "placeId": "salt-lake-valley",
@@ -3259,6 +3260,7 @@
       },
       {
         "placeId": "connecticut",
+        "vehicle": "unknown",
         "note": "1838년 7월 1일 집 근처 운하에서 아버지와 새어머니, 누이 등에게 침례",
         "certainty": "probable",
         "legNote": "이틀 후 서둘러 메인주로"
@@ -4357,7 +4359,7 @@
       },
       {
         "placeId": "norwich-vt",
-        "vehicle": "foot",
+        "vehicle": "wagon",
         "eventId": "js-norwich-crop-failure",
         "note": "1814~1816년 거주 · 흉작",
         "via": [
@@ -4398,7 +4400,7 @@
             42.95
           ]
         ],
-        "legNote": "1816년 여름 아버지가 먼저 떠나고 그해 겨울 가족이 뒤따름 · 다리를 저는 조셉도 눈길을 걸음"
+        "legNote": "1816년 여름 아버지가 먼저 떠나고 그해 겨울 가족이 뒤따름 · 루시가 마부 하워드를 고용해 말과 마차로 이사하다 그가 짐을 길에 버리고 마차를 몰아 떠나려 하자 「마차는 내가 직접 몰겠어요」 · 다리를 저는 조셉은 마차를 따라 절뚝이며 눈길을 걸음 (「성도들」 1권 1장)"
       },
       {
         "placeId": "palmyra-ny",
@@ -4453,6 +4455,7 @@
     "stops": [
       {
         "placeId": "kirtland-oh",
+        "vehicle": "unknown",
         "note": "10월 초에 출발한 것으로 보임",
         "via": [
           [
@@ -5470,7 +5473,7 @@
         "eventId": "dc-church-organized",
         "note": "번역을 마침 (1829년) · 교회 조직 (1830년 4월 6일)",
         "mode": "land",
-        "vehicle": "unknown",
+        "vehicle": "sleigh",
         "via": [
           [
             -77.3,

@@ -1,8 +1,10 @@
-// Journeys on the plate: the overview's trails with their titles, the open journey (walked and unwalked
-// legs, arrows, footprints, duration tags, the walker, numbered stops) and the ship of a landfall.
+// Journeys on the plate: the overview's trails with their titles, the open journey (travelled and untravelled
+// legs, arrows, footprints where the text says they went on foot, duration tags, the ink dot of a leg being
+// travelled otherwise, numbered stops) and the ship of a landfall.
 import { schematicLegs, planarPointAt, planarUpTo, planarFootprints, planarLength } from '../../core/schematic.js';
 import { smoothPath } from '../../core/path.js';
 import { VESSELS, vesselSvgParts } from '../../core/vessel.js';
+import { trackOf } from '../../core/vehicles.js';
 import { s, t, fmt, dOf, textWidth, plane, BOM, TODO, PRINT_PX } from './svg.js';
 
 /** Box (left, top-centre) beside the leg at fraction f, on side ±1, `gap` px from the line. */
@@ -19,6 +21,9 @@ export function besideLeg(ps, f, side, gap, w, h) {
  * Journey layers drawn from the view state `S` (schematic.js, read-only); `tagAt(key)` is a duration tag's
  * place from the layout. Owns the overview's screen trails (allLegs), read by the layout.
  */
+/** True when the stop's leg is recorded as travelled on foot (core/vehicles.js; the schematic has no modes). */
+export const onFoot = (stop) => !!stop && typeof stop.vehicle === 'string' && trackOf(stop.vehicle) === 'foot';
+
 export function createTrails(S, { tagAt }) {
   const { ds, sch, index, nodeById, layer } = S;
   let allLegs = new Map(); // journey id → screen legs, for title placement
@@ -99,7 +104,8 @@ export function createTrails(S, { tagAt }) {
         if (leg.toIndex === S.step && f < tArr + 0.05) continue;
         g.append(arrow(leg.ps, f, leg.toIndex < S.step ? BOM : '#8A8A8A'));
       }
-      if (leg.toIndex <= S.step) {
+      // Task 61 fix round 1: footprints only where the text says they went on foot (e.g. 「행군하여」)
+      if (leg.toIndex <= S.step && onFoot(stop)) {
         const prints = planarFootprints(leg.ps, PRINT_PX);
         const upto = leg.toIndex === S.step ? tArr * planarLength(leg.ps) : Infinity;
         for (const p of prints) if (p.d <= upto) fgPrints.push(footprint(p, leg.toIndex === S.step ? 0.95 : 0.45));
@@ -115,15 +121,13 @@ export function createTrails(S, { tagAt }) {
       const pos = tagAt('note') || besideLeg(di.ps, 0.5, -1, 8, textWidth(NOTE, 12) + 4, 16);
       g.append(s('text', { x: fmt(pos.x + 2), y: fmt(pos.y + 4), class: 'sch-lbl sch-dnote', 'data-leg': di.index, 'data-w': fmt(textWidth(NOTE, 12) + 4), 'font-size': 12, 'font-weight': 700, fill: '#444' }, [t(NOTE)]));
     }
-    // walker while a leg is being walked
+    // the traveller of a leg whose way is not recorded: a neutral ink dot at the head of the line, while
+    // moving (a walk shows only its footprints)
     if (S.playerOpen && tArr < 1) {
       const leg = L.find(l => l.toIndex === S.step);
-      if (leg) {
+      if (leg && !onFoot(S.journey.stops[leg.index])) {
         const p = planarPointAt(leg.ps, tArr);
-        g.append(s('g', { class: 'sch-walker', transform: `translate(${fmt(p.x)} ${fmt(p.y)})` }, [
-          s('rect', { x: -12, y: -12, width: 24, height: 24, fill: '#fff', stroke: '#111' }),
-          s('path', { d: 'M-5 -6 h3 v6 h-3z M2 0 h3 v6 h-3z', fill: BOM }),
-        ]));
+        g.append(s('circle', { class: 'sch-walker', cx: fmt(p.x), cy: fmt(p.y), r: 4.5, fill: '#1B1E23', stroke: '#fff', 'stroke-width': 2 }));
       }
     }
     // numbered stops (a place visited twice keeps its first badge position; numbers per stop)

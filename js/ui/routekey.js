@@ -14,16 +14,16 @@ const parts = (list) => list.map(p => svgEl(p.tag, p.attrs));
 
 /**
  * The small engraved sample of a vehicle's mark (Task 61), as the player draws it: two footprints, two hoof
- * prints or a pair of ruts heading right, the ship, or the car.
+ * prints or a pair of ruts heading right, the ship, the car, or the ink dot of an unrecorded land leg.
  */
 function markSample(mark, color) {
   if (mark === 'ship') {
     const v = VESSELS.ship;
     return svgEl('svg', { class: 'route-key__mk', width: 20, height: 18, viewBox: `0 0 ${v.w} ${v.h}`, 'aria-hidden': 'true' }, parts(vesselSvgParts('ship', color)));
   }
-  if (mark === 'car') {
-    const g = GLYPHS.car;
-    return svgEl('svg', { class: 'route-key__mk', width: 20, height: 12, viewBox: `0 0 ${g.w} ${g.h}`, 'aria-hidden': 'true' }, parts(glyphSvgParts('car', color, INK)));
+  if (mark === 'car' || mark === 'dot') {
+    const g = GLYPHS[mark];
+    return svgEl('svg', { class: 'route-key__mk', width: mark === 'dot' ? 10 : 20, height: mark === 'dot' ? 10 : 12, viewBox: `0 0 ${g.w} ${g.h}`, 'aria-hidden': 'true' }, parts(glyphSvgParts(mark, color, INK)));
   }
   // track marks: drawn toes up, turned to head right like the legend's lines; two of them (one for ruts)
   const g = GLYPHS[mark];

@@ -45,11 +45,11 @@ function printsOf(seg, zoom) {
 }
 
 /**
- * Reached route at `step`. `tOf(seg)` gives how far along each part arriving at `step` the
+ * (Exported for tests: pure, no map.) Reached route at `step`. `tOf(seg)` gives how far along each part arriving at `step` the
  * traveller is (0..1); earlier parts are complete. Returns the progress lines, footprints (with a
  * key that changes only when the prints change) and the traveller.
  */
-function frame(segs, step, tOf, zoom) {
+export function frame(segs, step, tOf, zoom) {
   const lines = [];
   const foot = [];
   const key = [];

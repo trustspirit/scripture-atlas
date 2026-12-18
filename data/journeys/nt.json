@@ -3552,7 +3552,7 @@
         "eventId": "paul-arrest-jerusalem",
         "note": "성전에서 체포됨 (행 21:27–36)",
         "mode": "land",
-        "vehicle": "horse",
+        "vehicle": "mount",
         "via": [
           [
             35.15,
@@ -3568,7 +3568,7 @@
         "placeId": "aphek",
         "note": "밤에 안디바드리에 이름 (행 23:31)",
         "mode": "land",
-        "vehicle": "horse",
+        "vehicle": "mount",
         "via": [
           [
             34.93,

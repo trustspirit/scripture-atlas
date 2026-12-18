@@ -54,6 +54,19 @@ export function legHowKo(stop, { open = false } = {}) {
 }
 
 /**
+ * legHowKo for a headline that also shows the leg's note (the player): '' when the note already names how the
+ * leg went ("열차로 멕시코시티까지" — no "열차로 이동 · … 열차로 …"). Only the vehicle and water words count;
+ * a bare "육로로" never hides the note's own words, and is left out when the note speaks.
+ */
+export function legHowUnlessNoted(stop, { open = false } = {}) {
+  const how = legHowKo(stop, { open });
+  const note = stop.legNote || '';
+  if (!how || !note) return how;
+  const words = how.split('·').filter(w => w !== '육로로');
+  return words.some(w => note.includes(w)) ? '' : how;
+}
+
+/**
  * Smooths one leg as a whole, then cuts it at the waypoints where the mode changes. Returns the
  * parts in order, each {mode, vehicle, coords}; `vehicles` has one entry per mode run.
  */
@@ -286,8 +299,12 @@ export function routeKey(journey, segs, { crossing = false } = {}) {
     [journey.orderApproximate === true, 'loose', '순서는 대략적'],
     [alternateFeatures(journey).length > 0, 'alt', '다른 학설 경로'],
   ].filter(r => r[0]).map(([, kind, label]) => ({ kind, label }));
-  // the marks the player leaves (footprints, hoof prints, ruts) and the ship, for the vehicles recorded
-  for (const r of vehicleRows(segs.map(s => s.vehicle))) rows.push({ kind: 'mark', mark: r.mark, label: r.label });
+  // the marks the player leaves (footprints, hoof prints, ruts), the ship wherever one is drawn (any water leg),
+  // and the plain ink dot of a land leg whose vehicle is not recorded
+  const water = (s) => s.mode === 'sea' || s.mode === 'river';
+  const shown = segs.map(s => (water(s) && (!s.vehicle || s.vehicle === 'unknown') ? 'ship' : s.vehicle));
+  for (const r of vehicleRows(shown)) rows.push({ kind: 'mark', mark: r.mark, label: r.label });
+  if (segs.some(s => s.mode === 'land' && (!s.vehicle || s.vehicle === 'unknown'))) rows.push({ kind: 'mark', mark: 'dot', label: '기록 없음 · 점' });
   return { rows, note: ROUTE_NOTE };
 }
 
