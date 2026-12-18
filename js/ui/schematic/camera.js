@@ -2,7 +2,7 @@
 // view, the running ease, and whether a played journey set the view (follow) — nothing else writes them.
 // The gestures move it, the layout settles it into a new free area, the controller (schematic.js) follows
 // a played journey and lets go when the player closes.
-import { IDENTITY, clampView, lerpView } from '../../core/zoom.js';
+import { IDENTITY, clampView, lerpView, PAN_SLACK } from '../../core/zoom.js';
 import { reducedMotion } from '../../env.js';
 
 /**
@@ -65,7 +65,8 @@ export function createCamera({ area, render }) {
         const to = fitView(fitted.box, fitted.max, base, free);
         if (raf) heading = to; else view = to;
       }
-      view = clampView(view, base, free);
+      // a hand pan's slack is kept (a re-layout does not snap the plate back to its edge)
+      view = clampView(view, base, free, { slack: PAN_SLACK });
       return view;
     },
     /** The plate folded away: it unfolds at 1× next time. */

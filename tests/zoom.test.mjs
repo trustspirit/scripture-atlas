@@ -104,3 +104,14 @@ test('fitting a grid box again after the free area changes centres it in the new
   // …fitting the same grid box again centres it
   near(centreY(fitGrid(box, plateIn(peek), peek, { max: 2.2 }), plateIn(peek), peek), 0, 0.5);
 });
+
+test('a hand pan may carry the plate a little past its edge (slack), fits never', async () => {
+  const { PAN_SLACK } = await import('../js/core/zoom.js');
+  const s = PAN_SLACK * (free.R - free.L);
+  const v = clampView(panBy({ k: 2, tx: -400, ty: -300 }, 5000, 0), base, free, { slack: PAN_SLACK });
+  near(2 * base.L + v.tx, free.L + s); // the left edge may come in by the slack, no further
+  // at 1× the plate may move too, by the slack, and comes back to the fit without it
+  const w = clampView({ k: 1, tx: 5000, ty: 0 }, base, free, { slack: PAN_SLACK });
+  near(w.tx, (free.R - base.R) + s); // the far limit plus the slack
+  assert.deepEqual(clampView({ k: 1, tx: 300, ty: -90 }, base, free), IDENTITY);
+});

@@ -36,6 +36,8 @@
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; overflow: hidden; }
+/* no double-tap page zoom anywhere (owner 12-18); the map and the plate handle their own gestures */
+html { touch-action: manipulation; }
 body {
   font-family: "Atlas Sans", Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   font-size: 15px; line-height: 1.6; color: var(--ink); background: var(--paper);

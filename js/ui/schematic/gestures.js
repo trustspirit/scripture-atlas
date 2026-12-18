@@ -1,7 +1,7 @@
 // Using the plate: clicks and Enter on stops, journey titles and places; zoom and pan by wheel, trackpad
-// pinch, drag, touch pinch, double-click or double-tap, the zoom buttons and keys; zooming out past the
+// pinch, drag, touch pinch, double-click (mouse), the zoom buttons and keys; zooming out past the
 // fit leaves the plate. A played journey is eased into view (fitGrid).
-import { zoomAbout, panBy, clampView, exitPull, pinchExit, wheelGesture, PINCH_EXIT } from '../../core/zoom.js';
+import { zoomAbout, panBy, clampView, exitPull, pinchExit, wheelGesture, PINCH_EXIT, PAN_SLACK } from '../../core/zoom.js';
 import { reducedMotion } from '../../env.js';
 import { plane } from './svg.js';
 
@@ -76,7 +76,7 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
     // trackpad pinch arrives as ctrl+wheel with small deltas; a mouse wheel notch is ~100
     const dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
     const f = Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.0022));
-    if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(camera.view, -e.deltaX, 0), S.area.base, S.area.free)); return; }
+    if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(camera.view, -e.deltaX, 0), S.area.base, S.area.free, { slack: PAN_SLACK })); return; }
     camera.stop();
     // only a wheel gesture that began at 1× pulls (momentum after zooming out does not)
     const wg = wheelGesture(wheelTrack, performance.now(), camera.view.k);
@@ -90,10 +90,11 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
   const pts = new Map();
   let dragged = false;
   let gesture = null; // {x, y, d, view}
-  let lastTap = null;
   const mid = () => { const [a, b] = [...pts.values()]; return [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, Math.hypot(a[0] - b[0], a[1] - b[1])]; };
   svg.addEventListener('pointerdown', (e) => {
     if (e.button > 0 || html.dataset.surface !== 'schematic') return;
+    // a primary pointer starts a new touch: no finger of an earlier one is still down, whatever we missed
+    if (e.isPrimary && pts.size) { pts.clear(); gesture = null; }
     pts.set(e.pointerId, local(e));
     camera.stop();
     if (pts.size === 1) { const [x, y] = local(e); gesture = { x, y, view: { ...camera.view }, moved: false, d: 0 }; dragged = false; }
@@ -108,7 +109,7 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
       const z = zoomAbout(gesture.view, f, [gesture.x, gesture.y]);
       gesture.scale = f;
       showPinch(pinchExit(gesture.view.k, f), f);
-      setView(clampView(panBy(z, x - gesture.x, y - gesture.y), S.area.base, S.area.free));
+      setView(clampView(panBy(z, x - gesture.x, y - gesture.y), S.area.base, S.area.free, { slack: PAN_SLACK }));
       dragged = true;
       camera.takeOver();
       return;
@@ -118,12 +119,11 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
     if (!gesture.moved) { gesture.moved = true; svg.setPointerCapture(e.pointerId); }
     dragged = true;
     camera.takeOver();
-    setView(clampView(panBy(gesture.view, x - gesture.x, y - gesture.y), S.area.base, S.area.free));
+    setView(clampView(panBy(gesture.view, x - gesture.x, y - gesture.y), S.area.base, S.area.free, { slack: PAN_SLACK }));
   });
   const pointerEnd = (e) => {
     if (!pts.has(e.pointerId)) return;
-    const wasTap = gesture && !gesture.moved && pts.size === 1;
-    // a pinch begun at 1× and released well closed leaves the plate
+        // a pinch begun at 1× and released well closed leaves the plate
     if (gesture && pts.size === 2 && gesture.d) {
       const out = pinchExit(gesture.view.k, gesture.scale ?? 1, true);
       exitHint.hidden = true;
@@ -132,16 +132,14 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
     pts.delete(e.pointerId);
     if (pts.size === 1) { const [p] = [...pts.values()]; gesture = { x: p[0], y: p[1], view: { ...camera.view }, moved: true, d: 0 }; return; }
     if (pts.size === 0) gesture = null;
-    // double-tap (touch) zooms in; mouse double-clicks come as dblclick
-    if (wasTap && e.pointerType === 'touch') {
-      const p = local(e);
-      const now = performance.now();
-      if (lastTap && now - lastTap.t < 320 && Math.hypot(p[0] - lastTap.p[0], p[1] - lastTap.p[1]) < 30) { lastTap = null; zoomStep(2, p); }
-      else lastTap = { t: now, p };
-    }
+    // a touch double-tap does not zoom (owner 12-18): two quick taps are two taps; pinch or ± zoom
   };
   svg.addEventListener('pointerup', pointerEnd);
   svg.addEventListener('pointercancel', pointerEnd);
+  // a finger lifted over a panel on the plate or off its edge ends there, not on the svg: without this it
+  // stayed in `pts` and every later pinch was read as three fingers, so pinch zoom stopped (owner 12-18)
+  window.addEventListener('pointerup', pointerEnd);
+  window.addEventListener('pointercancel', pointerEnd);
   svg.addEventListener('dblclick', (e) => { e.preventDefault(); zoomStep(2, local(e)); });
   // keys while the plate (or something on it) has focus
   root.addEventListener('keydown', (e) => {
@@ -167,7 +165,7 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
   function fitGrid(box, max) {
     if (!box || !S.area) return;
     if (html.classList.contains('surface-zoom-in')) { setTimeout(() => { if (S.journey && S.playerOpen && camera.following) fitGrid(journeyBox(), max); }, 200); return; }
-    camera.fit(box, max, areaKey(S.area.base, S.area.free), gridFitView(box, max, S.area.base, S.area.free));
+    camera.fit(box, max, areaKey(S.area.base, S.area.free), gridFitView(box, max, S.area.base, S.area.free, { slack: PAN_SLACK }));
   }
   /** Selecting a place off screen while zoomed: bring it to the middle of the free area. */
   let lastSel = store.get().selectedPlaceId;

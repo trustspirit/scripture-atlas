@@ -5,6 +5,8 @@
 export const IDENTITY = Object.freeze({ k: 1, tx: 0, ty: 0 });
 export const MIN_K = 1;
 export const MAX_K = 6;
+/** How far past the plate's edge a hand pan may go, as a fraction of the free box. */
+export const PAN_SLACK = 0.25;
 
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
 
@@ -23,13 +25,16 @@ export const panBy = (view, dx, dy) => ({ k: view.k, tx: view.tx + dx, ty: view.
  * use {L, T, R, B}. A plate smaller than the box stays inside it; a larger one keeps covering it. At 1× the
  * view is the identity (the fit).
  */
-export function clampView(view, base, free) {
+export function clampView(view, base, free, { slack = 0 } = {}) {
   const k = clamp(view.k, MIN_K, MAX_K);
-  if (k <= MIN_K + 1e-6) return { ...IDENTITY };
+  if (k <= MIN_K + 1e-6 && !slack) return { ...IDENTITY };
+  // `slack` (a fraction of the box): how far a hand pan may carry the plate past those limits, so it does
+  // not stop dead at the edge (owner 12-18); fits and resizes use none
   const axis = (t, b0, b1, f0, f1) => {
     const a = f0 - k * b0; // plate's near edge on the box's near edge
     const b = f1 - k * b1; // plate's far edge on the box's far edge
-    return clamp(t, Math.min(a, b), Math.max(a, b));
+    const s = slack * (f1 - f0);
+    return clamp(t, Math.min(a, b) - s, Math.max(a, b) + s);
   };
   return { k, tx: axis(view.tx, base.L, base.R, free.L, free.R), ty: axis(view.ty, base.T, base.B, free.T, free.B) };
 }
