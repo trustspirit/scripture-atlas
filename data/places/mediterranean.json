@@ -160,6 +160,9 @@
     "certainty": "known",
     "summary": "소아시아 남쪽 밤빌리아의 도시.",
     "background": "소아시아 남쪽 밤빌리아 지방의 도시로, 오늘날 튀르키예의 페르게 유적이다. 바울 일행은 첫 번째 선교 여행에서 바보에서 배를 타고 이곳에 왔고, 돌아오는 길에도 이곳에서 말씀을 전했다(행 13:13; 14:25).",
+    "seeAlso": [
+      "pamphylia"
+    ],
     "verses": [
       {
         "ref": "행 13:13",
@@ -2356,6 +2359,9 @@
     "certainty": "known",
     "summary": "북아프리카 리비아 해안의 성읍. 예수의 십자가를 진 시몬의 고향.",
     "background": "성경 사전은 구레네를 큰 유대인 거류지가 있던 북아프리카 리비아 해안의 성읍으로 설명한다. 오순절에 예루살렘에 와 있던 사람들 가운데 구레네에 가까운 리비야 여러 지방에서 온 사람들이 있었고(행 2:10), 구레네 사람 몇은 안디옥에서 헬라인에게도 주 예수를 전파했다(행 11:20).",
+    "seeAlso": [
+      "libya"
+    ],
     "photos": [
       {
         "file": "Cyrene view.jpg",
@@ -2790,6 +2796,464 @@
       "nameEn": "Huelva (Tartessos)",
       "country": "스페인",
       "note": "추정 위치. 사르데냐, 카르타고 등 다른 후보도 있다."
+    }
+  },
+  {
+    "id": "spain",
+    "nameKo": "서바나",
+    "nameEn": "Spain (Hispania)",
+    "kind": "region",
+    "coord": [
+      -4.35,
+      40.21
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점이다(OpenBible).",
+    "summary": "바울이 로마를 거쳐 가려 한 땅. 로마 사람들이 히스파니아라 부른 이베리아 반도.",
+    "background": "바울은 여러 해 전부터 서바나로 갈 때 로마의 성도들을 들르기를 바랐고, 예루살렘에 연보를 전한 뒤 로마를 거쳐 서바나로 가겠다고 썼다(롬 15:23–28). 신약전서는 바울이 실제로 서바나에 갔는지 기록하지 않는다. 히스파니아는 로마가 이베리아 반도를 부른 이름으로, 공화정 때는 두 속주로 나뉘어 있었다.",
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 로마서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/15?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Hispania (영문)",
+        "url": "https://en.wikipedia.org/wiki/Hispania"
+      }
+    ],
+    "modern": {
+      "nameKo": "이베리아 반도",
+      "nameEn": "Iberian Peninsula",
+      "country": "스페인",
+      "note": "지역의 대표점."
+    }
+  },
+  {
+    "id": "illyricum",
+    "nameKo": "일루리곤 (달마디아)",
+    "nameEn": "Illyricum (Dalmatia)",
+    "kind": "region",
+    "coord": [
+      16.483056,
+      43.539444
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점이다. 점은 OpenBible이 일루리곤의 대표점으로 정한 살로나(오늘날 솔린) 유적이다.",
+    "summary": "바울이 복음을 두루 전했다고 쓴 땅의 서쪽 끝. 디도가 간 달마디아가 그 일부였다.",
+    "background": "바울은 예루살렘으로부터 두루 행하여 일루리곤까지 그리스도의 복음을 편만하게 전했다고 썼다(롬 15:19). 성경 사전은 달마디아를 아드리아 해 동쪽 해안에 있는 일루리곤의 일부로 설명하며, 바울이 마지막 편지에서 디도가 달마디아로 갔다고 적었다(딤후 4:10).",
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dalmatia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dalmatia?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 로마서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 디모데후서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "솔린 (살로나 유적)",
+      "nameEn": "Salona (Solin)",
+      "country": "크로아티아",
+      "note": "지역의 대표점."
+    }
+  },
+  {
+    "id": "bithynia",
+    "nameKo": "비두니아",
+    "nameEn": "Bithynia",
+    "kind": "region",
+    "coord": [
+      31.0,
+      40.5
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점이다(OpenBible).",
+    "summary": "바울 일행이 가고자 했으나 예수의 영이 허락하지 않은 소아시아 북서쪽 땅.",
+    "background": "비두니아는 소아시아 북서쪽, 마르마라 해와 보스포루스 해협과 흑해에 닿은 지역으로, 남서쪽으로 무시아와 이웃했다. 바울 일행은 무시아 앞에 이르러 비두니아로 가고자 애썼으나 예수의 영이 허락하지 않아 드로아로 내려갔다(행 16:7–8). 베드로전서는 비두니아에 흩어진 성도들에게도 보내졌다(벧전 1:1).",
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 베드로전서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/1?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Bithynia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Bithynia"
+      }
+    ],
+    "modern": {
+      "nameKo": "튀르키예 북서부",
+      "nameEn": "Bithynia, northwestern Anatolia",
+      "country": "튀르키예",
+      "note": "지역의 대표점."
+    }
+  },
+  {
+    "id": "pontus",
+    "nameKo": "본도",
+    "nameEn": "Pontus",
+    "kind": "region",
+    "coord": [
+      37.83,
+      40.68
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점이다(OpenBible).",
+    "summary": "흑해 남쪽 해안의 소아시아 북동부 땅. 아굴라의 고향.",
+    "background": "성경 사전은 본도를 소아시아 북동부, 흑해 해안의 일부를 이루는 나라로 설명한다. 오순절에 예루살렘에 있던 사람들 가운데 본도 사람이 있었고(행 2:9), 바울이 고린도에서 만난 아굴라는 본도에서 난 유대인이었다(행 18:2). 베드로전서도 본도에 흩어진 성도들에게 보내졌다(벧전 1:1).",
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Pontus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/pontus?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 베드로전서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "튀르키예 흑해 지방",
+      "nameEn": "Pontus, Black Sea coast",
+      "country": "튀르키예",
+      "note": "지역의 대표점."
+    }
+  },
+  {
+    "id": "cappadocia",
+    "nameKo": "갑바도기아",
+    "nameEn": "Cappadocia",
+    "kind": "region",
+    "coord": [
+      34.839167,
+      38.670556
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점이다(OpenBible).",
+    "summary": "본도 남쪽, 길리기아 북쪽의 소아시아 동부 땅.",
+    "background": "성경 사전은 갑바도기아를 소아시아 동부 지역으로, 북쪽으로 본도, 남쪽으로 길리기아와 닿았고 주후 17년에 로마의 속주가 되었다고 설명한다. 오순절에 예루살렘에 있던 사람들 가운데 갑바도기아 사람이 있었고(행 2:9), 베드로전서도 갑바도기아에 흩어진 성도들에게 보내졌다(벧전 1:1).",
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Cappadocia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cappadocia?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 베드로전서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/1-pet/1?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "튀르키예 중부 카파도키아",
+      "nameEn": "Cappadocia",
+      "country": "튀르키예",
+      "note": "지역의 대표점."
+    }
+  },
+  {
+    "id": "phrygia",
+    "nameKo": "브루기아",
+    "nameEn": "Phrygia",
+    "kind": "region",
+    "coord": [
+      31.0,
+      39.0
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점이다(OpenBible).",
+    "summary": "소아시아 중서부의 땅. 바울이 두 번째와 세 번째 선교 여행에서 지나며 제자들을 굳건하게 했다.",
+    "background": "브루기아는 소아시아 중서부, 상가리오스 강을 중심으로 한 옛 왕국의 땅이었다. 오순절에 예루살렘에 있던 사람들 가운데 브루기아 사람이 있었다(행 2:10). 바울은 두 번째 여행에서 브루기아와 갈라디아 땅으로 다녀갔고(행 16:6), 세 번째 여행에서도 갈라디아와 브루기아 땅을 차례로 다니며 모든 제자를 굳건하게 했다(행 18:23).",
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Phrygia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Phrygia"
+      }
+    ],
+    "modern": {
+      "nameKo": "튀르키예 중서부",
+      "nameEn": "Phrygia, west-central Anatolia",
+      "country": "튀르키예",
+      "note": "지역의 대표점."
+    }
+  },
+  {
+    "id": "pamphylia",
+    "nameKo": "밤빌리아",
+    "nameEn": "Pamphylia",
+    "kind": "region",
+    "coord": [
+      31.0,
+      37.0
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점이다(OpenBible).",
+    "summary": "루기아와 길리기아 사이 소아시아 남쪽 해안의 땅. 버가가 이곳에 있었다.",
+    "background": "밤빌리아는 소아시아 남쪽, 루기아와 길리기아 사이에서 지중해부터 타우루스 산맥까지 이르는 좁은 지역이었다. 오순절에 예루살렘에 있던 사람들 가운데 밤빌리아 사람이 있었다(행 2:10). 바울 일행은 바보에서 배를 타고 밤빌리아에 있는 버가에 이르렀다(행 13:13).",
+    "seeAlso": [
+      "perga"
+    ],
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Pamphylia (영문)",
+        "url": "https://en.wikipedia.org/wiki/Pamphylia"
+      }
+    ],
+    "modern": {
+      "nameKo": "튀르키예 안탈리아 일대",
+      "nameEn": "Pamphylia, Antalya region",
+      "country": "튀르키예",
+      "note": "지역의 대표점."
+    }
+  },
+  {
+    "id": "libya",
+    "nameKo": "붓 (리비야)",
+    "nameEn": "Put (Libya)",
+    "kind": "region",
+    "coord": [
+      21.851229,
+      32.820946
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점으로, OpenBible이 리비야의 대표점으로 정한 구레네 유적과 같은 자리다.",
+    "summary": "애굽 서쪽 지중해 해안의 땅. 성경 사전은 옛 이름이 붓이라고 설명한다.",
+    "background": "성경 사전은 리비야를 애굽 서쪽, 지중해에 닿은 지역으로, 예전에는 붓이라 불렸다고 설명한다. 에스겔은 구스와 붓과 룻이 애굽과 함께 칼에 엎드러지리라고 예언했다(겔 30:5). 오순절에 예루살렘에 있던 사람들 가운데 구레네에 가까운 리비야 여러 지방에 사는 사람들이 있었다(행 2:10).",
+    "seeAlso": [
+      "cyrene"
+    ],
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Libya",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/libya?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스겔 30장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/30?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 8. 로마 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 13. 사도 바울의 선교 여행",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-13?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키레나이카 (리비아 동부)",
+      "nameEn": "Cyrenaica",
+      "country": "리비아",
+      "note": "지역의 대표점으로, 구레네 유적과 같은 자리다."
+    }
+  },
+  {
+    "id": "hierapolis",
+    "nameKo": "히에라볼리",
+    "nameEn": "Hierapolis",
+    "kind": "city",
+    "coord": [
+      29.127375,
+      37.926616
+    ],
+    "certainty": "known",
+    "summary": "라오디게아와 골로새 가까이 루커스 골짜기의 성읍. 에바브라가 이곳 성도들을 위해 수고했다.",
+    "background": "성경 사전은 히에라볼리를 로마의 아시아 속주, 루커스 골짜기에 있는 성읍으로 설명하며, 히에라볼리와 골로새와 라오디게아 세 성읍이 서로 가까이 있었다고 한다. 바울은 골로새 교인들에게 에바브라가 너희와 라오디게아와 히에라볼리에 있는 자들을 위하여 많이 수고한다고 썼다(골 4:12–13).",
+    "seeAlso": [
+      "laodicea",
+      "colossae"
+    ],
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hierapolis",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hierapolis?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 골로새서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/col/4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "파묵칼레 (히에라폴리스 유적)",
+      "nameEn": "Hierapolis (Pamukkale)",
+      "country": "튀르키예"
+    }
+  },
+  {
+    "id": "amphipolis",
+    "nameKo": "암비볼리",
+    "nameEn": "Amphipolis",
+    "kind": "city",
+    "coord": [
+      23.847209,
+      40.820159
+    ],
+    "certainty": "known",
+    "summary": "바울 일행이 빌립보에서 데살로니가로 가며 지난 마게도냐의 성읍.",
+    "background": "암비볼리는 고대 그리스의 중요한 성읍이었고 뒤에 로마의 성읍이 되었으며, 지금도 그 큰 유적이 남아 있다. 바울과 실라는 빌립보를 떠나 암비볼리와 아볼로니아로 다녀가 데살로니가에 이르렀다(행 17:1).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Amphipolis (영문)",
+        "url": "https://en.wikipedia.org/wiki/Amphipolis"
+      }
+    ],
+    "modern": {
+      "nameKo": "암피폴리 (유적)",
+      "nameEn": "Amphipolis",
+      "country": "그리스"
+    }
+  },
+  {
+    "id": "apollonia",
+    "nameKo": "아볼로니아",
+    "nameEn": "Apollonia (Macedonia)",
+    "kind": "city",
+    "coord": [
+      23.469685,
+      40.623703
+    ],
+    "certainty": "known",
+    "summary": "암비볼리와 데살로니가 사이 길의 마게도냐 성읍.",
+    "background": "아볼로니아는 마게도냐의 믹도니아 지방, 볼비 호수 남쪽에 있던 성읍으로, 암비볼리와 데살로니가를 잇는 길 위에 있었다. 바울과 실라는 암비볼리와 아볼로니아로 다녀가 데살로니가에 이르렀다(행 17:1).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Apollonia (Mygdonia) (영문)",
+        "url": "https://en.wikipedia.org/wiki/Apollonia_(Mygdonia)"
+      }
+    ],
+    "modern": {
+      "nameKo": "아폴로니아",
+      "nameEn": "Apollonia",
+      "country": "그리스",
+      "note": "볼비 호수 남쪽."
     }
   }
 ]

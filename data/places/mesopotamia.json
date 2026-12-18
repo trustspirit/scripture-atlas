@@ -876,5 +876,50 @@
       "country": "이란",
       "note": "지역의 대표점."
     }
+  },
+  {
+    "id": "parthia",
+    "nameKo": "바대",
+    "nameEn": "Parthia",
+    "kind": "region",
+    "coord": [
+      54.103672,
+      35.953053
+    ],
+    "certainty": "known",
+    "certaintyNote": "지역의 대표점이다. OpenBible에는 바대의 좌표가 없어, 바대의 옛 수도 헤카톰필로스(쿠미스) 유적을 점으로 삼았다(Wikidata).",
+    "summary": "카스피 해 남쪽의 땅. 오순절에 예루살렘에 있던 바대인들의 고향.",
+    "background": "성경 사전은 사도행전 2장 9절의 바대인을 카스피 해 남쪽, 인도에서 티그리스 강까지 뻗은 바대 지역에 정착한 유대인으로 설명한다. 바대는 뒤에 큰 제국을 이루었고, 헤카톰필로스(오늘날 이란의 쿠미스)가 주전 200년 무렵 그 수도였다.",
+    "collection": "nt",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · Wikidata: Hecatompylos (Q1518300)",
+        "url": "https://www.wikidata.org/wiki/Q1518300"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Parthians",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/parthians?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 지도 8. 로마 제국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-8?lang=kor"
+      },
+      {
+        "label": "기타 · Wikipedia: Hecatompylos (영문)",
+        "url": "https://en.wikipedia.org/wiki/Hecatompylos"
+      }
+    ],
+    "modern": {
+      "nameKo": "쿠미스 (헤카톰필로스 유적)",
+      "nameEn": "Qumis (Hecatompylos)",
+      "country": "이란",
+      "note": "지역의 대표점."
+    }
   }
 ]

@@ -896,6 +896,9 @@
   {
     "id": "crucifixion",
     "placeId": "golgotha",
+    "relatedPlaceIds": [
+      "cyrene"
+    ],
     "collection": "nt",
     "year": [
       33,
@@ -1343,6 +1346,9 @@
   {
     "id": "barnabas-brings-saul",
     "placeId": "antioch-syria",
+    "relatedPlaceIds": [
+      "cyrene"
+    ],
     "collection": "nt",
     "year": [
       42,
@@ -1392,6 +1398,9 @@
   {
     "id": "paul1-sent-from-antioch",
     "placeId": "antioch-syria",
+    "relatedPlaceIds": [
+      "cyrene"
+    ],
     "collection": "nt",
     "year": [
       45,
@@ -1480,6 +1489,9 @@
   {
     "id": "paul1-perga",
     "placeId": "perga",
+    "relatedPlaceIds": [
+      "pamphylia"
+    ],
     "collection": "nt",
     "year": [
       45,
@@ -1698,6 +1710,10 @@
   {
     "id": "paul2-troas-vision",
     "placeId": "troas",
+    "relatedPlaceIds": [
+      "phrygia",
+      "bithynia"
+    ],
     "collection": "nt",
     "year": [
       50,
@@ -1705,9 +1721,9 @@
     ],
     "circa": true,
     "title": "드로아의 환상",
-    "text": "바울이 드로아에서 밤에 마게도냐 사람이 도와 달라고 청하는 환상을 보고, 마게도냐로 건너가기로 했다.",
+    "text": "성령이 아시아에서 말씀을 전하지 못하게 하시매 바울 일행은 브루기아와 갈라디아 땅으로 다녀갔고, 비두니아로 가고자 애썼으나 예수의 영이 허락하지 않아 무시아를 지나 드로아로 내려갔다(행 16:6–8). 바울이 드로아에서 밤에 마게도냐 사람이 도와 달라고 청하는 환상을 보고, 마게도냐로 건너가기로 했다.",
     "refs": [
-      "행 16:8–10"
+      "행 16:6–10"
     ],
     "sources": [
       {
@@ -1833,6 +1849,9 @@
   {
     "id": "paul2-corinth",
     "placeId": "corinth",
+    "relatedPlaceIds": [
+      "pontus"
+    ],
     "collection": "nt",
     "year": [
       51,
@@ -1896,6 +1915,9 @@
   {
     "id": "paul3-departure",
     "placeId": "antioch-syria",
+    "relatedPlaceIds": [
+      "phrygia"
+    ],
     "collection": "nt",
     "year": [
       53,
@@ -2941,6 +2963,17 @@
   {
     "id": "day-of-pentecost",
     "placeId": "jerusalem",
+    "relatedPlaceIds": [
+      "parthia",
+      "media",
+      "elam",
+      "cappadocia",
+      "pontus",
+      "phrygia",
+      "pamphylia",
+      "libya",
+      "cyrene"
+    ],
     "collection": "nt",
     "year": [
       33,
@@ -3426,6 +3459,10 @@
   {
     "id": "epistle-to-romans",
     "placeId": "rome",
+    "relatedPlaceIds": [
+      "spain",
+      "illyricum"
+    ],
     "collection": "nt",
     "year": [
       55,
@@ -3640,6 +3677,9 @@
   {
     "id": "epistle-to-colossians",
     "placeId": "colossae",
+    "relatedPlaceIds": [
+      "hierapolis"
+    ],
     "collection": "nt",
     "year": [
       60,
@@ -3653,7 +3693,8 @@
       "골 4:7–9",
       "골 4:16",
       "몬 1:1–2",
-      "몬 1:10–16"
+      "몬 1:10–16",
+      "골 4:12–13"
     ],
     "sources": [
       {
@@ -3798,6 +3839,11 @@
   {
     "id": "first-epistle-of-peter",
     "placeId": "galatia",
+    "relatedPlaceIds": [
+      "pontus",
+      "cappadocia",
+      "bithynia"
+    ],
     "collection": "nt",
     "year": [
       64,
@@ -5291,6 +5337,9 @@
   {
     "id": "second-epistle-to-timothy",
     "placeId": "rome",
+    "relatedPlaceIds": [
+      "illyricum"
+    ],
     "collection": "nt",
     "year": [
       64,
