@@ -94,3 +94,13 @@ test('temples: the Salt Lake Temple, closed for renovation since 2019 (review I4
   assert.match(sl.sources.renovation, /thechurchnews\.com\/temples\/2026\/11\/23\//);
   assert.equal(temples.find(t => t.id === 'logan-utah').status, undefined);
 });
+
+test('temples: coordinates checked against a second source (OpenStreetMap or Wikidata) wherever one has the temple', () => {
+  // five temples (Belo Horizonte, Phnom Penh, San Luis Potosí, Wichita, Pago Pago) are in neither yet: Church News alone
+  assert.ok(temples.filter(t => t.sources.coord).length >= 225);
+  for (const t of temples) {
+    assert.ok(['churchnews', 'osm', 'wikidata'].includes(t.coordSource), `${t.id} coordSource ${t.coordSource}`);
+    if (t.coordSource !== 'churchnews') assert.ok(t.sources.coord, `${t.id}: a coordinate moved off Church News says where from`);
+    if (t.sources.coord !== undefined) assert.match(t.sources.coord, /^https:\/\/(www\.openstreetmap\.org\/(node|way|relation)|www\.wikidata\.org\/wiki)\/\w+$/, `${t.id} sources.coord`);
+  }
+});

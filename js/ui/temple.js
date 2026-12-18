@@ -11,6 +11,13 @@ import { sourceGroupsEl } from './sources.js';
 import { el, detailNote } from './dom.js';
 
 const link = (label, url, cls = 'link') => el('a', { class: cls, href: url, target: '_blank', rel: 'noopener', text: label });
+// `sources.coord`: the building in OpenStreetMap (or the temple's Wikidata item) its coordinate was checked
+// against — Church News' own (`coordSource` "churchnews") within ~150 m of it — or, when Church News was
+// farther off, taken from (`coordSource` "osm" / "wikidata")
+function coordSourceLabel(temple) {
+  const where = /openstreetmap\.org/.test(temple.sources.coord) ? 'OpenStreetMap' : 'Wikidata';
+  return temple.coordSource === 'churchnews' ? `좌표 · ${where}: 건물 위치와 대조` : `좌표 · ${where}: 건물 위치`;
+}
 const row = (k, v) => [el('dt', { text: k }), el('dd', {}, v)];
 
 /**
@@ -53,6 +60,7 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
     { label: `${TEMPLE_PAGE_LABEL}: ${temple.nameKo}`, url: temple.url },
     ...(temple.sources && /^https:\/\//.test(temple.sources.dedicatedBy || '') ? [{ label: '기타 · Church News 성전 연감 (헌납자)', url: temple.sources.dedicatedBy }] : []),
     ...(temple.sources && /^https:\/\//.test(temple.sources.dedicatedByNameKo || '') ? [{ label: '교회 · 헌납자 한국어 표기', url: temple.sources.dedicatedByNameKo }] : []),
+    ...(temple.sources && /^https:\/\//.test(temple.sources.coord || '') ? [{ label: coordSourceLabel(temple), url: temple.sources.coord }] : []),
   ];
   const src = sourceGroupsEl(sources);
   const card = el('div', { class: 'drawer__card tc' }, [
