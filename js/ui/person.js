@@ -14,13 +14,18 @@ import { mapNote } from './mapnotes.js';
  * `people()`: the people index or null while the file is not in; `need()` fetches it; `personStops(id)`: the
  * person's events (core/people.js personStops); `colorOf(person)`: their badge colour; `stage`: where the note
  * 「지도에 표시할 장소가 없는 사건입니다」 shows (over the map or the schematic) while the event shown has no place.
+ * `linked`: the person a #person= link opened at startup, settled here once the file is in — whether the file
+ * or this module (loaded on first use) arrived first.
  */
-export function mountPersonLayer({ store, map, people, need, personStops, colorOf, stage }) {
+export function mountPersonLayer({ store, map, people, need, personStops, colorOf, stage, linked = null }) {
   const { act } = store;
   let drawn = null;
   let framed = null;
-  let seen = null; // the person id last seen open
-  let waiting = null; // a person opened before the file was in: settled once it is (review M2)
+  // the startup link's person, still open when this module lands: settled below even when the file came first
+  // (the store's own rule then ran without this module)
+  const start = linked && store.get().selectedPersonId === linked ? linked : null;
+  let seen = start; // the person id last seen open
+  let waiting = start; // a person opened before the file was in: settled once it is (review M2)
   const frame = snapFramer(); // the event's place, framed again on phones once the sheet settles
   // the note, in the column of map notes under the tile note (js/ui/mapnotes.js): over the map or the schematic
   const note = stage ? mapNote(stage, { cls: 'person-note', order: 1, text: NO_PLACE_NOTE }) : null;
@@ -63,7 +68,8 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     // file); with a linked place (#person=…&place=…), the first of its events there, so card and step agree
     if (waiting === p.id) {
       waiting = null;
-      const at = stepForPlace(stops, s.selectedPlaceId);
+      // (a step the reader already took is kept: only the view is settled then)
+      const at = step === 0 ? stepForPlace(stops, s.selectedPlaceId) : -1;
       act.personStepTo(at >= 0 ? at : step, last, s.selectedPlaceId); // a linked place card stays as it is
       return; // that update calls sync again
     }
