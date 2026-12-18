@@ -388,12 +388,13 @@ export function validate(ds) {
   return errs;
 }
 
-const ALT_KEYS = new Set(['name', 'refs', 'note']);
+const ALT_KEYS = new Set(['name', 'refs', 'note', 'kind']);
 /**
  * altNames: [{name, refs, note?}], the other names scripture gives the same place (가다라 for 거라사인의 땅,
  * 마 8:28). Each name is non-empty, used once in the whole data, never its own nameKo, another place's nameKo
  * only with a note that tells them apart, and has 1+ references that parse (a verse that gives the name);
- * note, when present, is non-empty text.
+ * note, when present, is non-empty text; kind, when present, is "nearby" (a neighbour the passage names
+ * with it, shown apart on the card).
  */
 export function altNameErrors(places) {
   const errs = [];
@@ -413,6 +414,8 @@ export function altNameErrors(places) {
       else if (names.has(name) && a.note === undefined) errs.push(`altName is a place name without a note: ${name} in ${p.id}`);
       if (!(Array.isArray(a.refs) && a.refs.length && a.refs.every(r => typeof r === 'string' && parseScriptureRef(r)))) errs.push(`altName needs refs that parse: ${name} in ${p.id}`);
       if (a.note !== undefined && !(typeof a.note === 'string' && a.note.trim())) errs.push(`invalid altName note: ${name} in ${p.id}`);
+      // kind "nearby": a neighbouring place named in the same passage (엘라 골짜기 by 아세가), not another name
+      if (a.kind !== undefined && a.kind !== 'nearby') errs.push(`invalid altName kind: ${name} in ${p.id}`);
     }
   }
   return errs;

@@ -143,19 +143,34 @@ function attachedEl(title, items) {
 
 /**
  * The other names scripture gives the place, one line under the title (d1, in the title's grey):
- * 「경전의 다른 이름: 가다라 (마 8:28) · …」, each verse a link; a note follows its verses.
+ * 「경전의 다른 이름: 가다라 (마 8:28) · …」, each verse a link; a note follows its verses. Neighbours the
+ * passage names with it (kind "nearby") get a line of their own, their verses and notes once for the group:
+ * 「함께 나오는 근처 지명: 엘라 골짜기 · 소고 (삼상 17:1–2; 다윗과 골리앗 이야기의 무대)」.
  */
 function altNamesEl(alts) {
   if (!Array.isArray(alts) || !alts.length) return null;
-  const parts = [el('span', { class: 'pc-alt__k', text: '경전의 다른 이름: ' })];
-  alts.forEach((a, i) => {
-    if (i) parts.push(' · ');
-    parts.push(el('span', { class: 'pc-alt__n', text: a.name }), ' (');
-    a.refs.forEach((r, j) => { if (j) parts.push(', '); parts.push(refEl(r, 'pc-alt__r')); });
-    if (a.note) parts.push(`; ${a.note}`);
-    parts.push(')');
-  });
-  return el('p', { class: 'pc-alt' }, parts);
+  const refsOf = (refs) => refs.flatMap((r, j) => (j ? [', ', refEl(r, 'pc-alt__r')] : [refEl(r, 'pc-alt__r')]));
+  const name = (a) => el('span', { class: 'pc-alt__n', text: a.name });
+  const own = alts.filter(a => a.kind !== 'nearby');
+  const near = alts.filter(a => a.kind === 'nearby');
+  const lines = [];
+  if (own.length) {
+    const parts = [el('span', { class: 'pc-alt__k', text: '경전의 다른 이름: ' })];
+    own.forEach((a, i) => {
+      if (i) parts.push(' · ');
+      parts.push(name(a), ' (', ...refsOf(a.refs), a.note ? `; ${a.note}` : '', ')');
+    });
+    lines.push(el('p', { class: 'pc-alt' }, parts));
+  }
+  if (near.length) {
+    const refs = [...new Set(near.flatMap(a => a.refs))];
+    const notes = [...new Set(near.map(a => a.note).filter(Boolean))];
+    const parts = [el('span', { class: 'pc-alt__k', text: '함께 나오는 근처 지명: ' })];
+    near.forEach((a, i) => { if (i) parts.push(' · '); parts.push(name(a)); });
+    parts.push(' (', ...refsOf(refs), notes.length ? `; ${notes.join('; ')}` : '', ')');
+    lines.push(el('p', { class: 'pc-alt pc-alt--near' }, parts));
+  }
+  return lines;
 }
 
 /** Copies the page's deep link (the hash names the open place) and says so on the button for 2 s. */
@@ -237,7 +252,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const top = [el('header', { class: 'pc-head sheet-drag peek-end' }, [
     el('h2', { class: 'pc-name', text: place.nameKo }),
     el('span', { class: 'pc-en', text: place.nameEn }),
-    altNamesEl(place.altNames),
+    ...(altNamesEl(place.altNames) || []),
   ])];
   if (!mobile) top.push(photo);
 

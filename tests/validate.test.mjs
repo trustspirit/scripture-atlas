@@ -429,6 +429,10 @@ test('place altNames: named, once in the data, never a place name, verses that p
   assert.ok(has(alt([{ name: '가다라', refs: [] }]), 'altName needs refs that parse: 가다라'));
   assert.ok(has(alt([{ name: '가다라', refs: ['JST 요 1:28'] }]), 'altName needs refs that parse: 가다라'));
   assert.ok(has(alt([{ name: '가다라', refs: ['마 8:28'], note: '' }]), 'invalid altName note: 가다라'));
+  // kind: absent or "nearby" (a neighbour the passage names with it)
+  assert.deepEqual(alt([{ name: '소고', refs: ['삼상 17:1–2'], note: '다윗과 골리앗 이야기의 무대', kind: 'nearby' }]), []);
+  assert.ok(has(alt([{ name: '소고', refs: ['삼상 17:1–2'], kind: 'near' }]), 'invalid altName kind: 소고 in p1'));
+  assert.ok(has(alt([{ name: '소고', refs: ['삼상 17:1–2'], kind: '' }]), 'invalid altName kind: 소고 in p1'));
   // two places may not share one altName
   const two = validate(ds({ places: [place({ altNames: [{ name: '시온', refs: ['왕상 8:1'] }] }), place({ id: 'p2', nameKo: '나', altNames: [{ name: '시온', refs: ['신 4:48'] }] })] }));
   assert.ok(has(two, 'altName used twice: 시온 (p1, p2)'));

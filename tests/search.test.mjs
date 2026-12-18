@@ -296,3 +296,10 @@ test('an altName shared with another place (with its note) lists both places', (
   const r = searchResults(buildIndex(d), d, st({ query: '살렘' })).filter(x => x.type === 'place').map(x => x.title);
   assert.deepEqual(r.sort(), ['살렘', '살렘 → 예루살렘']);
 });
+
+test('a nearby name (kind "nearby") is found too, marked 근처', () => {
+  const d = { ...ds, places: [...ds.places, place('azekah', '아세가', { altNames: [{ name: '소고', refs: ['삼상 17:1–2'], kind: 'nearby' }] })],
+    events: [...ds.events, { id: 'e5', placeId: 'azekah', collection: 'ot', year: [-1025, -1025], title: '다윗과 골리앗', refs: ['삼상 17:1–54'] }] };
+  const r = searchResults(buildIndex(d), d, st({ query: '소고' })).filter(x => x.type === 'place').map(x => x.title);
+  assert.deepEqual(r, ['소고 (근처) → 아세가']);
+});

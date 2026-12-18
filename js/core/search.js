@@ -56,7 +56,7 @@ export function searchResults(index, ds, state, { limit = 40, temples = null, pe
     const first = items.events[0] || items.journeys[0];
     if ([p.nameKo, p.nameEn, m.nameKo, m.nameEn, alt && alt.name].some(s => typeof s === 'string' && s.toLowerCase() === q)) exactPlace.add(p.id);
     out.place.push({
-      type: 'place', id: p.id, placeId: p.id, title: alt ? `${alt.name} → ${p.nameKo}` : p.nameKo,
+      type: 'place', id: p.id, placeId: p.id, title: alt ? `${alt.name}${alt.kind === 'nearby' ? ' (근처)' : ''} → ${p.nameKo}` : p.nameKo,
       meta: [p.nameEn, m.nameKo ? `오늘날 ${m.nameKo}` : null].filter(Boolean).join(' · '),
       collection: first ? first.collection : linked ? placeCollection(index, p.id, state) : via ? placeCollection(index, via, state) : p.collection,
     });
