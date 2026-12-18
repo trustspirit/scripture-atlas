@@ -2,7 +2,7 @@
 // every local file the page names in a <link> or <script> (stylesheet, entry module, the modulepreload
 // and data preload lists kept in step with the code by tests/preload.test.mjs, icons, manifest, the
 // service-worker bootstrap), the manifest's icons, and the version-pinned CDN files the page loads
-// (MapLibre from unpkg, the Pretendard stylesheet from jsDelivr), and the data fetched only on demand
+// (MapLibre from unpkg), the files the stylesheets name (cssFiles: the text font, fonts/atlas-sans.woff2), and the data fetched only on demand
 // (LAZY_DATA_DIRS: the era overlay, Task 32; LAZY_FILES: the source files that fill in a card's detail,
 // final review I1; KINGS_FILE: the 「그때의 왕과 선지자」 strip, F1; METRICS_FILE: journey distance and elevation,
 // F2, ~125 KB; TEMPLES_FILE: the temple layer, F4, ~165 KB;
@@ -58,6 +58,17 @@ export function moduleGraph(root, entry = 'js/main.js') {
   return { all: [...seen.keys()], dynamicOnly: [...seen].filter(([, s]) => !s).map(([f]) => f) };
 }
 
+/** The local files the page's stylesheets name in a url(…) (the text font), as site-relative paths. */
+export function cssFiles(root, html) {
+  const out = [];
+  for (const css of pageUrls(html).filter(u => !isRemote(u) && u.endsWith('.css'))) {
+    for (const m of readFileSync(join(root, css), 'utf8').matchAll(/url\(\s*["']?([^"')]+)["']?\s*\)/g)) {
+      if (!isRemote(m[1]) && !m[1].startsWith('data:')) out.push(posix.normalize(posix.join(posix.dirname(css), m[1])));
+    }
+  }
+  return out;
+}
+
 /** Folders of JSON the app fetches lazily (not named in index.html); every file in them is precached. */
 export const LAZY_DATA_DIRS = ['data/overlays'];
 
@@ -67,7 +78,7 @@ export function precacheList(root) {
   const manifest = JSON.parse(readFileSync(join(root, 'manifest.webmanifest'), 'utf8'));
   const lazy = LAZY_DATA_DIRS.flatMap(d => (existsSync(join(root, d))
     ? readdirSync(join(root, d)).filter(f => f.endsWith('.json')).sort().map(f => `${d}/${f}`) : []));
-  const urls = [...pageUrls(html), ...manifest.icons.map(i => i.src), ...lazy, ...LAZY_FILES, KINGS_FILE, METRICS_FILE, TEMPLES_FILE, PEOPLE_FILE,
+  const urls = [...pageUrls(html), ...cssFiles(root, html), ...manifest.icons.map(i => i.src), ...lazy, ...LAZY_FILES, KINGS_FILE, METRICS_FILE, TEMPLES_FILE, PEOPLE_FILE,
     ...moduleGraph(root).dynamicOnly];
   const local = ['./', ...new Set(urls.filter(u => !isRemote(u)))];
   const remote = [...new Set(urls.filter(u => isRemote(u) && isPinned(u)))];

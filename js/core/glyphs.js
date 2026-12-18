@@ -7,6 +7,11 @@
 // Church logo or temple artwork, and has no figure on the spire.
 import { parseSymbolKey } from './symbols.js';
 
+// The text font: the app's own subset of Pretendard (fonts/atlas-sans.woff2, css/frame.css), then the system's
+// Korean fonts for anything it lacks (Hebrew letters, Chinese characters) and while it loads. Also what canvas
+// text is measured in (the ruler, the schematic) and MapLibre draws Korean map labels with.
+export const TEXT_FONT = "'Atlas Sans', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif";
+
 export const PAPER = '#FBFBF8';
 export const INK = '#1B1E23';
 export const WATER = '#3F6E8A';

@@ -11,6 +11,7 @@ import {
 } from '../core/era.js';
 import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
 import { formatSingleYear, formatYear, rangeLabel } from '../core/commons.js';
+import { TEXT_FONT } from '../core/glyphs.js';
 import { el } from './dom.js';
 import { reducedMotion } from '../env.js';
 
@@ -19,7 +20,7 @@ const KEY_STEP = 0.01;
 
 const measureCtx = document.createElement('canvas').getContext('2d');
 function eraLabel(era, px) {
-  measureCtx.font = "700 12.5px Pretendard, 'Apple SD Gothic Neo', sans-serif";
+  measureCtx.font = `700 12.5px ${TEXT_FONT}`;
   if (era.name && measureCtx.measureText(era.name).width + 12 < px) return era.name;
   if (era.short && measureCtx.measureText(era.short).width + 12 < px) return era.short;
   return '';
@@ -235,7 +236,7 @@ export function renderRuler(root, ds, index, store) {
   }));
   function layoutWorld() {
     const w = track.clientWidth || 1000;
-    measureCtx.font = "500 10.5px Pretendard, 'Apple SD Gothic Neo', sans-serif";
+    measureCtx.font = `500 10.5px ${TEXT_FONT}`;
     const placed = [];
     const GAP = 6;
     const nameWidth = (text) => Math.ceil(measureCtx.measureText(text).width) + 2;
@@ -271,7 +272,7 @@ export function renderRuler(root, ds, index, store) {
   function layoutTicks() {
     const w = track.clientWidth || 1000;
     const font = getComputedStyle(tickEls[0]).fontSize || '11.5px';
-    measureCtx.font = `400 ${font} Pretendard, 'Apple SD Gothic Neo', sans-serif`;
+    measureCtx.font = `400 ${font} ${TEXT_FONT}`;
     const shown = fitTicks(TICKS.map((year, i) => ({ year, x: yearToFraction(year) * w, w: Math.ceil(measureCtx.measureText(tickEls[i].textContent).width) })));
     TICKS.forEach((year, i) => { tickEls[i].hidden = !shown.has(year); });
   }

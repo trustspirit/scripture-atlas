@@ -21,8 +21,8 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 
 /* ---------- schematic overlays ---------- */
 .sch-svg { position: absolute; inset: 0; display: block; }
-.sch-lbl { font-family: Pretendard, sans-serif; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
-.sch-reg { font-family: Pretendard, sans-serif; font-weight: 800; letter-spacing: .02em; }
+.sch-lbl { font-family: inherit; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
+.sch-reg { font-family: inherit; font-weight: 800; letter-spacing: .02em; }
 .sch-node, .sch-badge, .sch-jtag { cursor: pointer; outline: none; }
 .sch-node:hover .sch-lbl:first-of-type, .sch-node:focus-visible .sch-lbl:first-of-type { text-decoration: underline; }
 .sch-node:focus-visible .sch-hit, .sch-badge:focus-visible circle:first-child, .sch-jtag:focus-visible rect { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 3 2; }

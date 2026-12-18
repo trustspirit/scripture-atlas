@@ -2,7 +2,7 @@
 // units (0–100) to screen px through the current layout (S.area, js/ui/schematic/layout.js).
 
 import { svgEl } from '../dom.js';
-import { BOM_GREEN } from '../../core/glyphs.js';
+import { BOM_GREEN, TEXT_FONT } from '../../core/glyphs.js';
 
 export const BOM = BOM_GREEN;
 export const TODO = '#9A9A9A';
@@ -35,7 +35,7 @@ export function closedCurve(pts, n = 8) {
 let measureCtx = null;
 export function textWidth(str, size, weight = 700) {
   if (!measureCtx) measureCtx = document.createElement('canvas').getContext('2d');
-  measureCtx.font = `${weight} ${size}px Pretendard, sans-serif`;
+  measureCtx.font = `${weight} ${size}px ${TEXT_FONT}`;
   return measureCtx.measureText(str).width;
 }
 

@@ -29,7 +29,7 @@ It is a static website with no build step, written in plain ES modules and rende
 | [OpenBible.info](https://www.openbible.info/geo/) Bible Geocoding Data | Coordinates of biblical places | CC BY 4.0 |
 | Wikimedia Commons | Place photos | Author and license shown on each card |
 | YouTube embeds | Related videos | Videos from official Church channels; the Beit Lehi Foundation video is the one exception and is labeled as such |
-| [Pretendard](https://github.com/orioncactus/pretendard) | Font | SIL OFL 1.1 |
+| [Pretendard](https://github.com/orioncactus/pretendard) 1.3.9 | Font, served as **Atlas Sans**: a fixed subset in `fonts/atlas-sans.woff2` (weights 400–800; every character of the data and the UI, and the 2,350 KS X 1001 Hangul syllables), made by `npm run font` (`scripts/build-font.mjs`, needs Python fontTools) | SIL OFL 1.1 (`fonts/OFL.txt`). Renamed because "Pretendard" is a Reserved Font Name and a subset is a modified version |
 | [MapLibre GL JS](https://maplibre.org) 5.24.1 | Map rendering | BSD-3-Clause |
 | [Ancient World Mapping Center (AWMC) geodata](https://github.com/AWMC/geodata) | Era overlay: outlines of the Persian Empire and of Herod's kingdom | ODbL 1.0 (credited on the map) |
 | [Natural Earth](https://www.naturalearthdata.com/) 1:10m land and lakes | Era overlay: coastlines the boundaries are clipped to | Public domain |
