@@ -230,6 +230,24 @@ export function validate(ds) {
     // badge stands for — its own marker replaces the badge while the 「성전」 layer is on (js/map/places.js) — or
     // that a place of kind "temple" is (the layer then leaves that temple out: core/temples.js templeStandIns)
     if (p.templeId !== undefined && !((p.temple === true || p.kind === 'temple') && typeof p.templeId === 'string' && p.templeId)) errs.push(`invalid templeId: ${p.id}`);
+    // Task 66: no temple badge on the map any more — a mapped place keeps `temple` only for its temple of today
+    // (templeId); the temple of old is a place of its own (kind "temple" with `years`)
+    if (p.temple === true && p.coord !== null && !p.templeId) errs.push(`temple badge without templeId: ${p.id}`);
+    // a temple of old: years [built, destroyed | null] (BC negative), its collection (the colour and the glyph),
+    // `site` (a place id: the temples on one site show one at a time), yearsCirca (the first year approximate)
+    // and yearsNote (how the years are known)
+    if (p.years !== undefined) {
+      const y = p.years;
+      const ok = Array.isArray(y) && y.length === 2 && Number.isInteger(y[0]) && y[0] !== 0
+        && (y[1] === null || (Number.isInteger(y[1]) && y[1] !== 0 && y[1] >= y[0]));
+      if (!ok) errs.push(`invalid years: ${p.id}`);
+      if (p.kind !== 'temple' || p.templeId !== undefined) errs.push(`years only on a temple of old: ${p.id}`);
+      if (!['ot', 'nt', 'history'].includes(p.collection)) errs.push(`temple of old needs its collection: ${p.id}`);
+      if (!(typeof p.yearsNote === 'string' && p.yearsNote.trim())) errs.push(`temple of old needs yearsNote: ${p.id}`);
+    }
+    if (p.yearsCirca !== undefined && !(p.yearsCirca === true && p.years !== undefined)) errs.push(`invalid yearsCirca: ${p.id}`);
+    if (p.yearsNote !== undefined && p.years === undefined) errs.push(`yearsNote without years: ${p.id}`);
+    if (p.site !== undefined && !(p.years !== undefined && typeof p.site === 'string' && placeIds.has(p.site) && p.site !== p.id)) errs.push(`invalid site: ${p.id}`);
     if (p.coord !== null && !isCoord(p.coord)) errs.push(`invalid coord in place ${p.id}`);
     if (p.certainty === 'unknown' && p.coord !== null) errs.push(`unknown certainty must have null coord: ${p.id}`);
     if (p.certainty !== 'unknown' && p.coord === null) errs.push(`null coord requires unknown certainty: ${p.id}`);

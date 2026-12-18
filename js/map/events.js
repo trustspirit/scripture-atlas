@@ -18,6 +18,8 @@ const isTouch = (e) =>
   (e.originalEvent && e.originalEvent.pointerType === 'touch') ||
   coarsePointer();
 
+const LIFT_PX = 12; // js/map/places.js ICON_OFFSET
+
 /** Rendered place features (dots and labels) within `tol` px of `point`, as screen-space candidates. */
 function candidatesAt(map, point, tol) {
   const box = [[point.x - tol, point.y - tol], [point.x + tol, point.y + tol]];
@@ -25,7 +27,9 @@ function candidatesAt(map, point, tol) {
   if (!layers.length) return [];
   return map.queryRenderedFeatures(box, { layers }).filter(shownHit).map(f => {
     const p = map.project(f.geometry.coordinates);
-    return { id: f.properties.id, x: p.x, y: p.y, w: f.properties.n || 0 };
+    // a lifted temple of old (js/map/places.js ICON_OFFSET) is drawn above its point: its mark is where it is hit
+    const up = f.layer.id === 'places-symbol' && f.properties.lift === 1 ? LIFT_PX : 0;
+    return { id: f.properties.id, x: p.x, y: p.y - up, w: f.properties.n || 0 };
   });
 }
 

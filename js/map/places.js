@@ -13,8 +13,12 @@ import { bindPlaceInteraction } from './events.js';
  * importance tier 1–3 (core/symbols.js) — the symbol's shape follows the place's `kind`; `weightOf(id)` its
  * importance score (its events plus journey stops, core/symbols.js importanceScores), which settles a click
  * between places drawn at one point (core/pick.js) and orders names inside a tier (labelRank).
+ * Task 66: `hidden` (ids) are in the source but leave the dot and name layers — a temple of old the 「성전」 switch or
+ * the years leave out, so it still shows ringed when its card is open; `kept` (ids) stay drawn while a journey is
+ * open (the temples of old core/temples.js oldTemplesOnMap keeps for it); `lifted` (ids) stand just above their
+ * point, on another place's dot (core/temples.js liftedTemples).
  */
-export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weightOf = () => 0) {
+export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weightOf = () => 0, { hidden = null, kept = null, lifted = null } = {}) {
   const data = {
     type: 'FeatureCollection',
     features: places.filter(p => p.coord).map(p => {
@@ -22,7 +26,7 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weig
       return {
         type: 'Feature',
         geometry: { type: 'Point', coordinates: p.coord },
-        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id), lk: labelRank(tier, weightOf(p.id), p.labelPriority === 'high') },
+        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id), lk: labelRank(tier, weightOf(p.id), p.labelPriority === 'high'), off: hidden && hidden.has(p.id) ? 1 : 0, keep: kept && kept.has(p.id) ? 1 : 0, lift: lifted && lifted.has(p.id) ? 1 : 0 },
       };
     }),
   };
@@ -39,10 +43,13 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weig
 }
 
 // Detail places (a `minzoom`, e.g. the sites inside Jerusalem at 13) are left out of the dot and name layers
-// below their zoom, so they neither clutter nor take label room from the region view. A filter (evaluated per
+// below their zoom, so they neither clutter nor take label room from the region view. A place marked `off` (a temple
+// of old not drawn now, Task 66) is left out of them too. A filter (evaluated per
 // tile zoom), not opacity: a transparent name would still win collisions. The selection layers stay unfiltered.
-const IN_ZOOM = ['>=', ['zoom'], ['get', 'mz']];
+const IN_ZOOM = ['all', ['>=', ['zoom'], ['get', 'mz']], ['!=', ['get', 'off'], 1]];
 const PLACE_ICON = ['concat', 'atl:sym:', ['get', 'sym'], ':', ['get', 'color']];
+// a temple of old on another place's point stands above that point, its base at the top of the dot (Task 66)
+const ICON_OFFSET = ['case', ['==', ['get', 'lift'], 1], ['literal', [0, -12]], ['literal', [0, 0]]];
 const LABEL_COLOR = ['match', ['get', 'lab'], 'water', WATER, 'region', '#6B706F', INK];
 
 // Selection is feature-state only (core/selection.js): changing a filter or a layout property on a
@@ -90,6 +97,7 @@ function addPlaceLayers(map) {
     layout: {
       'icon-image': PLACE_ICON,
       'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.86, 8, 1.08],
+      'icon-offset': ICON_OFFSET,
       'icon-allow-overlap': true,
       'icon-ignore-placement': true,
       'symbol-sort-key': ['get', 'tier'],
@@ -102,6 +110,7 @@ function addPlaceLayers(map) {
     layout: {
       'icon-image': PLACE_ICON,
       'icon-size': ['interpolate', ['linear'], ['zoom'], 3, 0.86, 8, 1.08],
+      'icon-offset': ICON_OFFSET,
       'icon-allow-overlap': true,
       'icon-ignore-placement': true,
     },
@@ -268,7 +277,7 @@ function applyFocus(map) {
     // While a journey is open, places outside it are hidden entirely (d2 「안내판」, a filter swap, not a data
     // rewrite); upcoming stops are half-tone. A journey's own stops show at every zoom (detail sites too).
     const { full, half } = focusSets(st);
-    map.setFilter('places-symbol', ['in', ['get', 'id'], ['literal', [...full, ...half]]]);
+    map.setFilter('places-symbol', ['any', ['in', ['get', 'id'], ['literal', [...full, ...half]]], ['==', ['get', 'keep'], 1]]);
     map.setPaintProperty('places-symbol', 'icon-opacity', ['case', ['in', ['get', 'id'], ['literal', half]], 0.5, 1]);
   }
   // Names of places outside the journey are hidden; stop names come from journey-badge-label.

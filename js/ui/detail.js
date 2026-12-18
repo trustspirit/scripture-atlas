@@ -15,6 +15,7 @@ import { sectionNav } from './sectionnav.js';
 import { revelationsAt, narrativeEvents } from '../core/revelations.js';
 import { proposalGroups, CHURCH_GEOGRAPHY, PROPOSALS_FRAME } from '../core/proposals.js';
 import { keyVerses } from '../core/verses.js';
+import { isOldTemple, isScriptureTemple, templesOnSite, templeYearsLabel, SCRIPTURE_TEMPLE_NOTE } from '../core/temples.js';
 import { kingsStrip } from './kings.js';
 import { eventTextEl } from './names.js';
 import { collapsibleList, OPEN_FIRST } from './collapse.js';
@@ -285,7 +286,22 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
       return el('span', { class: 'pc-facts__col' }, [el('span', { class: 'sw', style: `--c:${c ? c.color : '#1B1E23'}`, 'aria-hidden': 'true' }), c ? c.nameKo : id]);
     })));
   }
+  // Task 66 a temple of old: the years it stood (with how they are known), and every temple on its site in order
+  if (isOldTemple(place)) {
+    rows.push(...row('성전 연대', [
+      el('span', { class: 'num', text: templeYearsLabel(place) }),
+      place.yearsNote ? el('span', { class: 'pc-note', text: place.yearsNote }) : null,
+    ]));
+  }
   if (facts.year) rows.push(...row('사건 연대', [el('span', { class: 'num', text: formatYear(facts.year, facts.circa) })]));
+  const site = templesOnSite(ds.places, place);
+  if (site.length > 1) {
+    rows.push(...row('같은 자리의 성전', [el('span', { class: 'pc-seq' }, site.flatMap((p, i) => [
+      i ? el('span', { class: 'pc-seq__to', text: ' → ', 'aria-hidden': 'true' }) : null,
+      p.id === place.id ? el('b', { text: p.nameKo, 'aria-current': 'true' })
+        : el('a', { class: 'link', href: `#place=${encodeURIComponent(p.id)}`, text: p.nameKo, title: i < site.findIndex(q => q.id === place.id) ? '이전 성전' : '다음 성전' }),
+    ]))]));
+  }
   if (place.modern) {
     const m = place.modern;
     rows.push(...row('오늘날', [
@@ -311,6 +327,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
     ])));
   }
   intro.push(el('dl', { class: 'pc-facts' }, rows));
+  // a temple of scripture times is not a temple of the Church today (owner 12-18)
+  if (isScriptureTemple(place)) intro.push(el('p', { class: 'pc-oldtemple', text: SCRIPTURE_TEMPLE_NOTE }));
   // a temple-place (kind "temple") is a temple of today too: its temple card (dedication, the Church's page),
   // which the 「성전」 layer would otherwise open from a second marker at the same spot (core/temples.js templeStandIns)
   if (place.kind === 'temple' && place.templeId) {

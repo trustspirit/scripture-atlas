@@ -19,7 +19,6 @@
       }
     ],
     "kind": "city",
-    "temple": true,
     "coord": [
       35.2317,
       31.777
@@ -2727,7 +2726,6 @@
     "nameKo": "모리아 산",
     "nameEn": "Mount Moriah",
     "kind": "mountain",
-    "temple": true,
     "coord": [
       35.235556,
       31.777778
@@ -2784,7 +2782,202 @@
       "country": "이스라엘",
       "note": "동예루살렘의 지위에 대해서는 국제적 이견이 있다."
     },
-    "minzoom": 13
+    "minzoom": 13,
+    "seeAlso": [
+      "solomons-temple",
+      "zerubbabels-temple",
+      "herods-temple"
+    ]
+  },
+  {
+    "id": "solomons-temple",
+    "nameKo": "솔로몬 성전",
+    "nameEn": "Temple of Solomon",
+    "kind": "temple",
+    "collection": "ot",
+    "site": "mount-moriah",
+    "years": [
+      -1005,
+      -587
+    ],
+    "yearsCirca": true,
+    "yearsNote": "성경 연대표는 솔로몬이 성전을 짓기 시작한 해를 BC 1012년으로 두며, 시작 연대는 여기에 칠 년 공사(왕상 6:38)를 더한 대략값이다. 성경 사전은 이 성전이 BC 587년에 파괴되었다고 설명한다.",
+    "coord": [
+      35.235556,
+      31.777778
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성전이 예루살렘 모리아 산에 있었다는 것은 역대하 3:1에 기록되어 있다. 지도의 점은 오늘날의 성전 산(모리아 산의 전통적 위치)이며, 그 위의 정확한 자리는 알 수 없다.",
+    "summary": "솔로몬이 예루살렘 모리아 산에 지은 여호와의 성전. BC 587년 바벨론 군대에 파괴되었다.",
+    "background": "역대하는 솔로몬이 예루살렘 모리아 산에 여호와의 전을 건축하기 시작했다고 기록하고(대하 3:1), 열왕기상은 칠 년 동안 성전을 건축하여(왕상 6:38) 성전 주랑 앞에 야긴과 보아스라는 두 기둥을 세웠다고 기록한다(왕상 7:21). 성전이 완성되자 제사장들이 언약궤를 지성소에 들였고, 구름이 여호와의 성전에 가득했다(왕상 8:10). 이후 성전은 요아스가 숨어 자란 곳이 되었고(왕하 11:3), 이사야가 주를 뵌 곳이 되었으며(사 6:1), 요시야 때에는 수리하던 중 율법책이 발견되었다(왕하 22:8). 바벨론 왕 느부갓네살의 군대가 예루살렘을 점령하면서 성전은 불탔다(왕하 25:9).",
+    "verses": [
+      {
+        "ref": "왕상 7:21",
+        "text": "이 두 기둥을 성전의 주랑 앞에 세우되 오른쪽 기둥을 세우고 그 이름을 야긴이라 하고 왼쪽의 기둥을 세우고 그 이름을 보아스라 하였으며"
+      }
+    ],
+    "seeAlso": [
+      "mount-moriah"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 성전, 주의 집",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/temple-house-of-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Temple",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/temple?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      }
+    ]
+  },
+  {
+    "id": "zerubbabels-temple",
+    "nameKo": "스룹바벨 성전",
+    "nameEn": "Temple of Zerubbabel (Second Temple)",
+    "kind": "temple",
+    "collection": "ot",
+    "site": "mount-moriah",
+    "years": [
+      -515,
+      -17
+    ],
+    "yearsCirca": true,
+    "yearsNote": "에스라서는 성전 일이 다리오 왕 제육년 아달월 삼일에 끝났다고 기록하며(스 6:15), 성경 사전은 솔로몬 성전이 파괴된 지 약 70년 뒤에 재건되었다고 설명한다. 시작 연대는 그 대략값이다. 성경 연대표는 헤롯이 성전을 복원하기 시작한 해를 BC 17년으로 둔다.",
+    "coord": [
+      35.235556,
+      31.777778
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성전이 예루살렘 모리아 산에 있었다는 것은 역대하 3:1에 기록되어 있다. 지도의 점은 오늘날의 성전 산(모리아 산의 전통적 위치)이며, 그 위의 정확한 자리는 알 수 없다.",
+    "summary": "바벨론에서 돌아온 백성이 총독 스룹바벨 때에 다시 지은 성전, 곧 제2 성전.",
+    "background": "고레스 왕의 칙령으로 바벨론에서 돌아온 백성은 스룹바벨과 함께 제단을 쌓고 성전의 기초를 놓았으나(스 3장) 공사는 오래 그쳤다. 다리오 왕 제이년에 선지자 학개와 스가랴가 백성을 권면하자 총독 스룹바벨과 대제사장 여호수아와 남은 백성이 공사를 다시 시작했고(학 1장), 성전은 다리오 왕 제육년에 완공되어 즐거이 헌납되었다(스 6:15–16). 성경 연대표에 따르면 BC 17년 헤롯이 이 성전을 복원하기 시작했고, 그 성전이 신약의 헤롯 성전이다.",
+    "seeAlso": [
+      "mount-moriah"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 성전, 주의 집",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/temple-house-of-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Temple",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/temple?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스라 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스라 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 학개 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/hag/1?lang=kor"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      }
+    ]
+  },
+  {
+    "id": "herods-temple",
+    "nameKo": "헤롯 성전",
+    "nameEn": "Herod's Temple",
+    "kind": "temple",
+    "collection": "nt",
+    "site": "mount-moriah",
+    "years": [
+      -17,
+      70
+    ],
+    "yearsNote": "성경 연대표는 헤롯이 성전을 복원하기 시작한 해를 BC 17년으로 둔다. 성경 사전은 재건 공사가 AD 64년까지 이어졌고 AD 70년에 로마인에게 파괴되었다고 설명한다.",
+    "coord": [
+      35.235556,
+      31.777778
+    ],
+    "certainty": "probable",
+    "certaintyNote": "성전이 예루살렘 모리아 산에 있었다는 것은 역대하 3:1에 기록되어 있다. 지도의 점은 오늘날의 성전 산(모리아 산의 전통적 위치)이며, 그 위의 정확한 자리는 알 수 없다.",
+    "summary": "헤롯 왕이 제2 성전을 크게 고쳐 지은 성전. 예수님 당시의 성전이며 AD 70년 로마인에게 파괴되었다.",
+    "background": "헤롯 왕이 스룹바벨 성전을 복원하여 크게 고쳐 지은 성전이다. 성경 사전은 재건 공사가 AD 64년까지 이어졌다고 설명하며, 유대인들은 예수님께 이 성전을 사십육 년 동안 지었다고 말했다(요 2:20). 이 성전에서 제사장 사가랴는 분향하다가 요한의 탄생을 알게 되었고(눅 1:9–13), 시므온과 안나는 아기 예수를 만났으며(눅 2:27–38), 열두 살의 예수님은 선생들 중에 앉아 듣기도 하고 묻기도 하셨다(눅 2:46). 성경 사전에 따르면 이 성전은 AD 70년 로마인에게 파괴되었다.",
+    "verses": [
+      {
+        "ref": "요 2:20",
+        "text": "유대인들이 이르되 이 성전은 사십육 년 동안에 지었거늘 네가 삼 일 동안에 일으키겠느냐 하더라"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 성경 사진 9. 헤롯 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사진 10. 성전으로 가는 계단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/photo-sites/photo-10?lang=kor"
+      }
+    ],
+    "seeAlso": [
+      "mount-moriah"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 성전, 주의 집",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/temple-house-of-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Temple",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/temple?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      }
+    ]
   },
   {
     "id": "dothan",

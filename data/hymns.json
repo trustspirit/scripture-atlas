@@ -161,7 +161,7 @@
     "url": "https://www.churchofjesuschrist.org/study/manual/hymns/the-spirit-of-god?lang=kor",
     "places": [
       {
-        "placeId": "kirtland-oh",
+        "placeId": "kirtland-temple",
         "kind": "history",
         "note": "1836년 3월 27일 커틀랜드 성전 헌납식에서 합창단이 부름",
         "eventId": "dc-kirtland-temple-dedication"
@@ -1227,7 +1227,7 @@
         "eventId": "dc-adam-ondi-ahman"
       },
       {
-        "placeId": "kirtland-oh",
+        "placeId": "kirtland-temple",
         "kind": "history",
         "note": "1836년 커틀랜드 성전 헌납식에 모인 성도들이 부름",
         "eventId": "dc-kirtland-temple-dedication"

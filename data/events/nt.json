@@ -2390,7 +2390,10 @@
   },
   {
     "id": "jesus-temple-age-twelve",
-    "placeId": "jerusalem",
+    "placeId": "herods-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "nt",
     "year": [
       7,
@@ -3034,7 +3037,10 @@
   },
   {
     "id": "lame-man-beautiful-gate",
-    "placeId": "jerusalem",
+    "placeId": "herods-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "nt",
     "year": [
       33,
@@ -3901,7 +3907,10 @@
   },
   {
     "id": "zacharias-temple",
-    "placeId": "jerusalem",
+    "placeId": "herods-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "nt",
     "year": [
       -6,
@@ -3987,7 +3996,10 @@
   },
   {
     "id": "presentation-simeon-anna",
-    "placeId": "jerusalem",
+    "placeId": "herods-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "nt",
     "year": [
       -5,
@@ -4656,7 +4668,10 @@
   },
   {
     "id": "feast-of-tabernacles",
-    "placeId": "jerusalem",
+    "placeId": "herods-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "nt",
     "year": [
       32,
@@ -4711,7 +4726,10 @@
   },
   {
     "id": "widows-mite",
-    "placeId": "jerusalem",
+    "placeId": "herods-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "nt",
     "year": [
       33,
@@ -5085,7 +5103,10 @@
   },
   {
     "id": "woman-taken-in-adultery",
-    "placeId": "jerusalem",
+    "placeId": "herods-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "nt",
     "year": [
       32,
@@ -5122,7 +5143,10 @@
   },
   {
     "id": "solomons-porch",
-    "placeId": "jerusalem",
+    "placeId": "herods-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "nt",
     "year": [
       32,

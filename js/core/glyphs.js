@@ -4,7 +4,8 @@
 // Colours are tokens: 'c' = the place's scripture colour, 'paper', 'ink', 'water'.
 //
 // The temple is drawn in-house: a plain building with a single spire. It deliberately copies no
-// Church logo or temple artwork, and has no figure on the spire.
+// Church logo or temple artwork, and has no figure on the spire. A temple of scripture times has its own
+// in-house mark, an ancient house with two pillars (ancientTemplePath).
 import { parseSymbolKey } from './symbols.js';
 
 // The text font: the app's own subset of Pretendard (fonts/atlas-sans.woff2, css/frame.css), then the system's
@@ -30,10 +31,27 @@ export function templePath(k = 1, dx = 0, dy = 0) {
     + `M${P(-1.1, 6)}L${P(-1.1, 2.6)}L${P(1.1, 2.6)}L${P(1.1, 6)}Z`;
 }
 
+/**
+ * The ancient sanctuary (a temple of scripture times, Task 66), scaled by k and moved to (dx, dy): {body: the
+ * house with its door, slab: its flat roof, pillars: the two shafts, caps: their capitals, ground: the base line}.
+ */
+export function ancientTemplePath(k = 1, dx = 0, dy = 0) {
+  const P = (x, y) => `${n(dx + x * k)} ${n(dy + y * k)}`;
+  const R = (r) => n(r * k);
+  const cap = (x, y) => `M${P(x - 1.3, y)}a${R(1.3)} ${R(1.3)} 0 1 0 ${R(2.6)} 0a${R(1.3)} ${R(1.3)} 0 1 0 ${R(-2.6)} 0Z`;
+  return {
+    body: `M${P(-4.6, 6)}L${P(-4.6, -3.4)}L${P(4.6, -3.4)}L${P(4.6, 6)}ZM${P(-1.4, 6)}L${P(-1.4, 1.4)}L${P(1.4, 1.4)}L${P(1.4, 6)}`,
+    slab: `M${P(-5.8, -3.2)}L${P(-5.8, -5.4)}L${P(5.8, -5.4)}L${P(5.8, -3.2)}Z`,
+    pillars: `M${P(-7.6, 6)}L${P(-7.6, -1.2)}M${P(7.6, 6)}L${P(7.6, -1.2)}`,
+    caps: `${cap(-7.6, -2.2)}${cap(7.6, -2.2)}`,
+    ground: `M${P(-9.2, 6)}L${P(9.2, 6)}`,
+  };
+}
+
 const wave = (y) => `M-9 ${y}q2.25 -3.4 4.5 0t4.5 0t4.5 0t4.5 0`;
 
 /**
- * Parts for a symbol key ("city-3", "mountain-2-t", …) or 'speck' (a place outside the open journey)
+ * Parts for a symbol key ("city-3", "temple-2-old", …) or 'speck' (a place outside the open journey)
  * or 'focus' (the selected place) or 'mtemple' (a temple of today, F4). Each part: {d, fill?, stroke?, width?, dash?, rule?}.
  */
 export function symbolParts(key) {
@@ -84,16 +102,23 @@ export function symbolParts(key) {
       break;
     }
     case 'temple': {
-      const kk = [0.9, 1, 1.12][s.tier - 1];
-      out.push({ d: templePath(kk, 0, 1.5), stroke: PAPER, width: 3, rule: 'evenodd' }, { d: templePath(kk, 0, 1.5), fill: 'c', rule: 'evenodd' });
+      if (s.old) {
+        // Task 66 a temple of scripture times: an ancient sanctuary, engraved — a plain house with a flat
+        // slab roof and a door, and two free-standing pillars before it (야긴과 보아스, 왕상 7:21); no spire
+        const kk = [0.86, 1, 1.1][s.tier - 1];
+        const d = ancientTemplePath(kk, 0, 0.5);
+        out.push({ d: d.body, stroke: PAPER, width: 3.4 }, { d: d.pillars, stroke: PAPER, width: 3.6 },
+          { d: d.body, fill: PAPER, stroke: 'c', width: 1.35 }, { d: d.slab, fill: 'c' },
+          { d: d.pillars, stroke: 'c', width: 1.5 }, { d: d.caps, fill: 'c' }, { d: d.ground, stroke: 'c', width: 1.2 });
+        break;
+      }
+      // every other temple (the restored Church's, Task 66): the 「성전」 layer's engraved outline, in its colour
+      const kk = [0.8, 0.88, 0.96][s.tier - 1];
+      const d = templePath(kk, 0, 1.4);
+      out.push({ d, stroke: PAPER, width: 3.4, rule: 'evenodd' }, { d, fill: PAPER, stroke: 'c', width: 1.4, rule: 'evenodd' });
       break;
     }
     default:
-  }
-  if (s.temple) {
-    // Temple badge: a small ink temple at the top right of the symbol.
-    const b = templePath(0.62, 7.5, -6);
-    out.push({ d: b, stroke: PAPER, width: 2.6, rule: 'evenodd' }, { d: b, fill: INK, rule: 'evenodd' });
   }
   return out;
 }

@@ -4216,7 +4216,10 @@
   },
   {
     "id": "isaiah-called",
-    "placeId": "jerusalem",
+    "placeId": "solomons-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "ot",
     "year": [
       -740,
@@ -4416,7 +4419,10 @@
   },
   {
     "id": "temple-dedication-solomon",
-    "placeId": "mount-moriah",
+    "placeId": "solomons-temple",
+    "relatedPlaceIds": [
+      "mount-moriah"
+    ],
     "collection": "ot",
     "year": [
       -1005,
@@ -5639,7 +5645,10 @@
   },
   {
     "id": "josiah-book-of-law",
-    "placeId": "jerusalem",
+    "placeId": "solomons-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "ot",
     "year": [
       -623,
@@ -6895,7 +6904,10 @@
   },
   {
     "id": "jeremiah-temple-sermon",
-    "placeId": "jerusalem",
+    "placeId": "solomons-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "ot",
     "year": [
       -609,
@@ -6961,7 +6973,10 @@
   },
   {
     "id": "second-temple-completed",
-    "placeId": "jerusalem",
+    "placeId": "zerubbabels-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "ot",
     "year": [
       -520,
@@ -7841,7 +7856,10 @@
   },
   {
     "id": "athaliah-joash",
-    "placeId": "jerusalem",
+    "placeId": "solomons-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "ot",
     "year": [
       -884,
@@ -7876,7 +7894,10 @@
   },
   {
     "id": "zechariah-stoned",
-    "placeId": "jerusalem",
+    "placeId": "solomons-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "ot",
     "year": [
       -878,
@@ -7926,7 +7947,10 @@
   },
   {
     "id": "uzziah-leprosy",
-    "placeId": "jerusalem",
+    "placeId": "solomons-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "ot",
     "year": null,
     "title": "분향하려다 나병이 생긴 웃시야",
@@ -8119,7 +8143,10 @@
   },
   {
     "id": "hananiah-yoke",
-    "placeId": "jerusalem",
+    "placeId": "solomons-temple",
+    "relatedPlaceIds": [
+      "jerusalem"
+    ],
     "collection": "ot",
     "year": [
       -595,

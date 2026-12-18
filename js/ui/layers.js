@@ -131,8 +131,8 @@ function templeSection({ store, templesDoc }) {
     box.checked = !!s.temples;
     const doc = templesDoc();
     let text;
-    if (!s.temples) text = '오늘날 헌납된 성전을 지도에 표시합니다. 눈금자의 연대 끝 해까지 헌납된 성전만 보입니다.';
-    else if (s.selectedJourneyId) text = '여정을 보는 동안에는 그 여정의 정거장 가까이에, 여정이 끝난 해까지 헌납된 성전만 표시합니다.';
+    if (!s.temples) text = '오늘날 헌납된 성전과 경전·교회 역사의 옛 성전을 지도에 표시합니다. 눈금자의 연대 끝 해까지 헌납된 성전과, 그 연대에 서 있던 옛 성전만 보입니다.';
+    else if (s.selectedJourneyId) text = '여정을 보는 동안에는 그 여정의 정거장 가까이에, 여정이 끝난 해까지 헌납된 성전과 여정의 연대에 서 있던 옛 성전만 표시합니다.';
     else if (doc.status === 'failed') text = '성전 목록을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 켜 주세요.';
     else if (doc.status !== 'ready') text = '성전 목록을 불러오는 중…';
     else {
@@ -149,7 +149,7 @@ function templeSection({ store, templesDoc }) {
   return [el('p', { class: 'layers__h', text: '성전' }), toggle, note];
 }
 
-export function createLayers({ store, map, places, index, templesDoc = () => ({ status: 'idle', data: null }) }) {
+export function createLayers({ store, map, places, index, templesDoc = () => ({ status: 'idle', data: null }), colors = new Map() }) {
   const { act } = store;
   const label = el('span', { class: 'layers__t' });
   const btn = el('button', { class: 'layers__btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'layers-panel' }, [LAYERS_ICON(), label]);
@@ -161,7 +161,7 @@ export function createLayers({ store, map, places, index, templesDoc = () => ({ 
   const refresh = () => { const c = map.getCenter(); google.href = googleSatelliteUrl([c.lng, c.lat], map.getZoom() + 1); };
   for (const ev of ['click', 'focus', 'pointerenter']) google.addEventListener(ev, refresh);
 
-  const legend = el('ul', { class: 'legend', 'aria-label': '기호' }, legendRows(places).map(r => el('li', { class: 'legend__r' }, [symbolSvg(r.key), el('span', { text: r.label })])));
+  const legend = el('ul', { class: 'legend', 'aria-label': '기호' }, legendRows(places).map(r => el('li', { class: 'legend__r' }, [symbolSvg(r.key, r.collection ? colors.get(r.collection) : undefined), el('span', { text: r.label })])));
   const panel = el('div', { class: 'layers__pop', id: 'layers-panel', role: 'group', 'aria-label': '바탕 지도, 시대 경계, 성전과 기호', hidden: true }, [
     el('p', { class: 'layers__h', text: '바탕 지도' }),
     el('div', { class: 'layers__seg', role: 'group', 'aria-label': '바탕 지도' }, [terrainBtn, satBtn]),

@@ -9,6 +9,7 @@
 //   the cards of its places (`placeIds`).
 import { normalizeQuery, refMatches } from './aliases.js';
 import { SAINTS_ERA } from './collections.js';
+import { isOldTemple } from './temples.js';
 
 function push(map, key, value) {
   if (!map.has(key)) map.set(key, []);
@@ -174,9 +175,13 @@ export const linkedCount = (items) => items.events.length + items.journeys.lengt
  * A place no item names, listed on its own (final review M9): a place an official Church map features
  * (Task 20 B, e.g. 사해, 갈릴리, 마게도냐) carries the `collection` of that map. It shows while its collection is
  * on and no era is chosen — it has no date of its own, so an era leaves it out. A place that names nothing and
- * has no `collection` stays off the lists and the map (it is reached only through 함께 보기).
+ * has no `collection` stays off the lists and the map (it is reached only through 함께 보기). A temple of old is
+ * listed while its collection is on, at any year range (Task 66).
  */
 export function listedOnItsOwn(index, place, state) {
+  // a temple of old (Task 66) is always listed while its collection is on, whatever the ruler: the list and the
+  // search find all three temples on Mount Moriah, though the map draws the one standing then
+  if (isOldTemple(place)) return !!place.collection && state.collections.has(place.collection);
   if (!place || !place.collection || state.yearRange || !state.collections.has(place.collection)) return false;
   return linkedCount(placeItems(index, place.id, EVERYTHING)) === 0;
 }
@@ -186,6 +191,8 @@ export function listedOnItsOwn(index, place, state) {
  * 「성도들」 chapters (교회 역사); for a place listed on its own, its `collection`.
  */
 export function placeCollection(index, placeId, state) {
+  const own = index.placeById.get(placeId);
+  if (isOldTemple(own) && own.collection) return own.collection; // a temple of old: always its own colour
   const { events, journeys, hymns, saints } = placeItems(index, placeId, state);
   if (events.length) return events[0].collection;
   if (journeys.length) return journeys[0].collection;

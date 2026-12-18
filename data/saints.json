@@ -510,7 +510,8 @@
       1836
     ],
     "placeIds": [
-      "kirtland-oh"
+      "kirtland-oh",
+      "kirtland-temple"
     ],
     "eventIds": [
       "dc-kirtland-temple-keys"
@@ -1159,7 +1160,8 @@
     ],
     "placeIds": [
       "nauvoo-il",
-      "tubuai"
+      "tubuai",
+      "nauvoo-temple-1846"
     ],
     "eventIds": [
       "dc-nauvoo-temple-dedication",

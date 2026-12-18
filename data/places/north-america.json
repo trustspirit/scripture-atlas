@@ -409,7 +409,6 @@
     "nameKo": "커틀랜드",
     "nameEn": "Kirtland, Ohio",
     "kind": "city",
-    "temple": true,
     "coord": [
       -81.36222,
       41.62528
@@ -500,7 +499,79 @@
       "nameEn": "Kirtland, Ohio",
       "country": "미국",
       "note": "오하이오주 레이크 군. 좌표는 커틀랜드 성전."
-    }
+    },
+    "seeAlso": [
+      "kirtland-temple"
+    ]
+  },
+  {
+    "id": "kirtland-temple",
+    "nameKo": "커틀랜드 성전",
+    "nameEn": "Kirtland Temple",
+    "kind": "temple",
+    "collection": "history",
+    "site": "kirtland-oh",
+    "years": [
+      1836,
+      null
+    ],
+    "yearsNote": "교회 역사 주제에 따르면 1833년 7월 23일 모퉁잇돌을 놓았고, 1836년 3월 27일 헌납되었다. 건물은 오늘날에도 서 있다.",
+    "coord": [
+      -81.36222,
+      41.62528
+    ],
+    "certainty": "known",
+    "summary": "이 경륜의 시대에 처음 세워진 성전. 1836년 헌납되었고, 일주일 뒤 이곳에서 신권 열쇠가 회복되었다.",
+    "background": "교회 역사 주제에 따르면 성도들은 1833년 7월 23일 모퉁잇돌을 놓고 성전을 짓기 시작했으며, 1836년 3월 27일 헌납식에 모였다. 헌납 기도는 교리와 성약 109편으로 기록되었다. 일주일 뒤 이 성전에서 주님과 모세, 일라이어스, 엘리야가 조셉 스미스와 올리버 카우드리에게 나타났다(교성 110편). 성도들이 오하이오를 떠난 뒤 그리스도 공동체가 오랫동안 성전을 관리했고, 2024년 3월 5일 책임과 소유권이 교회로 넘어왔다. 이 지도의 오늘날 헌납된 성전 목록에는 들어 있지 않다.",
+    "verses": [
+      {
+        "ref": "교성 110:7",
+        "text": "이는 보라, 내가 이 집을 받아들였고 내 이름이 여기에 있을 것이며, 내가 이 집에서 자비 가운데 나의 백성에게 나 자신을 나타낼 것임이니라."
+      }
+    ],
+    "photos": [
+      {
+        "file": "Kirtland Temple ext (7-25-18).jpg",
+        "author": "JonRidinger",
+        "license": "CC BY-SA 4.0",
+        "caption": "커틀랜드 성전 남쪽과 동쪽 모습"
+      }
+    ],
+    "links": [
+      {
+        "label": "교회 · 교회 사적지 사진 9. 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-9?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 109~110편",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/40-doctrine-and-covenants-109-110?lang=kor"
+      }
+    ],
+    "seeAlso": [
+      "kirtland-oh"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/kirtland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: 커틀랜드 성전",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/kirtland-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 109편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/109?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 110편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/110?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Kirtland Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/Kirtland_Temple"
+      }
+    ]
   },
   {
     "id": "independence-mo",
@@ -964,7 +1035,58 @@
       "nameEn": "Nauvoo, Illinois",
       "country": "미국",
       "note": "일리노이주 핸콕 군."
-    }
+    },
+    "seeAlso": [
+      "nauvoo-temple-1846"
+    ]
+  },
+  {
+    "id": "nauvoo-temple-1846",
+    "nameKo": "옛 나부 성전",
+    "nameEn": "Nauvoo Temple (1846)",
+    "kind": "temple",
+    "collection": "history",
+    "site": "nauvoo-il",
+    "years": [
+      1846,
+      1848
+    ],
+    "yearsNote": "교회 역사 주제에 따르면 성전 전체는 1846년 5월 1일 헌납되었고, 1848년 방화로 불탔으며, 1850년 토네이도로 석조 벽 대부분이 무너졌다.",
+    "coord": [
+      -91.384378,
+      40.55048
+    ],
+    "certainty": "known",
+    "certaintyNote": "지도의 점은 옛 성전 자리에 다시 지은 일리노이 나부 성전의 위치이다.",
+    "summary": "성도들이 나부에 지은 성전. 1846년 헌납되었고 성도들이 떠난 뒤 1848년 불탔다.",
+    "background": "교회 역사 주제에 따르면 나부 성전 부지는 1840년에 확보되었고, 성전은 회원들의 십일조와 노동 기부로 5년 넘게 지어졌다. 1845년 12월 성전 다락방이 헌납되어 1846년 2월 초까지 6,000여 명의 성도가 엔다우먼트를 받았고, 성도들이 서쪽으로 떠나는 가운데 성전 전체는 1846년 5월 1일 헌납되었다. 1848년 신원 미상의 방화범이 성전에 불을 질렀고, 1850년 토네이도로 석조 벽 대부분이 무너졌다. 원래의 성전 자리에 다시 지은 일리노이 나부 성전은 2002년 6월에 헌납되었다.",
+    "links": [
+      {
+        "label": "교회 · 교회 사적지 사진 15. 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/photo-sites/photo-15?lang=kor"
+      }
+    ],
+    "seeAlso": [
+      "nauvoo-il"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 나부 성전",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/nauvoo-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 124편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/124?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      },
+      {
+        "label": "좌표 · Church News 성전 연감: Nauvoo Illinois Temple (영문)",
+        "url": "https://www.thechurchnews.com/almanac/temples/nauvoo-illinois/"
+      }
+    ]
   },
   {
     "id": "carthage-il",

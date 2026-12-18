@@ -291,7 +291,11 @@ test('place kind and temple badge', () => {
   assert.ok(has(validate(ds({ places: [place({ kind: undefined })] })), 'invalid kind: undefined in place p1'));
   assert.ok(has(validate(ds({ places: [place({ kind: 'castle' })] })), 'invalid kind: castle in place p1'));
   for (const kind of ['city', 'mountain', 'river', 'sea', 'region', 'temple', 'site']) assert.deepEqual(validate(ds({ places: [place({ kind })] })), []);
-  assert.deepEqual(validate(ds({ places: [place({ temple: true })] })), []);
+  // Task 66: a mapped place carries `temple` only with its temple of today; an unmapped one (the schematic) may
+  assert.ok(has(validate(ds({ places: [place({ temple: true })] })), 'temple badge without templeId: p1'));
+  const off = place({ temple: true, coord: null, certainty: 'unknown' });
+  delete off.modern;
+  assert.deepEqual(validate(ds({ places: [off] })), []);
   assert.ok(has(validate(ds({ places: [place({ temple: 'yes' })] })), 'invalid temple: p1'));
   assert.ok(has(validate(ds({ places: [place({ temple: false })] })), 'invalid temple: p1'));
   assert.ok(has(validate(ds({ places: [place({ kind: 'temple', temple: true })] })), 'temple badge on a temple: p1'));
@@ -300,6 +304,23 @@ test('place kind and temple badge', () => {
   assert.deepEqual(validate(ds({ places: [place({ kind: 'temple', templeId: 't' })] })), []);
   assert.ok(has(validate(ds({ places: [place({ templeId: 't' })] })), 'invalid templeId: p1'));
   assert.ok(has(validate(ds({ places: [place({ kind: 'temple', templeId: '' })] })), 'invalid templeId: p1'));
+});
+
+test('a temple of old: years, collection, yearsNote, site (Task 66)', () => {
+  const site = place({ id: 'p2' });
+  const old = (o) => place({ kind: 'temple', collection: 'nt', years: [-17, 70], yearsNote: '성경 연대표', site: 'p2', ...o });
+  const dsOf = (p) => ds({ places: [p, site], collections: [{ id: 'nt' }, { id: 'ot' }, { id: 'history' }] });
+  assert.deepEqual(validate(dsOf(old())), []);
+  assert.deepEqual(validate(dsOf(old({ years: [1836, null], collection: 'history', yearsCirca: true }))), []);
+  for (const years of [[70, -17], [-17], [0, 70], ['-17', 70], [-17, 70.5]]) assert.ok(has(validate(dsOf(old({ years }))), 'invalid years: p1'), JSON.stringify(years));
+  assert.ok(has(validate(dsOf(old({ kind: 'city' }))), 'years only on a temple of old: p1'));
+  assert.ok(has(validate(dsOf(old({ templeId: 't' }))), 'years only on a temple of old: p1'));
+  assert.ok(has(validate(dsOf(old({ collection: undefined }))), 'temple of old needs its collection: p1'));
+  assert.ok(has(validate(dsOf(old({ yearsNote: undefined }))), 'temple of old needs yearsNote: p1'));
+  assert.ok(has(validate(dsOf(old({ yearsCirca: 'yes' }))), 'invalid yearsCirca: p1'));
+  assert.ok(has(validate(dsOf(old({ site: 'nowhere' }))), 'invalid site: p1'));
+  assert.ok(has(validate(dsOf(place({ site: 'p2' }))), 'invalid site: p1'));
+  assert.ok(has(validate(dsOf(place({ yearsNote: 'x' }))), 'yearsNote without years: p1'));
 });
 
 test('place minzoom: a positive zoom, only on mapped places', () => {

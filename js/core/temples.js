@@ -104,3 +104,83 @@ export function matchTemples(doc, q, has) {
   if (!doc || !q) return [];
   return (doc.temples || []).filter(t => [t.nameKo, t.nameEn, t.locationKo].some(s => has(s, q)));
 }
+
+// ---------- Task 66: the temples of old ----------
+// Places of kind "temple" with their own `years` ([built, destroyed | null]): the three temples on Mount Moriah
+// (솔로몬, 스룹바벨, 헤롯) and the restored Church's first two (커틀랜드, 옛 나부). They are drawn by the place layer,
+// but only while the 「성전」 switch is on and their years meet the ruler's (or the open journey's); temples sharing a
+// `site` (a place id) show one at a time: the latest standing then.
+
+/** A temple of old: a place of kind "temple" with `years`. */
+export const isOldTemple = (p) => !!p && p.kind === 'temple' && Array.isArray(p.years);
+
+/** A temple of scripture times (구약 / 신약), not a temple of the restored Church: drawn with its own glyph. */
+export const isScriptureTemple = (p) => isOldTemple(p) && (p.collection === 'ot' || p.collection === 'nt');
+
+/** `years` ([from, to | null]: still standing) meet `range` ([from, to]; null: the whole span). */
+export function yearsOverlap(years, range) {
+  if (!Array.isArray(years)) return false;
+  if (!range) return true;
+  const [a, b] = years;
+  return a <= range[1] && (b === null || b >= range[0]);
+}
+
+/**
+ * The temples of old the place layer draws for state `s` ({temples, collections, yearRange}): none while the
+ * 「성전」 switch is off; those whose collection is on and whose years meet the ruler's range — with a journey open
+ * (`journey`: {year, coords, placeIds}), the journey's years instead, and only near one of its stops (as
+ * journeyTemples) or at a site its stops name. Of the temples on one `site` only the latest of those left is drawn,
+ * and none when that site's temple of today (`siteTemple(siteId)`: its templeId) is among `drawn` (the ids the
+ * 「성전」 layer draws now): the rebuilt temple is the latest there.
+ */
+export function oldTemplesOnMap(places, s, { journey = null, drawn = null, siteTemple = () => null } = {}) {
+  if (!s || !s.temples) return [];
+  let range = s.yearRange || null;
+  if (journey) {
+    const y = journey.year;
+    if (y === null || y === undefined) return [];
+    range = Array.isArray(y) ? [y[0], y[y.length - 1]] : [y, y];
+  }
+  const coords = (journey && journey.coords) || [];
+  const stopIds = new Set((journey && journey.placeIds) || []);
+  const bySite = new Map();
+  for (const p of places || []) {
+    if (!isOldTemple(p) || !Array.isArray(p.coord)) continue;
+    if (s.collections && !s.collections.has(p.collection)) continue;
+    if (!yearsOverlap(p.years, range)) continue;
+    if (journey && !(stopIds.has(p.site) || stopIds.has(p.id) || coords.some(c => km(c, p.coord) <= NEAR_STOP_KM))) continue;
+    const key = p.site || p.id;
+    const had = bySite.get(key);
+    if (!had || had.years[0] < p.years[0]) bySite.set(key, p);
+  }
+  return [...bySite.values()].filter(p => !(drawn && p.site && drawn.has(siteTemple(p.site))));
+}
+
+/** The temples of old on `place`'s site, oldest first (with `place` itself); [] for any other place. */
+export function templesOnSite(places, place) {
+  if (!isOldTemple(place) || !place.site) return [];
+  return (places || []).filter(p => isOldTemple(p) && p.site === place.site).sort((a, b) => a.years[0] - b.years[0]);
+}
+
+const yearText = (y) => (y < 0 ? `BC ${-y}` : `${y}`);
+/** "BC 1005년경 – BC 587년", "1836년 – 오늘날까지 서 있음": a temple of old's years (`yearsCirca`: its first is approximate). */
+export function templeYearsLabel(p) {
+  if (!p || !Array.isArray(p.years)) return '';
+  const [a, b] = p.years;
+  return `${yearText(a)}년${p.yearsCirca ? '경' : ''} – ${b === null ? '오늘날까지 서 있음' : `${yearText(b)}년`}`;
+}
+
+/** The card's line for a temple of scripture times (owner 12-18). */
+export const SCRIPTURE_TEMPLE_NOTE = '경전 시대의 성전입니다. 오늘날 예수 그리스도 후기 성도 교회의 성전이 아닙니다.';
+
+const LIFT_KM = 2;
+/**
+ * The temples of old in `shown` that stand on (or within LIFT_KM of) another place drawn now (`drawn`: the place
+ * layer's places) — 커틀랜드 성전 on 커틀랜드's own point, the Mount Moriah temples on 모리아 산 by 예루살렘: the map
+ * lifts their mark just above that point, so the city's dot and the temple both show (as the temple badge did).
+ */
+export function liftedTemples(shown, drawn) {
+  const ids = new Set((shown || []).map(p => p.id));
+  const others = (drawn || []).filter(p => !ids.has(p.id) && Array.isArray(p.coord));
+  return new Set((shown || []).filter(t => others.some(p => km(p.coord, t.coord) <= LIFT_KM)).map(t => t.id));
+}

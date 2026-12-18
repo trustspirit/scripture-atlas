@@ -172,7 +172,8 @@ test('search with the limit: 「성전」 / "temple" list temples first; other q
   assert.ok(temple.some(r => r.type === 'place'), 'a place');
   assert.ok(temple.some(r => r.type === 'event'), 'an event');
   assert.equal(temple.filter(r => r.type !== 'temple').length, OTHER_QUOTA);
-  assert.ok(temple.some(r => r.type === 'place' && r.title.startsWith('세인트조지')), 'the best-ranked place');
+  // the temples of old (Task 66) are places, ranked first among them
+  assert.ok(temple.some(r => r.type === 'place' && r.title === '솔로몬 성전'), 'the best-ranked place');
   // each kind keeps its own ranking: the rows kept are the top rows of that kind without temples
   const plain = searchResults(index, ds, { ...every, query: '성전' }, { limit: 500 });
   for (const t of ['place', 'journey', 'event']) {

@@ -8,7 +8,7 @@
 
 /** Fields only a card, a journey detail, the player's note or a list box's text shows, per dataset key. */
 export const DETAIL_FIELDS = Object.freeze({
-  places: ['summary', 'background', 'certaintyNote', 'verses', 'proposals', 'proposalsNote', 'links', 'videos', 'sources'],
+  places: ['summary', 'background', 'certaintyNote', 'yearsNote', 'verses', 'proposals', 'proposalsNote', 'links', 'videos', 'sources'],
   events: ['text', 'videos', 'sources'],
   journeys: ['links', 'videos', 'sources'],
   hymns: ['author', 'composer', 'story', 'videos', 'sources'],

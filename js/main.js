@@ -1,5 +1,5 @@
 import { loadCore, createDetailLoader, createDocLoader, lazyModule, retryModules, DATA_FILES, METRICS_FILE } from './core/load.js';
-import { TEMPLES_FILE, templeOf, templesNeeded, templeStandIns } from './core/temples.js';
+import { TEMPLES_FILE, templeOf, templesNeeded, templeStandIns, layerTemples, oldTemplesOnMap, isOldTemple, liftedTemples } from './core/temples.js';
 import { closesStacked } from './core/backstack.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
@@ -140,6 +140,14 @@ async function boot() {
     return { status: d.status, entry: d.status === 'ready' ? lib.journeyMetricsOf(d.data, j.id) : null, lib };
   };
   const templesDoc = () => docs.get(TEMPLES_FILE);
+  // the open journey's years, mapped stops and stop places: the temples drawn with it (core/temples.js
+  // journeyTemples, oldTemplesOnMap)
+  const journeyOf = (id) => {
+    const j = index.journeyById.get(id);
+    if (!j) return null;
+    const stops = j.stops.map(st => index.placeById.get(st.placeId)).filter(p => p && p.coord);
+    return { year: j.year, coords: stops.map(p => p.coord), placeIds: stops.map(p => p.id) };
+  };
   const LIST_FILES = [...DATA_FILES.prophets, ...DATA_FILES.women];
   // {status, key} with no fetch: that starts after the first frame
   const listDetail = () => ({ status: loader.status(LIST_FILES), key: detailKey(LIST_FILES) });
@@ -283,21 +291,39 @@ async function boot() {
   $('ruler').classList.add('peek-end');
   mountSheet({ sheet, grab, topbar: $('topbar') });
   // The layers button sits in the top bar; on phones it floats over the map, top right.
-  const layers = createLayers({ store, map, places: ds.places, index, templesDoc });
+  const layers = createLayers({ store, map, places: ds.places, index, templesDoc, colors: colorById });
   mountResponsive(layersSlot, [[layers, $('map-tools')]]);
 
   // ---------- map ----------
-  const FILTER_KEYS = ['collections', 'yearRange', 'query', 'queryLive'];
+  // Task 66: the temples of old follow the 「성전」 switch and the open journey too, and step back for a rebuilt
+  // temple of today the 「성전」 layer draws on their site (so the temples file's arrival counts)
+  const FILTER_KEYS = ['collections', 'yearRange', 'query', 'queryLive', 'temples', 'selectedJourneyId'];
   let lastFilters = null;
   function onPlaceClick(id) {
     act.placeFromMap(id);
   }
+  /** The temples of old drawn now (core/temples.js oldTemplesOnMap). */
+  function oldTemplesShown(state) {
+    const journey = state.selectedJourneyId ? journeyOf(state.selectedJourneyId) : null;
+    const doc = templesDoc();
+    const drawn = doc.status === 'ready' ? new Set(layerTemples(doc.data, state, { journey }).map(t => t.id)) : null;
+    const siteTemple = (id) => (index.placeById.get(id) || {}).templeId || null;
+    return oldTemplesOnMap(ds.places, state, { journey, drawn, siteTemple });
+  }
   function renderMap(state) {
-    const filters = FILTER_KEYS.map(k => state[k]);
+    const filters = [...FILTER_KEYS.map(k => state[k]), templesDoc().status];
     if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
     lastFilters = filters;
     // after a search pick the query keeps filtering the list only: the picked place keeps its surroundings
-    setPlaces(map, visiblePlaces(index, ds, mapFilterState(state)).mapped, (id) => colorFor(id, state), onPlaceClick, tierOf, (id) => scores.get(id) || 0);
+    const mapped = visiblePlaces(index, ds, mapFilterState(state)).mapped;
+    const old = oldTemplesShown(state);
+    const shown = new Set(old.map(p => p.id));
+    const hidden = new Set(mapped.filter(p => isOldTemple(p) && !shown.has(p.id)).map(p => p.id));
+    // a temple on another drawn place's point stands just above it (with a journey open, above its stops)
+    const stops = state.selectedJourneyId ? new Set((journeyOf(state.selectedJourneyId) || { placeIds: [] }).placeIds) : null;
+    const beside = mapped.filter(p => (stops ? stops.has(p.id) : !hidden.has(p.id)));
+    const lifted = liftedTemples(old, beside);
+    setPlaces(map, mapped, (id) => colorFor(id, state), onPlaceClick, tierOf, (id) => scores.get(id) || 0, { hidden, kept: state.selectedJourneyId ? shown : null, lifted });
   }
   store.subscribe(renderMap);
   renderMap(store.get());
@@ -393,12 +419,7 @@ async function boot() {
       // a temple-place drawn now (the place layer's own list) stands for its temple; the open temple never does
       standIns: (s) => templeStandIns(visiblePlaces(index, ds, mapFilterState(s)).mapped, s.selectedTempleId),
       // the open journey's years and mapped stops: the layer keeps only its own temples
-      journeyOf: (id) => {
-        const j = index.journeyById.get(id);
-        if (!j) return null;
-        const coords = j.stops.map(st => index.placeById.get(st.placeId)).filter(p => p && p.coord).map(p => p.coord);
-        return { year: j.year, coords };
-      },
+      journeyOf,
     });
     lastTemple = null;
     renderDrawer(store.get());

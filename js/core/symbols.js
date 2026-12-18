@@ -1,5 +1,6 @@
 // Map symbols for places: what a place is (`kind`) decides the shape, how much happens there decides the
 // size. Pure, no DOM — the map draws the images (js/map/icons.js) from the keys made here.
+import { isScriptureTemple } from './temples.js';
 
 export const KINDS = ['city', 'mountain', 'river', 'sea', 'region', 'temple', 'site'];
 
@@ -65,22 +66,22 @@ export function labelRank(tier, n = 0, high = false) {
 }
 
 /**
- * Image key for a place symbol: "<kind>-<tier>" plus "-t" for a temple badge (temples carry none). A badge that stands
- * for a temple of today (`templeId`) is not drawn: the 「성전」 layer shows that temple at its own place (owner 12-18);
- * a temple of old (Jerusalem, Kirtland) keeps its badge.
+ * Image key for a place symbol: "<kind>-<tier>", and for a temple of scripture times (솔로몬, 스룹바벨, 헤롯 성전:
+ * core/temples.js isScriptureTemple) "temple-<tier>-old" — its own glyph, an ancient sanctuary, not the Church's
+ * temple (owner 12-18). Every other temple, of the restored Church or of today, is the engraved temple outline in
+ * its collection colour. No place carries a temple badge any more (Task 66): a temple is a mark of its own.
  */
 export function symbolKey(place, tier) {
   const kind = KINDS.includes(place && place.kind) ? place.kind : 'city';
   const t = Math.min(3, Math.max(1, Math.round(tier) || 1));
-  const badge = place && place.temple === true && !place.templeId && kind !== 'temple' ? '-t' : '';
-  return `${kind}-${t}${badge}`;
+  return `${kind}-${t}${kind === 'temple' && isScriptureTemple(place) ? '-old' : ''}`;
 }
 
-/** Inverse of symbolKey: {kind, tier, temple}; null for anything else. */
+/** Inverse of symbolKey: {kind, tier, old}; null for anything else. */
 export function parseSymbolKey(key) {
-  const m = /^([a-z]+)-([123])(-t)?$/.exec(String(key || ''));
-  if (!m || !KINDS.includes(m[1])) return null;
-  return { kind: m[1], tier: Number(m[2]), temple: !!m[3] };
+  const m = /^([a-z]+)-([123])(-old)?$/.exec(String(key || ''));
+  if (!m || !KINDS.includes(m[1]) || (m[3] && m[1] !== 'temple')) return null;
+  return { kind: m[1], tier: Number(m[2]), old: !!m[3] };
 }
 
 /** Place-label class for the map: water names are lettered in blue, lands spaced out in grey. */
@@ -90,17 +91,26 @@ export function labelClass(kind) {
   return 'ink';
 }
 
-/** Legend rows (in order) for the kinds and badges present in `places`. */
+/**
+ * Legend rows (in order) for the kinds present in `places`, then the temples (Task 66): 「성전」 (a temple of today,
+ * the 「성전」 layer's ink outline 'mtemple'), 「교회 역사의 성전」 (the same outline in a collection colour: a temple
+ * with Church-history content) and 「옛 성전 (경전 시대)」 (the ancient sanctuary). A row's `collection` is the
+ * colour its swatch is drawn in.
+ */
 export function legendRows(places) {
   const kinds = new Set();
-  let badge = false;
+  let church = false;
+  let old = false;
   for (const p of places || []) {
     if (!p || !p.coord) continue;
-    kinds.add(KINDS.includes(p.kind) ? p.kind : 'city');
-    if (p.temple === true && !p.templeId && p.kind !== 'temple') badge = true;
+    const kind = KINDS.includes(p.kind) ? p.kind : 'city';
+    if (kind === 'temple') { if (isScriptureTemple(p)) old = true; else church = true; continue; }
+    kinds.add(kind);
   }
-  const LABEL = { city: '도시·마을', mountain: '산', river: '강·시내', sea: '바다·호수', region: '땅·지역', temple: '성전', site: '건물·유적' };
+  const LABEL = { city: '도시·마을', mountain: '산', river: '강·시내', sea: '바다·호수', region: '땅·지역', site: '건물·유적' };
   const rows = KINDS.filter(k => kinds.has(k)).map(k => ({ key: `${k}-2`, label: LABEL[k] }));
-  if (badge) rows.push({ key: 'city-2-t', label: '성전이 있는 곳' });
+  rows.push({ key: 'mtemple', label: '성전' });
+  if (church) rows.push({ key: 'temple-2', label: '교회 역사의 성전', collection: 'history' });
+  if (old) rows.push({ key: 'temple-2-old', label: '옛 성전 (경전 시대)', collection: 'ot' });
   return rows;
 }

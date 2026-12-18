@@ -140,7 +140,8 @@ test('places: a templeId names a temple of data/temples.json; a temple-place sit
     if (p.kind === 'temple') assert.deepEqual(p.coord, t.coord, `${p.id} coord`);
   }
   // every mapped temple-place is one of today's temples (the layer leaves it out: core/temples.js templeStandIns)
-  for (const p of ds.places.filter(p => p.kind === 'temple' && p.coord)) assert.ok(p.templeId, `${p.id} templeId`);
+  // (a temple of old, Task 66, is a temple of no list: its own `years` instead)
+  for (const p of ds.places.filter(p => p.kind === 'temple' && p.coord)) assert.ok(p.templeId || Array.isArray(p.years), `${p.id} templeId`);
   const ids = withId.map(p => p.templeId);
   assert.equal(new Set(ids).size, ids.length, 'one place per temple');
 });

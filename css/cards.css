@@ -94,6 +94,11 @@ html[data-place] #drawer { display: flex; }
 /* a temple-place's way to its temple card (js/ui/detail.js): an outlined button under the table */
 .pc-temple { display: inline-flex; align-items: center; min-height: 44px; margin: 0 0 12px; padding: 0 14px; border: 1px solid var(--ink); background: none; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
 .pc-temple:hover, .pc-temple:focus-visible { background: var(--ink); color: var(--paper); }
+/* Task 66 a temple of scripture times: the line saying it is not a temple of the Church today, a quiet ruled note */
+.pc-oldtemple { margin: 0 0 12px; padding: 2px 0 2px 10px; border-left: 2px solid var(--grey); color: #33383D; font-size: 14px; line-height: 1.55; }
+/* the temples on one site in order (솔로몬 → 스룹바벨 → 헤롯), this card's in bold */
+.pc-seq b { font-weight: 700; }
+.pc-seq__to { color: var(--grey); }
 .pc-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 6px 0 10px; }
 .pc-name { font-size: 36px; line-height: 1.15; letter-spacing: -0.03em; font-weight: 800; }
 .pc-en { font-size: 15px; color: var(--grey); }

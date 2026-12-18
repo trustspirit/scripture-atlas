@@ -505,7 +505,10 @@
   },
   {
     "id": "dc-kirtland-temple-dedication",
-    "placeId": "kirtland-oh",
+    "placeId": "kirtland-temple",
+    "relatedPlaceIds": [
+      "kirtland-oh"
+    ],
     "collection": "history",
     "year": [
       1836,
@@ -548,7 +551,10 @@
   },
   {
     "id": "dc-kirtland-temple-keys",
-    "placeId": "kirtland-oh",
+    "placeId": "kirtland-temple",
+    "relatedPlaceIds": [
+      "kirtland-oh"
+    ],
     "collection": "history",
     "year": [
       1836,
@@ -1988,7 +1994,10 @@
   },
   {
     "id": "dc-nauvoo-temple-dedication",
-    "placeId": "nauvoo-il",
+    "placeId": "nauvoo-temple-1846",
+    "relatedPlaceIds": [
+      "nauvoo-il"
+    ],
     "collection": "history",
     "year": [
       1845,
@@ -3340,7 +3349,10 @@
   },
   {
     "id": "dc-kirtland-temple-vision-137",
-    "placeId": "kirtland-oh",
+    "placeId": "kirtland-temple",
+    "relatedPlaceIds": [
+      "kirtland-oh"
+    ],
     "collection": "history",
     "year": [
       1836,
@@ -9119,7 +9131,10 @@
   },
   {
     "id": "dc-kirtland-temple-transfer-2024",
-    "placeId": "kirtland-oh",
+    "placeId": "kirtland-temple",
+    "relatedPlaceIds": [
+      "kirtland-oh"
+    ],
     "collection": "history",
     "year": [
       2024,
