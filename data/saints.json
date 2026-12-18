@@ -39,6 +39,9 @@
       "sacred-grove",
       "palmyra-ny"
     ],
+    "eventIds": [
+      "js-first-vision"
+    ],
     "summary": "1820년 봄, 어느 교회에 들어가야 할지 고민하던 열네 살 조셉 스미스는 집 근처 숲에 들어가 기도했고, 빛 가운데 나타나신 하나님 아버지께서 “이는 나의 사랑하는 아들이니, 그의 말을 들으라!”라고 말씀하시며 예수 그리스도를 소개하셨다. 구주께서는 조셉의 죄가 사해졌다고 하시고 어느 교회에도 가지 말라고 하시며 장차 충만한 복음을 드러내 주시겠다고 약속하셨고, 조셉은 미움과 핍박을 받으면서도 자신이 본 것을 부인할 수 없었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/02-hear-him?lang=kor",
     "sources": [
@@ -61,6 +64,9 @@
       "palmyra-ny",
       "hill-cumorah-ny"
     ],
+    "eventIds": [
+      "js-cumorah-plates"
+    ],
     "summary": "첫번째 시현 뒤 3년이 지난 1823년 9월, 천사 모로나이가 열일곱 살 조셉 스미스를 찾아와 고대 미대륙 백성의 기록이자 예수 그리스도께서 그들을 방문하신 기사가 담긴 금판이 근처 산에 묻혀 있으며, 하나님께서 고대의 성약을 새롭게 하기 위해 조셉을 선택하셨다고 알려 주었다. 그러나 산에서 금판의 값을 생각하던 조셉은 판을 꺼낼 수 없었고, 모로나이는 이 성스러운 기록은 이득을 위한 것이 아니며 기도하고 주님께 충실히 순종하는 사람만이 받을 수 있다고 가르쳤다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/03-plates-of-gold?lang=kor",
     "sources": [
@@ -82,6 +88,9 @@
     "placeIds": [
       "harmony-pa",
       "hill-cumorah-ny"
+    ],
+    "eventIds": [
+      "js-harmony-hale"
     ],
     "summary": "1825년 가을 펜실베이니아주 하모니에서 일하던 조셉 스미스는 에머 헤일을 만났고, 에머의 가족이 반대했지만 두 사람은 1827년 1월 18일 결혼했다. 그해 가을 조셉은 모로나이에게서 금판을 받았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/04-be-watchful?lang=kor",
@@ -154,8 +163,11 @@
       "fayette-ny"
     ],
     "eventIds": [
+      "js-aaronic-priesthood",
+      "dc-fayette-translation",
       "dc-three-witnesses",
-      "dc-eight-witnesses"
+      "dc-eight-witnesses",
+      "dc-mary-whitmer-plates-1829"
     ],
     "summary": "1829년 5월 15일 하모니 근처 사스케하나강가에서 기도하던 조셉 스미스와 올리버 카우드리에게 침례 요한이 나타나 아론 신권을 회복했고, 두 사람은 서로에게 침례를 주었다. 그해 여름 뉴욕주 페이에트의 휘트머 집에서 번역이 끝났고, 세 증인과 여덟 증인이 금판을 보고 그 참됨을 증언했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor",
@@ -234,6 +246,7 @@
       "kirtland-oh"
     ],
     "eventIds": [
+      "dc-gather-to-ohio",
       "dc-lamanite-kirtland"
     ],
     "summary": "1830년 가을 서부로 가던 선교사들이 오하이오주 커틀랜드 일대에서 몰몬경을 전하자, 몰리 가족의 농장에 살던 사람들을 비롯해 많은 이가 침례를 받았다. 주님은 성도들이 오하이오에 함께 모이라고 명하셨고, 1831년 2월 4일 조셉 스미스가 커틀랜드의 뉴얼 케이 휘트니 상점에 도착했다.",
@@ -499,6 +512,9 @@
     "placeIds": [
       "kirtland-oh"
     ],
+    "eventIds": [
+      "dc-kirtland-temple-keys"
+    ],
     "summary": "1836년 1월 커틀랜드 성전 내부가 거의 완성되자 조셉 스미스는 지도자들에게 씻음과 기름 부음 의식을 행했고, 하늘이 열려 해의 왕국에 관한 시현을 보았다. 3월 27일 천여 명의 성도가 모인 가운데 성전이 헌납되었고, 조셉은 선교사들이 권능으로 무장하고 지상 끝까지 복음을 전하게 되기를 간구했다. 일주일 뒤 부활절 일요일에 휘장 안에서 기도하던 조셉과 올리버 카우드리 앞에 구주께서 나타나 “이 집의 명성은 외국에까지 퍼지리니”라고 약속하셨고, 이어 모세와 일라이어스, 엘리야가 나타나 이스라엘을 집합하는 열쇠 등 중요한 신권 열쇠들을 맡겼다. 이 엔다우먼트로 강화된 선교사들이 세계 곳곳으로 파송되었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/21-the-spirit-of-god?lang=kor",
     "sources": [
@@ -576,6 +592,7 @@
       "preston"
     ],
     "eventIds": [
+      "dc-british-mission-new-york",
       "dc-preston-first-converts",
       "mfs-kirtland-marriage"
     ],
@@ -634,6 +651,7 @@
       "walkerfold"
     ],
     "eventIds": [
+      "dc-adam-ondi-ahman",
       "dc-walkerfold-1837"
     ],
     "summary": "1838년 3월 14일 조셉 스미스 가족이 미주리주 파웨스트에 도착해 환영을 받았고, 주님은 계시로 파웨스트를 속히 개발하고 성전을 세우라고 명하셨다. 주님이 최초의 인류 아담이 자녀들을 축복했던 곳이라고 밝히신 아담-온다이-아만에는 6월 28일 시온의 새 스테이크가 조직되었다.",
@@ -657,6 +675,9 @@
     "placeIds": [
       "far-west-mo",
       "maine"
+    ],
+    "eventIds": [
+      "dc-twelve-called"
     ],
     "summary": "1838년 6월 미주리주 파웨스트에서 교회 지도자 시드니 리그돈은 교회를 떠난 올리버 카우드리와 데이비드 휘트머 등 반대자들을 맛을 잃은 소금에 비유하며 공개적으로 규탄했고, 그의 설교에 고무된 단 단원들이 콜드웰군을 떠나라고 경고하자 반대자들은 며칠 만에 그 지역을 떠났다. 7월 4일 성전 정초식에서 시드니는 먼저 공격하지는 않겠지만 더는 박해를 참거나 집을 버리고 떠나지 않겠다며 “우리에게 자유가 있음을 선포합니다!”라고 외쳤다. 7월 8일 주님은 십일조에 관한 계시를 주시고 십이사도가 이듬해 외국으로 선교를 떠나도록 하셨다. 동부에서 부모님 가족에게 침례를 준 선교사 윌포드 우드럽은 메인주 폭스 제도로 돌아가 자신이 십이사도로 임명되었다는 편지를 받았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor",
@@ -2471,6 +2492,9 @@
       "rotterdam",
       "berlin",
       "bern"
+    ],
+    "eventIds": [
+      "jfs-sharon-monument"
     ],
     "summary": "1904년 로건의 존 윗소는 과학과 종교가 조화를 이룬다는 글을 연재했고, 스무트 청문회가 이어지는 동안 성명서 이후에도 복수결혼을 행한 사도 존 더블류 테일러와 마티아스 카울리는 1905년 사임했다. 그해 12월 조셉 에프 스미스 회장은 버몬트주 샤론의 조셉 스미스 탄생지에 세운 기념비를 헌납하며 그 기초를 교회가 서 있는 “계시의 반석”에 비유했고, 돌아오는 기차에서 이 일을 이끄시는 분은 하나님이시라고 간증했다. 노르웨이에서는 아나 윗소와 동생 페트롤리네가 친척들에게 복음을 전했다. 1906년 유럽을 방문한 스미스 회장은 로테르담에서 눈이 먼 소년 얀을 축복했고, 장차 여러 나라에 성전이 세워질 것이라고 예언했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/08-the-rock-of-revelation?lang=kor",
