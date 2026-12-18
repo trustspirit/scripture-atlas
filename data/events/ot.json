@@ -1253,6 +1253,9 @@
   {
     "id": "joshua-gibeon",
     "placeId": "gibeon",
+    "relatedPlaceIds": [
+      "beth-horon"
+    ],
     "collection": "ot",
     "year": [
       -1446,
@@ -1726,6 +1729,31 @@
       {
         "label": "교회 · 복음 자료실: 에스라 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/8?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ezra-ahava",
+    "placeId": "ahava",
+    "collection": "ot",
+    "year": [
+      -458,
+      -458
+    ],
+    "circa": true,
+    "title": "아하와 강 가의 금식",
+    "text": "에스라는 예루살렘으로 돌아갈 무리를 아하와로 흐르는 강 가에 모으고 사흘 동안 머물며 살폈으나 레위 자손이 없어, 사람을 보내 섬길 자들을 데려왔다(스 8:15–20). 그는 왕에게 보병과 마병을 구하기를 부끄러워하여 아하와 강 가에서 금식을 선포하고 평탄한 길을 간구했고, 하나님의 응낙하심을 입었다(스 8:21–23). 첫째 달 십이 일에 그들은 아하와 강을 떠나 예루살렘으로 갔다(스 8:31).",
+    "refs": [
+      "스 8:15–31"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 에스라 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 에스라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ezra?lang=kor"
       }
     ]
   },
@@ -2428,6 +2456,9 @@
     "year": null,
     "id": "barak-tabor",
     "placeId": "mount-tabor",
+    "relatedPlaceIds": [
+      "kedesh"
+    ],
     "title": "바락이 다볼 산에 모임",
     "text": "드보라는 납달리 게데스에서 아비노암의 아들 바락을 불러, 납달리와 스불론 자손 만 명을 거느리고 다볼 산으로 가라는 여호와의 명령을 전했다. 바락이 드보라가 함께 가야 가겠다고 하자 드보라는 함께 가되, 이번 길의 영광은 한 여인에게 돌아갈 것이라고 말했다. 바락은 만 명과 함께 다볼 산에 올랐고, 드보라의 말을 듣고 산에서 내려가 싸웠다.",
     "refs": [
@@ -3372,6 +3403,27 @@
     ]
   },
   {
+    "id": "samson-ashkelon",
+    "placeId": "ashkelon",
+    "collection": "ot",
+    "year": null,
+    "title": "아스글론에 내려간 삼손",
+    "text": "딤나의 혼인 잔치에서 블레셋 청년들이 삼손의 수수께끼를 풀자, 여호와의 영이 삼손에게 갑자기 임하시매 그가 아스글론에 내려가서 그곳 사람 삼십 명을 쳐죽이고 노략하여 수수께끼 푼 자들에게 옷을 주었다. 그는 심히 노하여 아버지의 집으로 올라갔다(삿 14:12–19).",
+    "refs": [
+      "삿 14:12–19"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 삼손",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samson?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "samson-gaza",
     "placeId": "gaza",
     "collection": "ot",
@@ -3969,6 +4021,31 @@
     ]
   },
   {
+    "id": "mesha-kir-hareseth",
+    "placeId": "kir-hareseth",
+    "collection": "ot",
+    "year": [
+      -897,
+      -897
+    ],
+    "circa": true,
+    "title": "길하레셋 성 위의 번제",
+    "text": "이스라엘 왕 여호람과 유다 왕 여호사밧과 에돔 왕이 모압을 쳐서 성읍들을 헐고 길하레셋의 돌들만 남겼다. 모압 왕은 전세가 극렬하여 당하기 어려움을 보고, 왕위를 이을 맏아들을 데려와 성 위에서 번제를 드렸다. 이에 이스라엘에게 크게 격노함이 임하여 그들은 각기 고국으로 돌아갔다(왕하 3:25–27). 엘리사는 이 원정 때 물 없는 골짜기에 물이 가득하리라고 예언했다(왕하 3:16–20).",
+    "refs": [
+      "왕하 3:4–27"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
     "id": "naaman-healed",
     "placeId": "jordan-river",
     "collection": "ot",
@@ -4108,6 +4185,32 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 여호수아 1~8장; 23~24장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/21?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joshua-death",
+    "placeId": "timnath-serah",
+    "collection": "ot",
+    "year": null,
+    "title": "여호수아가 죽어 딤낫 세라에 묻힘",
+    "text": "여호와의 종 눈의 아들 여호수아가 백십 세에 죽자, 이스라엘은 그를 그의 기업의 경내 딤낫 세라에 장사했다(수 24:29–30). 성경은 여호수아가 사는 날 동안과 그 뒤에 생존한 장로들이 사는 날 동안 이스라엘이 여호와를 섬겼다고 적는다(수 24:31; 삿 2:7–9).",
+    "refs": [
+      "수 24:29–31",
+      "삿 2:7–9"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 여호수아 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 여호수아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joshua?lang=kor"
       }
     ]
   },
@@ -6424,6 +6527,27 @@
     ]
   },
   {
+    "id": "sheba-abel",
+    "placeId": "abel-beth-maachah",
+    "collection": "ot",
+    "year": [
+      -1047,
+      -1015
+    ],
+    "circa": true,
+    "title": "벧마아가 아벨의 지혜로운 여인",
+    "text": "압살롬의 반역이 끝난 뒤 비그리의 아들 세바가 다윗을 대적하자, 요압은 그를 쫓아 벧마아가 아벨을 에우고 성벽을 헐고자 했다. 성읍의 지혜로운 여인이 요압과 말하고, 세바만 내주면 떠나겠다는 말을 듣고 백성에게 나아갔다. 백성이 세바의 머리를 베어 요압에게 던지자 요압은 나팔을 불어 무리를 물렸다(삼하 20:14–22). 연대는 다윗 통치 기간의 대략값이다.",
+    "refs": [
+      "삼하 20:1–22"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/20?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "david-death",
     "placeId": "jerusalem",
     "collection": "ot",
@@ -6545,6 +6669,31 @@
       {
         "label": "교회 · 경전 안내서: 아합",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ahab?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zimri-tirzah",
+    "placeId": "tirzah",
+    "collection": "ot",
+    "year": [
+      -929,
+      -929
+    ],
+    "circa": true,
+    "title": "디르사의 칠 일 왕 시므리",
+    "text": "엘라가 디르사에서 취해 있을 때 병거 절반을 통솔한 지휘관 시므리가 모반하여 그를 죽이고 왕이 되었다(왕상 16:9–10). 진을 치고 있던 백성이 오므리를 왕으로 세우고 디르사를 에워싸자, 시므리는 성읍이 함락됨을 보고 왕궁 요새에 들어가 불을 지르고 그 가운데에서 죽었다. 그는 칠 일 동안 왕이었다(왕상 16:15–18). 연대는 성경 연대표의 값이다.",
+    "refs": [
+      "왕상 16:8–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/16?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
       }
     ]
   },
@@ -7180,6 +7329,12 @@
   {
     "id": "cities-of-refuge",
     "placeId": null,
+    "relatedPlaceIds": [
+      "kedesh",
+      "shechem",
+      "hebron",
+      "ramoth-gilead"
+    ],
     "collection": "ot",
     "year": [
       -1440,

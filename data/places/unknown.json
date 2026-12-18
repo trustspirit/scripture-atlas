@@ -2560,5 +2560,28 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics-essays/translation-and-historicity-of-the-book-of-abraham?lang=kor"
       }
     ]
+  },
+  {
+    "id": "ahava",
+    "nameKo": "아하와 강",
+    "nameEn": "Ahava (river)",
+    "kind": "river",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "에스라서는 바벨론에서 예루살렘으로 떠난 무리가 모인 강이라고만 적는다. OpenBible도 바벨론에서 250 km 안이라고만 보며 히트, 오피스 등을 후보로 들어, 지도에 표시하지 않는다.",
+    "summary": "에스라가 예루살렘으로 돌아갈 무리를 모으고 금식을 선포한 바벨론 땅의 강.",
+    "background": "아하와는 바벨론 땅에 있던 강, 또는 그 강이 흘러가던 곳의 이름이다(스 8:15). 에스라는 이곳에서 사흘 동안 무리를 살핀 뒤 레위 자손을 더 불러 모았다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 에스라 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/8?lang=kor"
+      },
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      }
+    ]
   }
 ]

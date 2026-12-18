@@ -8381,5 +8381,223 @@
       "country": "레바논·시리아 국경 (남쪽 사면은 골란 고원)",
       "note": "골란 고원은 이스라엘이 통치하지만 국제적으로는 시리아 영토로 본다."
     }
+  },
+  {
+    "id": "kedesh",
+    "nameKo": "게데스 (납달리)",
+    "nameEn": "Kedesh (Naphtali)",
+    "kind": "city",
+    "coord": [
+      35.529517,
+      33.111638
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 훌레 골짜기 서북쪽의 텔 게데스다. 갈릴리 바다 남서쪽의 키르벳 게디시를 납달리 게데스로 보는 견해도 있다.",
+    "summary": "납달리 산지 갈릴리의 성읍. 여섯 도피성 가운데 하나이며, 바락이 군사를 불러 모은 곳.",
+    "background": "게데스는 납달리 지파의 산지, 갈릴리에 있던 성읍이다. 여호수아 때 이스라엘은 납달리의 산지 갈릴리 게데스를 세겜, 헤브론, 베셀, 길르앗 라못, 바산 골란과 함께 도피성으로 구별했다(수 20:7–8).",
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/4?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 게데스 (유적)",
+      "nameEn": "Tel Kedesh",
+      "country": "이스라엘",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "timnath-serah",
+    "nameKo": "딤낫 세라",
+    "nameEn": "Timnath-serah",
+    "kind": "city",
+    "coord": [
+      35.10729,
+      32.00806
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 에브라임 산지의 키르벳 티브나다.",
+    "summary": "에브라임 산지에 있던 여호수아의 기업. 여호수아가 묻힌 곳.",
+    "background": "딤낫 세라는 에브라임 산지 가아스 산 북쪽, 여호수아가 받은 기업의 경내에 있었다(수 24:30). 사사기는 같은 곳을 딤낫 헤레스라 부른다(삿 2:9).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/2?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "키르벳 티브나 (유적)",
+      "nameEn": "Khirbet Tibnah",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "tirzah",
+    "nameKo": "디르사",
+    "nameEn": "Tirzah",
+    "kind": "city",
+    "coord": [
+      35.3378,
+      32.2874
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 세겜 북동쪽의 텔 엘-파라(북)다.",
+    "summary": "사마리아 이전 북이스라엘 왕국의 왕도. 시므리가 칠 일 동안 왕이 되었다가 왕궁에 불을 지른 곳.",
+    "background": "디르사는 북이스라엘 왕들이 사마리아로 옮기기 전까지 머문 왕도였다. 바아사의 아들 엘라가 디르사에서 왕이 되었고(왕상 16:8), 오므리도 디르사에서 육 년 동안 다스린 뒤 사마리아 산을 사서 성읍을 건축했다(왕상 16:23–24).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/16?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 엘-파라 (북) (유적)",
+      "nameEn": "Tell el-Farah (North)",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "abel-beth-maachah",
+    "nameKo": "벧마아가 아벨",
+    "nameEn": "Abel-beth-maachah",
+    "kind": "city",
+    "coord": [
+      35.581007,
+      33.258051
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible의 최선 후보는 훌레 골짜기 북쪽의 텔 아벨 벧 마아가다.",
+    "summary": "이스라엘 북쪽 끝의 성읍. 지혜로운 여인이 반역자 세바의 머리를 요압에게 내어 주어 성읍을 구한 곳.",
+    "background": "벧마아가 아벨은 이스라엘 북쪽 끝, 단 가까이에 있던 성읍이다. 다윗에게 반역한 비그리의 아들 세바는 이스라엘 모든 지파를 두루 다니다가 이곳에 이르렀다(삼하 20:14).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/20?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "텔 아벨 벧 마아가 (유적)",
+      "nameEn": "Tel Abel Beth Maacah",
+      "country": "이스라엘",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "kir-hareseth",
+    "nameKo": "길하레셋",
+    "nameEn": "Kir-hareseth",
+    "kind": "city",
+    "coord": [
+      35.701389,
+      31.180556
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 요르단의 케락을 길하레셋으로 본다.",
+    "summary": "모압의 견고한 성읍. 이스라엘과 유다와 에돔의 연합군에 에워싸인 모압 왕이 성 위에서 맏아들을 번제로 드린 곳.",
+    "background": "길하레셋은 모압의 주요 성읍으로, 이사야는 모압에 대한 예언에서 길하레셋을 위하여 슬퍼하고(사 16:7, 11), 예레미야는 같은 성읍을 길헤레스라 부른다(렘 48:31, 36). 아합이 죽은 뒤 모압 왕 메사가 이스라엘을 배반하자 여호람은 유다 왕 여호사밧, 에돔 왕과 함께 모압을 치러 나섰다(왕하 3:4–9).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이사야 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/isa/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 48장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/48?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "케락",
+      "nameEn": "Kerak",
+      "country": "요르단",
+      "note": "추정 위치"
+    }
+  },
+  {
+    "id": "beth-horon",
+    "nameKo": "벧호론",
+    "nameEn": "Beth-horon",
+    "kind": "city",
+    "coord": [
+      35.083611,
+      31.895
+    ],
+    "certainty": "probable",
+    "certaintyNote": "OpenBible은 아래 벧호론을 베이트 우르 엣-타흐타로 보며, 위 벧호론(베이트 우르 엘-포카)은 동쪽으로 약 3 km 떨어져 있다.",
+    "summary": "기브온에서 서쪽 평지로 내려가는 비탈의 성읍. 여호수아가 아모리 다섯 왕을 쫓을 때 하늘에서 우박이 내린 길.",
+    "background": "벧호론은 위 벧호론과 아래 벧호론 두 성읍으로, 기브온에서 아얄론 골짜기를 거쳐 해안 평지로 내려가는 비탈길에 있었다. 솔로몬은 아래 벧호론을 건축했다(왕상 9:17).",
+    "collection": "ot",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
+        "url": "https://www.openbible.info/geo/"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/9?lang=kor"
+      }
+    ],
+    "modern": {
+      "nameKo": "베이트 우르 엣-타흐타",
+      "nameEn": "Beit Ur al-Tahta (Lower Beth-horon)",
+      "country": "팔레스타인 (서안 지구)",
+      "note": "추정 위치"
+    }
   }
 ]
