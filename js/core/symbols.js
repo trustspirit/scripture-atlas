@@ -51,6 +51,19 @@ export function importanceTier(score, major = false) {
 /** Tier of place `id` from the scores of importanceScores(). */
 export const placeTier = (scores, id) => importanceTier(scores.get(id) || 0, isMajorPlace(id));
 
+/**
+ * Label placement order (MapLibre symbol-sort-key: lower is placed first, so it wins the collision): by tier,
+ * then by linked items (`n`). A place with `labelPriority: "high"` (a hand-set boost for a core place boxed
+ * in by busier neighbours, e.g. 변형의 산 among 시돈, 두로 and 다메섹) is placed at the head of the tier
+ * above its own: its name claims a spot before those neighbours', while its symbol and lettering keep its
+ * own tier. The count stays under 0.5, so it never reorders the tiers.
+ */
+export function labelRank(tier, n = 0, high = false) {
+  const t = Math.min(3, Math.max(1, Math.round(tier) || 1));
+  const items = Math.min(Math.max(n, 0), 49) / 100;
+  return high ? (4 - Math.min(3, t + 1)) - 0.5 - items : (4 - t) - items;
+}
+
 /** Image key for a place symbol: "<kind>-<tier>" plus "-t" for a temple badge (temples carry none). */
 export function symbolKey(place, tier) {
   const kind = KINDS.includes(place && place.kind) ? place.kind : 'city';

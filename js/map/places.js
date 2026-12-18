@@ -1,6 +1,6 @@
 // Place dots and names: the symbol and label layers, the selection (ring, emphasised name, the fallback
 // name when its own is not drawn) and the focus while a journey is open (places outside it hidden).
-import { symbolKey, labelClass, minZoomOf } from '../core/symbols.js';
+import { symbolKey, labelClass, minZoomOf, labelRank } from '../core/symbols.js';
 import { selectionPatch, fallbackFor, badgeSelection } from '../core/selection.js';
 import { reducedMotion } from '../env.js';
 import { PAPER, WATER, INK } from '../core/glyphs.js';
@@ -21,7 +21,7 @@ export function setPlaces(map, places, colorFor, onClick, tierOf = () => 1, weig
       return {
         type: 'Feature',
         geometry: { type: 'Point', coordinates: p.coord },
-        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id) },
+        properties: { id: p.id, nameKo: p.nameKo, color: colorFor(p.id), sym: symbolKey(p, tier), tier, lab: labelClass(p.kind), mz: minZoomOf(p), n: weightOf(p.id), lk: labelRank(tier, weightOf(p.id), p.labelPriority === 'high') },
       };
     }),
   };
@@ -126,9 +126,10 @@ function addPlaceLayers(map) {
       'text-justify': 'auto',
       'text-allow-overlap': false,
       'text-padding': 3,
-      // busier places claim their label spot first: by tier, then (within a tier) by linked items, so a quiet
-      // region or a place with only related events never hides a neighbour's name (변형의 산 next to 헤르몬)
-      'symbol-sort-key': ['-', ['-', 4, ['get', 'tier']], ['/', ['min', ['coalesce', ['get', 'n'], 0], 99], 100]],
+      // busier places claim their label spot first: by tier, then a hand-set labelPriority, then linked items
+      // (core/symbols.js labelRank), so a quiet region or a place with only related events never hides a
+      // neighbour's name
+      'symbol-sort-key': ['get', 'lk'],
     },
     // a solid halo in the sea colour: water lines and coasts never cross the glyphs (and it is barely seen on land)
     paint: LABEL_PAINT,

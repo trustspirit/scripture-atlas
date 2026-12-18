@@ -202,6 +202,8 @@ export function validate(ds) {
     checkEnum(p.certainty, CERTAINTIES, 'certainty', `place ${p.id}`);
     checkEnum(p.kind, PLACE_KINDS, 'kind', `place ${p.id}`);
     if (p.temple !== undefined && p.temple !== true) errs.push(`invalid temple: ${p.id}`);
+    // labelPriority "high": the name wins collisions inside its tier (a core place boxed in by busier neighbours)
+    if (p.labelPriority !== undefined && !(p.labelPriority === 'high' && p.coord !== null)) errs.push(`invalid labelPriority: ${p.id}`);
     if (p.minzoom !== undefined && !(Number.isFinite(p.minzoom) && p.minzoom > 0 && p.minzoom <= MAX_MINZOOM)) errs.push(`invalid minzoom: ${p.id}`);
     if (p.minzoom !== undefined && p.coord === null) errs.push(`minzoom on unmapped place: ${p.id}`);
     // seeAlso: other places for the same thing (two traditional sites of one event), shown as 함께 보기
