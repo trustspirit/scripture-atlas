@@ -3102,11 +3102,11 @@
     "nameEn": "Put (Libya)",
     "kind": "region",
     "coord": [
-      21.851229,
-      32.820946
+      21.633333,
+      32.283333
     ],
     "certainty": "known",
-    "certaintyNote": "지역의 대표점으로, OpenBible이 리비야의 대표점으로 정한 구레네 유적과 같은 자리다.",
+    "certaintyNote": "지역의 대표점이다. 점은 키레나이카의 대표점(Wikidata)이며, 구레네 유적은 북쪽으로 약 60 km 떨어져 있다.",
     "summary": "애굽 서쪽 지중해 해안의 땅. 성경 사전은 옛 이름이 붓이라고 설명한다.",
     "background": "성경 사전은 리비야를 애굽 서쪽, 지중해에 닿은 지역으로, 예전에는 붓이라 불렸다고 설명한다. 에스겔은 구스와 붓과 룻이 애굽과 함께 칼에 엎드러지리라고 예언했다(겔 30:5). 오순절에 예루살렘에 있던 사람들 가운데 구레네에 가까운 리비야 여러 지방에 사는 사람들이 있었다(행 2:10).",
     "seeAlso": [
@@ -3117,8 +3117,8 @@
     "links": [],
     "sources": [
       {
-        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
-        "url": "https://www.openbible.info/geo/"
+        "label": "좌표 · Wikidata: Cyrenaica (Q165198)",
+        "url": "https://www.wikidata.org/wiki/Q165198"
       },
       {
         "label": "교회 · 성경 사전(영문): Libya",
@@ -3145,7 +3145,7 @@
       "nameKo": "키레나이카 (리비아 동부)",
       "nameEn": "Cyrenaica",
       "country": "리비아",
-      "note": "지역의 대표점으로, 구레네 유적과 같은 자리다."
+      "note": "지역의 대표점."
     }
   },
   {

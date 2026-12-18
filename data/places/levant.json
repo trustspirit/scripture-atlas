@@ -8345,8 +8345,8 @@
     "nameEn": "Mount Hermon",
     "kind": "mountain",
     "coord": [
-      35.85,
-      33.4
+      35.8575,
+      33.41611
     ],
     "certainty": "known",
     "summary": "성지 북동쪽 끝의 높은 산. 모세 때 요단 동편 땅의 북쪽 경계였다.",
@@ -8359,8 +8359,8 @@
     "links": [],
     "sources": [
       {
-        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
-        "url": "https://www.openbible.info/geo/"
+        "label": "좌표 · Wikipedia: Mount Hermon (영문)",
+        "url": "https://en.wikipedia.org/wiki/Mount_Hermon"
       },
       {
         "label": "교회 · 성경 사전(영문): Hermon",
@@ -8379,7 +8379,7 @@
       "nameKo": "헤르몬 산",
       "nameEn": "Mount Hermon",
       "country": "레바논·시리아 국경 (남쪽 사면은 골란 고원)",
-      "note": "골란 고원은 이스라엘이 통치하지만 국제적으로는 시리아 영토로 본다."
+      "note": "점은 정상(약 2,814 m). 골란 고원은 이스라엘이 통치하지만 국제적으로는 시리아 영토로 본다."
     }
   },
   {

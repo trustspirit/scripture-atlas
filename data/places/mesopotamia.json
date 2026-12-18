@@ -831,11 +831,11 @@
     "nameEn": "Elam",
     "kind": "region",
     "coord": [
-      48.25778,
-      32.18922
+      48.694,
+      31.3273
     ],
     "certainty": "known",
-    "certaintyNote": "지역의 대표점으로, OpenBible이 엘람의 대표점으로 정한 수산(수사) 유적과 같은 자리다.",
+    "certaintyNote": "지역의 대표점이다. 점은 후제스탄주의 대표점(Wikidata)이며, 엘람의 중심 성읍 수산은 북쪽으로 약 100 km 떨어져 있다.",
     "summary": "바벨론 동쪽의 산지 나라. 아브람과 싸운 그돌라오멜의 나라이며, 수산이 그 중심 성읍이었다.",
     "background": "성경 사전은 엘람을 바벨론 동쪽의 산이 많은 나라로, 남쪽과 남서쪽으로 페르시아 만에 닿았다고 설명하며, 그 중심 성읍은 수산이었다. 이사야와 예레미야와 에스겔이 엘람에 대해 예언했다(사 11:11; 렘 49:34–39; 겔 32:24). 오순절에 예루살렘에 있던 사람들 가운데 엘람인도 있었다(행 2:9).",
     "seeAlso": [
@@ -846,8 +846,8 @@
     "links": [],
     "sources": [
       {
-        "label": "좌표 · OpenBible.info Bible Geocoding (CC BY 4.0)",
-        "url": "https://www.openbible.info/geo/"
+        "label": "좌표 · Wikidata: Khuzestan Province (Q241119)",
+        "url": "https://www.wikidata.org/wiki/Q241119"
       },
       {
         "label": "교회 · 성경 사전(영문): Elam",
@@ -871,8 +871,8 @@
       }
     ],
     "modern": {
-      "nameKo": "후제스탄 (수사 일대)",
-      "nameEn": "Khuzestan (around Susa)",
+      "nameKo": "후제스탄주",
+      "nameEn": "Khuzestan",
       "country": "이란",
       "note": "지역의 대표점."
     }
