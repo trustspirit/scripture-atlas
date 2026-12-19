@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
-import { mergePeople, peopleIndex, SAME_PERSON } from '../js/core/people.js';
+import { mergePeople, peopleIndex, peopleRows, SAME_PERSON } from '../js/core/people.js';
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const people = read('people.json');
@@ -92,4 +92,35 @@ test('mergePeople: inputs untouched', () => {
   const before = JSON.stringify([people, prophets, women]);
   mergePeople(people, prophets, women, eventYear);
   assert.equal(JSON.stringify([people, prophets, women]), before);
+});
+
+const ORDER = ['ot', 'nt', 'bom', 'history'];
+const firstYear = (p) => { for (const id of p.eventIds) { const y = eventYear(id); if (y !== null) return y; } return null; };
+const groupOf = (rows, id) => (rows.find(g => g.items.some(p => p.id === id)) || {}).id;
+
+test('peopleRows: grouped by first selected collection', () => {
+  const all = peopleRows(merged, new Set(ORDER), ORDER, firstYear);
+  assert.equal(groupOf(all, 'moses'), 'ot');
+  assert.equal(all.filter(g => g.items.some(p => p.id === 'moses')).length, 1);
+  assert.equal(groupOf(peopleRows(merged, new Set(['nt', 'bom', 'history']), ORDER, firstYear), 'moses'), 'nt');
+  assert.equal(groupOf(peopleRows(merged, new Set(['bom', 'history']), ORDER, firstYear), 'moses'), 'history');
+  assert.deepEqual(peopleRows(merged, new Set(), ORDER, firstYear), []);
+  assert.deepEqual(all.map(g => g.id), ORDER);
+});
+
+test('peopleRows: time order within a group, undated last', () => {
+  const rows = peopleRows([
+    { id: 'u', collections: ['ot'], eventIds: [] },
+    { id: 'b', collections: ['ot'], eventIds: ['b'] },
+    { id: 'a', collections: ['ot'], eventIds: ['a'] },
+    { id: 'a2', collections: ['ot'], eventIds: ['a'] },
+  ], new Set(['ot']), ORDER, (p) => ({ a: -100, b: -50 }[p.eventIds[0]] ?? null));
+  assert.deepEqual(rows[0].items.map(p => p.id), ['a', 'a2', 'b', 'u']);
+  const history = peopleRows(merged, new Set(ORDER), ORDER, firstYear).find(g => g.id === 'history').items.map(p => p.id);
+  assert.ok(history.indexOf('joseph-smith') < history.indexOf('prophet-david-o-mckay'));
+});
+
+test('peopleRows: counts add up', () => {
+  const n = peopleRows(merged, new Set(ORDER), ORDER, firstYear).reduce((s, g) => s + g.items.length, 0);
+  assert.equal(n, 119);
 });

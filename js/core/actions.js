@@ -335,6 +335,11 @@ export function personFromSearch(_state, id) {
   return { ...personAt(id), queryLive: false };
 }
 
+/** A row of the 인물 tab: closing the person returns to that list. */
+export function personFromList(_state, id) {
+  return personAt(id);
+}
+
 /** What a stacked pick sits on: the depth of what is open now (core/backstack.js), at least one layer. */
 const stackOn = (state) => Math.max(1, depthOf(snapOf(state)));
 
@@ -386,7 +391,7 @@ const ACTIONS = {
   setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
   filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
   setTemples, templeFromMap, templeFromPlace, templeFromSearch, templeFromLink, closeTemple,
-  personFromSearch, personFromCard, personFromLink, personStepTo, closePerson, journeyFromPerson,
+  personFromSearch, personFromList, personFromCard, personFromLink, personStepTo, closePerson, journeyFromPerson,
 };
 export const ACTION_NAMES = Object.freeze(Object.keys(ACTIONS));
 

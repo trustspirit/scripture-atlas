@@ -82,6 +82,21 @@ export function mergePeople(people, prophets = [], women = [], eventYear = () =>
   return [...list, ...extra];
 }
 
+/**
+ * The 인물 tab's groups, [{id, items}]: each person once, under the first collection of `order` that is theirs
+ * and selected (`collections`); one with none selected is left out. Groups in `order`, empty ones dropped;
+ * within one by `firstYear(person)` (null last), ties in roster order.
+ */
+export function peopleRows(list, collections, order, firstYear) {
+  const groups = new Map(order.map(id => [id, []]));
+  (list || []).forEach((p, i) => {
+    const id = order.find(c => collections.has(c) && (p.collections || []).includes(c));
+    if (id) groups.get(id).push({ p, i, y: firstYear(p) });
+  });
+  const byTime = (a, b) => (a.y === null) - (b.y === null) || (a.y ?? 0) - (b.y ?? 0) || a.i - b.i;
+  return order.filter(id => groups.get(id).length).map(id => ({ id, items: groups.get(id).sort(byTime).map(x => x.p) }));
+}
+
 const indexes = new WeakMap();
 /**
  * {list, byId, byEvent} of the loaded file (memoised per file): `byEvent` maps an event id to the people tagged

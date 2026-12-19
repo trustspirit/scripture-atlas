@@ -391,3 +391,12 @@ test('eventOnCard: a related event opens the card it is pinned at, scrolled to t
   assert.ok(Object.isFrozen(p.cardFocus));
   assert.notEqual(A.eventOnCard(base, 'x', 'e').cardFocus, A.eventOnCard(base, 'x', 'e').cardFocus); // the same pick again scrolls again
 });
+
+test('actions: personFromList opens the person at the first event, closing the journey', () => {
+  const p = A.personFromList({ ...base, selectedJourneyId: 'paul-journey-1', personStep: 4 }, 'paul');
+  assert.equal(p.selectedPersonId, 'paul');
+  assert.equal(p.personStep, 0);
+  assert.equal(p.selectedJourneyId, null);
+  assert.equal(p.intro, false);
+  assert.ok(!('queryLive' in p));
+});

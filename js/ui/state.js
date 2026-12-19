@@ -81,7 +81,7 @@ export function initialState(ds) {
     selectedPlaceId: null,
     selectedJourneyId: null,
     step: 0,
-    view: 'journeys', // index panel tab: 'journeys' | 'places'
+    view: 'journeys', // index panel tab: 'journeys' | 'places' | 'people'
     player: false, // journey player open (index collapses to a rail, ruler becomes the player)
     satellite: false,
     eras: false, // era overlay (ancient boundaries) on the map (Task 32)
