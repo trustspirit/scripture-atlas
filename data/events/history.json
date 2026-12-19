@@ -4829,6 +4829,98 @@
     ]
   },
   {
+    "id": "jss-birth-topsfield",
+    "placeId": "topsfield-ma",
+    "collection": "history",
+    "year": [
+      1771,
+      1771
+    ],
+    "title": "조셉 스미스 일세의 출생",
+    "text": "조셉 스미스 일세는 1771년 7월 12일 매사추세츠주 탑스필드에서 아사엘 스미스와 메리 듀티 스미스의 아들로 태어났다. 그는 훗날 아들 조셉 스미스 이세가 조직한 교회에서 초기에 두드러진 활동을 보였다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스 일세",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-sr?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jss-marriage-tunbridge",
+    "placeId": "tunbridge-vt",
+    "collection": "history",
+    "year": [
+      1796,
+      1797
+    ],
+    "title": "조셉 스미스 일세와 루시 맥의 결혼",
+    "text": "조셉 스미스 일세는 1796년 1월 24일 버몬트주 턴브리지에서 루시 맥과 결혼했고, 두 사람은 버몬트주에 정착해 열한 명의 자녀를 두었다. 여러 해 동안 조직된 종교 단체에 들기를 꺼렸던 그는 1797년 턴브리지에서 아버지와 동생과 함께 유니버설리스트 협회에 가입했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스 일세",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-sr?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 루시 맥 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jss-patriarch-kirtland",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1834,
+      1836
+    ],
+    "title": "커틀랜드에서 축복사로 성임된 조셉 스미스 일세",
+    "text": "1834년 12월 조셉 스미스는 오하이오주 커틀랜드에서 아버지 조셉 스미스 일세를 교회 축복사로 성임했다. 조셉 일세는 먼저 가족을 모아 축복을 주었고, 곧 다른 성도들에게도 축복을 주기 시작했다. 커틀랜드 성전 헌납을 앞둔 몇 달 동안 성도들은 큰 모임을 열어 그에게서 축복을 받았는데, 많게는 한 모임에서 15명까지 축복을 받았다. 훗날 교회 회장이 된 로렌조 스노우도 교회에 들어오기 전에 그런 모임에 참석해 큰 감동을 받았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 축복사의 축복",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/patriarchal-blessings?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스 일세",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-sr?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jss-death-nauvoo",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1840,
+      1840
+    ],
+    "title": "조셉 스미스 일세의 별세",
+    "text": "미주리주 파웨스트에서 폭도를 피해 1839년 초 일리노이주 커머스(훗날의 나부)로 온 조셉 스미스 일세는 나부의 무더위 속에 건강이 날로 나빠져 각혈까지 했다. 아들 조셉에게서 죽은 자를 위한 침례에 관해 들은 그는 크게 기뻐하며 교회가 조직되기 전에 죽은 아들 앨빈을 위해 침례를 집행해 달라고 부탁했다. 그는 병상에 둘러앉은 자녀들을 하나하나 축복한 뒤 1840년 9월 14일 평안히 눈을 감았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스 일세",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-sr?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 35장 “아름다운 곳”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/35-a-beautiful-place?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-sections-24-26",
     "placeId": "harmony-pa",
     "collection": "history",
@@ -9680,7 +9772,7 @@
       1829
     ],
     "title": "여덟 증인이 금판을 봄",
-    "text": "세 증인이 판을 보고 며칠 뒤, 휘트머 가족이 맨체스터의 스미스 가족 농장을 찾아왔다. 조셉은 아버지 조셉 일세, 하이럼, 새뮤얼, 휘트머 형제 크리스찬, 제이콥, 피터 이세, 존, 그리고 하이럼 페이지와 함께 스미스 가족이 기도하던 숲으로 가서 판을 보여 주었다. 그들은 천사를 보지는 않았지만 판을 들고 낱장을 넘겨 보았다. 여덟 증인의 증언도 1830년 초판에 실렸다.",
+    "text": "세 증인이 판을 보고 며칠 뒤, 휘트머 가족이 맨체스터의 스미스 가족 농장을 찾아왔다. 조셉은 아버지 조셉 일세, 하이럼, 새뮤얼, 휘트머 형제 크리스찬, 제이콥, 피터 이세, 존, 그리고 하이럼 페이지와 함께 스미스 가족이 기도하던 숲으로 가서 판을 보여 주었다. 그들은 천사를 보지는 않았지만 판을 들고 낱장을 넘겨 보았다. 여덟 증인의 증언도 1830년 초판에 실렸다. 교회 역사 주제는 조셉 스미스 일세가 이렇게 몰몬경의 여덟 증인 중 한 사람이 되었다고 기록한다.",
     "refs": [],
     "sources": [
       {
@@ -9698,6 +9790,10 @@
       {
         "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 회복의 소리: 몰몬경의 증인들",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-doctrine-and-covenants-2025/08a-voices-of-the-restoration-witnesses?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스 일세",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-sr?lang=kor"
       }
     ],
     "videos": [
@@ -10954,12 +11050,20 @@
       1870
     ],
     "title": "유타 여성의 첫 투표",
-    "text": "1870년 유타 준주 입법부가 여성 참정권을 허용하는 법을 제정했고, 유타의 여성들은 지방선거에서 투표권을 행사한 미국 최초의 여성이 되었다.",
+    "text": "1870년 유타 준주 입법부가 여성 참정권을 허용하는 법을 제정했고, 유타의 여성들은 지방선거에서 투표권을 행사한 미국 최초의 여성이 되었다. 「성도들」 2권 30장은 1870년의 항의 집회 이후 후기 성도 여성들이 유타 안팎에서 여성의 권리를 끊임없이 옹호했다고 전하며, 에멀라인 비 웰스는 여성 투표권을 위한 전국적인 운동에 열성적으로 참여해 수전 비 앤서니, 엘리자베스 케이디 스탠턴 같은 지도자들과 관계를 쌓았다.",
     "refs": [],
     "sources": [
       {
         "label": "교회 · 교회 역사 주제: 여성의 참정권",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/womens-suffrage?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 30장 “부단히 앞으로 나아가며”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
       }
     ]
   },
@@ -11569,6 +11673,71 @@
     ]
   },
   {
+    "id": "eaw-kirtland-1831",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1830,
+      1831
+    ],
+    "title": "커틀랜드에서 개종한 엘리자베스 앤 휘트니",
+    "text": "엘리자베스 앤 휘트니와 남편 뉴얼 케이 휘트니는 선교사들이 커틀랜드에 오기 전부터 성신의 은사를 받을 방법을 알려고 수차례 기도했고, 앤은 팔리 프랫 일행이 전한 회복된 복음이 참되다는 것을 곧바로 알아보았다. 1831년 2월 4일 조셉 스미스가 커틀랜드에 있던 뉴얼의 상점에 들어왔다. 휘트니 부부는 어린 자녀 셋에 고모까지 모시고 살았지만, 스미스 부부가 거처를 찾을 때까지 그들을 집에 들이고 만삭인 에머에게 1층 안방을 내주었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 10장 “모이다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 11장 “나의 율법을 받으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "eaw-nauvoo-temple-1845",
+    "placeId": "nauvoo-temple-1846",
+    "relatedPlaceIds": [
+      "nauvoo-il"
+    ],
+    "collection": "history",
+    "year": [
+      1845,
+      1846
+    ],
+    "title": "나부 성전에서 의식을 집행한 엘리자베스 앤 휘트니",
+    "text": "1843년 가을 에머 스미스는 엘리자베스 앤 휘트니를 비롯한 여러 자매에게 씻음과 기름 부음 의식을 베풀었다. 1845년 12월 나부 성전 꼭대기 층이 완성되어 엔다우먼트가 시작되자, 빌리트 킴볼과 엘리자베스 앤 휘트니는 여성들에게 씻음과 기름 부음 의식을 집행했고, 엘리자 스노우가 여성들을 나머지 의식들로 안내했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 42장 “어깨를 맞대고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "eaw-winter-quarters",
+    "placeId": "winter-quarters-ne",
+    "collection": "history",
+    "year": [
+      1847,
+      1848
+    ],
+    "title": "윈터쿼터스에서 방언을 통역한 엘리자베스 앤 휘트니",
+    "text": "윈터쿼터스의 여성들은 각자의 영적 은사로 서로 북돋우려고 함께 모이기 시작했다. 한 모임에서 여성들이 방언을 하자, 여러 해 동안 성도들 사이에서 영적인 지도자 역할을 해 온 엘리자베스 앤 휘트니가 그 방언을 통역했다. 그녀는 오래 앓던 루이자 프랫이 건강한 몸으로 로키산맥을 넘어 그곳에서 남편과 기쁘게 재회하리라고 말했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 4장 “열방을 향해 기를 들어 올리고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/04-an-ensign-to-the-nations?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-emmeline-relief-society-1910",
     "placeId": "salt-lake-valley",
     "collection": "history",
@@ -11580,6 +11749,94 @@
     "text": "『우먼스 익스포넌트』를 40년간 이끌고 여성 참정권 운동에 참여했던 에멀라인 비 웰스는 1910년 본부 상호부조회 제5대 회장으로 부름받았다. 1913년 본부 임원회는 “사랑은 결코 시들지 않는다”라는 표어를 내걸었고, 그녀는 1921년 세상을 떠나기 직전까지 회장으로 봉사했다.",
     "refs": [],
     "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ebw-birth-petersham",
+    "placeId": "petersham-ma",
+    "collection": "history",
+    "year": [
+      1828,
+      1828
+    ],
+    "title": "에멀라인 비 웰스의 출생",
+    "text": "에멀라인 비 웰스(에멀라인 블랜취 우드워드)는 1828년 매사추세츠주 피터스햄에서 태어났고, 교육을 받던 초기부터 뛰어난 글솜씨를 보였다. 그녀가 열네 살 즈음 어머니와 두 여동생이 교회에 들어왔다. 그녀가 있던 지역 사회는 이 교회를 극심하게 반대했기에 겁을 먹기도 했지만, 결국 회복의 메시지에 마음이 끌렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ebw-grain-1876",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1876,
+      1877
+    ],
+    "title": "에멀라인 비 웰스와 곡물 비축",
+    "text": "메뚜기 떼의 습격이 극에 달했던 1876년, 브리검 영과 엘리자 스노우, 검약 운동의 지도자들은 에멀라인 비 웰스에게 유타 준주의 곡물 비축을 이끄는 부름을 주었다. 그녀는 1877년 말까지 상호부조회와 젊은 여성 협회를 이끌어 곡물 약 20,000말을 모으고 솔트레이크시티에 곡물 저장고 두 개를 세웠다. 1898년과 1899년 유타 남부에 극심한 가뭄이 들었을 때 상호부조회가 저장해 둔 밀이 식량으로 쓰였다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 30장 “부단히 앞으로 나아가며”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      },
+      {
+        "label": "교회 · 「내 왕국에 속한 딸들: 상호부조회의 역사와 업적」 제4장 ‘광범위한 활동 영역’",
+        "url": "https://www.churchofjesuschrist.org/study/manual/daughters-in-my-kingdom-the-history-and-work-of-relief-society/a-wide-and-extensive-sphere-of-action?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ebw-washington-1879",
+    "placeId": "washington-dc",
+    "collection": "history",
+    "year": [
+      1879,
+      1879
+    ],
+    "title": "에멀라인 비 웰스의 워싱턴 방문",
+    "text": "1879년 1월 에멀라인 비 웰스는 브리검 영의 딸 지나 프레센디아 윌리엄스와 함께 워싱턴 D.C.에서 열린 전국 여성 권리 지도자 협의회에 참석해 유타 여성들의 투표권과 복수결혼을 옹호했다. 두 사람은 1월 13일 백악관에서 러더퍼드 헤이스 대통령을 만났고, 의회의 한 위원회 앞에서 간증하며 모릴법 폐지를 요구하는 청원서를 제출했다. 그들의 노력에도 성도들에 대한 대통령의 견해는 바뀌지 않았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 30장 “부단히 앞으로 나아가며”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ebw-washington-1886",
+    "placeId": "washington-dc",
+    "collection": "history",
+    "year": [
+      1886,
+      1886
+    ],
+    "title": "에멀라인 비 웰스와 클리블랜드 대통령",
+    "text": "에드먼즈—터커 법이 유타 여성들의 투표권을 빼앗으려 하자, 에멀라인 비 웰스는 1886년 다시 워싱턴 D.C.로 가서 입법자와 활동가들을 만났다. 서부로 돌아가던 길에 테일러 회장의 전보를 받고 되돌아간 그녀는 의사 엘런 퍼거슨과 함께 백악관 도서관에서 그로버 클리블랜드 대통령을 만나 후기 성도 여성들의 결의안을 전했다. 대통령은 정중히 듣고 진지하게 생각해 보겠다고 약속했지만 그들의 주장에 충분히 공감하지는 않았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 35장 “어려운 시기”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
+      },
       {
         "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"

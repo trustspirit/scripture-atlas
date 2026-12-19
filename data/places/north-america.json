@@ -7372,5 +7372,34 @@
       "country": "미국",
       "note": "유타주 데이비스군."
     }
+  },
+  {
+    "id": "petersham-ma",
+    "nameKo": "피터스햄",
+    "nameEn": "Petersham, Massachusetts",
+    "kind": "city",
+    "coord": [
+      -72.1875,
+      42.4875
+    ],
+    "certainty": "known",
+    "summary": "훗날 본부 상호부조회 제5대 회장이 된 에멀라인 비 웰스가 1828년에 태어난 매사추세츠주 중부의 마을.",
+    "background": "매사추세츠주 중부 우스터군에 있는 작은 마을이다. 오늘날 마을 땅의 상당 부분이 보존 녹지로, 하버드 숲과 쿼빈 보호구역 일부가 이곳에 있다.",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Petersham, Massachusetts (영문)",
+        "url": "https://en.wikipedia.org/wiki/Petersham,_Massachusetts"
+      }
+    ],
+    "modern": {
+      "nameKo": "피터스햄",
+      "nameEn": "Petersham",
+      "country": "미국",
+      "note": "매사추세츠주 우스터군."
+    }
   }
 ]

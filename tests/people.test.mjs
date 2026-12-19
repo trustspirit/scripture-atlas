@@ -110,7 +110,6 @@ const UNNAMED = {
   'spencer-w-kimball': ['swk-thatcher-youth'], // "스펜서" in the text
   'mary-fielding-smith': ['mfs-canada-conversion', 'mfs-kirtland-marriage'], // "메리 필딩" in the text
   'jane-manning-james': ['jmj-wilton-1843', 'jmj-buffalo-1843', 'jmj-peoria-1843', 'jmj-nauvoo-1843'], // "제인 매닝" in the text
-  'emmeline-b-wells': ['dc-women-vote-1870'], // Utah women's vote; she was among its leaders
 };
 
 test('people: every tagged event names the person (title or text), but for the listed exceptions', () => {

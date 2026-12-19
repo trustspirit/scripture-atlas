@@ -3237,11 +3237,20 @@
       "조셉 스미스 일세",
       "조셉 스미스 시니어"
     ],
+    "life": [
+      1771,
+      1840
+    ],
     "summary": "조셉 스미스의 아버지이자 교회의 첫 축복사.",
     "eventIds": [
+      "jss-birth-topsfield",
+      "jss-marriage-tunbridge",
       "js-norwich-crop-failure",
       "dc-section-4",
-      "dc-section-23"
+      "dc-eight-witnesses",
+      "dc-section-23",
+      "jss-patriarch-kirtland",
+      "jss-death-nauvoo"
     ],
     "journeyIds": [
       "pgp-smith-family-move"
@@ -3250,8 +3259,25 @@
       {
         "label": "교회 · 경전 안내서: 스미스",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-joseph-sr?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스 일세",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-sr?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 축복사의 축복",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/patriarchal-blessings?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 지도 1. 미국 북동부",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/history-maps/map-1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 35장 “아름다운 곳”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/35-a-beautiful-place?lang=kor"
       }
-    ]
+    ],
+    "story": "조셉 스미스 일세는 1771년 매사추세츠주에서 태어나 버몬트주와 뉴햄프셔주에서 농사를 지으며 어려움을 겪다가 가족과 함께 뉴욕주 팔마이라로 이사했고, 1818년 맨체스터 인근에 농장을 샀다. 그는 아들이 선지자로서 하는 일을 지지했던 최초의 인물 중 하나였으며, 몰몬경의 여덟 증인 중 한 사람이 되었고 교회가 조직되던 날 침례를 받았다. 1831년 오하이오주 커틀랜드로 이사한 뒤에는 주님의 집을 짓는 일을 돕고 선지자 학교에 참석했으며, 고등평의회에서 봉사하고 제일회장단 보좌 보조로 지지받았다. 1834년 교회의 첫 축복사가 되어 여생 동안 성도들을 축복했고, 그가 세상을 떠난 뒤 계시에 따라 하이럼 스미스가 다음 교회 축복사로 지명되었다."
   },
   {
     "id": "oliver-cowdery",
@@ -4526,10 +4552,13 @@
       "history"
     ],
     "aliases": [],
-    "story": "커틀랜드에서 남편 뉴얼 케이 휘트니와 함께 성신의 은사를 받을 방법을 알려고 기도하다가 회복된 복음을 받아들인 개종자. 1831년 2월 조셉 스미스는 뉴얼의 상점에 들어와 “형제님이 제가 여기에 오도록 기도하셨습니다”라고 말했다. 1842년 나부에서 여성 상호부조회가 조직될 때 에머 스미스 회장의 보좌로 택해졌고, 1844년에는 나부에 갓 온 에멀라인 비 웰스를 도왔다.",
+    "story": "커틀랜드에서 남편 뉴얼 케이 휘트니와 함께 성신의 은사를 받을 방법을 알려고 기도하다가 회복된 복음을 받아들인 개종자. 1831년 2월 조셉 스미스는 뉴얼의 상점에 들어와 “형제님이 제가 여기에 오도록 기도하셨습니다”라고 말했다. 1842년 나부에서 여성 상호부조회가 조직될 때 에머 스미스 회장의 보좌로 택해졌고, 1844년에는 나부에 갓 온 에멀라인 비 웰스를 도왔다. 1880년 엘리자 스노우가 본부 상호부조회 회장으로 지지받자 그녀는 지나 영과 함께 보좌로 택해져 1882년까지 봉사했다.",
     "eventIds": [
+      "eaw-kirtland-1831",
       "dc-relief-society-organized",
-      "dc-emmeline-nauvoo-1844"
+      "dc-emmeline-nauvoo-1844",
+      "eaw-nauvoo-temple-1845",
+      "eaw-winter-quarters"
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor",
     "sources": [
@@ -4540,6 +4569,26 @@
       {
         "label": "교회 · 교회 역사 주제: 상호부조회",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/relief-society?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 11장 “나의 율법을 받으라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/11-ye-shall-receive-my-law?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 46장 “권능을 부여받아”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/46-endowed-with-power?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 4장 “열방을 향해 기를 들어 올리고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/04-an-ensign-to-the-nations?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 32장 “일어나 공격에 맞서다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/32-stand-up-and-take-the-pelting?lang=kor"
+      },
+      {
+        "label": "교회 · 「내 왕국에 속한 딸들: 상호부조회의 역사와 업적」 중요한 사건들: 상호부조회 역사에서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/daughters-in-my-kingdom-the-history-and-work-of-relief-society/important-events-in-the-history-of-relief-society?lang=kor"
       }
     ],
     "nameRefs": [
@@ -4696,8 +4745,12 @@
     ],
     "story": "1842년 얼어붙은 개울에서 침례를 받고 1844년 나부에 도착해 선지자 조셉 스미스를 보았다. 1873년 『우먼스 익스포넌트』에 기고하기 시작해 1875년 무렵 부편집장이, 곧 편집장이 되었고, 40년간 이 신문에 수많은 여성의 글을 실었으며, 여성 참정권 운동에도 참여했다. 1910년부터 1921년까지 본부 상호부조회 제5대 회장으로 봉사했다.",
     "eventIds": [
+      "ebw-birth-petersham",
       "dc-emmeline-nauvoo-1844",
       "dc-women-vote-1870",
+      "ebw-grain-1876",
+      "ebw-washington-1879",
+      "ebw-washington-1886",
       "dc-emmeline-relief-society-1910"
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor",
@@ -4705,6 +4758,18 @@
       {
         "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 30장 “부단히 앞으로 나아가며”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 35장 “어려운 시기”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
+      },
+      {
+        "label": "교회 · 「내 왕국에 속한 딸들: 상호부조회의 역사와 업적」 제4장 ‘광범위한 활동 영역’",
+        "url": "https://www.churchofjesuschrist.org/study/manual/daughters-in-my-kingdom-the-history-and-work-of-relief-society/a-wide-and-extensive-sphere-of-action?lang=kor"
       }
     ],
     "nameRefs": [

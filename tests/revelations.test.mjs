@@ -80,7 +80,7 @@ test('per-section events leave the event list; narrative events with received st
   // (Task 66: the four temple events moved to the 커틀랜드 성전 place, where they happened)
   assert.deepEqual(narrativeEvents(at('kirtland-oh')).map(e => e.id).sort(), [
     'dc-abraham-papyri-1835', 'dc-doctrine-covenants-1835', 'dc-kirtland-headquarters', 'dc-kirtland-safety-society',
-    'dc-lamanite-kirtland', 'dc-school-of-prophets', 'eliza-kirtland', 'emma-hymnbook-kirtland', 'ls-kirtland-baptism-1836',
+    'dc-lamanite-kirtland', 'dc-school-of-prophets', 'eaw-kirtland-1831', 'eliza-kirtland', 'emma-hymnbook-kirtland', 'jss-patriarch-kirtland', 'ls-kirtland-baptism-1836',
     'mer-kirtland-book-of-mormon', 'mfs-kirtland-marriage', 'twelve-organized-1835']);
   assert.deepEqual(narrativeEvents(at('kirtland-temple')).map(e => e.id).sort(), [
     'dc-kirtland-temple-dedication', 'dc-kirtland-temple-keys', 'dc-kirtland-temple-transfer-2024', 'dc-kirtland-temple-vision-137']);
