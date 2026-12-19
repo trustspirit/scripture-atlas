@@ -1,8 +1,8 @@
 // F3 the person view on the map: the open person's events as numbered badges (js/map/person.js), the event
 // shown ringed and brought into the free map as the reader steps (a Book of Mormon event shows on the
 // schematic instead: core/surface.js switches the view, js/ui/schematic.js marks its place). A tap on a badge
-// goes to that event. data/people.json is fetched for a person opened before it was in (a #person= link); an
-// id the file does not have closes the view once it is in, and a linked person's first event settles its view.
+// goes to that event. Every person is in the core from the first frame (their text lands later with
+// data/people.json); an unknown id closes the view, and a linked person's first event settles its view.
 import { personMarks, mergeMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
 import { placeCamera } from '../core/hash.js';
 import { freeCamera, HOME_VIEW } from '../core/padding.js';
@@ -11,11 +11,11 @@ import { mapPadding, snapFramer } from './layout.js';
 import { mapNote } from './mapnotes.js';
 
 /**
- * `people()`: the people index or null while the file is not in; `need()` fetches it; `personStops(id)`: the
+ * `people()`: the people index (null only in tests); `need()` fetches the people's text; `personStops(id)`: the
  * person's events (core/people.js personStops); `colorOf(person)`: their badge colour; `stage`: where the note
  * 「지도에 표시할 장소가 없는 사건입니다」 shows (over the map or the schematic) while the event shown has no place.
- * `linked`: the person a #person= link opened at startup, settled here once the file is in — whether the file
- * or this module (loaded on first use) arrived first.
+ * `linked`: the person a #person= link opened at startup, settled here when this module (loaded on first use)
+ * arrives.
  */
 export function mountPersonLayer({ store, map, people, need, personStops, colorOf, stage, linked = null }) {
   const { act } = store;

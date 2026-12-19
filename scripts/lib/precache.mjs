@@ -6,7 +6,7 @@
 // (LAZY_DATA_DIRS: the era overlay, Task 32; LAZY_FILES: the source files that fill in a card's detail,
 // final review I1; KINGS_FILE: the 「그때의 왕과 선지자」 strip, F1; METRICS_FILE: journey distance and elevation,
 // F2, ~125 KB; TEMPLES_FILE: the temple layer, F4, ~165 KB;
-// PEOPLE_FILE: the person view and the names in the cards, F3, ~65 KB), and the modules js/main.js reaches only
+// PEOPLE_FILE: the people's text, F3, also among the lazy files), and the modules js/main.js reaches only
 // through a dynamic import() (the F2 / F3 / F4 views, loaded on first use: review I2), so it works offline too once the app is installed.
 // Used by scripts/build-sw.mjs (writes them into sw.js) and tests/pwa.test.mjs (checks sw.js is current).
 import { readFileSync, readdirSync, existsSync } from 'node:fs';

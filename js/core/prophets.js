@@ -19,8 +19,9 @@ function overlaps(span, range) {
 
 /**
  * Presidents to list for the current filters (history collection on, life overlapping the era range), in
- * order, each with `stops`: his events that have a mapped place, oldest first ({event, place}). `prophet` is
- * the person (data/people.json) with his group fields (n, presidency, birthPlaceId, birthLabel) on it.
+ * order, each with `stops`: his events that have a mapped place, oldest first ({event, place}) — those the list
+ * picked for him (`eventIds`, `journeyIds` in data/prophets.json, a few of the person's), else all of his. `prophet` is the person
+ * (data/people.json) with his group fields (n, presidency, birthPlaceId, birthLabel, eventIds) on it.
  */
 export function prophetRows(ds, index, state) {
   const prophets = ds.prophets || [];
@@ -57,7 +58,7 @@ export function isProphetCurrent(pick, key, placeId, selectedPlaceId) {
  * Errors in data/prophets.json against the rest of the dataset: each entry points at a person (`personId`) with a
  * life, a Church page and sources, and holds only the group's own fields.
  */
-const PROPHET_FIELDS = new Set(['personId', 'n', 'presidency', 'birthPlaceId', 'birthLabel']);
+const PROPHET_FIELDS = new Set(['personId', 'n', 'presidency', 'birthPlaceId', 'birthLabel', 'eventIds', 'journeyIds']);
 export function prophetErrors(prophets, { placeIds, personById }) {
   const errs = [];
   if (!Array.isArray(prophets)) return ['invalid prophets'];
@@ -81,6 +82,9 @@ export function prophetErrors(prophets, { placeIds, personById }) {
     // birthLabel: the town the bio names when the place is a wider one (솔트레이크시티 on 솔트레이크밸리)
     if (g.birthLabel !== undefined && !isStr(g.birthLabel)) errs.push(`invalid birthLabel: ${id}`);
     if (!Array.isArray(p.eventIds) || !p.eventIds.length) errs.push(`no eventIds: ${id}`);
+    // the events the row shows: a few of the person's
+    for (const e of Array.isArray(g.eventIds) ? g.eventIds : []) if (!(p.eventIds || []).includes(e)) errs.push(`prophet ${id}: event ${e} is not the person’s`);
+    for (const j of Array.isArray(g.journeyIds) ? g.journeyIds : []) if (!(p.journeyIds || []).includes(j)) errs.push(`prophet ${id}: journey ${j} is not the person’s`);
     if (typeof p.url !== 'string' || !/^https:\/\/www\.churchofjesuschrist\.org\//.test(p.url)) errs.push(`invalid url: ${id}`);
   }
   const order = prophets.map(p => p && p.n).filter(isInt).sort((a, b) => a - b);

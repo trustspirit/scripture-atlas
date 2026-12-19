@@ -43,9 +43,11 @@ test('the core alone gives the same visible places, counts and search results as
   const { ds } = await loadCore(readJson);
   const core = withContent(ds);
   assert.deepEqual(core.collections.map(c => c.id), full.collections.map(c => c.id));
-  for (const key of ['places', 'events', 'journeys', 'hymns', 'saints', 'prophets', 'women']) {
+  for (const key of ['places', 'events', 'journeys', 'hymns', 'saints', 'people']) {
     assert.deepEqual(core[key].map(x => x.id), full[key].map(x => x.id), key);
   }
+  // the lists point at people: the same people, the same order, the same group fields
+  for (const key of ['prophets', 'women']) assert.deepEqual(core[key], full[key], key);
   const fi = buildIndex(full), ci = buildIndex(core);
   const s = state(full);
   const ids = (r) => [r.mapped.map(p => p.id), r.unmapped.map(p => p.id)];

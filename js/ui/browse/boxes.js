@@ -6,6 +6,7 @@ import { mapPadding } from '../layout.js';
 import { freeCamera } from '../../core/padding.js';
 import { prophetRows, spanLabel, prophetKey, isProphetCurrent } from '../../core/prophets.js';
 import { womenRows, lifeLabel } from '../../core/women.js';
+import { displayName } from '../../core/people.js';
 import { el, detailNote } from '../dom.js';
 
 /** `ctx` = the index panel's context (browse.js). Returns {prophetsBox, womenBox, spend}. */
@@ -94,7 +95,7 @@ export function createBoxes({ ds, index, store, act, map, colById, listDetail, l
       }, [
         el('span', { class: 'item__t' }, [
           el('span', { class: 'woman__bar', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
-          el('span', { text: w.nameKo }),
+          el('span', { text: displayName(w) }), // 마리아 (막달라): two Marys told apart
         ]),
         el('span', { class: 'item__m num', text: [col ? col.nameKo : '', lifeLabel(w)].filter(Boolean).join(' · ') }),
       ]);
@@ -117,7 +118,7 @@ export function createBoxes({ ds, index, store, act, map, colById, listDetail, l
       return el('div', { class: 'prophet woman' }, [
         head,
         w.story || w.summary ? el('p', { class: 'prophet__sum woman__sum', text: w.story || w.summary }) : null,
-        el('ul', { class: 'prophet__stops woman__stops', 'aria-label': `${w.nameKo}의 장소` }, [...chips, ...journeys]),
+        el('ul', { class: 'prophet__stops woman__stops', 'aria-label': `${displayName(w)}의 장소` }, [...chips, ...journeys]),
       ]);
     });
     const box = el('details', { class: 'grp-sec unmapped women' }, [

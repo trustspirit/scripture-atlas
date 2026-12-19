@@ -26,11 +26,14 @@ function overlaps(span, range) {
   return span[0] <= range[1] && span[1] >= range[0];
 }
 
-/** The women in the box's order: each the person (data/people.json) she points at, with her era as `collection`. */
+/**
+ * The women in the box's order: each the person (data/people.json) she points at, with her era as `collection` and
+ * the events and journeys her row shows (`eventIds`, `journeyIds` picked in data/women.json, else all of hers).
+ */
 export function womenOf(ds) {
   const personById = new Map((ds.people || []).map(p => [p.id, p]));
-  return (ds.women || []).map(g => personById.get(g.personId)).filter(Boolean)
-    .map(p => ({ ...p, collection: p.collections[0] }));
+  return (ds.women || []).map(g => { const p = personById.get(g.personId); return p ? { ...p, ...g, collection: p.collections[0] } : null; })
+    .filter(Boolean);
 }
 
 /**
@@ -130,7 +133,7 @@ export function womenErrors(women, { collectionIds, personById }) {
     if (!g || typeof g !== 'object' || !isStr(id)) { errs.push('invalid woman entry'); continue; }
     if (seen.has(id)) errs.push(`duplicate woman: ${id}`);
     seen.add(id);
-    for (const k of Object.keys(g)) if (k !== 'personId') errs.push(`woman ${id}: ${k} belongs in data/people.json`);
+    for (const k of Object.keys(g)) if (k !== 'personId' && k !== 'eventIds' && k !== 'journeyIds') errs.push(`woman ${id}: ${k} belongs in data/people.json`);
     const p = personById.get(id);
     if (!p) { errs.push(`unknown person: ${id} in women`); continue; }
     const w = { ...p, collection: (p.collections || [])[0] };
@@ -138,6 +141,9 @@ export function womenErrors(women, { collectionIds, personById }) {
     if (w.life !== undefined && !isSpan(w.life)) errs.push(`invalid life: ${id}`);
     if (w.lifeCirca !== undefined && (w.lifeCirca !== true || w.life === undefined)) errs.push(`invalid lifeCirca: ${id}`);
     if (!isStr(w.story)) errs.push(`no story: ${id}`);
+    // the events her row shows: a few of the person's
+    for (const e of Array.isArray(g.eventIds) ? g.eventIds : []) if (!(p.eventIds || []).includes(e)) errs.push(`woman ${id}: event ${e} is not the person’s`);
+    for (const j of Array.isArray(g.journeyIds) ? g.journeyIds : []) if (!(p.journeyIds || []).includes(j)) errs.push(`woman ${id}: journey ${j} is not the person’s`);
     if (collectionIds.has(w.collection)) errs.push(...nameRefErrors(w)); // which kind of ref depends on the era
     if (typeof w.url !== 'string' || !/^https:\/\/www\.churchofjesuschrist\.org\//.test(w.url)) errs.push(`invalid url: ${id}`);
   }

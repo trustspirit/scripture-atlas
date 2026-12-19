@@ -66,6 +66,47 @@ test('womenErrors: the person it points at — her era, life, story, name refs �
   assert.deepEqual(womenErrors([{ personId: 'x' }], ids()), ['unknown person: x in women']);
   assert.deepEqual(womenErrors([{ ...ok, story: 's' }], ids()), ['woman w: story belongs in data/people.json']);
   assert.deepEqual(womenErrors([ok, ok], ids()), ['duplicate woman: w']);
+});
+
+test('womenErrors: every woman says where the Church’s Korean text names her (Task 55)', () => {
+  const person = {
+    id: 'w', nameKo: '라모나이 왕의 왕후', nameEn: 'A', collections: ['bom'], story: 's', eventIds: ['e1'],
+    nameRefs: [{ ref: '앨 19:6', terms: ['라모나이 왕'] }, { ref: '앨 19:2', terms: ['왕후'] }],
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor',
+  };
+  const errs = (patch) => { const p = { ...person, ...patch }; return womenErrors([{ personId: 'w' }], { collectionIds: new Set(['bom', 'history']), personById: new Map([['w', p]]) }); };
+  assert.deepEqual(errs({}), []);
+  assert.deepEqual(errs({ nameRefs: undefined }), ['no nameRefs: w']);
+  assert.deepEqual(errs({ nameRefs: [] }), ['invalid nameRefs: w']);
+  assert.deepEqual(errs({ nameRefs: [{ ref: '앨 19' }] }), ['invalid nameRef: 앨 19 in w']);
+  assert.deepEqual(errs({ nameRefs: [{ ref: '앨 19:2–9' }] }), ['invalid nameRef: 앨 19:2–9 in w']);
+  assert.deepEqual(errs({ nameRefs: [{ ref: '앨 19:17', terms: [] }] }), ['invalid nameRef terms: 앨 19:17 in w']);
+  // the terms, in order and joined only by a space or 의/들의, must make up the whole name: the joining words count
+  assert.deepEqual(errs({ nameRefs: [{ ref: '앨 19:17', terms: ['왕후', '라모나이 왕'] }] }), ['nameRef terms do not spell the name: 왕후 + 라모나이 왕 in w']);
+  assert.deepEqual(errs({ nameRefs: [{ ref: '앨 19:17', terms: ['라모나이', '왕후'] }] }), ['nameRef terms do not spell the name: 라모나이 + 왕후 in w'], '왕 is not a joining word');
+  assert.deepEqual(errs({ nameRefs: [{ ref: '앨 19:17', terms: ['라모나이 왕', '왕비'] }] }), ['nameRef terms do not spell the name: 라모나이 왕 + 왕비 in w']);
+  // a name she is known by (an alias) may be the one spelled: 막달라 마리아 for 마리아 (막달라)
+  assert.deepEqual(errs({ nameKo: '마리아', aliases: ['막달라 마리아'], nameRefs: [{ ref: '요 20:1', terms: ['막달라', '마리아'] }] }), []);
+  assert.deepEqual(errs({ nameKo: '마리아', nameRefs: [{ ref: '요 20:1', terms: ['막달라', '마리아'] }] }), ['nameRef terms do not spell the name: 막달라 + 마리아 in w']);
+  // with no terms the whole name must stand in the verse
+  assert.deepEqual(errs({ nameRefs: [{ ref: '앨 19:17' }] }), []);
+  // a woman of Church history cites a Korean Church page, not a verse; a woman of scripture a verse, not a page
+  const page = 'https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor';
+  const hist = { nameKo: '메리 엘리자베스 롤린스', collections: ['history'], nameRefs: [{ url: page }] };
+  assert.deepEqual(errs(hist), []);
+  assert.deepEqual(errs({ ...hist, nameRefs: [{ ref: '앨 19:2' }] }), ['invalid nameRef: 앨 19:2 in w']);
+  assert.deepEqual(errs({ ...hist, nameRefs: [{ url: page.replace('kor', 'eng') }] }), [`invalid nameRef: ${page.replace('kor', 'eng')} in w`]);
+  assert.deepEqual(errs({ nameRefs: [{ url: page }] }), [`invalid nameRef: ${page} in w`]);
+  assert.deepEqual(nameChecks({ ...person, nameRefs: [{ ref: '앨 19:16' }] }), [{ key: '앨 19:16', ref: '앨 19:16', url: undefined, terms: ['라모나이 왕의 왕후'] }]);
+  assert.deepEqual(nameChecks({ nameKo: 'x' }), []);
+});
+
+test('composesName: the terms in order, joined by a space, 의 or 들의, and nothing else', () => {
+  assert.ok(composesName('청년 병사들의 어머니들', ['청년 병사', '어머니들']));
+  assert.ok(composesName('라모나이 부친의 왕후', ['라모나이', '부친', '왕후']));
+  assert.ok(composesName('막달라 마리아', ['막달라', '마리아']));
+  assert.ok(composesName('에이비시', ['에이비시']));
+  assert.ok(!composesName('청년 병사들의 어머니들', ['청년 병사', '어머니']));
   assert.ok(!composesName('라모나이 왕의 왕후', ['라모나이', '왕후']));
   assert.ok(!composesName('수넴 여인', ['여인', '수넴']));
   assert.ok(!composesName('수넴의 귀한 여인', ['수넴', '여인']));

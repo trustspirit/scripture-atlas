@@ -88,7 +88,7 @@ test('prophetErrors: numbering, spans, the person it points at and nothing of th
   const ids = (p = person) => ({ placeIds: new Set(['a']), personById: new Map([[p.id, p]]) });
   assert.deepEqual(prophetErrors([ok], ids()), []);
   assert.deepEqual(prophetErrors([{ ...ok, personId: 'q' }], ids()), ['unknown person: q in prophets']);
-  assert.deepEqual(prophetErrors([{ ...ok, eventIds: ['e1'] }], ids()), ['prophet p: eventIds belongs in data/people.json']);
+  assert.deepEqual(prophetErrors([{ ...ok, summary: 's' }], ids()), ['prophet p: summary belongs in data/people.json']);
   assert.deepEqual(prophetErrors([{ ...ok, birthPlaceId: 'z' }], ids()), ['unknown birthPlaceId: z in p']);
   assert.deepEqual(prophetErrors([{ ...ok, presidency: [1790, 1880] }], ids()), ['presidency outside life: p']);
   assert.deepEqual(prophetErrors([{ ...ok, presidency: [1850, null] }], ids()), ['presidency outside life: p']);
@@ -137,4 +137,25 @@ test('on disk: prophets carry the events about them (audit 2026-12-20)', () => {
     'gordon-b-hinckley': ['gbh-birth-slc', 'dc-hinckley-british-mission', 'dc-seoul-temple', 'dc-nauvoo-temple-rebuilt'],
   };
   for (const [id, ids] of Object.entries(want)) assert.deepEqual(prophets.find(p => p.id === id).eventIds, ids, id);
+});
+
+test('a group entry may pick the events its row shows (a subset of the person’s); else the row shows them all', () => {
+  const { ds, index } = mini();
+  ds.prophets[1] = { ...ds.prophets[1], eventIds: ['e2'] };
+  const rows = prophetRows(ds, index, state());
+  assert.deepEqual(rows[0].stops.map(s => s.event.id), ['e2']);
+  assert.deepEqual(rows[1].stops.map(s => s.event.id), ['e1']);
+  const person = { id: 'p', nameKo: '가', nameEn: 'A', life: [1800, 1880], eventIds: ['e1', 'e2'], url: 'https://www.churchofjesuschrist.org/learn/x?lang=kor' };
+  const ids = { placeIds: new Set(['a']), personById: new Map([['p', person]]) };
+  const ok = { personId: 'p', n: 1, presidency: [1850, 1880], birthPlaceId: 'a' };
+  assert.deepEqual(prophetErrors([{ ...ok, eventIds: ['e2'] }], ids), []);
+  assert.deepEqual(prophetErrors([{ ...ok, eventIds: ['e9'] }], ids), ['prophet p: event e9 is not the person’s']);
+});
+
+test('on disk: the 후기의 선지자 rows show the events picked for them (Joseph Smith 7, not all 64)', () => {
+  const ds = loadAllFromDisk('.');
+  const rows = prophetRows(ds, buildIndex(ds), state());
+  const js = rows.find(r => r.prophet.id === 'joseph-smith');
+  assert.ok(js.stops.length <= 7, `${js.stops.length} chips`);
+  for (const r of rows) assert.ok(r.stops.length <= 8, `${r.prophet.id}: ${r.stops.length}`);
 });

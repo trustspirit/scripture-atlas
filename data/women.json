@@ -3,7 +3,10 @@
     "personId": "eve"
   },
   {
-    "personId": "sarah"
+    "personId": "sarah",
+    "eventIds": [
+      "sarah-machpelah"
+    ]
   },
   {
     "personId": "rebekah"
@@ -42,7 +45,16 @@
     "personId": "elisabeth"
   },
   {
-    "personId": "mary-mother-of-jesus"
+    "personId": "mary-mother-of-jesus",
+    "eventIds": [
+      "mary-annunciation",
+      "jesus-birth",
+      "flight-to-egypt",
+      "return-to-nazareth",
+      "jesus-temple-age-twelve",
+      "water-into-wine",
+      "crucifixion"
+    ]
   },
   {
     "personId": "anna"
@@ -93,16 +105,35 @@
     "personId": "mary-whitmer"
   },
   {
-    "personId": "lucy-mack-smith"
+    "personId": "lucy-mack-smith",
+    "eventIds": [
+      "js-birth-sharon",
+      "lms-buffalo-1831",
+      "lms-history-nauvoo"
+    ]
   },
   {
-    "personId": "emma-smith"
+    "personId": "emma-smith",
+    "eventIds": [
+      "emma-birth-harmony",
+      "js-harmony-hale",
+      "dc-sections-24-26",
+      "emma-hymnbook-kirtland",
+      "dc-relief-society-organized",
+      "emma-nauvoo-ordinances-1843"
+    ],
+    "journeyIds": []
   },
   {
     "personId": "elizabeth-ann-whitney"
   },
   {
-    "personId": "eliza-r-snow"
+    "personId": "eliza-r-snow",
+    "eventIds": [
+      "eliza-kirtland",
+      "dc-relief-society-organized",
+      "eliza-relief-society-utah"
+    ]
   },
   {
     "personId": "mary-fielding-smith"
@@ -114,7 +145,12 @@
     "personId": "jane-manning-james"
   },
   {
-    "personId": "emmeline-b-wells"
+    "personId": "emmeline-b-wells",
+    "eventIds": [
+      "dc-emmeline-nauvoo-1844",
+      "dc-emmeline-relief-society-1910",
+      "dc-women-vote-1870"
+    ]
   },
   {
     "personId": "zina-d-h-young"

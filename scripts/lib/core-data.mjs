@@ -1,4 +1,5 @@
-// data/core.json: every place, event, journey, hymn, 「성도들」 chapter, prophet and woman without
+// data/core.json: every place, event, journey, hymn, 「성도들」 chapter and person (and the
+// 후기의 선지자 / 여성들의 이야기 lists that point at people) without
 // its card-only detail (js/core/lazy.js), grouped by source file. The app boots from it and fetches the
 // source files only when a card shows their detail. Written by `npm run sw` (scripts/build-sw.mjs, before
 // the precache it hashes); tests/lazy.test.mjs fails while it is out of date.

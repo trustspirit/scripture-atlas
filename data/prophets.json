@@ -6,7 +6,19 @@
       1830,
       1844
     ],
-    "birthPlaceId": "sharon-vt"
+    "birthPlaceId": "sharon-vt",
+    "eventIds": [
+      "js-birth-sharon",
+      "js-first-vision",
+      "dc-church-organized",
+      "dc-kirtland-temple-dedication",
+      "dc-liberty-jail",
+      "dc-nauvoo",
+      "dc-carthage-martyrdom"
+    ],
+    "journeyIds": [
+      "js-life"
+    ]
   },
   {
     "personId": "brigham-young",
@@ -15,7 +27,17 @@
       1847,
       1877
     ],
-    "birthPlaceId": "whitingham-vt"
+    "birthPlaceId": "whitingham-vt",
+    "eventIds": [
+      "by-birth-whitingham",
+      "twelve-organized-1835",
+      "dc-succession-meeting-1844",
+      "dc-kanesville-first-presidency",
+      "dc-salt-lake-arrival"
+    ],
+    "journeyIds": [
+      "dc-pioneer-trek"
+    ]
   },
   {
     "personId": "john-taylor",
@@ -24,7 +46,13 @@
       1880,
       1887
     ],
-    "birthPlaceId": "milnthorpe"
+    "birthPlaceId": "milnthorpe",
+    "eventIds": [
+      "jt-birth-milnthorpe",
+      "jt-toronto-conversion",
+      "dc-carthage-martyrdom"
+    ],
+    "journeyIds": []
   },
   {
     "personId": "wilford-woodruff",
@@ -33,7 +61,17 @@
       1889,
       1898
     ],
-    "birthPlaceId": "farmington-ct"
+    "birthPlaceId": "farmington-ct",
+    "eventIds": [
+      "ww-birth-farmington",
+      "dc-united-brethren",
+      "dc-st-george-temple-dedication",
+      "dc-manifesto-1890",
+      "dc-slc-temple-dedication"
+    ],
+    "journeyIds": [
+      "dc-woodruff-fox-islands-1837"
+    ]
   },
   {
     "personId": "lorenzo-snow",
@@ -51,7 +89,13 @@
       1901,
       1918
     ],
-    "birthPlaceId": "far-west-mo"
+    "birthPlaceId": "far-west-mo",
+    "eventIds": [
+      "jfs-birth-far-west",
+      "jfs-sharon-monument",
+      "dc-laie-temple",
+      "dc-redemption-of-dead-vision"
+    ]
   },
   {
     "personId": "heber-j-grant",
