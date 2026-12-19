@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
-import { mergePeople, peopleIndex, peopleRows, firstEventYear, SAME_PERSON } from '../js/core/people.js';
+import { mergePeople, peopleIndex, peopleRows, firstEventYear, summaryLine, SAME_PERSON } from '../js/core/people.js';
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const people = read('people.json');
@@ -130,4 +130,12 @@ test('firstEventYear: the first dated event of the person, else null', () => {
   assert.equal(firstEventYear({ eventIds: ['u', 'gone', 'd'] }, index), -600);
   assert.equal(firstEventYear({ eventIds: ['u'] }, index), null);
   assert.equal(firstEventYear({}, index), null);
+});
+
+test('summaryLine: the first sentence, cut only at a full stop', () => {
+  assert.equal(summaryLine('교회를 박해하다 회심한 사도. 그는 전도했다.'), '교회를 박해하다 회심한 사도.');
+  assert.equal(summaryLine('아닥사스다 왕의 술 맡은 관원'), '아닥사스다 왕의 술 맡은 관원');
+  assert.equal(summaryLine('기원전 1.5세기 사람이다. 끝.'), '기원전 1.5세기 사람이다.');
+  assert.equal(summaryLine(undefined), '');
+  for (const p of merged) if (p.summary) assert.ok(p.summary.startsWith(summaryLine(p.summary)) && (summaryLine(p.summary).endsWith(".") || summaryLine(p.summary) === p.summary), `${p.id}: ${summaryLine(p.summary)}`);
 });

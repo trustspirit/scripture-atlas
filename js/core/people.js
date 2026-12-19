@@ -82,6 +82,13 @@ export function mergePeople(people, prophets = [], women = [], eventYear = () =>
   return [...list, ...extra];
 }
 
+/** The summary's first sentence (cut at a full stop followed by a space or the end), for a list row's one line. */
+export function summaryLine(text) {
+  const s = String(text || '');
+  const m = s.match(/^.*?\.(?=\s|$)/);
+  return m ? m[0] : s;
+}
+
 /** The first year of the person's first dated event (`index.eventById`), or null. */
 export function firstEventYear(p, index) {
   for (const id of (p && p.eventIds) || []) {

@@ -14,7 +14,7 @@ import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { kingsStrip } from './kings.js';
 import { eventTextEl } from './names.js';
-import { peopleRows, firstEventYear, displayName } from '../core/people.js';
+import { peopleRows, firstEventYear, displayName, summaryLine } from '../core/people.js';
 import { relatedPlacesEl } from './related.js';
 import { schTag } from './browse/common.js';
 import { createBoxes } from './browse/boxes.js';
@@ -117,12 +117,10 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   }
 
   // ---------- 인물 tab: the roster (people, prophets, women) by collection, each in time order ----------
-  /** The summary's first sentence, for the row's one line. */
-  const firstSentence = (t) => { const m = String(t || '').match(/^.*?[.다](?=\s|$)/); return m ? m[0] : String(t || ''); };
   function personItem(p) {
     const b = el('button', { class: 'item', type: 'button', 'data-person': p.id }, [
       el('span', { class: 'item__t' }, [el('span', { text: displayName(p) })]),
-      p.summary ? el('span', { class: 'item__m', text: firstSentence(p.summary) }) : null,
+      p.summary ? el('span', { class: 'item__m', text: summaryLine(p.summary) }) : null,
       el('span', { class: 'item__c num', text: `사건 ${(p.eventIds || []).length}` }),
     ]);
     b.addEventListener('click', () => act.personFromList(p.id));
