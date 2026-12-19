@@ -898,14 +898,23 @@
     ],
     "circa": true,
     "title": "바다를 건넘",
-    "text": "이스라엘 백성이 바다 가운데 마른 땅을 걸어 건넜고, 뒤쫓던 애굽 군대는 물에 빠졌다.",
+    "text": "이스라엘 백성이 바다 가운데 마른 땅을 걸어 건넜고, 뒤쫓던 애굽 군대는 물에 빠졌다. 모세가 바다 위로 손을 내밀매 여호와께서 큰 동풍으로 밤새도록 바닷물을 물러가게 하셨고(출 14:21), 모세가 다시 손을 바다 위로 내밀자 물이 다시 흘러 바로의 군대를 다 덮었다(출 14:26–28). 아론의 누이 선지자 미리암은 손에 소고를 잡고 여인들과 함께 나와 “너희는 여호와를 찬송하라 그는 높고 영화로우심이요 말과 그 탄 자를 바다에 던지셨음이로다”라고 화답했다(출 15:20–21).",
     "refs": [
-      "출 14:21–31"
+      "출 14:21–31",
+      "출 15:20–21"
     ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 출애굽기 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 미리암",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/miriam?lang=kor"
       }
     ]
   },
@@ -2756,6 +2765,36 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/19?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "samuel-death-ramah",
+    "placeId": "ramah",
+    "collection": "ot",
+    "year": [
+      -1063,
+      -1055
+    ],
+    "circa": true,
+    "title": "사무엘이 죽어 라마에 장사됨",
+    "text": "사무엘이 죽으매 온 이스라엘 무리가 모여 그를 두고 슬피 울며 라마 그의 집에서 그를 장사했다(삼상 25:1). 사무엘상은 이 일을 다윗이 사울을 피해 광야에 있던 때의 기사 가운데 적고, 그 뒤 다윗이 바란 광야로 내려갔다고 기록한다. 사울이 엔돌의 신접한 여인을 찾아가는 대목에서도 본문은 “사무엘이 죽었으므로 온 이스라엘이 그를 두고 슬피 울며 그의 고향 라마에 장사하였고”라고 다시 적는다(삼상 28:3). 연대는 다윗의 도피 기간의 대략값이다.",
+    "refs": [
+      "삼상 25:1",
+      "삼상 28:3"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 28장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/28?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 사무엘, 구약전서의 선지자",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samuel-old-testament-prophet?lang=kor"
       }
     ]
   },
@@ -6655,6 +6694,41 @@
     ]
   },
   {
+    "id": "solomon-last-years-death",
+    "placeId": "city-of-david",
+    "collection": "ot",
+    "year": [
+      -975,
+      -975
+    ],
+    "circa": true,
+    "title": "솔로몬의 말년과 죽음",
+    "text": "솔로몬 왕은 바로의 딸 외에 이방의 많은 여인을 사랑했고, 그의 나이가 많을 때에 그의 여인들이 그의 마음을 돌려 다른 신들을 따르게 했다(왕상 11:1–4). 그는 예루살렘 앞 산에 모압의 그모스와 암몬 자손의 몰록을 위하여 산당을 지었다(왕상 11:7). 여호와께서는 나라를 그에게서 빼앗아 그의 신하에게 주되, 다윗을 위하여 그의 세대에는 행하지 않고 다윗과 예루살렘을 위하여 한 지파를 그의 아들에게 주리라고 하셨다(왕상 11:11–13). 솔로몬은 예루살렘에서 온 이스라엘을 사십 년 동안 다스리고 그의 아버지 다윗의 성읍에 장사되었으며, 아들 르호보암이 대신하여 왕이 되었다(왕상 11:42–43). 연대는 성경 연대표가 르호보암의 즉위로 두는 BC 975년이다.",
+    "refs": [
+      "왕상 11:1–13",
+      "왕상 11:41–43",
+      "대하 9:29–31"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/9?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 솔로몬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/solomon?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 연대표 — 구약(영문)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      }
+    ]
+  },
+  {
     "id": "samaria-founded",
     "placeId": "samaria",
     "collection": "ot",
@@ -7027,9 +7101,10 @@
     ],
     "circa": true,
     "title": "수문 앞에서 에스라가 율법을 읽음",
-    "text": "일곱째 달에 모든 백성이 수문 앞 광장에 모여, 학사 에스라에게 모세의 율법책을 가져오기를 청했다. 에스라는 특별히 지은 나무 강단에 서서 새벽부터 정오까지 남자나 여자나 알아들을 만한 모든 사람 앞에서 책을 읽었다. 책을 펴자 백성이 일어섰고, 에스라가 여호와를 송축하자 손을 들고 아멘 아멘으로 응답했다. 레위 사람들은 율법책을 낭독하고 그 뜻을 해석하여 백성이 깨닫게 했다.",
+    "text": "일곱째 달에 모든 백성이 수문 앞 광장에 모여, 학사 에스라에게 모세의 율법책을 가져오기를 청했다. 에스라는 특별히 지은 나무 강단에 서서 새벽부터 정오까지 남자나 여자나 알아들을 만한 모든 사람 앞에서 책을 읽었다. 책을 펴자 백성이 일어섰고, 에스라가 여호와를 송축하자 손을 들고 아멘 아멘으로 응답했다. 레위 사람들은 율법책을 낭독하고 그 뜻을 해석하여 백성이 깨닫게 했다. 백성이 율법의 말씀을 듣고 다 울자 총독 느헤미야와 학사 에스라와 레위 사람들이 “오늘은 너희 하나님 여호와의 성일이니 슬퍼하지 말며 울지 말라” 하였고, 느헤미야는 “여호와로 인하여 기뻐하는 것이 너희의 힘이니라”라고 말했다(느 8:9–10).",
     "refs": [
-      "느 8:1–8"
+      "느 8:1–8",
+      "느 8:9–10"
     ],
     "sources": [
       {
@@ -7403,6 +7478,40 @@
     ]
   },
   {
+    "id": "joseph-death-bones-shechem",
+    "placeId": "egypt",
+    "relatedPlaceIds": [
+      "shechem"
+    ],
+    "collection": "ot",
+    "year": null,
+    "title": "요셉의 죽음과 세겜에 묻힌 뼈",
+    "text": "요셉은 아버지의 가족과 함께 애굽에 거주하여 백십 세를 살며 에브라임의 자손 삼대를 보았다(창 50:22–23). 그는 형제들에게 하나님이 그들을 이 땅에서 인도하여 내사 아브라함과 이삭과 야곱에게 맹세하신 땅에 이르게 하시리라고 말하고, 이스라엘 자손에게 자기 해골을 메고 올라가겠다고 맹세하게 했다(창 50:24–25). 요셉이 백십 세에 죽으매 그들이 그의 몸에 향 재료를 넣고 애굽에서 입관했다(창 50:26). 출애굽 때 모세가 요셉의 유골을 가지고 나갔고(출 13:19), 이스라엘 자손은 그 뼈를 야곱이 하몰의 자손들에게서 산 세겜의 밭에 장사했다(수 24:32).",
+    "refs": [
+      "창 50:22–26",
+      "출 13:19",
+      "수 24:32"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 창세기 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/50?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 요셉",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joseph-son-of-jacob?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "baal-peor",
     "placeId": "shittim",
     "collection": "ot",
@@ -7628,6 +7737,27 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/22?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gideon-ophrah-ephod-death",
+    "placeId": "ophrah",
+    "collection": "ot",
+    "year": null,
+    "title": "오브라의 에봇과 기드온의 죽음",
+    "text": "미디안을 물리친 뒤 이스라엘 사람들이 기드온에게 자기들을 다스려 달라고 하자, 기드온은 “내가 너희를 다스리지 아니하겠고 나의 아들도 너희를 다스리지 아니할 것이요 여호와께서 너희를 다스리시리라”(삿 8:23)라고 대답했다. 그는 탈취한 금 귀고리로 에봇 하나를 만들어 자기의 성읍 오브라에 두었는데, 온 이스라엘이 그것을 음란하게 위하므로 그것이 기드온과 그의 집에 올무가 되었다(삿 8:24–27). 기드온이 사는 사십 년 동안 그 땅이 평온했고(삿 8:28), 그는 나이가 많아 죽어 아비에셀 사람의 오브라에 있는 아버지 요아스의 묘실에 장사되었다(삿 8:32).",
+    "refs": [
+      "삿 8:22–32"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사사기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 기드온 (구약전서)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gideon-old-testament?lang=kor"
       }
     ]
   },

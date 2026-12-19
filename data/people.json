@@ -4,7 +4,8 @@
     "nameKo": "아담",
     "nameEn": "Adam",
     "collections": [
-      "ot"
+      "ot",
+      "history"
     ],
     "aliases": [
       "아담"
@@ -12,7 +13,8 @@
     "summary": "첫 사람. 에덴동산에서 이브와 함께 타락한 뒤 인류의 조상이 되었다.",
     "eventIds": [
       "eden-fall",
-      "cain-and-abel"
+      "cain-and-abel",
+      "adam-ondi-ahman-blessing"
     ],
     "sources": [
       {
@@ -223,6 +225,7 @@
       "isaac-gerar",
       "abraham-burial-birthright",
       "jacob-blessing-isaac",
+      "jacob-leaves-beersheba",
       "jacob-hebron",
       "isaac-born-hagar-sent-away"
     ],
@@ -298,7 +301,8 @@
       "joseph-potiphar-prison",
       "jacob-goshen",
       "jacob-blesses-sons",
-      "jacob-burial-atad"
+      "jacob-burial-atad",
+      "joseph-death-bones-shechem"
     ],
     "journeyIds": [
       "ot-joseph"
@@ -332,6 +336,7 @@
       "aaron-meets-moses",
       "moses-gathers-elders",
       "ten-plagues",
+      "exodus-red-sea",
       "exodus-sinai",
       "exodus-rephidim",
       "golden-calf",
@@ -456,7 +461,8 @@
       "gideon-called",
       "gideon-harod",
       "gideon-moreh",
-      "gideon-pursuit"
+      "gideon-pursuit",
+      "gideon-ophrah-ephod-death"
     ],
     "journeyIds": [
       "ot-gideon"
@@ -530,6 +536,7 @@
       "saul-gilgal-sacrifice",
       "david-anointed",
       "david-flees-to-ramah",
+      "samuel-death-ramah",
       "saul-endor",
       "samuel-mizpeh",
       "samuel-circuit",
@@ -614,6 +621,7 @@
       "davidic-covenant",
       "david-bathsheba",
       "rabbah-taken",
+      "absalom-geshur",
       "threshing-floor-araunah",
       "mephibosheth",
       "absalom-death",
@@ -653,7 +661,8 @@
       "ezion-geber-fleet",
       "solomon-temple",
       "temple-dedication-solomon",
-      "ahijah-torn-garment"
+      "ahijah-torn-garment",
+      "solomon-last-years-death"
     ],
     "sources": [
       {
@@ -718,6 +727,7 @@
       "elijah-elisha-gilgal",
       "elijah-translated",
       "elisha-jericho-waters",
+      "mesha-kir-hareseth",
       "naaman-healed",
       "elisha-dothan",
       "shunammite-woman",
@@ -873,6 +883,7 @@
     "summary": "포로에서 돌아온 유대인들에게 율법을 가르친 제사장이자 서기관.",
     "eventIds": [
       "ezra-departure",
+      "ezra-ahava",
       "ezra-arrival",
       "ezra-mixed-marriages",
       "ezra-water-gate"
@@ -901,6 +912,7 @@
     "eventIds": [
       "nehemiah-susa",
       "nehemiah-jerusalem",
+      "ezra-water-gate",
       "wall-dedication"
     ],
     "journeyIds": [
@@ -924,6 +936,7 @@
     "story": "이삭의 아내이자 에서와 야곱의 어머니. 하란의 우물가에서 아브라함의 종과 그의 낙타들에게 물을 길어 주었고, 그와 함께 가겠느냐는 물음에 “가겠나이다”라고 대답했다(창 24:15–20, 58). 이삭은 그를 아내로 맞아 사랑했으며, 리브가가 임신하지 못하자 이삭이 여호와께 간구했고 여호와께서 들으셔서 그가 임신했다(창 24:67; 25:21).",
     "eventIds": [
       "rebekah-haran-well",
+      "jacob-blessing-isaac",
       "jacob-leaves-beersheba"
     ],
     "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rebekah?lang=kor",
@@ -1008,7 +1021,8 @@
     "eventIds": [
       "moses-in-the-nile",
       "exodus-red-sea",
-      "miriam-hazeroth"
+      "miriam-hazeroth",
+      "waters-of-meribah"
     ],
     "journeyIds": [
       "ot-exodus"
@@ -1252,6 +1266,7 @@
     "aliases": [
       "예수 그리스도",
       "예수",
+      "예수님",
       "그리스도",
       "구주"
     ],
@@ -1261,6 +1276,10 @@
       "flight-to-egypt",
       "shepherds-bethlehem",
       "presentation-simeon-anna",
+      "wise-men",
+      "return-to-nazareth",
+      "jesus-temple-age-twelve",
+      "jesus-returns-nazareth-twelve",
       "mary-magdalene-galilee",
       "baptism-of-jesus",
       "water-into-wine",
@@ -1272,15 +1291,19 @@
       "feeding-five-thousand",
       "syrophoenician-woman",
       "deaf-man-decapolis",
+      "magadan",
       "temptation-in-wilderness",
       "nicodemus",
       "paralytic-capernaum",
       "jairus-daughter",
       "first-disciples-bethabara",
       "noblemans-son",
+      "healing-at-bethesda",
       "centurions-servant",
       "woman-forgiven-simon",
       "peters-mother-in-law",
+      "gerasene-demoniac",
+      "chorazin-rebuked",
       "peters-testimony",
       "transfiguration",
       "sermon-on-the-mount",
@@ -1295,6 +1318,7 @@
       "seventy-sent",
       "rich-young-ruler",
       "woman-taken-in-adultery",
+      "healing-at-siloam",
       "solomons-porch",
       "zacchaeus",
       "anointing-at-bethany",
@@ -1307,6 +1331,7 @@
       "crucifixion",
       "jesus-burial",
       "resurrection",
+      "road-to-emmaus",
       "ascension",
       "lazarus-raised",
       "risen-lord-sea-of-tiberias",
@@ -1361,10 +1386,13 @@
       "flight-to-egypt",
       "shepherds-bethlehem",
       "presentation-simeon-anna",
+      "wise-men",
       "return-to-nazareth",
       "jesus-temple-age-twelve",
+      "jesus-returns-nazareth-twelve",
       "water-into-wine",
-      "crucifixion"
+      "crucifixion",
+      "apostles-and-mary-pray"
     ],
     "journeyIds": [
       "jesus-childhood",
@@ -1418,7 +1446,9 @@
       "flight-to-egypt",
       "shepherds-bethlehem",
       "presentation-simeon-anna",
-      "return-to-nazareth"
+      "return-to-nazareth",
+      "jesus-temple-age-twelve",
+      "jesus-returns-nazareth-twelve"
     ],
     "journeyIds": [
       "jesus-childhood",
@@ -1483,12 +1513,17 @@
       "calling-fishermen",
       "first-disciples-bethabara",
       "peters-mother-in-law",
+      "jairus-daughter",
       "peters-testimony",
       "transfiguration",
       "twelve-called",
       "bread-of-life",
       "walking-on-water",
+      "last-supper",
+      "gethsemane-prayer",
       "jesus-before-caiaphas",
+      "resurrection",
+      "apostles-and-mary-pray",
       "day-of-pentecost",
       "lame-man-beautiful-gate",
       "risen-lord-sea-of-tiberias",
@@ -1502,6 +1537,7 @@
       "peters-vision-joppa",
       "cornelius",
       "james-martyred-peter-freed",
+      "council-of-jerusalem",
       "first-epistle-of-peter",
       "dc-melchizedek-priesthood-restored"
     ],
@@ -1532,8 +1568,11 @@
     "eventIds": [
       "calling-fishermen",
       "peters-mother-in-law",
+      "jairus-daughter",
       "transfiguration",
       "twelve-called",
+      "gethsemane-prayer",
+      "apostles-and-mary-pray",
       "james-martyred-peter-freed",
       "dc-melchizedek-priesthood-restored"
     ],
@@ -1563,8 +1602,12 @@
     "eventIds": [
       "calling-fishermen",
       "peters-mother-in-law",
+      "jairus-daughter",
       "transfiguration",
       "twelve-called",
+      "last-supper",
+      "gethsemane-prayer",
+      "apostles-and-mary-pray",
       "lame-man-beautiful-gate",
       "peter-john-council",
       "simon-magus",
@@ -1602,17 +1645,25 @@
       "paul-in-tarsus",
       "barnabas-brings-saul",
       "paul1-sent-from-antioch",
+      "paul1-seleucia",
+      "paul1-salamis",
       "paul1-paphos",
       "paul1-perga",
       "paul1-antioch-pisidia",
+      "paul1-iconium",
       "paul1-lystra",
       "paul1-derbe",
+      "paul1-return-churches",
+      "paul1-attalia",
+      "paul1-report",
+      "council-of-jerusalem",
       "council-letter-antioch",
       "paul2-departure",
       "paul2-derbe-lystra",
       "paul2-troas-vision",
       "paul2-philippi",
       "paul2-thessalonica",
+      "paul2-berea",
       "paul2-athens",
       "epistles-to-thessalonians",
       "paul2-corinth",
@@ -1638,6 +1689,9 @@
       "paul-voyage-fair-havens",
       "paul-shipwreck-malta",
       "paul-storm-cauda",
+      "paul-voyage-syracuse",
+      "paul-voyage-puteoli",
+      "paul-appii-forum",
       "paul-in-rome",
       "epistle-to-ephesians",
       "epistle-to-philippians",
@@ -1678,8 +1732,15 @@
       "paul-in-tarsus",
       "barnabas-brings-saul",
       "paul1-sent-from-antioch",
+      "paul1-seleucia",
+      "paul1-salamis",
+      "paul1-iconium",
       "paul1-lystra",
       "paul1-derbe",
+      "paul1-return-churches",
+      "paul1-attalia",
+      "paul1-report",
+      "council-of-jerusalem",
       "council-letter-antioch",
       "paul2-departure"
     ],
@@ -1713,6 +1774,7 @@
     "eventIds": [
       "mary-magdalene-galilee",
       "crucifixion",
+      "jesus-burial",
       "resurrection"
     ],
     "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor",
@@ -1810,7 +1872,9 @@
     "summary": "바울의 선교 동반자이자 디모데전후서를 받은 젊은 지도자.",
     "eventIds": [
       "paul2-derbe-lystra",
+      "paul2-berea",
       "epistles-to-thessalonians",
+      "paul2-corinth",
       "epistle-to-philippians",
       "first-epistle-to-timothy",
       "second-epistle-to-timothy"
@@ -1932,7 +1996,8 @@
     "story": "베다니에 살던 나사로와 마리아의 자매. 예수를 자기 집에 영접했고, 준비하는 일로 분주했다(눅 10:38–42). 나사로가 죽은 뒤 예수를 맞으러 나가 “주는 그리스도시요 세상에 오시는 하나님의 아들이신 줄 내가 믿나이다”라고 고백했다(요 11:27).",
     "eventIds": [
       "mary-and-martha",
-      "lazarus-raised"
+      "lazarus-raised",
+      "anointing-at-bethany"
     ],
     "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/martha?lang=kor",
     "sources": [
@@ -2066,6 +2131,7 @@
     "story": "남편 아굴라와 함께 로마에서 떠나 고린도에 온 유대인으로, 생업이 같은 바울과 함께 살며 천막을 만들었다(행 18:2–3). 바울과 함께 배를 타고 에베소로 가서, 요한의 침례만 알던 아볼로를 데려다가 하나님의 도를 더 정확하게 풀어 주었다(행 18:18–26). 바울은 브리스길라(로마서에서는 브리스가)와 아굴라를 자기 목숨을 위하여 목까지 내놓은 동역자라 불렀다(롬 16:3–4).",
     "eventIds": [
       "paul2-corinth",
+      "paul2-ephesus",
       "apollos-ephesus"
     ],
     "journeyIds": [
@@ -2143,6 +2209,7 @@
       "lehi-nahom",
       "bom-lehi-dream",
       "bom-sariah",
+      "lehi-bountiful",
       "bom-lehi-storm-at-sea",
       "bom-first-inheritance",
       "bom-lehi-blessings-death"
@@ -2222,6 +2289,7 @@
       "lehi-nahom",
       "bom-lehi-dream",
       "bom-nephi-laban",
+      "lehi-bountiful",
       "bom-ship-built",
       "bom-lehi-storm-at-sea",
       "bom-land-of-nephi",
@@ -2252,6 +2320,7 @@
     ],
     "summary": "광야에서 태어난 리하이의 아들로, 니파이에게서 판을 받은 선지자.",
     "eventIds": [
+      "bom-lehi-blessings-death",
       "bom-jacob-temple-sermon",
       "bom-sherem"
     ],
@@ -2426,6 +2495,7 @@
       "bom-ammonihah-destroyed",
       "bom-korihor-struck",
       "bom-antionum",
+      "bom-alma-amulek-zoramites",
       "bom-zoramite-converts-jershon",
       "bom-alma-departs"
     ],
@@ -2454,6 +2524,7 @@
     ],
     "summary": "라모나이 왕의 양 떼를 지키며 레이맨인에게 복음을 전한 선교사.",
     "eventIds": [
+      "bom-alma-younger-converted",
       "bom-land-of-ishmael",
       "bom-ammon-waters-of-sebus",
       "bom-ammon-people-wait",
@@ -2485,7 +2556,8 @@
     "eventIds": [
       "bom-ammonihah",
       "bom-ammonihah-martyrs",
-      "bom-land-of-sidom"
+      "bom-land-of-sidom",
+      "bom-alma-amulek-zoramites"
     ],
     "sources": [
       {
@@ -2533,6 +2605,7 @@
     ],
     "summary": "자유의 기치를 세우고 니파이인을 지킨 군대 대장.",
     "eventIds": [
+      "bom-land-of-manti",
       "bom-hill-riplah",
       "bom-title-of-liberty",
       "bom-noah-fort",
@@ -2659,13 +2732,16 @@
     "eventIds": [
       "bom-hill-shim-ammaron",
       "bom-mormon-to-zarahemla",
+      "bom-city-of-angola",
       "bom-land-of-joshua",
       "bom-land-of-jashon",
       "bom-land-of-shem",
       "bom-city-of-desolation",
       "bom-city-of-teancum",
       "bom-hill-shim-mormon",
-      "bom-cumorah-bom"
+      "bom-city-of-jordan",
+      "bom-cumorah-bom",
+      "bom-moroni-alone"
     ],
     "journeyIds": [
       "bom-nephite-retreat"
@@ -2692,6 +2768,7 @@
     ],
     "summary": "몰몬경을 완성해 묻었고, 천사로 조셉 스미스에게 판을 알려 준 선지자.",
     "eventIds": [
+      "bom-cumorah-bom",
       "bom-moroni-alone",
       "js-cumorah-plates",
       "dc-section-2"
@@ -2742,7 +2819,8 @@
     ],
     "summary": "야렛인의 멸망을 지켜보고 그 기록을 남긴 마지막 선지자.",
     "eventIds": [
-      "bom-jaredite-last-war"
+      "bom-jaredite-last-war",
+      "bom-ether-hill-ramah"
     ],
     "sources": [
       {

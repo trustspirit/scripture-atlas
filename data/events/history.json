@@ -13239,5 +13239,35 @@
         "url": "https://www.churchofjesuschrist.org/study/history/topics/american-civil-war?lang=kor"
       }
     ]
+  },
+  {
+    "id": "adam-ondi-ahman-blessing",
+    "placeId": "adam-ondi-ahman",
+    "collection": "history",
+    "year": null,
+    "title": "아담-온다이-아만에서 아담이 후손을 축복함",
+    "text": "아담은 죽기 삼 년 전에 모두 대제사인 셋, 이노스, 게난, 마할랄렐, 야렛, 에녹, 므두셀라를 그의 의로운 나머지 후손들과 함께 아담-온다이-아만의 골짜기에 불러 마지막 축복을 주었다(교성 107:53). 주께서 그들에게 나타나시자 그들은 일어나 아담을 축복하고 그를 미가엘, 왕자, 천사장이라 불렀다(교성 107:54). 아담은 연로하여 허리가 굽었음에도 성신으로 충만하여 마지막 세대에 이르기까지 자기 후손에게 일어날 일을 다 예언했다(교성 107:56). 교리와 성약 116편에서 주께서는 미주리 주 데이비스 군 와이츠페리 근처의 스프링힐을 아담-온다이-아만이라 이름하셨고(교성 116:1), 경전 안내서는 이곳을 아담이 죽기 3년 전에 의로운 자손을 축복한 장소로 설명한다.",
+    "refs": [
+      "교성 107:53–57",
+      "교성 116"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 107편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 116편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/116?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아담-온다이-아만",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/adam-ondi-ahman?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아담",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/adam?lang=kor"
+      }
+    ]
   }
 ]

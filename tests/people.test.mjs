@@ -90,6 +90,12 @@ const UNNAMED = {
     'jesus-temple-age-twelve', // "부모" — Mary is the mother who finds him (Luke 2:48); women.json
     'water-into-wine', // the text names only Christ; Mary is there and speaks (John 2:1–5); women.json
     'crucifixion', // Mary stands by the cross (John 19:25); women.json
+    'jesus-returns-nazareth-twelve', // "부모" — he goes down to Nazareth with them (Luke 2:51)
+  ],
+  'jesus-christ': ['return-to-nazareth'], // "아기" / "그" — Matthew 2:19–23 does not use his name
+  'joseph-husband-of-mary': [
+    'jesus-temple-age-twelve', // "부모" — Joseph is the father who seeks him (Luke 2:48)
+    'jesus-returns-nazareth-twelve', // "부모" (Luke 2:51)
   ],
   'mary-magdalene': ['crucifixion'], // she stands by the cross (John 19:25); women.json
   sariah: ['lehi-jerusalem'], // the family leaving Jerusalem includes Sariah (1 Ne 2:4–5); women.json
@@ -100,7 +106,7 @@ const UNNAMED = {
   'lucy-mack-smith': ['js-birth-sharon'], // her son's birth; she is the mother; women.json
   'eliza-r-snow': ['dc-relief-society-organized'], // she was the first secretary of the Relief Society; women.json
   // people who were only in data/women.json or data/prophets.json until 2026-12-20, tags verified there
-  miriam: ['moses-in-the-nile', 'exodus-red-sea'], // "그의 누이" (Ex 2:4), "아론의 누이 선지자 미리암" (Ex 15:20)
+  miriam: ['moses-in-the-nile'], // "그의 누이" (Ex 2:4)
   samaritan: ['samaritan-woman'], // the woman at the well (John 4)
   'mary-of-bethany': ['mary-and-martha', 'lazarus-raised', 'anointing-at-bethany'], // named 마리아 only (Luke 10; John 11–12)
   'ishmael-daughters': ['lehi-sons-ishmael', 'lehi-nahom', 'bom-lehi-storm-at-sea'], // "이스마엘의 가족" (1 Ne 7; 16; 18)

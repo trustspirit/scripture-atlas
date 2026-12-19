@@ -420,7 +420,7 @@ test('review M1: a step with no place takes the view of the next that has one; a
   const fake = [{ view: 'map' }, { view: 'none' }];
   assert.equal(stepView(fake, 1), 'map');
   // nothing to show at all: the era's view
-  const none = ['adam', 'eve', 'enoch', 'enos', 'ether'];
+  const none = ['eve', 'enoch', 'enos']; // (adam and ether gained placed events in step 3: Adam-ondi-Ahman, the hill Ramah)
   for (const id of none) assert.ok(!hasShownEvent(personStops(idx.byId.get(id), index, sch)), id);
   assert.equal(stepView(personStops(idx.byId.get('enos'), index, sch), 0, idx.byId.get('enos')), 'schematic');
   assert.equal(stepView(personStops(idx.byId.get('ether'), index, sch), 0, idx.byId.get('ether')), 'schematic');
