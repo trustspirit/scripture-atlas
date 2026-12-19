@@ -16,10 +16,77 @@ export const displayName = (p) => (p.qualifierKo ? `${p.nameKo} (${p.qualifierKo
 /** Every word the person goes by in the text: the name, the aliases and the bare names shared with others. */
 export const wordsOf = (p) => [...new Set([p.nameKo, ...(p.aliases || []), ...(p.sharedAliases || [])])].filter(Boolean);
 
+/**
+ * The Presidents of the Church (data/prophets.json) and the women (data/women.json) who are also in
+ * data/people.json, under their people.json id. Listed by hand, not matched by name (「막달라 마리아」 is
+ * 「마리아 (막달라)」 there); tests/people-roster.test.mjs fails when one sharing an English name is missing.
+ */
+export const SAME_PERSON = Object.freeze({
+  'prophet-joseph-smith': 'joseph-smith',
+  'prophet-brigham-young': 'brigham-young',
+  'prophet-john-taylor': 'john-taylor',
+  'prophet-wilford-woodruff': 'wilford-woodruff',
+  'prophet-joseph-f-smith': 'joseph-f-smith',
+  'woman-eve': 'eve',
+  'woman-sarah': 'sarah',
+  'woman-ruth': 'ruth',
+  'woman-esther': 'esther',
+  'woman-mary': 'mary-mother-of-jesus',
+  'woman-mary-magdalene': 'mary-magdalene',
+  'woman-sariah': 'sariah',
+  'woman-lucy-mack-smith': 'lucy-mack-smith',
+  'woman-emma-smith': 'emma-smith',
+  'woman-eliza-r-snow': 'eliza-r-snow',
+});
+
+/** `ids` with `extra` added, each extra dated one before the first dated id of a later year, undated ones last. */
+function unionInTime(ids, extra, yearOf) {
+  const out = [...ids];
+  for (const id of extra) {
+    if (out.includes(id)) continue;
+    const y = yearOf(id);
+    const at = y === null ? -1 : out.findIndex(x => { const yx = yearOf(x); return yx !== null && yx > y; });
+    if (at === -1) out.push(id); else out.splice(at, 0, id);
+  }
+  return out;
+}
+
+/**
+ * One roster: `people` (data/people.json, loaded whole) with `prophets` and `women` (their core items, whose
+ * summary and sources may land later) folded in. New array and objects; the inputs are left as they are. One in
+ * `same` is the people.json person with both sets of events (in time order, by `eventYear(id)` → first year or
+ * null), journeys and sources, and `formerIds` naming the other id; the rest follow every people.json entry,
+ * prophets then women, as people of their era (a President: 교회 역사).
+ */
+export function mergePeople(people, prophets = [], women = [], eventYear = () => null, same = SAME_PERSON) {
+  const list = (people || []).map(p => ({ ...p }));
+  const byId = new Map(list.map(p => [p.id, p]));
+  const extra = [];
+  const fold = (x, collections) => {
+    const to = same[x.id] && byId.get(same[x.id]);
+    if (to) {
+      to.eventIds = unionInTime(to.eventIds || [], x.eventIds || [], eventYear);
+      to.journeyIds = [...new Set([...(to.journeyIds || []), ...(x.journeyIds || [])])];
+      const urls = new Set((to.sources || []).map(s => s.url));
+      to.sources = [...(to.sources || []), ...(x.sources || []).filter(s => !urls.has(s.url))];
+      to.formerIds = [...(to.formerIds || []), x.id];
+      return;
+    }
+    extra.push({
+      id: x.id, nameKo: x.nameKo, nameEn: x.nameEn, collections, aliases: [],
+      eventIds: [...(x.eventIds || [])], journeyIds: [...(x.journeyIds || [])], summary: x.summary, sources: x.sources,
+    });
+  };
+  for (const x of prophets || []) fold(x, ['history']);
+  for (const x of women || []) fold(x, [x.collection]);
+  return [...list, ...extra];
+}
+
 const indexes = new WeakMap();
 /**
  * {list, byId, byEvent} of the loaded file (memoised per file): `byEvent` maps an event id to the people tagged
- * with it, in the file's order. An empty index for a file not loaded (null).
+ * with it, in the file's order. An empty index for a file not loaded (null). A merged person is also found
+ * under each of its `formerIds` (an old #person=prophet-… link).
  */
 export function peopleIndex(list) {
   if (!Array.isArray(list)) return { list: [], byId: new Map(), byEvent: new Map() };
@@ -27,7 +94,8 @@ export function peopleIndex(list) {
   if (!idx) {
     const byEvent = new Map();
     for (const p of list) for (const id of p.eventIds || []) byEvent.set(id, [...(byEvent.get(id) || []), p]);
-    idx = Object.freeze({ list, byId: new Map(list.map(p => [p.id, p])), byEvent });
+    const byId = new Map(list.flatMap(p => [[p.id, p], ...(p.formerIds || []).map(f => [f, p])]));
+    idx = Object.freeze({ list, byId, byEvent });
     indexes.set(list, idx);
   }
   return idx;
