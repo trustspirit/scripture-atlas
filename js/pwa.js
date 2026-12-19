@@ -2,10 +2,12 @@
 // on its own (<script defer>), outside the app's module graph, so it still runs — and can still offer
 // the next release — when an app module fails to load.
 //
-// When a new release has installed and is waiting, a small non-modal bar 「새 버전이 있습니다 · 새로고침」
-// appears in a live region placed right after the top bar (so it comes early in the tab order; focus is
-// not moved). 새로고침 lets the new worker take over and reloads once it controls the page; × hides the bar
-// (the release applies anyway once every window of the app has closed).
+// A new release that has installed and is waiting is applied without a tap wherever nothing is lost by it
+// (owner 2026-12-20): when the app has just opened or come back to the front and nothing has been touched yet, or
+// while it is in the background. The page reloads; where the reader is lives in the URL. While the reader is
+// using it, a small non-modal bar 「새 버전이 있습니다 · 새로고침」 appears in a live region placed right after
+// the top bar (early in the tab order; focus is not moved), and the release is applied the moment the app goes
+// to the background. 새로고침 applies it at once; × hides the bar.
 // Local dev servers (localhost) skip registration unless the URL carries ?sw, so a worker scoped to a
 // server root never captures other projects or serves stale code while editing.
 (function () {
@@ -45,8 +47,13 @@
     bar.style.left = `${Math.round((left + right) / 2)}px`;
   }
 
+  // Touched since the app was opened or last came back to the front: from then on a reload would cost the
+  // reader something (a half-read card, a scroll), so a release waits for the background.
+  let touched = false;
+  for (const t of ['pointerdown', 'keydown', 'wheel']) addEventListener(t, () => { touched = true; }, { capture: true, passive: true });
+
   // One reload, however many ways ask for it: a new release taking over this page (controllerchange), or
-  // 새로고침 when it never takes over.
+  // the fallback when it never takes over.
   let reloading = false;
   const reload = () => { if (!reloading) { reloading = true; location.reload(); } };
   let listening = false;
@@ -55,6 +62,18 @@
     listening = true;
     navigator.serviceWorker.addEventListener('controllerchange', reload);
   };
+
+  /** The waiting release takes over (and the page reloads once it does; after 4 s in any case). */
+  let applied = false;
+  function apply(worker) {
+    if (applied) return;
+    applied = true;
+    reloadOnTakeover();
+    worker.postMessage({ type: 'SKIP_WAITING' });
+    // if the new worker never takes over (it went redundant), a plain reload still recovers
+    setTimeout(reload, 4000);
+  }
+  let pending = null; // a release left waiting behind the bar: applied when the app goes to the background
 
   function showUpdateBar(worker) {
     const host = region();
@@ -71,9 +90,7 @@
     go.textContent = '새로고침';
     go.addEventListener('click', () => {
       go.disabled = true;
-      worker.postMessage({ type: 'SKIP_WAITING' });
-      // if the new worker never takes over (it went redundant), a plain reload still recovers
-      setTimeout(reload, 4000);
+      apply(worker);
     });
     const close = document.createElement('button');
     close.type = 'button';
@@ -103,16 +120,28 @@
       return;
     }
     region();
-    // only an update when a worker already controls this page (the first install is not "new")
-    const waiting = () => { if (reg.waiting && navigator.serviceWorker.controller) showUpdateBar(reg.waiting); };
+    // only an update when a worker already controls this page (the first install is not "new"): applied at once
+    // in the background or before a touch, else behind the bar until the app goes to the background
+    const waiting = () => {
+      if (!reg.waiting || !navigator.serviceWorker.controller) return;
+      if (document.visibilityState === 'hidden' || !touched) { apply(reg.waiting); return; }
+      pending = reg.waiting;
+      showUpdateBar(reg.waiting);
+    };
     waiting();
     reg.addEventListener('updatefound', () => {
       const next = reg.installing;
       if (next) next.addEventListener('statechange', () => { if (next.state === 'installed') waiting(); });
     });
-    // a tab left open for days still hears about a release when it comes back to the front
+    // a tab left open for days still hears about a release when it comes back to the front (untouched again);
+    // one waiting behind the bar is applied as the app goes to the background
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') reg.update().catch(() => {});
+      if (document.visibilityState === 'hidden') {
+        touched = false;
+        if (pending) apply(pending);
+        return;
+      }
+      reg.update().catch(() => {});
     });
   }
 
