@@ -273,6 +273,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   const intro = [];
   // phones: the pending / failed note (with 다시 시도) leads the card, so the half snap shows it (fix-wave m3)
   const pending = detailNote(detail);
+  // an event row opened before its text is in (or when it failed): the note in the row, not an empty row
+  const textPending = () => (detail && detail.status !== 'ready' ? detailNote(detail, '설명을 불러오지 못했습니다') : null);
   if (mobile && pending) intro.push(pending);
   // Info table (d3 「박물관 도록」): 경전 · 사건 연대 · 오늘날 · 위치 — over every scripture, whatever is filtered.
   const every = { collections: new Set(ds.collections.map(c => c.id)), yearRange: null };
@@ -376,7 +378,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         title: r.label, date: r.date, meta: r.note || null, color: histColor, focus: `event:${e.id}`,
         body: r.own ? [
           el('p', { class: 'pc-rev__h', text: e.title.replace(/^교리와 성약 [^—]+— /, '') }),
-          eventTextEl(e, people, pickPerson),
+          eventTextEl(e, people, pickPerson) || textPending(),
           e.refs && e.refs.length > 1 ? el('div', { class: 'pc-refs' }, e.refs.map(x => refEl(x))) : null,
           vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
           relatedPlacesEl(index, e),
@@ -420,7 +422,8 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
         title: e.title, heading: 4, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true, focus: `event:${e.id}`,
         meta: [el('span', { text: col ? col.nameKo : e.collection }), refs ? el('span', { class: 'pc-row__ref', text: ` · ${refs}` }) : null],
         body: [
-          eventTextEl(e, people, pickPerson), // F3: the people's names open the person view
+          // F3: the people's names open the person view; the text not in yet: said in the row itself
+          eventTextEl(e, people, pickPerson) || textPending(),
           kingsStrip(e, { store, events: ds.events }), // F1: who reigned and prophesied then
           e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
           vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,

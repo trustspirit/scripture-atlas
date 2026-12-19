@@ -77,3 +77,20 @@ test('the related events pinned elsewhere have row keys of their own (not their 
   }
   assert.fail('no card with related events');
 });
+
+// An event row opened while the events' text is still on its way (or failed) says so in the row itself — not an
+// empty row under a note at the top of the card (owner report 2026-12-20: 나부's events opened empty).
+test('an open event row with its text not in yet says it is loading, or failed with 다시 시도', () => {
+  const bare = { ...ds, events: ds.events.map(e => (e.placeId === null ? e : { ...e, text: undefined })) };
+  const idx = buildIndex(bare);
+  for (const [status, want] of [['pending', '불러오는 중'], ['failed', '다시 시도']]) {
+    const store = createStore(initialState(bare));
+    const root = document.createElement('div');
+    document.body.replaceChildren(root);
+    renderDetail(root, 'nauvoo-il', bare, idx, store, { sch, detail: { status, retry() {} } });
+    const sec = root.querySelector('section[data-nav="사건"]');
+    const bodies = sec.querySelectorAll('.pc-row__b');
+    assert.ok(bodies.length > 3, 'nauvoo has several events');
+    for (const b of bodies.filter(x => !x.parentElement.closest('.pc-row__b'))) assert.ok(b.textContent.includes(want), `${status}: ${b.textContent.slice(0, 40)}`);
+  }
+});
