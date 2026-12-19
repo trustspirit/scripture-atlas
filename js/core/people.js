@@ -82,6 +82,15 @@ export function mergePeople(people, prophets = [], women = [], eventYear = () =>
   return [...list, ...extra];
 }
 
+/** The first year of the person's first dated event (`index.eventById`), or null. */
+export function firstEventYear(p, index) {
+  for (const id of (p && p.eventIds) || []) {
+    const e = index.eventById.get(id);
+    if (e && Array.isArray(e.year)) return e.year[0];
+  }
+  return null;
+}
+
 /**
  * The 인물 tab's groups, [{id, items}]: each person once, under the first collection of `order` that is theirs
  * and selected (`collections`); one with none selected is left out. Groups in `order`, empty ones dropped;

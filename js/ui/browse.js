@@ -5,7 +5,7 @@
 // the chips, the journey and place lists, and decides what the list shows.
 import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection } from '../core/query.js';
 import { formatYear, rangeLabel } from '../core/commons.js';
-import { el, refEl, moduleNote } from './dom.js';
+import { el, refEl, moduleNote, detailNote } from './dom.js';
 import { lazyModule } from '../core/load.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
@@ -14,6 +14,7 @@ import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { kingsStrip } from './kings.js';
 import { eventTextEl } from './names.js';
+import { peopleRows, firstEventYear, displayName } from '../core/people.js';
 import { relatedPlacesEl } from './related.js';
 import { schTag } from './browse/common.js';
 import { createBoxes } from './browse/boxes.js';
@@ -21,7 +22,7 @@ import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], peopleStatus = () => 'idle', stepBack = () => false, howto = null }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], peopleStatus = () => 'idle', peopleRetry = () => {}, stepBack = () => false, howto = null }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -37,6 +38,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const rail = el('nav', { class: 'rail', 'aria-label': '패널 열기' }, [
     railBtn('여정', 'route', () => act.closePlayer()),
     railBtn('장소', 'pin', () => act.closeJourney('places')),
+    railBtn('인물', 'person', () => act.closeJourney('people')),
     railBtn('연대', 'ruler', () => act.closePlayer()),
   ]);
 
@@ -112,6 +114,32 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const women = womenBox(state);
     if (women) out.push(women);
     return out;
+  }
+
+  // ---------- 인물 tab: the roster (people, prophets, women) by collection, each in time order ----------
+  /** The summary's first sentence, for the row's one line. */
+  const firstSentence = (t) => { const m = String(t || '').match(/^.*?[.다](?=\s|$)/); return m ? m[0] : String(t || ''); };
+  function personItem(p) {
+    const b = el('button', { class: 'item', type: 'button', 'data-person': p.id }, [
+      el('span', { class: 'item__t' }, [el('span', { text: displayName(p) })]),
+      p.summary ? el('span', { class: 'item__m', text: firstSentence(p.summary) }) : null,
+      el('span', { class: 'item__c num', text: `사건 ${(p.eventIds || []).length}` }),
+    ]);
+    b.addEventListener('click', () => act.personFromList(p.id));
+    return b;
+  }
+  function renderPeople(state) {
+    const idx = people();
+    if (!idx) {
+      const status = peopleStatus();
+      return [detailNote({ status: status === 'failed' ? 'failed' : 'pending', retry: peopleRetry }, '인물 목록을 불러오지 못했습니다')];
+    }
+    const groups = peopleRows(idx.list, state.collections, order, (p) => firstEventYear(p, index));
+    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 인물이 없습니다' })];
+    return groups.map(g => el('section', { class: 'grp-sec' }, [
+      groupHead(g.id, colById.get(g.id).nameKo, g.items.length),
+      ...g.items.map(personItem),
+    ]));
   }
 
   function renderPlaces(state) {
@@ -282,6 +310,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       const top = list.scrollTop;
       const searching = !!(state.query || '').trim();
       list.replaceChildren(...(searching ? results.renderResults(state) : state.intro ? renderStart(state)
+        : state.view === 'people' ? renderPeople(state)
         : [rangeNote(state), ...(state.view === 'places' ? renderPlaces(state) : renderJourneys(state))].filter(Boolean)));
       if (searching) results.paintActive(); else results.clear();
       // a new query (or the other tab) starts at the top; anything else keeps the reader's place

@@ -3,6 +3,7 @@ import { svgEl } from './dom.js';
 
 const SHAPES = {
   route: [20, 18, [['circle', { cx: 4, cy: 14, r: 2.6, fill: 'currentColor' }], ['circle', { cx: 16, cy: 4, r: 2.6, fill: 'currentColor' }], ['path', { d: 'M4 14C9 14 9 4 16 4', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.6 }]]],
+  person: [18, 18, [['circle', { cx: 9, cy: 5.5, r: 3.4, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.6 }], ['path', { d: 'M2.5 17c0-3.8 2.9-6.4 6.5-6.4s6.5 2.6 6.5 6.4', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.6 }]]],
   pin: [18, 18, [['circle', { cx: 9, cy: 7, r: 4.6, fill: 'none', stroke: 'currentColor', 'stroke-width': 1.6 }], ['path', { d: 'M9 11.6v6', stroke: 'currentColor', 'stroke-width': 1.6 }]]],
   ruler: [20, 18, [['path', { d: 'M1 13h18M3 9v8M10 9v8M17 9v8', stroke: 'currentColor', 'stroke-width': 1.6, fill: 'none' }]]],
   back: [16, 16, [['path', { d: 'M10 2L4 8l6 6', fill: 'none', stroke: 'currentColor', 'stroke-width': 1.8 }]]],

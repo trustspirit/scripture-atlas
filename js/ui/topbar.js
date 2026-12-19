@@ -4,6 +4,7 @@
 // and journeys) and left from the plate itself (js/ui/schematic.js). Phones (≤ 600px): one 50px row —
 // 「목록」 (the list drawer), the atlas mark and the search box (it takes the row while in use, with 취소).
 import { visibleJourneys, placeCount } from '../core/query.js';
+import { peopleRows, firstEventYear } from '../core/people.js';
 import { el, svgEl } from './dom.js';
 import { isMobile } from '../env.js';
 
@@ -28,8 +29,11 @@ export const MARK = (size = 28) => svg(size, size, '3 3 58 58', [
   ['circle', { cx: 50, cy: 16, r: 5.5, fill: '#b23a2e', stroke: '#FBFBF8', 'stroke-width': 2.2 }],
 ], 'mark');
 
-/** 여정 N / 장소 N view switch. Rendered once in the top bar and once in the mobile sheet. */
-export function modesEl(ds, index, store, cls) {
+/**
+ * 여정 N / 장소 N / 인물 N view switch. Rendered once in the top bar and once in the mobile sheet. `people()`: the
+ * roster's index, null while the people file is not in (its count is left blank).
+ */
+export function modesEl(ds, index, store, cls, { people = () => null } = {}) {
   const { act } = store;
   const btn = (view, label) => {
     const count = el('span', { class: 'modes__num num' });
@@ -39,11 +43,15 @@ export function modesEl(ds, index, store, cls) {
   };
   const j = btn('journeys', '여정');
   const p = btn('places', '장소');
-  const nav = el('nav', { class: `modes ${cls}`, 'aria-label': '보기' }, [j.b, p.b]);
+  const h = btn('people', '인물');
+  const order = ds.collections.map(c => c.id);
+  const nav = el('nav', { class: `modes ${cls}`, 'aria-label': '보기' }, [j.b, p.b, h.b]);
   const render = (s) => {
-    for (const x of [j, p]) x.b.setAttribute('aria-pressed', String(!s.intro && s.view === x.b.dataset.view));
+    for (const x of [j, p, h]) x.b.setAttribute('aria-pressed', String(!s.intro && s.view === x.b.dataset.view));
     j.count.textContent = visibleJourneys(index, ds, s).length;
     p.count.textContent = placeCount(index, ds, s);
+    const idx = people();
+    h.count.textContent = idx ? peopleRows(idx.list, s.collections, order, (x) => firstEventYear(x, index)).reduce((n, g) => n + g.items.length, 0) : '';
   };
   store.subscribe(render);
   render(store.get());
@@ -54,7 +62,7 @@ export function modesEl(ds, index, store, cls) {
  * Top bar: mark + title, view tabs, search, and a slot for the layers button.
  * Returns {search, layersSlot, howtoSlot, listBtn, fold}. `onSearchKey(e)` gets the search box's keys first (↑↓ Enter).
  */
-export function renderTopbar(root, ds, index, store, { onSearchKey = () => false } = {}) {
+export function renderTopbar(root, ds, index, store, { onSearchKey = () => false, people = () => null } = {}) {
   const { act } = store;
   const search = el('input', {
     class: 'search__input', type: 'search', autocomplete: 'off', role: 'combobox', 'aria-autocomplete': 'list',
@@ -110,7 +118,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
       el('h1', { class: 'brand__title', text: '경전 지도' }),
       el('span', { class: 'brand__sub', text: 'Scripture Atlas' }),
     ]),
-    modesEl(ds, index, store, 'modes--top'),
+    modesEl(ds, index, store, 'modes--top', { people }),
     searchBox,
     cancel,
     el('div', { class: 'top__r' }, [howtoSlot, layersSlot]),

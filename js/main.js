@@ -30,7 +30,7 @@ import { mountListDrawer } from './ui/listdrawer.js';
 import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
 import { mountHowTo } from './ui/howto.js';
-import { PEOPLE_FILE, peopleIndex, personStops, stepView } from './core/people.js';
+import { PEOPLE_FILE, peopleIndex, personStops, stepView, mergePeople } from './core/people.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -69,8 +69,24 @@ async function boot() {
   // the search); each landing draws the views that show it again
   const docs = createDocLoader(fetchJson, () => bump());
   const peopleDoc = () => docs.get(PEOPLE_FILE);
-  const people = () => { const d = peopleDoc(); return d.status === 'ready' ? peopleIndex(d.data) : null; };
+  // the 후기의 선지자 / 여성들의 이야기 files: their text lands after the first frame (above the store: people()
+  // runs while it is made)
+  const LIST_FILES = [...DATA_FILES.prophets, ...DATA_FILES.women];
   const stopsMemo = new Map();
+  // one roster: people.json with the prophets and the women folded in (core/people.js mergePeople), made again
+  // when the people file or the prophets' and women's text lands
+  const eventYear = (id) => { const e = index.eventById.get(id); return e && Array.isArray(e.year) ? e.year[0] : null; };
+  let roster = { data: null, done: -1, idx: null };
+  const people = () => {
+    const d = peopleDoc();
+    if (d.status !== 'ready') return null;
+    const done = loader.doneCount(LIST_FILES);
+    if (roster.data !== d.data || roster.done !== done) {
+      if (roster.data !== d.data) stopsMemo.clear();
+      roster = { data: d.data, done, idx: peopleIndex(mergePeople(d.data, ds.prophets, ds.women, eventYear)) };
+    }
+    return roster.idx;
+  };
   /** The person's events in time order with where each is shown (core/people.js personStops); [] while unknown. */
   const personStopsOf = (id) => {
     const idx = people();
@@ -148,7 +164,6 @@ async function boot() {
     const stops = j.stops.map(st => index.placeById.get(st.placeId)).filter(p => p && p.coord);
     return { year: j.year, coords: stops.map(p => p.coord), placeIds: stops.map(p => p.id) };
   };
-  const LIST_FILES = [...DATA_FILES.prophets, ...DATA_FILES.women];
   // {status, key} with no fetch: that starts after the first frame
   const listDetail = () => ({ status: loader.status(LIST_FILES), key: detailKey(LIST_FILES) });
   // the 선지자 / 여성 boxes' note: 다시 시도 fetches the list text again (fix-wave m2)
@@ -207,12 +222,12 @@ async function boot() {
     b.addEventListener('click', () => { if (enterSchematic) enterSchematic({}); });
     return b;
   };
-  const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e) });
+  const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), people });
   const { layersSlot } = top;
   // Phones: the list (tabs, filters, lists, search results) is a drawer from the left over the full map.
   const listDrawer = mountListDrawer({
     stage: $('stage'), topbar: $('topbar'), button: top.listBtn, search: top.search, store,
-    head: [modesEl(ds, index, store, 'modes--drawer'), ...(sch ? [schRowEl('ldr__sch ldr__sch--head')] : [])], onPick: top.fold,
+    head: [modesEl(ds, index, store, 'modes--drawer', { people }), ...(sch ? [schRowEl('ldr__sch ldr__sch--head')] : [])], onPick: top.fold,
   });
   // Back closes the innermost layer (drawer, card, player, journey, schematic), as Esc does
   const back = mountBackStack({ store, index, sch, ctx: surfaceCtx, collectionIds: ds.collections.map(c => c.id) });
@@ -240,7 +255,7 @@ async function boot() {
   });
   browse = renderBrowse($('index'), ds, index, store, {
     map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc,
-    people, personStops: personStopsOf, peopleStatus: () => peopleDoc().status, stepBack: () => back.back(), howto,
+    people, personStops: personStopsOf, peopleStatus: () => peopleDoc().status, peopleRetry: () => docs.ensure(PEOPLE_FILE).catch(() => {}), stepBack: () => back.back(), howto,
   });
   renderRuler($('ruler'), ds, index, store);
   {

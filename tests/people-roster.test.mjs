@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
-import { mergePeople, peopleIndex, peopleRows, SAME_PERSON } from '../js/core/people.js';
+import { mergePeople, peopleIndex, peopleRows, firstEventYear, SAME_PERSON } from '../js/core/people.js';
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../data/${f}`, import.meta.url), 'utf8'));
 const people = read('people.json');
@@ -123,4 +123,11 @@ test('peopleRows: time order within a group, undated last', () => {
 test('peopleRows: counts add up', () => {
   const n = peopleRows(merged, new Set(ORDER), ORDER, firstYear).reduce((s, g) => s + g.items.length, 0);
   assert.equal(n, 119);
+});
+
+test('firstEventYear: the first dated event of the person, else null', () => {
+  const index = { eventById: new Map([['u', { year: null }], ['d', { year: [-600, -590] }]]) };
+  assert.equal(firstEventYear({ eventIds: ['u', 'gone', 'd'] }, index), -600);
+  assert.equal(firstEventYear({ eventIds: ['u'] }, index), null);
+  assert.equal(firstEventYear({}, index), null);
 });
