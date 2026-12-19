@@ -162,6 +162,7 @@
     "eventIds": [
       "ls-birth-mantua",
       "dc-italy-dedicated",
+      "dc-ella-jensen-1891",
       "dc-snow-tithing-st-george"
     ],
     "journeyIds": [
@@ -298,6 +299,7 @@
     "summary": "교육과 가족생활을 강조하고 교회를 세계로 넓혀 미국 밖에 첫 스테이크들이 세워지게 한 회장.",
     "eventIds": [
       "dom-birth-huntsville",
+      "dc-mckay-scotland-1897",
       "dom-swiss-temple"
     ],
     "journeyIds": [
@@ -439,7 +441,8 @@
     "summary": "몰몬경을 날마다 공부하라고 강조했고, 사도로서 제2차 세계 대전 뒤 유럽 구호를 이끈 회장.",
     "eventIds": [
       "etb-birth-whitney",
-      "dc-benson-relief"
+      "dc-benson-relief",
+      "dc-benson-agriculture-1953"
     ],
     "url": "https://www.churchofjesuschrist.org/learn/people/ezra-taft-benson?lang=kor",
     "sources": [
@@ -502,6 +505,7 @@
     "summary": "전 세계를 다니며 성전 건축을 크게 넓히고 교회를 널리 알린 회장.",
     "eventIds": [
       "gbh-birth-slc",
+      "dc-hinckley-british-mission",
       "dc-seoul-temple",
       "dc-nauvoo-temple-rebuilt"
     ],

@@ -115,3 +115,10 @@ test('people: every tagged event names the person (title or text), but for the l
     }
   }
 });
+
+test('people: events about a person are linked to them (audit 2026-12-20)', () => {
+  const byId = new Map(people.map(p => [p.id, p]));
+  for (const [pid, eid] of [['joshua', 'joshua-death'], ['captain-moroni', 'bom-city-of-moroni']]) {
+    assert.ok(byId.get(pid).eventIds.includes(eid), `${pid} ← ${eid}`);
+  }
+});

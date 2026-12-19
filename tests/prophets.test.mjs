@@ -118,3 +118,14 @@ test('on disk: the Joseph Smith life journey shares the family-move legs and lin
   // resolved at load: the Norwich → Palmyra leg is the family move's own route object
   assert.equal(j.stops[2].via, move.stops[2].via);
 });
+
+test('on disk: prophets carry the events about them (audit 2026-12-20)', () => {
+  const { prophets } = loadAllFromDisk('.');
+  const want = {
+    'prophet-david-o-mckay': ['dom-birth-huntsville', 'dc-mckay-scotland-1897', 'dom-swiss-temple'],
+    'prophet-lorenzo-snow': ['ls-birth-mantua', 'dc-italy-dedicated', 'dc-ella-jensen-1891', 'dc-snow-tithing-st-george'],
+    'prophet-ezra-taft-benson': ['etb-birth-whitney', 'dc-benson-relief', 'dc-benson-agriculture-1953'],
+    'prophet-gordon-b-hinckley': ['gbh-birth-slc', 'dc-hinckley-british-mission', 'dc-seoul-temple', 'dc-nauvoo-temple-rebuilt'],
+  };
+  for (const [id, ids] of Object.entries(want)) assert.deepEqual(prophets.find(p => p.id === id).eventIds, ids, id);
+});
