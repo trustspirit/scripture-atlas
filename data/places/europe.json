@@ -2474,5 +2474,39 @@
       "country": "오스트리아",
       "note": "잘츠부르크주."
     }
+  },
+  {
+    "id": "frankfurt-temple",
+    "nameKo": "독일 프랑크푸르트 성전",
+    "nameEn": "Frankfurt Germany Temple",
+    "kind": "temple",
+    "templeId": "frankfurt-germany",
+    "coord": [
+      8.641316,
+      50.258246
+    ],
+    "certainty": "known",
+    "summary": "1987년 에즈라 태프트 벤슨 회장이 헌납한, 독일 헤센주 프리드리히스도르프의 성전.",
+    "background": "독일 헤센주의 프리드리히스도르프에 있다. 교회는 1981년 4월 1일 이 성전의 건축 계획을 발표했고 1985년 7월 1일 기공식을 가졌으며, 성전은 2019년 10월 20일 재헌납되었다.",
+    "sources": [
+      {
+        "label": "교회 · 성전: 독일 프랑크푸르트 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/frankfurt-germany-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 에즈라 태프트 벤슨」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-ezra-taft-benson/historical-summary?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Frankfurt Germany Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/Frankfurt_Germany_Temple"
+      }
+    ],
+    "modern": {
+      "nameKo": "프리드리히스도르프",
+      "nameEn": "Friedrichsdorf",
+      "country": "독일",
+      "note": "헤센주."
+    }
   }
 ]

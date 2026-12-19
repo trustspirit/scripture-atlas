@@ -2337,5 +2337,38 @@
       "country": "뉴질랜드",
       "note": "와이카토 지방 템스-코로만델 구."
     }
+  },
+  {
+    "id": "jinan",
+    "nameKo": "지난",
+    "nameEn": "Jinan",
+    "kind": "city",
+    "coord": [
+      117.0207,
+      36.6702
+    ],
+    "certainty": "known",
+    "summary": "러셀 엠 넬슨 박사가 산둥 의과 대학의 외과 객원 교수로 일한 중국의 도시.",
+    "background": "「교회 회장들의 가르침: 러셀 엠 넬슨」 21장은 산둥 의과 대학이 중국 지난에 있다고 적는다. 같은 책 12장에 따르면 넬슨 박사는 중화인민공화국의 외과 객원 교수로 일할 때 중국에서는 복음에 대해 이야기하는 것이 허락되지 않아 그 규칙을 엄격히 지켰고, 그렇게 여러 번 중국을 오가며 주최 측의 장 정 샹 박사와 각별한 친우가 되었다.",
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 러셀 엠 넬슨」 제21장 “선지자”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-russell-m-nelson/21-prophets?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 러셀 엠 넬슨」 제12장 “예수 그리스도의 복음을 나누는 일”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-russell-m-nelson/12-sharing-the-gospel?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Jinan (영문)",
+        "url": "https://en.wikipedia.org/wiki/Jinan"
+      }
+    ],
+    "modern": {
+      "nameKo": "지난",
+      "nameEn": "Jinan",
+      "country": "중국",
+      "note": "산둥성."
+    }
   }
 ]

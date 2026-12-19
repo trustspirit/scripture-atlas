@@ -68,10 +68,12 @@ test('on the data: a modern ruler range hides the temple-places, so St. George a
     const skip = templeStandIns(visiblePlaces(index, ds, mapFilterState(s)).mapped, s.selectedTempleId);
     return layerTemples(doc, s, { skip }).map(t => t.id);
   };
-  // every scripture on, no range: the seven temple-places are drawn, their temples are not
+  // every scripture on, no range: the temple-places are drawn, their temples are not
   const all = layer(base);
-  for (const id of ['st-george-utah', 'manti-utah', 'idaho-falls-idaho', 'bern-switzerland', 'hamilton-new-zealand', 'manila-philippines', 'jordan-river-utah']) assert.ok(!all.includes(id), id);
-  assert.equal(all.length, doc.temples.length - 7);
+  const standIns = ds.places.filter(p => p.kind === 'temple' && p.templeId && p.coord).map(p => p.templeId);
+  for (const id of ['st-george-utah', 'manti-utah', 'idaho-falls-idaho', 'bern-switzerland', 'hamilton-new-zealand', 'manila-philippines', 'jordan-river-utah']) assert.ok(standIns.includes(id), id);
+  for (const id of standIns) assert.ok(!all.includes(id), id);
+  assert.equal(all.length, doc.temples.length - standIns.length);
   // 1990–2025: the places' events are earlier, so the places go and the temples come back
   const modern = layer({ ...base, yearRange: [1990, 2025] });
   for (const id of ['st-george-utah', 'manti-utah', 'idaho-falls-idaho', 'bern-switzerland', 'hamilton-new-zealand']) assert.ok(modern.includes(id), id);

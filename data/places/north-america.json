@@ -7272,5 +7272,68 @@
       "country": "미국",
       "note": "점은 찰스턴 항구의 섬터 요새. 장소 이름은 「성도들」 2권 20장의 표기 「사우스캐롤라이나주」를 따른다. 교리와 성약 87:1은 「사우스 케롤라이나」, 교리와 성약 130:12는 「사우스캐롤라이나」로 적으며, 인용은 각 본문 그대로 둔다."
     }
+  },
+  {
+    "id": "paradise-ca",
+    "nameKo": "파라다이스",
+    "nameEn": "Paradise, California",
+    "kind": "city",
+    "coord": [
+      -121.62194444,
+      39.75972222
+    ],
+    "certainty": "known",
+    "summary": "2019년 1월 러셀 엠 넬슨 회장 부부가 산불 피해를 입은 성도들을 위로하러 찾은 미국 캘리포니아주의 마을.",
+    "background": "미국 캘리포니아주의 마을이다. 「교회 회장들의 가르침: 러셀 엠 넬슨」 18장은 이곳이 대형 산불로 마을 대부분이 소실된 곳이었으며, 수백 명의 교회 회원들이 화재로 집을 잃었다고 전한다. 넬슨 회장 부부는 그 지역 사람들이 서로를 돕는 모습에서 영감을 얻었다.",
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 러셀 엠 넬슨」 제18장 “예수 그리스도를 통해 얻는 기쁨과 희망”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-russell-m-nelson/18-joy-and-hope-through-jesus-christ?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Paradise, California (영문)",
+        "url": "https://en.wikipedia.org/wiki/Paradise,_California"
+      }
+    ],
+    "modern": {
+      "nameKo": "파라다이스",
+      "nameEn": "Paradise",
+      "country": "미국",
+      "note": "캘리포니아주."
+    }
+  },
+  {
+    "id": "orlando-temple",
+    "nameKo": "플로리다 올랜도 성전",
+    "nameEn": "Orlando Florida Temple",
+    "kind": "temple",
+    "templeId": "orlando-florida",
+    "coord": [
+      -81.509578,
+      28.507348
+    ],
+    "certainty": "known",
+    "summary": "미국 플로리다주 올랜도 서쪽 윈더미어에 있는 성전. 1994년 하워드 더블류 헌터 회장이 헌납했다.",
+    "background": "1991년 4월 6일 건축 계획이 발표되었고 1992년 6월 20일 기공식이 열렸다. 헌터 회장은 교회 회장이 된 뒤 회원들에게 주님의 성전을 회원의 위대한 상징으로 바라보라고 권유했다.",
+    "sources": [
+      {
+        "label": "교회 · 성전: 플로리다 올랜도 성전",
+        "url": "https://www.churchofjesuschrist.org/temples/details/orlando-florida-temple?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 하워드 더블류 헌터」 하워드 더블류 헌터의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-howard-w-hunter/the-life-and-ministry-of-howard-w-hunter?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Orlando Florida Temple (영문)",
+        "url": "https://en.wikipedia.org/wiki/Orlando_Florida_Temple"
+      }
+    ],
+    "modern": {
+      "nameKo": "플로리다 올랜도 성전",
+      "nameEn": "Orlando Florida Temple",
+      "country": "미국",
+      "note": "플로리다주 윈더미어."
+    }
   }
 ]

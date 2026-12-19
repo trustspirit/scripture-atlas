@@ -44,7 +44,7 @@ test('women.json: every entry points at a person and holds nothing else but the 
 
 test('people moved from the groups keep their events, life and text', () => {
   const mckay = byId.get('david-o-mckay');
-  assert.deepEqual(mckay.eventIds, ['dom-birth-huntsville', 'dc-mckay-scotland-1897', 'dom-swiss-temple']);
+  for (const e of ['dom-birth-huntsville', 'dc-mckay-scotland-1897', 'dom-swiss-temple']) assert.ok(mckay.eventIds.includes(e), e);
   assert.deepEqual(mckay.life, [1873, 1970]);
   assert.deepEqual(mckay.collections, ['history']);
   assert.ok(mckay.summary && mckay.url && mckay.sources.length);

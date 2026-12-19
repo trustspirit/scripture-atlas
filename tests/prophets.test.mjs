@@ -136,7 +136,8 @@ test('on disk: prophets carry the events about them (audit 2026-12-20)', () => {
     'ezra-taft-benson': ['etb-birth-whitney', 'dc-benson-relief', 'dc-benson-agriculture-1953'],
     'gordon-b-hinckley': ['gbh-birth-slc', 'dc-hinckley-british-mission', 'dc-seoul-temple', 'dc-nauvoo-temple-rebuilt'],
   };
-  for (const [id, ids] of Object.entries(want)) assert.deepEqual(prophets.find(p => p.id === id).eventIds, ids, id);
+  // each keeps these (step 3 adds more of their life around them)
+  for (const [id, ids] of Object.entries(want)) for (const e of ids) assert.ok(prophets.find(p => p.id === id).eventIds.includes(e), `${id}: ${e}`);
 });
 
 test('a group entry may pick the events its row shows (a subset of the person’s); else the row shows them all', () => {
@@ -157,5 +158,6 @@ test('on disk: the 후기의 선지자 rows show the events picked for them (Jos
   const rows = prophetRows(ds, buildIndex(ds), state());
   const js = rows.find(r => r.prophet.id === 'joseph-smith');
   assert.ok(js.stops.length <= 7, `${js.stops.length} chips`);
-  for (const r of rows) assert.ok(r.stops.length <= 8, `${r.prophet.id}: ${r.stops.length}`);
+  // a life of birth to death is about 8–10 events; more than that is a person's whole list drawn by mistake
+  for (const r of rows) assert.ok(r.stops.length <= 10, `${r.prophet.id}: ${r.stops.length}`);
 });
