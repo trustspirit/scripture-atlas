@@ -8091,6 +8091,107 @@
     ]
   },
   {
+    "id": "gas-manti-marriage",
+    "placeId": "manti-ut",
+    "collection": "history",
+    "year": [
+      1892,
+      1892
+    ],
+    "title": "조지 앨버트 스미스와 루시 우드럽의 결혼",
+    "text": "조지 앨버트 스미스는 1892년 5월 25일 유타 맨타이 성전에서 루시 에밀리 우드럽과 결혼했다. 결혼하고 몇 주 되지 않아 그는 미국 남부에서 선교사로 봉사하러 떠났고, 넉 달 뒤 루시도 선교부에 합류해 두 사람은 1894년까지 그곳에서 봉사했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 조지 앨버트 스미스」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-george-albert-smith/historical-summary?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gas-mexico-1946",
+    "placeId": "mexico-city",
+    "relatedPlaceIds": [
+      "teotihuacan"
+    ],
+    "collection": "history",
+    "year": [
+      1946,
+      1946
+    ],
+    "title": "조지 앨버트 스미스 회장의 멕시코 방문",
+    "text": "1946년 5월 조지 앨버트 스미스는 교회 회장으로는 처음으로 멕시코의 선교부를 둘러보았다. 지난 10년 동안 멕시코의 교회는 주류 성도들과 제3차 협의회에 참여한 약 1,200명으로 나뉘어 있었다. 5월 22일 그는 멕시코 선교부 회장 아르웰 피어스와 함께 테오티우아칸의 태양의 피라미드에 올랐고, 5월 25일 멕시코시티 에르미타 지부에 모인 천 명이 넘는 사람들에게 화합과 재결합을 말했다. 이후 협의회 회원 대부분이 교회로 완전히 돌아오겠다고 약속했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 31장 “올바른 방향”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/31-the-right-track?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 조지 앨버트 스미스」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-george-albert-smith/historical-summary?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gas-this-is-the-place-1947",
+    "placeId": "this-is-the-place",
+    "collection": "history",
+    "year": [
+      1947,
+      1947
+    ],
+    "title": "「바로 이곳이다」 기념비 헌납",
+    "text": "1947년 7월 24일 조지 앨버트 스미스 회장은 개척자들이 솔트레이크밸리에 도착한 지 100주년이 되는 날을 기념하며, 그들이 골짜기에 처음 들어선 협곡 어귀에 세운 「바로 이곳이다」 기념비를 헌납했다. 그는 1930년에 교회 유적지를 찾아 표지를 남기는 유타 개척자 유적 협회를 조직하는 데 참여해 초대 회장을 맡기도 했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 조지 앨버트 스미스」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-george-albert-smith/historical-summary?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gas-los-angeles-1949",
+    "placeId": "los-angeles",
+    "collection": "history",
+    "year": [
+      1949,
+      1949
+    ],
+    "title": "로스앤젤레스에서 앓은 조지 앨버트 스미스 회장",
+    "text": "1949년 1월 조지 앨버트 스미스 회장은 로스앤젤레스 성전 부지를 살펴보러 캘리포니아에 왔다가 오른쪽 관자놀이에 생긴 혈전으로 병석에 누웠다. 그는 바닷가에서 몸을 추스르며 보좌들에게 자신 없이 4월 연차 대회를 열라고 권했지만, 대회 둘째 날 성도들 앞에 서서 “다른 해야 할 일들이 있어서 머물러 있게 되었습니다”라고 말했다. 그는 젊은 시절부터 시력 저하와 심한 피로로 고생했고, 그런 경험 때문에 점자 몰몬경 발행을 주선하는 등 다른 사람의 어려움을 덜어 주는 데 힘을 쏟았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 33장 “하늘 아버지의 손”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/33-our-fathers-hand?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gas-death-1951",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1951,
+      1951
+    ],
+    "title": "조지 앨버트 스미스 회장의 별세",
+    "text": "조지 앨버트 스미스는 교회 회장으로 6년을 봉사한 뒤 81번째 생일인 1951년 4월 4일 솔트레이크시티에서 가족들에게 둘러싸여 세상을 떠났다. 이틀 뒤 연차 대회에서 데이비드 오 맥케이는 “그분은 고귀한 영혼이었으며, 다른 사람들을 행복하게 해 줄 때 가장 행복해하셨습니다”라고 말했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 35장 “우리는 실패할 수 없습니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/35-we-cannot-fail?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 조지 앨버트 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/george-albert-smith?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dom-birth-huntsville",
     "placeId": "huntsville-ut",
     "collection": "history",

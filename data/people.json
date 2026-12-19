@@ -3800,7 +3800,13 @@
     "summary": "제2차 세계 대전 뒤 유럽 구호를 조직하고 국제적 친선을 넓힌 회장.",
     "eventIds": [
       "gas-birth-slc",
-      "gas-truman-europe-relief"
+      "gas-manti-marriage",
+      "dc-idaho-falls-temple",
+      "gas-truman-europe-relief",
+      "gas-mexico-1946",
+      "gas-this-is-the-place-1947",
+      "gas-los-angeles-1949",
+      "gas-death-1951"
     ],
     "url": "https://www.churchofjesuschrist.org/learn/people/george-albert-smith?lang=kor",
     "sources": [
@@ -3811,8 +3817,25 @@
       {
         "label": "교회 · 교회 회장",
         "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 조지 앨버트 스미스」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-george-albert-smith/historical-summary?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 31장 “올바른 방향”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/31-the-right-track?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 33장 “하늘 아버지의 손”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/33-our-fathers-hand?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 35장 “우리는 실패할 수 없습니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/35-we-cannot-fail?lang=kor"
       }
-    ]
+    ],
+    "story": "조지 앨버트 스미스는 1870년 솔트레이크시티에서 사도 존 헨리 스미스의 아들로 태어났다. 열세 살에 의류 공장에서 일을 시작했고, 철도 회사에서 일하다 눈을 영구적으로 다쳤다. 1903년 서른세 살에 십이사도 정원회에 성임되었고, 이듬해 열한 가지 조항으로 된 “개인 신조”를 적어 평생의 지침으로 삼았다. 1909년부터 1912년까지 크게 앓았으며, 1919년부터 1921년까지 유럽 선교부를 감리했고 1921년부터 1935년까지 본부 청남 상호 향상회 회장으로 봉사했다. 1945년 5월 21일 교회 회장으로 성별되어 제2차 세계 대전 뒤 유럽 성도들을 위한 구호를 이끌었다."
   },
   {
     "id": "david-o-mckay",

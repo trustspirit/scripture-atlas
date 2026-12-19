@@ -1295,6 +1295,39 @@
     }
   },
   {
+    "id": "this-is-the-place",
+    "nameKo": "바로 이곳이다 기념비",
+    "nameEn": "This Is the Place Monument",
+    "kind": "site",
+    "coord": [
+      -111.813317,
+      40.753167
+    ],
+    "certainty": "known",
+    "summary": "개척자들이 솔트레이크밸리에 처음 들어선 협곡 어귀에 세운 기념비. 1947년 도착 100주년에 조지 앨버트 스미스 회장이 헌납했다.",
+    "background": "솔트레이크밸리 동쪽, 협곡이 골짜기로 열리는 언덕에 있다. 「성도들」 2권 4장은 1847년 7월 24일 열병을 앓던 브리검 영이 윌포드 우드럽이 모는 마차에서 이 근처의 언덕에 이르러 골짜기를 내려다보고 “충분합니다. 이곳이 바로 그곳입니다. 계속 갑시다.”라고 말했다고 전한다. 기념비의 이름은 이 말에서 왔다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 4장 “열방을 향해 기를 들어 올리고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/04-an-ensign-to-the-nations?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 조지 앨버트 스미스」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-george-albert-smith/historical-summary?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: This Is the Place Monument (영문)",
+        "url": "https://en.wikipedia.org/wiki/This_Is_the_Place_Monument"
+      }
+    ],
+    "modern": {
+      "nameKo": "디스 이즈 더 플레이스 헤리티지 파크",
+      "nameEn": "This Is the Place Heritage Park",
+      "country": "미국",
+      "note": "유타주 솔트레이크시티 동쪽, 이미그레이션 협곡 어귀."
+    }
+  },
+  {
     "id": "new-york-city",
     "nameKo": "뉴욕시",
     "nameEn": "New York City",
