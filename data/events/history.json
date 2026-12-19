@@ -10251,6 +10251,42 @@
     ]
   },
   {
+    "id": "mer-kirtland-book-of-mormon",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1830,
+      1831
+    ],
+    "title": "몰몬경을 빌려 읽은 메리 엘리자베스 롤린스",
+    "text": "선교사들이 처음 오하이오주 커틀랜드를 찾았을 때 열두 살이던 메리 엘리자베스 롤린스는 당시 커틀랜드에 단 한 권뿐이던 아이잭 몰리의 몰몬경을 빌려 밤새 읽었다. 그녀가 읽은 양에 놀란 몰리는 다 읽을 때까지 가지고 있으라고 했고, 메리는 커틀랜드에서 몰몬경을 처음부터 끝까지 읽은 첫 사람이 되었다. 얼마 뒤 조셉 스미스는 메리에게 그 책을 가져도 된다고 말했고, 그해 말 그녀의 가족은 미주리주 인디펜던스로 이사했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「교리와 성약 이야기」: “메리 롤린스와 캐롤라인 롤린스”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-stories-2025/25-mary-and-caroline-rollins?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mer-far-west-1838",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "파웨스트에 남은 메리 엘리자베스 롤린스",
+    "text": "1838년 10월 30일 미주리 민병대가 파웨스트 앞에 진을 치자, 전령이 와서 교회 회원이 아닌 애덤 라이트너와 그의 가족을 안전하게 내보내라는 명령을 전했다. 애덤의 아내는 인디펜던스에서 계명의 책 낱장을 지켜 냈던, 이제 스무 살이 된 메리 엘리자베스 롤린스였다. 여성과 아이들도, 친정 식구들도 함께 떠날 수 없다는 말을 듣자 메리는 “성도들이 죽는 곳에서 저도 함께 죽겠어요.”라며 남기로 했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 30장 “천사처럼 싸우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/30-fight-like-angels?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-day-of-gods-power",
     "placeId": "montrose-ia",
     "collection": "history",
@@ -10776,7 +10812,7 @@
       1907
     ],
     "title": "리드 스무트 청문회",
-    "text": "십이사도 정원회 일원 리드 스무트가 1903년 미국 상원 의원으로 선출되자 그의 자격을 따지는 청문회가 1904년 2월부터 열렸다. 백 명이 넘는 증인이 교회의 신념과 관행을 두고 증언했고, 스무트는 1907년 상원 전체 투표로 자리를 지켜 그 뒤 26년을 더 재임했다.",
+    "text": "십이사도 정원회 일원 리드 스무트가 1903년 미국 상원 의원으로 선출되자 그의 자격을 따지는 청문회가 1904년 2월부터 열렸다. 백 명이 넘는 증인이 교회의 신념과 관행을 두고 증언했고, 스무트는 1907년 상원 전체 투표로 자리를 지켜 그 뒤 26년을 더 재임했다. 1904년 2월 소환된 교회 회장 조셉 에프 스미스도 워싱턴 디시로 가서 3월 2일부터 위원회에 나와 계시와 복수결혼에 관한 질문에 답했다.",
     "refs": [],
     "sources": [
       {
@@ -10790,6 +10826,10 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 3권 9장 “힘겹게 싸우며”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/09-struggle-and-fight?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 에프 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-f-smith?lang=kor"
       }
     ]
   },
@@ -11363,6 +11403,66 @@
       {
         "label": "교회 · 교회 역사가 출판부: Joseph Smith Papers 인물 항목 “John Taylor” (영문)",
         "url": "https://www.josephsmithpapers.org/person/john-taylor"
+      }
+    ]
+  },
+  {
+    "id": "jt-logan-temple-1884",
+    "placeId": "logan-ut",
+    "collection": "history",
+    "year": [
+      1884,
+      1884
+    ],
+    "title": "존 테일러 회장의 로건 성전 헌납",
+    "text": "1884년 5월 존 테일러 회장은 유타 로건 성전을 헌납했다. 이 성전은 유타 북부와 아이다호 남부 성도들의 신앙과 노고로 지어졌고, 새그위치를 비롯한 쇼숀족 성도들도 다른 성도들과 함께 지칠 줄 모르고 일했다. 사도 로렌조 스노우가 헌납식에서 말씀했고, 아나 윗소와 아들 존도 테일러 회장이 성전을 헌납하는 자리에 참석했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 존 테일러」 역사적 사건 요약",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35969_320.pdf"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 34장 “사악한 자들을 조금도 두려워할 것 없으니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/34-nothing-to-fear-from-the-wicked?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 로렌조 스노우의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/the-life-and-ministry-of-lorenzo-snow?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jt-death-kaysville-1887",
+    "placeId": "kaysville-ut",
+    "collection": "history",
+    "year": [
+      1887,
+      1887
+    ],
+    "title": "존 테일러 회장의 별세",
+    "text": "복수결혼 단속이 거세지자 존 테일러 회장은 1885년 2월 1일 마지막 공개 설교를 한 뒤 은신에 들어가, 서한과 믿을 만한 동료들을 통해 교회를 이끌었다. 1887년 7월 18일 하와이에 피해 있던 보좌 조셉 에프 스미스가 케이즈빌의 은신처에 도착해, 제일회장단이 2년 8개월 만에 처음으로 함께 모였다. 존 테일러는 7월 25일 저녁 그 집에서 78세로 평화롭게 세상을 떠났고, 그의 재임 기간에 교회 회원 수는 15만 명을 넘었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 35장 “어려운 시기”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 존 테일러」 역사적 사건 요약",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35969_320.pdf"
+      },
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 존 테일러」 존 테일러의 생애와 성역",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35969_320.pdf"
+      },
+      {
+        "label": "교회 · 교회 회장: 존 테일러",
+        "url": "https://www.churchofjesuschrist.org/learn/people/john-taylor?lang=kor"
       }
     ]
   },
@@ -12385,6 +12485,58 @@
     ]
   },
   {
+    "id": "jfs-cardston-temple-site-1913",
+    "placeId": "cardston-ab",
+    "collection": "history",
+    "year": [
+      1913,
+      1913
+    ],
+    "title": "조셉 에프 스미스 회장의 앨버타 성전 부지 헌납",
+    "text": "1913년 7월 27일 조셉 에프 스미스 회장은 캐나다 앨버타주 카드스턴에서 앨버타 성전 부지를 헌납했다. 그는 성도들이 성전에서 복음을 알지 못하고 죽은 사람들을 위한 구원 의식을 행해야 한다고 가르쳤고, 1917년 4월 연차 대회에서 이 골짜기에 세워진 성전과 다른 땅에 세워지고 있는 성전은 의식을 받지 못하고 죽은 사람들을 위해 특별히 계획되고 건립되었다고 말했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 조셉 에프 스미스」 역사적인 사건 요약",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35744_320.pdf"
+      },
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 조셉 에프 스미스」 46장 “성전 봉사를 통하여 돌아가신 조상들을 구속함”",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35744_320.pdf"
+      }
+    ]
+  },
+  {
+    "id": "jfs-death-1918",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1918,
+      1918
+    ],
+    "title": "조셉 에프 스미스 회장의 별세",
+    "text": "조셉 에프 스미스 회장은 1918년 가을 여러 주 동안 솔트레이크시티의 비하이브 하우스에서 병상에 누워 지냈다. 그는 찾아온 히버 제이 그랜트에게 “이것은 인간의 일이 아니라 주님의 일이라는 것을 항상 기억하십시오.”라고 당부했고, 11월 19일 80세로 폐렴으로 세상을 떠났다. 그의 회장 임기 17년 동안 교회 회원 수는 거의 두 배가 되어 50만 명에 육박했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 13장 “구원의 상속자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/13-heirs-of-salvation?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 조셉 에프 스미스」 역사적인 사건 요약",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35744_320.pdf"
+      },
+      {
+        "label": "교회 · 교회 회장: 조셉 에프 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/joseph-f-smith?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-mary-goble-1856",
     "placeId": "salt-lake-valley",
     "collection": "history",
@@ -12495,6 +12647,118 @@
     ]
   },
   {
+    "id": "ls-kirtland-baptism-1836",
+    "placeId": "kirtland-oh",
+    "collection": "history",
+    "year": [
+      1836,
+      1836
+    ],
+    "title": "로렌조 스노우의 침례",
+    "text": "오벌린 대학에서 공부하던 로렌조 스노우는 1836년 누나 엘리자 알 스노우의 권유로 커틀랜드에 와서 히브리어를 공부했다. 그해 6월 그는 십이사도 정원회 초대 회원인 존 보인턴 장로에게서 침례를 받았고, 두 주쯤 뒤 홀로 기도하다가 하나님이 계시고 조셉이 하나님의 선지자라는 확실한 지식을 얻었다. 12월에는 조셉 스미스 일세에게서 축복사의 축복을 받았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/historical-summary?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 로렌조 스노우의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/the-life-and-ministry-of-lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lorenzo-snow?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ls-brigham-city-1853",
+    "placeId": "brigham-city-ut",
+    "collection": "history",
+    "year": [
+      1853,
+      1853
+    ],
+    "title": "로렌조 스노우와 브리검시티",
+    "text": "1853년 브리검 영 회장은 사도 로렌조 스노우에게 유타 북부 박스엘더 카운티의 작고 정체된 정착지로 가족들을 이끌고 가서 감리하라는 부름을 주었다. 스노우는 헌납의 법 원리에 따라 사람들을 조직했고, 영 회장을 기려 그 도시를 브리검시티라 불렀다. 주민들은 함께 일하며 학교 교육 제도와 공장, 관개 체계, 상업 조직, 연극 모임까지 만들었다. 스노우 가족은 여러 해 동안 이곳에 살았고, 그는 세상을 떠난 뒤 브리검시티의 묘지에 묻혔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/historical-summary?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 로렌조 스노우의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/the-life-and-ministry-of-lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/learn/people/lorenzo-snow?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ls-salt-lake-temple-1898",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1898,
+      1898
+    ],
+    "title": "로렌조 스노우가 솔트레이크 성전에서 받은 응답",
+    "text": "1893년부터 솔트레이크 성전 초대 회장으로 봉사하던 로렌조 스노우는 1898년 9월 2일 윌포드 우드럽 회장이 세상을 떠났다는 소식을 브리검시티에서 듣고 기차로 솔트레이크시티에 왔다. 교회를 이끌 책임에 압도된 그는 솔트레이크 성전에서 기도했고, 주님은 즉시 제일회장단을 재조직하라고 그에게 알려 주셨다. 그는 9월 13일 사도들이 그를 교회 회장으로 지지한 뒤에야 이 경험을 이야기했다. 훗날 손녀 앨리 폰드는 그날 밤 성전에서 예수 그리스도께서 그에게 나타나셨다고 할아버지가 말했다고 전했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 5장 “필수적인 준비 사항”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/historical-summary?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 로렌조 스노우의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/the-life-and-ministry-of-lorenzo-snow?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ls-death-1901",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1901,
+      1901
+    ],
+    "title": "로렌조 스노우 회장의 별세",
+    "text": "1901년 10월 6일 로렌조 스노우 회장은 며칠째 심하게 앓으면서도 연차 대회 마지막 모임에서 짧은 말씀을 전했다. 나흘 뒤인 10월 10일 그는 솔트레이크시티에서 87세에 폐렴으로 세상을 떠났다. 솔트레이크 태버내클에서 열린 장례식에서 조셉 에프 스미스는 선지자 조셉을 제외하면 그보다 더 강하고 분명하게 예수 그리스도를 간증한 사람은 없다고 생각한다며 그를 기렸다. 그는 정든 브리검시티의 묘지에 묻혔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 로렌조 스노우의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/the-life-and-ministry-of-lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 7장 “심문 대상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/07-on-trial?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/learn/people/lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/historical-summary?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-mary-whitmer-plates-1829",
     "placeId": "fayette-ny",
     "collection": "history",
@@ -12521,6 +12785,42 @@
     ]
   },
   {
+    "id": "mw-thankful-pratt-1830",
+    "placeId": "fayette-ny",
+    "collection": "history",
+    "year": [
+      1830,
+      1830
+    ],
+    "title": "팔리 프랫의 아내를 맞아들인 메리 휘트머",
+    "text": "1830년 주님께서 올리버 카우드리와 함께 피터 휘트머 이세, 지바 피터슨, 팔리 프랫을 서부의 아메리칸 인디언에게 복음을 전하는 선교 사업으로 부르시자, 에머와 몇몇 여성들은 선교사들이 입을 옷을 지었다. 팔리는 아내 생크풀과 함께 페이에트로 돌아왔다가 서부로 떠났고, 생크풀은 자신을 기쁘게 맞아 준 메리 휘트머의 집에 들어가 살았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mw-whitmer-settlement-1833",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "휘트머 정착지를 덮친 폭도",
+    "text": "1833년 10월 26일 인디펜던스 주민 50명 이상이 성도들을 잭슨 군에서 몰아내자는 투표를 하려고 모였고, 닷새 뒤 해 질 무렵 휘트머 정착지의 성도들에게 무장한 폭도가 몰려온다는 소식이 전해졌다. 그날 밤 폭도들은 정착지의 통나무집들을 부수었고, 많은 회원이 숨어 있던 피터와 메리 휘트머의 집 문을 부수고 들어가 형제들을 끌어내어 몽둥이와 채찍으로 때렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 17장 “폭도들에게 목숨을 잃을지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/17-though-the-mob-kill-us?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-zina-relief-society-1889",
     "placeId": "salt-lake-valley",
     "collection": "history",
@@ -12535,6 +12835,104 @@
       {
         "label": "교회 · 교회 역사 주제: 지나 다이앤서 헌팅턴 영",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zina-commerce-1839",
+    "placeId": "nauvoo-il",
+    "collection": "history",
+    "year": [
+      1839,
+      1839
+    ],
+    "title": "커머스에서 어머니를 여읜 지나 다이앤서 헌팅턴",
+    "text": "1839년 커머스와 몬트로즈에 말라리아가 번지자, 열여덟 살의 지나 다이앤서 헌팅턴(훗날의 지나 다이앤서 헌팅턴 영)은 날마다 어머니를 보살폈으나 곧 온 가족이 병으로 쓰러졌다. 어머니는 부활을 간증하고 숨을 거두었고, 조셉 스미스는 이 가족을 계속 보살폈다. 저세상에서 어머니를 알아볼 수 있겠느냐는 지나의 물음에 조셉은 그렇다고 답하며, 하늘 아버지의 아내이신 영원한 어머니도 만나 알게 될 것이라고 가르쳤다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zina-laie-1879",
+    "placeId": "laie-hi",
+    "collection": "history",
+    "year": [
+      1879,
+      1879
+    ],
+    "title": "지나 다이앤서 헌팅턴 영의 라이에 방문",
+    "text": "1879년 지나 다이앤서 헌팅턴 영은 브리검 영의 딸 수지 영과 함께 하와이의 상호부조회들을 방문하러 호놀룰루에서 오아후섬의 산맥을 넘어 라이에로 갔다. 성도들은 현수막과 음악, 춤으로 두 사람을 맞았고, 지나는 두 달 동안 머물며 상호부조회와 젊은 여성들을 자주 만났다. 8월 29일에는 라이에 성도들과 함께 브리검 영의 사망 2주기 추모 행사를 열었고, 그 주 일요일 서른 명의 회원으로 새 상호부조회를 조직하는 일을 도왔다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zina-cardston-1888",
+    "placeId": "cardston-ab",
+    "collection": "history",
+    "year": [
+      1888,
+      1888
+    ],
+    "title": "카드스턴의 딸을 찾아간 지나 다이앤서 헌팅턴 영",
+    "text": "1888년 4월 본부 상호부조회 회장으로 지지받은 직후, 지나 다이앤서 헌팅턴 영은 출산을 앞둔 외동딸 지나 프레센디아 카드를 만나러 캐나다의 새 정착촌 카드스턴으로 갔다. 그녀는 석 달 동안 머물며 상호부조회 자매들을 정기적으로 만났고, 6월 11일에는 여성들에게 카드스턴은 하나님께서 성도들을 위해 따로 예비해 두신 땅이라고 말했다. 이튿날 진통을 시작한 딸 곁을 산파이자 어머니로서 지켰고, 딸은 첫 딸을 낳았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 37장 “은혜의 보좌를 향하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/37-to-the-throne-of-grace?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zina-slc-temple-1893",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1893,
+      1893
+    ],
+    "title": "솔트레이크 성전 헌납과 지나 다이앤서 헌팅턴 영",
+    "text": "솔트레이크시티의 엔다우먼트 하우스와 세인트조지, 로건, 맨타이 성전에서 봉사해 온 본부 상호부조회 회장 지나 다이앤서 헌팅턴 영은 1893년 솔트레이크 성전이 헌납되자 이 성전에서 일하는 모든 여성 의식 봉사자들을 관리하게 되었다. 헌납식 첫 모임 다음 날 저녁, 그녀는 회중으로 가득 찬 상호부조회 대회에서 “지금까지 이스라엘에 이런 날은 없었습니다. 주님의 일은 오늘부터 더 빠르게 진전될 것입니다.”라고 간증했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 44장 “복된 평화”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/44-blessed-peace?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 지나 다이앤서 헌팅턴 영",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zina-chicago-1893",
+    "placeId": "chicago",
+    "collection": "history",
+    "year": [
+      1893,
+      1893
+    ],
+    "title": "시카고 만국박람회로 간 지나 다이앤서 헌팅턴 영",
+    "text": "1893년 봄 솔트레이크 성전 헌납식이 끝난 뒤, 지나 다이앤서 헌팅턴 영과 에멀라인 웰스는 시카고 만국박람회에서 열리는 여성 협의회에 참석하려고 5월 10일 기차로 시카고를 향해 떠났다. 상호부조회와 젊은 여성 상호향상회 지도자들은 이 박람회를 교회의 입장을 대변하고 세계 각지에서 온 영향력 있는 여성들을 만날 기회로 여겼다. 지나는 훗날 에멀라인에게 미래의 많은 사람이 그들 세대 여성들 덕분에 하나님을 찬양할 수 있기를 바란다고 말했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 44장 “복된 평화”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/44-blessed-peace?lang=kor"
       }
     ]
   },

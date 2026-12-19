@@ -76,15 +76,15 @@ test('per-section events leave the event list; narrative events with received st
   assert.ok(!isSectionEvent({ id: 'dc-section-4' })); // no received: not one of ours
   const ds = loadAllFromDisk('.');
   const at = (id) => ds.events.filter(e => e.placeId === id);
-  // Kirtland's 경전 사건 is back to its narrative events (7, + the Twelve's 1835 organization from Task 34, + Emma's hymnbook, Eliza R. Snow and Mary Fielding's marriage from Task 35, + the 1835 papyri and the 2024 temple transfer from Task 45, + the 1835 Doctrine and Covenants from Task 50); Harmony 3 (+ Emma's birth, Task 35, + the Melchizedek Priesthood, Task 45), Hiram 2, Fayette 4 (+ the Three Witnesses, Task 45, + Mary Whitmer seeing the plates, Task 56)
+  // Kirtland's 경전 사건 is back to its narrative events (7, + the Twelve's 1835 organization from Task 34, + Emma's hymnbook, Eliza R. Snow and Mary Fielding's marriage from Task 35, + the 1835 papyri and the 2024 temple transfer from Task 45, + the 1835 Doctrine and Covenants from Task 50); Harmony 3 (+ Emma's birth, Task 35, + the Melchizedek Priesthood, Task 45), Hiram 2, Fayette 4 (+ the Three Witnesses, Task 45, + Mary Whitmer seeing the plates, Task 56, + her taking in Thankful Pratt and Mary Elizabeth Rollins reading the Book of Mormon at Kirtland, step 3)
   // (Task 66: the four temple events moved to the 커틀랜드 성전 place, where they happened)
   assert.deepEqual(narrativeEvents(at('kirtland-oh')).map(e => e.id).sort(), [
     'dc-abraham-papyri-1835', 'dc-doctrine-covenants-1835', 'dc-kirtland-headquarters', 'dc-kirtland-safety-society',
-    'dc-lamanite-kirtland', 'dc-school-of-prophets', 'eliza-kirtland', 'emma-hymnbook-kirtland',
-    'mfs-kirtland-marriage', 'twelve-organized-1835']);
+    'dc-lamanite-kirtland', 'dc-school-of-prophets', 'eliza-kirtland', 'emma-hymnbook-kirtland', 'ls-kirtland-baptism-1836',
+    'mer-kirtland-book-of-mormon', 'mfs-kirtland-marriage', 'twelve-organized-1835']);
   assert.deepEqual(narrativeEvents(at('kirtland-temple')).map(e => e.id).sort(), [
     'dc-kirtland-temple-dedication', 'dc-kirtland-temple-keys', 'dc-kirtland-temple-transfer-2024', 'dc-kirtland-temple-vision-137']);
-  for (const [id, n] of [['harmony-pa', 5], ['hiram-oh', 2], ['fayette-ny', 6]]) assert.equal(narrativeEvents(at(id)).length, n, id);
+  for (const [id, n] of [['harmony-pa', 5], ['hiram-oh', 2], ['fayette-ny', 7]]) assert.equal(narrativeEvents(at(id)).length, n, id);
   // every per-section event is the `own` event of each row it records, and nowhere else
   const sectionEvents = ds.events.filter(isSectionEvent);
   assert.equal(sectionEvents.length, 103);

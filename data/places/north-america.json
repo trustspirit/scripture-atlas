@@ -7335,5 +7335,42 @@
       "country": "미국",
       "note": "플로리다주 윈더미어."
     }
+  },
+  {
+    "id": "kaysville-ut",
+    "nameKo": "케이즈빌",
+    "nameEn": "Kaysville, Utah",
+    "kind": "city",
+    "coord": [
+      -111.93611111,
+      41.03305556
+    ],
+    "certainty": "known",
+    "summary": "1887년 7월 25일 존 테일러 회장이 은신 중에 세상을 떠난 유타 북부의 마을.",
+    "background": "솔트레이크시티에서 북쪽으로 32킬로미터가량 떨어진 유타의 마을이다. 「교회 대관장들의 가르침: 존 테일러」는 테일러 회장이 1885년 2월부터 세상을 떠날 때까지 유타의 여러 지역에 은신해 있었다고 전하며, 「성도들」 2권 35장에 따르면 그는 생애 마지막 여섯 달 동안 보좌 조지 큐 캐넌과 함께 이 마을의 외딴집에서 한 가족과 지냈다.",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 35장 “어려운 시기”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 존 테일러」 존 테일러의 생애와 성역",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35969_320.pdf"
+      },
+      {
+        "label": "교회 · 교회 회장: 존 테일러",
+        "url": "https://www.churchofjesuschrist.org/learn/people/john-taylor?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikipedia: Kaysville, Utah (영문)",
+        "url": "https://en.wikipedia.org/wiki/Kaysville,_Utah"
+      }
+    ],
+    "modern": {
+      "nameKo": "케이스빌",
+      "nameEn": "Kaysville",
+      "country": "미국",
+      "note": "유타주 데이비스군."
+    }
   }
 ]

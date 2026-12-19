@@ -3572,7 +3572,9 @@
       "dc-liverpool-arrivals",
       "dc-carthage-martyrdom",
       "dc-taylor-france-1850",
-      "dc-colonia-juarez"
+      "jt-logan-temple-1884",
+      "dc-colonia-juarez",
+      "jt-death-kaysville-1887"
     ],
     "journeyIds": [
       "dc-twelve-british-mission"
@@ -3590,8 +3592,25 @@
       {
         "label": "교회 · 교회 회장",
         "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 존 테일러」 역사적 사건 요약",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35969_320.pdf"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 존 테일러",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/john-taylor?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 35장 “어려운 시기”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/35-a-day-of-trial?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
       }
-    ]
+    ],
+    "story": "존 테일러는 1808년 영국 웨스트모어랜드 밀른소프에서 태어나 1832년 캐나다 토론토로 이주했고, 감리교 설교자로 일하다 1836년 아내 레오노라와 함께 교회에 들어왔다. 1838년 12월 19일 미주리주 파웨스트에서 사도로 성임되었고, 나부에서 『타임즈 앤드 시즌스』 등 교회 신문을 편집했다. 1877년 브리검 영이 세상을 떠난 뒤 3년 동안 십이사도 정원회 회장으로 교회를 이끌며 초등회 조직의 신설을 승인했고, 1880년 10월 10일 교회 회장으로 지지되었다. 회장으로서 그는 교회 조직 50주년을 맞아 가난한 성도들의 빚을 덜어 주었고, 값진 진주를 경전으로 채택하는 일을 감독했다."
   },
   {
     "id": "wilford-woodruff",
@@ -3697,9 +3716,12 @@
       "jfs-birth-far-west",
       "mfs-oxen-1848",
       "dc-cowdery-death-1850",
+      "dc-reed-smoot-hearings",
       "jfs-sharon-monument",
+      "jfs-cardston-temple-site-1913",
       "dc-laie-temple",
-      "dc-redemption-of-dead-vision"
+      "dc-redemption-of-dead-vision",
+      "jfs-death-1918"
     ],
     "journeyIds": [
       "dc-jfs-hawaii-mission-1854",
@@ -3718,8 +3740,29 @@
       {
         "label": "교회 · 교회 회장",
         "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 대관장들의 가르침: 조셉 에프 스미스」 역사적인 사건 요약",
+        "url": "https://kr.churchofjesuschrist.org/bc/content/cp/Korea/manuals/prophets/35744_320.pdf"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 에프 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-f-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 7장 “심문 대상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/07-on-trial?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 13장 “구원의 상속자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/13-heirs-of-salvation?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 14장 “빛과 희망의 샘”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/14-fountains-of-light-and-hope?lang=kor"
       }
-    ]
+    ],
+    "story": "조셉 에프 스미스는 다섯 살에 아버지 하이럼 스미스를, 열세 살에 어머니 메리 필딩 스미스를 잃었다. 열다섯 살 때부터 샌드위치 제도(하와이)에서 선교사로 봉사했고, 1860년부터 1863년까지 영국에서 선교했으며, 1865년부터 유타 준주 의회에서도 일했다. 1866년 7월 1일 사도로 성임되어 브리검 영의 보좌로 부름받았고, 이후 존 테일러와 윌포드 우드럽, 로렌조 스노우의 보좌로도 봉사했다. 1901년 10월 17일 교회 회장이 되어 신권 정원회 조직을 개편하고, 1915년 가정의 밤을 시작했으며 세미나리 프로그램을 열었다."
   },
   {
     "id": "lorenzo-snow",
@@ -3736,9 +3779,14 @@
     "summary": "십일조를 강조해 교회 재정을 안정시키고 선교 사업을 넓힌 회장.",
     "eventIds": [
       "ls-birth-mantua",
+      "ls-kirtland-baptism-1836",
       "dc-italy-dedicated",
+      "ls-brigham-city-1853",
+      "dc-manti-temple-dedication",
       "dc-ella-jensen-1891",
-      "dc-snow-tithing-st-george"
+      "ls-salt-lake-temple-1898",
+      "dc-snow-tithing-st-george",
+      "ls-death-1901"
     ],
     "journeyIds": [
       "dc-snow-italy-mission-1850"
@@ -3752,8 +3800,29 @@
       {
         "label": "교회 · 교회 회장",
         "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 역사적 사건 요약",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/historical-summary?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 로렌조 스노우」 로렌조 스노우의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-lorenzo-snow/the-life-and-ministry-of-lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 5장 “필수적인 준비 사항”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/05-an-essential-preparation?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 7장 “심문 대상”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/07-on-trial?lang=kor"
       }
-    ]
+    ],
+    "story": "로렌조 스노우는 1814년 오하이오주 맨추아에서 태어나 오벌린 대학에서 공부했고, 1836년 커틀랜드에서 교회에 들어왔다. 1840년부터 영국에서 선교하며 런던과 주변 지역을 감리했고, 1843년 250명의 개종자와 함께 나부로 돌아왔다. 1849년 2월 12일 솔트레이크시티에서 사도로 성임되었으며, 1886년 3월부터 1887년 2월까지 복수결혼 실행을 이유로 투옥되었다. 1889년 십이사도 정원회 회장으로 지지되었고 1893년부터 솔트레이크 성전 초대 회장으로 봉사했다. 1898년 9월 13일 교회 회장이 되어 십일조를 강조하며 교회 재정을 안정시키고 선교 사업을 넓혔다."
   },
   {
     "id": "heber-j-grant",
@@ -4420,7 +4489,9 @@
     "aliases": [],
     "story": "뉴욕주 페이에트의 피터 휘트머 일세의 아내로, 1829년 조셉 스미스와 에머, 올리버 카우드리가 몰몬경 번역을 마치러 왔을 때 여덟 자녀에 세 손님까지 돌보았다. 교회 자료는 하늘의 사자가 그녀에게 금판을 보여 주며 위로했다고 전한다. 그녀는 이 일을 기록으로 남기지 않았지만 자녀와 손주들에게 이야기했다.",
     "eventIds": [
-      "dc-mary-whitmer-plates-1829"
+      "dc-mary-whitmer-plates-1829",
+      "mw-thankful-pratt-1830",
+      "mw-whitmer-settlement-1833"
     ],
     "url": "https://www.churchofjesuschrist.org/study/liahona/2024/06/digital-only/witnesses-of-the-gold-plates-of-the-book-of-mormon?lang=kor",
     "sources": [
@@ -4431,6 +4502,14 @@
       {
         "label": "교회 · 「청소년의 힘을 위하여」 2024년 1월: “조셉 스미스 외에 누가 또 금판을 보았을까?”",
         "url": "https://www.churchofjesuschrist.org/study/ftsoy/2024/01/questions-and-answers/18-who-saw-the-gold-plates-besides-joseph-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 17장 “폭도들에게 목숨을 잃을지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/17-though-the-mob-kill-us?lang=kor"
       }
     ],
     "nameRefs": [
@@ -4528,7 +4607,9 @@
     "aliases": [],
     "story": "1833년 7월 인디펜던스에서 폭도들이 인쇄소를 부수고 「계명의 책」 인쇄물을 길에 내던질 때, 열다섯 살 메리는 동생 캐롤린과 함께 낱장을 주워 안고 옥수수밭으로 달아났다. 메리는 삼촌 시드니 길버트의 집에서 교회 지도자들이 그 계명을 읽고 토론하는 것을 들은 적이 있어 그 가치를 알고 있었다. 이렇게 구한 페이지로 몇 권의 미완본이 엮였다.",
     "eventIds": [
-      "dc-book-of-commandments-press"
+      "mer-kirtland-book-of-mormon",
+      "dc-book-of-commandments-press",
+      "mer-far-west-1838"
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor",
     "sources": [
@@ -4539,6 +4620,14 @@
       {
         "label": "교회 · 교회 역사 주제: 계명의 책",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/book-of-commandments?lang=kor"
+      },
+      {
+        "label": "교회 · 「교리와 성약 이야기」: “메리 롤린스와 캐롤라인 롤린스”",
+        "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-stories-2025/25-mary-and-caroline-rollins?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 30장 “천사처럼 싸우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/30-fight-like-angels?lang=kor"
       }
     ],
     "nameRefs": [
@@ -4636,15 +4725,40 @@
       1821,
       1901
     ],
-    "story": "1835년 가족과 함께 교회에 들어와 커틀랜드, 미주리, 나부를 거쳐 유타까지 걸어간 개척자다. 1860년대부터 엘리자 알 스노우를 도와 상호부조회들을 조직했고, 1888년 제3대 본부 상호부조회 회장이 되어 이듬해 첫 상호부조회 대회를 감리했다. 동정과 부드러움으로 사람들을 돌보아 “지나, 위로하는 자”로 알려졌다.",
+    "story": "1835년 가족과 함께 교회에 들어와 커틀랜드, 미주리, 나부를 거쳐 유타까지 걸어간 개척자다. 1860년대부터 엘리자 알 스노우를 도와 상호부조회들을 조직했고, 1888년 제3대 본부 상호부조회 회장이 되어 이듬해 첫 상호부조회 대회를 감리했다. 동정과 부드러움으로 사람들을 돌보아 “지나, 위로하는 자”로 알려졌다. 솔트레이크시티에서는 조산술을 공부해 데저렛 병원 이사회에서 활동했고, 1876년 데저렛 실크협회의 회장이 되었으며, 1901년 8월 28일에 세상을 떠났다.",
     "eventIds": [
-      "dc-zina-relief-society-1889"
+      "zina-commerce-1839",
+      "zina-laie-1879",
+      "zina-cardston-1888",
+      "dc-zina-relief-society-1889",
+      "zina-slc-temple-1893",
+      "zina-chicago-1893"
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor",
     "sources": [
       {
         "label": "교회 · 교회 역사 주제: 지나 다이앤서 헌팅턴 영",
         "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 31장 “부서진 삶의 파편들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/31-the-shattered-threads-of-life?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 36장 “이 세상의 약한 자”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/36-the-weak-thing-of-this-world?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 37장 “은혜의 보좌를 향하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/37-to-the-throne-of-grace?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 44장 “복된 평화”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/44-blessed-peace?lang=kor"
       }
     ],
     "nameRefs": [
