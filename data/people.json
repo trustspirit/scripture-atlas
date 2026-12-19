@@ -2530,7 +2530,8 @@
       "bom-ammon-people-wait",
       "bom-middoni-prison",
       "bom-lamoni-converted",
-      "bom-anti-nephi-lehi-cities"
+      "bom-anti-nephi-lehi-cities",
+      "bom-antionum"
     ],
     "journeyIds": [
       "bom-sons-mission"
@@ -2557,6 +2558,7 @@
       "bom-ammonihah",
       "bom-ammonihah-martyrs",
       "bom-land-of-sidom",
+      "bom-antionum",
       "bom-alma-amulek-zoramites"
     ],
     "sources": [
@@ -4907,6 +4909,1147 @@
     "nameRefs": [
       {
         "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ahab",
+    "nameKo": "아합",
+    "nameEn": "Ahab",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "아합",
+      "아합 왕"
+    ],
+    "summary": "이세벨과 결혼해 바알 숭배를 들여온 북이스라엘의 왕.",
+    "eventIds": [
+      "samaria-founded",
+      "elijah-carmel",
+      "elijah-jezreel",
+      "naboth-vineyard",
+      "ahab-ramoth-gilead"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 아합",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ahab?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "cornelius",
+    "nameKo": "고넬료",
+    "nameEn": "Cornelius",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "고넬료",
+      "백부장 고넬료"
+    ],
+    "summary": "베드로에게 침례를 받은 가이사랴의 이방인 백부장.",
+    "eventIds": [
+      "peters-vision-joppa",
+      "cornelius"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 고넬료",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cornelius?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "eli",
+    "nameKo": "엘리",
+    "nameEn": "Eli",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "엘리",
+      "제사장 엘리"
+    ],
+    "summary": "실로의 제사장으로, 어린 사무엘에게 주의 음성에 대답하는 법을 가르쳤다.",
+    "eventIds": [
+      "hannah-prays-shiloh",
+      "samuel-called-shiloh",
+      "ark-captured"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 엘리",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/eli?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "esau",
+    "nameKo": "에서",
+    "nameEn": "Esau",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "summary": "팥죽 한 그릇에 장자의 명분을 판 이삭의 맏아들, 야곱의 쌍둥이 형.",
+    "eventIds": [
+      "abraham-burial-birthright",
+      "jacob-blessing-isaac",
+      "jacob-leaves-beersheba",
+      "jacob-penuel",
+      "jacob-hebron"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 에서",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esau?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ezekiel",
+    "nameKo": "에스겔",
+    "nameEn": "Ezekiel",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "에스겔"
+    ],
+    "summary": "바벨론 포로 가운데서 마른 뼈 골짜기의 시현을 본 선지자.",
+    "eventIds": [
+      "exile-chebar",
+      "valley-of-dry-bones",
+      "ezekiel-river"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 에스겔",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ezekiel?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hagar",
+    "nameKo": "하갈",
+    "nameEn": "Hagar",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "하갈",
+      "여종 하갈"
+    ],
+    "summary": "사라의 애굽인 여종으로, 아브라함에게서 이스마엘을 낳았다.",
+    "eventIds": [
+      "hagar-spring-shur",
+      "isaac-born-hagar-sent-away"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 하갈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hagar?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hezekiah",
+    "nameKo": "히스기야",
+    "nameEn": "Hezekiah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "히스기야"
+    ],
+    "summary": "이사야 시대에 성전 예배를 회복하고 기도로 생명을 연장받은 유다의 왕.",
+    "eventIds": [
+      "hezekiah-passover",
+      "hezekiah-tunnel",
+      "sennacherib-jerusalem",
+      "hezekiah-illness"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 히스기야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hezekiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ishmael-son-of-abraham",
+    "nameKo": "이스마엘",
+    "nameEn": "Ishmael (son of Abraham)",
+    "qualifierKo": "아브라함의 아들",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "이스마엘"
+    ],
+    "summary": "아브라함과 하갈의 아들로, 큰 민족을 이루리라는 약속을 받았다.",
+    "eventIds": [
+      "isaac-born-hagar-sent-away",
+      "abraham-burial-birthright"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이스마엘, 아브라함의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ishmael-son-of-abraham?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jehoshaphat",
+    "nameKo": "여호사밧",
+    "nameEn": "Jehoshaphat",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "여호사밧"
+    ],
+    "summary": "“너희 하나님 여호와를 신뢰하라”고 백성을 권면한 충실한 유다의 왕.",
+    "eventIds": [
+      "valley-of-berachah",
+      "ahab-ramoth-gilead",
+      "mesha-kir-hareseth"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 여호사밧",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jehoshaphat?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jeroboam",
+    "nameKo": "여로보암",
+    "nameEn": "Jeroboam",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "여로보암"
+    ],
+    "summary": "열 지파의 왕이 되어 단과 벧엘에 금송아지를 세운 북이스라엘의 첫 왕.",
+    "eventIds": [
+      "ahijah-torn-garment",
+      "kingdom-divided-shechem",
+      "jeroboam-calf-dan",
+      "man-of-god-bethel"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 여로보암",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeroboam?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jethro",
+    "nameKo": "이드로",
+    "nameEn": "Jethro",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "이드로",
+      "모세의 장인"
+    ],
+    "summary": "모세의 장인인 미디안의 제사장으로, 모세에게 일을 맡기는 법을 가르쳤다.",
+    "eventIds": [
+      "moses-leaves-midian",
+      "jethro-counsel"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이드로",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jethro?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jonah",
+    "nameKo": "요나",
+    "nameEn": "Jonah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "요나",
+      "선지자 요나"
+    ],
+    "summary": "니느웨에 회개를 외치라는 부름을 피했다가 마침내 전한 선지자.",
+    "eventIds": [
+      "jonah-gath-hepher",
+      "jonah-joppa",
+      "jonah-nineveh"
+    ],
+    "journeyIds": [
+      "ot-jonah"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 요나",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jonah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jonathan-son-of-saul",
+    "nameKo": "요나단",
+    "nameEn": "Jonathan (son of Saul)",
+    "qualifierKo": "사울의 아들",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "사울의 아들 요나단"
+    ],
+    "sharedAliases": [
+      "요나단"
+    ],
+    "summary": "다윗과 언약을 맺은 사울 왕의 아들이자 다윗의 벗.",
+    "eventIds": [
+      "jonathan-michmash",
+      "david-jonathan-covenant",
+      "david-ziph"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 요나단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jonathan?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "josiah",
+    "nameKo": "요시야",
+    "nameEn": "Josiah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "요시야",
+      "요시야 왕"
+    ],
+    "summary": "성전에서 찾은 율법책을 따라 유다를 개혁한 의로운 왕.",
+    "eventIds": [
+      "josiah-book-of-law",
+      "josiah-megiddo"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 요시야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/josiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "judah-son-of-jacob",
+    "nameKo": "유다",
+    "nameEn": "Judah (son of Jacob)",
+    "qualifierKo": "야곱의 아들",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "유다"
+    ],
+    "summary": "야곱과 레아의 넷째 아들로, 베냐민 대신 종이 되겠다고 간청했다.",
+    "eventIds": [
+      "joseph-egypt",
+      "jacob-goshen"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 유다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/judah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lot",
+    "nameKo": "롯",
+    "nameEn": "Lot",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "롯",
+      "조카 롯"
+    ],
+    "summary": "아브라함의 조카로, 소돔이 멸망할 때 천사들의 손에 이끌려 피한 사람.",
+    "eventIds": [
+      "abraham-ur",
+      "abraham-hebron",
+      "abram-rescues-lot",
+      "sodom-destroyed"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 롯",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lot?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mark",
+    "nameKo": "마가",
+    "nameEn": "Mark",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "마가"
+    ],
+    "summary": "바울과 바나바의 첫 선교 여행에 동행한 요한 마가, 마가복음의 저자.",
+    "eventIds": [
+      "paul1-salamis",
+      "paul1-perga",
+      "paul2-departure"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 마가",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mark?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "melchizedek",
+    "nameKo": "멜기세덱",
+    "nameEn": "Melchizedek",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "멜기세덱",
+      "살렘 왕 멜기세덱"
+    ],
+    "summary": "아브라함을 축복하고 십일조를 받은 살렘 왕이자 대제사장.",
+    "eventIds": [
+      "abram-rescues-lot",
+      "melchizedek-salem"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 멜기세덱",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/melchizedek?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "naomi",
+    "nameKo": "나오미",
+    "nameEn": "Naomi",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "나오미"
+    ],
+    "summary": "며느리 룻과 함께 모압에서 베들레헴으로 돌아온 엘리멜렉의 아내.",
+    "eventIds": [
+      "elimelech-to-moab",
+      "ruth-in-moab",
+      "ruth-in-bethlehem"
+    ],
+    "journeyIds": [
+      "ot-ruth"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 나오미",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/naomi?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nathan",
+    "nameKo": "나단",
+    "nameEn": "Nathan",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "나단",
+      "선지자 나단"
+    ],
+    "summary": "다윗에게 여호와의 언약을 전하고 그의 죄를 책망한 선지자.",
+    "eventIds": [
+      "davidic-covenant",
+      "david-bathsheba",
+      "solomon-anointed-gihon"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 나단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nathan?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nebuchadnezzar",
+    "nameKo": "느부갓네살",
+    "nameEn": "Nebuchadnezzar",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "느부갓네살"
+    ],
+    "summary": "예루살렘을 함락하고 유다 백성을 사로잡아 간 바벨론의 왕.",
+    "eventIds": [
+      "daniel-taken-to-babylon",
+      "necho-carchemish",
+      "fiery-furnace",
+      "nebuchadnezzar-humbled",
+      "nebuchadnezzar-dream",
+      "jerusalem-deportation",
+      "jerusalem-fall",
+      "zedekiah-riblah"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 느부갓네살",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nebuchadnezzar?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nicodemus",
+    "nameKo": "니고데모",
+    "nameEn": "Nicodemus",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "니고데모"
+    ],
+    "summary": "밤에 예수께 찾아와 거듭남의 가르침을 들은 바리새인 관원.",
+    "eventIds": [
+      "nicodemus",
+      "jesus-burial"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 니고데모",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nicodemus?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "rehoboam",
+    "nameKo": "르호보암",
+    "nameEn": "Rehoboam",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "르호보암"
+    ],
+    "summary": "솔로몬의 아들로, 그의 때에 나라가 이스라엘과 유다로 나뉘었다.",
+    "eventIds": [
+      "solomon-last-years-death",
+      "kingdom-divided-shechem",
+      "shishak-invasion"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 르호보암",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rehoboam?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "samson",
+    "nameKo": "삼손",
+    "nameEn": "Samson",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "삼손"
+    ],
+    "summary": "큰 힘으로 블레셋 사람과 싸운 단 지파 출신의 사사.",
+    "eventIds": [
+      "samson-zorah",
+      "samson-timnah",
+      "samson-ashkelon",
+      "samson-lehi",
+      "samson-gaza"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 삼손",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samson?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zerubbabel",
+    "nameKo": "스룹바벨",
+    "nameEn": "Zerubbabel",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "스룹바벨",
+      "총독 스룹바벨"
+    ],
+    "summary": "포로에서 돌아온 백성과 함께 예루살렘 성전을 다시 세운 유다 총독.",
+    "eventIds": [
+      "return-temple-foundation",
+      "second-temple-completed"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스룹바벨",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zerubbabel?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "aaron-son-of-mosiah",
+    "nameKo": "아론",
+    "nameEn": "Aaron (son of Mosiah)",
+    "qualifierKo": "모사이야의 아들",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "아론"
+    ],
+    "summary": "모사이야 왕의 아들로, 라모나이의 부친을 개종시킨 선교사.",
+    "eventIds": [
+      "bom-alma-younger-converted",
+      "bom-middoni-prison",
+      "bom-lamoni-father-converted",
+      "bom-anti-nephi-lehi-cities",
+      "bom-antionum"
+    ],
+    "journeyIds": [
+      "bom-sons-mission",
+      "bom-aaron-middoni",
+      "bom-alma-zoramites"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 아론, 모사이야의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaron-son-of-mosiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "amalickiah",
+    "nameKo": "아맬리카이아",
+    "nameEn": "Amalickiah",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "아맬리카이아"
+    ],
+    "summary": "레이맨인의 왕위를 빼앗아 니파이인을 치게 한 니파이인 반역자.",
+    "eventIds": [
+      "bom-title-of-liberty",
+      "bom-amalickiah-usurps",
+      "bom-onidah",
+      "bom-mount-antipas",
+      "bom-city-of-mulek",
+      "bom-amalickiah-death"
+    ],
+    "journeyIds": [
+      "bom-amalickiah-march"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 아맬리카이아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amalickiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ammon-descendant-of-zarahemla",
+    "nameKo": "암몬",
+    "nameEn": "Ammon (descendant of Zarahemla)",
+    "qualifierKo": "제이라헤믈라의 후손",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "암몬"
+    ],
+    "summary": "탐험대를 이끌고 림하이를 찾아 그 백성의 탈출을 도운 사람.",
+    "eventIds": [
+      "bom-ammon-finds-limhi",
+      "bom-limhi-escape-wine"
+    ],
+    "journeyIds": [
+      "bom-ammon-search",
+      "bom-limhi-escape"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 암몬, 제이라헤믈라의 후손",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ammon-descendant-of-zarahemla?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "coriantumr-jaredite",
+    "nameKo": "코리앤투머",
+    "nameEn": "Coriantumr (Jaredite king)",
+    "qualifierKo": "야렛인의 왕",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "코리앤투머"
+    ],
+    "summary": "야렛인 최후의 왕이자 시즈와의 싸움에서 살아남은 마지막 생존자.",
+    "eventIds": [
+      "bom-jaredite-last-war",
+      "bom-waters-of-ripliancum",
+      "bom-ether-hill-ramah"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 코리앤투머",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/coriantumr?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gideon-book-of-mormon",
+    "nameKo": "기드온",
+    "nameEn": "Gideon (Book of Mormon)",
+    "qualifierKo": "몰몬경",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "왕의 대장 기드온"
+    ],
+    "sharedAliases": [
+      "기드온"
+    ],
+    "summary": "노아 왕에 맞서고 림하이 백성의 탈출을 이끈 충실한 니파이인.",
+    "eventIds": [
+      "bom-daughters-shemlon",
+      "bom-limhi-escape-wine",
+      "bom-nehor-gideon"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 기드온(몰몬경)",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gideon-book-of-mormon?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ishmael-father-in-law-of-nephi",
+    "nameKo": "이스마엘",
+    "nameEn": "Ishmael (father-in-law of Nephi)",
+    "qualifierKo": "니파이의 장인",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "이스마엘"
+    ],
+    "summary": "가족과 함께 리하이 일행에 합류했다가 네이홈에서 죽은 사람.",
+    "eventIds": [
+      "lehi-sons-ishmael",
+      "lehi-nahom"
+    ],
+    "journeyIds": [
+      "bom-lehi-arabia"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이스마엘, 니파이의 장인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ishmael-father-in-law-of-nephi?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jared",
+    "nameKo": "야렛",
+    "nameEn": "Jared",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "야렛"
+    ],
+    "summary": "형제와 함께 큰 탑에서 백성을 이끌고 약속의 땅으로 간 지도자.",
+    "eventIds": [
+      "jaredites-babel",
+      "jaredites-valley-of-nimrod",
+      "jaredites-moriancumer"
+    ],
+    "journeyIds": [
+      "bom-jaredites"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 야렛",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jared?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "korihor",
+    "nameKo": "코리호어",
+    "nameEn": "Korihor",
+    "qualifierKo": "적그리스도",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "적그리스도 코리호어"
+    ],
+    "sharedAliases": [
+      "코리호어"
+    ],
+    "summary": "표적을 구하다 말 못하는 자가 된 적그리스도.",
+    "eventIds": [
+      "bom-korihor-gideon",
+      "bom-korihor-struck"
+    ],
+    "journeyIds": [
+      "bom-korihor"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 코리호어",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/korihor?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "laban-keeper-of-brass-plates",
+    "nameKo": "라반",
+    "nameEn": "Laban (keeper of the brass plates)",
+    "qualifierKo": "놋쇠판의 보관자",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "라반"
+    ],
+    "summary": "놋쇠판을 내주지 않고 리하이의 아들들을 죽이려 한 예루살렘 사람.",
+    "eventIds": [
+      "lehi-sons-brass-plates",
+      "bom-nephi-laban"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 라반, 놋쇠판의 보관자",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/laban-keeper-of-the-brass-plates?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "laman",
+    "nameKo": "레이맨",
+    "nameEn": "Laman (son of Lehi)",
+    "qualifierKo": "리하이의 아들",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "레이맨"
+    ],
+    "summary": "리하이의 맏아들로, 니파이를 거스르다 레이맨인의 조상이 된 사람.",
+    "eventIds": [
+      "lehi-sons-brass-plates",
+      "lehi-shazer",
+      "lehi-nahom",
+      "bom-lehi-storm-at-sea",
+      "bom-land-of-nephi"
+    ],
+    "journeyIds": [
+      "bom-lehi-arabia"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 레이맨",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/laman?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi-nephite-commander",
+    "nameKo": "리하이",
+    "nameEn": "Lehi (Nephite military commander)",
+    "qualifierKo": "니파이인 사령관",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "리하이"
+    ],
+    "summary": "모로나이 대장 아래에서 노아 성과 뮬레크 싸움을 이끈 사령관.",
+    "eventIds": [
+      "bom-hill-riplah",
+      "bom-noah-fort",
+      "bom-city-of-mulek",
+      "bom-teancum-death"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 리하이, 니파이인 군대 사령관",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-nephite-military-commander?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lehi-son-of-helaman",
+    "nameKo": "리하이",
+    "nameEn": "Lehi (son of Helaman)",
+    "qualifierKo": "힐라맨의 아들",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "sharedAliases": [
+      "리하이"
+    ],
+    "summary": "형 니파이와 함께 전도하다 옥에서 불에 둘러싸인 선교사.",
+    "eventIds": [
+      "bom-lamanites-baptized-zarahemla",
+      "bom-nephi-lehi-prison"
+    ],
+    "journeyIds": [
+      "bom-nephi-lehi-mission"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 리하이, 니파이인 선교사",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-nephite-missionary?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lemuel",
+    "nameKo": "레뮤엘",
+    "nameEn": "Lemuel",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "레뮤엘"
+    ],
+    "summary": "리하이의 둘째 아들로, 레이맨과 함께 니파이를 대적한 사람.",
+    "eventIds": [
+      "lehi-sons-brass-plates",
+      "lehi-shazer",
+      "bom-lehi-storm-at-sea",
+      "bom-land-of-nephi"
+    ],
+    "journeyIds": [
+      "bom-lehi-arabia"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 레뮤엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lemuel?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "limhi",
+    "nameKo": "림하이",
+    "nameEn": "Limhi",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "림하이",
+      "림하이 왕"
+    ],
+    "summary": "노아 왕의 아들로, 백성을 레이맨인의 속박에서 이끌어 낸 의로운 왕.",
+    "eventIds": [
+      "bom-daughters-shemlon",
+      "bom-land-of-bones",
+      "bom-ammon-finds-limhi",
+      "bom-limhi-escape-wine",
+      "bom-church-organized-zarahemla"
+    ],
+    "journeyIds": [
+      "bom-limhi-escape"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 림하이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/limhi?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "nephi-son-of-nephi",
+    "nameKo": "니파이",
+    "nameEn": "Nephi (son of Nephi)",
+    "qualifierKo": "니파이의 아들",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "니파이의 아들 니파이"
+    ],
+    "sharedAliases": [
+      "니파이"
+    ],
+    "summary": "그리스도 탄생의 표적을 기도로 구하고 열두 제자가 된 선지자.",
+    "eventIds": [
+      "bom-sign-of-birth",
+      "bom-christ-appears-bountiful",
+      "bom-twelve-baptized"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 니파이, 니파이의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-nephi-son-of-helaman?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "noah-son-of-zeniff",
+    "nameKo": "노아",
+    "nameEn": "Noah (son of Zeniff)",
+    "qualifierKo": "지니프의 아들",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "노아 왕"
+    ],
+    "sharedAliases": [
+      "노아"
+    ],
+    "summary": "아빈아다이를 불태워 죽이고 자신도 불에 타 죽은 사악한 왕.",
+    "eventIds": [
+      "bom-abinadi",
+      "bom-noah-death"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 노아, 지니프의 아들",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/noah-son-of-zeniff?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "pahoran",
+    "nameKo": "페이호랜",
+    "nameEn": "Pahoran",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "페이호랜"
+    ],
+    "summary": "왕당파에 쫓겨났다가 모로나이와 함께 정부를 되찾은 대판사.",
+    "eventIds": [
+      "bom-pahoran-letter",
+      "bom-pachus-defeated",
+      "bom-nephihah-retaken"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 페이호랜",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pahoran?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "teancum",
+    "nameKo": "티앤쿰",
+    "nameEn": "Teancum",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "티앤쿰"
+    ],
+    "summary": "모리앤톤을 막고 아맬리카이아와 앰모론을 죽인 니파이인 군 지도자.",
+    "eventIds": [
+      "bom-morianton-stopped",
+      "bom-city-of-mulek",
+      "bom-amalickiah-death",
+      "bom-teancum-death"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 티앤쿰",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/teancum?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zeezrom",
+    "nameKo": "지에즈롬",
+    "nameEn": "Zeezrom",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "지에즈롬",
+      "율법사 지에즈롬"
+    ],
+    "summary": "앨마와 앰율레크에 맞서다 회개하고 침례를 받은 율법사.",
+    "eventIds": [
+      "bom-ammonihah",
+      "bom-land-of-sidom",
+      "bom-antionum"
+    ],
+    "journeyIds": [
+      "bom-alma-zoramites"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 지에즈롬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zeezrom?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zeniff",
+    "nameKo": "지니프",
+    "nameEn": "Zeniff",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "지니프"
+    ],
+    "summary": "니파이 땅으로 돌아가 왕이 되어 백성을 의롭게 다스린 사람.",
+    "eventIds": [
+      "bom-land-of-shilom",
+      "bom-zeniff-war"
+    ],
+    "journeyIds": [
+      "bom-zeniff-return"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 지니프",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zeniff?lang=kor"
       }
     ]
   }
