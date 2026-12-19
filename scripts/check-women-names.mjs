@@ -10,7 +10,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from '../tests/helpers.mjs';
 import { liveText, livePageText } from './lib/scripture-text.mjs';
-import { nameChecks } from '../js/core/women.js';
+import { nameChecks, womenOf } from '../js/core/women.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const FIXTURE = fileURLToPath(new URL('../tests/fixtures/women-names.json', import.meta.url));
@@ -25,7 +25,7 @@ const excerpt = (text, term) => {
 };
 
 let bad = 0, n = 0;
-for (const w of ds.women) {
+for (const w of womenOf(ds)) {
   for (const c of nameChecks(w)) {
     n++;
     let live;

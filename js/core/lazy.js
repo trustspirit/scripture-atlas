@@ -13,8 +13,10 @@ export const DETAIL_FIELDS = Object.freeze({
   journeys: ['links', 'videos', 'sources'],
   hymns: ['author', 'composer', 'story', 'videos', 'sources'],
   saints: ['summary', 'sources'],
-  prophets: ['summary', 'sources'],
-  women: ['summary', 'sources', 'nameRefs'],
+  people: ['summary', 'story', 'url', 'sources', 'nameRefs'],
+  // the groups hold only what the first frame needs (who, in what order): no detail of their own
+  prophets: [],
+  women: [],
 });
 
 export const LAZY_KEYS = Object.keys(DETAIL_FIELDS);

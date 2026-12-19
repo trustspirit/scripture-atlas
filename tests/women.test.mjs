@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { womenRows, womenErrors, lifeLabel, nameChecks, composesName } from '../js/core/women.js';
+import { womenRows, womenErrors, womenOf, lifeLabel, nameChecks, composesName } from '../js/core/women.js';
 import { buildIndex } from '../js/core/query.js';
 import { validate } from '../js/core/validate.js';
 import { legModeRuns as legModes } from '../js/core/journey.js';
@@ -15,10 +15,11 @@ const mini = () => {
     events: [ev('e1', 'a', [-1100, -1100]), ev('e2', 'b', null), ev('e3', null, [-1000, -1000]), ev('e4', 'lost', [-1200, -1200]),
       ev('h1', 'a', [1843, 1843], 'history')],
     journeys: [], hymns: [], saints: [],
-    women: [
-      { id: 'w1', nameKo: '가', nameEn: 'A', collection: 'ot', summary: 's', eventIds: ['e2', 'e1', 'e3', 'e4', 'gone'] },
-      { id: 'w2', nameKo: '나', nameEn: 'B', collection: 'history', life: [1822, 1908], lifeCirca: true, summary: 's', eventIds: ['h1'] },
+    people: [
+      { id: 'w1', nameKo: '가', nameEn: 'A', collections: ['ot'], story: 's', eventIds: ['e2', 'e1', 'e3', 'e4', 'gone'] },
+      { id: 'w2', nameKo: '나', nameEn: 'B', collections: ['history'], life: [1822, 1908], lifeCirca: true, story: 's', eventIds: ['h1'] },
     ],
+    women: [{ personId: 'w1' }, { personId: 'w2' }, { personId: 'nobody' }],
   };
   return { ds, index: buildIndex(ds) };
 };
@@ -30,6 +31,9 @@ test('womenRows: file order, each with her placed events oldest first, undated l
   assert.deepEqual(rows.map(r => r.woman.id), ['w1', 'w2']);
   // e3 (no place) and the unknown id drop out; e4 stays (its place exists, even off the map); undated e2 last
   assert.deepEqual(rows[0].stops.map(s => s.event.id), ['e4', 'e1', 'e2']);
+  // the person, with her era as `collection`; an entry with no person drops out
+  assert.equal(rows[0].woman.collection, 'ot');
+  assert.equal(rows.length, 2);
 });
 
 test('womenRows: her collection must be on; era range filters by life, else by her dated events', () => {
@@ -47,66 +51,21 @@ test('lifeLabel: none, exact and approximate', () => {
   assert.equal(lifeLabel({ life: [1822, 1908], lifeCirca: true }), '약 1822–1908');
 });
 
-test('womenErrors: names, collection, life and the ids it points at', () => {
-  const ok = {
-    id: 'w', nameKo: '가', nameEn: 'A', collection: 'ot', summary: 's', eventIds: ['e1'], nameRefs: [{ ref: '창 1:1' }],
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/x?lang=kor', sources: [{ label: 'x', url: 'https://x' }],
+test('womenErrors: the person it points at — her era, life, story, name refs — and nothing of hers in the group', () => {
+  const person = {
+    id: 'w', nameKo: '가', nameEn: 'A', collections: ['ot'], story: 's', eventIds: ['e1'], nameRefs: [{ ref: '창 1:1' }],
+    url: 'https://www.churchofjesuschrist.org/study/scriptures/gs/x?lang=kor',
   };
-  const ids = { collectionIds: new Set(['ot']), eventIds: new Set(['e1']), journeyIds: new Set(['j']) };
-  assert.deepEqual(womenErrors([ok], ids), []);
-  assert.deepEqual(womenErrors([{ ...ok, journeyIds: ['j'], life: [1800, 1880], lifeCirca: true }], ids), []);
-  assert.deepEqual(womenErrors([{ ...ok, collection: 'zz' }], ids), ['unknown collection: zz in w']);
-  assert.deepEqual(womenErrors([{ ...ok, eventIds: ['nope'] }], ids), ['unknown event: nope in w']);
-  assert.deepEqual(womenErrors([{ ...ok, eventIds: [] }], ids), ['no eventIds: w']);
-  assert.deepEqual(womenErrors([{ ...ok, journeyIds: ['nope'] }], ids), ['unknown journey: nope in w']);
-  assert.deepEqual(womenErrors([{ ...ok, life: [1880, 1800] }], ids), ['invalid life: w']);
-  assert.deepEqual(womenErrors([{ ...ok, lifeCirca: true }], ids), ['invalid lifeCirca: w']);
-  assert.deepEqual(womenErrors([{ ...ok, url: 'https://example.com' }], ids), ['invalid url: w']);
-  assert.deepEqual(womenErrors([{ ...ok, sources: [] }], ids), ['no sources: w']);
-  assert.deepEqual(womenErrors([ok, ok], ids), ['duplicate woman: w']);
-  assert.deepEqual(womenErrors({}, ids), ['invalid women']);
-});
-
-test('womenErrors: every woman says where the Church’s Korean text names her (Task 55)', () => {
-  const ok = {
-    id: 'w', nameKo: '라모나이 왕의 왕후', nameEn: 'A', collection: 'bom', summary: 's', eventIds: ['e1'],
-    nameRefs: [{ ref: '앨 19:6', terms: ['라모나이 왕'] }, { ref: '앨 19:2', terms: ['왕후'] }],
-    url: 'https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor', sources: [{ label: 'x', url: 'https://x' }],
-  };
-  const ids = { collectionIds: new Set(['ot', 'bom', 'history']), eventIds: new Set(['e1']), journeyIds: new Set() };
-  assert.deepEqual(womenErrors([ok], ids), []);
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: undefined }], ids), ['no nameRefs: w']);
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [] }], ids), ['invalid nameRefs: w']);
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19' }] }], ids), ['invalid nameRef: 앨 19 in w']);
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:2–9' }] }], ids), ['invalid nameRef: 앨 19:2–9 in w']);
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:17', terms: [] }] }], ids), ['invalid nameRef terms: 앨 19:17 in w']);
-  // the terms, in order and joined only by a space or 의/들의, must make up the whole name: the joining words count
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:17', terms: ['왕후', '라모나이 왕'] }] }], ids),
-    ['nameRef terms do not spell the name: 왕후 + 라모나이 왕 in w']);
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:17', terms: ['라모나이', '왕후'] }] }], ids),
-    ['nameRef terms do not spell the name: 라모나이 + 왕후 in w'], '왕 is not a joining word');
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:17', terms: ['라모나이 왕', '왕비'] }] }], ids),
-    ['nameRef terms do not spell the name: 라모나이 왕 + 왕비 in w']);
-  // with no terms the whole name must stand in the verse
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ ref: '앨 19:17' }] }], ids), []);
-  // a woman of Church history cites a Korean Church page, not a verse; a woman of scripture a verse, not a page
-  const page = 'https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor';
-  const hist = { ...ok, nameKo: '메리 엘리자베스 롤린스', collection: 'history', nameRefs: [{ url: page }] };
-  assert.deepEqual(womenErrors([hist], ids), []);
-  assert.deepEqual(womenErrors([{ ...hist, nameRefs: undefined }], ids), ['no nameRefs: w']);
-  assert.deepEqual(womenErrors([{ ...hist, nameRefs: [{ ref: '앨 19:2' }] }], ids), ['invalid nameRef: 앨 19:2 in w']);
-  assert.deepEqual(womenErrors([{ ...hist, nameRefs: [{ url: page.replace('kor', 'eng') }] }], ids), [`invalid nameRef: ${page.replace('kor', 'eng')} in w`]);
-  assert.deepEqual(womenErrors([{ ...ok, nameRefs: [{ url: page }] }], ids), [`invalid nameRef: ${page} in w`]);
-  assert.deepEqual(nameChecks({ ...ok, nameRefs: [{ ref: '앨 19:16' }] }), [{ key: '앨 19:16', ref: '앨 19:16', url: undefined, terms: ['라모나이 왕의 왕후'] }]);
-  assert.deepEqual(nameChecks({ nameKo: 'x' }), []);
-});
-
-test('composesName: the terms in order, joined by a space, 의 or 들의, and nothing else', () => {
-  assert.ok(composesName('청년 병사들의 어머니들', ['청년 병사', '어머니들']));
-  assert.ok(composesName('라모나이 부친의 왕후', ['라모나이', '부친', '왕후']));
-  assert.ok(composesName('막달라 마리아', ['막달라', '마리아']));
-  assert.ok(composesName('에이비시', ['에이비시']));
-  assert.ok(!composesName('청년 병사들의 어머니들', ['청년 병사', '어머니']));
+  const ids = (p = person) => ({ collectionIds: new Set(['ot']), personById: new Map([[p.id, p]]) });
+  const ok = { personId: 'w' };
+  assert.deepEqual(womenErrors([ok], ids()), []);
+  assert.deepEqual(womenErrors([ok], ids({ ...person, life: [1800, 1880], lifeCirca: true })), []);
+  assert.deepEqual(womenErrors([ok], ids({ ...person, collections: ['zz'] })), ['unknown collection: zz in w']);
+  assert.deepEqual(womenErrors([ok], ids({ ...person, story: undefined })), ['no story: w']);
+  assert.deepEqual(womenErrors([ok], ids({ ...person, nameRefs: undefined })), ['no nameRefs: w']);
+  assert.deepEqual(womenErrors([{ personId: 'x' }], ids()), ['unknown person: x in women']);
+  assert.deepEqual(womenErrors([{ ...ok, story: 's' }], ids()), ['woman w: story belongs in data/people.json']);
+  assert.deepEqual(womenErrors([ok, ok], ids()), ['duplicate woman: w']);
   assert.ok(!composesName('라모나이 왕의 왕후', ['라모나이', '왕후']));
   assert.ok(!composesName('수넴 여인', ['여인', '수넴']));
   assert.ok(!composesName('수넴의 귀한 여인', ['수넴', '여인']));
@@ -115,26 +74,28 @@ test('composesName: the terms in order, joined by a space, 의 or 들의, and no
 test('on disk: the women of scripture and Church history, all valid, scripture first', () => {
   const ds = loadAllFromDisk('.');
   assert.deepEqual(validate(ds), []);
-  const names = ds.women.map(w => w.nameKo);
-  for (const n of ['드보라', '에스더', '한나', '마리아', '막달라 마리아', '리브가', '라헬',
+  const women = womenOf(ds);
+  const names = women.map(w => w.nameKo);
+  assert.ok(women.some(w => w.id === 'mary-magdalene'), 'Mary Magdalene, under her person');
+  for (const n of ['드보라', '에스더', '한나', '마리아', '리브가', '라헬',
     '에머 스미스', '루시 맥 스미스', '엘리자 알 스노우', '메리 필딩 스미스', '제인 매닝 제임스']) assert.ok(names.includes(n), n);
   // the box lists women in file order: era by era (구약, 신약, 몰몬경, 교회 역사), each era together
   const eras = ['ot', 'nt', 'bom', 'history'];
-  const seq = ds.women.map(w => eras.indexOf(w.collection));
+  const seq = women.map(w => eras.indexOf(w.collection));
   assert.ok(seq.every(i => i >= 0), 'every woman in an era');
   assert.ok(seq.every((i, k) => k === 0 || seq[k - 1] <= i), 'grouped in era order');
   // Book of Mormon women (Task 55), named as the Korean Book of Mormon names them
   for (const n of ['새라이아', '에이비시', '라모나이 왕의 왕후', '라모나이 부친의 왕후', '이스마엘의 딸들', '청년 병사들의 어머니들']) {
-    assert.equal(ds.women.find(w => w.nameKo === n)?.collection, 'bom', n);
+    assert.equal(women.find(w => w.nameKo === n)?.collection, 'bom', n);
   }
-  for (const w of ds.women.filter(x => x.collection === 'bom')) {
+  for (const w of women.filter(x => x.collection === 'bom')) {
     for (const id of w.eventIds) assert.equal(ds.events.find(e => e.id === id).collection, 'bom', `${w.id}: ${id}`);
   }
   // the Relief Society organization is reused, not duplicated
   const rs = ds.events.filter(e => /상호부조회 조직/.test(e.title));
   assert.deepEqual(rs.map(e => e.id), ['dc-relief-society-organized']);
-  for (const id of ['woman-emma-smith', 'woman-eliza-r-snow']) {
-    assert.ok(ds.women.find(w => w.id === id).eventIds.includes('dc-relief-society-organized'), id);
+  for (const id of ['emma-smith', 'eliza-r-snow']) {
+    assert.ok(women.find(w => w.id === id).eventIds.includes('dc-relief-society-organized'), id);
   }
 });
 
@@ -176,10 +137,11 @@ function targetsOn(ds, placeId) {
 
 test('on disk: a click in 여성들의 이야기 marks only that row — Mary Fielding at Kirtland, Rachel at Bethlehem', () => {
   const ds = loadAllFromDisk('.');
+  const women = womenOf(ds);
   for (const [placeId, key] of [
-    ['kirtland-oh', prophetKey('woman:woman-mary-fielding-smith', 'mfs-kirtland-marriage')],
-    ['bethlehem', prophetKey('woman:woman-rachel', 'rachel-bethlehem')],
-    ['haran', prophetKey('woman:woman-rachel')],
+    ['kirtland-oh', prophetKey('woman:mary-fielding-smith', 'mfs-kirtland-marriage')],
+    ['bethlehem', prophetKey('woman:rachel', 'rachel-bethlehem')],
+    ['haran', prophetKey('woman:rachel')],
   ]) {
     const targets = targetsOn(ds, placeId);
     assert.ok(targets.length > 2, `${placeId} is shared by several rows`);
@@ -188,6 +150,6 @@ test('on disk: a click in 여성들의 이야기 marks only that row — Mary Fi
     assert.deepEqual(current.map(t => t.key), [key], placeId);
   }
   // no two women share a row key
-  const keys = ds.women.flatMap(w => [prophetKey(`woman:${w.id}`), ...w.eventIds.map(e => prophetKey(`woman:${w.id}`, e))]);
+  const keys = women.flatMap(w => [prophetKey(`woman:${w.id}`), ...w.eventIds.map(e => prophetKey(`woman:${w.id}`, e))]);
   assert.equal(new Set(keys).size, keys.length);
 });

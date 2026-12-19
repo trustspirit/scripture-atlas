@@ -5,7 +5,7 @@
 // the chips, the journey and place lists, and decides what the list shows.
 import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection } from '../core/query.js';
 import { formatYear, rangeLabel } from '../core/commons.js';
-import { el, refEl, moduleNote, detailNote } from './dom.js';
+import { el, refEl, moduleNote } from './dom.js';
 import { lazyModule } from '../core/load.js';
 import { icon } from './icons.js';
 import { mapPadding } from './layout.js';
@@ -22,7 +22,7 @@ import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], peopleStatus = () => 'idle', peopleRetry = () => {}, stepBack = () => false, howto = null }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], stepBack = () => false, howto = null }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -120,7 +120,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   function personItem(p) {
     const b = el('button', { class: 'item', type: 'button', 'data-person': p.id }, [
       el('span', { class: 'item__t' }, [el('span', { text: displayName(p) })]),
-      p.summary ? el('span', { class: 'item__m', text: summaryLine(p.summary) }) : null,
+      p.summary || p.story ? el('span', { class: 'item__m', text: summaryLine(p.summary || p.story) }) : null,
       el('span', { class: 'item__c num', text: `사건 ${(p.eventIds || []).length}` }),
     ]);
     b.addEventListener('click', () => act.personFromList(p.id));
@@ -128,10 +128,6 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   }
   function renderPeople(state) {
     const idx = people();
-    if (!idx) {
-      const status = peopleStatus();
-      return [detailNote({ status: status === 'failed' ? 'failed' : 'pending', retry: peopleRetry }, '인물 목록을 불러오지 못했습니다')];
-    }
     const groups = peopleRows(idx.list, state.collections, order, (p) => firstEventYear(p, index));
     if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 인물이 없습니다' })];
     return groups.map(g => el('section', { class: 'grp-sec' }, [
@@ -264,12 +260,11 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
     return j && journeyDetail ? journeyDetail(j).key : listDetail().key;
   };
-  // 'files' (14): F2 / F4 the journey's metrics and the temples file (search results) arriving draw it again too;
-  // F3 the people file (the person card, 「인물」 results and the names in the unplaced events)
+  // 'files' (14): F2 / F4 the journey's metrics and the temples file (search results) arriving draw it again too
   const filesKey = (state) => {
     const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
     const m = j ? journeyMetrics(j) : null;
-    return `${m ? m.status : ''}|${templesDoc().status}|${peopleStatus()}`;
+    return `${m ? m.status : ''}|${templesDoc().status}`;
   };
   // Only the 후기의 선지자 / 여성들의 이야기 text arrived (after the first frame), over the plain list: those two
   // boxes are drawn again in place, not the whole list (review optimization 3c). False when that cannot be done.

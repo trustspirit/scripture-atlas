@@ -26,13 +26,20 @@ function overlaps(span, range) {
   return span[0] <= range[1] && span[1] >= range[0];
 }
 
+/** The women in the box's order: each the person (data/people.json) she points at, with her era as `collection`. */
+export function womenOf(ds) {
+  const personById = new Map((ds.people || []).map(p => [p.id, p]));
+  return (ds.women || []).map(g => personById.get(g.personId)).filter(Boolean)
+    .map(p => ({ ...p, collection: p.collections[0] }));
+}
+
 /**
  * Women to list for the current filters (her collection on, her story overlapping the era range), in file
  * order, each with `stops`: her events that have a place, oldest first ({event, place}); undated events keep
  * their order after the dated ones.
  */
 export function womenRows(ds, index, state) {
-  const women = ds.women || [];
+  const women = womenOf(ds);
   if (!women.length) return [];
   const eventById = new Map(ds.events.map(e => [e.id, e]));
   return women
@@ -105,36 +112,34 @@ function nameRefErrors(w) {
   const checks = nameChecks(w);
   // one ref with no terms checks the whole name; with terms, all of them (in order) must spell the name
   const spelled = checks.filter(c => w.nameRefs[checks.indexOf(c)].terms !== undefined).flatMap(c => c.terms);
-  if (spelled.length && !composesName(w.nameKo, spelled)) errs.push(`nameRef terms do not spell the name: ${spelled.join(' + ')} in ${id}`);
+  // the name she goes by, or one of her other names (「막달라 마리아」 for 마리아 (막달라))
+  if (spelled.length && ![w.nameKo, ...(w.aliases || [])].some(n => composesName(n, spelled))) errs.push(`nameRef terms do not spell the name: ${spelled.join(' + ')} in ${id}`);
   return errs;
 }
 
-/** Errors in data/women.json against the rest of the dataset (ids it names must exist). */
-export function womenErrors(women, { collectionIds, eventIds, journeyIds }) {
+/**
+ * Errors in data/women.json against the rest of the dataset: each entry points at a person (`personId`) of one era,
+ * with her story, her name's sources in the Korean text (nameRefs), a Church page and sources.
+ */
+export function womenErrors(women, { collectionIds, personById }) {
   const errs = [];
   if (!Array.isArray(women)) return ['invalid women'];
   const seen = new Set();
-  for (const w of women) {
-    const id = w && w.id;
-    if (!w || typeof w !== 'object' || !isStr(id)) { errs.push('invalid woman entry'); continue; }
+  for (const g of women) {
+    const id = g && g.personId;
+    if (!g || typeof g !== 'object' || !isStr(id)) { errs.push('invalid woman entry'); continue; }
     if (seen.has(id)) errs.push(`duplicate woman: ${id}`);
     seen.add(id);
-    if (!isStr(w.nameKo) || !isStr(w.nameEn)) errs.push(`invalid name: ${id}`);
+    for (const k of Object.keys(g)) if (k !== 'personId') errs.push(`woman ${id}: ${k} belongs in data/people.json`);
+    const p = personById.get(id);
+    if (!p) { errs.push(`unknown person: ${id} in women`); continue; }
+    const w = { ...p, collection: (p.collections || [])[0] };
     if (!collectionIds.has(w.collection)) errs.push(`unknown collection: ${w.collection} in ${id}`);
     if (w.life !== undefined && !isSpan(w.life)) errs.push(`invalid life: ${id}`);
     if (w.lifeCirca !== undefined && (w.lifeCirca !== true || w.life === undefined)) errs.push(`invalid lifeCirca: ${id}`);
-    if (!isStr(w.summary)) errs.push(`no summary: ${id}`);
+    if (!isStr(w.story)) errs.push(`no story: ${id}`);
     if (collectionIds.has(w.collection)) errs.push(...nameRefErrors(w)); // which kind of ref depends on the era
-    if (!Array.isArray(w.eventIds) || !w.eventIds.length) errs.push(`no eventIds: ${id}`);
-    for (const e of Array.isArray(w.eventIds) ? w.eventIds : []) if (!eventIds.has(e)) errs.push(`unknown event: ${e} in ${id}`);
-    if (w.journeyIds !== undefined) {
-      if (!Array.isArray(w.journeyIds)) errs.push(`invalid journeyIds: ${id}`);
-      else for (const j of w.journeyIds) if (!journeyIds.has(j)) errs.push(`unknown journey: ${j} in ${id}`);
-    }
     if (typeof w.url !== 'string' || !/^https:\/\/www\.churchofjesuschrist\.org\//.test(w.url)) errs.push(`invalid url: ${id}`);
-    if (!Array.isArray(w.sources) || !w.sources.length || w.sources.some(s => !s || !isStr(s.label) || typeof s.url !== 'string' || !/^https:\/\//.test(s.url))) {
-      errs.push(`no sources: ${id}`);
-    }
   }
   return errs;
 }

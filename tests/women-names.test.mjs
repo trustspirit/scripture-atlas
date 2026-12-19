@@ -6,14 +6,14 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { loadAllFromDisk } from './helpers.mjs';
-import { nameChecks } from '../js/core/women.js';
+import { nameChecks, womenOf } from '../js/core/women.js';
 
 const ds = loadAllFromDisk('.');
 const cache = JSON.parse(readFileSync('tests/fixtures/women-names.json', 'utf8'));
 
 test('every woman is named as the cached Korean text spells her, byte for byte', () => {
   const used = new Set();
-  for (const w of ds.women) {
+  for (const w of womenOf(ds)) {
     const checks = nameChecks(w);
     assert.ok(checks.length, `${w.id}: no nameRefs`);
     for (const c of checks) {

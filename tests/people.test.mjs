@@ -17,16 +17,19 @@ const COLLECTIONS = ['ot', 'nt', 'bom', 'history'];
 const display = (p) => p.qualifierKo ? `${p.nameKo} (${p.qualifierKo})` : p.nameKo;
 
 test('people: shape of every entry', () => {
-  assert.ok(people.length >= 60 && people.length <= 90, `count ${people.length}`);
+  assert.ok(people.length >= 100 && people.length <= 200, `count ${people.length}`);
   for (const p of people) {
     assert.match(p.id, /^[a-z0-9-]+$/, p.id);
-    for (const k of ['nameKo', 'nameEn', 'summary']) assert.ok(typeof p[k] === 'string' && p[k].trim(), `${p.id}.${k}`);
+    for (const k of ['nameKo', 'nameEn']) assert.ok(typeof p[k] === 'string' && p[k].trim(), `${p.id}.${k}`);
+    // a one-line summary (the list), a longer story (a woman of 여성들의 이야기), or both
+    assert.ok([p.summary, p.story].some(t => typeof t === 'string' && t.trim()), `${p.id}: summary or story`);
     assert.ok(p.qualifierKo === undefined || (typeof p.qualifierKo === 'string' && p.qualifierKo.trim()), `${p.id}.qualifierKo`);
     assert.ok(Array.isArray(p.collections) && p.collections.length, `${p.id}.collections`);
     for (const c of p.collections) assert.ok(COLLECTIONS.includes(c), `${p.id}: collection ${c}`);
     assert.ok(Array.isArray(p.aliases), `${p.id}.aliases`);
     assert.ok(Array.isArray(p.eventIds) && p.eventIds.length, `${p.id}: no eventIds`);
-    for (const s of p.sources || []) assert.match(s.url, /^https:\/\/www\.churchofjesuschrist\.org\/.+lang=kor/, `${p.id} source`);
+    // Church pages (in Korean where there is one: the Bible Dictionary is English only) and the Church Historian's Press
+    for (const s of p.sources || []) assert.match(s.url, /^https:\/\/www\.(churchofjesuschrist\.org\/.+lang=(kor|eng)|churchhistorianspress\.org\/)/, `${p.id} source`);
   }
 });
 
@@ -96,6 +99,18 @@ const UNNAMED = {
   ],
   'lucy-mack-smith': ['js-birth-sharon'], // her son's birth; she is the mother; women.json
   'eliza-r-snow': ['dc-relief-society-organized'], // she was the first secretary of the Relief Society; women.json
+  // people who were only in data/women.json or data/prophets.json until 2026-12-20, tags verified there
+  miriam: ['moses-in-the-nile', 'exodus-red-sea'], // "그의 누이" (Ex 2:4), "아론의 누이 선지자 미리암" (Ex 15:20)
+  samaritan: ['samaritan-woman'], // the woman at the well (John 4)
+  'mary-of-bethany': ['mary-and-martha', 'lazarus-raised', 'anointing-at-bethany'], // named 마리아 only (Luke 10; John 11–12)
+  'ishmael-daughters': ['lehi-sons-ishmael', 'lehi-nahom', 'bom-lehi-storm-at-sea'], // "이스마엘의 가족" (1 Ne 7; 16; 18)
+  'lamoni-queen': ['bom-lamoni-converted'], // "왕후" (Alma 18–19)
+  'lamoni-father-queen': ['bom-lamoni-father-converted'], // "왕후" (Alma 22)
+  'stripling-mothers': ['bom-weapons-buried', 'bom-city-of-antiparah', 'bom-city-of-cumeni'], // "그들의 어머니" (Alma 56–57)
+  'spencer-w-kimball': ['swk-thatcher-youth'], // "스펜서" in the text
+  'mary-fielding-smith': ['mfs-canada-conversion', 'mfs-kirtland-marriage'], // "메리 필딩" in the text
+  'jane-manning-james': ['jmj-wilton-1843', 'jmj-buffalo-1843', 'jmj-peoria-1843', 'jmj-nauvoo-1843'], // "제인 매닝" in the text
+  'emmeline-b-wells': ['dc-women-vote-1870'], // Utah women's vote; she was among its leaders
 };
 
 test('people: every tagged event names the person (title or text), but for the listed exceptions', () => {

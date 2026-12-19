@@ -13,9 +13,11 @@ export const DATA_FILES = {
   journeys: ITEM_COLLECTIONS.map(c => `data/journeys/${c}.json`),
   hymns: ['data/hymns.json'],
   saints: ['data/saints.json'],
-  // 후기의 선지자 (Task 34): the Presidents of the Church in order, linked to their events.
+  // F3 people: every person once — names, eras, life, events, journeys, text, sources.
+  people: ['data/people.json'],
+  // 후기의 선지자 (Task 34): the Presidents of the Church in order, each pointing at a person.
   prophets: ['data/prophets.json'],
-  // 여성들의 이야기 (Task 35): women of scripture and Church history, linked to their events.
+  // 여성들의 이야기 (Task 35): women of scripture and Church history, in the box's order, each pointing at a person.
   women: ['data/women.json'],
   // Text-derived schematics for places with no map position (one object per file).
   schematics: ['data/schematic/bom.json'],

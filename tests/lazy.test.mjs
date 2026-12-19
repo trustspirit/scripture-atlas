@@ -103,7 +103,7 @@ test('createDetailLoader fetches each file once, fills the detail, and retries a
   let fail = true;
   const loader = createDetailLoader(ds, async (p) => {
     calls.push(p);
-    if (p === 'data/women.json' && fail) throw new Error('offline');
+    if (p === 'data/people.json' && fail) throw new Error('offline');
     return readJson(p);
   });
   const index = buildIndex(ds);
@@ -117,13 +117,13 @@ test('createDetailLoader fetches each file once, fills the detail, and retries a
   assert.ok(jer.summary && jer.sources.length, 'detail is on the same object the index holds');
   assert.ok(index.eventsByPlace.get('jerusalem').filter(e => e.collection === 'nt').every(e => typeof e.text === 'string'));
 
-  await assert.rejects(loader.ensure(['data/women.json']));
-  assert.equal(loader.status(['data/women.json']), 'failed');
+  await assert.rejects(loader.ensure(['data/people.json']));
+  assert.equal(loader.status(['data/people.json']), 'failed');
   await loader.ensure(paths); // a ready set is not touched by the failure
   fail = false;
-  await loader.retry(['data/women.json']);
-  assert.equal(loader.status(['data/women.json']), 'ready');
-  assert.ok(ds.women.every(w => typeof w.summary === 'string'));
+  await loader.retry(['data/people.json']);
+  assert.equal(loader.status(['data/people.json']), 'ready');
+  assert.ok(ds.people.every(p => typeof (p.summary || p.story) === 'string'));
 });
 
 test('boot files are preloaded; every lazy source file is precached for offline', () => {

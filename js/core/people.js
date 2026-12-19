@@ -1,8 +1,9 @@
-// F3 person view, model side: data/people.json (the key people of the four collections, each tagged with the
-// events that are about them, in time order; tests/people.test.mjs keeps it honest) read for the person card,
+// F3 person view, model side: data/people.json (every person once — the key people of the four collections, the
+// Presidents of the Church and the women — each tagged with the events that are about them, in time order;
+// tests/people.test.mjs keeps it honest; data/prophets.json and data/women.json point at them) read for the person card,
 // its marks on the map, the 「인물」 search results and the names a reader can tap in an event's text.
-// Pure, no DOM, no fetch: js/main.js loads the file (js/core/load.js createDocLoader) after the first frame,
-// or at once for a #person= link or the search.
+// Pure, no DOM, no fetch: the people are in data/core.json from the first frame; their text (summary, story,
+// sources) is filled in when js/main.js loads data/people.json (js/core/lazy.js).
 import { wordAt } from './kings.js';
 import { formatSteps, mergeBadges } from './journey.js';
 import { isSchematicPlace } from './schematic.js';
@@ -17,69 +18,34 @@ export const displayName = (p) => (p.qualifierKo ? `${p.nameKo} (${p.qualifierKo
 export const wordsOf = (p) => [...new Set([p.nameKo, ...(p.aliases || []), ...(p.sharedAliases || [])])].filter(Boolean);
 
 /**
- * The Presidents of the Church (data/prophets.json) and the women (data/women.json) who are also in
- * data/people.json, under their people.json id. Listed by hand, not matched by name (「막달라 마리아」 is
- * 「마리아 (막달라)」 there); tests/people-roster.test.mjs fails when one sharing an English name is missing.
+ * Errors in data/people.json against the rest of the dataset: unique ids, a name, an era, a summary or a story,
+ * events and journeys that exist, and sources. (tests/people.test.mjs checks the rest: time order, aliases.)
  */
-export const SAME_PERSON = Object.freeze({
-  'prophet-joseph-smith': 'joseph-smith',
-  'prophet-brigham-young': 'brigham-young',
-  'prophet-john-taylor': 'john-taylor',
-  'prophet-wilford-woodruff': 'wilford-woodruff',
-  'prophet-joseph-f-smith': 'joseph-f-smith',
-  'woman-eve': 'eve',
-  'woman-sarah': 'sarah',
-  'woman-ruth': 'ruth',
-  'woman-esther': 'esther',
-  'woman-mary': 'mary-mother-of-jesus',
-  'woman-mary-magdalene': 'mary-magdalene',
-  'woman-sariah': 'sariah',
-  'woman-lucy-mack-smith': 'lucy-mack-smith',
-  'woman-emma-smith': 'emma-smith',
-  'woman-eliza-r-snow': 'eliza-r-snow',
-});
-
-/** `ids` with `extra` added, each extra dated one before the first dated id of a later year, undated ones last. */
-function unionInTime(ids, extra, yearOf) {
-  const out = [...ids];
-  for (const id of extra) {
-    if (out.includes(id)) continue;
-    const y = yearOf(id);
-    const at = y === null ? -1 : out.findIndex(x => { const yx = yearOf(x); return yx !== null && yx > y; });
-    if (at === -1) out.push(id); else out.splice(at, 0, id);
-  }
-  return out;
-}
-
-/**
- * One roster: `people` (data/people.json, loaded whole) with `prophets` and `women` (their core items, whose
- * summary and sources may land later) folded in. New array and objects; the inputs are left as they are. One in
- * `same` is the people.json person with both sets of events (in time order, by `eventYear(id)` → first year or
- * null), journeys and sources, and `formerIds` naming the other id; the rest follow every people.json entry,
- * prophets then women, as people of their era (a President: 교회 역사).
- */
-export function mergePeople(people, prophets = [], women = [], eventYear = () => null, same = SAME_PERSON) {
-  const list = (people || []).map(p => ({ ...p }));
-  const byId = new Map(list.map(p => [p.id, p]));
-  const extra = [];
-  const fold = (x, collections) => {
-    const to = same[x.id] && byId.get(same[x.id]);
-    if (to) {
-      to.eventIds = unionInTime(to.eventIds || [], x.eventIds || [], eventYear);
-      to.journeyIds = [...new Set([...(to.journeyIds || []), ...(x.journeyIds || [])])];
-      const urls = new Set((to.sources || []).map(s => s.url));
-      to.sources = [...(to.sources || []), ...(x.sources || []).filter(s => !urls.has(s.url))];
-      to.formerIds = [...(to.formerIds || []), x.id];
-      return;
+export function personErrors(people, { eventIds, journeyIds }) {
+  if (people === undefined) return [];
+  if (!Array.isArray(people)) return ['invalid people'];
+  const errs = [];
+  const seen = new Set();
+  const str = v => typeof v === 'string' && v.trim() !== '';
+  for (const p of people) {
+    const id = p && p.id;
+    if (!p || typeof p !== 'object' || !str(id)) { errs.push('invalid person entry'); continue; }
+    if (seen.has(id)) errs.push(`duplicate person: ${id}`);
+    seen.add(id);
+    if (!str(p.nameKo) || !str(p.nameEn)) errs.push(`invalid name: ${id}`);
+    if (!Array.isArray(p.collections) || !p.collections.length) errs.push(`no collections: ${id}`);
+    if (!str(p.summary) && !str(p.story)) errs.push(`no summary or story: ${id}`);
+    if (!Array.isArray(p.eventIds)) errs.push(`invalid eventIds: ${id}`);
+    for (const e of Array.isArray(p.eventIds) ? p.eventIds : []) if (!eventIds.has(e)) errs.push(`unknown event: ${e} in ${id}`);
+    if (p.journeyIds !== undefined) {
+      if (!Array.isArray(p.journeyIds)) errs.push(`invalid journeyIds: ${id}`);
+      else for (const j of p.journeyIds) if (!journeyIds.has(j)) errs.push(`unknown journey: ${j} in ${id}`);
     }
-    extra.push({
-      id: x.id, nameKo: x.nameKo, nameEn: x.nameEn, collections, aliases: [],
-      eventIds: [...(x.eventIds || [])], journeyIds: [...(x.journeyIds || [])], summary: x.summary, sources: x.sources,
-    });
-  };
-  for (const x of prophets || []) fold(x, ['history']);
-  for (const x of women || []) fold(x, [x.collection]);
-  return [...list, ...extra];
+    if (!Array.isArray(p.sources) || !p.sources.length || p.sources.some(s => !s || !str(s.label) || typeof s.url !== 'string' || !/^https:\/\//.test(s.url))) {
+      errs.push(`no sources: ${id}`);
+    }
+  }
+  return errs;
 }
 
 /** The summary's first sentence (cut at a full stop followed by a space or the end), for a list row's one line. */
@@ -115,9 +81,8 @@ export function peopleRows(list, collections, order, firstYear) {
 
 const indexes = new WeakMap();
 /**
- * {list, byId, byEvent} of the loaded file (memoised per file): `byEvent` maps an event id to the people tagged
- * with it, in the file's order. An empty index for a file not loaded (null). A merged person is also found
- * under each of its `formerIds` (an old #person=prophet-… link).
+ * {list, byId, byEvent} of the people (memoised per list): `byEvent` maps an event id to the people tagged
+ * with it, in the file's order. An empty index for no list (null).
  */
 export function peopleIndex(list) {
   if (!Array.isArray(list)) return { list: [], byId: new Map(), byEvent: new Map() };
@@ -125,8 +90,7 @@ export function peopleIndex(list) {
   if (!idx) {
     const byEvent = new Map();
     for (const p of list) for (const id of p.eventIds || []) byEvent.set(id, [...(byEvent.get(id) || []), p]);
-    const byId = new Map(list.flatMap(p => [[p.id, p], ...(p.formerIds || []).map(f => [f, p])]));
-    idx = Object.freeze({ list, byId, byEvent });
+    idx = Object.freeze({ list, byId: new Map(list.map(p => [p.id, p])), byEvent });
     indexes.set(list, idx);
   }
   return idx;

@@ -116,7 +116,7 @@ export function createBoxes({ ds, index, store, act, map, colById, listDetail, l
       });
       return el('div', { class: 'prophet woman' }, [
         head,
-        w.summary ? el('p', { class: 'prophet__sum woman__sum', text: w.summary }) : null,
+        w.story || w.summary ? el('p', { class: 'prophet__sum woman__sum', text: w.story || w.summary }) : null,
         el('ul', { class: 'prophet__stops woman__stops', 'aria-label': `${w.nameKo}의 장소` }, [...chips, ...journeys]),
       ]);
     });

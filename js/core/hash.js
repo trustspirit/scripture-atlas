@@ -17,6 +17,8 @@ const SURFACES = ['map', 'schematic'];
  * map keeps the record for journey stops and future links.
  * Task 44 (collections by era, no `pgp`): 바벨 is 바벨론; the 아브라함서 journey and its five same-story
  * events are one with the 창세기 ones; 조셉 스미스—마태's Olivet event is one with 마 24.
+ * People as one source (2026-12-20): the Presidents and the women are people of data/people.json; their old
+ * group ids (prophet-…, woman-…) open the person.
  */
 export const MERGED_IDS = Object.freeze({
   place: Object.freeze({ babel: 'babylon' }),
@@ -28,6 +30,66 @@ export const MERGED_IDS = Object.freeze({
     'abraham-bethel-pgp': 'abraham-bethel',
     'abraham-egypt-pgp': 'abraham-egypt',
     'js-matthew-olivet': 'olivet-discourse',
+  }),
+  person: Object.freeze({
+    'prophet-joseph-smith': 'joseph-smith',
+    'prophet-brigham-young': 'brigham-young',
+    'prophet-john-taylor': 'john-taylor',
+    'prophet-wilford-woodruff': 'wilford-woodruff',
+    'prophet-lorenzo-snow': 'lorenzo-snow',
+    'prophet-joseph-f-smith': 'joseph-f-smith',
+    'prophet-heber-j-grant': 'heber-j-grant',
+    'prophet-george-albert-smith': 'george-albert-smith',
+    'prophet-david-o-mckay': 'david-o-mckay',
+    'prophet-joseph-fielding-smith': 'joseph-fielding-smith',
+    'prophet-harold-b-lee': 'harold-b-lee',
+    'prophet-spencer-w-kimball': 'spencer-w-kimball',
+    'prophet-ezra-taft-benson': 'ezra-taft-benson',
+    'prophet-howard-w-hunter': 'howard-w-hunter',
+    'prophet-gordon-b-hinckley': 'gordon-b-hinckley',
+    'prophet-thomas-s-monson': 'thomas-s-monson',
+    'prophet-russell-m-nelson': 'russell-m-nelson',
+    'prophet-dallin-h-oaks': 'dallin-h-oaks',
+    'woman-eve': 'eve',
+    'woman-sarah': 'sarah',
+    'woman-rebekah': 'rebekah',
+    'woman-rachel': 'rachel',
+    'woman-miriam': 'miriam',
+    'woman-rahab': 'rahab',
+    'woman-deborah': 'deborah',
+    'woman-ruth': 'ruth',
+    'woman-hannah': 'hannah',
+    'woman-abigail': 'abigail',
+    'woman-widow-zarephath': 'widow-zarephath',
+    'woman-shunammite': 'shunammite',
+    'woman-esther': 'esther',
+    'woman-elisabeth': 'elisabeth',
+    'woman-mary': 'mary-mother-of-jesus',
+    'woman-anna': 'anna',
+    'woman-samaritan': 'samaritan',
+    'woman-martha': 'martha',
+    'woman-mary-of-bethany': 'mary-of-bethany',
+    'woman-mary-magdalene': 'mary-magdalene',
+    'woman-tabitha': 'tabitha',
+    'woman-lydia': 'lydia',
+    'woman-priscilla': 'priscilla',
+    'woman-phoebe': 'phoebe',
+    'woman-sariah': 'sariah',
+    'woman-ishmael-daughters': 'ishmael-daughters',
+    'woman-lamoni-queen': 'lamoni-queen',
+    'woman-abish': 'abish',
+    'woman-lamoni-father-queen': 'lamoni-father-queen',
+    'woman-stripling-mothers': 'stripling-mothers',
+    'woman-mary-whitmer': 'mary-whitmer',
+    'woman-lucy-mack-smith': 'lucy-mack-smith',
+    'woman-emma-smith': 'emma-smith',
+    'woman-elizabeth-ann-whitney': 'elizabeth-ann-whitney',
+    'woman-eliza-r-snow': 'eliza-r-snow',
+    'woman-mary-fielding-smith': 'mary-fielding-smith',
+    'woman-mary-elizabeth-rollins': 'mary-elizabeth-rollins',
+    'woman-jane-manning-james': 'jane-manning-james',
+    'woman-emmeline-b-wells': 'emmeline-b-wells',
+    'woman-zina-d-h-young': 'zina-d-h-young',
   }),
 });
 
@@ -68,7 +130,7 @@ export function parseHash(hash, aliases = MERGED_IDS) {
     // F4: a temple card (data/temples.json id; checked against the file once it is loaded)
     templeId: params.get('temple') || null,
     // F3: a person (data/people.json id; checked against the file once it is loaded)
-    personId: params.get('person') || null,
+    personId: resolveId(params.get('person') || null, aliases.person),
     collections: linkedCollections(params),
   };
 }

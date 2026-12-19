@@ -97,9 +97,9 @@ test('merged ids in #journey / #place links open the survivor (parseHash and lin
 
 test('on-disk merge map: every survivor exists in its own kind, no retired id is left in the data or pointed at', () => {
   const ds = loadAllFromDisk('.');
-  const ids = { place: new Set(ds.places.map(x => x.id)), event: new Set(ds.events.map(x => x.id)), journey: new Set(ds.journeys.map(x => x.id)) };
+  const ids = { place: new Set(ds.places.map(x => x.id)), event: new Set(ds.events.map(x => x.id)), journey: new Set(ds.journeys.map(x => x.id)), person: new Set(ds.people.map(x => x.id)) };
   assert.ok(Object.isFrozen(MERGED_IDS));
-  assert.deepEqual(Object.keys(MERGED_IDS).sort(), ['event', 'journey', 'place']);
+  assert.deepEqual(Object.keys(MERGED_IDS).sort(), ['event', 'journey', 'person', 'place']);
   for (const kind of Object.keys(MERGED_IDS)) {
     assert.ok(Object.isFrozen(MERGED_IDS[kind]), kind);
     for (const old of Object.keys(MERGED_IDS[kind])) {
@@ -114,7 +114,7 @@ test('on-disk merge map: every survivor exists in its own kind, no retired id is
   for (const c of ds.saints) for (const p of c.placeIds || []) assert.ok(!gonePlace.has(p), `${c.id} points at a merged place`);
   for (const s of ds.schematics) for (const a of s.arrivals || []) assert.ok(!gonePlace.has(a.origin), `schematic origin ${a.origin} is merged`);
   const goneJourney = new Set(Object.keys(MERGED_IDS.journey));
-  for (const x of [...(ds.prophets || []), ...(ds.women || [])]) {
+  for (const x of ds.people) {
     for (const id of x.eventIds || []) assert.ok(!goneEvent.has(id), `${x.id} names merged event ${id}`);
     for (const id of x.journeyIds || []) assert.ok(!goneJourney.has(id), `${x.id} names merged journey ${id}`);
   }

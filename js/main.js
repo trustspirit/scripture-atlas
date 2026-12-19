@@ -30,7 +30,7 @@ import { mountListDrawer } from './ui/listdrawer.js';
 import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
 import { mountHowTo } from './ui/howto.js';
-import { PEOPLE_FILE, peopleIndex, personStops, stepView, mergePeople } from './core/people.js';
+import { peopleIndex, personStops, stepView } from './core/people.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -64,29 +64,15 @@ async function boot() {
   const index = buildIndex(ds);
   const sch = (ds.schematics || [])[0] || null;
   // Selection and view change together: a schematic journey/place opens the schematic, a mapped one the map.
-  // F2 / F4 / F3: whole files fetched on first need (journey metrics with the first journey opened, temples with
-  // the 「성전」 layer, a temple card or the search, people after the first frame, at once for a #person= link or
-  // the search); each landing draws the views that show it again
+  // F2 / F4: whole files fetched on first need (journey metrics with the first journey opened, temples with the
+  // 「성전」 layer, a temple card or the search); each landing draws the views that show it again
   const docs = createDocLoader(fetchJson, () => bump());
-  const peopleDoc = () => docs.get(PEOPLE_FILE);
-  // the 후기의 선지자 / 여성들의 이야기 files: their text lands after the first frame (above the store: people()
-  // runs while it is made)
-  const LIST_FILES = [...DATA_FILES.prophets, ...DATA_FILES.women];
+  // F3 people: every person is in the core (names, eras, events) from the first frame; their text (summary,
+  // story, sources) lands with data/people.json, which also carries the 후기의 선지자 / 여성들의 이야기 boxes' text
+  // (above the store: people() runs while it is made)
+  const LIST_FILES = DATA_FILES.people;
   const stopsMemo = new Map();
-  // one roster: people.json with the prophets and the women folded in (core/people.js mergePeople), made again
-  // when the people file or the prophets' and women's text lands
-  const eventYear = (id) => { const e = index.eventById.get(id); return e && Array.isArray(e.year) ? e.year[0] : null; };
-  let roster = { data: null, done: -1, idx: null };
-  const people = () => {
-    const d = peopleDoc();
-    if (d.status !== 'ready') return null;
-    const done = loader.doneCount(LIST_FILES);
-    if (roster.data !== d.data || roster.done !== done) {
-      if (roster.data !== d.data) stopsMemo.clear();
-      roster = { data: d.data, done, idx: peopleIndex(mergePeople(d.data, ds.prophets, ds.women, eventYear)) };
-    }
-    return roster.idx;
-  };
+  const people = () => peopleIndex(ds.people);
   /** The person's events in time order with where each is shown (core/people.js personStops); [] while unknown. */
   const personStopsOf = (id) => {
     const idx = people();
@@ -108,7 +94,6 @@ async function boot() {
   let introSeen = false;
   try { introSeen = localStorage.getItem(INTRO_KEY) === '1'; } catch { /* private mode */ }
   const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && !fromHash.selectedTempleId && !fromHash.selectedPersonId && fromHash.surface !== 'schematic';
-  if (fromHash.selectedPersonId) docs.need(PEOPLE_FILE);
   const store = createStore(
     // the 「지형」 menu's switches start as the reader last set them (js/ui/prefs.js); a #temple= link turns 성전 on
     { ...initialState(ds), ...loadLayerPrefs(), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
@@ -255,7 +240,7 @@ async function boot() {
   });
   browse = renderBrowse($('index'), ds, index, store, {
     map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc,
-    people, personStops: personStopsOf, peopleStatus: () => peopleDoc().status, peopleRetry: () => docs.ensure(PEOPLE_FILE).catch(() => {}), stepBack: () => back.back(), howto,
+    people, personStops: personStopsOf, stepBack: () => back.back(), howto,
   });
   renderRuler($('ruler'), ds, index, store);
   {
@@ -357,7 +342,7 @@ async function boot() {
   // not drawn again, so its video frames do not reload.
   // The search text is not among them: the card shows the same rows whatever is typed, so typing and then
   // picking a hymn or chapter on the open card (Task 62) leaves it as it is — its rows as the reader left them.
-  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'collections', 'yearRange', 'surface', 'detail', 'people'];
+  const DETAIL_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'collections', 'yearRange', 'surface', 'detail'];
   const cardFiles = (state) => (state.selectedPlaceId ? placeCardFiles(files, index, state.selectedPlaceId, state.selectedJourneyId) : []);
   let lastDetail = null;
   // A hymn or 「성도들」 pick (Task 54) scrolls the card to its section; again as text above it arrives, until
@@ -458,8 +443,7 @@ async function boot() {
     if (state.selectedTempleId && !state.selectedPlaceId) { lastDetail = null; renderTempleDrawer(state); return; }
     lastTemple = null;
     saidTemple = null;
-    // 'people': the names in the events' text become buttons once data/people.json is in (F3)
-    const keys = DETAIL_KEYS.map(k => (k === 'detail' ? detailKey(cardFiles(state)) : k === 'people' ? peopleDoc().status : state[k]));
+    const keys = DETAIL_KEYS.map(k => (k === 'detail' ? detailKey(cardFiles(state)) : state[k]));
     if (lastDetail && keys.every((v, i) => v === lastDetail[i])) {
       if (state.selectedPlaceId && state.cardFocus !== focusLive && state.cardFocus) scrollToFocus(state, detailOf(cardFiles(state)).status);
       return;
@@ -467,7 +451,7 @@ async function boot() {
     const placeChanged = !lastDetail || lastDetail[0] !== state.selectedPlaceId;
     // only the detail (or the people file, whose names become buttons) arrived: the same card, filled in
     // where the reader is — its rows as they were, the row a pick or a link went to still marked
-    const onlyDetail = !placeChanged && keys.every((v, i) => v === lastDetail[i] || DETAIL_KEYS[i] === 'detail' || DETAIL_KEYS[i] === 'people');
+    const onlyDetail = !placeChanged && keys.every((v, i) => v === lastDetail[i] || DETAIL_KEYS[i] === 'detail');
     lastDetail = keys;
     if (state.selectedPlaceId) {
       const was = onlyDetail ? drawer.querySelector('.drawer__card') : null;
@@ -514,7 +498,7 @@ async function boot() {
   // ---------- F3 people ----------
   // ui/person.js (the badges on the map) with the first person opened
   const personUi = lazyModule(() => import('./ui/person.js'), (m) => m.mountPersonLayer({
-    store, map, people, need: () => docs.need(PEOPLE_FILE), personStops: personStopsOf,
+    store, map, people, need: () => need(LIST_FILES), personStops: personStopsOf,
     colorOf: (p) => colorById.get(p.collections[0]) || '#111111', stage: $('stage'), linked: fromHash.selectedPersonId || null,
   }));
   const wantPerson = (s) => { if (s.selectedPersonId) personUi.need(); };
@@ -623,7 +607,7 @@ async function boot() {
   // The list boxes' text (후기의 선지자, 여성들의 이야기) once the first frame is drawn; their rows and counts
   // come from the core.
   // F3: the people too, so the names in the cards' event text can be tapped
-  requestAnimationFrame(() => setTimeout(() => { need(LIST_FILES); docs.need(PEOPLE_FILE); }, 0));
+  requestAnimationFrame(() => setTimeout(() => { need(LIST_FILES); }, 0));
 }
 
 function showFailure(message) {

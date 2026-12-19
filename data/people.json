@@ -32,14 +32,33 @@
       "이브"
     ],
     "summary": "첫 여자이자 아담의 아내, 모든 산 자의 어머니.",
+    "story": "이 지상에 살게 된 첫 번째 여자이자 아담의 아내. 아담은 그가 모든 산 자의 어미가 되었으므로 그 이름을 이브라 불렀다(모세 4:26). 동산에서 나온 뒤 이브는 “우리의 범법이 아니었더면 우리가 결코 후손을 갖지 못하였을 것이요, 선과 악, 그리고 우리의 구속의 기쁨, 그리고 하나님께서 순종하는 자 모두에게 주시는 영생을 결코 알지 못하였을 것이니라” 하며 기뻐했다(모세 5:11).",
     "eventIds": [
       "eden-fall",
       "cain-and-abel"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/eve?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 이브",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/eve?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Eve",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/eve?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모세서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모세서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/moses/5?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "모세 4:26"
       }
     ]
   },
@@ -74,8 +93,8 @@
   {
     "id": "noah",
     "nameKo": "노아",
-    "qualifierKo": "성경의 족장",
     "nameEn": "Noah",
+    "qualifierKo": "성경의 족장",
     "collections": [
       "ot"
     ],
@@ -155,6 +174,7 @@
       "사라"
     ],
     "summary": "아브라함의 아내이자 이삭의 어머니.",
+    "story": "아브라함의 첫째 아내. 나이가 많아 늙었으나 하나님이 말씀하신 시기가 되어 노년의 아브라함에게 아들 이삭을 낳았다(창 18:11; 21:2). 사라가 헤브론에서 죽자 아브라함은 막벨라 밭 굴을 사서 그를 장사했다(창 23:2, 19).",
     "eventIds": [
       "abraham-ur",
       "three-visitors-mamre",
@@ -166,10 +186,24 @@
     "journeyIds": [
       "ot-abraham"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sarah?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 사라",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sarah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/23?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "창 23:2"
       }
     ]
   },
@@ -202,8 +236,8 @@
   {
     "id": "jacob-israel",
     "nameKo": "야곱",
-    "qualifierKo": "이삭의 아들",
     "nameEn": "Jacob (son of Isaac)",
+    "qualifierKo": "이삭의 아들",
     "collections": [
       "ot"
     ],
@@ -244,8 +278,8 @@
   {
     "id": "joseph-of-egypt",
     "nameKo": "요셉",
-    "qualifierKo": "야곱의 아들",
     "nameEn": "Joseph (son of Jacob)",
+    "qualifierKo": "야곱의 아들",
     "collections": [
       "ot"
     ],
@@ -335,8 +369,8 @@
   {
     "id": "aaron",
     "nameKo": "아론",
-    "qualifierKo": "모세의 형제",
     "nameEn": "Aaron (brother of Moses)",
+    "qualifierKo": "모세의 형제",
     "collections": [
       "ot"
     ],
@@ -408,8 +442,8 @@
   {
     "id": "gideon",
     "nameKo": "기드온",
-    "qualifierKo": "구약전서",
     "nameEn": "Gideon (Old Testament)",
+    "qualifierKo": "구약전서",
     "collections": [
       "ot"
     ],
@@ -445,6 +479,7 @@
       "룻"
     ],
     "summary": "시어머니 나오미를 따라 베들레헴에 와서 보아스와 결혼한 모압 여인, 다윗의 증조모.",
+    "story": "시어머니 나오미의 아들과 결혼한 모압 여인. 남편이 죽은 뒤에도 나오미를 떠나지 않고 “어머니의 백성이 나의 백성이 되고 어머니의 하나님이 나의 하나님이 되시리니”라고 말하며 베들레헴으로 따라왔다(룻 1:16). 그곳에서 보아스와 결혼해 오벳을 낳았고, 오벳은 다윗의 아버지 이새의 아버지였다(룻 4:13–17).",
     "eventIds": [
       "elimelech-to-moab",
       "ruth-in-moab",
@@ -453,18 +488,32 @@
     "journeyIds": [
       "ot-ruth"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ruth?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 룻",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ruth?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/4?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "룻 1:4"
       }
     ]
   },
   {
     "id": "samuel",
     "nameKo": "사무엘",
-    "qualifierKo": "구약전서의 선지자",
     "nameEn": "Samuel (Old Testament prophet)",
+    "qualifierKo": "구약전서의 선지자",
     "collections": [
       "ot"
     ],
@@ -501,8 +550,8 @@
   {
     "id": "saul-king",
     "nameKo": "사울",
-    "qualifierKo": "이스라엘의 왕",
     "nameEn": "Saul (king of Israel)",
+    "qualifierKo": "이스라엘의 왕",
     "collections": [
       "ot"
     ],
@@ -781,14 +830,33 @@
       "에스더"
     ],
     "summary": "바사 왕의 왕후가 되어 자기 백성을 구한 유대 여인.",
+    "story": "부모를 잃고 모르드개가 자기 딸 같이 양육한 처녀로, 아하수에로 왕이 와스디 대신 왕후로 삼았다(에 2:7, 16–17). 하만이 유다인을 모두 죽이려 하자, 수산의 유다인에게 금식을 청한 뒤 “죽으면 죽으리이다”라고 하며 규례를 어기고 왕에게 나아갔다(에 4:16). 왕의 발 아래 엎드려 하만의 악한 꾀를 제거하기를 울며 구해 자기 백성을 구했다(에 8:3).",
     "eventIds": [
       "esther-queen-susa",
       "esther-before-king"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esther?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 에스더",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esther?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스더 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/8?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "에 2:7"
       }
     ]
   },
@@ -842,6 +910,333 @@
       {
         "label": "교회 · 경전 안내서: 느헤미야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nehemiah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "rebekah",
+    "nameKo": "리브가",
+    "nameEn": "Rebekah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "이삭의 아내이자 에서와 야곱의 어머니. 하란의 우물가에서 아브라함의 종과 그의 낙타들에게 물을 길어 주었고, 그와 함께 가겠느냐는 물음에 “가겠나이다”라고 대답했다(창 24:15–20, 58). 이삭은 그를 아내로 맞아 사랑했으며, 리브가가 임신하지 못하자 이삭이 여호와께 간구했고 여호와께서 들으셔서 그가 임신했다(창 24:67; 25:21).",
+    "eventIds": [
+      "rebekah-haran-well",
+      "jacob-leaves-beersheba"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rebekah?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 리브가",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rebekah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Rebekah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rebekah?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "창 24:15"
+      }
+    ]
+  },
+  {
+    "id": "rachel",
+    "nameKo": "라헬",
+    "nameEn": "Rachel",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "라반의 작은 딸로, 야곱은 그를 더 사랑하여 그를 위해 라반에게 칠 년을 섬기겠다고 했다(창 29:16–18). 오래 임신하지 못하다가 하나님이 그의 소원을 들으시고 태를 여셔서 요셉을 낳았다(창 30:22–24). 베냐민을 낳다가 죽어 에브랏 곧 베들레헴 길에 장사되었다(창 35:16–19).",
+    "eventIds": [
+      "jacob-haran",
+      "rachel-bethlehem"
+    ],
+    "journeyIds": [
+      "ot-jacob"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rachel?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 라헬",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rachel?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Rachel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rachel?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 29장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/29?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 30장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/30?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "창 29:6"
+      }
+    ]
+  },
+  {
+    "id": "miriam",
+    "nameKo": "미리암",
+    "nameEn": "Miriam",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "모세와 아론의 누이. 갈대 상자에 담긴 아기 모세가 어떻게 되는지 멀리 서서 지켜보았고(출 2:4–8), 홍해를 건넌 뒤에는 선지자로서 소고를 잡고 여인들을 이끌어 여호와를 찬송했다(출 15:20–21). 하세롯에서 모세를 비방하다 나병에 걸려 이레 동안 진영 밖에 갇혔고, 백성은 그가 돌아올 때까지 행진하지 않았다(민 12:1–15).",
+    "eventIds": [
+      "moses-in-the-nile",
+      "exodus-red-sea",
+      "miriam-hazeroth"
+    ],
+    "journeyIds": [
+      "ot-exodus"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/miriam?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 미리암",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/miriam?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Miriam",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/miriam?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 민수기 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/12?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "출 15:20"
+      }
+    ]
+  },
+  {
+    "id": "rahab",
+    "nameKo": "라합",
+    "nameEn": "Rahab",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "여리고 성벽 위 자기 집에 여호수아가 보낸 두 정탐꾼을 숨겨 준 여인. 그는 “여호와께서 이 땅을 너희에게 주신 줄을 내가 아노라”고 말하고 가족을 살려 달라고 맹세를 청했으며, 여리고가 무너질 때 여호수아는 라합과 그의 가족을 살렸다(수 2:9–14; 6:25). 히브리서는 그가 믿음으로 정탐꾼을 영접하였으므로 멸망하지 아니하였다고 기록한다(히 11:31).",
+    "eventIds": [
+      "rahab-spies"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/2?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 여호수아 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/6?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Rahab",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rahab?lang=eng"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "수 2:1"
+      }
+    ]
+  },
+  {
+    "id": "deborah",
+    "nameKo": "드보라",
+    "nameEn": "Deborah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "랍비돗의 아내로, 이스라엘의 사사가 된 여선지자. 에브라임 산지 종려나무 아래에서 이스라엘 자손의 재판을 했다(삿 4:4–5). 바락을 불러 시스라의 군대와 싸우게 했고, 바락이 함께 가지 않으면 자기도 가지 않겠다고 하자 그와 함께 게데스로 올라갔으며, 승리 뒤 바락과 함께 여호와를 노래했다(삿 4:6–10; 5:1–3).",
+    "eventIds": [
+      "deborah-judges",
+      "barak-tabor",
+      "sisera-kishon"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/deborah?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 드보라",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/deborah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Deborah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/deborah?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/5?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "삿 4:4"
+      }
+    ]
+  },
+  {
+    "id": "hannah",
+    "nameKo": "한나",
+    "nameEn": "Hannah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "엘가나의 아내로, 자식이 없어 마음이 괴로워 실로의 여호와의 전에서 통곡하며 기도하고, 아들을 주시면 그의 평생을 여호와께 드리겠다고 서원했다(삼상 1:1–11). 아들을 낳아 사무엘이라 이름했고, 젖을 뗀 뒤 실로에 데려가 “그의 평생을 여호와께 드리나이다”라고 하며 드렸다(삼상 1:20–28). 그 뒤 여호와께 감사하는 노래를 불렀다(삼상 2:1–10).",
+    "eventIds": [
+      "hannah-prays-shiloh",
+      "samuel-born-ramah",
+      "hannah-brings-samuel"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hannah?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 한나",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hannah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hannah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hannah?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/2?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "삼상 1:2"
+      }
+    ]
+  },
+  {
+    "id": "abigail",
+    "nameKo": "아비가일",
+    "nameEn": "Abigail",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "갈멜에서 양 털을 깎던 나발의 아내로, 총명하고 용모가 아름다운 여인(삼상 25:3). 나발이 다윗의 청을 모욕하며 거절해 다윗이 사람들을 이끌고 올라오자, 떡과 포도주와 양을 싣고 나가 엎드려 피를 흘리지 말라고 간청했다. 다윗은 오늘 자기가 피를 흘릴 것과 친히 복수하는 것을 그가 막았다며 여호와를 찬송하고 그의 지혜를 칭찬했고, 나발이 죽은 뒤 그를 아내로 맞았다(삼상 25:32–42).",
+    "eventIds": [
+      "abigail-carmel"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/25?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/25?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Abigail",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/abigail?lang=eng"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "삼상 25:3"
+      }
+    ]
+  },
+  {
+    "id": "widow-zarephath",
+    "nameKo": "사르밧의 과부",
+    "nameEn": "Widow of Zarephath",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "시돈에 속한 사르밧의 과부로, 흉년에 엘리야에게 음식을 대접했다(왕상 17:9). 통에 가루 한 움큼과 병에 기름 조금밖에 없었으나 엘리야의 말대로 하였고, 통의 가루가 떨어지지 아니하고 병의 기름이 없어지지 아니했다(왕상 17:12–16). 뒤에 아들이 죽었다가 엘리야의 기도로 살아나자, 그는 엘리야가 하나님의 사람이며 그 입에 있는 여호와의 말씀이 진실한 줄 안다고 고백했다(왕상 17:17–24).",
+    "eventIds": [
+      "elijah-zarephath"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Zarephath",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/zarephath?lang=eng"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "왕상 17:9",
+        "terms": [
+          "사르밧",
+          "과부"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shunammite",
+    "nameKo": "수넴 여인",
+    "nameEn": "Shunammite woman",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [],
+    "story": "엘리사가 지날 때마다 음식을 대접한 수넴의 귀한 여인(왕하 4:8). 그를 하나님의 거룩한 사람으로 알아보고 남편과 함께 담 위에 작은 방을 만들어 머물게 했으며, 엘리사의 말대로 아들을 얻었다(왕하 4:9–17). 아이가 죽자 갈멜 산으로 엘리사를 찾아갔고, 엘리사가 기도하여 아이가 살아나자 그의 발 앞에 엎드려 절했다(왕하 4:18–37).",
+    "eventIds": [
+      "shunammite-woman"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/4?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/4?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "왕하 4:8",
+        "terms": [
+          "수넴",
+          "여인"
+        ]
       }
     ]
   },
@@ -949,8 +1344,8 @@
   {
     "id": "mary-mother-of-jesus",
     "nameKo": "마리아",
-    "qualifierKo": "예수의 어머니",
     "nameEn": "Mary (mother of Jesus)",
+    "qualifierKo": "예수의 어머니",
     "collections": [
       "nt"
     ],
@@ -959,6 +1354,7 @@
       "마리아"
     ],
     "summary": "나사렛의 처녀로 하나님의 아들의 어머니가 되었다.",
+    "story": "갈릴리 나사렛에서 요셉과 약혼한 처녀로, 천사 가브리엘이 그가 아들을 낳아 그 이름을 예수라 하리라고 알리자 “주의 여종이오니 말씀대로 내게 이루어지이다”라고 대답했다(눅 1:26–38). 베들레헴에서 첫아들을 낳아 구유에 뉘었고, 그 일에 관한 모든 말을 마음에 새기어 생각했다(눅 2:7, 19). 십자가 곁에 섰을 때, 예수께서 어머니와 사랑하시는 제자가 곁에 서 있는 것을 보시고 그에게 “여자여 보소서 아들이니이다” 하셨다(요 19:25–26).",
     "eventIds": [
       "mary-annunciation",
       "jesus-birth",
@@ -974,18 +1370,40 @@
       "jesus-childhood",
       "nt-jesus-age-twelve"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-mother-of-jesus?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 마리아",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-mother-of-jesus?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mary",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mary?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "눅 1:27"
       }
     ]
   },
   {
     "id": "joseph-husband-of-mary",
     "nameKo": "요셉",
-    "qualifierKo": "마리아의 남편",
     "nameEn": "Joseph (husband of Mary)",
+    "qualifierKo": "마리아의 남편",
     "collections": [
       "nt"
     ],
@@ -1100,8 +1518,8 @@
   {
     "id": "james-son-of-zebedee",
     "nameKo": "야고보",
-    "qualifierKo": "세베대의 아들",
     "nameEn": "James (son of Zebedee)",
+    "qualifierKo": "세베대의 아들",
     "collections": [
       "nt",
       "history"
@@ -1129,8 +1547,8 @@
   {
     "id": "john-son-of-zebedee",
     "nameKo": "요한",
-    "qualifierKo": "세베대의 아들",
     "nameEn": "John (son of Zebedee)",
+    "qualifierKo": "세베대의 아들",
     "collections": [
       "nt",
       "history"
@@ -1279,8 +1697,8 @@
   {
     "id": "mary-magdalene",
     "nameKo": "마리아",
-    "qualifierKo": "막달라",
     "nameEn": "Mary Magdalene",
+    "qualifierKo": "막달라",
     "collections": [
       "nt"
     ],
@@ -1291,15 +1709,38 @@
       "마리아"
     ],
     "summary": "부활하신 그리스도를 처음 본 갈릴리 막달라 출신의 제자.",
+    "story": "일곱 귀신이 나간 막달라 사람 마리아로, 다른 여자들과 함께 자기들의 소유로 예수와 제자들을 섬겼다(눅 8:1–3). 십자가 곁에 섰고, 부활하신 예수께서 먼저 그에게 나타나셨다(요 19:25; 막 16:9). 그는 제자들에게 가서 “내가 주를 보았다”고 전했다(요 20:18).",
     "eventIds": [
       "mary-magdalene-galilee",
       "crucifixion",
       "resurrection"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 마리아",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-magdalene?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/16?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "눅 8:2",
+        "terms": [
+          "막달라",
+          "마리아"
+        ]
       }
     ]
   },
@@ -1327,8 +1768,8 @@
   {
     "id": "philip-the-evangelist",
     "nameKo": "빌립",
-    "qualifierKo": "전도자",
     "nameEn": "Philip (the evangelist)",
+    "qualifierKo": "전도자",
     "collections": [
       "nt"
     ],
@@ -1349,7 +1790,12 @@
     "journeyIds": [
       "philip-samaria-gaza"
     ],
-    "sources": []
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 빌립",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/philip?lang=kor"
+      }
+    ]
   },
   {
     "id": "timothy",
@@ -1381,10 +1827,305 @@
     ]
   },
   {
+    "id": "elisabeth",
+    "nameKo": "엘리사벳",
+    "nameEn": "Elisabeth",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "아론의 자손으로 제사장 사가랴의 아내이며 침례 요한의 어머니(눅 1:5–13). 잉태하지 못해 자식이 없었으나 천사 가브리엘이 알린 대로 아들을 낳았다. 친족 마리아가 문안하자 성령의 충만함을 받아 “내 주의 어머니가 내게 나아오니 이 어찌 된 일인가”라고 말했다(눅 1:41–43).",
+    "eventIds": [
+      "zacharias-temple"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisabeth?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 엘리사벳",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisabeth?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elisabeth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elisabeth?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "눅 1:5"
+      }
+    ]
+  },
+  {
+    "id": "anna",
+    "nameKo": "안나",
+    "nameEn": "Anna",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "아셀 지파 바누엘의 딸로 여선지자. 결혼한 지 일곱 해 만에 과부가 되어 성전을 떠나지 않고 주야로 금식하며 기도로 섬겼다(눅 2:36–37). 아기 예수가 성전에 왔을 때 나아와 하나님께 감사하고, 예루살렘의 속량을 바라는 모든 사람에게 그에 대하여 말했다(눅 2:38).",
+    "eventIds": [
+      "presentation-simeon-anna"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/anna?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 안나",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/anna?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Anna",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/anna?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "눅 2:36"
+      }
+    ]
+  },
+  {
+    "id": "samaritan",
+    "nameKo": "사마리아 여자",
+    "nameEn": "Woman of Samaria",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "수가의 야곱의 우물에 물을 길으러 왔다가 예수께서 물을 좀 달라 하시자 이야기를 나눈 여인(요 4:7). 그가 메시야가 오시리라고 말하자 예수께서 “네게 말하는 내가 그라” 하셨다(요 4:25–26). 여자는 물동이를 버려 두고 동네에 들어가 사람들을 불렀고, 그의 증언으로 그 동네의 많은 사마리아인이 예수를 믿었다(요 4:28–39).",
+    "eventIds": [
+      "samaritan-woman"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 요한복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 사마리아인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samaritans?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "요 4:7"
+      }
+    ]
+  },
+  {
+    "id": "martha",
+    "nameKo": "마르다",
+    "nameEn": "Martha",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "베다니에 살던 나사로와 마리아의 자매. 예수를 자기 집에 영접했고, 준비하는 일로 분주했다(눅 10:38–42). 나사로가 죽은 뒤 예수를 맞으러 나가 “주는 그리스도시요 세상에 오시는 하나님의 아들이신 줄 내가 믿나이다”라고 고백했다(요 11:27).",
+    "eventIds": [
+      "mary-and-martha",
+      "lazarus-raised"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/martha?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 마르다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/martha?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Martha",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/martha?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/11?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "눅 10:38"
+      }
+    ]
+  },
+  {
+    "id": "mary-of-bethany",
+    "nameKo": "베다니의 마리아",
+    "nameEn": "Mary of Bethany",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "나사로와 마르다의 자매. 주의 발치에 앉아 말씀을 들었고, 주께서 “마리아는 이 좋은 편을 택하였으니 빼앗기지 아니하리라” 하셨다(눅 10:39–42). 유월절 엿새 전 베다니에서 지극히 비싼 나드 향유를 예수의 발에 붓고 자기 머리털로 그 발을 닦았다(요 12:1–3).",
+    "eventIds": [
+      "mary-and-martha",
+      "lazarus-raised",
+      "anointing-at-bethany"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-of-bethany?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 마리아, 베다니의",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mary-of-bethany?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "요 11:1",
+        "terms": [
+          "베다니",
+          "마리아"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tabitha",
+    "nameKo": "다비다",
+    "nameEn": "Tabitha (Dorcas)",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "욥바의 여제자로, 선행과 구제하는 일이 심히 많았다(행 9:36). 그가 병들어 죽자 과부들이 울며 그가 지은 속옷과 겉옷을 베드로에게 내보였고, 베드로가 무릎을 꿇고 기도한 뒤 그를 일으켰다(행 9:37–41). 이 일이 온 욥바에 알려져 많은 사람이 주를 믿었다(행 9:42).",
+    "eventIds": [
+      "peter-raises-dorcas"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dorcas",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dorcas?lang=eng"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "행 9:36"
+      }
+    ]
+  },
+  {
+    "id": "lydia",
+    "nameKo": "루디아",
+    "nameEn": "Lydia",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "두아디라 시의 자색 옷감 장사로, 하나님을 섬기는 여인(행 16:14). 빌립보 문 밖 강가에서 바울의 말을 들을 때 주께서 그 마음을 열어 따르게 하셨고, 그와 그 집이 다 침례를 받은 뒤 바울 일행을 강권하여 자기 집에 머물게 했다(행 16:13–15). 바울과 실라는 옥에서 나온 뒤에도 루디아의 집에 들어가 형제들을 만나 위로했다(행 16:40).",
+    "eventIds": [
+      "paul2-philippi"
+    ],
+    "journeyIds": [
+      "paul-journey-2"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "행 16:14"
+      }
+    ]
+  },
+  {
+    "id": "priscilla",
+    "nameKo": "브리스길라",
+    "nameEn": "Priscilla",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "남편 아굴라와 함께 로마에서 떠나 고린도에 온 유대인으로, 생업이 같은 바울과 함께 살며 천막을 만들었다(행 18:2–3). 바울과 함께 배를 타고 에베소로 가서, 요한의 침례만 알던 아볼로를 데려다가 하나님의 도를 더 정확하게 풀어 주었다(행 18:18–26). 바울은 브리스길라(로마서에서는 브리스가)와 아굴라를 자기 목숨을 위하여 목까지 내놓은 동역자라 불렀다(롬 16:3–4).",
+    "eventIds": [
+      "paul2-corinth",
+      "apollos-ephesus"
+    ],
+    "journeyIds": [
+      "paul-journey-2"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 로마서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/16?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Priscilla",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/priscilla?lang=eng"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "행 18:2"
+      }
+    ]
+  },
+  {
+    "id": "phoebe",
+    "nameKo": "뵈뵈",
+    "nameEn": "Phebe",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [],
+    "story": "바울이 로마 성도들에게 보낸 편지 끝에서 “겐그레아 교회의 일꾼으로 있는 우리 자매 뵈뵈”라고 추천한 여성이다(롬 16:1). 바울은 그가 여러 사람과 자기의 보호자가 되었으니 주 안에서 성도들의 합당한 예절로 영접하고 무엇이든지 소용되는 바를 도와 주라고 부탁했다(롬 16:2). 겐그레아는 고린도의 동쪽 항구로, 바울이 2차 선교 여행 끝에 배를 타고 수리아로 떠난 곳이기도 하다(행 18:18).",
+    "eventIds": [
+      "paul-cenchreae-phoebe"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/16?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 로마서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rom/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "롬 16:1"
+      }
+    ]
+  },
+  {
     "id": "lehi",
     "nameKo": "리하이",
-    "qualifierKo": "니파이의 아버지",
     "nameEn": "Lehi (father of Nephi)",
+    "qualifierKo": "니파이의 아버지",
     "collections": [
       "bom"
     ],
@@ -1427,6 +2168,7 @@
       "새라이아"
     ],
     "summary": "리하이의 아내이자 니파이의 어머니.",
+    "story": "리하이의 아내이며 레이맨, 레뮤엘, 샘, 니파이, 야곱, 요셉의 어머니로, 딸들도 낳았다(니전 2:5; 18:7; 니후 5:6). 아들들이 놋쇠판을 구하러 예루살렘에 간 동안 그들이 광야에서 죽었다고 생각해 남편에게 불평했지만, 아들들이 돌아오자 “이제 나는 주께서 나의 남편에게 광야로 도망하도록 명하셨음을 분명히 아노라”고 간증했다(니전 5:1–8). 바다를 건널 때에는 아들들의 반역으로 큰 슬픔을 겪어 병석에 눕게 되었다(니전 18:17–18).",
     "eventIds": [
       "lehi-jerusalem",
       "bom-sariah",
@@ -1435,18 +2177,36 @@
     "journeyIds": [
       "bom-lehi-arabia"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sariah?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 새라이아",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/sariah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "니전 2:5"
       }
     ]
   },
   {
     "id": "nephi-son-of-lehi",
     "nameKo": "니파이",
-    "qualifierKo": "리하이의 아들",
     "nameEn": "Nephi (son of Lehi)",
+    "qualifierKo": "리하이의 아들",
     "collections": [
       "bom"
     ],
@@ -1481,8 +2241,8 @@
   {
     "id": "jacob-son-of-lehi",
     "nameKo": "야곱",
-    "qualifierKo": "리하이의 아들",
     "nameEn": "Jacob (son of Lehi)",
+    "qualifierKo": "리하이의 아들",
     "collections": [
       "bom"
     ],
@@ -1508,8 +2268,8 @@
   {
     "id": "enos",
     "nameKo": "이노스",
-    "qualifierKo": "야곱의 아들",
     "nameEn": "Enos (son of Jacob)",
+    "qualifierKo": "야곱의 아들",
     "collections": [
       "bom"
     ],
@@ -1531,8 +2291,8 @@
   {
     "id": "king-benjamin",
     "nameKo": "베냐민",
-    "qualifierKo": "모사이야의 아버지",
     "nameEn": "King Benjamin",
+    "qualifierKo": "모사이야의 아버지",
     "collections": [
       "bom"
     ],
@@ -1556,8 +2316,8 @@
   {
     "id": "mosiah-son-of-benjamin",
     "nameKo": "모사이야",
-    "qualifierKo": "베냐민의 아들",
     "nameEn": "Mosiah (son of Benjamin)",
+    "qualifierKo": "베냐민의 아들",
     "collections": [
       "bom"
     ],
@@ -1639,8 +2399,8 @@
   {
     "id": "alma-the-younger",
     "nameKo": "앨마",
-    "qualifierKo": "앨마의 아들",
     "nameEn": "Alma (son of Alma)",
+    "qualifierKo": "앨마의 아들",
     "collections": [
       "bom"
     ],
@@ -1683,8 +2443,8 @@
   {
     "id": "ammon-son-of-mosiah",
     "nameKo": "암몬",
-    "qualifierKo": "모사이야의 아들",
     "nameEn": "Ammon (son of Mosiah)",
+    "qualifierKo": "모사이야의 아들",
     "collections": [
       "bom"
     ],
@@ -1760,8 +2520,8 @@
   {
     "id": "captain-moroni",
     "nameKo": "모로나이",
-    "qualifierKo": "대장",
     "nameEn": "Captain Moroni",
+    "qualifierKo": "대장",
     "collections": [
       "bom"
     ],
@@ -1800,8 +2560,8 @@
   {
     "id": "helaman-son-of-alma",
     "nameKo": "힐라맨",
-    "qualifierKo": "앨마의 아들",
     "nameEn": "Helaman (son of Alma)",
+    "qualifierKo": "앨마의 아들",
     "collections": [
       "bom"
     ],
@@ -1830,8 +2590,8 @@
   {
     "id": "samuel-the-lamanite",
     "nameKo": "사무엘",
-    "qualifierKo": "레이맨인",
     "nameEn": "Samuel the Lamanite",
+    "qualifierKo": "레이맨인",
     "collections": [
       "bom"
     ],
@@ -1855,8 +2615,8 @@
   {
     "id": "nephi-son-of-helaman",
     "nameKo": "니파이",
-    "qualifierKo": "힐라맨의 아들",
     "nameEn": "Nephi (son of Helaman)",
+    "qualifierKo": "힐라맨의 아들",
     "collections": [
       "bom"
     ],
@@ -1886,8 +2646,8 @@
   {
     "id": "mormon",
     "nameKo": "몰몬",
-    "qualifierKo": "니파이인 선지자",
     "nameEn": "Mormon",
+    "qualifierKo": "니파이인 선지자",
     "collections": [
       "bom"
     ],
@@ -1920,8 +2680,8 @@
   {
     "id": "moroni-son-of-mormon",
     "nameKo": "모로나이",
-    "qualifierKo": "몰몬의 아들",
     "nameEn": "Moroni (son of Mormon)",
+    "qualifierKo": "몰몬의 아들",
     "collections": [
       "bom",
       "history"
@@ -1992,6 +2752,218 @@
     ]
   },
   {
+    "id": "ishmael-daughters",
+    "nameKo": "이스마엘의 딸들",
+    "nameEn": "Daughters of Ishmael",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "story": "이스마엘의 다섯 딸은 가족과 함께 예루살렘을 떠나 광야의 리하이 일행에 합류했다(니전 7:2–5). 광야에서 두 딸은 니파이에게 대항한 모반에 가담했지만 다른 세 딸은 니파이 편에 남았고, 딸 중 하나는 어머니와 오라비 하나와 함께 간청하여 니파이를 해치려던 형들의 마음을 누그러뜨렸다(니전 7:6, 19). 니파이와 그 형들과 조램이 이들을 아내로 맞아 함께 약속의 땅으로 건너갔으며, 바다 위에서 형들이 니파이를 묶었을 때 니파이의 아내는 눈물과 기도로 호소했다(니전 16:7; 18:19).",
+    "eventIds": [
+      "lehi-sons-ishmael",
+      "lehi-nahom",
+      "bom-lehi-storm-at-sea"
+    ],
+    "journeyIds": [
+      "bom-lehi-arabia"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/7?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/18?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "니전 16:7"
+      }
+    ]
+  },
+  {
+    "id": "lamoni-queen",
+    "nameKo": "라모나이 왕의 왕후",
+    "nameEn": "Queen of King Lamoni",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "story": "레이맨인 라모나이 왕의 아내로, 왕이 죽은 듯 쓰러진 지 이틀 낮 이틀 밤이 되어 장사하자는 말이 나오자 암몬을 불러 남편을 봐 달라고 청했다(앨 19:2–5). 왕이 내일 일어나리라는 암몬의 말을 왕후가 믿자, 암몬은 그에게 “당신의 큰 신앙으로 말미암아 당신께 복이 있나이다”라고 말했다(앨 19:8–10). 왕후도 영에 압도되어 쓰러졌다가 에이비시가 손을 잡자 일어나 “오 무서운 지옥에서 나를 구해 주신 복되신 예수여”라고 외치고 왕의 손을 잡아 일으켰다(앨 19:13, 29–30).",
+    "eventIds": [
+      "bom-lamoni-converted"
+    ],
+    "journeyIds": [
+      "bom-sons-mission"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 라모나이",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lamoni?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "앨 19:6",
+        "terms": [
+          "라모나이 왕"
+        ]
+      },
+      {
+        "ref": "앨 19:2",
+        "terms": [
+          "왕후"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abish",
+    "nameKo": "에이비시",
+    "nameEn": "Abish",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "story": "라모나이 왕후를 섬기던 레이맨인 여인으로, 그 부친의 놀라운 시현으로 여러 해 전에 주께로 돌이켰으나 이를 알리지 않았다(앨 19:16–17). 왕과 왕후와 암몬과 종들이 땅에 쓰러진 것을 보고 그것이 하나님의 권능인 줄 알아, 백성이 이 광경을 보고 하나님의 권능을 믿게 하려고 집집마다 뛰어다니며 알렸다(앨 19:17–18). 모인 무리가 다투자 왕후의 손을 잡아 일으켰고, 왕후와 왕이 일어나 가르치자 많은 사람이 믿고 침례를 받아 그들 가운데 교회가 세워졌다(앨 19:28–35).",
+    "eventIds": [
+      "bom-lamoni-converted"
+    ],
+    "journeyIds": [
+      "bom-sons-mission"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "앨 19:16"
+      }
+    ]
+  },
+  {
+    "id": "lamoni-father-queen",
+    "nameKo": "라모나이 부친의 왕후",
+    "nameEn": "Queen of Lamoni’s father",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "story": "이스마엘 땅을 제외한 온 땅을 다스리던 라모나이 부친의 아내. 아론의 가르침을 받고 기도하던 왕이 죽은 듯 쓰러지자 아론과 그 형제들이 원인이라 여겨, 종들에게 이어 백성에게 그들을 죽이라고 명했다(앨 22:19–21). 아론이 왕을 일으키는 것을 보고 두려워했으며, 왕이 가르침을 베풀자 그의 온 권속이 주께로 돌이켰다(앨 22:22–23).",
+    "eventIds": [
+      "bom-lamoni-father-converted"
+    ],
+    "journeyIds": [
+      "bom-aaron-middoni"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/20?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/27?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "앨 20:8",
+        "terms": [
+          "라모나이",
+          "부친"
+        ]
+      },
+      {
+        "ref": "앨 22:19",
+        "terms": [
+          "왕후"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stripling-mothers",
+    "nameKo": "청년 병사들의 어머니들",
+    "nameEn": "Mothers of the stripling warriors",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [],
+    "story": "힐라맨과 함께 나라를 지키러 나선 이천 청년 병사의 어머니들. 이 청년들은 다시는 전쟁 무기를 들지 않기로 아버지들이 하나님과 성약한 암몬 백성의 아들들로, 그 성약을 맺지 않았기에 나라를 지키러 나설 수 있었다(앨 24:17–18; 53:16–18; 56:3–6). 청년들은 싸워 본 일이 없었으나 의심하지 않으면 하나님이 건지실 것이라는 가르침을 어머니에게서 받았고 “우리의 어머니들이 이를 아셨다는 것을 우리가 의심하지 않나이다”라고 말했다(앨 56:47–48). 힐라맨은 그들이 믿도록 가르침을 받은 대로 하나님의 기적적인 권능으로 보전되었다고 기록한다(앨 57:21, 26).",
+    "eventIds": [
+      "bom-weapons-buried",
+      "bom-city-of-antiparah",
+      "bom-city-of-cumeni"
+    ],
+    "journeyIds": [
+      "bom-helaman-2000"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 53장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 56장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 57장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/57?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2024 몰몬경: 앨마서 53~63장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-book-of-mormon-2024/34?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "ref": "앨 53:22",
+        "terms": [
+          "청년 병사"
+        ]
+      },
+      {
+        "ref": "앨 57:21",
+        "terms": [
+          "어머니들"
+        ]
+      }
+    ]
+  },
+  {
     "id": "joseph-smith",
     "nameKo": "조셉 스미스",
     "nameEn": "Joseph Smith",
@@ -2004,6 +2976,10 @@
     ],
     "sharedAliases": [
       "조셉"
+    ],
+    "life": [
+      1805,
+      1844
     ],
     "summary": "첫번째 시현을 받고 몰몬경을 번역하여 교회를 조직한 회복의 선지자.",
     "eventIds": [
@@ -2082,10 +3058,19 @@
       "dc-zions-camp",
       "dc-liberty-escape-1839"
     ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/joseph-smith-jr?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 스미스",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-joseph-jr?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 조셉 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/joseph-smith-jr?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
       }
     ]
   },
@@ -2101,7 +3086,12 @@
       "에머 헤일",
       "에머"
     ],
+    "life": [
+      1804,
+      1879
+    ],
     "summary": "조셉 스미스의 아내이자 첫 상호부조회 회장.",
+    "story": "조셉 스미스의 아내로, 1830년 6월 침례를 받았고 교리와 성약 25편에서 “택함을 받은 여인”으로 불렸다(교성 25:3). 같은 계시에 따라 성스러운 음악을 골라 1835년 커틀랜드에서 후기 성도의 첫 찬송가집을 펴냈다. 1842년 나부 여성 상호부조회의 첫 회장으로 선출되었고, 1843년에는 여성으로서 처음으로 다른 여성들에게 성전 의식을 집행했다.",
     "eventIds": [
       "emma-birth-harmony",
       "js-harmony-hale",
@@ -2123,10 +3113,32 @@
     "journeyIds": [
       "dc-missouri-exodus-1839"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 스미스",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-emma-hale?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 에머 헤일 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 25편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/25?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 나부의 여성 상호부조회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/female-relief-society-of-nauvoo?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 42장 “어깨를 맞대고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/42-round-up-your-shoulders?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emma-hale-smith?lang=kor"
       }
     ]
   },
@@ -2177,7 +3189,12 @@
       "루시 맥",
       "루시"
     ],
+    "life": [
+      1775,
+      1856
+    ],
     "summary": "조셉 스미스의 어머니로 가족의 역사를 기록했다.",
+    "story": "선지자 조셉 스미스의 어머니로, 1830년 교회가 조직된 직후 침례를 받았고 금판을 들어 올려 보았다고 증언했다. 1831년 뉴욕주 페이에트의 성도 한 무리를 이끌고 오하이오주 커틀랜드로 이주했으며, 버펄로 항구가 얼음에 막히자 일행에게 하나님을 신뢰하고 기도하라고 권했다. 1844년 조셉과 하이럼, 새뮤얼 스미스가 세상을 떠나고 몇 달 뒤 자신의 개인사를 기록으로 남겨 1845년 연차 대회에서 발표했다.",
     "eventIds": [
       "js-birth-sharon",
       "js-norwich-crop-failure",
@@ -2185,12 +3202,27 @@
       "lms-history-nauvoo"
     ],
     "journeyIds": [
-      "pgp-smith-family-move"
+      "pgp-smith-family-move",
+      "dc-westward-gathering"
     ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 스미스",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-lucy-mack?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 루시 맥 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사가 출판부: At the Pulpit 1장 “Where Is Your Confidence in God?” (영문)",
+        "url": "https://www.churchhistorianspress.org/at-the-pulpit/part-1/chapter-1"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/lucy-mack-smith?lang=kor"
       }
     ]
   },
@@ -2379,6 +3411,10 @@
       "브리검 영",
       "브리검"
     ],
+    "life": [
+      1801,
+      1877
+    ],
     "summary": "성도들을 솔트레이크밸리로 이끈 교회의 2대 회장.",
     "eventIds": [
       "by-birth-whitingham",
@@ -2417,10 +3453,19 @@
       "dc-twelve-british-mission",
       "dc-pioneer-trek"
     ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/brigham-young?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 영",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/young-brigham?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 브리검 영",
+        "url": "https://www.churchofjesuschrist.org/learn/people/brigham-young?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
       }
     ]
   },
@@ -2454,7 +3499,16 @@
       "dc-twelve-british-mission",
       "dc-pioneer-trek"
     ],
-    "sources": []
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 십이사도 정원회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/quorum-of-the-twelve?lang=kor"
+      },
+      {
+        "label": "교회 · 「성도들」 1권 24장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      }
+    ]
   },
   {
     "id": "parley-p-pratt",
@@ -2506,6 +3560,10 @@
     "aliases": [
       "존 테일러"
     ],
+    "life": [
+      1808,
+      1887
+    ],
     "summary": "카테지 감옥에서 살아남아 교회의 3대 회장이 된 사도.",
     "eventIds": [
       "jt-birth-milnthorpe",
@@ -2519,10 +3577,19 @@
     "journeyIds": [
       "dc-twelve-british-mission"
     ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/john-taylor?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 테일러",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/taylor-john?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 존 테일러",
+        "url": "https://www.churchofjesuschrist.org/learn/people/john-taylor?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
       }
     ]
   },
@@ -2536,6 +3603,10 @@
     "aliases": [
       "윌포드 우드럽",
       "우드럽"
+    ],
+    "life": [
+      1807,
+      1898
     ],
     "summary": "영국 헤리퍼드셔에서 많은 사람을 개종시킨 선교사, 교회의 4대 회장.",
     "eventIds": [
@@ -2554,10 +3625,19 @@
       "dc-twelve-british-mission",
       "dc-pioneer-trek"
     ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/wilford-woodruff?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 우드럽",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/woodruff-wilford?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 윌포드 우드럽",
+        "url": "https://www.churchofjesuschrist.org/learn/people/wilford-woodruff?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
       }
     ]
   },
@@ -2572,7 +3652,12 @@
       "엘리자 알 스노우",
       "엘리자"
     ],
+    "life": [
+      1804,
+      1887
+    ],
     "summary": "시인이자 상호부조회 회장으로 봉사한 초기 여성 지도자.",
+    "story": "1831년 조셉 스미스를 소개받고 약 4년 뒤 서른한 살에 침례를 받았으며, 성도들의 역사와 믿음을 담은 500여 편의 시를 써 “시온의 시인”으로 알려졌다. 1842년 나부 여성 상호부조회의 서기로서 그 회의록을 기록하고 평원을 건너 가져갔다. 그 회의록은 유타 곳곳에 상호부조회를 조직할 때 표본이 되었고, 그녀는 제2대 본부 상호부조회 회장으로 봉사했다.",
     "eventIds": [
       "eliza-kirtland",
       "dc-relief-society-organized",
@@ -2580,7 +3665,18 @@
       "dc-retrenchment-young-ladies-1870",
       "dc-first-primary-1878"
     ],
-    "sources": []
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 엘리자 알 스노우",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor"
+      }
+    ]
   },
   {
     "id": "joseph-f-smith",
@@ -2591,6 +3687,10 @@
     ],
     "aliases": [
       "조셉 에프 스미스"
+    ],
+    "life": [
+      1838,
+      1918
     ],
     "summary": "하이럼 스미스의 아들로 교회의 6대 회장. 죽은 자의 구속에 관한 시현을 받았다.",
     "eventIds": [
@@ -2605,10 +3705,673 @@
       "dc-jfs-hawaii-mission-1854",
       "dc-jfs-europe-1906"
     ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/joseph-f-smith?lang=kor",
     "sources": [
       {
         "label": "교회 · 경전 안내서: 스미스",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-joseph-f?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장: 조셉 에프 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/joseph-f-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "lorenzo-snow",
+    "nameKo": "로렌조 스노우",
+    "nameEn": "Lorenzo Snow",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1814,
+      1901
+    ],
+    "summary": "십일조를 강조해 교회 재정을 안정시키고 선교 사업을 넓힌 회장.",
+    "eventIds": [
+      "ls-birth-mantua",
+      "dc-italy-dedicated",
+      "dc-ella-jensen-1891",
+      "dc-snow-tithing-st-george"
+    ],
+    "journeyIds": [
+      "dc-snow-italy-mission-1850"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/lorenzo-snow?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 로렌조 스노우",
+        "url": "https://www.churchofjesuschrist.org/learn/people/lorenzo-snow?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "heber-j-grant",
+    "nameKo": "히버 제이 그랜트",
+    "nameEn": "Heber J. Grant",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1856,
+      1945
+    ],
+    "summary": "대공황과 제2차 세계 대전 시기에 교회를 이끌며 복지 프로그램을 키운 회장.",
+    "eventIds": [
+      "hjg-birth-slc",
+      "dc-japan-mission",
+      "hjg-cardston-temple"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/heber-j-grant?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 히버 제이 그랜트",
+        "url": "https://www.churchofjesuschrist.org/learn/people/heber-j-grant?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "george-albert-smith",
+    "nameKo": "조지 앨버트 스미스",
+    "nameEn": "George Albert Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1870,
+      1951
+    ],
+    "summary": "제2차 세계 대전 뒤 유럽 구호를 조직하고 국제적 친선을 넓힌 회장.",
+    "eventIds": [
+      "gas-birth-slc",
+      "gas-truman-europe-relief"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/george-albert-smith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 조지 앨버트 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/george-albert-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "david-o-mckay",
+    "nameKo": "데이비드 오 맥케이",
+    "nameEn": "David O. McKay",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1873,
+      1970
+    ],
+    "summary": "교육과 가족생활을 강조하고 교회를 세계로 넓혀 미국 밖에 첫 스테이크들이 세워지게 한 회장.",
+    "eventIds": [
+      "dom-birth-huntsville",
+      "dc-mckay-scotland-1897",
+      "dom-swiss-temple"
+    ],
+    "journeyIds": [
+      "dc-mckay-world-tour-1920"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/david-o-mckay?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 데이비드 오 맥케이",
+        "url": "https://www.churchofjesuschrist.org/learn/people/david-o-mckay?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "joseph-fielding-smith",
+    "nameKo": "조셉 필딩 스미스",
+    "nameEn": "Joseph Fielding Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1876,
+      1972
+    ],
+    "summary": "교회 역사가이자 많은 교리서를 쓴 저술가로, 사도 시절인 1955년에는 한국을 복음 전파를 위해 헌납했다. 93세에 회장이 되었다.",
+    "eventIds": [
+      "jfds-birth-slc",
+      "dc-korea-dedication",
+      "jfds-manchester-conference"
+    ],
+    "journeyIds": [
+      "dc-seibold-evacuation-1939"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/joseph-fielding-smith?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 조셉 필딩 스미스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/joseph-fielding-smith?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 조셉 필딩 스미스」 조셉 필딩 스미스의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-joseph-fielding-smith/the-life-and-ministry-of-joseph-fielding-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "harold-b-lee",
+    "nameKo": "해롤드 비 리",
+    "nameEn": "Harold B. Lee",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1899,
+      1973
+    ],
+    "summary": "대공황 때 스테이크 구제 프로그램을 세워 교회 복지 제도의 바탕을 놓고 신권 협의 체계를 설계한 회장.",
+    "eventIds": [
+      "hbl-birth-clifton",
+      "hbl-pioneer-stake-storehouse"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/harold-b-lee?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 해롤드 비 리",
+        "url": "https://www.churchofjesuschrist.org/learn/people/harold-b-lee?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "spencer-w-kimball",
+    "nameKo": "스펜서 더블류 킴볼",
+    "nameEn": "Spencer W. Kimball",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1895,
+      1985
+    ],
+    "summary": "1978년 신권에 관한 계시를 받고 성전과 선교사 수를 크게 늘린 회장.",
+    "eventIds": [
+      "swk-birth-slc",
+      "swk-thatcher-youth",
+      "dc-priesthood-revelation-1978"
+    ],
+    "journeyIds": [
+      "dc-kimball-south-america-1959"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/spencer-w-kimball?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 스펜서 더블류 킴볼",
+        "url": "https://www.churchofjesuschrist.org/learn/people/spencer-w-kimball?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ezra-taft-benson",
+    "nameKo": "에즈라 태프트 벤슨",
+    "nameEn": "Ezra Taft Benson",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1899,
+      1994
+    ],
+    "summary": "몰몬경을 날마다 공부하라고 강조했고, 사도로서 제2차 세계 대전 뒤 유럽 구호를 이끈 회장.",
+    "eventIds": [
+      "etb-birth-whitney",
+      "dc-benson-relief",
+      "dc-benson-agriculture-1953"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/ezra-taft-benson?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 에즈라 태프트 벤슨",
+        "url": "https://www.churchofjesuschrist.org/learn/people/ezra-taft-benson?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "howard-w-hunter",
+    "nameKo": "하워드 더블류 헌터",
+    "nameEn": "Howard W. Hunter",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1907,
+      1995
+    ],
+    "summary": "짧은 재임 동안 모든 회원에게 성전에 갈 수 있도록 합당하게 살라고 권하고, 교회를 떠난 이들에게 돌아오라고 손을 내민 회장.",
+    "eventIds": [
+      "hwh-birth-boise",
+      "hwh-carthage-150"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/howard-w-hunter?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 하워드 더블류 헌터",
+        "url": "https://www.churchofjesuschrist.org/learn/people/howard-w-hunter?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gordon-b-hinckley",
+    "nameKo": "고든 비 힝클리",
+    "nameEn": "Gordon B. Hinckley",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1910,
+      2008
+    ],
+    "summary": "전 세계를 다니며 성전 건축을 크게 넓히고 교회를 널리 알린 회장.",
+    "eventIds": [
+      "gbh-birth-slc",
+      "dc-hinckley-british-mission",
+      "dc-seoul-temple",
+      "dc-nauvoo-temple-rebuilt"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/gordon-b-hinckley?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 고든 비 힝클리",
+        "url": "https://www.churchofjesuschrist.org/learn/people/gordon-b-hinckley?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "thomas-s-monson",
+    "nameKo": "토마스 에스 몬슨",
+    "nameEn": "Thomas S. Monson",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1927,
+      2018
+    ],
+    "summary": "젊은 감독 시절 와드의 과부들을 각별히 보살폈고, 평생 한 사람 한 사람을 돌보는 봉사를 몸소 보인 회장.",
+    "eventIds": [
+      "tsm-birth-slc",
+      "tsm-canada-mission"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/thomas-s-monson?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 토마스 에스 몬슨",
+        "url": "https://www.churchofjesuschrist.org/learn/people/thomas-s-monson?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 36장",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor"
+      },
+      {
+        "label": "교회 · 「교회 회장들의 가르침: 토마스 에스 몬슨」 토마스 에스 몬슨의 생애와 성역",
+        "url": "https://www.churchofjesuschrist.org/study/manual/teachings-of-presidents-of-the-church-thomas-s-monson/the-life-and-ministry-of-thomas-s-monson?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "russell-m-nelson",
+    "nameKo": "러셀 엠 넬슨",
+    "nameEn": "Russell M. Nelson",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1924,
+      2025
+    ],
+    "summary": "심장 외과 의사였으며, 교회의 정식 명칭 사용을 강조하고 많은 성전을 발표한 회장.",
+    "eventIds": [
+      "rmn-birth-slc",
+      "rmn-president-2018"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/russell-m-nelson?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 러셀 엠 넬슨",
+        "url": "https://www.churchofjesuschrist.org/learn/russell-m-nelson?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dallin-h-oaks",
+    "nameKo": "댈린 에이치 옥스",
+    "nameEn": "Dallin H. Oaks",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1932,
+      null
+    ],
+    "summary": "법조인과 교육자로 일했고, 2025년 10월 성별된 현재의 교회 회장.",
+    "eventIds": [
+      "dho-birth-provo",
+      "dho-byu-president",
+      "dho-philippines-area"
+    ],
+    "url": "https://www.churchofjesuschrist.org/learn/people/dallin-h-oaks/life-leadership?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 회장: 댈린 에이치 옥스",
+        "url": "https://www.churchofjesuschrist.org/learn/people/dallin-h-oaks/life-leadership?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 회장",
+        "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mary-whitmer",
+    "nameKo": "메리 휘트머",
+    "nameEn": "Mary Whitmer",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "story": "뉴욕주 페이에트의 피터 휘트머 일세의 아내로, 1829년 조셉 스미스와 에머, 올리버 카우드리가 몰몬경 번역을 마치러 왔을 때 여덟 자녀에 세 손님까지 돌보았다. 교회 자료는 하늘의 사자가 그녀에게 금판을 보여 주며 위로했다고 전한다. 그녀는 이 일을 기록으로 남기지 않았지만 자녀와 손주들에게 이야기했다.",
+    "eventIds": [
+      "dc-mary-whitmer-plates-1829"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/liahona/2024/06/digital-only/witnesses-of-the-gold-plates-of-the-book-of-mormon?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 「리아호나」 2024년 6월: 마크 애셔스트-맥기, “몰몬경 금판의 증인들”",
+        "url": "https://www.churchofjesuschrist.org/study/liahona/2024/06/digital-only/witnesses-of-the-gold-plates-of-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 「청소년의 힘을 위하여」 2024년 1월: “조셉 스미스 외에 누가 또 금판을 보았을까?”",
+        "url": "https://www.churchofjesuschrist.org/study/ftsoy/2024/01/questions-and-answers/18-who-saw-the-gold-plates-besides-joseph-smith?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/liahona/2024/06/digital-only/witnesses-of-the-gold-plates-of-the-book-of-mormon?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "elizabeth-ann-whitney",
+    "nameKo": "엘리자베스 앤 휘트니",
+    "nameEn": "Elizabeth Ann Whitney",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "story": "커틀랜드에서 남편 뉴얼 케이 휘트니와 함께 성신의 은사를 받을 방법을 알려고 기도하다가 회복된 복음을 받아들인 개종자. 1831년 2월 조셉 스미스는 뉴얼의 상점에 들어와 “형제님이 제가 여기에 오도록 기도하셨습니다”라고 말했다. 1842년 나부에서 여성 상호부조회가 조직될 때 에머 스미스 회장의 보좌로 택해졌고, 1844년에는 나부에 갓 온 에멀라인 비 웰스를 도왔다.",
+    "eventIds": [
+      "dc-relief-society-organized",
+      "dc-emmeline-nauvoo-1844"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 10장 “모이다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 상호부조회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/relief-society?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mary-fielding-smith",
+    "nameKo": "메리 필딩 스미스",
+    "nameEn": "Mary Fielding Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "story": "캐나다 토론토 인근에서 1836년 팔리 피 프랫의 설교를 듣고 개종한 영국 출신 여성. 1837년 커틀랜드에서 아내를 잃은 하이럼 스미스와 결혼해 여섯 아이의 어머니가 되었고, 1838년 파웨스트에서 훗날 제6대 교회 회장이 된 조셉 에프 스미스를 낳았다. 1839년 몸이 쇠약한 가운데 갓난아기를 데리고 리버티 감옥에 갇힌 남편을 찾아갔다.",
+    "eventIds": [
+      "mfs-canada-conversion",
+      "mfs-kirtland-marriage",
+      "jfs-birth-far-west",
+      "mfs-liberty-jail-1839",
+      "emma-nauvoo-ordinances-1843",
+      "mfs-oxen-1848"
+    ],
+    "journeyIds": [
+      "dc-pratt-canada-mission-1836"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 22장 “주님을 시험하라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/22-try-the-lord?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 24장 “진리는 이기리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 32장 “온 지옥 떨며 떨어뜨리려 하나”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/32-though-all-hell-should-endeavor?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 하이럼 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hyrum-smith?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hyrum-smith?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "mary-elizabeth-rollins",
+    "nameKo": "메리 엘리자베스 롤린스",
+    "nameEn": "Mary Elizabeth Rollins",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "story": "1833년 7월 인디펜던스에서 폭도들이 인쇄소를 부수고 「계명의 책」 인쇄물을 길에 내던질 때, 열다섯 살 메리는 동생 캐롤린과 함께 낱장을 주워 안고 옥수수밭으로 달아났다. 메리는 삼촌 시드니 길버트의 집에서 교회 지도자들이 그 계명을 읽고 토론하는 것을 들은 적이 있어 그 가치를 알고 있었다. 이렇게 구한 페이지로 몇 권의 미완본이 엮였다.",
+    "eventIds": [
+      "dc-book-of-commandments-press"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 16장 “서막에 불과할 뿐”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 계명의 책",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/book-of-commandments?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/16-only-a-prelude?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jane-manning-james",
+    "nameKo": "제인 매닝 제임스",
+    "nameEn": "Jane Manning James",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1822,
+      1908
+    ],
+    "lifeCirca": true,
+    "story": "코네티컷주의 자유민 흑인 가정에서 태어나 1842–43년 겨울 침례를 받은 후기 성도. 나부로 가는 길에 흑인이라는 이유로 배에 타지 못하자 가족과 함께 나머지 1,300킬로미터를 걸어서 갔고, 나부에서는 조셉과 에머 스미스의 집에서 함께 살았다. 1847년 솔트레이크밸리에 도착했으며, 평생 인종 차별을 겪으면서도 선지자 조셉에 대한 간증을 지켰다.",
+    "eventIds": [
+      "jmj-wilton-1843",
+      "jmj-buffalo-1843",
+      "jmj-peoria-1843",
+      "jmj-nauvoo-1843",
+      "jmj-salt-lake-1847",
+      "jmj-flour-1849"
+    ],
+    "journeyIds": [
+      "jmj-journey-1843"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 제인 엘리자베스 매닝 제임스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 41장 “하나님께서 심판자 되시니”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/41-god-must-be-the-judge?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 5장 “숨 막히게 무거운 마음”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/05-bowed-down-to-the-grave?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jane-elizabeth-manning-james?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "emmeline-b-wells",
+    "nameKo": "에멀라인 비 웰스",
+    "nameEn": "Emmeline B. Wells",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1828,
+      1921
+    ],
+    "story": "1842년 얼어붙은 개울에서 침례를 받고 1844년 나부에 도착해 선지자 조셉 스미스를 보았다. 1873년 『우먼스 익스포넌트』에 기고하기 시작해 1875년 무렵 부편집장이, 곧 편집장이 되었고, 40년간 이 신문에 수많은 여성의 글을 실었으며, 여성 참정권 운동에도 참여했다. 1910년부터 1921년까지 본부 상호부조회 제5대 회장으로 봉사했다.",
+    "eventIds": [
+      "dc-emmeline-nauvoo-1844",
+      "dc-women-vote-1870",
+      "dc-emmeline-relief-society-1910"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 에멀라인 비 웰스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "zina-d-h-young",
+    "nameKo": "지나 다이앤서 헌팅턴 영",
+    "nameEn": "Zina Diantha Huntington Young",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1821,
+      1901
+    ],
+    "story": "1835년 가족과 함께 교회에 들어와 커틀랜드, 미주리, 나부를 거쳐 유타까지 걸어간 개척자다. 1860년대부터 엘리자 알 스노우를 도와 상호부조회들을 조직했고, 1888년 제3대 본부 상호부조회 회장이 되어 이듬해 첫 상호부조회 대회를 감리했다. 동정과 부드러움으로 사람들을 돌보아 “지나, 위로하는 자”로 알려졌다.",
+    "eventIds": [
+      "dc-zina-relief-society-1889"
+    ],
+    "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor",
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 지나 다이앤서 헌팅턴 영",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor"
+      }
+    ],
+    "nameRefs": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor"
       }
     ]
   }

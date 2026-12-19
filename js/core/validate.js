@@ -4,6 +4,7 @@ import { vehicleError } from './vehicles.js';
 import { isReceivedRef } from './revelations.js';
 import { prophetErrors } from './prophets.js';
 import { womenErrors } from './women.js';
+import { personErrors } from './people.js';
 import { parseJourneyDate } from './totals.js';
 import { proposalErrors } from './proposals.js';
 import { verseErrors } from './verses.js';
@@ -418,9 +419,12 @@ export function validate(ds) {
   }
 
   // 후기의 선지자 (Task 34): optional list; every id it names must exist.
-  if (ds.prophets !== undefined) errs.push(...prophetErrors(ds.prophets, { placeIds, eventIds, journeyIds }));
-  // 여성들의 이야기 (Task 35): optional list; every id it names must exist.
-  if (ds.women !== undefined) errs.push(...womenErrors(ds.women, { collectionIds, eventIds, journeyIds }));
+  // People (F3): every id a person names must exist; the groups point at people.
+  const personById = new Map((ds.people || []).map(p => [p && p.id, p]));
+  errs.push(...personErrors(ds.people, { eventIds, journeyIds }));
+  if (ds.prophets !== undefined) errs.push(...prophetErrors(ds.prophets, { placeIds, personById }));
+  // 여성들의 이야기 (Task 35): optional list; each points at a person.
+  if (ds.women !== undefined) errs.push(...womenErrors(ds.women, { collectionIds, personById }));
   // Collections by era (Task 44): no `pgp` / `dc` collection; PGP-grounded items sit in their era.
   errs.push(...collectionRuleErrors({ collections, events, journeys }));
   // Task 46: the background is context; the story is told once, in the event.

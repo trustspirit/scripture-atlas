@@ -11,14 +11,21 @@ const mini = () => {
     places: [place('a'), place('b'), place('lost', null)],
     events: [ev('e1', 'a', 1900), ev('e2', 'b', 1850), ev('e3', null, 1860), ev('e4', 'lost', 1870)],
     journeys: [], hymns: [], saints: [],
+    people: [
+      { id: 'p2', nameKo: '둘', nameEn: 'Two', collections: ['history'], life: [1900, null], eventIds: ['e1'] },
+      { id: 'p1', nameKo: '하나', nameEn: 'One', collections: ['history'], life: [1800, 1880], eventIds: ['e1', 'e2', 'e3', 'e4', 'gone'] },
+    ],
     prophets: [
-      { id: 'p2', n: 2, nameKo: '둘', nameEn: 'Two', life: [1900, null], presidency: [1950, null], birthPlaceId: 'a', eventIds: ['e1'] },
-      { id: 'p1', n: 1, nameKo: '하나', nameEn: 'One', life: [1800, 1880], presidency: [1850, 1880], birthPlaceId: 'b', eventIds: ['e1', 'e2', 'e3', 'e4', 'gone'] },
+      { personId: 'p2', n: 2, presidency: [1950, null], birthPlaceId: 'a' },
+      { personId: 'p1', n: 1, presidency: [1850, 1880], birthPlaceId: 'b' },
+      { personId: 'nobody', n: 3, presidency: [1990, 2000], birthPlaceId: 'a' },
     ],
   };
   return { ds, index: buildIndex(ds) };
 };
 const state = (patch = {}) => ({ collections: new Set(['history']), yearRange: null, ...patch });
+/** The 18 Presidents on disk, in order: each person with his group fields. */
+const onDisk = (ds) => prophetRows(ds, buildIndex(ds), state()).map(r => r.prophet);
 
 test('prophetRows: in order, each with his placed events oldest first', () => {
   const { ds, index } = mini();
@@ -27,6 +34,10 @@ test('prophetRows: in order, each with his placed events oldest first', () => {
   // e3 (no place) and the unknown id drop out; e4 stays (its place exists, even off the map)
   assert.deepEqual(rows[0].stops.map(s => s.event.id), ['e2', 'e4', 'e1']);
   assert.equal(rows[0].birthPlace.id, 'b');
+  // the person with the group's fields on it; a group entry with no person drops out
+  assert.equal(rows[0].prophet.nameKo, '하나');
+  assert.equal(rows[0].prophet.n, 1);
+  assert.equal(rows.length, 2);
 });
 
 test('prophetRows: hidden with the history collection off; era range filters by life (open end = still living)', () => {
@@ -58,9 +69,10 @@ test('isProphetCurrent: only the clicked row or chip is current, not every row o
 
 test('on disk: no two presidents share a row key, and Salt Lake births say 솔트레이크시티', () => {
   const ds = loadAllFromDisk('.');
-  const keys = ds.prophets.flatMap(p => [prophetKey(p.id), ...p.eventIds.map(e => prophetKey(p.id, e))]);
+  const ps = onDisk(ds);
+  const keys = ps.flatMap(p => [prophetKey(p.id), ...p.eventIds.map(e => prophetKey(p.id, e))]);
   assert.equal(new Set(keys).size, keys.length);
-  const slc = ds.prophets.filter(p => p.birthPlaceId === 'salt-lake-valley');
+  const slc = ps.filter(p => p.birthPlaceId === 'salt-lake-valley');
   assert.equal(slc.length, 7);
   for (const p of slc) assert.equal(p.birthLabel, '솔트레이크시티', p.id);
 });
@@ -70,30 +82,27 @@ test('spanLabel: closed and open spans', () => {
   assert.equal(spanLabel([1932, null]), '1932–');
 });
 
-test('prophetErrors: names, numbering, spans and the ids it points at', () => {
-  const ok = {
-    id: 'p', n: 1, nameKo: '가', nameEn: 'A', life: [1800, 1880], presidency: [1850, 1880], birthPlaceId: 'a',
-    eventIds: ['e1'], url: 'https://www.churchofjesuschrist.org/learn/x?lang=kor', sources: [{ label: 'x', url: 'https://x' }],
-  };
-  const ids = { placeIds: new Set(['a']), eventIds: new Set(['e1']), journeyIds: new Set(['j']) };
-  assert.deepEqual(prophetErrors([ok], ids), []);
-  assert.deepEqual(prophetErrors([{ ...ok, journeyIds: ['j'] }], ids), []);
-  assert.deepEqual(prophetErrors([{ ...ok, birthPlaceId: 'z' }], ids), ['unknown birthPlaceId: z in p']);
-  assert.deepEqual(prophetErrors([{ ...ok, eventIds: ['nope'] }], ids), ['unknown event: nope in p']);
-  assert.deepEqual(prophetErrors([{ ...ok, journeyIds: ['nope'] }], ids), ['unknown journey: nope in p']);
-  assert.deepEqual(prophetErrors([{ ...ok, presidency: [1790, 1880] }], ids), ['presidency outside life: p']);
-  assert.deepEqual(prophetErrors([{ ...ok, presidency: [1850, null] }], ids), ['presidency outside life: p']);
-  assert.deepEqual(prophetErrors([{ ...ok, life: [1800, null], presidency: [1850, null] }], ids), []);
-  assert.deepEqual(prophetErrors([{ ...ok, n: 2 }], ids), ['prophet numbers must run 1..N']);
-  assert.deepEqual(prophetErrors([ok, { ...ok, id: 'q' }], ids), ['invalid n: q', 'prophet numbers must run 1..N']);
-  assert.deepEqual(prophetErrors([{ ...ok, url: 'https://example.com' }], ids), ['invalid url: p']);
-  assert.deepEqual(prophetErrors([{ ...ok, sources: [] }], ids), ['no sources: p']);
-  assert.deepEqual(prophetErrors([{ ...ok, birthLabel: '' }], ids), ['invalid birthLabel: p']);
+test('prophetErrors: numbering, spans, the person it points at and nothing of the person in the group', () => {
+  const person = { id: 'p', nameKo: '가', nameEn: 'A', life: [1800, 1880], eventIds: ['e1'], url: 'https://www.churchofjesuschrist.org/learn/x?lang=kor' };
+  const ok = { personId: 'p', n: 1, presidency: [1850, 1880], birthPlaceId: 'a' };
+  const ids = (p = person) => ({ placeIds: new Set(['a']), personById: new Map([[p.id, p]]) });
+  assert.deepEqual(prophetErrors([ok], ids()), []);
+  assert.deepEqual(prophetErrors([{ ...ok, personId: 'q' }], ids()), ['unknown person: q in prophets']);
+  assert.deepEqual(prophetErrors([{ ...ok, eventIds: ['e1'] }], ids()), ['prophet p: eventIds belongs in data/people.json']);
+  assert.deepEqual(prophetErrors([{ ...ok, birthPlaceId: 'z' }], ids()), ['unknown birthPlaceId: z in p']);
+  assert.deepEqual(prophetErrors([{ ...ok, presidency: [1790, 1880] }], ids()), ['presidency outside life: p']);
+  assert.deepEqual(prophetErrors([{ ...ok, presidency: [1850, null] }], ids()), ['presidency outside life: p']);
+  assert.deepEqual(prophetErrors([{ ...ok, presidency: [1850, null] }], ids({ ...person, life: [1800, null] })), []);
+  assert.deepEqual(prophetErrors([{ ...ok, n: 2 }], ids()), ['prophet numbers must run 1..N']);
+  assert.deepEqual(prophetErrors([ok, ok], ids()), ['duplicate prophet: p', 'invalid n: p', 'prophet numbers must run 1..N']);
+  assert.deepEqual(prophetErrors([ok], ids({ ...person, url: 'https://example.com' })), ['invalid url: p']);
+  assert.deepEqual(prophetErrors([ok], ids({ ...person, eventIds: [] })), ['no eventIds: p']);
+  assert.deepEqual(prophetErrors([{ ...ok, birthLabel: '' }], ids()), ['invalid birthLabel: p']);
 });
 
 test('on disk: 18 Presidents of the Church in order, each born at his birthplace with a birth event there', () => {
   const ds = loadAllFromDisk('.');
-  const ps = ds.prophets.slice().sort((a, b) => a.n - b.n);
+  const ps = onDisk(ds);
   assert.equal(ps.length, 18);
   assert.deepEqual(ps.map(p => p.nameKo).slice(0, 3), ['조셉 스미스', '브리검 영', '존 테일러']);
   assert.equal(ps[17].nameKo, '댈린 에이치 옥스');
@@ -120,12 +129,12 @@ test('on disk: the Joseph Smith life journey shares the family-move legs and lin
 });
 
 test('on disk: prophets carry the events about them (audit 2026-12-20)', () => {
-  const { prophets } = loadAllFromDisk('.');
+  const prophets = onDisk(loadAllFromDisk('.'));
   const want = {
-    'prophet-david-o-mckay': ['dom-birth-huntsville', 'dc-mckay-scotland-1897', 'dom-swiss-temple'],
-    'prophet-lorenzo-snow': ['ls-birth-mantua', 'dc-italy-dedicated', 'dc-ella-jensen-1891', 'dc-snow-tithing-st-george'],
-    'prophet-ezra-taft-benson': ['etb-birth-whitney', 'dc-benson-relief', 'dc-benson-agriculture-1953'],
-    'prophet-gordon-b-hinckley': ['gbh-birth-slc', 'dc-hinckley-british-mission', 'dc-seoul-temple', 'dc-nauvoo-temple-rebuilt'],
+    'david-o-mckay': ['dom-birth-huntsville', 'dc-mckay-scotland-1897', 'dom-swiss-temple'],
+    'lorenzo-snow': ['ls-birth-mantua', 'dc-italy-dedicated', 'dc-ella-jensen-1891', 'dc-snow-tithing-st-george'],
+    'ezra-taft-benson': ['etb-birth-whitney', 'dc-benson-relief', 'dc-benson-agriculture-1953'],
+    'gordon-b-hinckley': ['gbh-birth-slc', 'dc-hinckley-british-mission', 'dc-seoul-temple', 'dc-nauvoo-temple-rebuilt'],
   };
   for (const [id, ids] of Object.entries(want)) assert.deepEqual(prophets.find(p => p.id === id).eventIds, ids, id);
 });

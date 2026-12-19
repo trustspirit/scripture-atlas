@@ -14,7 +14,9 @@ import { schTag } from './common.js';
 const WHERE_NONE = { none: '장소 기록 없음', unknown: '위치 미상' };
 
 /** `jd` is the index's detail element (shared with the journey detail). Returns {render, clear}. */
-export function createPersonDetail({ index, act, sch, colById, people, personStops, openList, stepBack = () => false }, { jd, inDrawer }) {
+export function createPersonDetail({ index, act, sch, colById, people, personStops, openList, stepBack = () => false, listDetail = () => ({ status: 'ready' }), listRetry = () => {} }, { jd, inDrawer }) {
+  /** data/people.json's text (summary, story, sources): its status, with 다시 시도. */
+  const textDetail = () => ({ status: listDetail().status, retry: listRetry });
   let shownFor = null;
   let shownStep = -1;
   let nav = null;
@@ -74,8 +76,8 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       if (inDrawer() && openList) openList(); // phones: the list is in the drawer, where it was left
     });
     if (!p) {
-      // the people file is on its way (a #person= link); an unknown id closes the view once it is in (ui/person.js)
-      jd.replaceChildren(back, detailNote({ status: 'pending' }) || '');
+      // an unknown id: ui/person.js closes the view
+      jd.replaceChildren(back);
       shownFor = null;
       return;
     }
@@ -120,7 +122,11 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
 
     const intro = el('div', { class: 'jd__intro', 'data-nav': '요약' }, [
       stops[step] ? nowEl(stops[step], idx, color, p.id) : null,
-      el('p', { class: 'jd__sum', text: p.summary }),
+      // the text lands with data/people.json (the names and events are there from the first frame)
+      p.summary || p.story ? null : detailNote(textDetail()),
+      p.summary ? el('p', { class: 'jd__sum', text: p.summary }) : null,
+      // a woman of 여성들의 이야기: her longer story, under the one-line summary
+      p.story ? el('p', { class: 'jd__sum', text: p.story }) : null,
       el('div', { class: 'jd__meta' }, [el('span', { class: 'num', text: countsLabel(stops, journeys) })]),
       el('p', { class: 'pd__note', text: PERSON_FILTER_NOTE }),
     ]);
