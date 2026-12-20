@@ -2061,6 +2061,52 @@
     ]
   },
   {
+    "id": "hill-ephraim-ether",
+    "nameKo": "에브라임 산",
+    "nameEn": "Hill Ephraim",
+    "kind": "mountain",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이더서는 산의 이름만 기록하고 위치는 밝히지 않아 지도에 표시하지 않는다.",
+    "summary": "야렛인 슐이 쇠를 녹여 강철 칼을 만든 산.",
+    "background": "사로잡힌 중에 태어난 키브의 아들 슐은 에브라임 산으로 가서 그 산에서 녹여 내어, 자기를 따르는 자들을 위해 강철로 칼을 만들었다(이더 7:9). 이더서는 이 산이 다른 곳과 어떤 방향이나 거리에 있는지 밝히지 않는다. 구약의 ‘에브라임 산지’와는 다른 곳이다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/7?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "hill-comnor",
+    "nameKo": "콤노어 산",
+    "nameEn": "Hill Comnor",
+    "kind": "mountain",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이더서는 셔르 골짜기가 이 산에서 가깝다고만 하고, 이 산과 다른 곳의 위치 관계는 밝히지 않아 지도에 표시하지 않는다.",
+    "summary": "야렛인의 마지막 전쟁 때 코리앤투머가 군대를 모아 시즈와 싸운 산.",
+    "background": "코리앤투머는 셔르 골짜기에 장막을 쳤는데, 셔르 골짜기는 콤노어 산에서 가까웠다. 그는 콤노어 산 위에 군대를 모으고 나팔을 불어 시즈의 군대를 싸움에 불러냈다(이더 14:28). 이더서는 이 산과 셔르 골짜기의 관계 외에는 위치를 밝히지 않는다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/14?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "garden-of-eden",
     "nameKo": "에덴 동산",
     "nameEn": "Garden of Eden",
