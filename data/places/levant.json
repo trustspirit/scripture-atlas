@@ -3817,7 +3817,14 @@
     "certaintyNote": "OpenBible은 요단 동쪽의 와디 엘-야비스를 최선 후보로 제시하며, 예리고 가까운 와디 켈트(Wadi Qelt) 등 다른 후보도 있다.",
     "summary": "요단 앞의 시냇가. 엘리야가 가뭄 때 숨어 지낸 곳.",
     "background": "열왕기상은 엘리야가 아합에게 가뭄을 전한 뒤 요단 앞 그릿 시냇가에 숨어 지냈다고 기록한다. 이곳에서 시냇물을 마셨고 까마귀가 날라다 주는 먹을 것으로 지냈다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Landscape at Wadi al-Yabis, NINO F Scholten Sanctuaires 3 111.tiff",
+        "author": "Frank Scholten",
+        "license": "Public domain",
+        "caption": "와디 알야비스 골짜기와 시내(그릿 시내의 추정지), 1920년대 숄턴 사진"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -4273,7 +4280,14 @@
     "certainty": "known",
     "summary": "1921년 데이비드 오 맥케이 장로가 이집트에 이어 방문한 지역.",
     "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 인도, 이집트, 팔레스타인, 시리아, 터키를 차례로 방문했다고 적는다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Keren HaCarmel view IMG 6790.JPG",
+        "author": "Deror Avi",
+        "license": "CC BY-SA 3.0",
+        "caption": "갈멜 산에서 본 이스르엘 평야"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
@@ -4304,7 +4318,14 @@
     "certainty": "known",
     "summary": "1921년 데이비드 오 맥케이 장로가 팔레스타인에 이어 방문한 나라.",
     "background": "「성도들」 3권 15장은 맥케이 장로와 휴 캐넌이 팔레스타인에 이어 시리아와 터키를 방문했다고 적는다. 같은 장에 따르면 터키 아인타브의 아르메니아 성도들은 그 뒤 남쪽으로 110킬로미터 넘게 떨어진 시리아 알레포로 피난해 그곳의 지부와 만났다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Maaloula landscape in Syria.JPG",
+        "author": "High Contrast",
+        "license": "CC BY 3.0 de",
+        "caption": "시리아 마알룰라 부근의 풍경"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 3권 15장 “더 큰 보상”",
@@ -4471,7 +4492,14 @@
     "certaintyNote": "성경 사전은 위치를 아얄론 골짜기 머리 쪽으로 추측하고, OpenBible은 아벡 맞은편 이즈벳 사르타를 가장 유력하게 본다. 사무엘이 세운 돌 에벤에셀(삼상 7:12, 미스바와 센 사이)과는 다른 곳일 수 있다.",
     "summary": "이스라엘이 블레셋에게 패하고 언약궤를 빼앗긴 진영.",
     "background": "성경 사전은 에벤에셀이 \"도움의 돌\"이라는 뜻이며, 사무엘이 블레셋에게서 구원받은 것을 기념해 세운 돌의 이름이라고 설명한다. 그 이전 두 번의 패배 기사(삼상 4:1; 5:1)에서도 이 장소를 나중에 얻은 이름으로 부른다. 이스라엘은 실로에서 언약궤를 가져왔지만 이곳에서 궤를 빼앗겼다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Izbet-Sarta-H-5301.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 4.0",
+        "caption": "이즈베트 사르타 유적(에벤에셀의 추정지)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -5429,7 +5457,14 @@
     "certainty": "known",
     "summary": "삼손이 태어나고 묻힌 단 지파의 성읍.",
     "background": "소라와 에스다올 사이 지역에 있던 단 지파의 성읍이다. 경전 안내서는 단 지파가 블레셋 때문에 이 땅을 지키는 데 큰 어려움을 겪었다고 설명한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tel-Tzora-1904.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 4.0",
+        "caption": "텔 소라 정상과 '삼손의 무덤'"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 사사기 2~4장; 6~8장; 13~16장",
@@ -7140,7 +7175,14 @@
     "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 키르벳 엘쿰이며, 키르벳 베이트 마크둠 등도 후보로 거론된다.",
     "summary": "유다 평지의 성읍. 아모리 다섯 왕이 숨었던 굴이 있던 곳.",
     "background": "여호수아 10장은 기브온에서 패한 아모리 다섯 왕이 도망하여 막게다의 굴에 숨었고, 여호수아가 굴 어귀를 큰 돌로 막아 두었다가 그들을 끌어내었으며, 그날 막게다를 취했다고 기록한다(수 10:16–28). 이스라엘은 이곳에서 남쪽 성읍들로 차례로 나아갔다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Al Kum - panoramio.jpg",
+        "author": "Mujaddara",
+        "license": "CC BY-SA 3.0",
+        "caption": "막게다 추정지 키르벳 엘콤이 있는 엘쿰 마을 일대"
+      }
+    ],
     "links": [],
     "videos": [],
     "sources": [
@@ -7309,7 +7351,14 @@
     "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 라스 투메임(감람 산 동쪽 비탈)이다.",
     "summary": "감람 산 동쪽 길의 마을. 압살롬을 피해 가던 다윗을 시므이가 저주한 곳.",
     "background": "다윗이 압살롬을 피해 예루살렘을 떠나 감람 산을 넘어 바후림에 이르렀을 때, 사울의 친족 시므이가 나와 다윗을 저주하며 돌을 던졌다(삼하 16:5–13). 뒤에 다윗에게 소식을 전하러 가던 요나단과 아히마아스가 바후림의 한 집 우물에 숨었다(삼하 17:18–21).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "ראס תמים.jpg",
+        "author": "Aaadir",
+        "license": "CC0",
+        "caption": "감람 산 동쪽의 라스 에트타민 언덕(바후림의 추정지)"
+      }
+    ],
     "links": [],
     "videos": [],
     "sources": [
@@ -7346,7 +7395,14 @@
     "certaintyNote": "위치는 확정되지 않았다. 지도의 점은 OpenBible의 최선 후보인 얍복 강가의 텔 에드다하브 엘가르비이며, 텔 헤자즈 등도 후보로 거론된다.",
     "summary": "요단 동편 얍복 강 근처의 성읍. 야곱이 하나님의 사자들을 만난 곳이자 다윗이 압살롬을 피해 머문 곳.",
     "background": "야곱은 하란에서 돌아오는 길에 하나님의 사자들을 만나 그곳 이름을 마하나임이라 했다(창 32:1–2). 사울이 죽은 뒤 아브넬은 이스보셋을 마하나임에서 왕으로 세웠다(삼하 2:8). 압살롬이 반역하자 다윗은 요단을 건너 마하나임에 이르렀고, 그곳에서 소비와 마길과 바르실래가 다윗과 백성에게 먹을 것을 가져왔다(삼하 17:24–29). 성경 지도 10에 표시되어 있다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tulul adh-Dhahab and Jabbok in spring.jpg",
+        "author": "E. Rehfeld",
+        "license": "CC BY-SA 3.0",
+        "caption": "얍복 강에서 본 툴룰 앗다합(마하나임의 추정지)"
+      }
+    ],
     "links": [],
     "videos": [],
     "sources": [
@@ -7716,7 +7772,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 다볼 산 남쪽의 히르벳 에스-삽사파 유적이다.",
     "summary": "사울이 마지막 싸움 전날 밤 신접한 여인을 찾아간 성읍.",
     "background": "성경 사전은 엔돌을 잇사갈 지파의 땅에 있었으나 므낫세가 차지한 성읍으로 설명한다(수 17:11). 시편은 이곳을 시스라를 이긴 싸움과 함께 언급한다(시 83:9–10). 블레셋은 이스르엘 골짜기 건너편 수넴에, 사울은 길보아에 진을 쳤으므로(삼상 28:4), 엔돌은 블레셋 진영 너머 북쪽에 있었다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Indur.jpg",
+        "author": "American Colony, Jerusalem",
+        "license": "Public domain",
+        "caption": "인두르 마을(엔돌의 추정지), 1910~1920년경"
+      }
+    ],
     "links": [],
     "modern": {
       "nameKo": "히르벳 에스-삽사파 (유적)",
@@ -7756,7 +7819,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 와디 야비스 가의 텔 엘-마끌룹이고, 요단 골짜기 가까운 텔 아부 엘-하라즈도 후보다.",
     "summary": "요단 동편 길르앗의 성읍. 사울이 암몬에게서 구했고, 그 주민들이 사울의 시신을 거두어 장사했다.",
     "background": "길르앗 야베스는 요단 강 동쪽 길르앗 땅의 성읍으로, 벧산에서 요단 강을 건너 동쪽에 있다. 사사 시대 말에는 미스바 총회에 나오지 않아 벌을 받았다(삿 21:8–14). 다윗은 뒤에 사울을 장사한 야베스 사람들에게 은혜를 갚겠다고 전했다(삼하 2:4–7).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "احد وديان جبال عجلون.jpg",
+        "author": "Awd Alzinat",
+        "license": "CC BY-SA 4.0",
+        "caption": "길르앗 야베스 추정지(텔 엘마클루브) 부근의 아즐룬 산지 계곡"
+      }
+    ],
     "links": [],
     "modern": {
       "nameKo": "텔 엘-마끌룹 (유적)",
@@ -7799,7 +7869,14 @@
     "certainty": "known",
     "summary": "헤브론 남쪽 유다 산지의 성읍. 나발이 양 털을 깎던 곳이자 아비가일의 고향.",
     "background": "성경 사전은 갈멜을 둘로 구분한다. 하나는 해안의 갈멜 산이고, 다른 하나는 유다 산지의 성읍이다(수 15:55). 사울은 아말렉을 치고 돌아오는 길에 이 갈멜에 자기를 위하여 기념비를 세웠다(삼상 15:12). 가까운 마온과 함께 십 광야와 마온 광야의 가장자리에 있었다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Avigail-Tel-Maon-Karmil-614.jpg",
+        "author": "Bukvoed",
+        "license": "CC BY 4.0",
+        "caption": "헤브론 남쪽 카르밀의 옛 돌 건물 유적"
+      }
+    ],
     "links": [],
     "modern": {
       "nameKo": "히르벳 엘-키르밀 (유적)",
@@ -7882,7 +7959,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 여리고 남서쪽 유대 광야의 부케아 평원이다.",
     "summary": "여리고 근처의 골짜기. 아간이 돌에 맞은 곳.",
     "background": "여호수아서는 이 골짜기가 유다 지파 땅의 북쪽 경계에 있었다고 기록한다(수 15:7). 호세아와 이사야는 뒤에 아골 골짜기를 소망의 문, 소 떼가 눕는 곳으로 말한다(호 2:15; 사 65:10).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Israel Hiking Map מבצר הורקניה.jpeg",
+        "author": "Moshe Eliyahu",
+        "license": "CC BY-SA 4.0",
+        "caption": "히르카니아 요새 언덕과 부케이아 골짜기(아골 골짜기의 추정지)"
+      }
+    ],
     "links": [],
     "modern": {
       "nameKo": "부케아 평원",
@@ -7918,7 +8002,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 젤아드 산지다. 베냐민 땅의 미스바와는 다른 곳이다.",
     "summary": "요단 동편 길르앗의 성읍. 입다의 집이 있던 곳.",
     "background": "성경 사전은 미스바를 망대라는 뜻으로 풀고, 야곱과 라반이 쌓은 돌무더기(창 31:49)와 사사기의 길르앗 미스바를 같은 곳으로 묶는다. 사사기는 길르앗 사람들이 이곳에서 암몬과 맞서 진을 쳤다고 기록한다(삿 10:17).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Jelaad - panoramio.jpg",
+        "author": "Adeeb Atwan",
+        "license": "CC BY 3.0",
+        "caption": "길르앗 미스바의 추정지 키르벳 젤아드가 있는 젤아드 일대의 길르앗 산지"
+      }
+    ],
     "links": [],
     "modern": {
       "nameKo": "젤아드 산지",
@@ -8196,7 +8287,14 @@
     "certaintyNote": "성경 사전은 위치가 확실하지 않다고 설명하고, 교회 성경 지도 11은 애논과 살렘을 물음표와 함께 표시한다. 지도의 점은 OpenBible이 가장 유력하게 보는 요단 계곡의 한 곳이다.",
     "summary": "살렘 가까이 물이 많던 곳. 침례 요한이 침례를 베푼 곳.",
     "background": "성경 사전은 애논이라는 이름을 샘들이라는 뜻으로 풀이한다. 교회 성경 지도 11은 애논과 그 곁의 살렘을 모두 물음표와 함께 표시한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "תל שלם.JPG",
+        "author": "אור פ",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 샬렘(애논 가까운 살렘의 추정지)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -8323,7 +8421,14 @@
     "certaintyNote": "OpenBible은 요단 골짜기 서쪽의 텔 아부 수스를 가장 유력하게 보며, 텔 엘-힐루 등 다른 후보도 든다.",
     "summary": "요단 골짜기의 성읍. 선지자 엘리사의 고향.",
     "background": "아벨므홀라는 요단 골짜기에 있던 성읍으로, 기드온의 삼백 명에게 쫓긴 미디안 군대가 답밧에 가까운 아벨므홀라의 경계까지 도망했다(삿 7:22). 솔로몬 때에는 벧산에서 아벨므홀라까지가 한 관장의 구역이었다(왕상 4:12).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Mehola.jpg",
+        "author": "Omer berner",
+        "license": "CC BY-SA 4.0",
+        "caption": "하늘에서 본 므홀라 일대 요단 골짜기(아벨므홀라 추정지 부근)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -8455,7 +8560,14 @@
     "certaintyNote": "성경 사전은 얍복 남쪽과 세겜 사이 어딘가라고 설명하고, OpenBible은 텔 데이르 알라를 가장 유력하게 본다.",
     "summary": "요단 골짜기 동쪽, 얍복 강 가까이의 성읍.",
     "background": "성경 사전은 초막이라는 뜻의 숙곳을 얍복 남쪽과 세겜 사이 어딘가에 있던 곳으로 설명한다. 야곱은 에서를 만난 뒤 숙곳에 이르러 집과 가축의 우릿간을 지었고, 그래서 그 땅 이름을 숙곳이라 불렀다(창 33:17). 출애굽 때 이스라엘이 처음 진을 친 애굽의 숙곳과는 다른 곳이다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tell Deir Alla Archaeological Site.jpg",
+        "author": "Mohammad hajeer",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 데이르 알라 유적(숙곳의 추정지)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -8782,7 +8894,20 @@
     "certaintyNote": "산맥을 나타내는 대표점이다(OpenBible).",
     "summary": "팔레스타인 북쪽 끝의 석회암 산맥. 솔로몬이 성전을 지을 백향목을 베어 온 곳.",
     "background": "성경 사전은 레바논을 팔레스타인 북쪽 끝에 길게 뻗은 석회암 산맥으로, 높이가 8,000~9,000피트에 이른다고 설명한다. 지금도 숲이 있으나 백향목 숲은 거의 사라졌고, 나란히 뻗은 안티레바논 산맥에 헤르몬 산이 있다. 솔로몬은 두로 왕 히람에게 레바논에서 백향목을 베어 달라고 청했다(왕상 5:6).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Bsharridistrictmountains.jpg",
+        "author": "Linaduliban",
+        "license": "Public domain",
+        "caption": "레바논 산맥 (브샤리 지역)"
+      },
+      {
+        "file": "Cedars of God (Lebanon cedar forest), Lebanon.jpg",
+        "author": "Vyacheslav Argenberg",
+        "license": "CC BY 4.0",
+        "caption": "레바논 산지의 백향목"
+      }
+    ],
     "collection": "ot",
     "links": [],
     "sources": [
@@ -8843,7 +8968,14 @@
     "certainty": "known",
     "summary": "성지 북동쪽 끝의 높은 산. 모세 때 요단 동편 땅의 북쪽 경계였다.",
     "background": "성경 사전은 헤르몬 산을 성지 북동쪽 끝, 안티레바논 산맥 남쪽 끝의 높이 9,400피트 산으로 설명하며, 갈릴리의 넓은 지역과 멀리 여리고에서도 보인다고 한다. 이스라엘은 아모리 족속의 두 왕에게서 아르논 골짜기부터 헤르몬 산까지의 땅을 빼앗았다(신 3:8). 성경 사전은 주님의 변형이 헤르몬 산이나 다볼 산에서 있었을 수 있다고 본다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Hermonsnow.jpg",
+        "author": "Almog",
+        "license": "Public domain",
+        "caption": "눈 덮인 헤르몬 산"
+      }
+    ],
     "seeAlso": [
       "mount-of-transfiguration"
     ],
@@ -8887,7 +9019,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 훌레 골짜기 서북쪽의 텔 게데스다. 갈릴리 바다 남서쪽의 키르벳 게디시를 납달리 게데스로 보는 견해도 있다.",
     "summary": "납달리 산지 갈릴리의 성읍. 여섯 도피성 가운데 하나이며, 바락이 군사를 불러 모은 곳.",
     "background": "게데스는 납달리 지파의 산지, 갈릴리에 있던 성읍이다. 여호수아 때 이스라엘은 납달리의 산지 갈릴리 게데스를 세겜, 헤브론, 베셀, 길르앗 라못, 바산 골란과 함께 도피성으로 구별했다(수 20:7–8).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "תל קדש 2.jpeg",
+        "author": "דוידוד",
+        "license": "CC BY-SA 3.0",
+        "caption": "텔 게데스의 로마 신전 유적"
+      }
+    ],
     "collection": "ot",
     "links": [],
     "sources": [
@@ -8924,7 +9063,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 에브라임 산지의 키르벳 티브나다.",
     "summary": "에브라임 산지에 있던 여호수아의 기업. 여호수아가 묻힌 곳.",
     "background": "딤낫 세라는 에브라임 산지 가아스 산 북쪽, 여호수아가 받은 기업의 경내에 있었다(수 24:30). 사사기는 같은 곳을 딤낫 헤레스라 부른다(삿 2:9).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tibne07.jpg",
+        "author": "Amos1947",
+        "license": "CC BY-SA 4.0",
+        "caption": "키르벳 티브나 언덕(딤낫 세라의 추정지)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -8960,7 +9106,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 세겜 북동쪽의 텔 엘-파라(북)다.",
     "summary": "사마리아 이전 북이스라엘 왕국의 왕도. 시므리가 칠 일 동안 왕이 되었다가 왕궁에 불을 지른 곳.",
     "background": "디르사는 북이스라엘 왕들이 사마리아로 옮기기 전까지 머문 왕도였다. 바아사의 아들 엘라가 디르사에서 왕이 되었고(왕상 16:8), 오므리도 디르사에서 육 년 동안 다스린 뒤 사마리아 산을 사서 성읍을 건축했다(왕상 16:23–24).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Tirzah (Tell el-Far'ah North) from Mount Kabir.jpg",
+        "author": "עדירל",
+        "license": "CC BY-SA 4.0",
+        "caption": "카비르 산에서 본 텔 엘파라(북) 유적(디르사의 추정지)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -8996,7 +9149,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 훌레 골짜기 북쪽의 텔 아벨 벧 마아가다.",
     "summary": "이스라엘 북쪽 끝의 성읍. 지혜로운 여인이 반역자 세바의 머리를 요압에게 내어 주어 성읍을 구한 곳.",
     "background": "벧마아가 아벨은 이스라엘 북쪽 끝, 단 가까이에 있던 성읍이다. 다윗에게 반역한 비그리의 아들 세바는 이스라엘 모든 지파를 두루 다니다가 이곳에 이르렀다(삼하 20:14).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "View of Tel Abel Beth Maacah (center of photo), looking east, with the Lebanese and Syrian Hermon massif in the background.png",
+        "author": "Tel Abel Beth Maacah Excavations",
+        "license": "CC BY-SA 4.0",
+        "caption": "텔 아벨 벧 마아가와 헤르몬 산"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -9028,7 +9188,14 @@
     "certaintyNote": "OpenBible은 요르단의 케락을 길하레셋으로 본다.",
     "summary": "모압의 견고한 성읍. 이스라엘과 유다와 에돔의 연합군에 에워싸인 모압 왕이 성 위에서 맏아들을 번제로 드린 곳.",
     "background": "길하레셋은 모압의 주요 성읍으로, 이사야는 모압에 대한 예언에서 길하레셋을 위하여 슬퍼하고(사 16:7, 11), 예레미야는 같은 성읍을 길헤레스라 부른다(렘 48:31, 36). 아합이 죽은 뒤 모압 왕 메사가 이스라엘을 배반하자 여호람은 유다 왕 여호사밧, 에돔 왕과 함께 모압을 치러 나섰다(왕하 3:4–9).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Kerak BW 1.JPG",
+        "author": "Berthold Werner",
+        "license": "CC BY 3.0",
+        "caption": "케라크 성과 시가지(길하레셋의 추정지)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -9068,7 +9235,14 @@
     "certaintyNote": "OpenBible은 아래 벧호론을 베이트 우르 엣-타흐타로 보며, 위 벧호론(베이트 우르 엘-포카)은 동쪽으로 약 3 km 떨어져 있다.",
     "summary": "기브온에서 서쪽 평지로 내려가는 비탈의 성읍. 여호수아가 아모리 다섯 왕을 쫓을 때 하늘에서 우박이 내린 길.",
     "background": "벧호론은 위 벧호론과 아래 벧호론 두 성읍으로, 기브온에서 아얄론 골짜기를 거쳐 해안 평지로 내려가는 비탈길에 있었다. 솔로몬은 아래 벧호론을 건축했다(왕상 9:17).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Beit Ur al-Fauqa color.jpg",
+        "author": "Matson Photo Service",
+        "license": "Public domain",
+        "caption": "윗 벧호론으로 여겨지는 베이트 우르 알포카 마을 (1950–77년경)"
+      }
+    ],
     "collection": "ot",
     "links": [],
     "sources": [

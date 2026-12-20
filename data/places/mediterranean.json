@@ -1921,7 +1921,14 @@
     "certainty": "known",
     "summary": "로마에서 남쪽으로 아피아 가도를 따라 있던 장터. 로마의 형제들이 바울을 맞으러 나온 곳.",
     "background": "사도행전 28장은 로마의 형제들이 바울 일행의 소식을 듣고 압비오 광장과 트레이스 타베르네까지 맞으러 나왔고, 바울이 그들을 보고 하나님께 감사하며 담대한 마음을 얻었다고 기록한다(행 28:15). 성경 사전은 압비오 광장을 아피아 가도 위, 로마에서 약 43마일 떨어진 곳으로 설명한다. 오늘날 이탈리아 라티나 주의 포로 아피오 마을 부근이다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Foro Appio Mansio Hotel 2012 by-RaBoe 01.jpg",
+        "author": "Ra Boe",
+        "license": "CC BY-SA 3.0 de",
+        "caption": "아피아 가도 변의 포로 아피오, 옛 역참 건물 (2012년)"
+      }
+    ],
     "links": [],
     "videos": [],
     "sources": [
@@ -1999,7 +2006,14 @@
     "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다. 신약의 아시아는 오늘날의 아시아 대륙이 아니라 로마의 한 속주다.",
     "summary": "소아시아 서부의 로마 속주. 에베소가 그 중심 도시였다.",
     "background": "성경 사전에 따르면 신약의 아시아는 무시아·루디아·가리아와 브루기아 일부, 그리고 가까운 섬들을 포함한 로마 속주로, 오늘날 튀르키예의 서부에 해당하며 에베소가 수도였다. 오순절에 예루살렘에 모인 사람들 가운데 아시아에서 온 이들도 있었다(행 2:9). 요한계시록의 일곱 교회도 모두 이 속주에 있었다(계 1:4, 11).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Ephesus Celsus Library Façade.jpg",
+        "author": "Benh LIEU SONG",
+        "license": "CC BY-SA 3.0",
+        "caption": "에베소의 켈수스 도서관 (아시아 속주의 중심 도시)"
+      }
+    ],
     "modern": {
       "nameKo": "튀르키예 서부 (에게 해 연안)",
       "nameEn": "Western Anatolia",
@@ -2049,7 +2063,14 @@
     "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다.",
     "summary": "그리스 남부의 로마 속주. 고린도가 그 중심 도시였다.",
     "background": "성경 사전은 아가야를 신약 시대에 그리스 남부를 이루던 로마 속주로 설명한다. 바울이 고린도에 있을 때 갈리오가 아가야 총독이었고(행 18:12), 고린도후서는 “온 아가야에 있는 모든 성도”에게도 보낸 편지다(고후 1:1). 마게도냐와 아가야의 성도들은 예루살렘의 가난한 성도들을 위하여 연보를 했다(롬 15:26).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "The Temple of Apollo and the Acrocorinth on 6 April 2019.jpg",
+        "author": "George E. Koronaios",
+        "license": "CC BY-SA 4.0",
+        "caption": "고린도의 아폴론 신전과 아크로코린토스"
+      }
+    ],
     "modern": {
       "nameKo": "그리스 남부 (펠로폰네소스 일대)",
       "nameEn": "Southern Greece",
@@ -2152,7 +2173,14 @@
     "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다.",
     "summary": "아시아 속주의 북부 지방. 바울 일행이 전도하지 않고 지나 드로아로 내려간 곳.",
     "background": "성경 사전은 무시아를 로마의 아시아 속주 북부를 이루던 지방으로 설명한다. 2차 여행 때 바울과 실라와 디모데는 성령이 아시아에서 말씀을 전하지 못하게 하시자 비두니아로 가려 했으나 예수의 영이 허락하지 않아, 무시아를 지나 해안의 드로아로 내려갔다(행 16:6–8). 드로아에서 바울은 마게도냐 사람의 환상을 보았다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Bergama - AKRAPOL - panoramio (4).jpg",
+        "author": "HALUK COMERTEL",
+        "license": "CC BY 3.0",
+        "caption": "무시아의 버가모 아크로폴리스 트라야누스 신전"
+      }
+    ],
     "modern": {
       "nameKo": "튀르키예 북서부 (발르케시르·브루사 일대)",
       "nameEn": "Balıkesir and Bursa, northwestern Türkiye",
@@ -2194,7 +2222,14 @@
     "certaintyNote": "지역 이름이므로 점은 지역의 대표 위치다.",
     "summary": "소아시아 중남부의 지방. 루스드라와 더베가 이곳의 성이었다.",
     "background": "성경 사전은 루가오니아를 이고니온·루스드라·더베가 있던 소아시아의 지방으로 설명한다. 바울과 바나바는 이고니온에서 쫓겨 “루가오니아의 두 성 루스드라와 더베와 그 근방”으로 갔다(행 14:6). 루스드라의 무리는 루가오니아 방언으로 소리 질렀는데, 성경 사전은 그들이 바울과 바나바가 말하는 헬라어도 알아들었다고 설명한다(행 14:11).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Kilistra Antik Kenti.jpg",
+        "author": "Emredogan34",
+        "license": "CC BY-SA 4.0",
+        "caption": "루가오니아 땅의 킬리스트라 바위 유적"
+      }
+    ],
     "modern": {
       "nameKo": "튀르키예 중남부 (코니아 일대)",
       "nameEn": "Konya region, south-central Türkiye",
@@ -2762,7 +2797,14 @@
     "certaintyNote": "성경 사전은 다시스를 스페인의 타르테소스일 것으로 보며, 인도양 쪽의 또 다른 다시스도 언급한다. 점은 OpenBible의 최선 후보인 스페인 남서부 우엘바(타르테소스)이고, OpenBible은 사르데냐와 카르타고도 후보로 든다.",
     "summary": "요나가 여호와의 얼굴을 피해 배를 타고 가려던 먼 서쪽의 땅. 성경 사전은 스페인의 타르테소스일 것으로 본다.",
     "background": "성경 사전은 다시스를 스페인의 타르테소스일 것으로 보고, 다시스 배라는 말이 먼 항해에 맞는 가장 큰 배를 가리키게 되었다고 설명한다. 솔로몬은 다시스 배로 삼 년에 한 번씩 금과 은과 상아를 실어 왔고(왕상 10:22), 여호와께서 에스겔에게 두로를 위하여 지으라고 하신 슬픈 노래는 “다시스는 각종 보화가 풍부하므로 너와 거래하였음이여 은과 철과 주석과 납을 네 물품과 바꾸어 갔도다”(겔 27:2, 12)라고 말한다. 타르테소스는 청동기 후기부터 주전 5세기까지 이베리아 반도 남부에 있던 문명이다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Wetlands in Donana.jpg",
+        "author": "Technische Fred",
+        "license": "CC BY-SA 3.0",
+        "caption": "도냐나 습지(타르테소스 추정 지역)"
+      }
+    ],
     "collection": "ot",
     "links": [],
     "sources": [
@@ -2811,7 +2853,14 @@
     "certaintyNote": "지역의 대표점이다(OpenBible).",
     "summary": "바울이 로마를 거쳐 가려 한 땅. 로마 사람들이 히스파니아라 부른 이베리아 반도.",
     "background": "바울은 여러 해 전부터 서바나로 갈 때 로마의 성도들을 들르기를 바랐고, 예루살렘에 연보를 전한 뒤 로마를 거쳐 서바나로 가겠다고 썼다(롬 15:23–28). 신약전서는 바울이 실제로 서바나에 갔는지 기록하지 않는다. 히스파니아는 로마가 이베리아 반도를 부른 이름으로, 공화정 때는 두 속주로 나뉘어 있었다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Panorámica de Las Médulas.jpg",
+        "author": "Rafael Ibáñez Fernández",
+        "license": "CC BY-SA 3.0",
+        "caption": "라스 메둘라스 — 로마 시대 히스파니아의 금광 지대"
+      }
+    ],
     "collection": "nt",
     "links": [],
     "sources": [
@@ -2848,7 +2897,14 @@
     "certaintyNote": "지역의 대표점이다. 점은 OpenBible이 일루리곤의 대표점으로 정한 살로나(오늘날 솔린) 유적이다.",
     "summary": "바울이 복음을 두루 전했다고 쓴 땅의 서쪽 끝. 디도가 간 달마디아가 그 일부였다.",
     "background": "바울은 예루살렘으로부터 두루 행하여 일루리곤까지 그리스도의 복음을 편만하게 전했다고 썼다(롬 15:19). 성경 사전은 달마디아를 아드리아 해 동쪽 해안에 있는 일루리곤의 일부로 설명하며, 바울이 마지막 편지에서 디도가 달마디아로 갔다고 적었다(딤후 4:10).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Dubrovnik - Croatia.jpg",
+        "author": "Edwardwexler at English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "caption": "달마디아 해안의 두브로브니크 (2013년)"
+      }
+    ],
     "collection": "nt",
     "links": [],
     "sources": [
@@ -2889,7 +2945,14 @@
     "certaintyNote": "지역의 대표점이다(OpenBible).",
     "summary": "바울 일행이 가고자 했으나 예수의 영이 허락하지 않은 소아시아 북서쪽 땅.",
     "background": "비두니아는 소아시아 북서쪽, 마르마라 해와 보스포루스 해협과 흑해에 닿은 지역으로, 남서쪽으로 무시아와 이웃했다. 바울 일행은 무시아 앞에 이르러 비두니아로 가고자 애썼으나 예수의 영이 허락하지 않아 드로아로 내려갔다(행 16:7–8). 베드로전서는 비두니아에 흩어진 성도들에게도 보내졌다(벧전 1:1).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Lake Iznik and Town Iznik Landscape.jpg",
+        "author": "Anatolian Citizen",
+        "license": "CC BY-SA 4.0",
+        "caption": "이즈니크(니케아) 시가지와 호수"
+      }
+    ],
     "collection": "nt",
     "links": [],
     "sources": [
@@ -2930,7 +2993,14 @@
     "certaintyNote": "지역의 대표점이다(OpenBible).",
     "summary": "흑해 남쪽 해안의 소아시아 북동부 땅. 아굴라의 고향.",
     "background": "성경 사전은 본도를 소아시아 북동부, 흑해 해안의 일부를 이루는 나라로 설명한다. 오순절에 예루살렘에 있던 사람들 가운데 본도 사람이 있었고(행 2:9), 바울이 고린도에서 만난 아굴라는 본도에서 난 유대인이었다(행 18:2). 베드로전서도 본도에 흩어진 성도들에게 보내졌다(벧전 1:1).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Kral Kaya Mezarlıkları & Amasya Kalesi.jpg",
+        "author": "Talha Armağan",
+        "license": "CC BY-SA 4.0",
+        "caption": "아마시아의 본도 왕들의 바위 무덤과 성채"
+      }
+    ],
     "collection": "nt",
     "links": [],
     "sources": [
@@ -2975,7 +3045,14 @@
     "certaintyNote": "지역의 대표점이다(OpenBible).",
     "summary": "본도 남쪽, 길리기아 북쪽의 소아시아 동부 땅.",
     "background": "성경 사전은 갑바도기아를 소아시아 동부 지역으로, 북쪽으로 본도, 남쪽으로 길리기아와 닿았고 주후 17년에 로마의 속주가 되었다고 설명한다. 오순절에 예루살렘에 있던 사람들 가운데 갑바도기아 사람이 있었고(행 2:9), 베드로전서도 갑바도기아에 흩어진 성도들에게 보내졌다(벧전 1:1).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Göreme town and valley 2015.JPG",
+        "author": "MusikAnimal",
+        "license": "CC BY-SA 4.0",
+        "caption": "갑바도기아 괴레메 마을과 골짜기 (2015년)"
+      }
+    ],
     "collection": "nt",
     "links": [],
     "sources": [
@@ -3016,7 +3093,14 @@
     "certaintyNote": "지역의 대표점이다(OpenBible).",
     "summary": "소아시아 중서부의 땅. 바울이 두 번째와 세 번째 선교 여행에서 지나며 제자들을 굳건하게 했다.",
     "background": "브루기아는 소아시아 중서부, 상가리오스 강을 중심으로 한 옛 왕국의 땅이었다. 오순절에 예루살렘에 있던 사람들 가운데 브루기아 사람이 있었다(행 2:10). 바울은 두 번째 여행에서 브루기아와 갈라디아 땅으로 다녀갔고(행 16:6), 세 번째 여행에서도 갈라디아와 브루기아 땅을 차례로 다니며 모든 제자를 굳건하게 했다(행 18:23).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Midas City, Yazılıkaya 01.jpg",
+        "author": "Zeynel Cebeci",
+        "license": "CC BY-SA 4.0",
+        "caption": "브루기아의 미다스 시 유적(야즐르카야)"
+      }
+    ],
     "collection": "nt",
     "links": [],
     "sources": [
@@ -3061,7 +3145,14 @@
     "certaintyNote": "지역의 대표점이다(OpenBible).",
     "summary": "루기아와 길리기아 사이 소아시아 남쪽 해안의 땅. 버가가 이곳에 있었다.",
     "background": "밤빌리아는 소아시아 남쪽, 루기아와 길리기아 사이에서 지중해부터 타우루스 산맥까지 이르는 좁은 지역이었다. 오순절에 예루살렘에 있던 사람들 가운데 밤빌리아 사람이 있었다(행 2:10). 바울 일행은 바보에서 배를 타고 밤빌리아에 있는 버가에 이르렀다(행 13:13).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Nympheaum of Hadrian (Perge) 02.jpg",
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0",
+        "caption": "밤빌리아 버가의 하드리아누스 님파이움 유적"
+      }
+    ],
     "seeAlso": [
       "perga"
     ],
@@ -3109,7 +3200,14 @@
     "certaintyNote": "지역의 대표점이다. 점은 키레나이카의 대표점(Wikidata)이며, 구레네 유적은 북쪽으로 약 60 km 떨어져 있다.",
     "summary": "애굽 서쪽 지중해 해안의 땅. 성경 사전은 옛 이름이 붓이라고 설명한다.",
     "background": "성경 사전은 리비야를 애굽 서쪽, 지중해에 닿은 지역으로, 예전에는 붓이라 불렸다고 설명한다. 에스겔은 구스와 붓과 룻이 애굽과 함께 칼에 엎드러지리라고 예언했다(겔 30:5). 오순절에 예루살렘에 있던 사람들 가운데 구레네에 가까운 리비야 여러 지방에 사는 사람들이 있었다(행 2:10).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Archaeological Site of Cyrene-109025.jpg",
+        "author": "Giovanni Boccardi",
+        "license": "CC BY-SA 3.0 igo",
+        "caption": "구레네 유적 (리비아 동부)"
+      }
+    ],
     "seeAlso": [
       "cyrene"
     ],
@@ -3160,7 +3258,14 @@
     "certainty": "known",
     "summary": "라오디게아와 골로새 가까이 루커스 골짜기의 성읍. 에바브라가 이곳 성도들을 위해 수고했다.",
     "background": "성경 사전은 히에라볼리를 로마의 아시아 속주, 루커스 골짜기에 있는 성읍으로 설명하며, 히에라볼리와 골로새와 라오디게아 세 성읍이 서로 가까이 있었다고 한다. 바울은 골로새 교인들에게 에바브라가 너희와 라오디게아와 히에라볼리에 있는 자들을 위하여 많이 수고한다고 썼다(골 4:12–13).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Hierapolis 01.jpg",
+        "author": "Bernard Gagnon",
+        "license": "CC BY-SA 3.0",
+        "caption": "히에라볼리 유적"
+      }
+    ],
     "seeAlso": [
       "laodicea",
       "colossae"
@@ -3199,7 +3304,14 @@
     "certainty": "known",
     "summary": "바울 일행이 빌립보에서 데살로니가로 가며 지난 마게도냐의 성읍.",
     "background": "암비볼리는 고대 그리스의 중요한 성읍이었고 뒤에 로마의 성읍이 되었으며, 지금도 그 큰 유적이 남아 있다. 바울과 실라는 빌립보를 떠나 암비볼리와 아볼로니아로 다녀가 데살로니가에 이르렀다(행 17:1).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Amphipolis Lion.jpg",
+        "author": "Kkonstan",
+        "license": "CC BY 3.0",
+        "caption": "암비볼리의 사자상"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -3233,7 +3345,14 @@
     "certainty": "known",
     "summary": "암비볼리와 데살로니가 사이 길의 마게도냐 성읍.",
     "background": "아볼로니아는 마게도냐의 믹도니아 지방, 볼비 호수 남쪽에 있던 성읍으로, 암비볼리와 데살로니가를 잇는 길 위에 있었다. 바울과 실라는 암비볼리와 아볼로니아로 다녀가 데살로니가에 이르렀다(행 17:1).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Apollonia (Thessaloniki) Bema of Apostle Paul 1.JPG",
+        "author": "Schuppi",
+        "license": "CC BY-SA 4.0",
+        "caption": "아폴로니아의 '바울의 연단' 바위"
+      }
+    ],
     "links": [],
     "sources": [
       {

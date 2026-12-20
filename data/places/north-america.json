@@ -1860,7 +1860,14 @@
     "certainty": "known",
     "summary": "1856년 손수레 부대가 서부로 여정을 시작한 철도 종착지.",
     "background": "아이오와주의 도시로, 영국에서 온 이주자들에게는 이곳이 서부로 가는 여정의 출발점이었다(「성도들」 2권 15장).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Old Capitol Iowa City.jpg",
+        "author": "Billwhittaker",
+        "license": "CC BY-SA 3.0",
+        "caption": "아이오와시티 구 주의사당 (2008년)"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 2권 15장 “평안할 때도 폭풍이 몰아칠 때도”",
@@ -2533,7 +2540,14 @@
     "certaintyNote": "편지는 미시시피강 기슭(파이크 군)에서 썼다고만 밝힌다. 진영이 미주리주 루이지애나 근처에서 강을 건넜으므로 그 맞은편 기슭에 대략 표시했다.",
     "summary": "1834년 6월 4일 시온 진영이 도착해 강을 건너기 전에 머문 곳. 조셉 스미스는 이곳에서 에머에게 편지를 썼다.",
     "background": "미시시피강의 일리노이 쪽 기슭이다. 이곳의 강폭은 1.6km가 넘었고 배는 한 척뿐이어서, 시온 진영은 6월 5~6일 미주리주 루이지애나 근처에서 차례로 강을 건넜다(「성도들」 1권 18장; 「엔사인」 2005년 6월).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Bridge at Louisiana (41036378840).jpg",
+        "author": "Paul Sableman",
+        "license": "Public domain",
+        "caption": "미주리주 루이지애나에서 본 미시시피강과 건너편 일리노이주 파이크 군 기슭"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 1권 18장 “이스라엘 진영”",
@@ -5901,7 +5915,14 @@
     "certaintyNote": "야영지의 정확한 지점은 확인되지 않았다. 지도의 점은 OpenStreetMap의 슈거 크리크 개울 한 지점으로, 나부에서 서쪽으로 약 11킬로미터 떨어져 있다.",
     "summary": "1846년 나부를 떠난 성도들이 처음 모인 아이오와의 야영지.",
     "background": "「성도들」 2권 2장에 따르면 브리검 영은 1846년 2월 15일 저녁 슈거 크리크에 이르렀다. 수백 명의 성도들이 차디찬 개울 근처 눈 덮인 숲에 흩어져 떨고 있었고, 2월에 미시시피 강이 얼어붙어 건너기가 쉬워지자 이곳의 야영 인원은 곧 2천여 명으로 불어났다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "7. Sugar Creek (near Montrose, Iowa) on the Mormon Pioneer National Historic Trail (2004) (625839eb-d90c-46a5-b580-0da481a0b5a9).JPG",
+        "author": "NPS Staff",
+        "license": "Public domain",
+        "caption": "슈거 크리크 (몬트로즈 근처, 2004년)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -6541,7 +6562,14 @@
     "certainty": "known",
     "summary": "뉴욕주 서부 커터로거스군의 마을. 초기 교회의 지부가 있던 곳.",
     "background": "교회 역사 지도 3에 뉴욕주 서부의 마을로 표시되어 있다. 주님은 교리와 성약 106편에서 워렌 에이 카우드리를 \"프리덤 땅과 그 주변 지역에 있는 나의 교회를 관할하는 감리 대제사\"로 지명하셨다(교성 106:1). 그 계시는 오하이오주 커틀랜드에서 받았다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Eastward along NY 243 near the Cattaraugus-Allegany county line, Freedom, New York - 20200607.jpg",
+        "author": "Andre Carrotflower",
+        "license": "CC BY-SA 4.0",
+        "caption": "프리덤의 농촌 풍경 (2020년)"
+      }
+    ],
     "sources": [
       {
         "label": "좌표 · Wikidata: Freedom, New York (Q2405302)",
@@ -6688,7 +6716,14 @@
     "certaintyNote": "교회 자료는 아칸소라고만 밝힌다. 지도의 점은 Wikidata가 아칸소주의 대표점으로 둔 좌표이며 정확한 장소가 아니다.",
     "summary": "미국 남부, 미시시피 강 서쪽의 주.",
     "background": "미국 남부, 미주리주 남쪽에 있는 주다. 「성도들」 2권 18장은 1857년 유타를 지나 캘리포니아로 가던 이주민 부대 가운데 아칸소주 출신이 많았다고 적는다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Buffalo National River, Harrison, AR.png",
+        "author": "Mattsrealm",
+        "license": "CC BY-SA 4.0",
+        "caption": "아칸소 버펄로 강과 절벽"
+      }
+    ],
     "sources": [
       {
         "label": "좌표 · Wikidata: Arkansas (Q1612)",
@@ -6872,7 +6907,14 @@
     "certaintyNote": "「성도들」 4권 16장은 “샌디에이고 인근의 한 군사 기지”와 1만 8천 명의 베트남 난민 천막촌이라고만 쓴다. 1975년 그 무렵 샌디에이고 근처에서 베트남 난민 천막촌을 운영한 캠프 펜들턴으로 보고 기지의 대표점에 표시했다.",
     "summary": "1975년 5월 베트남 난민 레 미 리엔이 도착한 샌디에이고 인근 군사 기지의 난민 천막촌.",
     "background": "캘리포니아 남부 오션사이드 근처의 미 해병대 기지다. 1975년 사이공이 함락된 뒤 미국은 베트남 난민들을 이곳을 비롯한 여러 기지의 임시 수용소에 받아들였다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Camp Talega, Vietnamese refugee tent camps, Camp Pendleton, 1975.jpg",
+        "author": "Marine Corps Base Camp Pendleton",
+        "license": "Public domain",
+        "caption": "캠프 펜들턴 캠프 탈레가의 베트남 난민 수용소 항공 사진 (1975년)"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 4권 16장 “오늘 하루만”",
@@ -7179,7 +7221,14 @@
     "certaintyNote": "「성도들」 2권 13장은 솔트크리크 정착촌 근처의 치킨크리크라고만 쓴다. 치킨크리크 저수지가 있는 리번 마을의 좌표로 표시했다.",
     "summary": "1854년 5월 브리검 영이 우트족 지도자 와카라를 만난 유타 중부의 시냇가.",
     "background": "유타 중부 주앱 카운티, 솔트크리크 정착촌 근처의 시냇가다. 「성도들」 2권 13장에 따르면 1850년대 초 이 일대에서는 정착민이 늘어 우트족이 초지에서 밀려나고 준주가 노예 거래를 규제하면서 정착민과 우트족 사이의 갈등이 깊어졌다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Utah (2798862520).jpg",
+        "author": "Liji Jinaraj",
+        "license": "CC BY-SA 2.0",
+        "caption": "레번 마을과 산 기슭(치킨크리크 부근)"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 「성도들」 2권 13장 “가능한 모든 방법을 동원하여”",
@@ -7214,7 +7263,14 @@
     "certaintyNote": "햄블린의 회고록은 모엔코피에서 동쪽으로 12마일 떨어진 물터를 지나 보이는 높은 메사의 야영지라고만 적는다. 지도의 점은 회의 막사의 자리가 아니라 모엔코피 마을의 대표점이다.",
     "summary": "1875년 1월 제이컵 햄블린이 나바호 지도자들과 약 12시간 동안 회의한 애리조나 북부의 나바호 야영지.",
     "background": "모엔코피는 애리조나 북부 투바시티 남동쪽에 붙은 호피족 마을로, 1870년 무렵 여름 농경지로 시작되었다(Wikipedia). 1870년대 후기 성도들은 콜로라도강 남쪽으로 정착지를 넓히려 했고, 햄블린은 1871년 디파이언스 요새에서 나바호와 평화 회담을 맺은 뒤 두 민족 사이를 오갔다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "AZ 264 Moenkopi 2006 09 08.jpg",
+        "author": "Andreas F. Borchert",
+        "license": "CC BY-SA 4.0",
+        "caption": "모엔코피 골짜기 (2006년)"
+      }
+    ],
     "sources": [
       {
         "label": "기타 · Project Gutenberg: 제이컵 햄블린 구술, 제임스 에이 리틀 편, 『Jacob Hamblin: A Narrative of His Personal Experience』(1881) 19–21장 (영문)",
@@ -7258,7 +7314,14 @@
     "certaintyNote": "주 전체를 나타내는 점으로, 남북 전쟁의 첫 무력 충돌이 일어난 섬터 요새에 두었다.",
     "summary": "교리와 성약 87편이 전쟁이 시작되리라고 예언한 미국 남부의 주. 이름은 「성도들」의 표기를 따르며, 교리와 성약 87편은 「사우스 케롤라이나」로 적는다.",
     "background": "1832년 성탄절에 받은 교리와 성약 87편은 많은 사람을 죽음과 비참으로 이끌 전쟁이 사우스 케롤라이나 주의 반란으로 시작되리라고 했고(교성 87:1), 1843년의 가르침도 그 난국의 시작이 사우스캐롤라이나 주에서 있게 되리라고 했다(교성 130:12). 교회 역사 주제 「미국 남북 전쟁」에 따르면 그 무렵 사우스캐롤라이나주가 새 연방 관세 지불을 거부해 내전을 우려하는 사람이 많았다. 1861년 링컨이 취임한 뒤 남부 연합군이 사우스캐롤라이나주 섬터 요새에 발포하면서 전쟁이 시작되었다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "FortSumter2009.jpg",
+        "author": "Jud McCranie",
+        "license": "CC BY-SA 3.0",
+        "caption": "찰스턴 항의 섬터 요새 (2009년)"
+      }
+    ],
     "links": [],
     "sources": [
       {

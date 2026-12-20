@@ -311,7 +311,14 @@
     "certaintyNote": "OpenBible은 와디 가란달을 최선 후보로 제시하며, 아윤 무사 등 다른 후보도 있다. 행렬의 정확한 길은 알려져 있지 않다.",
     "summary": "물 샘 열둘과 종려나무 칠십 그루가 있던 오아시스.",
     "background": "시나이 반도 서쪽 해안 쪽의 오아시스로 여겨지는 곳이다. 성경 사전은 이스라엘이 홍해를 건넌 뒤 마라 다음에 엘림을 지나 신 광야에 이르렀다고 설명한다(출 15:27; 16:1).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "To Sinai via the desert. Wady Gharandel, palms of Elim. LOC matpc.01949.jpg",
+        "author": "Matson Collection (Library of Congress)",
+        "license": "Public domain",
+        "caption": "와디 가란델의 종려나무(엘림의 추정지), 1900년경 매트슨 사진"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -461,7 +468,14 @@
     "certaintyNote": "OpenBible은 아인 엘-쿠데이라트를 최선 후보로 제시하며, 근처의 아인 쿠데이스(Ein Qedeis)를 지지하는 견해도 있다.",
     "summary": "신 광야(영문 Zin)의 샘이 있는 곳. 정탐꾼이 돌아와 보고한 곳이자 광야 생활의 거점.",
     "background": "성경 사전은 가데스(가데스 바네아)를 신 광야(영문 Zin, 출애굽기 16장의 신 광야와 다른 곳)의 물이 풍부한 곳으로 설명한다. 이곳은 이스라엘의 광야 생활에서 거점이 되었고, 미리암도 이곳에서 죽었다(민 20:1).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Sinai. Ain Gedeirat, Kadesh Barnea. Num. 20-1 LOC matpc.23028.jpg",
+        "author": "Matson Collection",
+        "license": "Public domain",
+        "caption": "아인 엘쿠데이라트 오아시스(가데스 바네아의 추정지)"
+      }
+    ],
     "links": [],
     "seeAlso": [
       "wilderness-of-zin"
@@ -618,7 +632,14 @@
     "certaintyNote": "성경 사전은 신 광야가 호렙과 수에즈 만 사이에 있었다고만 설명한다. 지도의 점은 OpenBible의 최선 후보(데벳 에르 람레)다. 한국어 성경은 가데스 쪽의 광야(영문 Zin, 민 33:36)도 “신 광야”로 옮기지만 이 장소는 출애굽기 16장의 신 광야(영문 Sin)다.",
     "summary": "이스라엘이 만나와 메추라기를 받은 광야.",
     "background": "출애굽기는 이스라엘 자손이 애굽에서 나온 후 둘째 달 십오일에 엘림을 떠나 엘림과 시내 산 사이의 신 광야에 이르렀다고 기록한다(출 16:1). 성경 지도 2는 이곳에서 주께서 만나와 메추라기로 이스라엘을 먹이셨다고 설명한다. 성경 사전은 신 광야가 호렙과 수에즈 만 사이에 있었다고 설명한다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Sinai. Wilderness of Sin. Exodus 16-1 LOC matpc.23009.jpg",
+        "author": "Matson Collection (Library of Congress)",
+        "license": "Public domain",
+        "caption": "신 광야의 돌 평야와 대상 (20세기 전반 매트슨 사진)"
+      }
+    ],
     "links": [],
     "seeAlso": [
       "wilderness-of-zin"
@@ -665,7 +686,14 @@
     "certaintyNote": "성경 지도 2는 르비딤에 '?'를 붙인다. 지도의 점은 OpenBible의 최선 후보(와디 레파이드 일대)다.",
     "summary": "반석에서 물이 나오고 이스라엘이 아말렉과 싸운 곳.",
     "background": "성경 사전은 르비딤을 시내 산에 이르기 직전에 지난 광야의 진영으로 설명한다(출 17:1, 8; 19:2). 민수기 33장의 진영 목록에서 르비딤은 신 광야를 떠난 이스라엘이 시내 광야에 들어가기 전 마지막으로 진을 친 곳이다(민 33:12–15).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "Sinai. Oasis in Wady Feiran, and Jebel Serbal. LOC matpc.07237.jpg",
+        "author": "Matson Collection",
+        "license": "Public domain",
+        "caption": "와디 페이란의 오아시스와 세르발 산(르비딤의 추정지)"
+      }
+    ],
     "links": [],
     "sources": [
       {
@@ -857,7 +885,14 @@
     "certaintyNote": "넓은 광야라 정해진 지점이 없다. 지도의 점은 OpenBible의 대표점이다.",
     "summary": "유대와 시내 사이의 광야. 모세가 이곳에서 열두 정탐꾼을 가나안으로 보냈다.",
     "background": "성경 사전은 바란을 유대와 시내 사이의 사막으로, 시내 반도의 가운데를 이루는 땅이라고 설명한다. 이스마엘이 거주한 곳도 바란 광야였고(창 21:21), 다윗은 사무엘이 죽은 뒤 바란 광야로 내려갔다(삼상 25:1). 성경 지도 2에 바란 광야가 표시되어 있다.",
-    "photos": [],
+    "photos": [
+      {
+        "file": "מישור פארן.jpg",
+        "author": "כ.אלון",
+        "license": "CC BY-SA 3.0",
+        "caption": "바란 평원(바란 광야의 추정지)"
+      }
+    ],
     "links": [],
     "modern": {
       "nameKo": "네게브 남부와 시나이 반도 중부 (추정)",
@@ -1004,7 +1039,14 @@
     "certaintyNote": "OpenBible의 최선 후보는 시나이반도 동부의 아인 엘-하드라 오아시스다.",
     "summary": "시내 광야에서 바란 광야로 가는 길의 진영. 미리암이 나병에 걸렸다가 이레 만에 돌아온 곳.",
     "background": "이스라엘은 기브롯 핫다아와에서 하세롯으로 옮겨 그곳에 머물렀고, 미리암의 일이 끝난 뒤 바란 광야로 떠났다(민 11:35; 12:16; 33:17–18). 신명기 첫머리도 모세가 말씀을 전한 곳들 가운데 하세롯을 든다(신 1:1).",
-    "photos": [],
+    "photos": [
+      {
+        "file": "واحة خضرة.jpg",
+        "author": "Ahmed Yousry Mahfouz",
+        "license": "CC BY-SA 4.0",
+        "caption": "아인 카드라 오아시스(하세롯의 추정지)"
+      }
+    ],
     "links": [],
     "modern": {
       "nameKo": "아인 엘-하드라",
