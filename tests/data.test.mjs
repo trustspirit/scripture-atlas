@@ -35,3 +35,11 @@ test('related links never repeat a source of the same entry', () => {
     .filter(l => (x.sources || []).some(s => s.url === l.url)).map(l => `${x.id}: ${l.url}`));
   assert.deepEqual(dup, []);
 });
+
+test('the destruction at the Savior\'s death names every city 3 Nephi 9 calls (relatedPlaceIds)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const ev = JSON.parse(readFileSync(new URL('../data/events/bom.json', import.meta.url), 'utf8')).find(e => e.id === 'bom-zarahemla-destroyed');
+  for (const id of ['city-of-moroni', 'city-of-moronihah', 'city-of-gilgal-bom', 'city-of-onihah', 'city-of-mocum', 'city-of-jerusalem-bom', 'city-of-gadiandi', 'city-of-gadiomnah', 'city-of-jacob', 'city-of-gimgimno', 'jacobugath', 'city-of-laman', 'city-of-josh', 'city-of-gad', 'city-of-kishkumen']) {
+    assert.ok(ev.relatedPlaceIds.includes(id), id);
+  }
+});

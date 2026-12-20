@@ -313,7 +313,7 @@
     ],
     "circa": true,
     "title": "제이라헤믈라가 불타고 여러 성읍이 멸망함",
-    "text": "그리스도께서 십자가에 못 박히신 때, 제삼십사년 정월 사 일에 큰 폭풍과 태풍과 지진이 일어나 제이라헤믈라 성에 불이 붙었고, 모로나이 성은 깊은 바다로 가라앉았으며, 모로나이하 성이 있던 자리에는 큰 산이 생겼다. 이 일들은 대략 세 시간 동안 계속되었고, 이어 사흘 동안 온 지면에 캄캄한 어둠이 있었다. 어둠 속에서 들린 음성은 멸망한 성읍들을 하나하나 불렀다(3니 9:1–12). 그 성읍들은 지도에 따로 표시하지 않는다.",
+    "text": "그리스도께서 십자가에 못 박히신 때, 제삼십사년 정월 사 일에 큰 폭풍과 태풍과 지진이 일어나 제이라헤믈라 성에 불이 붙었고, 모로나이 성은 깊은 바다로 가라앉았으며, 모로나이하 성이 있던 자리에는 큰 산이 생겼다. 이 일들은 대략 세 시간 동안 계속되었고, 이어 사흘 동안 온 지면에 캄캄한 어둠이 있었다. 어둠 속에서 들린 음성은 멸망한 성읍들을 하나하나 불렀다(3니 9:1–12).",
     "refs": [
       "3니 8:5–23",
       "3니 9:1–12"
@@ -347,6 +347,23 @@
         "title": "제 42 장: 그리스도께서 십자가에 달리실 때의 표적",
         "channel": "예수 그리스도 교회"
       }
+    ],
+    "relatedPlaceIds": [
+      "city-of-moroni",
+      "city-of-moronihah",
+      "city-of-gilgal-bom",
+      "city-of-onihah",
+      "city-of-mocum",
+      "city-of-jerusalem-bom",
+      "city-of-gadiandi",
+      "city-of-gadiomnah",
+      "city-of-jacob",
+      "city-of-gimgimno",
+      "jacobugath",
+      "city-of-laman",
+      "city-of-josh",
+      "city-of-gad",
+      "city-of-kishkumen"
     ]
   },
   {
@@ -4181,6 +4198,23 @@
       {
         "label": "교회 · 복음 자료실: 이더서 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/7?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "bom-jaredite-great-city",
+    "placeId": "jaredite-great-city",
+    "collection": "bom",
+    "year": null,
+    "title": "리브의 때에 좁은 지협 근방에 세운 큰 성",
+    "text": "리브의 때에 독사들이 멸해지자 야렛인들은 백성의 먹을 것을 사냥하러 남방 땅으로 갔다. 그들은 바다가 육지를 나누는 곳 근방, 좁은 지협 근방에 큰 성을 세웠다. 남방 땅은 사냥감을 얻기 위한 광야로 보존했고, 북방 땅은 온 지면이 주민들로 뒤덮였다.",
+    "refs": [
+      "이더 10:19–21"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
       }
     ]
   },

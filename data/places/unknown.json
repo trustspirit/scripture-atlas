@@ -3420,5 +3420,53 @@
         "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
       }
     ]
+  },
+  {
+    "id": "city-of-onihah",
+    "nameKo": "오니하 성",
+    "nameEn": "City of Onihah",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 물에 잠긴 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 모쿰 성, 예루살렘 성과 함께 오니하 성 대신 물이 올라오게 하였다고 선언했다(3니 9:7).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jaredite-great-city",
+    "nameKo": "좁은 지협 근방의 큰 성",
+    "nameEn": "The great city by the narrow neck (Jaredite)",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "야렛인 왕 리브의 때에 좁은 지협 근방에 세운 큰 성. 이름은 기록되지 않았다.",
+    "background": "이더서는 리브의 때에 야렛인들이 바다가 육지를 나누는 곳 근방, 좁은 지협 근방에 큰 성을 세웠다고 적는다(이더 10:20). 성의 이름은 나오지 않는다. 니파이인의 기록에 나오는 작은 지협과 같은 곳인지는 해석에 따라 다르다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/10?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
   }
 ]
