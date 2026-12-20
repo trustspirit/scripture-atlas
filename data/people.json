@@ -137,19 +137,19 @@
       "abraham-egypt",
       "abraham-jershon-altar",
       "abraham-egypt-teaching",
+      "abraham-urim-stars",
       "abraham-bethel-ai",
       "abraham-hebron",
       "melchizedek-salem",
       "abram-rescues-lot",
+      "hagar-spring-shur",
       "three-visitors-mamre",
+      "abraham-gerar",
+      "isaac-born-hagar-sent-away",
       "abraham-beersheba",
       "abraham-moriah",
       "sarah-machpelah",
-      "abraham-burial-birthright",
-      "abraham-urim-stars",
-      "hagar-spring-shur",
-      "isaac-born-hagar-sent-away",
-      "abraham-gerar"
+      "abraham-burial-birthright"
     ],
     "journeyIds": [
       "ot-abraham",
@@ -179,11 +179,11 @@
     "story": "아브라함의 첫째 아내. 나이가 많아 늙었으나 하나님이 말씀하신 시기가 되어 노년의 아브라함에게 아들 이삭을 낳았다(창 18:11; 21:2). 사라가 헤브론에서 죽자 아브라함은 막벨라 밭 굴을 사서 그를 장사했다(창 23:2, 19).",
     "eventIds": [
       "abraham-ur",
-      "three-visitors-mamre",
-      "sarah-machpelah",
       "hagar-spring-shur",
+      "three-visitors-mamre",
+      "abraham-gerar",
       "isaac-born-hagar-sent-away",
-      "abraham-gerar"
+      "sarah-machpelah"
     ],
     "journeyIds": [
       "ot-abraham"
@@ -221,13 +221,13 @@
     ],
     "summary": "아브라함과 사라에게서 약속대로 태어난 아들. 야곱과 에서의 아버지.",
     "eventIds": [
+      "isaac-born-hagar-sent-away",
       "abraham-moriah",
       "isaac-gerar",
       "abraham-burial-birthright",
       "jacob-blessing-isaac",
       "jacob-leaves-beersheba",
-      "jacob-hebron",
-      "isaac-born-hagar-sent-away"
+      "jacob-hebron"
     ],
     "sources": [
       {
@@ -332,6 +332,7 @@
       "moses-flees-egypt",
       "moses-in-midian",
       "moses-burning-bush",
+      "moses-vision-mountain",
       "moses-leaves-midian",
       "aaron-meets-moses",
       "moses-gathers-elders",
@@ -357,8 +358,7 @@
       "transjordan-tribes",
       "cities-of-refuge",
       "transfiguration",
-      "dc-kirtland-temple-keys",
-      "moses-vision-mountain"
+      "dc-kirtland-temple-keys"
     ],
     "journeyIds": [
       "ot-exodus",
