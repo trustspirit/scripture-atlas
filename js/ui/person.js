@@ -4,21 +4,20 @@
 // goes to that event. While a person is open the other places are hidden, as a journey hides what is not its own
 // (core/people.js personFocus). Every person is in the core from the first frame (their text lands later with
 // data/people.json); an unknown id closes the view, and a linked person's first event settles its view.
-import { personMarks, personFocus, mergeMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
+import { personMarks, personFocus, mergeMarks, stepFromMark, stepForPlace, hasShownEvent } from '../core/people.js';
 import { placeCamera } from '../core/hash.js';
 import { freeCamera, HOME_VIEW } from '../core/padding.js';
 import { setPersonMarks, setPlaceFocus } from '../map/facade.js';
 import { mapPadding, snapFramer } from './layout.js';
-import { mapNote } from './mapnotes.js';
 
 /**
  * `people()`: the people index (null only in tests); `need()` fetches the people's text; `personStops(id)`: the
- * person's events (core/people.js personStops); `colorOf(person)`: their badge colour; `stage`: where the note
- * 「지도에 표시할 장소가 없는 사건입니다」 shows (over the map or the schematic) while the event shown has no place.
+ * person's events (core/people.js personStops); `colorOf(person)`: their badge colour. A step with no place puts no note over
+ * the map: the card's event block already says 장소 기록 없음 / 위치 미상 (owner 2026-12-20).
  * `linked`: the person a #person= link opened at startup, settled here when this module (loaded on first use)
  * arrives.
  */
-export function mountPersonLayer({ store, map, people, need, personStops, colorOf, stage, linked = null }) {
+export function mountPersonLayer({ store, map, people, need, personStops, colorOf, linked = null }) {
   const { act } = store;
   let drawn = null;
   let framed = null;
@@ -28,9 +27,6 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
   let seen = start; // the person id last seen open
   let waiting = start; // a person opened before the file was in: settled once it is (review M2)
   const frame = snapFramer(); // the event's place, framed again on phones once the sheet settles
-  // the note, in the column of map notes under the tile note (js/ui/mapnotes.js): over the map or the schematic
-  const note = stage ? mapNote(stage, { cls: 'person-note', order: 1, text: NO_PLACE_NOTE }) : null;
-  const showNote = (on) => { if (note) { if (on) note.show(); else note.hide(); } };
   // badges that would overlap at this zoom are combined (core/people.js mergeMarks), again after each zoom
   let shown = null;
   function placeMarks() {
@@ -63,7 +59,6 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
       placeMarks();
     }
     if (id !== seen) { seen = id; waiting = id && !idx ? id : null; }
-    showNote(!!p && !!stops.length && (!stops[step] || stops[step].view === 'none'));
     if (!p) { framed = null; return; }
     // a person opened before the file was in (a #person= link): its event's view now (the store rule needs the
     // file); with a linked place (#person=…&place=…), the first of its events there, so card and step agree

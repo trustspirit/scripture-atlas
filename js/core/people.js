@@ -189,9 +189,6 @@ export function stepView(stops, step, person = null) {
 /** Whether the person has any event to show on the map or the schematic. */
 export const hasShownEvent = (stops) => stops.some(s => s.view !== 'none');
 
-/** The note over the map while the event shown has no place to show. */
-export const NO_PLACE_NOTE = '지도에 표시할 장소가 없는 사건입니다';
-
 /** The first of the person's events at place `placeId` (a #person=…&place=… link), or -1. */
 export function stepForPlace(stops, placeId) {
   return placeId ? stops.findIndex(s => s.place && s.place.id === placeId) : -1;

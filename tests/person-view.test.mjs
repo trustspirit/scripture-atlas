@@ -10,7 +10,7 @@ import { loadAllFromDisk } from './helpers.mjs';
 import { buildIndex } from '../js/core/query.js';
 import {
   PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, personFocus, mergeMarks, marksLabel, stepFromMark, matchPeople, displayName,
-  countsLabel, personFilterPatch, outsidePerson, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, NO_PLACE_NOTE,
+  countsLabel, personFilterPatch, outsidePerson, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent,
 } from '../js/core/people.js';
 import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
 import * as A from '../js/core/actions.js';
@@ -438,7 +438,6 @@ test('review M1: a step with no place takes the view of the next that has one; a
   assert.equal(stepView(personStops(idx.byId.get('enos'), index, sch), 0, idx.byId.get('enos')), 'schematic');
   assert.equal(stepView(personStops(idx.byId.get('ether'), index, sch), 0, idx.byId.get('ether')), 'schematic');
   assert.equal(stepView(personStops(idx.byId.get('adam'), index, sch), 0, idx.byId.get('adam')), 'map');
-  assert.equal(NO_PLACE_NOTE, '지도에 표시할 장소가 없는 사건입니다');
   // through the store: 이노스 opens on the schematic, 아담 on the map
   const s = store_({ surface: 'schematic' });
   s.act.personFromSearch('adam');
@@ -535,4 +534,10 @@ test('review r2-3: closing a stacked person (Esc, 「인물 보기 닫기」) st
   assert.match(personJs, /'인물 보기 닫기'/);
   const mainJs = readFileSync(new URL('../js/main.js', import.meta.url), 'utf8');
   assert.match(mainJs, /if \(closesStacked\(store\.get\(\)\) && back\.back\(\)\) return;/);
+});
+
+test('a placeless step puts no note over the map or the schematic: the card already says 장소 기록 없음 (owner 2026-12-20)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync(new URL('../js/ui/person.js', import.meta.url), 'utf8');
+  assert.ok(!/mapNote|NO_PLACE_NOTE/.test(src), 'js/ui/person.js mounts no map note');
 });

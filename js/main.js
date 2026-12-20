@@ -499,7 +499,7 @@ async function boot() {
   // ui/person.js (the badges on the map) with the first person opened
   const personUi = lazyModule(() => import('./ui/person.js'), (m) => m.mountPersonLayer({
     store, map, people, need: () => need(LIST_FILES), personStops: personStopsOf,
-    colorOf: (p) => colorById.get(p.collections[0]) || '#111111', stage: $('stage'), linked: fromHash.selectedPersonId || null,
+    colorOf: (p) => colorById.get(p.collections[0]) || '#111111', linked: fromHash.selectedPersonId || null,
   }));
   const wantPerson = (s) => { if (s.selectedPersonId) personUi.need(); };
   store.subscribe(wantPerson);

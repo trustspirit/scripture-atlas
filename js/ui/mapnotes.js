@@ -1,6 +1,5 @@
-// The notes over the map (the tile note, js/ui/offline.js; the person view's 「지도에 표시할 장소가 없는
-// 사건입니다」, js/ui/person.js): ink on paper, centred in the part of the map the panels leave free, and
-// stacked one under the other in one column when more than one shows (review M2), so they never overlap.
+// The notes over the map (the tile note, js/ui/offline.js): ink on paper, centred in the part of the map the
+// panels leave free, and stacked one under the other in one column when more than one shows (review M2), so they never overlap.
 import { el } from './dom.js';
 import { mapPadding } from './layout.js';
 
