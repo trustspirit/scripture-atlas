@@ -16,7 +16,7 @@ import { kingsStrip } from './kings.js';
 import { eventTextEl } from './names.js';
 import { peopleRows, firstEventYear, displayName, summaryLine } from '../core/people.js';
 import { relatedPlacesEl } from './related.js';
-import { schTag } from './browse/common.js';
+import { schTag, peopleTextNote } from './browse/common.js';
 import { createBoxes } from './browse/boxes.js';
 import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
@@ -129,11 +129,13 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   function renderPeople(state) {
     const idx = people();
     const groups = peopleRows(idx.list, state.collections, order, (p) => firstEventYear(p, index));
-    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 인물이 없습니다' })];
-    return groups.map(g => el('section', { class: 'grp-sec' }, [
+    // the people's text did not load: said over the names, with 다시 시도 (the names are in the core)
+    const note = peopleTextNote(listDetail(), listRetry);
+    if (!groups.length) return [note, el('p', { class: 'empty', text: '조건에 맞는 인물이 없습니다' })].filter(Boolean);
+    return [note, ...groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, colById.get(g.id).nameKo, g.items.length),
       ...g.items.map(personItem),
-    ]));
+    ]))].filter(Boolean);
   }
 
   function renderPlaces(state) {

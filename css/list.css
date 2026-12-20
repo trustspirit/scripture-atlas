@@ -74,6 +74,8 @@ html[data-journey][data-search] .jd { display: none; }
 .item__c { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-size: 14px; color: var(--grey); }
 .item[aria-current="true"] { background: var(--tint); box-shadow: inset 3px 0 0 var(--ink); }
 .empty { padding: 16px 20px; color: var(--grey); font-size: 15px; }
+/* the 인물 tab: its text did not load (browse/common.js peopleTextNote), over the names */
+.list > .pend { margin: 12px 20px 4px; }
 /* no results: what else to try, with the start panel's examples */
 .sr__none .empty { padding-bottom: 4px; }
 .sr__try { padding: 0 20px 4px; font-size: 14px; line-height: 1.7; color: var(--grey); }
