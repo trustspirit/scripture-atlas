@@ -49,6 +49,8 @@ test('lifeLabel: none, exact and approximate', () => {
   assert.equal(lifeLabel({}), '');
   assert.equal(lifeLabel({ life: [1804, 1879] }), '1804–1879');
   assert.equal(lifeLabel({ life: [1822, 1908], lifeCirca: true }), '약 1822–1908');
+  // a person still living (people.json: Dallin H. Oaks): an open end, never "null"
+  assert.equal(lifeLabel({ life: [1932, null] }), '1932–');
 });
 
 test('womenErrors: the person it points at — her era, life, story, name refs — and nothing of hers in the group', () => {

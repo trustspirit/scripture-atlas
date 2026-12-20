@@ -69,3 +69,25 @@ test('temple card: a Church photo tries a smaller width, then hides the figure w
   img.dispatch('error');
   assert.equal(fig.hidden, true);
 });
+
+test('temple card: a dedicator in the people data is a button that opens the person; another stays text', async () => {
+  const { peopleIndex } = await import('../js/core/people.js');
+  const people = peopleIndex(ds.people);
+  const store = createStore(initialState(ds));
+  const byName = (en) => doc.temples.find(t => t.dedicatedBy && t.dedicatedBy.nameEn === en);
+  const root = document.createElement('div');
+  renderTempleCard(root, { temple: byName('Gordon B. Hinckley'), doc: { status: 'ready', data: doc }, store, people, retry() {} });
+  const b = root.querySelector('.pname');
+  assert.ok(b, 'a name button');
+  assert.equal(b.getAttribute('data-person'), 'gordon-b-hinckley');
+  assert.equal(b.textContent, '고든 비 힝클리');
+  b.dispatch('click');
+  assert.equal(store.get().selectedPersonId, 'gordon-b-hinckley');
+  // not in the people data, or the people not loaded: the name as text
+  const other = document.createElement('div');
+  renderTempleCard(other, { temple: byName('Dieter F. Uchtdorf'), doc: { status: 'ready', data: doc }, store, people, retry() {} });
+  assert.equal(other.querySelector('.pname'), null);
+  const early = document.createElement('div');
+  renderTempleCard(early, { temple: byName('Gordon B. Hinckley'), doc: { status: 'ready', data: doc }, store, retry() {} });
+  assert.equal(early.querySelector('.pname'), null);
+});

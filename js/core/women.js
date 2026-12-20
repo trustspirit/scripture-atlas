@@ -8,10 +8,10 @@ const isStr = v => typeof v === 'string' && v.trim() !== '';
 const isYear = v => Number.isInteger(v) && v !== 0;
 const isSpan = s => Array.isArray(s) && s.length === 2 && isYear(s[0]) && isYear(s[1]) && s[0] <= s[1];
 
-/** "1804–1879", or "약 1822–1908" when the birth year is approximate. */
+/** "1804–1879", "약 1822–1908" when the birth year is approximate, "1932–" for someone still living. */
 export function lifeLabel(w) {
   if (!w.life) return '';
-  return `${w.lifeCirca ? '약 ' : ''}${w.life[0]}–${w.life[1]}`;
+  return `${w.lifeCirca ? '약 ' : ''}${w.life[0]}–${w.life[1] === null ? '' : w.life[1]}`;
 }
 
 /** Years her story covers: her life when given, else the span of her dated events (null = undated). */

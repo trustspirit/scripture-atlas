@@ -431,7 +431,7 @@ async function boot() {
     lastTemple = key;
     const temple = doc.status === 'ready' ? templeOf(doc.data, state.selectedTempleId) : null;
     if (!ui) drawer.replaceChildren(el('div', { class: 'drawer__card' }, [moduleNote(templeUi, () => renderDrawer(store.get()))]));
-    else ui.renderTempleCard(drawer, { temple, doc, store, retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}) });
+    else ui.renderTempleCard(drawer, { temple, doc, store, people: people(), retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}) });
     // the card opens far down the tab order (a search pick leaves the focus in the search box): said through
     // the stage's live region once per temple (review M8; a person picked is said by its own, browse/person.js)
     if (temple && saidTemple !== temple.id) { saidTemple = temple.id; say(`${temple.nameKo} 카드를 열었습니다`); }

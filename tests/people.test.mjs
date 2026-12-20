@@ -33,6 +33,20 @@ test('people: shape of every entry', () => {
   }
 });
 
+test('people: life is [birth, death|null] in years AD, lifeCirca only with it; no event begins after death', () => {
+  for (const p of people) {
+    if (p.life === undefined) { assert.equal(p.lifeCirca, undefined, `${p.id}: lifeCirca without life`); continue; }
+    const [b, d] = p.life;
+    assert.ok(p.life.length === 2 && Number.isInteger(b) && b > 0 && (d === null || (Number.isInteger(d) && d >= b)), `${p.id}.life`);
+    assert.ok(p.lifeCirca === undefined || p.lifeCirca === true, `${p.id}.lifeCirca`);
+    if (d === null) continue;
+    for (const id of p.eventIds) {
+      const e = events.get(id);
+      if (e && e.year) assert.ok(e.year[0] <= d, `${p.id}: ${id} begins ${e.year[0]}, after death ${d}`);
+    }
+  }
+});
+
 test('people: ids and display names are unique', () => {
   const ids = people.map(p => p.id);
   assert.equal(new Set(ids).size, ids.length);

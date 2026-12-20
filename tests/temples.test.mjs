@@ -8,6 +8,8 @@ import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
 import { isPhoto, isChurchPhoto } from '../js/core/validate.js';
 import { photoHash } from '../scripts/lib/core-data.mjs';
+import { dedicatorId } from '../js/core/temples.js';
+import { peopleIndex } from '../js/core/people.js';
 
 const doc = JSON.parse(readFileSync(new URL('../data/temples.json', import.meta.url), 'utf8'));
 const urls = JSON.parse(readFileSync(new URL('./fixtures/temple-urls.json', import.meta.url), 'utf8'));
@@ -164,4 +166,19 @@ test('temples: a photo of the building, from Commons (as a place photo, with its
     }
   }
   assert.ok(temples.filter(t => t.photos && !t.photos[0].source).length >= 150, 'most from Commons');
+});
+
+// the dedicator opens the person view when data/people.json has the same person: both names must agree, so a
+// namesake or a respelling never links the wrong person
+const peopleIdx = peopleIndex(JSON.parse(readFileSync(new URL('../data/people.json', import.meta.url), 'utf8')));
+test('dedicatorId: the person both of whose names match, else null', () => {
+  const byName = (en) => temples.find(t => t.dedicatedBy && t.dedicatedBy.nameEn === en);
+  assert.equal(dedicatorId(byName('Gordon B. Hinckley'), peopleIdx), 'gordon-b-hinckley');
+  assert.equal(dedicatorId(byName('Wilford Woodruff'), peopleIdx), 'wilford-woodruff');
+  assert.equal(dedicatorId(byName('Dieter F. Uchtdorf'), peopleIdx), null);
+  assert.equal(dedicatorId({ dedicatedBy: { nameEn: 'Gordon B. Hinckley', nameKo: '고든 힝클리' } }, peopleIdx), null);
+  assert.equal(dedicatorId({}, peopleIdx), null);
+  assert.equal(dedicatorId(byName('Gordon B. Hinckley'), null), null);
+  // on disk: 139 of the temples are dedicated by someone in the people data
+  assert.equal(temples.filter(t => dedicatorId(t, peopleIdx)).length, 139);
 });

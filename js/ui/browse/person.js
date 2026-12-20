@@ -6,6 +6,7 @@ import { formatYear } from '../../core/commons.js';
 import { displayName, countsLabel, PERSON_FILTER_NOTE } from '../../core/people.js';
 import { el, refEl, detailNote, focusKey, refocus } from '../dom.js';
 import { icon } from '../icons.js';
+import { lifeLabel } from '../../core/women.js';
 import { sourceGroupsEl } from '../sources.js';
 import { sectionNav } from '../sectionnav.js';
 import { eventTextEl } from '../names.js';
@@ -116,7 +117,8 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
         el('span', { text: p.nameKo }),
         p.qualifierKo ? el('small', { class: 'pd__q', text: p.qualifierKo }) : null,
       ]),
-      el('p', { class: 'pd__en', text: p.nameEn }),
+      // the English name, then the years of a life when known (the Church-history people)
+      el('p', { class: 'pd__en' }, [el('span', { text: p.nameEn }), p.life ? el('span', { class: 'num', text: ` · ${lifeLabel(p)}` }) : null]),
       stepper,
     ]);
 

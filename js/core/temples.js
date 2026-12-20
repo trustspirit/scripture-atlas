@@ -74,6 +74,18 @@ export function dedicationLabel(date) {
 }
 
 /** A temple closed for renovation (status "renovation"; operating temples have no status). */
+/**
+ * The id of the person in the people data who dedicated `temple` (both names, English and Korean, must agree,
+ * so a namesake or another spelling never links the wrong person), else null. `people`: core/people.js
+ * peopleIndex, null while it is not there.
+ */
+export function dedicatorId(temple, people) {
+  const by = temple && temple.dedicatedBy;
+  if (!by || !people) return null;
+  const p = people.list.find(x => x.nameEn === by.nameEn && x.nameKo === by.nameKo);
+  return p ? p.id : null;
+}
+
 export const isRenovating = (t) => !!t && t.status === 'renovation';
 
 /**

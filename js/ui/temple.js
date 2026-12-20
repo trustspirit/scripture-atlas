@@ -3,7 +3,7 @@
 // card's hero (Wikimedia Commons, free licences only; where Commons has no photo verified to show it, the
 // Church's own from the temple's page, hotlinked: js/ui/photo.js churchFigure), its dedication (date, by whom), where it is, and the Church's own page for it. The model
 // is js/core/temples.js; the card is drawn by js/main.js whenever `selectedTempleId` is set.
-import { dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, layerTemples, coordCheckLabel, templeOf, templesNeeded } from '../core/temples.js';
+import { dedicatorId, dedicationLabel, isRenovating, RENOVATION_LABEL, TEMPLE_PAGE_LABEL, layerTemples, coordCheckLabel, templeOf, templesNeeded } from '../core/temples.js';
 import { setTemples, setSelectedTemple } from '../map/facade.js';
 import { googleMapsUrl } from '../core/commons.js';
 import { formatCoord } from '../core/placefacts.js';
@@ -15,12 +15,20 @@ import { el, detailNote } from './dom.js';
 
 const link = (label, url, cls = 'link') => el('a', { class: cls, href: url, target: '_blank', rel: 'noopener', text: label });
 const row = (k, v) => [el('dt', { text: k }), el('dd', {}, v)];
+/** The dedicator's Korean name: a button opening the person view when `personId` is known (as names in event text). */
+function byName(by, personId, act) {
+  if (!personId) return el('span', { text: by.nameKo || '' });
+  const b = el('button', { class: 'pname', type: 'button', 'data-person': personId, title: `인물 보기: ${by.nameKo}`, text: by.nameKo });
+  b.addEventListener('click', () => act.personFromCard(personId));
+  return b;
+}
 
 /**
  * Renders the temple card into `root`. `doc`: {status, data} of data/temples.json; `temple`: the entry (null
- * while the file loads, or when the id is unknown); `retry()` fetches the file again after a failure.
+ * while the file loads, or when the id is unknown); `retry()` fetches the file again after a failure. `people`:
+ * core/people.js peopleIndex — a dedicator who is in it is a button opening the person view (null: plain text).
  */
-export function renderTempleCard(root, { temple, doc, store, retry }) {
+export function renderTempleCard(root, { temple, doc, store, retry, people = null }) {
   const { act } = store;
   // the same photo already shown with the same caption (the file arrived again, a retry): kept, no second
   // fade; a place card's figure of the same file (a temple-place) has its own caption, so it is built anew
@@ -43,7 +51,7 @@ export function renderTempleCard(root, { temple, doc, store, retry }) {
   const by = temple.dedicatedBy || {};
   const rows = [
     ...row('헌납', [el('span', { class: 'num', text: dedicationLabel(temple.dedicated.date) })]),
-    ...row('헌납자', [el('span', { text: by.nameKo || '' }), by.nameEn ? el('span', { class: 'tc-en', text: ` ${by.nameEn}` }) : null]),
+    ...row('헌납자', [byName(by, dedicatorId(temple, people), act), by.nameEn ? el('span', { class: 'tc-en', text: ` ${by.nameEn}` }) : null]),
   ];
   if ((temple.rededicated || []).length) {
     rows.push(...row('재헌납', [el('span', { class: 'num', text: temple.rededicated.map(dedicationLabel).join(', ') })]));
