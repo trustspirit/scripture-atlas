@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
 import { buildIndex } from '../js/core/query.js';
 import {
-  PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, mergeMarks, marksLabel, stepFromMark, matchPeople, displayName,
+  PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, personFocus, mergeMarks, marksLabel, stepFromMark, matchPeople, displayName,
   countsLabel, personFilterPatch, outsidePerson, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, NO_PLACE_NOTE,
 } from '../js/core/people.js';
 import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
@@ -84,6 +84,19 @@ test('personStops: time order, the Book of Mormon New World events on the schema
   assert.equal(eventView({ placeId: null }, null, sch), 'none');
   assert.equal(eventView({ placeId: 'zarahemla', collection: 'bom' }, index.placeById.get('zarahemla'), sch), 'schematic');
   assert.equal(eventView({ placeId: 'jerusalem', collection: 'nt' }, index.placeById.get('jerusalem'), sch), 'map');
+});
+
+test('personFocus: the places a person view keeps on the map (all in full), or null when it has none', () => {
+  const moses = personStops(idx.byId.get('moses'), index, sch);
+  const f = personFocus(moses);
+  assert.deepEqual(f.full, [...new Set(moses.filter(s => s.view === 'map').map(s => s.place.id))]);
+  assert.deepEqual(f.half, []);
+  // a life is not a route: no place is half-tone, whichever event is shown
+  assert.ok(f.full.includes('midian') && f.full.includes('mount-nebo'), f.full.join(' '));
+  // no event on the world map (only the schematic, or none): nothing is hidden
+  assert.equal(personFocus(personStops(idx.byId.get('alma-the-younger'), index, sch)), null);
+  assert.equal(personFocus(personStops(idx.byId.get('eve'), index, sch)), null);
+  assert.equal(personFocus([]), null);
 });
 
 test('personMarks: one badge per mapped place, the current one marked; labels and taps', () => {

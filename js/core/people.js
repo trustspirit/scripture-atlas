@@ -220,6 +220,16 @@ export function personMarks(stops, step) {
 }
 
 /**
+ * What the map keeps while a person is open, as a journey keeps its stops (js/map/places.js setPlaceFocus): the
+ * places of their events on the world map, all in full (a life is not a route: nothing is "still to come"); the
+ * other places are hidden. null when none of their events is on the world map (the map is left as it is).
+ */
+export function personFocus(stops) {
+  const full = [...new Set(stops.filter(s => s.view === 'map').map(s => s.place.id))];
+  return full.length ? { full, half: [] } : null;
+}
+
+/**
  * The marks as they would sit on screen (`screen`: personMarks entries with their projected `x`, `y` in px)
  * with those that would overlap combined into one badge, as a journey's stop badges are (core/journey.js
  * mergeBadges, review M3): the badge holding the event shown stays the one in front and keeps its place; a

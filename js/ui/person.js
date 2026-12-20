@@ -1,12 +1,13 @@
 // F3 the person view on the map: the open person's events as numbered badges (js/map/person.js), the event
 // shown ringed and brought into the free map as the reader steps (a Book of Mormon event shows on the
 // schematic instead: core/surface.js switches the view, js/ui/schematic.js marks its place). A tap on a badge
-// goes to that event. Every person is in the core from the first frame (their text lands later with
+// goes to that event. While a person is open the other places are hidden, as a journey hides what is not its own
+// (core/people.js personFocus). Every person is in the core from the first frame (their text lands later with
 // data/people.json); an unknown id closes the view, and a linked person's first event settles its view.
-import { personMarks, mergeMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
+import { personMarks, personFocus, mergeMarks, stepFromMark, stepForPlace, hasShownEvent, NO_PLACE_NOTE } from '../core/people.js';
 import { placeCamera } from '../core/hash.js';
 import { freeCamera, HOME_VIEW } from '../core/padding.js';
-import { setPersonMarks } from '../map/facade.js';
+import { setPersonMarks, setPlaceFocus } from '../map/facade.js';
 import { mapPadding, snapFramer } from './layout.js';
 import { mapNote } from './mapnotes.js';
 
@@ -85,6 +86,28 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
       if (cam) map.easeTo(freeCamera({ ...cam, duration: map.atlasLoaded ? 600 : 0 }, mapPadding()));
     }, () => drawn === key);
   }
+  // The places kept on the map (personFocus): set after every other listener of the same change has run (a
+  // microtask), so a journey closing as the person comes back (Back), or opening from the person, never leaves
+  // the other's focus behind. A journey owns the focus while it is open (js/ui/player.js).
+  let focused = ''; // the person whose places the map keeps ('' none; 'journey' while a journey has it)
+  let queued = false;
+  function syncFocus() {
+    if (queued) return;
+    queued = true;
+    queueMicrotask(() => {
+      queued = false;
+      const s = store.get();
+      if (s.selectedJourneyId) { focused = 'journey'; return; }
+      const idx = people();
+      const p = s.selectedPersonId && idx ? idx.byId.get(s.selectedPersonId) : null;
+      const key = p ? p.id : '';
+      if (key === focused) return;
+      focused = key;
+      setPlaceFocus(map, p ? personFocus(personStops(p.id)) : null);
+    });
+  }
   store.subscribe(sync);
+  store.subscribe(syncFocus);
   sync(store.get());
+  syncFocus();
 }
