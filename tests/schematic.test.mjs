@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  parseRef, refUrl, validateSchematic, relationsOf, schematicLegs, isSchematicPlace,
+  parseRef, refUrl, validateSchematic, relationsOf, schematicLegs, isSchematicPlace, phoneCaption,
   planarLength, planarPointAt, planarUpTo, planarFootprints, unplacedOf,
 } from '../js/core/schematic.js';
 
@@ -222,4 +222,10 @@ test('majorPlaces: the places the overview names before zooming in (most events 
   const ev = [{ placeId: 'a' }, { placeId: 'a' }, { placeId: 'b' }];
   const jr = [{ view: 'schematic', stops: [{ placeId: 'a' }, { placeId: 'b' }, { placeId: 'b' }] }];
   assert.deepEqual([...majorPlaces(toy, ev, jr)].sort(), ['a', 'b']);
+});
+
+test('phoneCaption: on a phone the caption steps aside while the explainer says the same', () => {
+  assert.equal(phoneCaption({ introShown: true, placeOpen: false }), false);
+  assert.equal(phoneCaption({ introShown: true, placeOpen: true }), true, 'a card open hides the explainer (css): the caption says it');
+  assert.equal(phoneCaption({ introShown: false, placeOpen: false }), true, 'the explainer closed: the caption stays');
 });

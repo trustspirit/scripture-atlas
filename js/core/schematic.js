@@ -243,3 +243,9 @@ export function planarFootprints(coords, spacing) {
   }
   return out;
 }
+
+/**
+ * Phones: the bottom caption and the one-line explainer at the top say the same thing, so the caption is shown
+ * only when the explainer is not (closed for good, or hidden by css while a place card is open) — owner 2026-12-20.
+ */
+export const phoneCaption = ({ introShown, placeOpen }) => !introShown || placeOpen;

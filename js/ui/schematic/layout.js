@@ -2,6 +2,7 @@
 // titles and duration tags beside their legs, place names on their clearest side, relation markers, the
 // landfall label and chip, and the HTML overlays (heading, exit, zoom, caption, legend, banners).
 import { fitGrid as fitGridBox } from '../../core/zoom.js';
+import { phoneCaption } from '../../core/schematic.js';
 import { isMobile } from '../../env.js';
 import { mapPadding } from '../layout.js';
 import { fmt, plane } from './svg.js';
@@ -53,13 +54,17 @@ export function createLayout(S, { legScreen, camera }) {
     if (m && S.arrival && bannerH) bannerH += 52;
     let zoomRow = false;
     let narrowSide = false;
+    // phones: the caption steps aside while the explainer above says the same (core/schematic.js phoneCaption)
+    caption.hidden = m && !phoneCaption({ introShown: !!banners.querySelector('.sch-banner--intro'), placeOpen: cardOpen });
     if (m) {
       // phones (parked d): the plate takes nearly the whole width; only the caption line is kept clear
       FL = 8; FR = W - 8; FT = Math.max(pad.top + 58, bannerH ? pad.top + 60 + bannerH : 0); FB = H - pad.bottom - Math.max(30, caption.offsetHeight + 14);
-      // the 전체 zoom box keeps off the plate (finding 10): a row under it when there is height to spare
-      // (portrait: the plate is width-bound), else a column beside it (held sideways)
+      // the zoom box is one row in the bottom-right corner (owner 2026-12-20: a column covered the middle
+      // of a half-height plate): under the plate when there is height to spare (portrait, width-bound),
+      // else over the plate's corner, which is sea, with a strip kept clear for a fitted journey
       const ZB = 44 + 10;
-      if ((FB - FT) - ZB >= (FR - FL) / ASPECT) { zoomRow = true; FB -= ZB; } else FR -= ZB;
+      zoomRow = true;
+      if ((FB - FT) - ZB >= (FR - FL) / ASPECT) FB -= ZB; else FR -= ZB;
     } else {
       // the legend and the 높낮이 inset need ~230px beside the plate: on a narrower map (a tablet held
       // upright) they are left out rather than laid over the plate (review 43b M-3), and the plate takes the room
@@ -371,12 +376,14 @@ export function createLayout(S, { legScreen, camera }) {
     zoomOut.disabled = A.k <= 1.001;
     zoomAll.disabled = A.k <= 1.001;
     zoomIn.disabled = A.k >= 5.999;
+    // phones at the 1× fit: − and 전체 would only sit there greyed out over the plate's corner, so + stands alone
+    zoomOut.hidden = zoomAll.hidden = A.m && A.k <= 1.001;
     if (A.m) {
       Object.assign(exitBtn.style, { left: '10px', top: `${A.pad.top + 8}px` });
       Object.assign(caption.style, { left: '10px', right: '10px', bottom: `${A.pad.bottom + 8}px`, top: 'auto' });
       Object.assign(heading.style, { left: `${10 + exitW}px`, top: `${A.pad.top + 8}px` });
       zoomBox.classList.toggle('sch-zoom--row', !!A.zoomRow);
-      Object.assign(zoomBox.style, { right: '10px', left: 'auto', top: 'auto', bottom: `${A.pad.bottom + 8 + caption.offsetHeight + 10}px` });
+      Object.assign(zoomBox.style, { right: '10px', left: 'auto', top: 'auto', bottom: `${A.pad.bottom + 8 + (caption.hidden ? 0 : caption.offsetHeight + 10)}px` });
       // leave the north arrow ("본문 기준 북", top right) clear
       Object.assign(banners.style, { left: '10px', right: '78px', top: `${A.pad.top + 60}px`, maxWidth: '' });
     } else {

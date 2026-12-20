@@ -239,6 +239,9 @@ a.kgp__ev:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .rel:last-child { border-bottom: 0; }
 .rel__n { width: 22px; height: 22px; margin-top: 2px; display: flex; align-items: center; justify-content: center; font-size: 12.5px; font-weight: 700; background: var(--ink); color: #fff; }
 .rel__n--d { background: #fff; color: var(--ink); border: 1px dashed var(--ink); }
+.rels-key { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 2px; font-size: 13px; color: var(--grey); }
+.rels-key .rel__n { width: 18px; height: 18px; margin: 0; font-size: 11px; }
+.rels-key .rel__n + span { margin-right: 8px; }
 .rel__t { font-size: 15px; line-height: 1.55; }
 .rel__k { display: inline-block; margin-right: 6px; font-size: 12px; font-weight: 800; color: var(--grey); }
 .rel__q { font-size: 13.5px; color: var(--grey); line-height: 1.5; margin-top: 2px; }

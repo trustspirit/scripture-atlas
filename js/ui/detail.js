@@ -46,6 +46,13 @@ function schematicSection(sch, place, store) {
     ...node.refs.flatMap((r, i) => [i ? el('span', { text: ' ' }) : null, refEl(r)]),
     node.disputed ? el('span', { class: 'disp', text: '위치 추정' }) : null,
   ]));
+  // the plate's legend steps aside while a place is chosen: the card keys its numbered boxes (owner 2026-12-20)
+  if (rels.some(r => r.disputed)) {
+    kids.push(el('p', { class: 'rels-key' }, [
+      el('span', { class: 'rel__n', 'aria-hidden': 'true' }), el('span', { text: '본문이 밝힌 관계' }),
+      el('span', { class: 'rel__n rel__n--d', 'aria-hidden': 'true' }), el('span', { text: '해석에 따라 다름' }),
+    ]));
+  }
   if (rels.length) {
     kids.push(el('ol', { class: 'rels' }, rels.map((r, i) => el('li', { class: 'rel' }, [
       el('span', { class: `rel__n${r.disputed ? ' rel__n--d' : ''}`, text: String(i + 1), 'aria-hidden': 'true' }),
