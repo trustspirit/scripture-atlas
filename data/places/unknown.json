@@ -2637,5 +2637,785 @@
         "url": "https://www.openbible.info/geo/"
       }
     ]
+  },
+  {
+    "id": "hagoth-shipyard",
+    "nameKo": "헤이고드가 배를 지은 곳",
+    "nameEn": "Hagoth's shipbuilding site",
+    "kind": "site",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "니파이인 헤이고드가 큰 배들을 지어 서쪽 바다로 띄운 곳.",
+    "background": "앨마서는 헤이고드가 황무 땅에 인접한 풍요 땅의 변방, 북방 땅으로 통하는 좁은 지협에 인접한 서쪽 바다에서 큰 배를 지었다고 적는다(앨 63:5). 그 배를 타고 많은 니파이인이 북쪽으로 떠났고, 돌아오지 않은 이들의 소식은 다시 들리지 않았다(앨 63:6–8).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 63장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/63?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-aaron",
+    "nameKo": "아론 성",
+    "nameEn": "City of Aaron",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "앨마가 앰모나이하를 떠나 향해 간 니파이인의 성.",
+    "background": "앨마는 앰모나이하 백성에게 배척당한 뒤 아론이라 하는 성을 향해 여행했다(앨 8:13). 뒤에 모로나이는 모로나이 성과 아론 성 사이, 아론과 모로나이의 경계를 잇는 곳에 니파이하 성을 세웠다(앨 50:14).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-omner",
+    "nameKo": "옴너 성",
+    "nameEn": "City of Omner",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "아맬리카이아가 빼앗은, 동쪽 바닷가 변방의 니파이인 성.",
+    "background": "아맬리카이아는 니파이하·리하이·모리앤톤·옴너·기드·뮬레크 성을 차례로 빼앗았는데, 앨마서는 이 모두가 바닷가에 가까운 동쪽 변방에 있었다고 적는다(앨 51:26).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-zeezrom",
+    "nameKo": "지에즈롬 성",
+    "nameEn": "City of Zeezrom",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "힐라맨의 이천 청년 용사 때 레이맨인들이 차지하고 있던 니파이인의 성.",
+    "background": "힐라맨의 편지에 따르면 레이맨인들은 맨타이 땅, 곧 맨타이 성과 지에즈롬 성과 쿠메나이 성과 앤티파라 성을 차지하고 있었다(앨 56:14). 앨마서는 이 성의 위치를 따로 밝히지 않는다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 56장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/56?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "wilderness-of-hermounts",
+    "nameKo": "허어모운츠 광야",
+    "nameEn": "Wilderness of Hermounts",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "애믈리싸이인과 레이맨인이 패하여 도망한, 들짐승이 들끓는 광야.",
+    "background": "시돈 강 가에서 패한 애믈리싸이인과 레이맨인들은 서편과 북편의 광야로 도망하여 허어모운츠라 하는 광야에 이르렀다. 그곳은 굶주린 들짐승들이 들끓는 지역이어서 많은 이가 광야에서 죽어 들짐승과 공중의 수리들에게 먹혔다(앨 2:36–38).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "east-wilderness",
+    "nameKo": "동편 광야",
+    "nameEn": "East wilderness",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "모로나이가 레이맨인들을 몰아내고 니파이인을 정착시킨 동쪽 광야.",
+    "background": "모로나이는 동편 광야에 있던 레이맨인들을 모두 제이라헤믈라 땅 남쪽인 그들의 본토로 몰아냈고(앨 50:7), 그들 소유의 땅 북편인 동편 광야에 니파이인들을 들여보내 바닷가까지 정착하게 했다(앨 50:9).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "ogath",
+    "nameKo": "오개드",
+    "nameEn": "Ogath",
+    "kind": "site",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "야렛인의 마지막 전쟁 때 시즈의 군대가 장막을 친 곳.",
+    "background": "리플리앤쿰 물가의 싸움 뒤 코리앤투머의 군대에 밀린 시즈의 군대는 남쪽으로 도망하여 오개드라 하는 곳에 장막을 쳤고, 코리앤투머의 군대는 레이마 산 곁에 장막을 쳤다(이더 15:10–11).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-lemuel",
+    "nameKo": "레뮤엘 성",
+    "nameEn": "City of Lemuel",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "주께로 돌이킨 레이맨인들이 살던 성.",
+    "background": "암몬과 그 형제들의 가르침으로 주께로 돌이킨 레이맨인들 가운데에는 샤일롬 땅, 셈론 땅, 레뮤엘 성, 심나일롬 성에 있던 이들이 있었다(앨 23:12).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/23?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-shimnilom",
+    "nameKo": "심나일롬 성",
+    "nameEn": "City of Shimnilom",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "주께로 돌이킨 레이맨인들이 살던 성.",
+    "background": "앨마서는 주께로 돌이켜 무기를 내려놓은 레이맨인들이 있던 곳으로 샤일롬 땅, 셈론 땅, 레뮤엘 성과 함께 심나일롬 성을 든다(앨 23:12–13).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/23?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-amulon",
+    "nameKo": "앰율론 땅",
+    "nameEn": "Land of Amulon",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "노아 왕의 제사였던 앰율론과 그 무리가 자리 잡은 땅.",
+    "background": "노아 왕의 제사들은 광야에서 한 땅을 찾아 앰율론이라 부르고 거기서 땅을 일구기 시작했다(모사 23:31). 뒤에 앰율론 땅과 힐램 땅과 예루살렘 땅, 곧 주변 모든 땅에 있던 레이맨인들이 주께로 돌이킨 이들을 대적하여 일어났다(앨 24:1).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/23?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/24?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-midian",
+    "nameKo": "미디안 땅",
+    "nameEn": "Land of Midian",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "암몬이 그의 모든 형제를 만난 레이맨인 지역의 땅.",
+    "background": "레이맨인들이 주께로 돌이킨 이들을 치려고 준비할 때, 암몬은 미디안 땅으로 나아가 거기서 그의 모든 형제를 만났다(앨 24:5). 그들은 함께 이스마엘 땅으로 가서 라모나이와 의논했다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/24?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-siron",
+    "nameKo": "시론 땅",
+    "nameEn": "Land of Siron",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "코리앤톤이 기생 이사벨을 따라간 레이맨인 경계의 땅.",
+    "background": "앨마는 아들 코리앤톤이 성역의 직분을 버리고 기생 이사벨을 따라 레이맨인들의 경계 가운데 있는 시론 땅으로 건너간 일을 책망했다(앨 39:3).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 앨마서 39장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/39?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-david",
+    "nameKo": "다윗 땅",
+    "nameEn": "Land of David",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "몰몬 때 니파이인들이 레이맨인들에게 쫓겨 난 땅.",
+    "background": "몰몬서는 니파이인들이 북쪽으로 퇴각하여 앤골라 성에서 쫓겨나고, 다윗 땅에서도 쫓겨난 뒤 서편 경계의 여호수아 땅에 모였다고 적는다(몰 2:3–6).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 몰몬서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/2?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-gilgal-bom",
+    "nameKo": "길갈 성",
+    "nameEn": "City of Gilgal",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 가라앉은 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 길갈 성을 가라앉게 하고 그 주민들을 땅 속 깊이 묻히게 하였다고 선언했다(3니 9:6).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-mocum",
+    "nameKo": "모쿰 성",
+    "nameEn": "City of Mocum",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 물에 잠긴 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 오니하 성, 예루살렘 성과 함께 모쿰 성 대신 물이 올라오게 하였다고 선언했다(3니 9:7).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-gadiandi",
+    "nameKo": "개디앤다이 성",
+    "nameEn": "City of Gadiandi",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 가라앉아 그 자리에 작은 산들과 골짜기들이 생긴 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 개디앤다이 성을 가라앉게 하고 그 자리에 작은 산들과 골짜기들을 만들었으며, 그 주민들을 땅 속 깊이 묻었다고 선언했다(3니 9:8). 개디앤다이·개디옴나·야곱·김김노 성이 함께 이렇게 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-gadiomnah",
+    "nameKo": "개디옴나 성",
+    "nameEn": "City of Gadiomnah",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 가라앉아 그 자리에 작은 산들과 골짜기들이 생긴 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 개디옴나 성을 가라앉게 하고 그 자리에 작은 산들과 골짜기들을 만들었으며, 그 주민들을 땅 속 깊이 묻었다고 선언했다(3니 9:8). 개디앤다이·개디옴나·야곱·김김노 성이 함께 이렇게 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-jacob",
+    "nameKo": "야곱 성",
+    "nameEn": "City of Jacob",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 가라앉아 그 자리에 작은 산들과 골짜기들이 생긴 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 야곱 성을 가라앉게 하고 그 자리에 작은 산들과 골짜기들을 만들었으며, 그 주민들을 땅 속 깊이 묻었다고 선언했다(3니 9:8). 개디앤다이·개디옴나·야곱·김김노 성이 함께 이렇게 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-gimgimno",
+    "nameKo": "김김노 성",
+    "nameEn": "City of Gimgimno",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 가라앉아 그 자리에 작은 산들과 골짜기들이 생긴 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 김김노 성을 가라앉게 하고 그 자리에 작은 산들과 골짜기들을 만들었으며, 그 주민들을 땅 속 깊이 묻었다고 선언했다(3니 9:8). 개디앤다이·개디옴나·야곱·김김노 성이 함께 이렇게 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-laman",
+    "nameKo": "레이맨 성",
+    "nameEn": "City of Laman",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 불에 살라진 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 레이맨 성을 불에 살라지게 하였다고 선언했다(3니 9:10). 레이맨·야슈·갓·키시쿠멘 성이 함께 이렇게 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-josh",
+    "nameKo": "야슈 성",
+    "nameEn": "City of Josh",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 불에 살라진 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 야슈 성을 불에 살라지게 하였다고 선언했다(3니 9:10). 레이맨·야슈·갓·키시쿠멘 성이 함께 이렇게 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-gad",
+    "nameKo": "갓 성",
+    "nameEn": "City of Gad",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 불에 살라진 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 갓 성을 불에 살라지게 하였다고 선언했다(3니 9:10). 레이맨·야슈·갓·키시쿠멘 성이 함께 이렇게 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-kishkumen",
+    "nameKo": "키시쿠멘 성",
+    "nameEn": "City of Kishkumen",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때의 멸망으로 불에 살라진 성.",
+    "background": "구주께서 돌아가실 때 폭풍과 지진과 불의 큰 멸망이 온 땅에 임했다. 흑암 가운데 들린 음성은 키시쿠멘 성을 불에 살라지게 하였다고 선언했다(3니 9:10). 레이맨·야슈·갓·키시쿠멘 성이 함께 이렇게 되었다.",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "city-of-moronihah",
+    "nameKo": "모로나이하 성",
+    "nameEn": "City of Moronihah",
+    "kind": "city",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "구주께서 돌아가실 때 그 위로 땅이 솟아올라 큰 산이 된 니파이인의 성.",
+    "background": "구주께서 돌아가실 때 땅이 모로나이하 성 위로 솟아올라 성이 있던 자리에 큰 산이 생겼다(3니 8:10). 흑암 가운데 들린 음성은 모로나이하 성을 흙으로 덮었다고 선언했다(3니 9:5).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/9?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-nehor",
+    "nameKo": "니허 땅",
+    "nameEn": "Land of Nehor",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "야렛인 코리호어가 아버지 키브에게 모반하여 건너가 살던 땅.",
+    "background": "키브의 아들 코리호어는 아버지에게 모반하여 니허 땅으로 건너가 거하며 많은 백성을 모았다(이더 7:4). 뒤에 슐은 에브라임 산에서 칼을 만든 뒤 니허 성으로 돌아와 코리호어와 싸웠다(이더 7:9).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/7?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-gilgal-ether",
+    "nameKo": "길갈 골짜기",
+    "nameEn": "Valley of Gilgal",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "야렛인 코리앤투머가 세이레드와 싸운 골짜기.",
+    "background": "코리앤투머와 세이레드는 길갈 골짜기에서 만나 싸웠고, 코리앤투머는 그를 헤실론 평지까지 쫓았다가 다시 길갈 골짜기로 밀려나 그곳에서 세이레드를 죽였다(이더 13:27–30).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/13?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "plains-of-heshlon",
+    "nameKo": "헤실론 평지",
+    "nameEn": "Plains of Heshlon",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "세이레드가 코리앤투머를 이긴 평지.",
+    "background": "코리앤투머가 세이레드를 헤실론 평지까지 쫓았으나, 세이레드는 그 평지에서 다시 그를 쳐서 길갈 골짜기로 몰아냈다(이더 13:28–29).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/13?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "wilderness-of-akish",
+    "nameKo": "에이키시 광야",
+    "nameEn": "Wilderness of Akish",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "야렛인의 마지막 전쟁 때 코리앤투머가 싸우고 피했던 광야.",
+    "background": "코리앤투머는 세이레드의 형제와 에이키시 광야까지 싸웠고, 그 싸움은 심히 격렬했다(이더 14:3–5). 뒤에 리브에게 쫓긴 코리앤투머는 다시 에이키시 광야로 도망했다(이더 14:14).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/14?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "plains-of-agosh",
+    "nameKo": "에이고시 평지",
+    "nameEn": "Plains of Agosh",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "코리앤투머가 리브를 친 평지.",
+    "background": "리브에게 쫓기던 코리앤투머는 에이고시 평지에 이르러 리브와 싸워 그를 쳐 죽였다(이더 14:15–16).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/14?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "land-of-corihor",
+    "nameKo": "코리호어 땅",
+    "nameEn": "Land of Corihor",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "시즈의 군대가 동쪽 바닷가 싸움 뒤 도망한 땅.",
+    "background": "시즈가 코리앤투머를 동쪽으로 바닷가에 가까운 변경까지 쫓아가 사흘 동안 싸웠으나, 시즈의 군대가 두려워하여 코리호어 땅으로 도망하며 따르지 않는 주민들을 쓸어버렸다(이더 14:26–27).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/14?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-corihor",
+    "nameKo": "코리호어의 골짜기",
+    "nameEn": "Valley of Corihor",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "시즈의 군대가 장막을 친 골짜기.",
+    "background": "코리호어 땅으로 도망한 시즈의 군대는 코리호어의 골짜기에 장막을 쳤다(이더 14:28).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/14?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-shurr",
+    "nameKo": "셔르 골짜기",
+    "nameEn": "Valley of Shurr",
+    "kind": "region",
+    "collection": "bom",
+    "coord": null,
+    "certainty": "unknown",
+    "certaintyNote": "이 장소는 몰몬경에 기록되어 있으나 교회는 몰몬경 사건이 일어난 고대 미 대륙의 구체적인 지리적 위치에 대해 어떠한 입장도 취하지 않으므로 지도에 표시하지 않는다.",
+    "summary": "콤노어 산 가까이, 코리앤투머가 장막을 친 골짜기.",
+    "background": "코리앤투머는 셔르 골짜기에 장막을 쳤는데, 이 골짜기는 콤노어 산에서 가까웠다(이더 14:28).",
+    "photos": [],
+    "links": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 이더서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/14?lang=kor"
+      },
+      {
+        "label": "교회 · 몰몬경의 지리, 『주제 및 질문』 (복음 자료실)",
+        "url": "https://www.churchofjesuschrist.org/study/manual/gospel-topics/book-of-mormon-geography?lang=kor"
+      }
+    ]
   }
 ]
