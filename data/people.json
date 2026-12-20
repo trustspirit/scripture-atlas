@@ -11,6 +11,7 @@
       "아담"
     ],
     "summary": "첫 사람. 에덴동산에서 이브와 함께 타락한 뒤 인류의 조상이 되었다.",
+    "story": "하나님이 자기 형상대로 창조하신 지상의 첫 번째 사람으로, 각 생물의 이름을 지었고 하나님에 의해 이브와 결혼했다(창 1:26–28; 2:18–25). 동산에서 나온 뒤 희생을 드렸으며, 침례를 받고 성신을 받아 신권에 성임되었다(모세 5:4–8; 6:51–68). 그는 미가엘로도 알려져 있으며, 죽기 전에 의로운 후손들을 아담-온다이-아만 골짜기에 불러 축복했고 930세에 죽었다(창 5:5; 교성 107:53–57).",
     "eventIds": [
       "eden-fall",
       "cain-and-abel",
@@ -75,6 +76,7 @@
       "에녹"
     ],
     "summary": "시온 백성을 세우고 그 성과 함께 하늘로 들려 올라간 족장이자 선지자.",
+    "story": "야렛의 아들이자 므두셀라의 아버지로, 아담 이후 일곱 번째 족장이었다(창 5:18–24). 하나님께서 그에게 자신을 나타내시자 그는 백성에게 복음을 가르쳤고, 그리스도의 재림까지의 장래를 시현으로 보았다(모세 6:26–68; 7:23–68). 성경은 그가 변형되었다는 것만 전하지만, 후일의 계시는 그의 가르침과 시현과 예언을 더 자세히 밝혀 준다(히 11:5; 교성 107:48–57).",
     "eventIds": [
       "enoch-called",
       "cainan-land-of-promise",
@@ -105,6 +107,7 @@
       "노아"
     ],
     "summary": "방주를 지어 홍수에서 가족을 구한 족장이자 선지자.",
+    "story": "라멕의 아들로 아담으로부터 열 번째 족장이었다(창 5:29–32). 십 세 때 므두셀라에게서 신권에 성임되었고, 의의 설교자가 되어 예수 그리스도의 복음을 가르쳤으며, 사람들이 그의 생명을 빼앗으려 했으나 주의 권능이 그를 구했다(교성 107:52; 모세 8:18–19). 홍수 뒤 주께서는 에녹과 맺으신 성약을 노아와 새롭게 하셨고(창 9:1–17), 선지자 조셉 스미스는 노아가 천사 가브리엘이라고 가르쳤다.",
     "eventIds": [
       "ark-rests-ararat"
     ],
@@ -127,6 +130,7 @@
       "아브람"
     ],
     "summary": "하나님과 성약을 맺은 이스라엘의 조상. 갈대아 우르를 떠나 가나안에 이르렀다.",
+    "story": "데라의 아들로, 원래 이름은 아브람이었다(창 11:26, 31; 17:5). 갈대아의 거짓 제사들에게 핍박을 받았으나 주께서 그를 구출하셨고, 멜기세덱을 만나 십일조를 바치고 그에게서 신권을 받았다(아브 1:5–20; 창 14:18–20; 교성 84:14). 사라가 아들 이삭을 낳은 뒤 그는 이삭을 제물로 바치라는 명을 받았는데, 그가 기꺼이 이삭을 바치려 한 것은 하나님과 그의 독생자의 표상이 되었다(창 21:2–3; 22:1–18; 야곱 4:5).",
     "eventIds": [
       "abraham-ur",
       "abraham-elkenah-altar",
@@ -220,6 +224,7 @@
       "이삭"
     ],
     "summary": "아브라함과 사라에게서 약속대로 태어난 아들. 야곱과 에서의 아버지.",
+    "story": "모리아 산에서 희생으로 바쳐질 뻔했으며, 아브라함이 그를 기꺼이 바치려 한 일은 하나님과 그의 독생자의 예표였다(창 22:1–19; 야곱 4:5). 그는 아브라함의 성약의 약속을 이은 상속자로서 리브가와 결혼했다(창 21:9–12; 24). 백팔십 세에 죽자 아들 에서와 야곱이 그를 장사했고, 후일의 계시는 그가 아브라함 및 야곱과 함께 승영을 받았다고 밝힌다(창 35:28–29; 교성 132:37).",
     "eventIds": [
       "isaac-born-hagar-sent-away",
       "abraham-moriah",
@@ -233,6 +238,10 @@
       {
         "label": "교회 · 경전 안내서: 이삭",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/isaac?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 35장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
       }
     ]
   },
@@ -249,12 +258,14 @@
       "야곱"
     ],
     "summary": "이삭의 아들로 이름이 이스라엘로 바뀌었고, 열두 지파의 조상이 되었다.",
+    "story": "이삭과 리브가의 쌍둥이 아들 가운데 동생으로, 형 에서에게서 장자의 명분을 샀다(창 25:19–34). 하늘에 이른 사다리 꿈을 꾸었고, 레아 및 라헬과 결혼해 열두 아들과 한 딸을 두었으며, 하나님을 대면하여 보았다(창 28; 29:1–30:24; 32:30). 요셉을 총애했던 그는 만년에 가족과 함께 애굽으로 내려가 아들들과 그 후손을 축복하고 죽었다(창 37:3; 46:1–7; 49).",
     "eventIds": [
       "abraham-burial-birthright",
+      "jacob-blessing-isaac",
       "jacob-leaves-beersheba",
       "jacob-bethel-dream",
       "jacob-haran",
-      "jacob-blessing-isaac",
+      "rachel-teraphim-gilead",
       "jacob-penuel",
       "jacob-shechem",
       "jacob-bethel-return",
@@ -293,6 +304,7 @@
       "요셉"
     ],
     "summary": "형들에게 팔려 애굽으로 갔다가 바로 다음가는 통치자가 된 야곱의 아들.",
+    "story": "야곱과 라헬의 첫 번째 아들로, 아버지가 그를 무척 사랑하여 채색옷을 주었다(창 30:22–24; 37:3). 애굽에서 보디발의 아내를 거부하다 억울하게 옥에 갇혔으나, 꿈을 해석하는 일로 바로의 총애를 얻어 애굽을 다스리는 총리가 되었다(창 39:7–20; 41:14–45). 형들에게 정체를 밝힐 때 그들을 비난하기보다 그들의 행동이 하나님의 뜻을 이루는 데 도움이 되었다고 여겼고, 애굽에서 110세에 죽었다(창 45:4–15; 50:22–26).",
     "eventIds": [
       "joseph-sent",
       "joseph-shechem",
@@ -327,6 +339,7 @@
       "모세"
     ],
     "summary": "이스라엘을 애굽에서 이끌어 내고 시내 산에서 율법을 받은 선지자.",
+    "story": "바로의 딸이 구해 주었고, 미디안으로 도피했다가 타는 떨기나무 속에 나타난 주의 천사를 만났다(출 2:1–22; 3:1–15). 그는 장인 이드로에게서 신권을 받았으며, 얼굴을 마주하여 하나님을 보았다(교성 84:6; 모세 1:2). 그는 엘리야와 함께 변형의 산에 나타났고, 1836년 4월 3일에는 커틀랜드 성전에서 조셉 스미스와 올리버 카우드리에게 이스라엘 집합의 열쇠를 수여했다(마 17:3–4; 교성 110:11).",
     "eventIds": [
       "moses-in-the-nile",
       "moses-flees-egypt",
@@ -384,6 +397,7 @@
       "아론"
     ],
     "summary": "모세의 형이자 대변자, 이스라엘의 첫 대제사장.",
+    "story": "레위 지파 출신 아므람과 요게벳의 아들이다(출 6:16–20). 이스라엘 자손을 애굽에서 인도해 내는 일에서 모세를 도우라는 임명을 주께 받았고, 시내 산에서 모세는 아론과 그의 네 아들을 신권에 임명하라는 지시를 받았다(출 4:10–16; 28:1–4). 백성의 요청에 따라 금송아지를 만들기도 했으며, 123세에 호르 산에서 죽었다(출 32:1–6; 민 20:22–29; 33:38–39).",
     "eventIds": [
       "aaron-meets-moses",
       "moses-gathers-elders",
@@ -417,6 +431,7 @@
       "여호수아"
     ],
     "summary": "모세의 뒤를 이어 이스라엘을 이끌고 가나안 땅에 들어간 지도자.",
+    "story": "출애굽 전 애굽에서 태어났고, 가나안으로 보내진 열두 정탐꾼 가운데 갈렙과 함께 그 땅에 관해 좋은 보고를 한 사람이었다(민 13:8, 17–33; 14:1–10). 주께서는 그에게 율법책을 주야로 묵상하라고 명하셨고, 그는 백성에게 섬길 자를 오늘 택하라며 “오직 나와 내 집은 여호와를 섬기겠노라”고 호소했다(수 1:8; 24:15). 그는 백십 세에 죽었다(수 24:29).",
     "eventIds": [
       "quail-kibroth-hattaavah",
       "joshua-jericho",
@@ -441,6 +456,14 @@
       {
         "label": "교회 · 경전 안내서: 여호수아",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joshua?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 여호수아 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=kor"
       }
     ]
   },
@@ -457,6 +480,7 @@
       "기드온"
     ],
     "summary": "삼백 명으로 미디안 사람을 물리쳐 이스라엘을 구한 사사.",
+    "story": "아비에셀 사람 요아스의 아들로, 오브라에서 미디안 사람을 피해 포도주 틀에서 밀을 타작하다가 “큰 용사여 여호와께서 너와 함께 계시도다”라는 여호와의 사자의 말을 들었다(삿 6:11–12). 밤에 아버지의 바알 제단을 헐어 여룹바알이라 불렸고, 양털 표적으로 하나님께 확인을 구했다(삿 6:25–40). 승리 뒤 백성이 다스려 달라고 하자 여호와께서 너희를 다스리시리라며 거절했다(삿 8:22–23).",
     "eventIds": [
       "gideon-called",
       "gideon-harod",
@@ -471,6 +495,14 @@
       {
         "label": "교회 · 경전 안내서: 기드온",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gideon-old-testament?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
       }
     ]
   },
@@ -528,6 +560,7 @@
       "사무엘"
     ],
     "summary": "한나의 기도로 태어나 사울과 다윗에게 기름 부은 선지자이자 사사.",
+    "story": "어릴 적 실로의 성막에서 대제사장 엘리의 보살핌을 받았고, 주께서 어린 나이의 그를 부르셔서 선지자가 되게 하셨다(삼상 2:11; 3). 엘리가 죽은 뒤 그는 위대한 선지자이자 이스라엘의 사사가 되어 그 땅에 율법과 질서와 정규적인 종교적 예배를 회복했다(삼상 4:15–18; 7:3–17). 백성이 왕을 구하자 그는 거짓 신들과 사악한 왕을 가지는 것에 대해 경고했다(삼상 8).",
     "eventIds": [
       "saul-chosen-mizpeh",
       "israel-asks-king",
@@ -569,6 +602,7 @@
       "사울"
     ],
     "summary": "나라가 나뉘기 전 이스라엘의 첫 번째 왕.",
+    "story": "베냐민 사람 기스의 아들로, 이스라엘 자손 중에 그보다 더 준수한 자가 없었다(삼상 9:1–2). 아버지의 잃은 암나귀들을 찾으러 나섰다가 사무엘을 만나 기름 부음을 받았다(삼상 9:3; 10:1). 통치 초반에는 의로웠으나 교만으로 하나님께 불순종했고, 사무엘은 “순종이 제사보다 낫고”라며 여호와께서 그를 버리셨다고 선언했다(삼상 15:22–23). 블레셋과의 싸움에서 아들들이 죽자 자기 칼 위에 엎드러져 죽었다(삼상 31:1–6).",
     "eventIds": [
       "saul-chosen-mizpeh",
       "saul-gibeah",
@@ -585,6 +619,22 @@
       {
         "label": "교회 · 경전 안내서: 사울",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/saul-king-of-israel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
       }
     ]
   },
@@ -599,6 +649,7 @@
       "다윗"
     ],
     "summary": "골리앗을 쓰러뜨린 목동으로, 예루살렘을 도읍으로 삼은 이스라엘의 왕.",
+    "story": "유다 지파 이새의 아들로, 베들레헴에서 목자로 지내며 사자와 곰을 죽인 용감한 젊은이였다(삼상 16–17). 사울을 피해 도망자로 지낼 때 사울을 죽일 기회가 있었으나 거부했고, 헤브론에서 유다의 왕이 되었다가 훗날 온 이스라엘의 왕이 되어 지파들을 하나의 국가로 통합했다(삼하 2–5). 밧세바와 간음한 죄 이후 생애의 마지막 이십 년은 가족의 반목과 반역으로 얼룩졌다(삼하 12:7–13; 교성 132:39).",
     "eventIds": [
       "david-anointed",
       "david-goliath",
@@ -651,6 +702,7 @@
       "솔로몬"
     ],
     "summary": "다윗의 아들로, 예루살렘에 성전을 건축한 이스라엘의 왕.",
+    "story": "다윗과 밧세바 사이의 아들로, 다윗이 그를 왕으로 지명했다(삼하 12:24; 왕상 1:11–53). 여호와께서 그에게 듣는 마음을 약속하셨고, 그는 두 어머니 사이를 판단해 아이의 진짜 어머니를 알아냈으며 잠언과 노래를 지었다(왕상 3:5–28; 4:32). 스바의 여왕이 그를 방문하기도 했으나, 이스라엘 밖에서 맞은 아내들이 그의 마음을 돌려 거짓 신들을 예배하게 하자 여호와께서 그에게 진노하셨다(왕상 10:1–13; 11:1–13).",
     "eventIds": [
       "solomon-anointed-gihon",
       "solomon-dream-gibeon",
@@ -684,6 +736,7 @@
       "엘리야"
     ],
     "summary": "갈멜 산에서 바알 선지자들과 맞섰고, 인봉하는 권능의 열쇠를 지닌 선지자.",
+    "story": "이스라엘 북왕국에서 성역을 베푼 선지자로, 하늘을 인쳐 삼 년 반 동안 비가 내리지 않게 했고 까마귀가 그를 먹였다(왕상 17:1–7). 사르밧 과부의 아들을 죽음에서 일으켰고, 세미한 소리를 들었으며, 마침내 불 수레를 타고 하늘로 올라갔다(왕상 17:17–24; 19:11–12; 왕하 2:11). 그는 1836년 4월 3일 커틀랜드 성전에 나타나 조셉 스미스와 올리버 카우드리에게 인봉 권세의 열쇠를 부여했다(교성 110:13–16).",
     "eventIds": [
       "elijah-tishbe",
       "elijah-cherith",
@@ -722,6 +775,7 @@
       "엘리사"
     ],
     "summary": "엘리야의 뒤를 이은 북왕국 이스라엘의 선지자.",
+    "story": "스승 엘리야의 겉옷을 받아 그의 권세를 이었으며, 엘리야의 불 같은 열정 대신 부드럽고 다정한 성격을 지녔다(왕하 2:9–13). 과부의 기름을 늘리고, 수넴 여인의 아들을 죽음에서 일으키고, 나아만의 병을 고치는 등 많은 기적을 행했다(왕하 4:1–37; 5:1–14). 여러 왕의 신뢰를 받은 고문으로서, 그의 성역은 여호람, 예후, 여호아하스, 요아스의 통치 동안 50년 이상 이어졌다.",
     "eventIds": [
       "elisha-called-abel-meholah",
       "elijah-elisha-gilgal",
@@ -756,6 +810,7 @@
       "이사야"
     ],
     "summary": "히스기야 왕 시대 유다의 선지자.",
+    "story": "주전 740년부터 701년까지 예언했으며, 히스기야 왕의 수석 고문으로서 종교적으로나 정치적으로 큰 영향을 미쳤다. 그의 예언은 구속주의 지상 성역과 마지막 날에 위대한 왕으로서 오심을 다루며, 29장에는 몰몬경의 나타남에 관한 예언이 담겨 있다(사 9:6; 29; 63). 니파이는 그의 기록으로 백성을 가르쳤고, 주께서는 니파이인에게 “이사야의 말이 위대함이라” 가르치셨다(니후 12–24; 3니 23:1–3).",
     "eventIds": [
       "isaiah-ahaz-upper-pool",
       "isaiah-called",
@@ -780,6 +835,7 @@
       "예레미야"
     ],
     "summary": "예루살렘의 멸망을 경고한 유다의 선지자.",
+    "story": "제사장의 가정에 태어나 주전 626년부터 586년까지 유다에서 예언했으며, 리하이와 비슷한 시대에 살았다. 그는 전세에서 선지자로 성임되었고(렘 1:4–5), 약 사십 년 동안 백성에게 우상 숭배와 부도덕에 대적하도록 가르치다가 계속되는 반대와 모욕을 당했다(렘 20:2; 38:4). 예루살렘이 함락된 뒤 애굽으로 탈출한 유대인들이 그를 데리고 갔다(렘 43:5–6).",
     "eventIds": [
       "jeremiah-anathoth",
       "jeremiah-linen-girdle",
@@ -815,6 +871,7 @@
       "다니엘"
     ],
     "summary": "바벨론에 포로로 잡혀가서도 신앙을 지킨 선지자.",
+    "story": "바벨론에서 벨드사살이라는 이름을 받았고, 다른 세 포로와 함께 종교적 이유로 왕의 음식을 거절했다(단 1:6–16). 꿈을 해석하는 능력으로 느부갓네살과 다리오의 총애를 받았으며, 벽에 손으로 쓴 글을 읽고 해석했다(단 2; 4; 5). 적들의 음모로 사자 굴에 던져졌으나 주께서 그의 생명을 보전하셨다(단 6).",
     "eventIds": [
       "daniel-taken-to-babylon",
       "nebuchadnezzar-dream",
@@ -881,6 +938,7 @@
       "에스라"
     ],
     "summary": "포로에서 돌아온 유대인들에게 율법을 가르친 제사장이자 서기관.",
+    "story": "모세의 율법에 익숙한 학자로, 여호와의 율법을 연구하여 준행하며 이스라엘에게 가르치기로 결심했다(스 7:6, 10). 주전 458년 바사 왕 아닥사스다에게서 돌아가고 싶어 하는 유대인들을 예루살렘으로 데려가도 된다는 허락을 얻었고, 아하와 강 가에서 금식을 선포하고 평탄한 길을 간구했다(스 7:12–26; 8:21–23). 예루살렘에서는 성약 밖의 여인과 결혼한 유대인들을 위해 기도하고 그들을 성약 아래 있게 했다(스 9–10).",
     "eventIds": [
       "ezra-departure",
       "ezra-ahava",
@@ -895,6 +953,14 @@
       {
         "label": "교회 · 경전 안내서: 에스라",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ezra?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스라 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스라 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/8?lang=kor"
       }
     ]
   },
@@ -909,6 +975,7 @@
       "느헤미야"
     ],
     "summary": "아닥사스다 왕의 허락을 받아 예루살렘 성벽을 재건한 유대인 지도자.",
+    "story": "아닥사스다 왕의 술 관원이었던 그는 예루살렘 성이 허물어지고 성문들이 불탔다는 소식을 듣고 울며 금식하고 기도했다(느 1:3–4, 11). 예루살렘에 가서 큰 반대를 무릅쓰고 성벽을 재건해 오십이 일 만에 역사를 마쳤고, 이어 종교적·사회적 개혁을 이루려 했다(느 6:15; 8–10). 아닥사스다 삼십이년 뒤 다시 예루살렘을 찾아, 하나님의 전 뜰에 도비야를 위해 방을 만든 악한 일을 알게 되었다(느 13:6–7).",
     "eventIds": [
       "nehemiah-susa",
       "nehemiah-jerusalem",
@@ -922,6 +989,18 @@
       {
         "label": "교회 · 경전 안내서: 느헤미야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nehemiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 느헤미야 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 느헤미야 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 느헤미야 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/13?lang=kor"
       }
     ]
   },
@@ -975,6 +1054,7 @@
     "story": "라반의 작은 딸로, 야곱은 그를 더 사랑하여 그를 위해 라반에게 칠 년을 섬기겠다고 했다(창 29:16–18). 오래 임신하지 못하다가 하나님이 그의 소원을 들으시고 태를 여셔서 요셉을 낳았다(창 30:22–24). 베냐민을 낳다가 죽어 에브랏 곧 베들레헴 길에 장사되었다(창 35:16–19).",
     "eventIds": [
       "jacob-haran",
+      "rachel-teraphim-gilead",
       "rachel-bethlehem"
     ],
     "journeyIds": [
@@ -1001,6 +1081,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 35장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=kor"
       }
     ],
     "nameRefs": [
@@ -1271,6 +1355,7 @@
       "구주"
     ],
     "summary": "하나님 아버지의 독생자, 세상의 구주이자 구속주.",
+    "story": "영으로는 아버지의 장자이자 여호와로서, 아버지의 지시 아래 지구와 그 위의 모든 것을 창조했다(교성 93:21; 110:3–4; 요 1:3). 베들레헴에서 마리아에게서 태어나 죄 없는 생애를 살았고, 피 흘리심과 십자가 위에서 생명을 바치심으로 온 인류의 죄를 위한 완전한 속죄를 이루었으며 죽은 자로부터 일어났다(마 2:1; 28:1–8). 부활 후에는 니파이인에게, 후일에는 조셉 스미스에게 나타나셨다(3니 11:1–17; 조역 1:15–20).",
     "eventIds": [
       "jesus-birth",
       "flight-to-egypt",
@@ -1440,6 +1525,7 @@
       "요셉"
     ],
     "summary": "다윗의 자손으로 마리아의 남편이 된 나사렛의 목수.",
+    "story": "약혼한 마리아가 성령으로 잉태된 것이 나타나자 의로운 사람으로서 그를 드러내지 않고 가만히 끊고자 했으나, 꿈에 주의 사자의 말을 듣고 아내를 데려왔다(마 1:18–24). 헤롯이 아기를 죽이려 하자 현몽한 대로 밤에 아기와 그 어머니를 데리고 애굽으로 피했고, 헤롯이 죽은 뒤 갈릴리 나사렛에 가서 살았다(마 2:13–23). 유대인들은 그를 예수의 아버지로 생각했으며 예수께서도 그를 그렇게 대하셨다(눅 2:48, 51).",
     "eventIds": [
       "mary-annunciation",
       "jesus-birth",
@@ -1458,6 +1544,14 @@
       {
         "label": "교회 · 경전 안내서: 요셉",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joseph-husband-of-mary?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
       }
     ]
   },
@@ -1476,6 +1570,7 @@
       "요한"
     ],
     "summary": "예수 그리스도의 길을 예비하고 그에게 침례를 준 선지자. 1829년 아론 신권을 회복했다.",
+    "story": "사가랴와 엘리사벳의 아들로, 난 지 여드레 만에 하나님의 천사에 의하여 성임되었다(교성 84:28). 낙타털 옷을 입고 메뚜기와 석청을 먹으며 유대 광야에서 “회개하라 천국이 가까이 왔느니라”고 전파했다(마 3:1–4). 예수께서 나아오시자 “보라 세상 죄를 지고 가는 하나님의 어린 양이로다”라고 증언했다(요 1:29). 헤롯에게 동생의 아내 헤로디아를 차지한 것이 옳지 않다고 말했다가 옥에 갇혀 목 베임을 당했다(마 14:3–10).",
     "eventIds": [
       "zacharias-temple",
       "john-preaches-wilderness",
@@ -1489,6 +1584,22 @@
       {
         "label": "교회 · 경전 안내서: 침례",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/john-the-baptist?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
       }
     ]
   },
@@ -1509,6 +1620,7 @@
       "시몬"
     ],
     "summary": "갈릴리 어부 출신으로 십이사도의 수석이 된 사도.",
+    "story": "시몬으로 알려진 벳새다 사람으로 아내와 함께 가버나움에 살았고, 주께서 “선견자” 또는 “돌”을 뜻하는 아람어 이름 게바를 주셨다(요 1:40–42). “주는 그리스도시요 살아 계신 하나님의 아들이시니이다”라고 고백하자 예수께서 천국 열쇠를 그에게 주리라고 하셨다(마 16:16–19). 그의 성역을 통해 복음이 처음 이방인에게 열렸고, 후일 야고보와 요한과 함께 와서 조셉 스미스에게 멜기세덱 신권과 열쇠들을 부여했다(행 10:44–48; 교성 27:12–13).",
     "eventIds": [
       "calling-fishermen",
       "first-disciples-bethabara",
@@ -1548,6 +1660,14 @@
       {
         "label": "교회 · 경전 안내서: 베드로",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/peter?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
       }
     ]
   },
@@ -1565,6 +1685,7 @@
       "야고보"
     ],
     "summary": "요한의 형제로, 베드로·요한과 함께 특별한 일에 함께한 사도.",
+    "story": "세베대의 아들로, 예수께서 필멸의 성역 동안 택하신 십이사도 가운데 한 사람이다. 야이로의 딸을 일으키실 때와 변형의 산과 겟세마네에서 주와 함께 있도록 택함받은 세 사도 가운데 하나였다(막 5:37; 마 17:1; 26:37). 헤롯 왕이 교회 중 몇 사람을 해하려 할 때 칼에 죽임을 당했다(행 12:1–2). 후일에 베드로와 요한과 함께 와서 조셉 스미스를 성임하여 지상에 멜기세덱 신권을 회복했다(교성 27:12; 128:20).",
     "eventIds": [
       "calling-fishermen",
       "peters-mother-in-law",
@@ -1580,6 +1701,10 @@
       {
         "label": "교회 · 경전 안내서: 야고보",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/james-son-of-zebedee?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/12?lang=kor"
       }
     ]
   },
@@ -1599,6 +1724,7 @@
       "요한"
     ],
     "summary": "야고보의 형제이자 예수의 사도. 요한복음과 요한계시록을 기록했다.",
+    "story": "세베대의 아들로 처음에는 어부였으며, 예수께서는 그와 형제 야고보를 보아너게, 곧 “우레의 아들”이라고 부르셨다(막 1:17–20; 3:17). 자신을 예수께서 사랑하신 제자로 지칭했으며, 십자가 곁에서 예수께서 “보라 네 어머니라” 하시자 마리아를 자기 집에 모셨다(요 13:23; 19:26–27). 훗날 밧모에 추방되어 요한계시록을 기록했고, 후일의 경전은 그가 주의 재림 때까지 죽지 않고 남도록 허락되었다고 밝힌다(계 1:9; 교성 7:3).",
     "eventIds": [
       "calling-fishermen",
       "peters-mother-in-law",
@@ -1618,6 +1744,14 @@
       {
         "label": "교회 · 경전 안내서: 요한",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/john-son-of-zebedee?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 7편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/7?lang=kor"
       }
     ]
   },
@@ -1635,6 +1769,7 @@
       "사울"
     ],
     "summary": "교회를 박해하다 다메섹 길에서 개종하여 이방인에게 복음을 전한 사도.",
+    "story": "히브리 이름은 사울로, 스데반을 돌로 침을 마땅히 여기고 성도들을 박해했다(행 7:57–8:3). 아나니아에게서 침례를 받은 뒤 중요한 선교 여행을 세 번 하며 로마 제국 여러 곳에 교회의 지부를 조직했고, 그가 쓴 편지 14개가 신약전서에 들어 있다(행 9:10–18; 13:1–21:15). 예루살렘에서 붙잡혀 가이사랴에서 이 년을 갇혀 지낸 뒤 로마로 이송되다가 난파를 겪었고, 주후 65년 봄에 죽임을 당한 것으로 추정된다(행 21:7–28:11).",
     "eventIds": [
       "stephen-martyred",
       "paul-conversion",
@@ -1727,6 +1862,7 @@
       "바나바"
     ],
     "summary": "구브로 출신 레위인으로 바울과 함께 첫 선교 여행을 한 사도.",
+    "story": "본래 이름은 요셉으로, 밭을 팔아 그 값을 사도들의 발 앞에 두었고 사도들은 그를 바나바, 곧 “위로의 아들”이라 불렀다(행 4:36–37). 제자들이 회심한 사울을 두려워하자 그를 사도들에게 데려가 그가 길에서 주를 본 일을 전했다(행 9:26–27). 안디옥에 보내져서는 다소에서 사울을 데려와 함께 일 년간 큰 무리를 가르쳤다(행 11:22–26). 훗날 마가라 하는 요한의 일로 바울과 갈라서 마가를 데리고 구브로로 갔다(행 15:37–39).",
     "eventIds": [
       "paul-first-visit-jerusalem",
       "paul-in-tarsus",
@@ -1752,6 +1888,22 @@
       {
         "label": "교회 · 경전 안내서: 바나바",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/barnabas?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
       }
     ]
   },
@@ -1817,6 +1969,7 @@
       "스데반"
     ],
     "summary": "일곱 사람 중 하나로 택함받은 신약 시대의 첫 순교자.",
+    "story": "큰 기사와 표적을 행하다 고소를 당해 산헤드린 앞에서 재판을 받았고, 아브라함 때부터의 이스라엘 역사를 들어 자신을 변호했다(행 6:8–15; 7:2–53). 성령이 충만하여 하늘이 열리고 인자가 하나님 우편에 서신 것을 본다고 말하자 무리가 그를 성 밖으로 내쳐 돌로 쳤다(행 7:55–58). 그는 무릎을 꿇고 “주여 이 죄를 그들에게 돌리지 마옵소서”라고 부르짖었으며, 그 자리에는 훗날 사도가 된 사울도 있었다(행 7:58–60; 22:20).",
     "eventIds": [
       "stephen-martyred"
     ],
@@ -1824,6 +1977,10 @@
       {
         "label": "교회 · 경전 안내서: 스데반",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/stephen?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=kor"
       }
     ]
   },
@@ -1842,6 +1999,7 @@
       "빌립"
     ],
     "summary": "일곱 집사 중 하나로 사마리아와 해안 성읍들에 복음을 전한 전도자.",
+    "story": "사마리아 성에서 그리스도를 전파하자 무리가 그의 말을 듣고 표적을 보았으며 남녀가 다 침례를 받았다(행 8:5–12). 주의 사자의 말을 따라 예루살렘에서 가사로 내려가는 길에 가서 에디오피아 여왕 간다게의 국고를 맡은 내시에게 예수를 가르치고 침례를 베풀었다(행 8:26–38). 뒤에 가이사랴에 이르러 살았고, 바울 일행이 예언하는 처녀 딸 넷을 둔 그의 집에 머물렀다(행 8:40; 21:8–9).",
     "eventIds": [
       "philip-in-samaria",
       "ethiopian-eunuch",
@@ -1856,6 +2014,14 @@
       {
         "label": "교회 · 경전 안내서: 빌립",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/philip?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
       }
     ]
   },
@@ -1870,6 +2036,7 @@
       "디모데"
     ],
     "summary": "바울의 선교 동반자이자 디모데전후서를 받은 젊은 지도자.",
+    "story": "믿는 유대 여자인 어머니와 헬라인 아버지 사이에서 난 루스드라의 제자로, 루스드라와 이고니온의 형제들에게 칭찬을 받았고 바울이 그를 데리고 떠났다(행 16:1–3). 바울은 그의 거짓 없는 믿음이 먼저 외조모 로이스와 어머니 유니게 속에 있었다고 썼고, 그가 어려서부터 성경을 알았다고 했다(딤후 1:5; 3:15). 바울은 그를 “믿음 안에서 참 아들”이라 불렀으며, 경전 안내서는 그를 바울이 가장 신뢰했을 유능한 보조자로 본다(딤전 1:2).",
     "eventIds": [
       "paul2-derbe-lystra",
       "paul2-berea",
@@ -1887,6 +2054,18 @@
       {
         "label": "교회 · 경전 안내서: 디모데",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/timothy?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 디모데후서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 디모데후서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/3?lang=kor"
       }
     ]
   },
@@ -2200,6 +2379,7 @@
       "리하이"
     ],
     "summary": "주전 600년경 가족을 예루살렘에서 약속의 땅으로 인도한 선지자.",
+    "story": "애굽으로 팔려 간 요셉의 후손으로, 몰몬경에서 그의 백성 가운데 첫 번째 선지자였다(니전 5:14). 주의 명령에 따라 가족과 함께 예루살렘에서 피신했고, 광야에서 주께 생명나무의 시현을 받았다(니전 2:1–4; 8:2–35). 아들들과 함께 배를 만들어 바다를 건넜으며, 죽기 전에 아들들을 축복하고 그리스도와 마지막 날에 몰몬경이 나타날 것에 관해 가르쳤다(니전 17–18; 니후 1:1–4:12).",
     "eventIds": [
       "lehi-jerusalem",
       "lehi-valley-of-lemuel",
@@ -2282,6 +2462,7 @@
       "니파이"
     ],
     "summary": "놋쇠판을 얻고 배를 지은 리하이의 아들, 니파이인의 첫 지도자.",
+    "story": "리하이와 새라이아의 아들로, 하나님의 말씀을 믿는 강한 신앙을 지닌 선지자이자 기록 보존자였다(니전 1:1–4; 3:7). 아버지가 받은 것과 같은 시현을 받아 자기 백성의 미래와 복음의 회복을 보았고, 활이 부러졌을 때에도 신앙으로 양식을 얻었다(니전 11–13; 16:18–32). 약속의 땅에서 니파이인은 레이맨인에게서 떨어져 나와 성전을 짓고 기록을 보관했으며, 그는 마지막 간증을 남겼다(니후 5; 33).",
     "eventIds": [
       "lehi-sons-brass-plates",
       "lehi-sons-ishmael",
@@ -2319,6 +2500,7 @@
       "야곱"
     ],
     "summary": "광야에서 태어난 리하이의 아들로, 니파이에게서 판을 받은 선지자.",
+    "story": "니파이는 기록을 넘겨준 뒤 그와 그의 형제 요셉을 백성들의 제사와 교사로 성별했다(야곱 1). 니파이후서에는 유다의 역사를 살피고 메시야에 관해 예언한 그의 설교가 실려 있고(니후 6–10), 야곱서에서 그는 백성에게 도덕적으로 깨끗할 것을 훈계하며 구속의 메시야의 오심을 가르쳤다(야곱 2–4). 학식 있는 모반자 시렘은 야곱의 신성한 간증에 압도되었다(야곱 7).",
     "eventIds": [
       "bom-lehi-blessings-death",
       "bom-jacob-temple-sermon",
@@ -2347,6 +2529,7 @@
       "이노스"
     ],
     "summary": "온종일 기도하여 죄 사함을 받은 니파이인 선지자.",
+    "story": "야곱의 아들로, 의인이었던 부친에게서 그의 언어와 주의 교양과 훈계로 가르침을 받았다(이노 1:1). 자신의 용서뿐 아니라 그의 백성과 다른 사람들을 위해서도 주께 기도했고, 주께서는 그와 성약을 맺어 기록이 보존되어 미래에 레이맨인에게 전해지리라고 약속하셨다(이노 1:9–17). 평생 말씀을 선포하며 이를 세상의 것 이상으로 기뻐했고, 구속주의 얼굴을 볼 날을 기뻐하며 생애를 마쳤다(이노 1:26–27).",
     "eventIds": [
       "bom-enos-prayer"
     ],
@@ -2354,6 +2537,10 @@
       {
         "label": "교회 · 경전 안내서: 이노스",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enos-son-of-jacob?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이노스서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/enos/1?lang=kor"
       }
     ]
   },
@@ -2372,13 +2559,23 @@
       "베냐민"
     ],
     "summary": "제이라헤믈라의 의로운 왕. 성전 앞에서 백성에게 설교했다.",
+    "story": "모사이야 왕의 뒤를 이어 다스린 선지자이자 왕이다(옴 1:23). 그의 시대에 레이맨인 군대가 쳐들어오자 그는 라반의 검을 들고 싸워 그들을 제이라헤믈라 땅 밖으로 몰아냈고, 선지자들과 함께 일하여 그 땅에 한 번 더 평화를 이루었다(옴 1:24; 몰말 1:13–18). 아맬레카이는 그가 의인인 줄 알아 판을 넘겨주었고, 그는 아들들을 가르친 뒤 나라를 아들 모사이야에게 넘겨주었다(옴 1:25; 모사 1:1–18).",
     "eventIds": [
+      "bom-benjamin-sword-of-laban",
       "bom-king-benjamin-address"
     ],
     "sources": [
       {
         "label": "교회 · 경전 안내서: 베냐민",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/benjamin-father-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 몰몬의 말씀 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/w-of-m/1?lang=kor"
       }
     ]
   },
@@ -2397,6 +2594,7 @@
       "모사이야"
     ],
     "summary": "베냐민 왕의 아들로, 왕정을 판사 제도로 바꾼 니파이인의 왕.",
+    "story": "아버지 베냐민의 의로운 모범을 따른 니파이 백성의 왕이자 선지자였다(모사 6:4–7). 그의 시대에 암몬이 이끈 탐색대가 레이맨인의 억압 아래 있던 림하이 백성을 찾아냈고, 그는 야렛 백성의 기록이 실려 있는 스물네 장의 금판을 번역했다(모사 7–8; 28:17). 그의 네 아들은 앨마의 아들과 함께 마음을 돌이켰으며, 그가 권고한 판사 체제에 따라 앨마의 아들 앨마가 초대 대판사로 선출되었다(모사 27; 29).",
     "eventIds": [
       "bom-king-benjamin-address",
       "bom-ammon-finds-limhi",
@@ -2422,6 +2620,7 @@
       "아빈아다이"
     ],
     "summary": "노아 왕에게 회개를 외치다 불에 타 순교한 선지자.",
+    "story": "니파이인의 선지자로, 사악한 노아 왕의 백성에게 회개하지 않으면 하나님께서 그들을 벌하실 것이라고 예언했다(모사 11:20–25). 왕과 백성의 멸망을 예언하여 감옥에 갇혔고, 왕의 간악한 제사들에게 모세의 율법과 그리스도에 대해 가르쳤다(모사 12–16). 그 제사들 가운데 앨마가 그의 말씀을 믿고 기록했다(모사 17:2–4).",
     "eventIds": [
       "bom-abinadi"
     ],
@@ -2446,6 +2645,7 @@
       "앨마"
     ],
     "summary": "노아 왕의 제사장이었다가 아빈아다이의 말을 믿고 교회를 세운 선지자.",
+    "story": "니파이의 후손으로, 아빈아다이의 말을 믿은 뒤 왕에게 쫓겨나 도망하여 숨어서 그의 말을 기록했다(모사 17:1–4). 몰몬의 물에서 침례를 베풀었고, 백성과 함께 제이라헤믈라에 도착한 뒤 교회를 다스리는 권세를 받아 교회 회원을 재판하고 인도했다(모사 18:12–16; 24:25; 26:8, 34–39). 대제사의 직분은 그의 아들 앨마에게 부여했다(앨 4:4).",
     "eventIds": [
       "bom-abinadi",
       "bom-waters-of-mormon",
@@ -2478,6 +2678,7 @@
       "앨마"
     ],
     "summary": "천사의 방문으로 회개하여 첫 대판사이자 대제사가 된 선지자.",
+    "story": "앨마 일세의 아들로, 젊은 시절에는 교회를 멸하려 했다(모사 27:8–10). 훗날 복음을 가르치기 위해 대판사의 지위를 버렸고, 앰몬아이하 성에서 앰율레크와 함께 전도했다(앨 4:11–20; 8–16). 선한 목자에 관한 설교와 말씀을 씨앗에 비유한 설교를 남겼으며, 자신이 마음을 돌이킨 이야기를 아들 힐라맨에게 들려주었다(앨 5; 32; 36).",
     "eventIds": [
       "bom-alma-younger-converted",
       "bom-reign-of-judges",
@@ -2523,6 +2724,7 @@
       "암몬"
     ],
     "summary": "라모나이 왕의 양 떼를 지키며 레이맨인에게 복음을 전한 선교사.",
+    "story": "모사이야 왕의 아들로, 한때 교회를 무너뜨리려 했으나 천사가 나타난 뒤 회개하고 말씀을 전파하기 시작했다(모사 27:8–11, 32). 왕위를 거절하고 레이맨인의 땅으로 가서 라모나이에게 전도했으며, 그가 마음을 돌이킨 자들은 다시는 떨어져 나가지 아니했다(앨 17:6–9; 18:1–19:13; 23:6). 하나님의 손에 든 도구가 되어 수천의 사람을 진리로 인도한 것을 기뻐했고, 앤타이-니파이-리하이 백성을 안전한 곳으로 인도했다(앨 26:1–8; 27).",
     "eventIds": [
       "bom-alma-younger-converted",
       "bom-land-of-ishmael",
@@ -2554,6 +2756,7 @@
       "앰율레크"
     ],
     "summary": "앰몬아이하에서 앨마의 선교 동반자가 된 사람.",
+    "story": "니파이, 리하이, 므낫세의 후손으로, 천사의 방문을 받고 앨마를 자기 집에 영접해 들였다(앨 8:20–27; 10:2–3). 지에즈롬과 논쟁하며 부활과 심판과 회복에 관해 가르쳤고, 앨마와 함께 옥에 갇혔으나 신앙을 통하여 결박을 끊고 자유롭게 되었다(앨 11:20–45; 14:14–29). 훗날 속죄, 자비, 공의에 대해 증언하며 기도에 대해 가르치고, 회개를 미루지 말라고 권고했다(앨 34:8–41).",
     "eventIds": [
       "bom-ammonihah",
       "bom-ammonihah-martyrs",
@@ -2579,6 +2782,7 @@
       "라모나이"
     ],
     "summary": "암몬의 가르침으로 개종한 이스마엘 땅의 레이맨인 왕.",
+    "story": "양 떼를 지킨 암몬의 충실함과 큰 힘을 전해 듣고 그를 위대한 영이라 생각했다(앨 18:2–4). 암몬의 말을 다 믿고 주께 자비를 구하다가 죽은 듯 쓰러졌고, 일어나서는 “내가 나의 구속주를 보았음이요”라고 증거했다(앨 18:40–42; 19:12–13). 그 뒤 암몬과 함께 믿도나이로 가다가 만난 부친이 암몬을 칼로 죽이라고 명했으나 따르지 않았고, 부친은 결국 그가 그의 왕국을 그대로 가지게 하겠다고 허락했다(앨 20:8–15, 26).",
     "eventIds": [
       "bom-ammon-waters-of-sebus",
       "bom-middoni-prison",
@@ -2588,6 +2792,18 @@
       {
         "label": "교회 · 경전 안내서: 라모나이",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lamoni?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/20?lang=kor"
       }
     ]
   },
@@ -2606,6 +2822,7 @@
       "모로나이"
     ],
     "summary": "자유의 기치를 세우고 니파이인을 지킨 군대 대장.",
+    "story": "니파이인의 모든 군대를 지휘하는 총대장으로 임명되었을 때 나이 불과 이십오 세였고, 백성을 가슴판과 팔 보호대와 투구로 준비시켰다(앨 43:16–19). 경전은 그를 피 흘리는 일을 기뻐하지 아니하고 그 영혼이 자유를 기뻐하는 사람, 그리스도의 신앙 안에서 견고한 사람이라 하며, 모든 사람이 모로나이와 같다면 지옥의 권세들이 영원토록 흔들렸으리라고 기록한다(앨 48:11–17). 나라의 자유에 무관심한 정부에 대해서는 노하기도 했다(앨 59:13).",
     "eventIds": [
       "bom-land-of-manti",
       "bom-hill-riplah",
@@ -2629,6 +2846,14 @@
       {
         "label": "교회 · 경전 안내서: 모로나이",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moroni-captain?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/43?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 48장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/48?lang=kor"
       }
     ]
   },
@@ -2645,6 +2870,7 @@
       "힐라맨"
     ],
     "summary": "이천 명의 청년 병사들을 이끈 앨마의 아들.",
+    "story": "앨마의 아들 앨마의 맏아들로, 선지자이자 군사 지도자였다(앨 31:7). 앨마는 그에게 백성의 기록들과 야렛인의 판을 맡기고 백성의 역사를 계속해서 기록하라고 명했다(앨 37:1–2, 21). 그는 교회를 다시 세웠으며, 그에게 지휘관이 되어 달라고 청한 젊은 암몬인 전사들과 함께 레이맨인과 싸워 신앙에 의해 보전되었다(앨 45:22–23; 53:19–22; 57:19–27).",
     "eventIds": [
       "bom-alma-departs",
       "bom-city-of-judea",
@@ -2677,6 +2903,7 @@
       "사무엘"
     ],
     "summary": "제이라헤믈라 성벽 위에서 그리스도의 탄생과 죽음의 표적을 예언한 레이맨인 선지자.",
+    "story": "구주의 탄생 직전에 니파이인들을 가르치고 경고하도록 주께서 보내신 선지자다. 여러 날 회개를 전파하다 쫓겨났으나 주의 음성을 듣고 돌아와, 사백 년이 지나지 아니하여 공의의 검이 이 백성 위에 떨어지리라고 경고했다(힐 13:2–5). 믿지 않는 자들이 돌과 화살을 쏘았으나 주의 영이 함께하여 맞지 않았고, 그를 결박하려 하자 성벽에서 몸을 던져 자기 나라로 가서 전파했으며, 니파이인들은 다시는 그에 대해 듣지 못했다(힐 16:2, 6–8).",
     "eventIds": [
       "bom-samuel-on-the-wall"
     ],
@@ -2684,6 +2911,14 @@
       {
         "label": "교회 · 경전 안내서: 사무엘",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samuel-the-lamanite?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/16?lang=kor"
       }
     ]
   },
@@ -2700,9 +2935,11 @@
       "니파이"
     ],
     "summary": "레이맨인에게 복음을 전하고 기근을 구한 대판사 출신의 선지자.",
+    "story": "힐라맨의 장자로 대판사로 지명되었고, 형제 리하이와 함께 많은 레이맨인을 복음으로 돌이키게 했다(힐 3:21, 37; 5:18–19). 감옥에서 불에 둘러싸였다가 풀려났고, 자기 정원 망대에서 기도한 뒤 대판사의 살인자를 밝혔다(힐 5:20–52; 7:6–10; 8:25–9:38). 주께서 그에게 큰 권능을 주셨으며, 그는 기근이 임하기를, 또 그 기근이 끝나기를 주께 간구했다(힐 10:3–11; 11:3–18).",
     "eventIds": [
       "bom-lamanites-baptized-zarahemla",
       "bom-nephi-lehi-prison",
+      "bom-nephi-lehi-bountiful-preaching",
       "bom-nephi-garden-tower",
       "bom-sealing-power-nephi",
       "bom-famine",
@@ -2731,6 +2968,7 @@
       "몰몬"
     ],
     "summary": "니파이인의 군대를 이끌고 판의 기록을 요약한 선지자.",
+    "story": "주후 약 311~385년에 살았고, 열다섯 살부터 생애 대부분을 군사 지도자로 보냈다(몰 1:2; 2:1–2). 앰마론은 그가 기록과 기록 보관을 맡도록 스스로를 준비하게 가르쳤다(몰 1:2–5). 백성에게 회개를 외쳤으나 그들의 마음은 무뎌졌다. 마지막 전쟁 전에 신성한 기록을 아들 모로나이에게 물려주었고, 그 뒤 레이맨인에게 죽임을 당했다(몰 3–6; 8:3).",
     "eventIds": [
       "bom-hill-shim-ammaron",
       "bom-mormon-to-zarahemla",
@@ -2769,6 +3007,7 @@
       "모로나이"
     ],
     "summary": "몰몬경을 완성해 묻었고, 천사로 조셉 스미스에게 판을 알려 준 선지자.",
+    "story": "주후 421년경의 마지막 니파이인 선지자로, 부친 몰몬에게서 판을 받아 몰몬서에 8장과 9장을 더하고 이더서를 요약해 넣었으며 자신의 책인 모로나이서를 덧붙였다(몰말 1:1; 몰 8:1; 이더 1:1–2; 모로 1:1–4). 모로나이서의 마지막 메시지에는 몰몬경의 참됨을 아는 방법이 실려 있다(모로 10:3–5). 부활한 존재로서 1823년부터 1827년까지 매년 젊은 조셉 스미스를 가르쳤고(조역 1:54), 번역을 마친 조셉 스미스는 판을 그에게 돌려주었다.",
     "eventIds": [
       "bom-cumorah-bom",
       "bom-moroni-alone",
@@ -2793,6 +3032,7 @@
       "야렛의 형제"
     ],
     "summary": "바벨탑 이후 야렛인을 이끌고 주의 손가락과 주를 본 선지자.",
+    "story": "크고 용사인 자요 주의 은총을 크게 입은 자로, 주와 얼굴을 맞대고 이야기할 정도로 큰 신앙을 지녔다(이더 1:34; 교성 17:1). 그에게 나타내신 일보다 더 큰 일은 결코 나타내신 바 되지 아니했다고 기록되었다(이더 4:4). 그는 기록하는 데 힘이 있었고, 신앙을 통하여 지린 산을 옮겼으며, 그의 백성에게 군주제에 대해 경고했다(이더 12:24, 30; 6:22–23).",
     "eventIds": [
       "jaredites-babel",
       "bom-mount-shelem",
@@ -2820,6 +3060,7 @@
       "이더"
     ],
     "summary": "야렛인의 멸망을 지켜보고 그 기록을 남긴 마지막 선지자.",
+    "story": "사람이 있기 시작한 때로부터 있었던 모든 일을 백성에게 고했으나, 그들은 그의 말을 배척하고 그를 쫓아냈다(이더 13:2, 13). 낮에는 바위굴에 숨고 밤에는 나와 백성에게 임하는 멸망을 살피며 기록의 나머지를 만들었고, 코리앤투머에게 회개하지 않으면 그 자신을 제외한 온 권속이 멸망하리라고 예언했다(이더 13:13–14, 20–21). 그의 마지막 말은 주께서 자신을 변화되게 하시든지 육체로 주의 뜻을 겪게 하시든지 상관없다는 고백이었다(이더 15:34).",
     "eventIds": [
       "bom-jaredite-last-war",
       "bom-ether-hill-ramah"
@@ -2828,6 +3069,14 @@
       {
         "label": "교회 · 경전 안내서: 이더",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ether?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
       }
     ]
   },
@@ -3062,6 +3311,7 @@
       1844
     ],
     "summary": "첫번째 시현을 받고 몰몬경을 번역하여 교회를 조직한 회복의 선지자.",
+    "story": "조셉 스미스 이세는 1805년 12월 23일 버몬트주 샤론에서 조셉 스미스 일세와 루시 맥의 열한 자녀 중 다섯째로 태어났다. 1829년 침례 요한과 베드로, 야고보, 요한에게서 신권의 권세를 받았고(교성 13; 27:12), 그가 받은 많은 계시가 교리와 성약에 수록되었다. 성도들이 정착하는 곳마다 심각한 박해가 뒤따랐고, 그는 1838년부터 1839년까지 겨울 내내 수감되었다. 그리고 1844년 6월 27일 형 하이럼과 함께 일리노이주 카테지에서 순교했다.",
     "eventIds": [
       "js-birth-sharon",
       "js-lebanon-surgery",
@@ -3151,6 +3401,10 @@
       {
         "label": "교회 · 교회 회장",
         "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 조셉 스미스 이세",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/joseph-smith-jr?lang=kor"
       }
     ]
   },
@@ -3238,6 +3492,7 @@
       1844
     ],
     "summary": "조셉 스미스의 형으로, 함께 카테지 감옥에서 순교한 교회 축복사.",
+    "story": "하이럼 스미스는 1800년 2월 9일에 태어났고, 여덟 증인 중 한 명으로 몰몬경 판이 진짜임을 증언했다. 커틀랜드 성전 건축을 감독하는 위원회의 일원이었고 1834년 이스라엘 진영(시온 진영)에 참여했으며, 미주리에서는 동생 조셉과 함께 리버티 감옥에 수감되었다. 1841년 아버지 조셉 스미스 일세의 뒤를 이어 교회 축복사가 되었고, 같은 해 주님은 계시에서 “그의 마음이 고결하므로” 그가 복이 있다고 하셨다(교성 124:15).",
     "eventIds": [
       "dc-book-of-mormon-printed",
       "dc-section-11",
@@ -3258,6 +3513,10 @@
       {
         "label": "교회 · 경전 안내서: 스미스",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-hyrum?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 하이럼 스미스",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/hyrum-smith?lang=kor"
       }
     ]
   },
@@ -3380,6 +3639,7 @@
       1850
     ],
     "summary": "몰몬경 번역의 서기이자 세 증인 중 한 사람, 회복된 교회의 두 번째 장로.",
+    "story": "올리버 카우드리는 1828년 팔마이라 인근 학교의 교사로 와서 조셉 스미스와 금판에 관한 소문을 들었다. 1830년 네 명의 선교사를 이끌고 아메리칸 인디언 정착지로 가며 오하이오주에서 복음을 전해, 커틀랜드가 교회의 중심지가 되는 길을 열었다. 1836년 커틀랜드 성전에서 조셉과 함께 주를 보고 신권의 열쇠를 받았으나(교성 110), 1838년 파문되었다. 1848년 재침례를 받고 유타의 성도들과 합류하려 했으나 건강이 쇠약해져 1850년에 사망했다.",
     "eventIds": [
       "js-aaronic-priesthood",
       "dc-book-of-mormon-printed",
@@ -3412,6 +3672,14 @@
       {
         "label": "교회 · 경전 안내서: 카우드리",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cowdery-oliver?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 올리버 카우드리",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/oliver-cowdery?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/witnesses-of-the-book-of-mormon?lang=kor"
       }
     ]
   },
@@ -3432,6 +3700,7 @@
       1875
     ],
     "summary": "몰몬경 초판 인쇄 비용을 댄 세 증인 중 한 사람.",
+    "story": "마틴 해리스는 조셉의 아버지뻘 되는 팔마이라의 명망 있는 지주로, 하모니에서 조셉이 구술하는 몰몬경 번역을 받아 적었다. 1837년 커틀랜드 세이프티 소사이어티 파산 뒤 교회의 적대 세력에 가담해 파문되었고, 1850년대에 가족이 유타로 이주할 때도 함께 가지 않았다. 그러나 커틀랜드 성전을 돌보던 그는 유타에서 온 선교사에게 “나는 판들을 보았소. 천사를 보았고, 하나님의 음성을 들었소.”라고 간증했고, 1870년 재침례를 받고 1875년 유타에서 사망했다.",
     "eventIds": [
       "dc-harmony-revelations",
       "dc-harris-anthon",
@@ -3449,6 +3718,26 @@
       {
         "label": "교회 · 경전 안내서: 해리스",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/harris-martin?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/witnesses-of-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 5장 “모든 것을 잃다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/05-all-is-lost?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 25장 “우리가 받은 부름의 존엄성”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/25-the-dignity-of-our-calling?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 30장 “부단히 앞으로 나아가며”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
       }
     ]
   },
@@ -3467,6 +3756,7 @@
       1888
     ],
     "summary": "몰몬경의 세 증인 중 한 사람.",
+    "story": "뉴욕주 페이에트에 살던 데이비드 휘트머는 올리버 카우드리의 친구로, 그의 부탁을 받고 하모니로 마차를 가져가 조셉과 에머, 올리버를 자기 집으로 데려와 그곳에서 번역을 마무리하게 했다. 1838년 파문된 뒤로 줄곧 교회를 떠나 있었으나 일생 동안 증인으로서 한 증언을 고수했다. 1878년 미주리를 찾은 사도 올슨 프랫과 조셉 에프 스미스에게, 세 증인 중 유일하게 살아 있던 그는 “나는 내가 이 침대를 보는 것만큼이나 분명하게 그것들을 보았소.”라고 말했다.",
     "eventIds": [
       "dc-section-18",
       "dc-three-witnesses",
@@ -3477,6 +3767,18 @@
       {
         "label": "교회 · 경전 안내서: 휘트머",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/whitmer-david?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 7장 “동역자 된 종들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 30장 “부단히 앞으로 나아가며”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/30-a-steady-onward-movement?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/witnesses-of-the-book-of-mormon?lang=kor"
       }
     ]
   },
@@ -3497,6 +3799,7 @@
       1876
     ],
     "summary": "제일회장단에서 조셉 스미스의 보좌로 봉사한 초기 지도자.",
+    "story": "침례교 목사였던 시드니 리그돈은 1830년 팔리 피 프랫과 올리버 카우드리가 전한 메시지를 받아들여 11월 8일 침례를 받았다. 조셉 스미스가 성경을 영감으로 개정할 때 서기로 봉사했으며, 1832년 2월 조셉과 함께 세 등급의 영광에 관한 시현을 보았다(교성 76:11–12, 19–23). 1844년 조셉이 살해된 뒤 자신이 교회의 “수호자”가 되어야 한다고 주장했으나, 대다수 성도는 십이사도 정원회를 지지했고 그는 그해 9월 파문되었다.",
     "eventIds": [
       "dc-lamanite-kirtland",
       "dc-section-35",
@@ -3523,6 +3826,10 @@
       {
         "label": "교회 · 경전 안내서: 리그돈",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rigdon-sidney?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 시드니 리그돈",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/sidney-rigdon?lang=kor"
       }
     ]
   },
@@ -3542,6 +3849,7 @@
       1877
     ],
     "summary": "성도들을 솔트레이크밸리로 이끈 교회의 2대 회장.",
+    "story": "브리검 영은 1801년 6월 1일 버몬트주 위팅햄에서 태어나 1835년 십이사도 정원회 일원으로 부름받았고, 영국 선교에서 수천 명의 개종자가 교회로 나아오도록 도왔다. 1844년 조셉 스미스가 순교한 뒤 십이사도가 정원회로서 교회를 이끌어야 한다고 제의했고, 1847년 12월 27일 교회 회장으로 지지받았다. 유타와 미국 서부 전역에 정착지를 세우고 세인트조지 성전을 헌납한 뒤, 1877년 8월 29일 솔트레이크시티에서 세상을 떠났다.",
     "eventIds": [
       "by-birth-whitingham",
       "twelve-organized-1835",
@@ -3592,6 +3900,10 @@
       {
         "label": "교회 · 교회 회장",
         "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 브리검 영",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/brigham-young?lang=kor"
       }
     ]
   },
@@ -3611,6 +3923,7 @@
       1868
     ],
     "summary": "영국 선교를 연 초기 십이사도이자 브리검 영의 제일회장단 보좌.",
+    "story": "히버 시 킴볼은 브리검 영의 누나 로다 부부에게 몰몬경을 소개받아 교회에 들어왔고, 브리검 영 형제와 함께 커틀랜드로 조셉 스미스를 찾아왔다. 1837년 커틀랜드 세이프티 소사이어티 이후 사도들이 분열할 때 브리검 영과 함께 충실히 남았고, 자신은 배운 것 없는 도공에 불과하다며 주저하면서도 영국 선교 부름을 받아들였다. 1868년 프로보에서 마차 사고를 당한 뒤 뇌졸중으로 생을 마감했고, 브리검은 장례식에서 그를 “그 누구 못지않게 진실한 사람”이라고 기렸다.",
     "eventIds": [
       "twelve-organized-1835",
       "dc-british-mission-new-york",
@@ -3637,6 +3950,18 @@
       {
         "label": "교회 · 「성도들」 1권 24장",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 15장 “거룩한 곳”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/15-holy-places?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 23장 “조화로운 하나의 무리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/23-one-harmonious-whole?lang=kor"
       }
     ]
   },
@@ -3657,6 +3982,7 @@
       1857
     ],
     "summary": "초기 십이사도로 영국에서 「밀레니얼 스타」를 펴낸 선교사.",
+    "story": "팔리 피 프랫은 1830년 늦여름 몰몬경을 처음 접해 온종일 읽었고 곧 침례를 받았다. 선교 부름을 받고 서부로 가던 길에 전에 자신의 목사였던 시드니 리그돈을 만났고, 얼마 후 커틀랜드 주변의 100여 명이 교회에 들어왔다(교성 32). 1836년 캐나다 선교로 존 테일러 부부와 메리 필딩이 개종했으며, 1837년에 쓴 「경고의 음성」은 19세기 가장 큰 인기를 얻은 선교사 서적이었다. 1850년대 초 남미의 첫 선교사로 칠레에 갔고, 1857년에 살해되었다.",
     "eventIds": [
       "dc-lamanite-mission-call",
       "dc-lamanite-kirtland",
@@ -3681,6 +4007,10 @@
       {
         "label": "교회 · 경전 안내서: 프랫",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pratt-parley-parker?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 팔리 피 프랫",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/parley-p-pratt?lang=kor"
       }
     ]
   },
@@ -3762,6 +4092,7 @@
       1898
     ],
     "summary": "영국 헤리퍼드셔에서 많은 사람을 개종시킨 선교사, 교회의 4대 회장.",
+    "story": "윌포드 우드럽은 1807년 3월 1일 코네티컷주 파밍턴에서 태어나 1833년 침례를 받고 이스라엘 진영 원정대에 참가했다. 1839년 사도로 성임되었고, 그가 쓴 자세한 일지는 초기 교회 역사에 관한 가장 중요한 자료 중 하나로 남아 있다. 1877년 세인트조지 성전의 첫 회장이 되었고, 1889년 4월 7일 교회 회장으로 지지받은 뒤 1890년 복수결혼 실행 종료를 선언하는 성명서를 발표했다(공식 선언 1). 1898년 9월 2일 샌프란시스코에서 숨졌다.",
     "eventIds": [
       "ww-birth-farmington",
       "dc-liverpool-arrivals",
@@ -3791,6 +4122,10 @@
       {
         "label": "교회 · 교회 회장",
         "url": "https://www.churchofjesuschrist.org/learn/presidents-of-the-church?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 윌포드 우드럽",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/wilford-woodruff?lang=kor"
       }
     ]
   },
@@ -4968,6 +5303,7 @@
       "아합 왕"
     ],
     "summary": "이세벨과 결혼해 바알 숭배를 들여온 북이스라엘의 왕.",
+    "story": "사마리아에서 22년 동안 이스라엘을 다스리며 그 이전의 모든 사람보다 여호와 보시기에 악을 더 행했다(왕상 16:29–30). 이스르엘 사람 나봇이 조상의 유산인 포도원을 내주지 않자 이세벨이 거짓 증언으로 그를 죽게 했고, 아합은 그 포도원을 차지하러 내려갔다가 엘리야의 책망을 듣고 옷을 찢으며 금식했다(왕상 21:1–27). 뒤에 아람 사람과 싸우다 화살에 맞아 죽어 사마리아에 장사되었다(왕상 22:34–37).",
     "eventIds": [
       "samaria-founded",
       "elijah-carmel",
@@ -4979,6 +5315,14 @@
       {
         "label": "교회 · 경전 안내서: 아합",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ahab?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/22?lang=kor"
       }
     ]
   },
@@ -4994,6 +5338,7 @@
       "백부장 고넬료"
     ],
     "summary": "베드로에게 침례를 받은 가이사랴의 이방인 백부장.",
+    "story": "이달리야 부대라 하는 군대의 백부장으로, 온 집안과 더불어 하나님을 경외하며 백성을 많이 구제한 경건한 사람이었다(행 10:1–2). 베드로가 그의 집에서 말씀을 전할 때 말씀 듣는 모든 사람에게 성령이 내려오셨고, 베드로는 그들에게 예수 그리스도의 이름으로 침례를 베풀라고 명했다(행 10:44–48). 그는 아마도 유대교로 먼저 개종하지 않고 교회에 가입한 첫 번째 이방인으로, 그와 그 가족의 침례는 복음이 이방인에게도 전파되는 길을 열었다(행 10).",
     "eventIds": [
       "peters-vision-joppa",
       "cornelius"
@@ -5002,6 +5347,10 @@
       {
         "label": "교회 · 경전 안내서: 고넬료",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cornelius?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사도행전 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
       }
     ]
   },
@@ -5017,6 +5366,7 @@
       "제사장 엘리"
     ],
     "summary": "실로의 제사장으로, 어린 사무엘에게 주의 음성에 대답하는 법을 가르쳤다.",
+    "story": "실로의 여호와의 전에서 한나가 입술만 움직여 기도하자 취한 줄로 여겼으나, 사정을 듣고 이스라엘의 하나님이 구한 것을 허락하시기를 원한다고 축복했다(삼상 1:9–17). 여호와께서는 행실이 나쁜 아들들을 관대히 다룬 그를 책망하셨다(삼상 2:12, 22–36; 3:13). 하나님의 궤를 빼앗기고 두 아들 홉니와 비느하스가 죽었다는 소식을 듣고 의자에서 뒤로 넘어져 목이 부러져 죽었으니, 이스라엘의 사사가 된 지 사십 년, 나이 구십팔 세였다(삼상 4:15–18).",
     "eventIds": [
       "hannah-prays-shiloh",
       "samuel-called-shiloh",
@@ -5026,6 +5376,18 @@
       {
         "label": "교회 · 경전 안내서: 엘리",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/eli?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/4?lang=kor"
       }
     ]
   },
@@ -5038,6 +5400,7 @@
     ],
     "aliases": [],
     "summary": "팥죽 한 그릇에 장자의 명분을 판 이삭의 맏아들, 야곱의 쌍둥이 형.",
+    "story": "익숙한 사냥꾼으로 들사람이 되었고, 이삭은 그가 사냥한 고기를 좋아하여 그를 사랑했다(창 25:27–28). 헷 족속의 아내들과 결혼해 부모에게 슬픔이 되었고, 야곱이 아버지의 축복을 받자 그를 미워해 죽이려 했다(창 26:34–35; 27:41). 훗날 돌아오는 야곱을 달려와 맞아 안고 입맞추며 화해했으며, 에돔이라고도 불린 그는 세일 산에 거주했다(창 33:4; 36:8).",
     "eventIds": [
       "abraham-burial-birthright",
       "jacob-blessing-isaac",
@@ -5049,6 +5412,22 @@
       {
         "label": "교회 · 경전 안내서: 에서",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/esau?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 27장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/27?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 33장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 36장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/36?lang=kor"
       }
     ]
   },
@@ -5063,6 +5442,7 @@
       "에스겔"
     ],
     "summary": "바벨론 포로 가운데서 마른 뼈 골짜기의 시현을 본 선지자.",
+    "story": "사독 집안 출신의 제사장으로, 느부갓네살에게 끌려간 유대인 포로들과 함께 바벨론에 정착해 주전 592년부터 570년까지 이십이 년 동안 예언했다. 갈대아 땅 그발 강 가에서 하늘이 열리며 하나님의 모습을 보고 여호와의 말씀을 받았다(겔 1:1–3). 또 유다의 막대기와 요셉의 막대기를 하나로 합하라는 명을 받았는데, 경전 안내서는 유다의 막대기가 성경을 가리킨다고 설명한다(겔 37:16–19).",
     "eventIds": [
       "exile-chebar",
       "valley-of-dry-bones",
@@ -5072,6 +5452,18 @@
       {
         "label": "교회 · 경전 안내서: 에스겔",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ezekiel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스겔 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스겔 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezek/37?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 유다",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/judah?lang=kor"
       }
     ]
   },
@@ -5087,6 +5479,7 @@
       "여종 하갈"
     ],
     "summary": "사라의 애굽인 여종으로, 아브라함에게서 이스마엘을 낳았다.",
+    "story": "임신한 뒤 여주인 사래에게 학대를 받아 도망했다가 광야의 샘 곁에서 여호와의 사자를 만났고, 자기에게 이르신 여호와를 “나를 살피시는 하나님”이라 불렀다(창 16:6–13). 이삭이 태어난 뒤 아들과 함께 내보내져 브엘세바 광야에서 방황하다 물이 떨어지자 소리 내어 울었으나, 하나님이 그 아이가 큰 민족을 이루리라 하시고 그의 눈을 밝히셔서 샘물을 보게 하셨다(창 21:14–19).",
     "eventIds": [
       "hagar-spring-shur",
       "isaac-born-hagar-sent-away"
@@ -5095,6 +5488,14 @@
       {
         "label": "교회 · 경전 안내서: 하갈",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hagar?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
       }
     ]
   },
@@ -5109,6 +5510,7 @@
       "히스기야"
     ],
     "summary": "이사야 시대에 성전 예배를 회복하고 기도로 생명을 연장받은 유다의 왕.",
+    "story": "이십오 세에 왕이 되어 예루살렘에서 이십구 년간 다스렸다(왕하 18:2). 산당들을 제거하고, 이스라엘 자손이 분향하던 모세의 놋뱀을 부수어 느후스단이라 일컬었으며, 그의 전후 유다 여러 왕 중에 그처럼 여호와를 의지한 자가 없었다(왕하 18:4–5). 앗수르 왕 산헤립의 편지를 받자 성전에 올라가 여호와 앞에 펴 놓고 기도했고, 그 밤에 여호와의 사자가 앗수르 진영을 쳐서 예루살렘이 구원되었다(왕하 19:14–19, 35).",
     "eventIds": [
       "hezekiah-passover",
       "hezekiah-tunnel",
@@ -5119,6 +5521,14 @@
       {
         "label": "교회 · 경전 안내서: 히스기야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hezekiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=kor"
       }
     ]
   },
@@ -5135,7 +5545,9 @@
       "이스마엘"
     ],
     "summary": "아브라함과 하갈의 아들로, 큰 민족을 이루리라는 약속을 받았다.",
+    "story": "열세 살에 아버지 아브라함과 같은 날 할례를 받았으나, 하나님은 언약을 이스마엘이 아니라 이삭과 세우리라고 하셨다(창 17:19–26). 어머니와 함께 내보내진 뒤 광야에서 자라 활 쏘는 자가 되었고 바란 광야에 거주했다(창 21:20–21). 아브라함이 죽자 이삭과 함께 그를 막벨라 굴에 장사했으며, 열두 지도자가 된 아들들을 두고 백삼십칠 세에 죽었다(창 25:9, 16–17).",
     "eventIds": [
+      "hagar-spring-shur",
       "isaac-born-hagar-sent-away",
       "abraham-burial-birthright"
     ],
@@ -5143,6 +5555,18 @@
       {
         "label": "교회 · 경전 안내서: 이스마엘, 아브라함의 아들",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ishmael-son-of-abraham?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 25장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=kor"
       }
     ]
   },
@@ -5157,6 +5581,7 @@
       "여호사밧"
     ],
     "summary": "“너희 하나님 여호와를 신뢰하라”고 백성을 권면한 충실한 유다의 왕.",
+    "story": "아사의 아들로 삼십오 세에 왕이 되어 예루살렘에서 이십오 년 동안 다스렸다(왕상 22:41–42). 왕위에 있은 지 삼 년에 방백들과 레위 사람들과 제사장들을 보내 여호와의 율법책을 가지고 유다 모든 성읍을 두루 다니며 백성을 가르치게 했다(대하 17:7–9). 또 성읍마다 재판관을 세우고 여호와를 두려워하는 마음으로 재판하라고 일렀다(대하 19:5–7).",
     "eventIds": [
       "valley-of-berachah",
       "ahab-ramoth-gilead",
@@ -5166,6 +5591,18 @@
       {
         "label": "교회 · 경전 안내서: 여호사밧",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jehoshaphat?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 역대하 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/19?lang=kor"
       }
     ]
   },
@@ -5180,6 +5617,7 @@
       "여로보암"
     ],
     "summary": "열 지파의 왕이 되어 단과 벧엘에 금송아지를 세운 북이스라엘의 첫 왕.",
+    "story": "에브라임 족속인 느밧의 아들로, 솔로몬은 큰 용사인 이 청년의 부지런함을 보고 요셉 족속의 일을 감독하게 했다(왕상 11:26–28). 선지자 아히야에게서 열 지파를 받으리라는 말씀을 들은 뒤, 솔로몬이 그를 죽이려 하자 애굽으로 도망해 솔로몬이 죽기까지 머물렀다(왕상 11:29–40). 왕이 된 뒤에는 다른 신과 우상을 만들어 아히야에게 책망을 받았으며, 이십이 년을 다스렸다(왕상 14:7–10, 20).",
     "eventIds": [
       "ahijah-torn-garment",
       "kingdom-divided-shechem",
@@ -5190,6 +5628,14 @@
       {
         "label": "교회 · 경전 안내서: 여로보암",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeroboam?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/14?lang=kor"
       }
     ]
   },
@@ -5205,7 +5651,9 @@
       "모세의 장인"
     ],
     "summary": "모세의 장인인 미디안의 제사장으로, 모세에게 일을 맡기는 법을 가르쳤다.",
+    "story": "르우엘이라고도 불린 미디안의 지도자로, 애굽에서 도망한 모세에게 거주지를 주었고 모세는 훗날 그의 딸 십보라와 결혼했다(출 2:18). 출애굽 뒤 모세에게서 여호와께서 이스라엘을 구원하신 일을 듣고 기뻐하며 “여호와는 모든 신보다 크시므로”라고 말하고 번제물을 하나님께 드렸다(출 18:8–12). 교리와 성약은 모세가 그의 장인 이드로의 손으로 성 신권을 받았다고 기록한다(교성 84:6).",
     "eventIds": [
+      "moses-in-midian",
       "moses-leaves-midian",
       "jethro-counsel"
     ],
@@ -5213,6 +5661,14 @@
       {
         "label": "교회 · 경전 안내서: 이드로",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jethro?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 출애굽기 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 84편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
       }
     ]
   },
@@ -5228,6 +5684,7 @@
       "선지자 요나"
     ],
     "summary": "니느웨에 회개를 외치라는 부름을 피했다가 마침내 전한 선지자.",
+    "story": "여호와의 얼굴을 피해 욥바에서 다시스로 가는 배에 올랐으나 큰 폭풍이 일자 자기를 바다에 던지라고 했고, 여호와께서 예비하신 큰 물고기 뱃속에서 밤낮 삼 일을 있으며 기도했다(욘 1:3–17; 2:1). 니느웨가 회개하여 재앙을 면하자 성을 냈고, 여호와께서는 박넝쿨을 통해 그 큰 성읍을 아끼시는 마음을 가르치셨다(욘 4:1–11). 예수께서는 요나가 물고기에 먹혔던 일을 자신의 사망과 부활의 예표로 가르치셨다(마 12:39–40).",
     "eventIds": [
       "jonah-gath-hepher",
       "jonah-joppa",
@@ -5240,6 +5697,14 @@
       {
         "label": "교회 · 경전 안내서: 요나",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jonah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요나 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요나 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/4?lang=kor"
       }
     ]
   },
@@ -5258,6 +5723,7 @@
       "요나단"
     ],
     "summary": "다윗과 언약을 맺은 사울 왕의 아들이자 다윗의 벗.",
+    "story": "다윗이 사울에게 말하기를 마치자 요나단의 마음이 다윗의 마음과 하나가 되었고, 그는 자기가 입었던 겉옷과 군복과 칼과 활과 띠를 다윗에게 주었다(삼상 18:1–4). 다윗과 헤어질 때 서로 입 맞추고 함께 울었으며, “평안히 가라”고 하며 여호와께서 영원히 두 사람과 그 자손 사이에 계시리라는 맹세를 되새겼다(삼상 20:41–42). 길보아 산 싸움에서 블레셋 사람들에게 죽임을 당했다(삼상 31:1–2).",
     "eventIds": [
       "jonathan-michmash",
       "david-jonathan-covenant",
@@ -5267,6 +5733,18 @@
       {
         "label": "교회 · 경전 안내서: 요나단",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jonathan?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘상 31장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
       }
     ]
   },
@@ -5282,14 +5760,24 @@
       "요시야 왕"
     ],
     "summary": "성전에서 찾은 율법책을 따라 유다를 개혁한 의로운 왕.",
+    "story": "팔 세에 왕위에 올라 예루살렘에서 삼십일 년간 다스리며 좌우로 치우치지 않고 조상 다윗의 모든 길로 행했다(왕하 22:1–2). 여로보암이 벧엘에 세운 제단과 산당을 헐고 그 제단을 더럽게 하여, 유다에서 온 하나님의 사람이 전한 여호와의 말씀을 이루었다(왕하 23:15–17). 열왕기는 마음과 뜻과 힘을 다하여 모세의 모든 율법을 따라 여호와께로 돌이킨 왕이 그의 전에도 후에도 없었다고 기록한다(왕하 23:25).",
     "eventIds": [
       "josiah-book-of-law",
+      "josiah-bethel-altar",
       "josiah-megiddo"
     ],
     "sources": [
       {
         "label": "교회 · 경전 안내서: 요시야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/josiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 22장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/22?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 23장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=kor"
       }
     ]
   },
@@ -5306,14 +5794,30 @@
       "유다"
     ],
     "summary": "야곱과 레아의 넷째 아들로, 베냐민 대신 종이 되겠다고 간청했다.",
+    "story": "형제들이 요셉을 죽이려 할 때 “그를 이스마엘 사람들에게 팔고 그에게 우리 손을 대지 말자”고 했다(창 37:26–27). 기근 때에는 베냐민을 함께 보내 달라고 아버지에게 청하며 “내가 그를 위하여 담보가 되오리니”라고 했다(창 43:8–9). 야곱은 그를 “규가 유다를 떠나지 아니하며”라고 축복했는데, 경전 안내서는 그가 아들들 가운데 타고난 지도자가 되고 실로, 곧 예수 그리스도가 그의 후손이 되리라는 축복이라고 설명한다(창 49:8–10).",
     "eventIds": [
+      "joseph-dothan",
+      "judah-tamar",
       "joseph-egypt",
-      "jacob-goshen"
+      "jacob-goshen",
+      "jacob-blesses-sons"
     ],
     "sources": [
       {
         "label": "교회 · 경전 안내서: 유다",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/judah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/43?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 49장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/49?lang=kor"
       }
     ]
   },
@@ -5329,6 +5833,7 @@
       "조카 롯"
     ],
     "summary": "아브라함의 조카로, 소돔이 멸망할 때 천사들의 손에 이끌려 피한 사람.",
+    "story": "하란의 아들로, 아브라함과 사라와 함께 우르를 떠나 가나안으로 여행했다(창 11:27, 31; 12:4–5). 두 사람의 목자들이 다투자 아브람이 먼저 땅을 고르게 했고, 롯은 물이 넉넉한 요단 온 지역을 택해 장막을 소돔까지 옮겼다(창 13:8–12). 소돔이 멸망할 때 그의 아내는 뒤를 돌아보아 소금 기둥이 되었다(창 19:26).",
     "eventIds": [
       "abraham-ur",
       "abraham-hebron",
@@ -5339,6 +5844,14 @@
       {
         "label": "교회 · 경전 안내서: 롯",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lot?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 창세기 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/19?lang=kor"
       }
     ]
   },
@@ -5353,6 +5866,7 @@
       "마가"
     ],
     "summary": "바울과 바나바의 첫 선교 여행에 동행한 요한 마가, 마가복음의 저자.",
+    "story": "예루살렘에 살았던 마리아의 아들로, 바나바의 사촌 또는 조카였을 수도 있다(행 12:12; 골 4:10). 첫 선교 여행 중 버가에서 바울 일행과 헤어졌고, 훗날 바나바와 함께 구브로로 갔다(행 13:13; 15:37–39). 그 뒤 바울과 함께 로마에, 베드로와 함께 바벨론(아마도 로마)에 있었으며, 그의 복음서는 아마도 베드로의 지시 아래 기록되었을 것이다(골 4:10; 벧전 5:13).",
     "eventIds": [
       "paul1-salamis",
       "paul1-perga",
@@ -5377,6 +5891,7 @@
       "살렘 왕 멜기세덱"
     ],
     "summary": "아브라함을 축복하고 십일조를 받은 살렘 왕이자 대제사장.",
+    "story": "홍수 이후 아브라함 시대에 살았던 위대한 대제사장이자 선지자로, 그 이름은 히브리어로 ‘의의 왕’을 뜻한다. 그의 백성은 온갖 간악함이 가득했으나 그가 큰 신앙을 행사하여 회개를 전파하자 회개했고, 그는 그 땅에 평강을 이루어 평강의 왕이라 일컬어졌다(앨 13:17–18). 옛 시대의 교회 회원은 지존자의 이름을 너무 자주 반복하지 않으려고 대신권을 그의 이름을 따라 멜기세덱 신권이라 일컬었다(교성 107:2–4).",
     "eventIds": [
       "abram-rescues-lot",
       "melchizedek-salem"
@@ -5385,6 +5900,14 @@
       {
         "label": "교회 · 경전 안내서: 멜기세덱",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/melchizedek?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 107편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=kor"
       }
     ]
   },
@@ -5399,6 +5922,7 @@
       "나오미"
     ],
     "summary": "며느리 룻과 함께 모압에서 베들레헴으로 돌아온 엘리멜렉의 아내.",
+    "story": "기근을 피해 가족과 함께 모압으로 갔다가 남편과 두 아들을 잃었다. 베들레헴에 돌아와서는 “나를 나오미라 부르지 말고 나를 마라라 부르라”며 여호와께서 자기를 비어 돌아오게 하셨다고 했다(룻 1:20–21). 룻에게 안식할 곳을 구해 주려고 친족 보아스의 타작 마당에 내려가게 했고, 룻이 낳은 오벳을 품에 품고 그의 양육자가 되었다(룻 3:1–4; 4:16–17).",
     "eventIds": [
       "elimelech-to-moab",
       "ruth-in-moab",
@@ -5411,6 +5935,18 @@
       {
         "label": "교회 · 경전 안내서: 나오미",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/naomi?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 룻기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/4?lang=kor"
       }
     ]
   },
@@ -5426,6 +5962,7 @@
       "선지자 나단"
     ],
     "summary": "다윗에게 여호와의 언약을 전하고 그의 죄를 책망한 선지자.",
+    "story": "다윗이 하나님의 궤를 위해 집을 짓고자 하자 처음에는 마음에 있는 모든 것을 행하라고 했으나, 그 밤에 여호와의 말씀을 받고 다윗의 몸에서 날 씨가 그 집을 건축하리라고 전했다(삼하 7:2–13). 부자와 가난한 사람의 비유를 든 뒤 다윗에게 “당신이 그 사람이라”고 말했다(삼하 12:1–7). 아도니야가 왕이 되자 밧세바에게 솔로몬을 위한 계책을 일러 주었고, 제사장 사독과 함께 솔로몬에게 기름을 부었다(왕상 1:11–14, 34–39).",
     "eventIds": [
       "davidic-covenant",
       "david-bathsheba",
@@ -5435,6 +5972,18 @@
       {
         "label": "교회 · 경전 안내서: 나단",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nathan?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사무엘하 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/1?lang=kor"
       }
     ]
   },
@@ -5449,6 +5998,7 @@
       "느부갓네살"
     ],
     "summary": "예루살렘을 함락하고 유다 백성을 사로잡아 간 바벨론의 왕.",
+    "story": "주전 604년부터 561년까지 다스린 왕으로, 선지자 리하이는 그가 유다 백성을 바벨론으로 끌고 가기 전에 예루살렘에서 피신하라는 명령을 받았다(니전 1:4–13). 다니엘이 꿈을 해석하자 “너희 하나님은 참으로 모든 신들의 신이시요”라고 말했다(단 2:47). 두라 평지에 금 신상을 세웠으나 풀무불에서 구원받은 세 사람의 하나님을 찬송했고, 사람에게 쫓겨나 소처럼 풀을 먹은 뒤에는 하늘의 왕을 찬양했다(단 3:1, 28; 4:33–37).",
     "eventIds": [
       "daniel-taken-to-babylon",
       "necho-carchemish",
@@ -5463,6 +6013,18 @@
       {
         "label": "교회 · 경전 안내서: 느부갓네살",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nebuchadnezzar?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 다니엘 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 다니엘 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 다니엘 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/4?lang=kor"
       }
     ]
   },
@@ -5477,6 +6039,7 @@
       "니고데모"
     ],
     "summary": "밤에 예수께 찾아와 거듭남의 가르침을 들은 바리새인 관원.",
+    "story": "아마도 산헤드린에 속한 의로운 유대인 관원이었다(요 3:1). 바리새인들이 예수를 잡으려 할 때 “우리 율법은 사람의 말을 듣고 그 행한 것을 알기 전에 심판하느냐”라고 하며 그리스도를 옹호했다(요 7:50–51). 예수께서 돌아가신 뒤에는 몰약과 침향 섞은 것을 백 리트라쯤 가지고 와서, 아리마대 사람 요셉과 함께 예수의 시체를 그 향품과 함께 세마포로 쌌다(요 19:38–40).",
     "eventIds": [
       "nicodemus",
       "jesus-burial"
@@ -5485,6 +6048,14 @@
       {
         "label": "교회 · 경전 안내서: 니고데모",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nicodemus?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
       }
     ]
   },
@@ -5499,6 +6070,7 @@
       "르호보암"
     ],
     "summary": "솔로몬의 아들로, 그의 때에 나라가 이스라엘과 유다로 나뉘었다.",
+    "story": "사십일 세에 왕위에 올라 예루살렘에서 십칠 년 동안 다스렸다(왕상 14:21). 노인의 자문을 버리고 백성의 멍에를 더욱 무겁게 하겠다고 대답했으며, 아도람이 돌에 맞아 죽자 급히 수레에 올라 예루살렘으로 도망했다(왕상 12:13–18). 십팔만 명을 모아 이스라엘과 싸우려 했으나 하나님의 사람 스마야를 통해 온 말씀을 듣고 돌아갔다(왕상 12:21–24). 그의 제오년에 애굽 왕 시삭이 성전과 왕궁의 보물을 빼앗아 갔다(왕상 14:25–26).",
     "eventIds": [
       "solomon-last-years-death",
       "kingdom-divided-shechem",
@@ -5508,6 +6080,14 @@
       {
         "label": "교회 · 경전 안내서: 르호보암",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/rehoboam?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/14?lang=kor"
       }
     ]
   },
@@ -5522,6 +6102,7 @@
       "삼손"
     ],
     "summary": "큰 힘으로 블레셋 사람과 싸운 단 지파 출신의 사사.",
+    "story": "소라 땅 마노아의 아들로, 여호와의 사자는 그가 태에서부터 하나님께 바쳐진 나실인이 되어 블레셋 사람의 손에서 이스라엘을 구원하기 시작하리라고 알렸다(삿 13:2–5). 경전 안내서는 그가 대단한 육신의 힘으로 알려졌으나 일부 도덕적 선택에서 현명하지 못했다고 설명한다. 들릴라에게 힘의 비밀을 털어놓아 머리털이 밀리고 블레셋 사람들에게 눈이 뽑혔으며, 마지막에 여호와께 부르짖고 가사의 집을 무너뜨려 그들과 함께 죽었다(삿 16:17–30).",
     "eventIds": [
       "samson-zorah",
       "samson-timnah",
@@ -5533,6 +6114,14 @@
       {
         "label": "교회 · 경전 안내서: 삼손",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samson?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 사사기 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/16?lang=kor"
       }
     ]
   },
@@ -5548,6 +6137,7 @@
       "총독 스룹바벨"
     ],
     "summary": "포로에서 돌아온 백성과 함께 예루살렘 성전을 다시 세운 유다 총독.",
+    "story": "스알디엘의 아들로, 고레스가 유대인들의 귀환을 허락했을 때 총독으로 지명되었으며, 경전 안내서는 그의 페르시아 이름이 세스바살이었다고 설명한다(스 1:8; 3:2). 선지자 스가랴는 “이는 힘으로 되지 아니하며 능력으로 되지 아니하고 오직 나의 영으로 되느니라”는 말씀과 함께, 스룹바벨의 손이 성전의 기초를 놓았으니 그 일도 마치리라고 전했다(슥 4:6–9). 학개를 통해서는 여호와께서 그를 택하여 인장으로 삼으리라는 약속을 받았다(학 2:23).",
     "eventIds": [
       "return-temple-foundation",
       "second-temple-completed"
@@ -5556,6 +6146,18 @@
       {
         "label": "교회 · 경전 안내서: 스룹바벨",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zerubbabel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 스가랴 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/zech/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 학개 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/hag/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 에스라 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=kor"
       }
     ]
   },
@@ -5572,6 +6174,7 @@
       "아론"
     ],
     "summary": "모사이야 왕의 아들로, 라모나이의 부친을 개종시킨 선교사.",
+    "story": "한때 하나님의 교회를 무너뜨리려 했으나, 천사가 그와 그의 일행에게 나타난 뒤 회개하고 말씀을 전파하기 시작했다(모사 27:8–11, 32). 왕으로 지명되기를 거절하고 인도받기 위해 금식하고 기도한 뒤 레이맨인의 땅으로 갔으며, 믿도나이에서는 옥에 갇히기도 했다(앨 17:6–11; 20:2). 그의 부지런한 노력은 많은 사람의 마음을 그리스도에게 돌이키는 데 도움이 되었고, 훗날 조램인에게도 전도하러 갔다(앨 31:6–7).",
     "eventIds": [
       "bom-alma-younger-converted",
       "bom-middoni-prison",
@@ -5588,6 +6191,10 @@
       {
         "label": "교회 · 경전 안내서: 아론, 모사이야의 아들",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaron-son-of-mosiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/20?lang=kor"
       }
     ]
   },
@@ -5602,6 +6209,7 @@
       "아맬리카이아"
     ],
     "summary": "레이맨인의 왕위를 빼앗아 니파이인을 치게 한 니파이인 반역자.",
+    "story": "크고 힘센 자로 왕 되기를 원했으며, 간교한 술책과 아첨하는 말로 많은 백성을 이끌어 하나님의 교회와 자유의 기초를 무너뜨리려 했다(앨 46:3–4, 10). 모로나이의 백성이 더 많은 것을 보고 니파이 땅으로 떠났고, 종을 시켜 리혼타이에게 점차로 독약을 먹여 죽게 했으며, 왕후를 아내로 삼아 기만과 간교한 종들의 도움으로 왕국을 얻었다(앨 46:29; 47:18, 35). 그는 밤중에 그의 장막에 몰래 들어온 티앤쿰의 창에 죽었다(앨 51:33–34).",
     "eventIds": [
       "bom-title-of-liberty",
       "bom-amalickiah-usurps",
@@ -5617,6 +6225,18 @@
       {
         "label": "교회 · 경전 안내서: 아맬리카이아",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/amalickiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 46장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/46?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 47장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/47?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
       }
     ]
   },
@@ -5633,6 +6253,7 @@
       "암몬"
     ],
     "summary": "탐험대를 이끌고 림하이를 찾아 그 백성의 탈출을 도운 사람.",
+    "story": "제이라헤믈라의 후손으로 힘이 세고 강한 자였으며, 모사이야 왕이 리하이-니파이 땅으로 보낸 열여섯 용사의 지도자였다(모사 7:1–3). 그들은 광야에서 사십 일을 방황한 끝에 니파이 땅에 이르렀고, 암몬과 세 형제는 왕의 호위병들에게 사로잡혀 옥에 갇혔다가 이틀 뒤 림하이 왕 앞에 섰다(모사 7:4–13). 그는 림하이에게 고대의 모든 기록을 보고 번역할 수 있는 해석기와, 그것을 들여다보도록 명받은 선견자에 관해 설명했다(모사 8:13–17).",
     "eventIds": [
       "bom-ammon-finds-limhi",
       "bom-limhi-escape-wine"
@@ -5645,6 +6266,14 @@
       {
         "label": "교회 · 경전 안내서: 암몬, 제이라헤믈라의 후손",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ammon-descendant-of-zarahemla?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/8?lang=kor"
       }
     ]
   },
@@ -5661,6 +6290,7 @@
       "코리앤투머"
     ],
     "summary": "야렛인 최후의 왕이자 시즈와의 싸움에서 살아남은 마지막 생존자.",
+    "story": "이더의 시대에 그 온 땅을 다스리는 왕이었다(이더 12:1–2). 세이레드에게 사로잡혔으나 그의 아들들이 세이레드를 이기고 나라를 되찾아 그에게 주었다(이더 13:23–24). 이백만에 가까운 백성이 칼에 죽임을 당한 것을 보고 자기가 행한 악을 회개하기 시작했지만 전쟁은 그치지 않았다(이더 15:2–3). 마지막 싸움 뒤 제이라헤믈라 백성들에게 발견되어 그들과 함께 아홉 달 동안 거했다(옴 1:21).",
     "eventIds": [
       "bom-jaredite-last-war",
       "bom-waters-of-ripliancum",
@@ -5670,6 +6300,18 @@
       {
         "label": "교회 · 경전 안내서: 코리앤투머",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/coriantumr?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/13?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 옴나이서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/omni/1?lang=kor"
       }
     ]
   },
@@ -5688,7 +6330,9 @@
       "기드온"
     ],
     "summary": "노아 왕에 맞서고 림하이 백성의 탈출을 이끈 충실한 니파이인.",
+    "story": "강한 자요 노아 왕의 적이었던 그는 칼을 뽑아 왕을 망대까지 쫓았으나, 레이맨인의 군대가 쳐들어오자 살려 달라는 왕의 부르짖음에 그 목숨을 살려 주었다(모사 19:4–8). 림하이 왕의 대장으로서 레이맨인의 딸들을 도적질한 자들은 노아 왕의 제사들이라고 일깨워 피흘림을 멈추게 했다(모사 20:17–22). 훗날 나이 많은 그는 교회의 백성들을 이끌어 내려는 니허에게 하나님의 말씀으로 맞서다가 그의 칼에 죽임을 당했다(앨 1:7–9).",
     "eventIds": [
+      "bom-gideon-tower",
       "bom-daughters-shemlon",
       "bom-limhi-escape-wine",
       "bom-nehor-gideon"
@@ -5697,6 +6341,18 @@
       {
         "label": "교회 · 경전 안내서: 기드온(몰몬경)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gideon-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 20장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/20?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/1?lang=kor"
       }
     ]
   },
@@ -5713,8 +6369,10 @@
       "이스마엘"
     ],
     "summary": "가족과 함께 리하이 일행에 합류했다가 네이홈에서 죽은 사람.",
+    "story": "주께서 이스마엘과 그의 권속들의 마음을 부드럽게 하시어, 그는 니파이와 형들이 전한 주의 말씀을 듣고 가족과 함께 광야로 내려가 리하이의 장막에 이르렀다(니전 7:4–5). 광야에서 레이맨과 레뮤엘이 니파이의 목숨을 빼앗으려 하자, 그의 딸 하나와 그 어머니, 그의 아들 하나가 간청하여 그들의 마음을 누그러뜨렸다(니전 7:19). 그의 딸들은 니파이와 그 형들, 그리고 조램의 아내가 되었다(니전 16:7).",
     "eventIds": [
       "lehi-sons-ishmael",
+      "bom-ishmael-daughters-married",
       "lehi-nahom"
     ],
     "journeyIds": [
@@ -5724,6 +6382,14 @@
       {
         "label": "교회 · 경전 안내서: 이스마엘, 니파이의 장인",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ishmael-father-in-law-of-nephi?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/16?lang=kor"
       }
     ]
   },
@@ -5738,6 +6404,7 @@
       "야렛"
     ],
     "summary": "형제와 함께 큰 탑에서 백성을 이끌고 약속의 땅으로 간 지도자.",
+    "story": "크고 용사인 형제에게 주께 부르짖어 그들의 언어를 혼잡하게 하지 마시도록 구하게 했고, 주께서 야렛과 그들의 친구와 가족을 긍휼히 여기셨다(이더 1:34–37). 거룻배에 올라 물 위에서 삼백사십사 일을 밀려 나아간 끝에 약속된 땅의 해안에 상륙했다(이더 6:4, 11–12). 늙어 백성이 왕을 원하자 그는 형제에게 그들로 왕을 갖게 하라고 했고, 그의 아들 오라이하가 기름 부음을 받아 왕이 되었다(이더 6:22–27).",
     "eventIds": [
       "jaredites-babel",
       "jaredites-valley-of-nimrod",
@@ -5750,6 +6417,14 @@
       {
         "label": "교회 · 경전 안내서: 야렛",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jared?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/6?lang=kor"
       }
     ]
   },
@@ -5768,7 +6443,9 @@
       "코리호어"
     ],
     "summary": "표적을 구하다 말 못하는 자가 된 적그리스도.",
+    "story": "판사 치세 제십칠년 말에 제이라헤믈라 땅에 들어와 그리스도는 없을 것이요 사람은 죽으면 그것으로 끝이라고 전파하여 많은 자의 마음을 이끌어 냈다(앨 30:6, 12, 18). 말 못하는 자가 된 뒤 그는 악마가 천사의 모습으로 나타나 하나님은 없다고 가르쳤으며 자신은 하나님이 계시다는 것을 항상 알고 있었다고 고백했다(앨 30:52–53). 쫓겨나 구걸하던 그는 조램인 가운데 나아갔다가 짓밟혀 죽었다(앨 30:56, 59).",
     "eventIds": [
+      "bom-korihor-jershon",
       "bom-korihor-gideon",
       "bom-korihor-struck"
     ],
@@ -5779,6 +6456,10 @@
       {
         "label": "교회 · 경전 안내서: 코리호어",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/korihor?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 30장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/30?lang=kor"
       }
     ]
   },
@@ -5795,6 +6476,7 @@
       "라반"
     ],
     "summary": "놋쇠판을 내주지 않고 리하이의 아들들을 죽이려 한 예루살렘 사람.",
+    "story": "예루살렘에서 유대인의 기록과 리하이 조상의 족보가 새겨진 놋쇠판을 갖고 있던 사람으로, 오십을 명할 수 있는 힘센 자였다(니전 3:3, 31). 제비 뽑혀 찾아온 레이맨에게 노하여 도적이라 하며 쫓아냈고, 형제들이 금과 은을 대신 주겠다고 하자 그 소유를 탐내어 종들을 보냈다(니전 3:11–13, 24–25). 그날 밤 술에 취해 쓰러져 있다가 영의 강권하심을 받은 니파이에게 자신의 칼로 죽임을 당했다(니전 4:7, 10–18).",
     "eventIds": [
       "lehi-sons-brass-plates",
       "bom-nephi-laban"
@@ -5803,6 +6485,14 @@
       {
         "label": "교회 · 경전 안내서: 라반, 놋쇠판의 보관자",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/laban-keeper-of-the-brass-plates?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/4?lang=kor"
       }
     ]
   },
@@ -5819,6 +6509,7 @@
       "레이맨"
     ],
     "summary": "리하이의 맏아들로, 니파이를 거스르다 레이맨인의 조상이 된 사람.",
+    "story": "리하이는 그에게 강을 닮아 끊임없이 모든 의의 근원으로 흘러들기를 바란다고 했으나, 그는 아버지를 거슬러 불평했다(니전 2:9, 11). 놋쇠판을 얻으러 갔을 때 제비 뽑혀 라반의 집에 들어갔다가 쫓겨났고, 동생들을 막대기로 치다가 천사의 꾸짖음을 들었다(니전 3:11–13, 28–29). 리하이의 시현에서 생명나무의 열매를 먹지 아니했고, 니파이를 죽이려 하다가 그가 떠난 뒤 저주를 받았다(니전 8:35; 니후 5:3–5, 21).",
     "eventIds": [
       "lehi-sons-brass-plates",
       "lehi-shazer",
@@ -5833,6 +6524,22 @@
       {
         "label": "교회 · 경전 안내서: 레이맨",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/laman?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이후서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/2-ne/5?lang=kor"
       }
     ]
   },
@@ -5849,6 +6556,7 @@
       "리하이"
     ],
     "summary": "모로나이 대장 아래에서 노아 성과 뮬레크 싸움을 이끈 사령관.",
+    "story": "제래헴나의 레이맨인 군대가 리플라 언덕을 지나 시돈 강을 건널 때, 언덕 남편에 매복해 있던 군대를 이끌고 나아가 그들의 후미를 에워쌌다(앨 43:35, 53). 레이맨인들은 그를 심히 두려워했고, 그는 모로나이가 싸운 대부분의 전투에서 모로나이와 함께한 모로나이와 같은 자로서 모든 니파이 백성에게 사랑을 받았다(앨 49:17; 53:2). 티앤쿰이 앰모론을 죽이고 죽임을 당하자 모로나이와 함께 심히 슬퍼했다(앨 62:37).",
     "eventIds": [
       "bom-hill-riplah",
       "bom-noah-fort",
@@ -5859,6 +6567,22 @@
       {
         "label": "교회 · 경전 안내서: 리하이, 니파이인 군대 사령관",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-nephite-military-commander?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 43장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/43?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 49장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/49?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 53장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/53?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 62장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/62?lang=kor"
       }
     ]
   },
@@ -5875,7 +6599,9 @@
       "리하이"
     ],
     "summary": "형 니파이와 함께 전도하다 옥에서 불에 둘러싸인 선교사.",
+    "story": "힐라맨의 막내아들로, 자라면서 주를 섬겼다(힐 3:21). 형 니파이가 판사직을 내어놓자 그도 남은 평생 동안 하나님의 말씀을 전파하기로 했으니, 이는 조상의 이름을 지어 준 부친 힐라맨의 말을 기억했기 때문이었다(힐 5:4–6). 의에 관해서는 형에게 조금도 뒤지지 않았고, 판사 치세 제칠십구년에는 니파이와 함께 매일 많은 계시를 받아 백성의 분쟁을 종식시켰다(힐 11:19, 23).",
     "eventIds": [
+      "bom-nephi-lehi-bountiful-preaching",
       "bom-lamanites-baptized-zarahemla",
       "bom-nephi-lehi-prison"
     ],
@@ -5886,6 +6612,18 @@
       {
         "label": "교회 · 경전 안내서: 리하이, 니파이인 선교사",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-nephite-missionary?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 5장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/5?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 힐라맨서 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/hel/11?lang=kor"
       }
     ]
   },
@@ -5900,6 +6638,7 @@
       "레뮤엘"
     ],
     "summary": "리하이의 둘째 아들로, 레이맨과 함께 니파이를 대적한 사람.",
+    "story": "리하이는 레뮤엘의 골짜기에서 그에게 그 골짜기를 닮아 굳건하고 변하지 않으며 흔들림 없이 주의 계명을 지키기를 바란다고 말했으나, 그는 레이맨과 함께 아버지를 거슬러 불평했다(니전 2:10–12). 놋쇠판을 얻지 못하자 레이맨의 말을 듣고 동생들을 막대기로 치다가 천사의 꾸짖음을 들었다(니전 3:28–29). 그의 후손인 레뮤엘인은 훗날 레이맨인 가운데 헤아려졌다(야곱 1:13–14).",
     "eventIds": [
       "lehi-sons-brass-plates",
       "lehi-shazer",
@@ -5913,6 +6652,18 @@
       {
         "label": "교회 · 경전 안내서: 레뮤엘",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lemuel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 니파이전서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/1-ne/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 야곱서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/jacob/1?lang=kor"
       }
     ]
   },
@@ -5928,6 +6679,7 @@
       "림하이 왕"
     ],
     "summary": "노아 왕의 아들로, 백성을 레이맨인의 속박에서 이끌어 낸 의로운 왕.",
+    "story": "노아 왕이 레이맨인 앞에서 도망할 때 사로잡힌 왕의 아들로, 부친의 죄악을 모르지 않았던 의인이었다(모사 19:16–17). 백성에게 왕국을 수여받으며 레이맨인의 왕에게 백성이 가진 모든 것의 절반을 조공으로 바치기로 맹세했다(모사 19:26). 레이맨인의 압제 아래 백성은 스스로 겸손하여 하나님께 부르짖었고, 암몬이 온 뒤 림하이는 하나님과 성약을 맺고 침례를 원했으나 권세를 지닌 자가 없어 그때를 미루었다(모사 21:13–14, 32–35).",
     "eventIds": [
       "bom-daughters-shemlon",
       "bom-land-of-bones",
@@ -5942,6 +6694,14 @@
       {
         "label": "교회 · 경전 안내서: 림하이",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/limhi?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/21?lang=kor"
       }
     ]
   },
@@ -5960,6 +6720,7 @@
       "니파이"
     ],
     "summary": "그리스도 탄생의 표적을 기도로 구하고 열두 제자가 된 선지자.",
+    "story": "아버지 니파이가 땅을 떠나면서 맏아들인 그에게 놋쇠판과 모든 기록을 맡겼고, 그는 이 백성의 기록을 이어 갔다(3니 1:2–3). 표적이 주어지던 날 종일 부르짖은 그에게 주의 음성이 “네 머리를 들고 기뻐하라”라고 하셨다(3니 1:12–13). 천사들이 매일 그에게 성역을 베풀었고, 그는 예수의 이름으로 귀신을 내쫓으며 돌에 맞아 죽은 형제를 일으켰다(3니 7:18–19). 열두 제자 중 맨 먼저 침례를 받고 나머지에게 침례를 주었다(3니 19:11–12).",
     "eventIds": [
       "bom-sign-of-birth",
       "bom-christ-appears-bountiful",
@@ -5969,6 +6730,18 @@
       {
         "label": "교회 · 경전 안내서: 니파이, 니파이의 아들",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/nephi-son-of-nephi-son-of-helaman?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 제 3 니파이 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/19?lang=kor"
       }
     ]
   },
@@ -5987,14 +6760,29 @@
       "노아"
     ],
     "summary": "아빈아다이를 불태워 죽이고 자신도 불에 타 죽은 사악한 왕.",
+    "story": "부친 지니프에게 나라를 넘겨받았으나 그 길로 행하지 않고, 많은 처와 첩을 두며 백성이 가진 모든 것의 오분의 일을 세금으로 거두었다(모사 11:1–3). 아빈아다이의 말을 두려워해 그를 놓으려 했으나 제사들의 참소에 노하여 그를 넘겨주었다(모사 17:11–12). 레이맨인들이 쳐들어오자 백성에게 아내와 자녀를 버려 두고 도망하라고 명했고, 돌아가지 말라는 그의 명령에 노한 백성의 손에 불에 타 죽었다(모사 19:11, 20).",
     "eventIds": [
+      "bom-noah-reign",
       "bom-abinadi",
+      "bom-gideon-tower",
       "bom-noah-death"
     ],
     "sources": [
       {
         "label": "교회 · 경전 안내서: 노아, 지니프의 아들",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/noah-son-of-zeniff?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 17장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/17?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/19?lang=kor"
       }
     ]
   },
@@ -6009,6 +6797,7 @@
       "페이호랜"
     ],
     "summary": "왕당파에 쫓겨났다가 모로나이와 함께 정부를 되찾은 대판사.",
+    "story": "니파이하의 아들로, 판사 치세 제이십사년 말에 부친의 자리를 이어 니파이 백성을 다스리기 시작했다(앨 50:39–40). 법률을 변경하려는 자들의 청원을 듣지 않아 분쟁이 일어났으나, 백성의 소리가 자유파를 지지하여 판사직을 유지했다(앨 51:2–7). 자기를 비난한 모로나이의 서한에 노하지 않고 “나 페이호랜은 권력을 추구하지 아니하며”라고 답했다(앨 61:9).",
     "eventIds": [
       "bom-pahoran-letter",
       "bom-pachus-defeated",
@@ -6018,6 +6807,18 @@
       {
         "label": "교회 · 경전 안내서: 페이호랜",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/pahoran?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 50장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/50?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 61장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/61?lang=kor"
       }
     ]
   },
@@ -6032,6 +6833,7 @@
       "티앤쿰"
     ],
     "summary": "모리앤톤을 막고 아맬리카이아와 앰모론을 죽인 니파이인 군 지도자.",
+    "story": "그의 병사들은 힘과 전쟁의 기술이 레이맨인들보다 뛰어난 출중한 전사들이었다(앨 51:31). 뮬레크 성을 탈환하라는 명을 받았으나 요새에 든 적을 이길 수 없음을 보고 물러났고, 이후 모로나이의 계책에 따라 소수의 병사로 레이맨인을 바닷가로 꾀어내어 모로나이가 그 성을 점령하게 했다(앨 52:16–17, 22–24). 그가 죽자 모로나이와 리하이는 자기 나라를 위하여 용맹히 싸운 진정한 자유의 벗을 잃고 심히 슬퍼했다(앨 62:37).",
     "eventIds": [
       "bom-morianton-stopped",
       "bom-city-of-mulek",
@@ -6042,6 +6844,18 @@
       {
         "label": "교회 · 경전 안내서: 티앤쿰",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/teancum?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 51장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/51?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 52장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/52?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 62장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/62?lang=kor"
       }
     ]
   },
@@ -6057,6 +6871,7 @@
       "율법사 지에즈롬"
     ],
     "summary": "앨마와 앰율레크에 맞서다 회개하고 침례를 받은 율법사.",
+    "story": "앰몬아이하 백성 가운데 가장 노련한 자들 중 하나로, 앨마와 앰율레크를 고소하는 일에 앞장섰다(앨 10:31). 앰율레크에게 지존자의 존재를 부인하면 은 여섯 온타이를 주겠다고 했으나, 그 속셈을 꿰뚫은 앰율레크에게 책망을 받았다(앨 11:22–25). 자기 죄를 깨닫고 두 사람을 변호하다 쫓겨났고, 사이돔에서 뜨거운 열로 병들어 누웠다가 앨마의 간구로 벌떡 일어나 걸었다(앨 14:6–7; 15:3, 10–11).",
     "eventIds": [
       "bom-ammonihah",
       "bom-land-of-sidom",
@@ -6069,6 +6884,22 @@
       {
         "label": "교회 · 경전 안내서: 지에즈롬",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zeezrom?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/10?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 11장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/11?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 앨마서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/15?lang=kor"
       }
     ]
   },
@@ -6083,9 +6914,11 @@
       "지니프"
     ],
     "summary": "니파이 땅으로 돌아가 왕이 되어 백성을 의롭게 다스린 사람.",
+    "story": "레이맨인들 가운데 정탐으로 보냄을 받았으나 그들 가운데 선한 바를 보고 멸망당하지 않기를 바라 지도자와 다투었고, 그 다툼으로 군대의 대다수가 광야에서 멸절되었다(모사 9:1–2). 조상들의 땅을 상속하려는 열의로 다시 사람들을 모아 올라가 레이맨 왕과 언약을 맺었으나, 그것은 그의 백성을 속박으로 끌어들이려는 레이맨 왕의 간교함이었다(모사 9:3, 6, 10). 늙어서는 아들 노아에게 나라를 넘겨주었다(모사 10:22; 11:1).",
     "eventIds": [
       "bom-land-of-shilom",
-      "bom-zeniff-war"
+      "bom-zeniff-war",
+      "bom-noah-reign"
     ],
     "journeyIds": [
       "bom-zeniff-return"
@@ -6094,6 +6927,14 @@
       {
         "label": "교회 · 경전 안내서: 지니프",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zeniff?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 모사이야서 10장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/mosiah/10?lang=kor"
       }
     ]
   },
@@ -6162,6 +7003,7 @@
     "story": "가나의 조셉 윌리엄 빌리 존슨은 친구 프랭크 멘사에게서 받은 몰몬경과 교회 서적을 읽고 회복된 복음을 확신했다. 그는 수출입 업계의 일을 그만두고 케이프코스트로 옮겨 교구를 세웠고, 1972년 무렵 그의 교구들에는 수백 명의 충실한 회원이 있었다. 1978년 6월 그는 BBC 라디오에서 교회의 모든 합당한 남성이 인종과 관계없이 신권을 받을 수 있다는 소식을 듣고 기뻐 울었다. 그해 12월 9일 첫 125명과 함께 침례를 받았고, 이튿날 조직된 케이프코스트 지부의 회장이 되었다.",
     "eventIds": [
       "dc-cape-coast",
+      "dc-cocoa-shed-church-1972",
       "dc-ghana-first-baptisms-1978"
     ],
     "sources": [
@@ -6200,7 +7042,9 @@
     "summary": "크룩트 강 전투에서 숨진, 회복된 교회의 첫 순교자 사도.",
     "story": "데이비드 더블류 패튼은 이 경륜의 시대에 택함받은 첫 십이사도 정원회의 일원이었다. 1838년 4월 파웨스트에서 받은 계시는 그에게 일을 정리하고 이듬해 봄 다른 사도들과 함께 사명을 수행하라고 했다. 그해 10월 그는 찰스 리치와 함께 포로로 잡힌 성도들을 구하려 구조대를 꾸려 크룩트 강에서 미주리 민병대와 맞섰고, 이 전투에서 총에 맞아 숨졌다. 경전 안내서는 그를 회복된 교회의 첫 번째 순교자로 소개하며, 1841년의 계시는 주께서 그를 맞아들이셨다고 말한다.",
     "eventIds": [
+      "twelve-organized-1835",
       "dc-section-114",
+      "dc-patten-gallatin-1838",
       "dc-crooked-river-battle"
     ],
     "sources": [
@@ -6219,6 +7063,10 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 1권 35장 “아름다운 곳”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/35-a-beautiful-place?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 십이사도 정원회",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/quorum-of-the-twelve?lang=kor"
       }
     ]
   },
@@ -6416,6 +7264,8 @@
     "summary": "동독의 성도들을 이끌고 프라이베르크 성전 회장이 된 지도자.",
     "story": "동독 출신 선교사 헨리 부르크하트는 젊은 시절 튀링겐에서 지방부 회장으로 봉사했고, 동독 선교부 회장단에 부름받은 뒤 비밀경찰의 감시를 받았으며 스물일곱 살에는 서베를린에 다녀오다 체포되기도 했다. 1961년 베를린 장벽이 세워져 서독과의 연락이 끊긴 뒤에도 동독의 교회를 지키려 애썼다. 1968년 괴를리츠 대회에 토마스 에스 몬슨 장로가 찾아온 뒤 드레스덴 선교부 회장으로 부름받았고, 보좌들과 함께 금식하고 기도한 끝에 성전 부지로 프라이베르크를 택했다. 1985년 프라이베르크 성전이 헌납되자 그 성전의 회장이 되었다.",
     "eventIds": [
+      "dc-burkhardt-berlin-1952",
+      "dc-burkhardt-swiss-temple-1955",
       "dc-monson-gorlitz-1968",
       "dc-freiberg-temple-1985"
     ],
@@ -6468,7 +7318,8 @@
     "story": "마우이섬의 판사였던 조너선 나펠라는 1851년 3월 조지 큐 캐넌을 집에 맞아들였고, 열 달 동안 선교사들에게 음식과 잠자리를 내준 끝에 1852년 1월 5일 침례를 받았다. 그는 캐넌이 하와이어를 배우도록 돕고 함께 몰몬경을 하와이어로 번역했으며, 라나이섬에서 성도들이 집합할 땅을 고르고 확보하는 일을 도왔다. 1869년 유타에서 하와이 성도로서는 처음으로 자신의 성전 의식과 조상을 위한 대리 의식을 받았다. 나병에 걸린 아내 키티와 함께 몰로카이섬에서 지내며 그곳 지부를 감리하다가 1879년 아내가 죽기 2주 전에 세상을 떠났다.",
     "eventIds": [
       "dc-napela-wailuku",
-      "dc-lanai-palawai"
+      "dc-lanai-palawai",
+      "dc-napela-kalaupapa"
     ],
     "sources": [
       {

@@ -2927,6 +2927,24 @@
     ]
   },
   {
+    "id": "dc-cocoa-shed-church-1972",
+    "placeId": "cape-coast",
+    "collection": "history",
+    "year": [
+      1972,
+      1972
+    ],
+    "title": "케이프코스트의 “카카오 창고 교회”",
+    "text": "1972년 초 빌리 존슨의 교구들이 크게 성장하자, 그는 한때 카카오 씨를 저장하던 오래된 건물을 찾아내 두 입구 사이에 “예수 그리스도 후기 성도 교회(몰몬)”라고 적은 표지판을 걸었다. 주변 사람들은 그들을 “카카오 창고 교회”라고 조롱했으나, 늘어나는 신도들은 지붕에 구멍이 나 실내에서 우산을 써야 할 때에도 그곳에 일주일에 세 번씩 모여 예배했다(「성도들」 4권 13장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 13장 “불멸의 지식”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/13-an-undying-knowledge?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-zelph-mound",
     "placeId": "zelph-mound-il",
     "collection": "history",
@@ -7601,6 +7619,24 @@
     ]
   },
   {
+    "id": "dc-patten-gallatin-1838",
+    "placeId": "gallatin-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "데이비드 더블류 패튼의 갤러틴 습격",
+    "text": "1838년 10월 폭도들에게 쫓겨난 피난민들이 아담-온다이-아만으로 몰려들자, 교회와 민병대 지도자들은 적들을 돕는 인근 정착지들을 습격하기로 했다. 10월 18일 아침 데이비드 더블류 패튼은 100명의 무장 병력을 이끌고 아담-온다이-아만을 떠나 이미 텅 빈 갤러틴에 이르렀고, 일행은 피난 온 성도들에게 줄 물품을 상점과 집에서 가져간 뒤 건물에 불을 질렀다. 이 급습은 주 정부가 교회에 등을 돌리는 빌미가 될 것이라는 우려를 낳았다(「성도들」 1권 29장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-section-117",
     "placeId": "far-west-mo",
     "collection": "history",
@@ -7957,7 +7993,7 @@
       1835
     ],
     "title": "십이사도 정원회의 조직",
-    "text": "1835년 2월 14일 조셉 스미스는 커틀랜드에서 시온 진영에 참가했던 사람들을 위한 모임을 열었다. 이 모임에서 몰몬경의 세 증인이 조셉 스미스와 상의하여 브리검 영, 히버 시 킴볼, 올슨 하이드, 팔리 피 프랫 등 열두 사람을 사도로 선임했다.",
+    "text": "1835년 2월 14일 조셉 스미스는 커틀랜드에서 시온 진영에 참가했던 사람들을 위한 모임을 열었다. 이 모임에서 몰몬경의 세 증인이 조셉 스미스와 상의하여 브리검 영, 히버 시 킴볼, 올슨 하이드, 팔리 피 프랫 등 열두 사람을 사도로 선임했다. 이때 선임된 사도 가운데에는 크룩트 강 전투에서 숨진 데이비드 더블류 패튼도 있었다.",
     "refs": [],
     "sources": [
       {
@@ -11924,6 +11960,24 @@
     ]
   },
   {
+    "id": "dc-napela-kalaupapa",
+    "placeId": "kalaupapa-hi",
+    "collection": "history",
+    "year": [
+      1871,
+      1879
+    ],
+    "title": "몰로카이 나병 환자 마을의 조너선 나펠라",
+    "text": "1871년 아내 키티가 나병에 걸리자, 하와이 각 섬의 선교사들을 감독하던 조너선 나펠라는 정부가 나병 환자들을 격리한 몰로카이섬에서 아내와 함께 지내기로 했다. 그는 그 마을에서 가톨릭 사제 다미엥 신부와 함께 일하며 “가장 친한 친구”가 되었고, 두 사람 모두 그곳에서 봉사하다 나병에 걸렸다. 나펠라는 몰로카이의 후기 성도 지부를 감리하다가 1879년 아내가 죽기 2주 전에 세상을 떠났다(교회 역사 주제 「조너선 나펠라」).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 조너선 나펠라",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/jonathan-napela?lang=kor"
+      }
+    ]
+  },
+  {
     "id": "dc-parley-pratt-death",
     "placeId": "arkansas",
     "collection": "history",
@@ -13267,6 +13321,42 @@
       {
         "label": "교회 · 경전 안내서: 아담",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/adam?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-burkhardt-berlin-1952",
+    "placeId": "berlin",
+    "collection": "history",
+    "year": [
+      1952,
+      1952
+    ],
+    "title": "베를린에서 선교부 회장단 보좌로 부름받은 헨리 부르크하트",
+    "text": "1952년 6월 27일 데이비드 오 맥케이 회장은 분단된 독일의 양쪽 성도들이 함께 만날 수 있던 베를린에 도착했고, 동독 선교부 회장 아서 글로스와 함께 튀링겐 지방부 회장 헨리 부르크하트를 만났다. 선지자가 “선교부 회장단의 보좌로 기꺼이 봉사하시겠습니까?”라고 묻자, 수줍음 많은 젊은이였던 헨리는 그 부름을 받아들였다. 그는 선교부 회장단의 유일한 동독인 보좌로서 사실상 동독의 60개가 넘는 지부를 감리하게 되었다(「성도들」 3권 36장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 3권 36장 “기도하는 마음으로 신중하게”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/36-carefully-and-prayerfully?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "dc-burkhardt-swiss-temple-1955",
+    "placeId": "bern-ch",
+    "collection": "history",
+    "year": [
+      1955,
+      1955
+    ],
+    "title": "스위스 성전에서 인봉된 헨리와 잉아 부르크하트",
+    "text": "1955년 11월 헨리 부르크하트와 아내 잉아는 스위스 성전에서 인봉되었다. 동독으로 돌아온 두 사람은 종교인에 대한 정부의 많은 제한을 받아들였는데, 동독에는 외국인 선교사나 지도자가 없었고 헨리는 솔트레이크시티의 교회 역원들과 직접 연락할 수도 없었다(「성도들」 4권 3장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 3장 “훌륭하게 싸우고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/03-a-good-fight?lang=kor"
       }
     ]
   }
