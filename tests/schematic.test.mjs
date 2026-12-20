@@ -254,3 +254,28 @@ test('the land northward has no drawn end: its sides run up under a fade (owner 
   assert.ok(sch.nodes.every(n => n.y > fade.from), 'every place is below the fade');
   assert.ok(readFileSync(new URL('../js/ui/schematic/plate.js', import.meta.url), 'utf8').includes('northFade'));
 });
+
+test('the land southward is closed by a coast of unknown shape: dashed, no water lines (owner 2026-12-20)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const sch = JSON.parse(readFileSync(new URL('../data/schematic/bom.json', import.meta.url), 'utf8'))[0];
+  const sc = sch.shapes.southCoast;
+  assert.ok(sc && Number.isFinite(sc.from) && /앨 22:32/.test(sc.note), 'south coast settings with its verse');
+  const bottom = Math.max(...sch.shapes.land.map(p => p[1]));
+  assert.ok(bottom > sc.from + 8, 'the land closes south of where the dashed coast begins');
+  assert.ok(sch.nodes.every(n => n.y < sc.from), 'every place lies north of it');
+  // not a straight edge: the southern coast points spread over several grid units of y
+  const south = sch.shapes.land.filter(p => p[1] > sc.from);
+  assert.ok(Math.max(...south.map(p => p[1])) - Math.min(...south.map(p => p[1])) > 8);
+  assert.ok(readFileSync(new URL('../js/ui/schematic/plate.js', import.meta.url), 'utf8').includes('southCoast'));
+});
+
+test('plateSpan: the plate is fitted from y 0 down to the closed south coast, so that coast is on screen', async () => {
+  const { readFileSync } = await import('node:fs');
+  const { plateSpan } = await import('../js/core/schematic.js');
+  const sch = JSON.parse(readFileSync(new URL('../data/schematic/bom.json', import.meta.url), 'utf8'))[0];
+  const bottom = Math.max(...sch.shapes.land.map(p => p[1]));
+  const [y0, y1] = plateSpan(sch);
+  assert.equal(y0, 0);
+  assert.ok(y1 >= bottom && y1 <= bottom + 3, `${y1} vs coast ${bottom}`);
+  assert.deepEqual(plateSpan({ shapes: { land: [[0, 0], [10, 90]] } }), [0, 100], 'never under the grid');
+});

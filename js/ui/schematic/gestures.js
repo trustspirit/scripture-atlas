@@ -53,7 +53,7 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
     // trackpad pinch arrives as ctrl+wheel with small deltas; a mouse wheel notch is ~100
     const dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY;
     const f = Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.0022));
-    if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(camera.view, -e.deltaX, 0), S.area.base, S.area.free, { slack: PAN_SLACK })); return; }
+    if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(camera.view, -e.deltaX, 0), S.area.span, S.area.free, { slack: PAN_SLACK })); return; }
     camera.stop();
     setView(zoomAbout(camera.view, f, local(e)));
   }, { passive: false });
@@ -79,7 +79,7 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
       const [x, y, d] = mid();
       const f = gesture.d ? d / gesture.d : 1;
       const z = zoomAbout(gesture.view, f, [gesture.x, gesture.y]);
-      setView(clampView(panBy(z, x - gesture.x, y - gesture.y), S.area.base, S.area.free, { slack: PAN_SLACK }));
+      setView(clampView(panBy(z, x - gesture.x, y - gesture.y), S.area.span, S.area.free, { slack: PAN_SLACK }));
       dragged = true;
       camera.takeOver();
       return;
@@ -89,7 +89,7 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
     if (!gesture.moved) { gesture.moved = true; svg.setPointerCapture(e.pointerId); }
     dragged = true;
     camera.takeOver();
-    setView(clampView(panBy(gesture.view, x - gesture.x, y - gesture.y), S.area.base, S.area.free, { slack: PAN_SLACK }));
+    setView(clampView(panBy(gesture.view, x - gesture.x, y - gesture.y), S.area.span, S.area.free, { slack: PAN_SLACK }));
   });
   const pointerEnd = (e) => {
     if (!pts.has(e.pointerId)) return;

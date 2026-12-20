@@ -252,7 +252,17 @@ export const phoneCaption = ({ introShown, placeOpen }) => !introShown || placeO
 
 /**
  * The plate's relief image (scripts/build-relief.mjs draws it from the text's heights): `box` is the grid area it
- * covers [x0, y0, x1, y1] (the land reaches y −12.5…112), `pxPerUnit` its pixels per grid unit of y, `aspect` the
+ * covers [x0, y0, x1, y1] (the land runs north under a fade and closes at about y 122), `pxPerUnit` its pixels per grid unit of y, `aspect` the
  * plate's x stretch (js/ui/schematic/layout.js ASPECT), `ink` its grey, `strength` and `zFactor` the shading.
  */
-export const RELIEF = Object.freeze({ file: 'data/schematic/bom-relief.png', box: [0, -15, 100, 115], pxPerUnit: 9, aspect: 1.1, ink: 92, strength: 3.2, zFactor: 1.6 });
+export const RELIEF = Object.freeze({ file: 'data/schematic/bom-relief.png', box: [0, -15, 100, 126], pxPerUnit: 9, aspect: 1.1, ink: 92, strength: 3.2, zFactor: 1.6 });
+
+/**
+ * The grid rows [y0, y1] the plate is fitted to (js/ui/schematic/layout.js computeArea): the grid's 0 at the top
+ * (the land northward fades out above it) down to the closed south coast and a little sea, never less than 0–100.
+ */
+export function plateSpan(sch) {
+  const land = (sch && sch.shapes && sch.shapes.land) || [];
+  const bottom = land.length ? Math.max(...land.map(p => p[1])) : 100;
+  return [0, Math.max(100, bottom + 2)];
+}

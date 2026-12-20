@@ -27,7 +27,7 @@ export function createCamera({ area, render }) {
     const A = area();
     if (!A) { view = { ...target }; return; }
     const from = { ...view };
-    heading = clampView(target, A.base, A.free);
+    heading = clampView(target, A.span || A.base, A.free);
     if (reducedMotion() || ms <= 0) { setView(heading); return; }
     const t0 = performance.now();
     const tick = (now) => {
@@ -57,16 +57,17 @@ export function createCamera({ area, render }) {
     },
     /**
      * A new layout (base plate box, free area): a followed journey is fitted again when the free area
-     * changed under it (the sheet settling, banners, the player); then the view is clamped. Returns it.
+     * changed under it (the sheet settling, banners, the player); then the view is clamped to `span` (the fitted
+     * plate rows, layout.js). Returns it.
      */
-    settle(base, free, key, fitView) {
+    settle(base, free, key, fitView, span = base) {
       if (following && fitted && fitted.key !== null && key !== fitted.key) {
         fitted.key = key;
         const to = fitView(fitted.box, fitted.max, base, free);
         if (raf) heading = to; else view = to;
       }
       // a hand pan's slack is kept (a re-layout does not snap the plate back to its edge)
-      view = clampView(view, base, free, { slack: PAN_SLACK });
+      view = clampView(view, span, free, { slack: PAN_SLACK });
       return view;
     },
     /** The plate folded away: it unfolds at 1× next time. */

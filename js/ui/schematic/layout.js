@@ -2,7 +2,7 @@
 // titles and duration tags beside their legs, place names on their clearest side, relation markers, the
 // landfall label and chip, and the HTML overlays (heading, exit, zoom, caption, legend, banners).
 import { fitGrid as fitGridBox } from '../../core/zoom.js';
-import { phoneCaption } from '../../core/schematic.js';
+import { phoneCaption, plateSpan } from '../../core/schematic.js';
 import { isMobile } from '../../env.js';
 import { mapPadding } from '../layout.js';
 import { fmt, plane } from './svg.js';
@@ -77,19 +77,22 @@ export function createLayout(S, { legScreen, camera }) {
     if (FB - FT < 120) FB = FT + 120;
     if (FR - FL < 120) FR = FL + 120;
     const FW = FR - FL, FH = FB - FT;
-    // whole plate: largest ASPECT-shaped box that fits, centred
-    const h = Math.min(FH, FW / ASPECT);
-    let ux = (h * ASPECT) / 100, uy = h / 100;
-    let L = FL + (FW - h * ASPECT) / 2, T = FT + (FH - h) / 2;
+    // whole plate: largest ASPECT-shaped box that fits, centred. It is fitted to the rows of plateSpan (the grid's
+    // 0–100 and on down to the closed south coast, core/schematic.js), so that coast is on screen; `base` stays the
+    // grid's 0–100 box (every X/Y goes through it) and `span` the fitted one (the pan limits)
+    const [sy0, sy1] = plateSpan(S.sch);
+    const uy = Math.min(FH / (sy1 - sy0), FW / ASPECT / 100), ux = uy * ASPECT;
+    const L = FL + (FW - 100 * ux) / 2, T = FT + (FH - (sy1 - sy0) * uy) / 2 - sy0 * uy;
     const base = { L, T, R: L + 100 * ux, B: T + 100 * uy };
+    const span = { L, T: T + sy0 * uy, R: base.R, B: T + sy1 * uy };
     const free = { L: FL, T: FT, R: FR, B: FB };
     // A played journey stays fitted while the free area changes under it (the sheet settling on
     // another snap, banners, the player): fit the same grid box again rather than keep the old pan.
-    const view = camera.settle(base, free, areaKey(base, free), gridFitView);
+    const view = camera.settle(base, free, areaKey(base, free), gridFitView, span);
     const k = view.k;
     return {
       L: k * base.L + view.tx, R: k * base.R + view.tx, T: k * base.T + view.ty, B: k * base.B + view.ty,
-      W, H, m, pad, k, base, free, zoomed: k > 1.01, zoomRow, narrowSide,
+      W, H, m, pad, k, base, span, free, zoomed: k > 1.01, zoomRow, narrowSide,
       // compact: drawn as on a phone (its lettering positions, sizes and short names) — phones, and a plate
       // fitted under ~480px wide (a tablet held upright, review 43b M-3: region names ran into each other).
       // By the 1× fit, so zooming never moves the lettering. lite: fewer words, until zoomed in.

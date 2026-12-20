@@ -35,7 +35,15 @@ export function createPlate(S) {
         s('path', { d: landD, ...thin, stroke: PLATE.water, 'stroke-width': off * 2 - w }),
       ];
       const [rx0, ry0, rx1, ry1] = RELIEF.box;
-      const defs = s('defs', {}, [s('clipPath', { id: 'sch-groundclip' }, [s('path', { d: landD })])]);
+      const sc = sch.shapes.southCoast;
+      // the land southward is closed (Alma 22:32: nearly surrounded by water), but where and how its south coast runs
+      // the text does not say: south of sc.from the coast is dashed and has no water lines (owner 2026-12-20)
+      const span = { x: X0(-60), width: X0(160) - X0(-60) };
+      const defs = s('defs', {}, [
+        s('clipPath', { id: 'sch-groundclip' }, [s('path', { d: landD })]),
+        s('clipPath', { id: 'sch-known' }, [s('rect', { ...span, y: Y0(-80), height: Y0(sc ? sc.from : 200) - Y0(-80) })]),
+        s('clipPath', { id: 'sch-unknown' }, [s('rect', { ...span, y: Y0(sc ? sc.from : 200), height: Y0(220) - Y0(sc ? sc.from : 200) })]),
+      ]);
       // the fade: the flat sea colour laid over the land's north end, clear at nf.from, whole at nf.to (a mask did the
       // same at many times the cost: the zoomed plate's whole mask buffer on every frame)
       if (nf) {
@@ -45,10 +53,11 @@ export function createPlate(S) {
       }
       const top = Math.min(...sch.shapes.land.map(p => p[1])) - 6;
       const g = s('g', { class: 'sch-ground', 'aria-hidden': 'true' }, [defs,
-        ...ring(9, 0.6, 0.35), ...ring(4, 0.7, 0.6),
+        s('g', { 'clip-path': 'url(#sch-known)' }, [...ring(9, 0.6, 0.35), ...ring(4, 0.7, 0.6)]),
         s('path', { d: landD, fill: PLATE.land }),
         s('image', { href: RELIEF.file, x: X0(rx0), y: Y0(ry0), width: X0(rx1) - X0(rx0), height: Y0(ry1) - Y0(ry0), preserveAspectRatio: 'none', 'clip-path': 'url(#sch-groundclip)', opacity: 0.85 }),
-        s('path', { d: landD, ...thin, stroke: PLATE.coast, 'stroke-width': 1, 'stroke-opacity': 0.9 }),
+        s('path', { d: landD, ...thin, stroke: PLATE.coast, 'stroke-width': 1, 'stroke-opacity': 0.9, 'clip-path': 'url(#sch-known)' }),
+        s('path', { d: landD, ...thin, stroke: PLATE.coast, 'stroke-width': 1.2, 'stroke-opacity': 0.8, 'stroke-dasharray': '5 4', 'clip-path': 'url(#sch-unknown)' }),
         nf ? s('rect', { x: X0(-20), y: Y0(top), width: X0(120) - X0(-20), height: Y0(nf.from) - Y0(top), fill: 'url(#sch-nfade-g)' }) : null,
       ]);
       ground = { key, g };
@@ -74,7 +83,14 @@ export function createPlate(S) {
     ]);
     const nf = sch.shapes.northFade;
     g.append(defs);
-    if (nf && nf.note) {
+    // the two notes on what the text leaves open: with the full lettering, or once zoomed in (a small plate keeps them
+    // off its edges, where the explainer and the heading sit; the legend's dashed line says it meanwhile)
+    const notes = !A.lite || A.k >= 1.5;
+    const sc = sch.shapes.southCoast;
+    if (sc && sc.note && notes) {
+      g.append(s('text', { x: X(50), y: Y(sc.from + 11), 'text-anchor': 'middle', 'font-size': A.c ? 11 : 12, fill: PLATE.coast, class: 'sch-lbl sch-scoast-note' }, [t(sc.note)]));
+    }
+    if (nf && nf.note && notes) {
       g.append(s('text', { x: X(50), y: Y((nf.from + nf.to) / 2), 'text-anchor': 'middle', 'font-size': 12, fill: PLATE.coast, class: 'sch-nfade-note' }, [t(nf.note)]));
     }
     // wilderness strip (앨 22:27)
