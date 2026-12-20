@@ -229,3 +229,16 @@ test('phoneCaption: on a phone the caption steps aside while the explainer says 
   assert.equal(phoneCaption({ introShown: true, placeOpen: true }), true, 'a card open hides the explainer (css): the caption says it');
   assert.equal(phoneCaption({ introShown: false, placeOpen: false }), true, 'the explainer closed: the caption stays');
 });
+
+test('the plate is drawn in the world map\'s colours, with its relief image precached (owner 2026-12-20)', async () => {
+  const { readFileSync, statSync } = await import('node:fs');
+  const { COLORS } = await import('../js/map/style.js');
+  const { RELIEF } = await import('../js/core/schematic.js');
+  const { precacheList } = await import('../scripts/lib/precache.mjs');
+  const svg = readFileSync(new URL('../js/ui/schematic/svg.js', import.meta.url), 'utf8');
+  for (const k of ['land', 'water', 'waterLine', 'coast', 'waterway']) assert.ok(svg.includes(`'${COLORS[k]}'`), `${k} ${COLORS[k]} in svg.js`);
+  const root = new URL('..', import.meta.url);
+  assert.ok(statSync(new URL(RELIEF.file, root)).size < 200 * 1024, 'relief under 200 KB');
+  assert.ok(precacheList(root.pathname).local.includes(RELIEF.file), 'relief precached');
+  assert.ok(readFileSync(new URL('../js/ui/schematic/plate.js', import.meta.url), 'utf8').includes('RELIEF.file'));
+});

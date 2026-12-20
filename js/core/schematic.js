@@ -249,3 +249,10 @@ export function planarFootprints(coords, spacing) {
  * only when the explainer is not (closed for good, or hidden by css while a place card is open) — owner 2026-12-20.
  */
 export const phoneCaption = ({ introShown, placeOpen }) => !introShown || placeOpen;
+
+/**
+ * The plate's relief image (scripts/build-relief.mjs draws it from the text's heights): `box` is the grid area it
+ * covers [x0, y0, x1, y1] (the land reaches y −12.5…112), `pxPerUnit` its pixels per grid unit of y, `aspect` the
+ * plate's x stretch (js/ui/schematic/layout.js ASPECT), `ink` its grey, `strength` and `zFactor` the shading.
+ */
+export const RELIEF = Object.freeze({ file: 'data/schematic/bom-relief.png', box: [0, -15, 100, 115], pxPerUnit: 9, aspect: 1.1, ink: 92, strength: 3.2, zFactor: 1.6 });

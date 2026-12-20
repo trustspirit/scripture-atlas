@@ -1,11 +1,11 @@
 // The static plate: sea, land, the wilderness strip, highlands, lettering and the river; the place
 // nodes and their names; landfalls; the numbered relations of a chosen place; the legend and the
 // 높낮이 inset.
-import { relationsOf, refUrl } from '../../core/schematic.js';
+import { relationsOf, refUrl, RELIEF } from '../../core/schematic.js';
 import { smoothPath } from '../../core/path.js';
 import { templePath } from '../../core/glyphs.js';
 import { el } from '../dom.js';
-import { s, t, tspan, fmt, dOf, closedCurve, plane, BOM, SEA, LAND_FILL } from './svg.js';
+import { s, t, tspan, fmt, dOf, closedCurve, plane, BOM, SEA, PLATE } from './svg.js';
 
 /** Plate layers drawn from the view state `S` (schematic.js). */
 export function createPlate(S) {
@@ -16,25 +16,28 @@ export function createPlate(S) {
   function drawBase() {
     const A = S.area;
     const g = s('g', { class: 'sch-base', 'aria-hidden': 'true' });
-    const sc = A.c ? 0.8 : 1;
     const rfs = A.c ? 11 : 13;
     const landPts = closedCurve(sch.shapes.land).map(P);
     const landD = dOf(landPts, true);
     const defs = s('defs', {}, [
-      s('pattern', { id: 'sch-wv', width: 34, height: 18, patternUnits: 'userSpaceOnUse' }, [
-        s('path', { d: 'M2 6 q4 -3 8 0 t8 0', stroke: '#B9CAD4', fill: 'none', 'stroke-width': 1 }),
-        s('path', { d: 'M19 15 q4 -3 8 0', stroke: '#B9CAD4', fill: 'none', 'stroke-width': 1 }),
-      ]),
       s('pattern', { id: 'sch-stp', width: 7, height: 7, patternUnits: 'userSpaceOnUse' }, [
         s('circle', { cx: 1.5, cy: 1.5, r: 0.9, fill: '#86867E' }), s('circle', { cx: 5, cy: 4.8, r: 0.7, fill: '#86867E' }),
       ]),
       s('clipPath', { id: 'sch-landclip' }, [s('path', { d: landD })]),
     ]);
+    // as the world map (js/map/style.js): flat pale seas with two faint water lines along the coast, white
+    // paper land under a light relief (scripts/build-relief.mjs: the text's ups and downs), a thin blue-grey coast
+    const ring = (off, w, op) => [
+      s('path', { d: landD, fill: 'none', stroke: PLATE.waterLine, 'stroke-width': off * 2 + w, 'stroke-opacity': op, 'stroke-linejoin': 'round' }),
+      s('path', { d: landD, fill: 'none', stroke: PLATE.water, 'stroke-width': off * 2 - w, 'stroke-linejoin': 'round' }),
+    ];
+    const [rx0, ry0, rx1, ry1] = RELIEF.box;
     g.append(defs,
-      s('rect', { x: 0, y: 0, width: A.W, height: A.H, fill: '#DCE6EC' }),
-      s('rect', { x: 0, y: 0, width: A.W, height: A.H, fill: 'url(#sch-wv)' }),
-      s('path', { d: landD, fill: 'none', stroke: '#C6D4DC', 'stroke-width': 9, 'stroke-linejoin': 'round' }),
-      s('path', { d: landD, fill: LAND_FILL, stroke: '#555', 'stroke-width': 1.3, 'stroke-linejoin': 'round' }));
+      s('rect', { x: 0, y: 0, width: A.W, height: A.H, fill: PLATE.water }),
+      ...ring(9, 0.6, 0.35), ...ring(4, 0.7, 0.6),
+      s('path', { d: landD, fill: PLATE.land }),
+      s('image', { href: RELIEF.file, x: X(rx0), y: Y(ry0), width: X(rx1) - X(rx0), height: Y(ry1) - Y(ry0), preserveAspectRatio: 'none', 'clip-path': 'url(#sch-landclip)', opacity: 0.85 }),
+      s('path', { d: landD, fill: 'none', stroke: PLATE.coast, 'stroke-width': 1, 'stroke-opacity': 0.9, 'stroke-linejoin': 'round' }));
     // wilderness strip (앨 22:27)
     const st = sch.shapes.strip;
     const tp = smoothPath(st.top, 10).map(P);
@@ -44,15 +47,6 @@ export function createPlate(S) {
       s('path', { d: dOf(tp), fill: 'none', stroke: '#777', 'stroke-dasharray': '1 3' }),
       s('path', { d: dOf(bp), fill: 'none', stroke: '#777', 'stroke-dasharray': '1 3' }),
     ]));
-    // highland glyphs (‘올라가다’) and a few trees — decoration only
-    for (const [x, y, k = 1] of sch.shapes.highlands || []) {
-      const cx = X(x), cy = Y(y), w = 9 * k * sc, h = 8 * k * sc;
-      g.append(s('path', { d: `M${cx - w} ${cy + h * 0.5} L${cx} ${cy - h} L${cx + w} ${cy + h * 0.5}`, fill: LAND_FILL, stroke: '#555', 'stroke-width': 1.2, 'stroke-linejoin': 'round' }),
-        s('path', { d: `M${cx + w * 0.25} ${cy - h * 0.45} l${w * 0.3} ${h * 0.55} M${cx + w * 0.5} ${cy - h * 0.1} l${w * 0.3} ${h * 0.45}`, stroke: '#555', 'stroke-width': 0.9 }));
-    }
-    for (const [x, y] of sch.shapes.trees || []) {
-      g.append(s('path', { d: `M${X(x)} ${Y(y) + 5 * sc} v-4`, stroke: '#555' }), s('circle', { cx: X(x), cy: Y(y) - 2 * sc, r: 3.6 * sc, fill: LAND_FILL, stroke: '#555' }));
-    }
     // lettering: regions, strip, seas, neck
     for (const lb of sch.labels || []) {
       const refs = (lb.refs || []).join('; ');
@@ -120,7 +114,7 @@ export function createPlate(S) {
         s('rect', { x: -1.5, y: 1.5, width: 3, height: 4.5, fill: '#fff' }),
       ]);
       case 'hill': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-11 5 Q-4 -9 0 -8 Q5 -8 11 5 Z', fill: '#E1DFD8', stroke: '#555', 'stroke-width': 1.2, 'stroke-dasharray': dash, opacity: op });
-      case 'water': return s('ellipse', { cx, cy, rx: 10 * k, ry: 4.8 * k, fill: '#DCE6EC', stroke: SEA, 'stroke-width': 1.3, 'stroke-dasharray': dash, opacity: op });
+      case 'water': return s('ellipse', { cx, cy, rx: 10 * k, ry: 4.8 * k, fill: PLATE.water, stroke: PLATE.coast, 'stroke-width': 1, 'stroke-dasharray': dash, opacity: op });
       case 'valley': return s('path', { transform: `translate(${cx} ${cy}) scale(${k})`, d: 'M-10 -4 Q-4 -3 0 4 Q4 -3 10 -4', fill: 'none', stroke: '#555', 'stroke-width': 1.4, 'stroke-dasharray': dash, opacity: op });
       // the atlas's own temple symbol (js/core/glyphs.js): a building with one spire, the door cut out
       case 'temple': return s('path', { transform: `translate(${cx} ${cy}) scale(${k * 1.15})`, d: templePath(), fill: BOM, 'fill-rule': 'evenodd', stroke: '#111', 'stroke-width': 1, 'stroke-linejoin': 'round', opacity: op });
@@ -309,14 +303,15 @@ export function buildLegend(legend, inset, { footprints = false } = {}) {
     ...row(sv(26, 16, [s('path', { d: 'M-8 6 V-2 h2.5 v-2 h2 v2 h2 v-6 h3 v6 h2 v-2 h2 v2 h2.5 V6 Z', fill: BOM, stroke: '#111', 'stroke-width': 1.3 }), s('rect', { x: -1.5, y: 1.5, width: 3, height: 4.5, fill: '#fff' })], '-13 -8 26 16'), '성 (본문이 ‘성’이라 부르는 곳)'),
     ...row(sv(26, 14, [s('text', { x: 0, y: 11, 'font-size': 11, 'font-weight': 700, 'letter-spacing': 2, fill: '#444' }, [t('땅')])]), '땅 (자간을 벌린 이름)'),
     ...row(sv(26, 16, [s('path', { d: 'M-11 5 Q-4 -9 0 -8 Q5 -8 11 5 Z', fill: '#E1DFD8', stroke: '#555', 'stroke-width': 1.2 })], '-13 -9 26 16'), '언덕·산'),
-    ...row(sv(26, 14, [s('ellipse', { cx: 13, cy: 7, rx: 10, ry: 4.8, fill: '#DCE6EC', stroke: SEA, 'stroke-width': 1.3 })]), '물'),
+    ...row(sv(26, 14, [s('ellipse', { cx: 13, cy: 7, rx: 10, ry: 4.8, fill: PLATE.water, stroke: PLATE.coast, 'stroke-width': 1 })]), '물'),
     ...row(sv(26, 10, [s('path', { d: 'M1 5h24', stroke: BOM, 'stroke-width': 3.4, 'stroke-linecap': 'round', 'stroke-dasharray': '0.1 7' })]), '여정 경로'),
     ...(footprints ? row(sv(26, 12, [-1, 1].map((side, k) => s('g', { transform: `translate(${8 + k * 10} ${6 + side * 2.6}) rotate(90)` }, [
       s('ellipse', { cx: 0, cy: -1, rx: 1.7, ry: 2.6, fill: '#3B3B36' }), s('ellipse', { cx: 0, cy: 2.6, rx: 1.2, ry: 1.2, fill: '#3B3B36' }),
     ]))), '발자국 (본문이 행군했다고 한 길)') : []),
     ...row(sv(26, 8, [s('path', { d: 'M0 4h26', stroke: BOM, 'stroke-width': 2, 'stroke-dasharray': '5 4' })]), '해석에 따라 다름 · 위치 추정'),
     ...row(sv(26, 14, [s('rect', { x: 1, y: 2, width: 24, height: 10, fill: 'url(#sch-stp)', stroke: '#777', 'stroke-dasharray': '1 2' })]), '광야'),
-    ...row(sv(26, 14, [s('path', { d: 'M4 12 L13 3 L22 12', fill: 'none', stroke: '#555', 'stroke-width': 1.2 })]), '높은 땅 (‘올라가다’)'),
+    // a corner of the relief itself: the strip's ridge (scripts/build-relief.mjs)
+    ...row(sv(26, 14, [s('rect', { width: 26, height: 14, fill: PLATE.land }), s('image', { href: RELIEF.file, x: -150, y: -268, width: 330, height: 390, preserveAspectRatio: 'none' })]), '지형 음영 (본문의 ‘올라가다·내려오다’, 높이는 상대적)'),
   );
   const ref = (r) => el('a', { class: 'sch-ref', href: refUrl(r), target: '_blank', rel: 'noopener', text: r });
   inset.replaceChildren(

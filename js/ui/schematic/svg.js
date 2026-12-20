@@ -7,7 +7,9 @@ import { BOM_GREEN, TEXT_FONT } from '../../core/glyphs.js';
 export const BOM = BOM_GREEN;
 export const TODO = '#9A9A9A';
 export const SEA = '#4F6B7C';
-export const LAND_FILL = '#EEEDEA';
+// the world map's paper, seas and coasts (js/map/style.js COLORS; tests/schematic.test.mjs keeps them in step)
+export const PLATE = Object.freeze({ land: '#FBFBF8', water: '#E4ECF0', waterLine: '#AFC4D1', coast: '#5F8299', waterway: '#7FA3B8' });
+export const LAND_FILL = PLATE.land;
 export const PRINT_PX = 13; // footprint spacing on screen
 
 /** SVG element builder (js/ui/dom.js svgEl), short for the plate's many shapes. */
