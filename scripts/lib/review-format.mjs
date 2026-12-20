@@ -71,7 +71,7 @@ export function fmtPlace(p) {
   if (p.summary) out.push(`- 요약: ${p.summary}`);
   if (p.background) out.push(`- 배경: ${p.background}`);
   const photos = list(p.photos);
-  if (photos.length) out.push('- 사진:', ...photos.map(x => `  - ${x.file} / ${x.author} / ${x.license} / ${x.caption}`));
+  if (photos.length) out.push('- 사진:', ...photos.map(x => `  - ${x.file || x.url} / ${x.author || x.source} / ${x.license || '© IRI'} / ${x.caption}`));
   for (const extra of [fmtRelated(p.links), fmtVideos(p.videos), fmtSources(p.sources)]) if (extra) out.push(extra);
   return out.join('\n');
 }

@@ -53,7 +53,7 @@ const PHOTO_FILE = /^(?!(File|Image):)[^#?|[\]{}<>]+\.(jpe?g|png|tiff?|webp)$/i;
 export function isChurchPhoto(ph) {
   return isObj(ph) && ph.source === 'church' && typeof ph.url === 'string'
     && /^https:\/\/www\.churchofjesuschrist\.org\/imgs\/[a-z0-9]+\/full\/[^/]+\/0\/default$/.test(ph.url)
-    && typeof ph.page === 'string' && /^https:\/\/www\.churchofjesuschrist\.org\/temples\/details\//.test(ph.page) && isStr(ph.caption);
+    && typeof ph.page === 'string' && /^https:\/\/www\.churchofjesuschrist\.org\/(temples\/details|learn\/historic-sites)\//.test(ph.page) && isStr(ph.caption);
 }
 
 /** A photo record {file, author, license, caption} (places; data/temples.json too: tests/temples.test.mjs). */
@@ -62,12 +62,20 @@ export function isPhoto(ph) {
     && isStr(ph.author) && typeof ph.license === 'string' && PHOTO_LICENSE.test(ph.license) && isStr(ph.caption);
 }
 
+/** A Flickr photo under a free license (owner 2026-12-20: beyond Commons): {source, url, page, author, license, caption}. */
+export function isFlickrPhoto(ph) {
+  return isObj(ph) && ph.source === 'flickr' && typeof ph.url === 'string'
+    && /^https:\/\/live\.staticflickr\.com\/\d+\/\d+_[0-9a-f]+_b\.jpg$/.test(ph.url)
+    && typeof ph.page === 'string' && /^https:\/\/www\.flickr\.com\/photos\/[^/]+\/\d+\/$/.test(ph.page)
+    && isStr(ph.author) && typeof ph.license === 'string' && PHOTO_LICENSE.test(ph.license) && isStr(ph.caption);
+}
+
 function checkPhotos(errs, p) {
   if (p.photos === undefined) return;
   if (!Array.isArray(p.photos)) { errs.push(`invalid photos: ${p.id}`); return; }
   if (p.coord === null && p.photos.length) errs.push(`photo on unmapped place: ${p.id}`);
   p.photos.forEach((ph, i) => {
-    if (!isPhoto(ph)) errs.push(`invalid photo: ${p.id}#${i}`);
+    if (!isPhoto(ph) && !isChurchPhoto(ph) && !isFlickrPhoto(ph)) errs.push(`invalid photo: ${p.id}#${i}`);
   });
 }
 

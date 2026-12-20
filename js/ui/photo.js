@@ -1,4 +1,4 @@
-import { commonsInfoUrl, thumbFromInfo, commonsPageUrl, photoWidth, commonsDirectThumb, churchPhotoUrl, churchPhotoWidths } from '../core/commons.js';
+import { commonsInfoUrl, thumbFromInfo, commonsPageUrl, photoWidth, commonsDirectThumb, churchPhotoUrl, churchPhotoWidths, flickrPhotoSrcs } from '../core/commons.js';
 import { el } from './dom.js';
 
 const RATIO = { wide: [3, 2], square: [1, 1] };
@@ -29,6 +29,7 @@ function thumbnail(file, width) {
  */
 export function photoFigure(photo, { frameWidth = 440, shape = 'wide', caption = 'full', cls = '', priority = false } = {}) {
   if (photo && photo.source === 'church') return churchFigure(photo, { frameWidth, shape, caption, cls, priority });
+  if (photo && photo.source === 'flickr') return flickrFigure(photo, { frameWidth, shape, caption, cls, priority });
   if (!photo || !photo.file) return null;
   const [rw, rh] = RATIO[shape] || RATIO.wide;
   const w = photoWidth(frameWidth, window.devicePixelRatio || 1);
@@ -83,18 +84,34 @@ export function keptFigure(root, photo) {
 
 /**
  * A temple with no free photo on Commons shows the Church's own (data/temples.json `source: "church"`; owner
- * ruling 12-18): the picture on the temple's page, loaded straight from the Church's image host (no CORS
+ * ruling 12-18), as does a Church history site (a place's photo, owner 12-20): the picture on the Church's page, loaded straight from the Church's image host (no CORS
  * there, so no crossorigin, and js/sw.js leaves it to the network: never precached or kept), credited
- * 「사진 © Intellectual Reserve, Inc. · 교회 성전 안내 페이지」 with a link to that page. In the same frame as a
+ * 「사진 © Intellectual Reserve, Inc. · 교회 성전(사적지) 안내 페이지」 with a link to that page. In the same frame as a
  * Commons photo; if it fails to load the whole figure goes, rather than an empty frame and a credit.
  */
-function churchFigure(photo, { frameWidth, shape, caption, cls, priority }) {
-  const [rw, rh] = RATIO[shape] || RATIO.wide;
-  const w = photoWidth(frameWidth, window.devicePixelRatio || 1);
+function churchFigure(photo, opts) {
+  const w = photoWidth(opts.frameWidth, window.devicePixelRatio || 1);
   const widths = churchPhotoWidths(w);
   const srcs = widths.map(x => churchPhotoUrl(photo.url, x));
+  const where = /\/learn\/historic-sites\//.test(photo.page || '') ? '교회 사적지 안내 페이지' : '교회 성전 안내 페이지';
+  return hostedFigure(photo, srcs, widths[0], [el('span', { text: '사진 © Intellectual Reserve, Inc. · ' }),
+    el('a', { class: 'link', href: photo.page, target: '_blank', rel: 'noopener', text: where })], opts);
+}
+
+/** A Flickr photo under a free license: credited to its author and license, linking its Flickr page. */
+function flickrFigure(photo, opts) {
+  const w = photoWidth(opts.frameWidth, window.devicePixelRatio || 1);
+  return hostedFigure(photo, flickrPhotoSrcs(photo.url, w), w, [el('span', { text: `사진 ${photo.author} · ${photo.license} · ` }),
+    el('a', { class: 'link', href: photo.page, target: '_blank', rel: 'noopener', text: 'Flickr' })], opts);
+}
+
+/**
+ * A photo hotlinked from a host other than Commons (no CORS, no API): `srcs` largest first, the next tried when one
+ * fails to load, and the figure hidden when none does (churchFallback). `credit`: the credit line's parts.
+ */
+function hostedFigure(photo, srcs, iw, credit, { shape, caption, cls, priority }) {
+  const [rw, rh] = RATIO[shape] || RATIO.wide;
   if (!srcs[0]) return null;
-  const iw = widths[0]; // the width actually asked for (capped where the host refuses more)
   const img = el('img', {
     class: 'ph__img',
     width: String(iw), height: String(Math.round((iw * rh) / rw)),
@@ -109,15 +126,11 @@ function churchFigure(photo, { frameWidth, shape, caption, cls, priority }) {
   const cap = caption !== 'none'
     ? el('figcaption', { class: 'ph__cap' }, [
       caption === 'full' && photo.caption ? el('span', { class: 'ph__caption', text: photo.caption }) : null,
-      el('span', { class: 'ph__credit' }, [
-        el('span', { text: '사진 © Intellectual Reserve, Inc. · ' }),
-        el('a', { class: 'link', href: photo.page, target: '_blank', rel: 'noopener', text: '교회 성전 안내 페이지' }),
-      ]),
+      el('span', { class: 'ph__credit' }, credit),
     ])
     : null;
   const fig = el('figure', { class: `ph ph--${shape} ${cls}`.trim(), 'data-file': photo.url }, [frame, cap]);
   img.addEventListener('load', () => { frame.dataset.state = 'loaded'; });
-  // a width the host refuses: the next smaller one; when none loads, the figure goes (churchFallback)
   let tried = 0;
   img.addEventListener('error', () => {
     const next = churchFallback(srcs, ++tried);

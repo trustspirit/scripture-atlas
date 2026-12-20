@@ -322,7 +322,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const photo = place && place.photos && place.photos[0];
     // the same stop drawn again (its detail arrived): keep the photo as it is
     const shown = photoSlot.firstChild;
-    if (!(photo && shown && shown.dataset.file === photo.file)) {
+    if (!(photo && shown && shown.dataset.file === (photo.file || photo.url))) {
       photoSlot.replaceChildren(...[photoFigure(photo, { frameWidth: isMobile() ? 96 : 160, shape: 'square', caption: 'credit' })].filter(Boolean));
     }
     photoSlot.hidden = !photo;

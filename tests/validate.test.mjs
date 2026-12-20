@@ -356,6 +356,23 @@ test('place photos: Commons file, author, free license, caption; none on unmappe
   assert.ok(has(validate(ds({ places: [unmapped] })), 'photo on unmapped place: p1'));
 });
 
+test('place photos beyond Commons: a Church historic-site photo, or a Flickr photo under a free license', () => {
+  const church = (o = {}) => ({ source: 'church', url: 'https://www.churchofjesuschrist.org/imgs/9343db612fc2e9e688b55cdb4ee4345c627910b6/full/800%2C/0/default',
+    page: 'https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/rock-creek-hollow-mormon-trail-site?lang=eng', caption: '록 크리크 할로', ...o });
+  const flickr = (o = {}) => ({ source: 'flickr', url: 'https://live.staticflickr.com/918/42658842485_a6cfe25e33_b.jpg',
+    page: 'https://www.flickr.com/photos/texasbackroads/42658842485/', author: 'Nicolas Henderson', license: 'CC BY 2.0', caption: '피싱 강', ...o });
+  for (const ph of [church(), church({ page: 'https://www.churchofjesuschrist.org/temples/details/apia-samoa-temple?lang=kor' }),
+    flickr(), flickr({ license: 'CC BY-SA 2.0' }), flickr({ license: 'Public domain' }), flickr({ license: 'CC0' })]) {
+    assert.deepEqual(validate(ds({ places: [place({ photos: [ph] })] })), [], JSON.stringify(ph));
+  }
+  for (const bad of [church({ page: 'https://example.org/x' }), church({ url: 'https://example.org/a.jpg' }), church({ caption: '' }),
+    flickr({ license: 'CC BY-NC 2.0' }), flickr({ license: 'CC BY-ND 2.0' }), flickr({ license: 'All rights reserved' }),
+    flickr({ author: '' }), flickr({ url: 'https://example.org/a.jpg' }), flickr({ url: 'https://live.staticflickr.com/918/42658842485_a6cfe25e33_o.jpg' }),
+    flickr({ page: 'https://www.flickr.com/photos/texasbackroads/' }), flickr({ source: 'other' })]) {
+    assert.ok(has(validate(ds({ places: [place({ photos: [bad] })] })), 'invalid photo: p1#0'), JSON.stringify(bad));
+  }
+});
+
 // ---- Task 17: journey dates, duration, orderApproximate, alternates ----
 const journey = (o = {}) => ({
   id: 'j1', collection: 'nt', title: 't', year: [1846, 1847], summary: '', certainty: 'known',

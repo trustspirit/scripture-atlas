@@ -669,7 +669,16 @@
     "certaintyNote": "지도의 점은 위키백과의 피싱 강 좌표이며 1834년 시온 진영 야영지의 정확한 위치가 아니다.",
     "summary": "1834년 시온 진영이 야영하던 중 교리와 성약 105편을 받은 미주리주의 강.",
     "background": "미주리주 서부를 흐르는 강이다. 「성도들」은 1834년 시온 진영이 피싱강 분기점이 내려다보이는 언덕에 머물렀고, 그곳에서 추방된 성도들이 있는 곳까지 16킬로미터쯤 남아 있었다고 전한다.",
-    "photos": [],
+    "photos": [
+      {
+        "source": "flickr",
+        "url": "https://live.staticflickr.com/918/42658842485_a6cfe25e33_b.jpg",
+        "page": "https://www.flickr.com/photos/texasbackroads/42658842485/",
+        "author": "Nicolas Henderson",
+        "license": "CC BY 2.0",
+        "caption": "미주리주 엑셀시어스프링스를 흐르는 피싱 강"
+      }
+    ],
     "links": [
       {
         "label": "교회 · 와서 나를 따르라 2025 교리와 성약: 교리와 성약 102~105편",
@@ -2048,7 +2057,14 @@
     "certainty": "known",
     "summary": "1856년 10월 윌리 손수레 부대가 눈보라 속에 로키리지를 넘은 뒤 머문 야영지.",
     "background": "교회 사적지 안내에 따르면 록 크리크 할로는 약 5km에 걸쳐 180m를 오르는 험한 구간인 로키리지 서쪽의 야영지였다. 1933년에 세운 기념비는 13명이 묻힌 합장 묘를 기리지만 실제 묘의 위치는 알려지지 않았다.",
-    "photos": [],
+    "photos": [
+      {
+        "source": "church",
+        "url": "https://www.churchofjesuschrist.org/imgs/9343db612fc2e9e688b55cdb4ee4345c627910b6/full/800%2C/0/default",
+        "page": "https://www.churchofjesuschrist.org/learn/historic-sites/wyoming/rock-creek-hollow-mormon-trail-site?lang=eng",
+        "caption": "록 크리크 할로 사적지"
+      }
+    ],
     "sources": [
       {
         "label": "교회 · 교회 사적지: Rock Creek Hollow: Mormon Trail Site (영문)",
@@ -5531,6 +5547,16 @@
     ],
     "certainty": "known",
     "summary": "에즈라 태프트 벤슨이 1899년 8월 4일에 태어나 묻힌 아이다호주 남동부의 마을.",
+    "photos": [
+      {
+        "source": "flickr",
+        "url": "https://live.staticflickr.com/1293/1123794036_e0e27f657a_b.jpg",
+        "page": "https://www.flickr.com/photos/kenlund/1123794036/",
+        "author": "Ken Lund",
+        "license": "CC BY-SA 2.0",
+        "caption": "휘트니 (아이다호주)의 옛 사탕무 공장과 들판"
+      }
+    ],
     "background": "아이다호주 남동부의 마을이다. 「교회 회장들의 가르침: 에즈라 태프트 벤슨」은 1994년 6월 4일 그의 운구 행렬이 유타주 로건과 휘트니를 잇는 도로를 지나 휘트니로 갔다고 기록한다.",
     "sources": [
       {
@@ -7495,6 +7521,16 @@
     ],
     "certainty": "known",
     "summary": "훗날 본부 상호부조회 제5대 회장이 된 에멀라인 비 웰스가 1828년에 태어난 매사추세츠주 중부의 마을.",
+    "photos": [
+      {
+        "source": "flickr",
+        "url": "https://live.staticflickr.com/3003/3014096679_e895ca0a2d_b.jpg",
+        "page": "https://www.flickr.com/photos/dougtone/3014096679/",
+        "author": "Doug Kerr",
+        "license": "CC BY-SA 2.0",
+        "caption": "피터스햄 마을 광장의 유니테리언 교회"
+      }
+    ],
     "background": "매사추세츠주 중부 우스터군에 있는 작은 마을이다. 오늘날 마을 땅의 상당 부분이 보존 녹지로, 하버드 숲과 쿼빈 보호구역 일부가 이곳에 있다.",
     "sources": [
       {

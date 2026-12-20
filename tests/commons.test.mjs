@@ -120,3 +120,14 @@ test('churchPhotoWidths: never past 960 (the host refuses to upscale), then smal
   assert.deepEqual(churchPhotoWidths(500), [500, 330]);
   assert.deepEqual(churchPhotoWidths(330), [330]);
 });
+
+test('flickrPhotoSrcs: the smallest Flickr size that fills the frame, then the smaller ones to fall back to', async () => {
+  const { flickrPhotoSrcs } = await import('../js/core/commons.js');
+  const u = 'https://live.staticflickr.com/918/42658842485_a6cfe25e33_b.jpg';
+  const at = (s) => `https://live.staticflickr.com/918/42658842485_a6cfe25e33_${s}.jpg`;
+  assert.deepEqual(flickrPhotoSrcs(u, 880), [at('b'), at('z'), at('n')]);
+  assert.deepEqual(flickrPhotoSrcs(u, 2000), [at('b'), at('z'), at('n')]);
+  assert.deepEqual(flickrPhotoSrcs(u, 600), [at('z'), at('n')]);
+  assert.deepEqual(flickrPhotoSrcs(u, 192), [at('n')]);
+  assert.deepEqual(flickrPhotoSrcs('https://example.org/a.jpg', 600), []);
+});

@@ -67,6 +67,19 @@ export function churchPhotoWidths(width) {
   return [first, ...CHURCH_WIDTHS.filter(w => w < first)];
 }
 
+// Flickr's sizes by their URL suffix (n 320, z 640, b 1024 px on the long side): every photo has these three.
+const FLICKR_SIZES = [[320, 'n'], [640, 'z'], [1024, 'b']];
+const FLICKR_URL = /^(https:\/\/live\.staticflickr\.com\/\d+\/\d+_[0-9a-f]+_)[a-z]\.jpg$/;
+
+/** The Flickr image URLs to try for a frame needing `width` px: the smallest size that fills it, then the smaller ones. */
+export function flickrPhotoSrcs(url, width) {
+  const m = FLICKR_URL.exec(url || '');
+  if (!m) return [];
+  const i = FLICKR_SIZES.findIndex(([w]) => w >= width);
+  const from = i < 0 ? FLICKR_SIZES.length - 1 : i;
+  return FLICKR_SIZES.slice(0, from + 1).reverse().map(([, s]) => `${m[1]}${s}.jpg`);
+}
+
 export function commonsPageUrl(file) {
   return `${COMMONS}/File:${encodeURIComponent(file)}`;
 }

@@ -49,7 +49,7 @@ export function coreBundle(files, { photoHash = null } = {}) {
     for (const [path, items] of Object.entries(files[key] || {})) {
       out[key][path] = items.map((it) => {
         const c = coreItem(key, it);
-        if (key === 'places' && photoHash && Array.isArray(c.photos)) c.photos = c.photos.map(ph => ({ ...ph, hash: photoHash(ph.file) }));
+        if (key === 'places' && photoHash && Array.isArray(c.photos)) c.photos = c.photos.map(ph => (ph.file ? { ...ph, hash: photoHash(ph.file) } : ph));
         return c;
       });
     }
