@@ -1,7 +1,7 @@
 // Journeys on the plate: the overview's trails with their titles, the open journey (travelled and untravelled
 // legs, arrows, footprints where the text says they went on foot, duration tags, the ink dot of a leg being
 // travelled otherwise, numbered stops) and the ship of a landfall.
-import { schematicLegs, planarPointAt, planarUpTo, planarFootprints, planarLength } from '../../core/schematic.js';
+import { planarPointAt, planarUpTo, planarFootprints, planarLength } from '../../core/schematic.js';
 import { smoothPath } from '../../core/path.js';
 import { VESSELS, vesselSvgParts } from '../../core/vessel.js';
 import { trackOf } from '../../core/vehicles.js';
@@ -19,14 +19,13 @@ export function besideLeg(ps, f, side, gap, w, h) {
 
 /**
  * Journey layers drawn from the view state `S` (schematic.js, read-only); `tagAt(key)` is a duration tag's
- * place from the layout. Owns the overview's screen trails (allLegs), read by the layout.
+ * place from the layout.
  */
 /** True when the stop's leg is recorded as travelled on foot (core/vehicles.js; the schematic has no modes). */
 export const onFoot = (stop) => !!stop && typeof stop.vehicle === 'string' && trackOf(stop.vehicle) === 'foot';
 
 export function createTrails(S, { tagAt }) {
-  const { ds, sch, index, nodeById, layer } = S;
-  let allLegs = new Map(); // journey id → screen legs, for title placement
+  const { index, nodeById, layer } = S;
   const { X, Y, P, nodeXY } = plane(S);
 
   // ---------- journeys ----------
@@ -147,30 +146,6 @@ export function createTrails(S, { tagAt }) {
     return g;
   }
 
-  function drawAllJourneys() {
-    const g = s('g', { class: 'sch-alltrails' });
-    allLegs = new Map();
-    for (const j of ds.journeys) {
-      if (j.view !== 'schematic') continue;
-      const ls = schematicLegs(j, sch).map(l => ({ ...l, ps: l.coords.map(P) }));
-      if (!ls.length) continue;
-      allLegs.set(j.id, ls);
-      ls.forEach(l => g.append(...trail(l.ps, BOM, l.disputed ? 0.5 : 0.85)));
-      const sp = ls[0].ps[0], ep = ls[ls.length - 1].ps.slice(-1)[0];
-      g.append(s('rect', { x: sp[0] - 5, y: sp[1] - 5, width: 10, height: 10, fill: BOM, stroke: '#fff' }),
-        s('rect', { x: ep[0] - 5, y: ep[1] - 5, width: 10, height: 10, fill: '#fff', stroke: BOM, 'stroke-width': 2 }));
-      if (!S.area.m) {
-        const w = textWidth(j.title, 12.5) + 12;
-        const p = besideLeg(ls[0].ps, 0.5, 1, 6, w, 20);
-        g.append(s('g', { class: 'sch-jtag', 'data-journey': j.id, 'data-w': fmt(w), role: 'button', tabindex: 0, 'aria-label': `${j.title} 여정 열기`, transform: `translate(${fmt(p.x)} ${fmt(p.y)})` }, [
-          s('rect', { x: 0, y: -10, width: w, height: 20, fill: '#fff', stroke: BOM }),
-          s('text', { x: 6, y: 4.5, 'font-size': 12.5, 'font-weight': 700, fill: '#111' }, [t(j.title)]),
-        ]));
-      }
-    }
-    return g;
-  }
-
   /** Upright side-view vessel whose waterline sits on (x, y); mirrored when heading west. */
   function vessel(kind, x, y, face, color) {
     const v = VESSELS[kind];
@@ -193,5 +168,5 @@ export function createTrails(S, { tagAt }) {
     );
   }
 
-  return { allLegs: () => allLegs, legScreen, drawJourney, drawAllJourneys, drawShip };
+  return { legScreen, drawJourney, drawShip };
 }

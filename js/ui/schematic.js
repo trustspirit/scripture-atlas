@@ -12,7 +12,7 @@
 // the journey state, the camera its view, the layout its tag positions, the trails their screen legs; the
 // parts read the rest through S, a frozen view of the controller's state (getters, no setters).
 import { visiblePlaces, mapFilterState } from '../core/query.js';
-import { schematicLegs, relationsOf, planarLength } from '../core/schematic.js';
+import { schematicLegs, relationsOf, planarLength, majorPlaces } from '../core/schematic.js';
 import { IDENTITY } from '../core/zoom.js';
 import { el } from './dom.js';
 import { reducedMotion } from '../env.js';
@@ -29,6 +29,8 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
   const nodeById = new Map(sch.nodes.map(n => [n.placeId, n]));
   const featureById = new Map((sch.features || []).map(f => [f.id, f]));
   const isSchematicId = (id) => nodeById.has(id);
+  // the places the overview names before zooming in (core/schematic.js majorPlaces)
+  const major = majorPlaces(sch, ds.events, ds.journeys);
   const { act } = store;
 
   // ---------- DOM ----------
@@ -63,7 +65,7 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
 
   let raf = 0;
   const pointArrivals = (sch.arrivals || []).filter(a => a.x !== undefined);
-  const layers = {}; // the drawn layers of the last render (base, river, rel, all, journey, arrival, nodes, landing, ship)
+  const layers = {}; // the drawn layers of the last render (base, river, rel, journey, arrival, nodes, landing, ship)
   // What this controller owns and writes; the parts read it through S.
   const own = {
     area: null, // the current layout (layout.js computeArea)
@@ -90,9 +92,9 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
   const { P } = plane(S);
   const { drawBase, drawRiver, drawNodes, drawArrival, drawLanding, drawRelations } = createPlate(S);
   const trails = createTrails(S, { tagAt: (key) => layout.tagAt(key) });
-  const { legScreen, drawJourney, drawAllJourneys, drawShip } = trails;
-  const layout = createLayout(S, { legScreen, allLegs: trails.allLegs, camera });
-  const { journeyBox, areaKey, gridFitView, computeArea, placeTitles, placeTags, settleLabels, settleMarkers, placeOverlays } = layout;
+  const { legScreen, drawJourney, drawShip } = trails;
+  const layout = createLayout(S, { legScreen, camera });
+  const { journeyBox, areaKey, gridFitView, computeArea, placeTags, settleLabels, settleMarkers, placeOverlays } = layout;
 
   // ---------- full render ----------
   function context() {
@@ -104,16 +106,18 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     const stopSteps = new Map();
     if (S.journey) S.journey.stops.forEach((x, i) => { if (!stopSteps.has(x.placeId)) stopSteps.set(x.placeId, []); stopSteps.get(x.placeId).push(i); });
     const focusRel = new Set(focus && !journeyShown ? relationsOf(sch, focus).map(r => r.other) : []);
-    const quiet = journeyShown || (st.view === 'journeys' && !focus);
+    // the overview is the same in either tab (owner 2026-12-20): the places, not every journey at once
+    const quiet = journeyShown;
     const { unmapped } = visiblePlaces(index, ds, mapFilterState(st));
     const visible = new Set(unmapped.map(p => p.id));
     const dim = (id) => {
       if (journeyShown) return !stopSteps.has(id);
       if (focus) return id !== focus && !focusRel.has(id);
-      if (st.view === 'journeys') return true;
       return !visible.has(id);
     };
-    return { focus: journeyShown ? null : focus, focusRel, journeyShown, stopSteps, quiet, dim, playerOpen: S.playerOpen, step: S.step };
+    // nothing picked: only the major places are named until the reader zooms in (plate.js drawNodes)
+    const overview = !journeyShown && !focus && !S.arrival && !st.bridge;
+    return { focus: journeyShown ? null : focus, focusRel, journeyShown, stopSteps, quiet, dim, overview, major, playerOpen: S.playerOpen, step: S.step };
   }
 
   function render() {
@@ -130,13 +134,12 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     layers.base = drawBase();
     layers.river = drawRiver(ctx.quiet, ctx.dim('river-sidon') && !ctx.focus, ctx.focus);
     layers.rel = ctx.focus ? drawRelations(ctx.focus) : null;
-    layers.all = !S.journey && !S.arrival && !st.bridge && st.view === 'journeys' && !ctx.focus ? drawAllJourneys() : null;
     layers.journey = S.journey ? drawJourney(1) : null;
     layers.arrival = drawArrival(ctx);
     layers.nodes = drawNodes(ctx);
     layers.landing = drawLanding();
     layers.ship = s('g', { class: 'sch-ship' });
-    svg.replaceChildren(...[layers.base, layers.river, layers.rel, layers.all, layers.journey, layers.arrival, layers.nodes, layers.landing, layers.ship].filter(Boolean));
+    svg.replaceChildren(...[layers.base, layers.river, layers.rel, layers.journey, layers.arrival, layers.nodes, layers.landing, layers.ship].filter(Boolean));
     // nodes above the journey trail, but journey badges above nodes' labels
     if (layers.journey) {
       const badges = [...layers.journey.querySelectorAll('.sch-badge')];
@@ -146,7 +149,6 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     settleLabels();
     if (layers.rel) settleMarkers();
     if (layers.journey) placeTags();
-    if (layers.all) placeTitles();
     // A running leg animation keeps going: its next frame redraws the (new) journey layer.
     if (S.arrival) drawShip(S.arrival.t >= 1 ? 1 : 0.5 - Math.cos(Math.PI * S.arrival.t) / 2);
   }
@@ -179,11 +181,13 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     isSchematicId,
     showJourney(j) {
       cancelAnim();
-      if (own.journey && own.journey !== j && own.playerOpen) { camera.follow(); requestAnimationFrame(() => fitGrid(journeyBox(), MAX_ZOOM)); }
+      // a journey picked (played or not) is brought into view, zoomed to its part of the plate (owner 2026-12-20)
+      const fresh = own.journey !== j;
       own.journey = j;
       own.legs = schematicLegs(j, sch);
       own.arrival = null;
       render();
+      if (fresh) { camera.follow(); requestAnimationFrame(() => fitGrid(journeyBox(), MAX_ZOOM)); }
     },
     clearJourney() {
       cancelAnim();

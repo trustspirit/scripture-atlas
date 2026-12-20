@@ -206,3 +206,20 @@ test('unplaced places are listed with the text reason, never also drawn', () => 
     assert.ok(errs.includes(e), `${e} in ${errs.join(' | ')}`);
   }
 });
+
+test('majorPlaces: the places the overview names before zooming in (most events and journey stops)', async () => {
+  const { majorPlaces } = await import('../js/core/schematic.js');
+  const { loadAllFromDisk } = await import('./helpers.mjs');
+  const real = loadAllFromDisk(new URL('..', import.meta.url).pathname);
+  const sch = real.schematics[0];
+  const major = majorPlaces(sch, real.events, real.journeys);
+  for (const id of ['zarahemla', 'land-of-nephi', 'valley-of-gideon', 'ammonihah', 'temple-bountiful', 'cumorah-bom']) assert.ok(major.has(id), id);
+  for (const id of ['land-of-antum', 'ani-anti', 'city-of-noah']) assert.ok(!major.has(id), id);
+  assert.ok(major.size >= 12 && major.size <= 24, String(major.size));
+  assert.ok([...major].every(id => sch.nodes.some(n => n.placeId === id)));
+  // a smaller toy: counted from events and stops, at least `min` (3) between them
+  const toy = { nodes: [{ placeId: 'a' }, { placeId: 'b' }, { placeId: 'c' }] };
+  const ev = [{ placeId: 'a' }, { placeId: 'a' }, { placeId: 'b' }];
+  const jr = [{ view: 'schematic', stops: [{ placeId: 'a' }, { placeId: 'b' }, { placeId: 'b' }] }];
+  assert.deepEqual([...majorPlaces(toy, ev, jr)].sort(), ['a', 'b']);
+});

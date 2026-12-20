@@ -2,7 +2,6 @@
 // titles and duration tags beside their legs, place names on their clearest side, relation markers, the
 // landfall label and chip, and the HTML overlays (heading, exit, zoom, caption, legend, banners).
 import { fitGrid as fitGridBox } from '../../core/zoom.js';
-import { planarPointAt, planarLength } from '../../core/schematic.js';
 import { isMobile } from '../../env.js';
 import { mapPadding } from '../layout.js';
 import { fmt, plane } from './svg.js';
@@ -10,10 +9,10 @@ import { besideLeg } from './trails.js';
 
 /**
  * Layout over the view state `S` (schematic.js, read-only). `legScreen` gives the open journey's legs in
- * px and `allLegs()` every overview trail (trails.js); `camera` is settled into each new area. Owns the
+ * px (trails.js); `camera` is settled into each new area. Owns the
  * duration tags' positions (tagAt).
  */
-export function createLayout(S, { legScreen, allLegs, camera }) {
+export function createLayout(S, { legScreen, camera }) {
   const { root, svg, store, index, nodeById, layer } = S;
   let tagPos = new Map(); // duration tag positions chosen once per layout (placeTags), reused by every animation frame
   const { heading, caption, legend, inset, banners, originBtn, exitBtn, zoomBox, zoomIn, zoomOut, zoomAll } = S.dom;
@@ -104,60 +103,6 @@ export function createLayout(S, { legScreen, allLegs, camera }) {
       if (r.width && r.height) out.push({ l: r.left - sb.left - 4, t: r.top - sb.top - 4, r: r.right - sb.left + 4, b: r.bottom - sb.top + 4 });
     }
     return out;
-  }
-
-  /**
-   * Journey titles on the overview: each goes to the first spot beside one of its legs that
-   * overlaps no other title, region lettering, visible label, route line or overlay panel.
-   */
-  const TITLE_MIN_PLATE = 400;
-  function placeTitles() {
-    const tags = [...svg.querySelectorAll('.sch-jtag')];
-    if (!tags.length) return;
-    // a plate this small (a tablet at the overview) has no room for titles beside the trails without
-    // covering the places: they come back with a closer zoom (review M-3, finding 11)
-    if (S.area.R - S.area.L < TITLE_MIN_PLATE) { for (const t of tags) t.setAttribute('display', 'none'); return; }
-    const sb = svg.getBoundingClientRect();
-    const boxes = [...overlayBoxes()];
-    for (const n of svg.querySelectorAll('.sch-reg, .sch-lbl, .sch-sea, .sch-nodes text, .sch-arrival text, .sch-river text')) {
-      if (n.closest('[display="none"]')) continue;
-      const r = n.getBoundingClientRect();
-      if (r.width && r.height) boxes.push({ l: r.left - sb.left - 2, t: r.top - sb.top - 2, r: r.right - sb.left + 2, b: r.bottom - sb.top + 2 });
-    }
-    // route lines, sampled into small squares
-    const lines = [];
-    for (const ls of allLegs().values()) for (const l of ls) {
-      const n = Math.max(2, Math.ceil(planarLength(l.ps) / 6));
-      for (let k = 0; k <= n; k++) { const p = planarPointAt(l.ps, k / n); lines.push({ l: p.x - 3, t: p.y - 3, r: p.x + 3, b: p.y + 3 }); }
-    }
-    const ov = (a, o) => Math.max(0, Math.min(a.r, o.r) - Math.max(a.l, o.l)) * Math.max(0, Math.min(a.b, o.b) - Math.max(a.t, o.t));
-    const placed = [];
-    const FS = [0.5, 0.35, 0.65, 0.22, 0.78, 0.1, 0.9];
-    for (const tag of tags) {
-      const ls = allLegs().get(tag.dataset.journey) || [];
-      const w = Number(tag.dataset.w), h = 20;
-      let best = null;
-      search: for (const gap of [6, 16, 30]) for (const f of FS) for (const l of ls) for (const side of [1, -1]) {
-        const p = besideLeg(l.ps, f, side, gap, w, h);
-        const b = { l: p.x - 2, t: p.y - h / 2 - 2, r: p.x + w + 2, b: p.y + h / 2 + 2 };
-        // inside the free area: not under the index, the card or the ruler
-        const inside = b.l >= S.area.pad.left + 4 && b.r <= S.area.W - S.area.pad.right - 4 && b.t >= S.area.pad.top + 4 && b.b <= S.area.H - S.area.pad.bottom - 4;
-        let cost = inside ? 0 : 1e7;
-        let hard = 0; // over another title, a name or a panel (not just a route line)
-        for (const o of placed) { const a = ov(b, o); cost += a * 50; hard += a; }
-        for (const o of boxes) { const a = ov(b, o); cost += a * 10; hard += a; }
-        for (const o of lines) cost += ov(b, o);
-        if (!best || cost < best.cost) best = { cost, p, b, hard, inside };
-        if (cost === 0) break search;
-      }
-      if (!best) continue;
-      // no clear spot on a small plate (a tablet): the title waits for a closer zoom rather than cover
-      // place names or another title (UI audit, finding 11); the journey stays in the list and the trail
-      if (!best.inside || best.hard > 0.01 * w * h) { tag.setAttribute('display', 'none'); continue; }
-      tag.removeAttribute('display');
-      placed.push(best.b);
-      tag.setAttribute('transform', `translate(${fmt(best.p.x)} ${fmt(best.p.y)})`);
-    }
   }
 
   const TAG_TRIES = [];
@@ -454,5 +399,5 @@ export function createLayout(S, { legScreen, allLegs, camera }) {
     }
   }
 
-  return { tagAt: (key) => tagPos.get(key), journeyBox, areaKey, gridFitView, computeArea, placeTitles, placeTags, settleLabels, settleMarkers, placeOverlays };
+  return { tagAt: (key) => tagPos.get(key), journeyBox, areaKey, gridFitView, computeArea, placeTags, settleLabels, settleMarkers, placeOverlays };
 }

@@ -174,7 +174,9 @@ export function createPlate(S) {
       // label
       // zoomed in (k ≥ 2) the quiet and dimmed names come back: there is room for them
       const landfallHere = !!S.arrival && S.arrival.a.placeId === id && S.arrival.a.x !== undefined; // the bridge labels it
-      const showLabel = !landfallHere && !(A.lite && ctx.focus && !isFocus) && !(dim && (A.lite || (ctx.quiet && A.k < 2)) && !isStop);
+      // the overview names only the major places until zoomed in (owner 2026-12-20: every name at once overlapped)
+      const minor = ctx.overview && A.k < 2 && !ctx.major.has(id);
+      const showLabel = !landfallHere && !minor && !(A.lite && ctx.focus && !isFocus) && !(dim && (A.lite || (ctx.quiet && A.k < 2)) && !isStop);
       if (showLabel) {
         const land = n.kind === 'land' && !isStop;
         const off = isStop ? 18 : isFocus ? 22 : land ? 0 : 13;
@@ -188,10 +190,10 @@ export function createPlate(S) {
         const weight = isFocus || isStop ? 800 : land ? 700 : n.kind === 'city' ? 700 : 600;
         const todo = isStop && ctx.playerOpen && Math.min(...stopSteps) > ctx.step;
         const colr = todo ? '#6A6A6A' : land ? '#444' : n.kind === 'water' ? '#3E5A6B' : (n.kind === 'hill' || n.kind === 'valley') ? '#333' : '#111';
-        const showRef = !A.lite && (!ctx.quiet || A.k >= 2.5) && !ctx.focus && ['hill', 'water', 'temple'].includes(n.kind);
+        const showRef = !A.lite && (!ctx.quiet || A.k >= 2.5) && !(ctx.overview && A.k < 2) && !ctx.focus && ['hill', 'water', 'temple'].includes(n.kind);
         const kids = [t(name)];
         if (n.alt && !A.lite) kids.push(tspan(`(${n.alt})`, { 'font-weight': 600, fill: '#555', dx: 4 }));
-        if (n.disputed && !A.lite && !ctx.journeyShown) kids.push(tspan('위치 추정', { class: 'sch-est', 'font-size': fs - 3, 'font-weight': 600, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
+        if (n.disputed && !A.lite && !ctx.journeyShown && !(ctx.overview && A.k < 2)) kids.push(tspan('위치 추정', { class: 'sch-est', 'font-size': fs - 3, 'font-weight': 600, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
         if (showRef) kids.push(tspan(n.refs.join('; '), { 'font-size': fs - 3, 'font-weight': 500, fill: '#5E5E5E', 'letter-spacing': 0, dx: 5 }));
         const hasSub = !!n.sub && !A.lite && !isStop;
         // settleLabels() may move it to another side (or quiet it) when it lands on other lettering

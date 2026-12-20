@@ -146,6 +146,19 @@ export function nodeOf(sch, placeId) {
 }
 
 /** Relations with `placeId` at either end, in data order; `other` is the far end's id. */
+/**
+ * The places the plate names in its overview before the reader zooms in (owner 2026-12-20: the overview named
+ * every place, or none in the journeys tab): those with at least `min` Book of Mormon events and schematic
+ * journey stops between them. The rest keep their glyph and get their name at zoom 2 or on a pick.
+ */
+export function majorPlaces(sch, events, journeys, min = 3) {
+  const count = new Map(sch.nodes.map(n => [n.placeId, 0]));
+  const add = (id) => { if (count.has(id)) count.set(id, count.get(id) + 1); };
+  for (const e of events) add(e.placeId);
+  for (const j of journeys) if (j.view === 'schematic') for (const st of j.stops) add(st.placeId);
+  return new Set([...count].filter(([, n]) => n >= min).map(([id]) => id));
+}
+
 export function relationsOf(sch, placeId) {
   if (!sch) return [];
   return arr(sch.relations)

@@ -24,8 +24,6 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
       onStop(steps.includes(i) ? [i] : steps);
       return true;
     }
-    const jt = target.closest('.sch-jtag');
-    if (jt) { act.openJourney(jt.dataset.journey); return true; }
     const nd = target.closest('.sch-node');
     if (nd) {
       act.placeFromMap(nd.dataset.place);
@@ -164,7 +162,7 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
   /** Eases the view onto a grid box [x0, y0, x1, y1] (a played journey), once the plate is open. */
   function fitGrid(box, max) {
     if (!box || !S.area) return;
-    if (html.classList.contains('surface-zoom-in')) { setTimeout(() => { if (S.journey && S.playerOpen && camera.following) fitGrid(journeyBox(), max); }, 200); return; }
+    if (html.classList.contains('surface-zoom-in')) { setTimeout(() => { if (S.journey && camera.following) fitGrid(journeyBox(), max); }, 200); return; }
     camera.fit(box, max, areaKey(S.area.base, S.area.free), gridFitView(box, max, S.area.base, S.area.free, { slack: PAN_SLACK }));
   }
   /** Selecting a place off screen while zoomed: bring it to the middle of the free area. */

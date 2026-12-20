@@ -25,9 +25,9 @@ html[data-surface="schematic"] #map-tools { display: none !important; }
 .sch-svg { position: absolute; inset: 0; display: block; }
 .sch-lbl { font-family: inherit; fill: var(--ink); paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
 .sch-reg { font-family: inherit; font-weight: 800; letter-spacing: .02em; }
-.sch-node, .sch-badge, .sch-jtag { cursor: pointer; outline: none; }
+.sch-node, .sch-badge { cursor: pointer; outline: none; }
 .sch-node:hover .sch-lbl:first-of-type, .sch-node:focus-visible .sch-lbl:first-of-type { text-decoration: underline; }
-.sch-node:focus-visible .sch-hit, .sch-badge:focus-visible circle:first-child, .sch-jtag:focus-visible rect { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 3 2; }
+.sch-node:focus-visible .sch-hit, .sch-badge:focus-visible circle:first-child { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 3 2; }
 .sch-title { position: absolute; z-index: 4; display: flex; align-items: baseline; gap: 8px; margin: 0; padding: 4px 10px; background: #fff; border: 1px solid var(--rule); font-size: 15px; font-weight: 800; line-height: 1.4; }
 .sch-title small { font-size: 12px; font-weight: 700; color: var(--grey); }
 .sch-caption { position: absolute; z-index: 4; max-width: 560px; margin: 0; padding: 7px 12px; background: #fff; border: 1px solid var(--rule); font-size: 13px; font-weight: 600; line-height: 1.45; }
