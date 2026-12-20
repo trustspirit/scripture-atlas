@@ -279,3 +279,13 @@ test('plateSpan: the plate is fitted from y 0 down to the closed south coast, so
   assert.ok(y1 >= bottom && y1 <= bottom + 3, `${y1} vs coast ${bottom}`);
   assert.deepEqual(plateSpan({ shapes: { land: [[0, 0], [10, 90]] } }), [0, 100], 'never under the grid');
 });
+
+test('the relief raises only what the text names: the south higher, the hills and mounts it names; no decorative highlands', async () => {
+  const { readFileSync } = await import('node:fs');
+  const sch = JSON.parse(readFileSync(new URL('../data/schematic/bom.json', import.meta.url), 'utf8'))[0];
+  assert.equal(sch.shapes.highlands, undefined, 'no decorative highland points (owner 2026-12-20)');
+  assert.equal(sch.shapes.trees, undefined);
+  const src = readFileSync(new URL('../scripts/build-relief.mjs', import.meta.url), 'utf8');
+  assert.ok(!/highlands|stripMid/.test(src), 'no mountain range drawn along the wilderness strip or at made-up points');
+  assert.ok(/kind === 'hill'/.test(src), 'the named hills');
+});

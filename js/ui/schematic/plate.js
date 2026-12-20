@@ -1,4 +1,4 @@
-// The static plate: sea, land, the wilderness strip, highlands, lettering and the river; the place
+// The static plate: sea, land, relief, the wilderness strip, lettering and the river; the place
 // nodes and their names; landfalls; the numbered relations of a chosen place; the legend and the
 // 높낮이 inset.
 import { relationsOf, refUrl, RELIEF } from '../../core/schematic.js';

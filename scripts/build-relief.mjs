@@ -1,8 +1,8 @@
 // node scripts/build-relief.mjs → data/schematic/bom-relief.png (committed; the site has no build step).
 // The schematic plate's light relief, drawn like the world map's hillshade (js/map/style.js: a grey shade on
 // white paper, seas flat). The Book of Mormon gives no terrain, so the heights are only what the text says
-// about up and down (core/schematic.js RELIEF): the land of Nephi above Zarahemla (모사 7:1–4, 앨 17:8), the
-// narrow strip of wilderness between them (앨 22:27), the hills it names, the Sidon in its valley; noise
+// about up and down (core/schematic.js RELIEF): the land of Nephi above Zarahemla (모사 7:1–4, 앨 17:8), rising
+// from the narrow strip of wilderness between them (앨 22:27), the hills it names, the Sidon in its valley; noise
 // gives them a surface. Deterministic: the same data draws the same file.
 import { readFileSync, writeFileSync } from 'node:fs';
 import { deflateSync } from 'node:zlib';
@@ -62,38 +62,38 @@ function segDist(px, py, pts) {
   }
   return best;
 }
-const stripMid = sch.shapes.strip.top.map(([x, y], i) => [x, (y + sch.shapes.strip.bottom[sch.shapes.strip.bottom.length - 1 - i][1]) / 2]);
 const river = [...sch.shapes.river.upper, ...sch.shapes.river.lower.slice(1)];
+// the hills and mounts the text names and the plate places (cumorah, shim, amnihu, riplah, antipas …)
 const hills = sch.nodes.filter(n => n.kind === 'hill').map(n => [n.x, n.y]);
-const highlands = sch.shapes.highlands || [];
 
-/** [height, ruggedness] at grid point (x, y). */
+/**
+ * [height, ruggedness] at grid point (x, y). The text says the land of Nephi is up from Zarahemla, not that it is
+ * mountainous (owner 2026-12-20): a broad rise that begins at the strip of wilderness, the same light texture north
+ * and south, and hills only where the text names one. Mountains it mentions without a place (Hel 11:25–31,
+ * 3 Ne 1:27) are not drawn.
+ */
 function terrain(x, y) {
-  const wob = fbm(x * 0.06, y * 0.06) * 14; // the strip's ridge and the rise wander a little
-  const south = smooth(68, 84, y + wob);   // up to the land of Nephi
-  let h = 0.10 + 0.42 * south;
-  let rug = 0.09 + 0.6 * south;
-  const ds = Math.max(0, segDist(x, y, stripMid) + wob * 0.35);
-  const ridge = bump(ds, 11);
-  h += 0.34 * ridge; rug += 1.1 * ridge;
-  for (const [hx, hy, k = 1] of highlands) {
-    const b = bump(Math.hypot((x - hx) * aspect, y - hy), 9 * k);
-    h += 0.22 * k * b; rug += 0.7 * b;
-  }
+  const wob = fbm(x * 0.06, y * 0.06) * 10; // the rise's edge wanders a little
+  const south = smooth(70, 94, y + wob);    // up to the land of Nephi
+  let h = 0.10 + 0.40 * south;
+  // the same light texture north and south; a little more on the rise itself, so the slope reads
+  let rug = 0.16 + 0.22 * bump(Math.abs(y + wob - 82), 12);
   for (const [hx, hy] of hills) {
-    const b = bump(Math.hypot((x - hx) * aspect, y - hy), 6.5);
-    h += 0.12 * b; rug += 0.8 * b;
+    const b = bump(Math.hypot((x - hx) * aspect, y - hy), 7);
+    h += 0.2 * b; rug += 0.9 * b;
   }
-  h -= 0.05 * bump(segDist(x, y, river), 7) * (1 - ridge); // the Sidon in its valley
-  return [h, Math.min(1.5, rug)];
+  h -= 0.05 * bump(segDist(x, y, river), 7); // the Sidon in its valley
+  return [h, Math.min(1.2, rug)];
 }
 
 const Z = new Float32Array(W * H);
+const H0 = new Float32Array(W * H); // the heights without texture: the tint
 for (let j = 0; j < H; j++) {
   const y = Y0 + (j + 0.5) / PY;
   for (let i = 0; i < W; i++) {
     const x = X0 + (i + 0.5) / PX;
     const [h, rug] = terrain(x, y);
+    H0[j * W + i] = h;
     const wx = x * aspect + 4 * fbm(x * 0.08, y * 0.08), wy = y + 4 * fbm(x * 0.08 + 7.3, y * 0.08 + 1.9); // domain warp
     Z[j * W + i] = h + rug * 0.2 * ridged(wx * 0.11, wy * 0.11) + 0.006 * fbm(x * 0.4, y * 0.4);
   }
@@ -114,7 +114,9 @@ for (let j = 0; j < H; j++) {
     const n = Math.hypot(dzdx, dzdy, 1);
     const shade = (-dzdx * lx - dzdy * ly + lz) / n;
     // only the shadow side shows on white paper; quantised to 32 steps (the file stays small)
-    const a = Math.max(0, Math.min(1, (flat - shade) * RELIEF.strength));
+    // and a faint tint by height (higher land a shade darker), so the rise to Nephi reads under a north-west light
+    const tint = RELIEF.tint * Math.max(0, Math.min(1, (H0[j * W + i] - 0.1) / 0.4));
+    const a = Math.max(0, Math.min(1, (flat - shade) * RELIEF.strength + tint));
     const o = j * (W * 2 + 1) + 1 + i * 2;
     raw[o] = RELIEF.ink;
     raw[o + 1] = Math.round(a * 31) * 8;

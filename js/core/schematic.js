@@ -253,9 +253,9 @@ export const phoneCaption = ({ introShown, placeOpen }) => !introShown || placeO
 /**
  * The plate's relief image (scripts/build-relief.mjs draws it from the text's heights): `box` is the grid area it
  * covers [x0, y0, x1, y1] (the land runs north under a fade and closes at about y 122), `pxPerUnit` its pixels per grid unit of y, `aspect` the
- * plate's x stretch (js/ui/schematic/layout.js ASPECT), `ink` its grey, `strength` and `zFactor` the shading.
+ * plate's x stretch (js/ui/schematic/layout.js ASPECT), `ink` its grey, `strength` and `zFactor` the shading, `tint` the darkening of the highest land.
  */
-export const RELIEF = Object.freeze({ file: 'data/schematic/bom-relief.png', box: [0, -15, 100, 126], pxPerUnit: 9, aspect: 1.1, ink: 92, strength: 3.2, zFactor: 1.6 });
+export const RELIEF = Object.freeze({ file: 'data/schematic/bom-relief.png', box: [0, -15, 100, 126], pxPerUnit: 9, aspect: 1.1, ink: 92, strength: 3.2, zFactor: 1.6, tint: 0.09 });
 
 /**
  * The grid rows [y0, y1] the plate is fitted to (js/ui/schematic/layout.js computeArea): the grid's 0 at the top
