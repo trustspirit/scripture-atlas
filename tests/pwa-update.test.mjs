@@ -1,8 +1,8 @@
 // js/pwa.js, run in a bare context with a fake service worker: a deploy reaches the reader without a tap where
 // nothing is lost by it (owner 2026-12-20: "배포되면 자동으로 새로운 데이터를"). A release waiting when the app
 // has just opened (nothing touched yet), or while it is in the background, is applied at once (the page reloads;
-// where the reader is lives in the URL). While the reader is using it, the 「새 버전이 있습니다 · 새로고침」 bar
-// shows, and the release is applied the moment the app goes to the background.
+// where the reader is lives in the URL). While the reader is using it nothing is shown (owner 2026-12-20: no bar):
+// the release is applied the moment the app goes to the background.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -78,12 +78,12 @@ test('a release waiting when the app has just opened is applied at once, with no
   assert.equal(app.reloads, 1, 'one reload, however many ways ask');
 });
 
-test('a release arriving while the app is in use shows the bar, and is applied when the app goes to the background', async () => {
+test('a release arriving while the app is in use waits without a bar, and is applied when the app goes to the background', async () => {
   const app = await boot();
   app.touch();
   app.deploy();
   assert.deepEqual(app.posted, []);
-  assert.equal(app.barShown(), true);
+  assert.equal(app.barShown(), false);
   app.hide();
   assert.deepEqual(app.posted, [SKIP]);
 });

@@ -11,7 +11,6 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join, dirname, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { MOBILE_MQ } from '../js/core/sheet.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const JS = join(root, 'js');
@@ -160,10 +159,8 @@ test('every name the facade offers resolves to a function (the map modules load 
 });
 
 test('the environment (phone layout, reduced motion, pointer) is queried only in js/env.js', () => {
-  // js/pwa.js is a classic script outside the module graph: it asks the same phone query, copied
   const asks = sources.filter(s => /\bmatchMedia\b/.test(s.code) || s.text.includes("['matchMedia']") || s.text.includes('["matchMedia"]'));
-  assert.deepEqual(asks.map(s => s.path).sort(), ['js/env.js', 'js/pwa.js']);
-  assert.match(src('js/pwa.js').text, new RegExp(`const PHONE_MQ = '${MOBILE_MQ.replace(/[()]/g, '\\$&')}';`));
+  assert.deepEqual(asks.map(s => s.path).sort(), ['js/env.js']);
   assert.ok(!/\binnerWidth\s*[<>]=?\s*\d/.test(sources.map(s => s.code).join('\n')), 'a width breakpoint outside env');
 });
 

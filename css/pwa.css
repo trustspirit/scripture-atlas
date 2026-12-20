@@ -1,4 +1,4 @@
-/* Scripture Atlas — Boot failure, the update bar and the notes over the map (js/ui/pwa.js, js/ui/mapnotes.js).
+/* Scripture Atlas — Boot failure and the notes over the map (js/ui/pwa.js, js/ui/mapnotes.js).
    One of the stylesheets index.html links in cascade order (frame … pwa); see css/frame.css. */
 /* ================= boot failure ================= */
 .boot-fail { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 14px;
@@ -7,26 +7,11 @@
 .boot-fail__msg { margin: 0; font-size: 20px; line-height: 1.5; font-weight: 700; word-break: keep-all; }
 .boot-fail__retry { min-height: 44px; padding: 0 20px; border: 1px solid var(--rule); background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 700; cursor: pointer; }
 .boot-fail__retry:hover { background: var(--paper); color: var(--ink); }
-/* ================= installable app: update bar + offline map note (js/ui/pwa.js, js/ui/offline.js) ================= */
-/* the live region holding the bar sits right after the top bar in the DOM (tab order) but out of the grid */
-.update-live { position: fixed; top: 0; left: 0; z-index: 40; width: 0; height: 0; } /* fixed = its own stacking context: lift it above the stage */
-/* a plate label: paper, ink hairline with a second rule outside, square corners, no shadow */
-.update-bar { position: fixed; left: 50%; top: calc(var(--sat) + var(--top-h) + 14px); transform: translateX(-50%); z-index: 40; display: flex; align-items: center; gap: 4px;
-  max-width: calc(100vw - 24px); padding: 4px 4px 4px 14px; background: var(--paper); border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 2px;
-  font-size: 14px; font-weight: 600; white-space: nowrap; }
-.update-bar__t { margin-right: 6px; }
-.update-bar__go { min-height: 36px; padding: 0 12px; background: var(--ink); color: var(--paper); font-weight: 700; }
-.update-bar__go:disabled { opacity: 0.6; }
-.update-bar__x { min-width: 36px; min-height: 36px; font-size: 20px; line-height: 1; text-align: center; color: var(--grey); }
-.update-bar__x:hover { color: var(--ink); }
-.update-bar :focus-visible { outline-offset: 1px; }
+/* ================= installable app: offline map note (js/ui/pwa.js, js/ui/offline.js) ================= */
 /* the notes over the map (js/ui/mapnotes.js: the tile note, the person view's no-place note), one column in the
    free map area: two at once stack, never overlap (review M2) */
 .map-notes { position: absolute; z-index: 4; display: flex; flex-direction: column; align-items: center; gap: 6px; pointer-events: none; }
 .map-note { width: fit-content; max-width: calc(100% - 24px); margin: 0; padding: 6px 12px;
   background: var(--paper); border: 1px solid var(--ink); font-size: 13.5px; font-weight: 700; line-height: 1.4; }
 .map-note[hidden] { display: none; }
-@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
-  .update-bar { top: calc(50px + var(--sat) + 10px); } /* 10px under the fixed phone top bar (50px + --sat, topbar.css) */
-}
 [data-surface="schematic"] .map-offline { display: none; }
