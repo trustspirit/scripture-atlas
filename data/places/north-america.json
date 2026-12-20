@@ -214,7 +214,7 @@
     ],
     "certainty": "known",
     "summary": "조셉 스미스가 모로나이 천사를 만나고 금판을 받은 뉴욕주의 산.",
-    "background": "경전 안내서는 이곳을 뉴욕 주 서부 맨체스터 마을 인근의 낮은 산으로 설명한다. 초기 성도들은 이 산을 쿠모라라 불렀다. 이 산이 몰몬경에 나오는 쿠모라와 같은 곳인지에 대해서는 교회가 입장을 취하지 않는다.",
+    "background": "경전 안내서는 이곳을 뉴욕 주 서부 맨체스터 마을 인근의 낮은 산으로 설명한다. 초기 성도들은 이 산을 쿠모라라 불렀다. 몰몬은 기록들을 쿠모라 산에 감추면서 아들 모로나이에게 준 몇 판은 남겼고(몰 6:6), 조셉 스미스가 이곳에서 받은 금판은 모로나이가 묻은 그 판이다. 이 산이 몰몬경에 나오는 쿠모라와 같은 곳인지에 대해서는 교회가 입장을 취하지 않는다.",
     "photos": [
       {
         "file": "Hill-cumorah-crop.jpg",
@@ -243,6 +243,10 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/pgp/js-h/1?lang=kor"
       },
       {
+        "label": "교회 · 복음 자료실: 몰몬서 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/morm/6?lang=kor"
+      },
+      {
         "label": "교회 · 경전 안내서: 금판",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gold-plates?lang=kor"
       },
@@ -268,7 +272,10 @@
       "nameEn": "Hill Cumorah",
       "country": "미국",
       "note": "뉴욕주 팔마이라 남쪽."
-    }
+    },
+    "seeAlso": [
+      "cumorah-bom"
+    ]
   },
   {
     "id": "harmony-pa",
