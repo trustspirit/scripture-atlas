@@ -242,3 +242,15 @@ test('the plate is drawn in the world map\'s colours, with its relief image prec
   assert.ok(precacheList(root.pathname).local.includes(RELIEF.file), 'relief precached');
   assert.ok(readFileSync(new URL('../js/ui/schematic/plate.js', import.meta.url), 'utf8').includes('RELIEF.file'));
 });
+
+test('the land northward has no drawn end: its sides run up under a fade (owner 2026-12-20: the text gives no north coast)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const sch = JSON.parse(readFileSync(new URL('../data/schematic/bom.json', import.meta.url), 'utf8'))[0];
+  const fade = sch.shapes.northFade;
+  assert.ok(fade && fade.from > fade.to, 'fades out going north');
+  const top = Math.min(...sch.shapes.land.map(p => p[1]));
+  assert.ok(top < fade.to - 10, `the land runs on past the fade (${top})`);
+  // no node sits in the fade
+  assert.ok(sch.nodes.every(n => n.y > fade.from), 'every place is below the fade');
+  assert.ok(readFileSync(new URL('../js/ui/schematic/plate.js', import.meta.url), 'utf8').includes('northFade'));
+});

@@ -12,6 +12,53 @@ export function createPlate(S) {
   const { sch, index, nodeById, featureById, pointArrivals } = S;
   const { X, Y, P, nodeXY } = plane(S);
 
+  // ---------- the ground: seas, land, relief, coast ----------
+  // As the world map (js/map/style.js): flat pale seas (the #schematic background) with two faint water lines along
+  // the coast, white paper land under a light relief (scripts/build-relief.mjs: the text's ups and downs), a thin
+  // blue-grey coast. The land northward has no drawn end (owner 2026-12-20): its coasts run on north and fade into
+  // the sea, as the text names no north coast (scholars read Hel 3:8's sea north as figurative or literal: we draw
+  // neither). Drawn once per layout at the 1× fit and only moved after (a pan or zoom sets its transform): redrawing
+  // the relief and its mask on every frame made panning on a phone drop to ~30 fps (owner 2026-12-20).
+  let ground = null; // {key, g}
+  function placeGround() {
+    const A = S.area;
+    const b = A.base;
+    const key = [b.L, b.T, b.R, b.B, A.c].join(' ');
+    if (!ground || ground.key !== key) {
+      const X0 = (x) => b.L + (x / 100) * (b.R - b.L);
+      const Y0 = (y) => b.T + (y / 100) * (b.B - b.T);
+      const landD = dOf(closedCurve(sch.shapes.land).map(([x, y]) => [X0(x), Y0(y)]), true);
+      const nf = sch.shapes.northFade;
+      const thin = { 'vector-effect': 'non-scaling-stroke', fill: 'none', 'stroke-linejoin': 'round' };
+      const ring = (off, w, op) => [
+        s('path', { d: landD, ...thin, stroke: PLATE.waterLine, 'stroke-width': off * 2 + w, 'stroke-opacity': op }),
+        s('path', { d: landD, ...thin, stroke: PLATE.water, 'stroke-width': off * 2 - w }),
+      ];
+      const [rx0, ry0, rx1, ry1] = RELIEF.box;
+      const defs = s('defs', {}, [s('clipPath', { id: 'sch-groundclip' }, [s('path', { d: landD })])]);
+      // the fade: the flat sea colour laid over the land's north end, clear at nf.from, whole at nf.to (a mask did the
+      // same at many times the cost: the zoomed plate's whole mask buffer on every frame)
+      if (nf) {
+        defs.append(s('linearGradient', { id: 'sch-nfade-g', gradientUnits: 'userSpaceOnUse', x1: 0, y1: Y0(nf.to), x2: 0, y2: Y0(nf.from) }, [
+          s('stop', { offset: 0, 'stop-color': PLATE.water, 'stop-opacity': 1 }), s('stop', { offset: 1, 'stop-color': PLATE.water, 'stop-opacity': 0 }),
+        ]));
+      }
+      const top = Math.min(...sch.shapes.land.map(p => p[1])) - 6;
+      const g = s('g', { class: 'sch-ground', 'aria-hidden': 'true' }, [defs,
+        ...ring(9, 0.6, 0.35), ...ring(4, 0.7, 0.6),
+        s('path', { d: landD, fill: PLATE.land }),
+        s('image', { href: RELIEF.file, x: X0(rx0), y: Y0(ry0), width: X0(rx1) - X0(rx0), height: Y0(ry1) - Y0(ry0), preserveAspectRatio: 'none', 'clip-path': 'url(#sch-groundclip)', opacity: 0.85 }),
+        s('path', { d: landD, ...thin, stroke: PLATE.coast, 'stroke-width': 1, 'stroke-opacity': 0.9 }),
+        nf ? s('rect', { x: X0(-20), y: Y0(top), width: X0(120) - X0(-20), height: Y0(nf.from) - Y0(top), fill: 'url(#sch-nfade-g)' }) : null,
+      ]);
+      ground = { key, g };
+    }
+    // the view: X = k·X0 + tx (layout.js computeArea)
+    const tx = A.L - A.k * b.L, ty = A.T - A.k * b.T;
+    ground.g.setAttribute('transform', `translate(${fmt(tx)} ${fmt(ty)}) scale(${A.k})`);
+    return ground.g;
+  }
+
   // ---------- static plate ----------
   function drawBase() {
     const A = S.area;
@@ -25,19 +72,11 @@ export function createPlate(S) {
       ]),
       s('clipPath', { id: 'sch-landclip' }, [s('path', { d: landD })]),
     ]);
-    // as the world map (js/map/style.js): flat pale seas with two faint water lines along the coast, white
-    // paper land under a light relief (scripts/build-relief.mjs: the text's ups and downs), a thin blue-grey coast
-    const ring = (off, w, op) => [
-      s('path', { d: landD, fill: 'none', stroke: PLATE.waterLine, 'stroke-width': off * 2 + w, 'stroke-opacity': op, 'stroke-linejoin': 'round' }),
-      s('path', { d: landD, fill: 'none', stroke: PLATE.water, 'stroke-width': off * 2 - w, 'stroke-linejoin': 'round' }),
-    ];
-    const [rx0, ry0, rx1, ry1] = RELIEF.box;
-    g.append(defs,
-      s('rect', { x: 0, y: 0, width: A.W, height: A.H, fill: PLATE.water }),
-      ...ring(9, 0.6, 0.35), ...ring(4, 0.7, 0.6),
-      s('path', { d: landD, fill: PLATE.land }),
-      s('image', { href: RELIEF.file, x: X(rx0), y: Y(ry0), width: X(rx1) - X(rx0), height: Y(ry1) - Y(ry0), preserveAspectRatio: 'none', 'clip-path': 'url(#sch-landclip)', opacity: 0.85 }),
-      s('path', { d: landD, fill: 'none', stroke: PLATE.coast, 'stroke-width': 1, 'stroke-opacity': 0.9, 'stroke-linejoin': 'round' }));
+    const nf = sch.shapes.northFade;
+    g.append(defs);
+    if (nf && nf.note) {
+      g.append(s('text', { x: X(50), y: Y((nf.from + nf.to) / 2), 'text-anchor': 'middle', 'font-size': 12, fill: PLATE.coast, class: 'sch-nfade-note' }, [t(nf.note)]));
+    }
     // wilderness strip (앨 22:27)
     const st = sch.shapes.strip;
     const tp = smoothPath(st.top, 10).map(P);
@@ -288,7 +327,7 @@ export function createPlate(S) {
     return g;
   }
 
-  return { drawBase, drawRiver, drawNodes, drawArrival, drawLanding, drawRelations };
+  return { placeGround, drawBase, drawRiver, drawNodes, drawArrival, drawLanding, drawRelations };
 }
 
 /**

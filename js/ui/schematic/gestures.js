@@ -1,8 +1,8 @@
 // Using the plate: clicks and Enter on stops, journey titles and places; zoom and pan by wheel, trackpad
-// pinch, drag, touch pinch, double-click (mouse), the zoom buttons and keys; zooming out past the
-// fit leaves the plate. A played journey is eased into view (fitGrid).
-import { zoomAbout, panBy, clampView, exitPull, pinchExit, wheelGesture, PINCH_EXIT, PAN_SLACK } from '../../core/zoom.js';
-import { reducedMotion } from '../../env.js';
+// pinch, drag, touch pinch, double-click (mouse), the zoom buttons and keys. Zooming out stops at the fit and
+// never leaves the plate (owner 2026-12-20: it left unasked); 「세계 지도로」 and Escape do. A played journey is
+// eased into view (fitGrid).
+import { zoomAbout, panBy, clampView, PAN_SLACK } from '../../core/zoom.js';
 import { plane } from './svg.js';
 
 /**
@@ -12,7 +12,6 @@ import { plane } from './svg.js';
  */
 export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitView }) {
   const { root, svg, store, act, nodeById } = S;
-  const { exitHint } = S.dom;
   const { nodeXY } = plane(S);
 
   // ---------- interaction ----------
@@ -47,26 +46,6 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
   }
   const local = (e) => { const r = root.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
 
-  // Zooming out past the fit folds back to the map (not with reduced motion: the button is the way out).
-  let pull = 0;
-  let pullTimer = 0;
-  let wheelTrack = null;
-  function showPinch(state, scale) {
-    if (reducedMotion()) return;
-    exitHint.hidden = state === 'none';
-    exitHint.style.setProperty('--p', String(Math.min(1, Math.max(0, (1 - scale) / (1 - PINCH_EXIT)))));
-  }
-  function pullOut(f) {
-    if (reducedMotion()) return;
-    const r = exitPull(pull, camera.view, f);
-    pull = r.pull;
-    exitHint.hidden = r.state === 'none';
-    exitHint.style.setProperty('--p', String(Math.min(1, pull / 0.55)));
-    clearTimeout(pullTimer);
-    pullTimer = setTimeout(() => { pull = 0; exitHint.hidden = true; }, 700);
-    if (r.state === 'exit') { pull = 0; exitHint.hidden = true; act.showMap(); }
-  }
-
   root.addEventListener('wheel', (e) => {
     if (html.dataset.surface !== 'schematic' || !S.area || e.target.closest('.sch-legend, .sch-inset, .sch-banners')) return;
     e.preventDefault();
@@ -76,11 +55,6 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
     const f = Math.exp(-dy * (e.ctrlKey ? 0.012 : 0.0022));
     if (!e.ctrlKey && Math.abs(e.deltaX) > Math.abs(e.deltaY) * 1.5) { setView(clampView(panBy(camera.view, -e.deltaX, 0), S.area.base, S.area.free, { slack: PAN_SLACK })); return; }
     camera.stop();
-    // only a wheel gesture that began at 1× pulls (momentum after zooming out does not)
-    const wg = wheelGesture(wheelTrack, performance.now(), camera.view.k);
-    wheelTrack = wg.tracker;
-    if (f < 1 && wg.counts) pullOut(f); else if (f >= 1) { pull = 0; exitHint.hidden = true; }
-    if (html.dataset.surface !== 'schematic') return;
     setView(zoomAbout(camera.view, f, local(e)));
   }, { passive: false });
 
@@ -105,8 +79,6 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
       const [x, y, d] = mid();
       const f = gesture.d ? d / gesture.d : 1;
       const z = zoomAbout(gesture.view, f, [gesture.x, gesture.y]);
-      gesture.scale = f;
-      showPinch(pinchExit(gesture.view.k, f), f);
       setView(clampView(panBy(z, x - gesture.x, y - gesture.y), S.area.base, S.area.free, { slack: PAN_SLACK }));
       dragged = true;
       camera.takeOver();
@@ -121,12 +93,6 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
   });
   const pointerEnd = (e) => {
     if (!pts.has(e.pointerId)) return;
-        // a pinch begun at 1× and released well closed leaves the plate
-    if (gesture && pts.size === 2 && gesture.d) {
-      const out = pinchExit(gesture.view.k, gesture.scale ?? 1, true);
-      exitHint.hidden = true;
-      if (out === 'exit' && !reducedMotion()) { pts.clear(); gesture = null; act.showMap(); return; }
-    }
     pts.delete(e.pointerId);
     if (pts.size === 1) { const [p] = [...pts.values()]; gesture = { x: p[0], y: p[1], view: { ...camera.view }, moved: true, d: 0 }; return; }
     if (pts.size === 0) gesture = null;
@@ -156,7 +122,7 @@ export function mountGestures(S, { camera, onStop, journeyBox, areaKey, gridFitV
   });
   // The plate unfolds at 1× (Task 19): any zoom is dropped once it has folded away.
   new MutationObserver(() => {
-    if (html.dataset.surface !== 'schematic') { camera.reset(); pull = 0; exitHint.hidden = true; }
+    if (html.dataset.surface !== 'schematic') camera.reset();
   }).observe(html, { attributes: true, attributeFilter: ['data-surface'] });
 
   /** Eases the view onto a grid box [x0, y0, x1, y1] (a played journey), once the plate is open. */

@@ -5,7 +5,7 @@
 // Zoom and pan (Task 24): wheel / trackpad pinch around the cursor, drag, touch pinch, double-click or
 // double-tap, the +/−/전체 보기 buttons and +/−/arrow keys. The plate is redrawn through the view
 // (core/zoom.js), so labels and strokes keep their screen size; minor labels come in when zoomed.
-// Leaving: the 「← 세계 지도로」 button, Escape (js/main.js), or zooming out past the fit.
+// Leaving: the 「← 세계 지도로」 button or Escape (js/main.js); zooming out stops at the fit.
 // The plate's parts live in js/ui/schematic/: svg.js (drawing kit), plate.js (the static plate and its
 // places), trails.js (journeys and the ship), layout.js (fitting and lettering placement), gestures.js
 // (clicks, zoom and pan), camera.js (the zoom / pan view). Each part owns what it writes: this controller
@@ -56,8 +56,7 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
   const zoomOut = zbtn('축소', '−', () => gestures.zoomStep(1 / 1.6));
   const zoomAll = zbtn('전체 보기', '전체', () => camera.animateView(IDENTITY), 'sch-zoom__all');
   const zoomBox = el('div', { class: 'sch-zoom', role: 'group', 'aria-label': '개략도 확대·축소' }, [zoomIn, zoomOut, zoomAll]);
-  const exitHint = el('p', { class: 'sch-exithint', 'aria-hidden': 'true', hidden: true }, [el('span', { text: '세계 지도로 나가기' })]);
-  root.replaceChildren(svg, heading, exitBtn, banners, caption, legend, inset, zoomBox, exitHint, originBtn);
+  root.replaceChildren(svg, heading, exitBtn, banners, caption, legend, inset, zoomBox, originBtn);
   // the plate is fitted below the banners: refit when one appears or is dismissed
   { let seenH = -1; new ResizeObserver(() => { const h = banners.offsetHeight; if (h !== seenH) { seenH = h; requestAnimationFrame(render); } }).observe(banners); }
   // footprints only where the text says a leg was travelled on foot (Task 61 fix round 1)
@@ -79,7 +78,7 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
   // The view state the plate's parts share (js/ui/schematic/*.js), read-only: the fixed parts, then getters.
   const S = Object.freeze({
     root, svg, store, act, ds, index, sch, nodeById, featureById, pointArrivals,
-    dom: Object.freeze({ heading, caption, legend, inset, banners, originBtn, exitBtn, zoomBox, zoomIn, zoomOut, zoomAll, exitHint }),
+    dom: Object.freeze({ heading, caption, legend, inset, banners, originBtn, exitBtn, zoomBox, zoomIn, zoomOut, zoomAll }),
     layer: (name) => layers[name] || null,
     get area() { return own.area; },
     get journey() { return own.journey; },
@@ -90,7 +89,7 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
   });
   const camera = createCamera({ area: () => own.area, render: () => render() });
   const { P } = plane(S);
-  const { drawBase, drawRiver, drawNodes, drawArrival, drawLanding, drawRelations } = createPlate(S);
+  const { placeGround, drawBase, drawRiver, drawNodes, drawArrival, drawLanding, drawRelations } = createPlate(S);
   const trails = createTrails(S, { tagAt: (key) => layout.tagAt(key) });
   const { legScreen, drawJourney, drawShip } = trails;
   const layout = createLayout(S, { legScreen, camera });
@@ -131,6 +130,7 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     const ctx = context();
     const st = store.get();
+    layers.ground = placeGround();
     layers.base = drawBase();
     layers.river = drawRiver(ctx.quiet, ctx.dim('river-sidon') && !ctx.focus, ctx.focus);
     layers.rel = ctx.focus ? drawRelations(ctx.focus) : null;
@@ -139,7 +139,7 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     layers.nodes = drawNodes(ctx);
     layers.landing = drawLanding();
     layers.ship = s('g', { class: 'sch-ship' });
-    svg.replaceChildren(...[layers.base, layers.river, layers.rel, layers.journey, layers.arrival, layers.nodes, layers.landing, layers.ship].filter(Boolean));
+    svg.replaceChildren(...[layers.ground, layers.base, layers.river, layers.rel, layers.journey, layers.arrival, layers.nodes, layers.landing, layers.ship].filter(Boolean));
     // nodes above the journey trail, but journey badges above nodes' labels
     if (layers.journey) {
       const badges = [...layers.journey.querySelectorAll('.sch-badge')];

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { zoomAbout, panBy, clampView, fitView, fitGrid, lerpView, exitPull, IDENTITY, MAX_K, EXIT_AT } from '../js/core/zoom.js';
+import { zoomAbout, panBy, clampView, fitView, fitGrid, lerpView, IDENTITY, MAX_K } from '../js/core/zoom.js';
 
 const near = (a, b, eps = 1e-6) => assert.ok(Math.abs(a - b) < eps, `${a} ≈ ${b}`);
 const base = { L: 100, T: 50, R: 700, B: 600 };
@@ -46,41 +46,13 @@ test('eased steps interpolate zoom geometrically', () => {
   near(m.k, 2); near(m.tx, 50); near(m.ty, -20);
 });
 
-test('zooming out past the fit: hint, then exit; any zoom-in resets', () => {
-  let r = exitPull(0, { k: 1.4, tx: 0, ty: 0 }, 0.8);
-  assert.deepEqual(r, { pull: 0, state: 'none' }); // still zoomed in: an ordinary zoom-out
-  r = exitPull(0, IDENTITY, 0.9);
-  assert.equal(r.state, 'none');
-  r = exitPull(r.pull, IDENTITY, 0.85);
-  assert.equal(r.state, 'hint');
-  let p = r.pull;
-  while (r.state !== 'exit') { r = exitPull(p, IDENTITY, 0.85); p = r.pull; }
-  assert.ok(p >= EXIT_AT);
-  assert.deepEqual(exitPull(0.4, IDENTITY, 1.1), { pull: 0, state: 'none' });
-});
-
-test('pinch out of the plate: cumulative scale, started at 1×, held past the threshold', async () => {
-  const { pinchExit } = await import('../js/core/zoom.js');
-  assert.equal(pinchExit(1, 0.97), 'none'); // a 3 % squeeze is nothing
-  // the same cumulative scale passed on every move never adds up
-  for (let i = 0; i < 50; i++) assert.equal(pinchExit(1, 0.97), 'none');
-  assert.equal(pinchExit(1, 0.9), 'hint');
-  assert.equal(pinchExit(1, 0.7), 'armed');
-  assert.equal(pinchExit(1, 0.7, true), 'exit');
-  assert.equal(pinchExit(1, 0.9, true), 'hint'); // released early: no exit
-  assert.equal(pinchExit(1.5, 0.5, true), 'none'); // began zoomed in: an ordinary zoom-out
-});
-
-test('wheel momentum that reaches 1× does not pull out', async () => {
-  const { wheelGesture } = await import('../js/core/zoom.js');
-  let g = wheelGesture(null, 0, 2);
-  assert.equal(g.counts, false);
-  g = wheelGesture(g.tracker, 100, 1); // same flick, now at 1×
-  assert.equal(g.counts, false);
-  g = wheelGesture(g.tracker, 200, 1);
-  assert.equal(g.counts, false);
-  g = wheelGesture(g.tracker, 800, 1); // a new gesture, begun at 1×
-  assert.equal(g.counts, true);
+test('zooming or pinching out never leaves the plate: only 「세계 지도로」 and Escape do (owner 2026-12-20)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const zoom = await import('../js/core/zoom.js');
+  for (const k of ['exitPull', 'pinchExit', 'wheelGesture', 'EXIT_AT', 'PINCH_EXIT']) assert.equal(zoom[k], undefined, k);
+  const g = readFileSync(new URL('../js/ui/schematic/gestures.js', import.meta.url), 'utf8');
+  assert.ok(!/showMap|exitHint/.test(g), 'gestures.js never leaves the plate');
+  assert.ok(!readFileSync(new URL('../js/ui/schematic.js', import.meta.url), 'utf8').includes('sch-exithint'));
 });
 
 test('fitting a grid box again after the free area changes centres it in the new area', () => {
