@@ -860,6 +860,10 @@
       {
         "label": "교회 · 복음 자료실: 민수기 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sinai",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sinai?lang=eng"
       }
     ],
     "modern": {
@@ -1116,6 +1120,10 @@
       {
         "label": "교회 · 성경 지도 9. 구약의 세계",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Nile",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nile?lang=eng"
       }
     ]
   },

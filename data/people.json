@@ -21,6 +21,10 @@
       {
         "label": "교회 · 경전 안내서: 아담",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/adam?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Adam",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/adam?lang=eng"
       }
     ]
   },
@@ -91,6 +95,10 @@
       {
         "label": "교회 · 경전 안내서: 에녹",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Enoch",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/enoch?lang=eng"
       }
     ]
   },
@@ -115,6 +123,10 @@
       {
         "label": "교회 · 경전 안내서: 노아",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/noah-bible-patriarch?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Noah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/noah?lang=eng"
       }
     ]
   },
@@ -163,6 +175,10 @@
       {
         "label": "교회 · 경전 안내서: 아브라함",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Abraham",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/abraham?lang=eng"
       }
     ]
   },
@@ -205,6 +221,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 23장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/23?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sarah or Sarai",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sarah?lang=eng"
       }
     ],
     "nameRefs": [
@@ -242,6 +262,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 35장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Isaac",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/isaac?lang=eng"
       }
     ]
   },
@@ -286,6 +310,10 @@
       {
         "label": "교회 · 경전 안내서: 야곱",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jacob-son-of-isaac?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jacob",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jacob?lang=eng"
       }
     ]
   },
@@ -323,6 +351,10 @@
       {
         "label": "교회 · 경전 안내서: 요셉",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/joseph-son-of-jacob?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Joseph",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/joseph?lang=eng"
       }
     ]
   },
@@ -381,6 +413,10 @@
       {
         "label": "교회 · 경전 안내서: 모세",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moses?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Moses",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/moses?lang=eng"
       }
     ]
   },
@@ -417,6 +453,10 @@
       {
         "label": "교회 · 경전 안내서: 아론",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaron-brother-of-moses?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Aaron",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/aaron?lang=eng"
       }
     ]
   },
@@ -464,6 +504,10 @@
       {
         "label": "교회 · 복음 자료실: 여호수아 24장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/24?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Joshua",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/joshua?lang=eng"
       }
     ]
   },
@@ -503,6 +547,10 @@
       {
         "label": "교회 · 복음 자료실: 사사기 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gideon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gideon?lang=eng"
       }
     ]
   },
@@ -539,6 +587,10 @@
       {
         "label": "교회 · 복음 자료실: 룻기 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ruth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ruth?lang=eng"
       }
     ],
     "nameRefs": [
@@ -584,6 +636,10 @@
       {
         "label": "교회 · 경전 안내서: 사무엘",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samuel-old-testament-prophet?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Samuel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/samuel?lang=eng"
       }
     ]
   },
@@ -635,6 +691,10 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 31장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Saul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/saul?lang=eng"
       }
     ]
   },
@@ -688,6 +748,10 @@
       {
         "label": "교회 · 경전 안내서: 다윗",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/david?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): David",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/david?lang=eng"
       }
     ]
   },
@@ -720,6 +784,10 @@
       {
         "label": "교회 · 경전 안내서: 솔로몬",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/solomon?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Solomon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/solomon?lang=eng"
       }
     ]
   },
@@ -761,6 +829,10 @@
       {
         "label": "교회 · 경전 안내서: 엘리야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elijah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elijah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elijah?lang=eng"
       }
     ]
   },
@@ -796,6 +868,10 @@
       {
         "label": "교회 · 경전 안내서: 엘리사",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisha?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elisha",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elisha?lang=eng"
       }
     ]
   },
@@ -821,6 +897,10 @@
       {
         "label": "교회 · 경전 안내서: 이사야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/isaiah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Isaiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/isaiah?lang=eng"
       }
     ]
   },
@@ -857,6 +937,10 @@
       {
         "label": "교회 · 경전 안내서: 예레미야",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jeremiah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jeremiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng"
       }
     ]
   },
@@ -883,6 +967,10 @@
       {
         "label": "교회 · 경전 안내서: 다니엘",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/daniel?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Daniel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/daniel?lang=eng"
       }
     ]
   },
@@ -919,6 +1007,10 @@
       {
         "label": "교회 · 복음 자료실: 에스더 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/esth/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Esther, book of",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/esther-book-of?lang=eng"
       }
     ],
     "nameRefs": [
@@ -961,6 +1053,10 @@
       {
         "label": "교회 · 복음 자료실: 에스라 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ezra",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ezra?lang=eng"
       }
     ]
   },
@@ -1001,6 +1097,10 @@
       {
         "label": "교회 · 복음 자료실: 느헤미야 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Nehemiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nehemiah?lang=eng"
       }
     ]
   },
@@ -1448,6 +1548,10 @@
       {
         "label": "교회 · 경전 안내서: 예수 그리스도",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jesus-christ?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Christ",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/christ?lang=eng"
       }
     ]
   },
@@ -1552,6 +1656,10 @@
       {
         "label": "교회 · 복음 자료실: 마태복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Joseph",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/joseph?lang=eng"
       }
     ]
   },
@@ -1600,6 +1708,10 @@
       {
         "label": "교회 · 복음 자료실: 교리와 성약 84편",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): John the Baptist",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/john-the-baptist?lang=eng"
       }
     ]
   },
@@ -1668,6 +1780,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Peter",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/peter?lang=eng"
       }
     ]
   },
@@ -1705,6 +1821,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 12장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): James",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/james?lang=eng"
       }
     ]
   },
@@ -1752,6 +1872,10 @@
       {
         "label": "교회 · 복음 자료실: 교리와 성약 7편",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): John",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/john?lang=eng"
       }
     ]
   },
@@ -1848,6 +1972,10 @@
       {
         "label": "교회 · 경전 안내서: 바울",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/paul?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
       }
     ]
   },
@@ -1904,6 +2032,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 15장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Barnabas",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/barnabas?lang=eng"
       }
     ]
   },
@@ -1946,6 +2078,10 @@
       {
         "label": "교회 · 복음 자료실: 마가복음 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/16?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mary Magdalene",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mary-magdalene?lang=eng"
       }
     ],
     "nameRefs": [
@@ -1981,6 +2117,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Stephen",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/stephen?lang=eng"
       }
     ]
   },
@@ -2022,6 +2162,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Philip",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/philip?lang=eng"
       }
     ]
   },
@@ -2066,6 +2210,10 @@
       {
         "label": "교회 · 복음 자료실: 디모데후서 3장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Timothy",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/timothy?lang=eng"
       }
     ]
   },
@@ -2230,6 +2378,10 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 12장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mary",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mary?lang=eng"
       }
     ],
     "nameRefs": [
@@ -2401,6 +2553,10 @@
       {
         "label": "교회 · 경전 안내서: 리하이",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/lehi-father-of-nephi?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Lehi",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/lehi?lang=eng"
       }
     ]
   },
@@ -5323,6 +5479,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 22장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/22?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ahab",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ahab?lang=eng"
       }
     ]
   },
@@ -5351,6 +5511,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Cornelius",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cornelius?lang=eng"
       }
     ]
   },
@@ -5388,6 +5552,10 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Eli",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/eli?lang=eng"
       }
     ]
   },
@@ -5428,6 +5596,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 36장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/36?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Esau",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/esau?lang=eng"
       }
     ]
   },
@@ -5464,6 +5636,10 @@
       {
         "label": "교회 · 경전 안내서: 유다",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/judah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ezekiel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ezekiel?lang=eng"
       }
     ]
   },
@@ -5496,6 +5672,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hagar",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hagar?lang=eng"
       }
     ]
   },
@@ -5529,6 +5709,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기하 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hezekiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hezekiah?lang=eng"
       }
     ]
   },
@@ -5567,6 +5751,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 25장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/25?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ishmael",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ishmael?lang=eng"
       }
     ]
   },
@@ -5603,6 +5791,10 @@
       {
         "label": "교회 · 복음 자료실: 역대하 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/19?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jehoshaphat",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jehoshaphat?lang=eng"
       }
     ]
   },
@@ -5636,6 +5828,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jeroboam",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jeroboam?lang=eng"
       }
     ]
   },
@@ -5669,6 +5865,10 @@
       {
         "label": "교회 · 복음 자료실: 교리와 성약 84편",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/84?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jethro",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jethro?lang=eng"
       }
     ]
   },
@@ -5705,6 +5905,10 @@
       {
         "label": "교회 · 복음 자료실: 요나 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jonah/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jonah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jonah?lang=eng"
       }
     ]
   },
@@ -5745,6 +5949,10 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 31장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jonathan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jonathan?lang=eng"
       }
     ]
   },
@@ -5778,6 +5986,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기하 23장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/23?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Josiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/josiah?lang=eng"
       }
     ]
   },
@@ -5818,6 +6030,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 49장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/49?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Judah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/judah?lang=eng"
       }
     ]
   },
@@ -5852,6 +6068,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/19?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Lot",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/lot?lang=eng"
       }
     ]
   },
@@ -5876,6 +6096,10 @@
       {
         "label": "교회 · 경전 안내서: 마가",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mark?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mark",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mark?lang=eng"
       }
     ]
   },
@@ -5908,6 +6132,10 @@
       {
         "label": "교회 · 복음 자료실: 교리와 성약 107편",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/107?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Melchizedek",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/melchizedek?lang=eng"
       }
     ]
   },
@@ -5947,6 +6175,10 @@
       {
         "label": "교회 · 복음 자료실: 룻기 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ruth/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Naomi",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/naomi?lang=eng"
       }
     ]
   },
@@ -5984,6 +6216,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Nathan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nathan?lang=eng"
       }
     ]
   },
@@ -6025,6 +6261,10 @@
       {
         "label": "교회 · 복음 자료실: 다니엘 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Nebuchadnezzar, Nebuchadrezzar",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nebuchadnezzar?lang=eng"
       }
     ]
   },
@@ -6056,6 +6296,10 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/19?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Nicodemus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nicodemus?lang=eng"
       }
     ]
   },
@@ -6088,6 +6332,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Rehoboam",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rehoboam?lang=eng"
       }
     ]
   },
@@ -6122,6 +6370,10 @@
       {
         "label": "교회 · 복음 자료실: 사사기 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/16?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Samson",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/samson?lang=eng"
       }
     ]
   },
@@ -6158,6 +6410,10 @@
       {
         "label": "교회 · 복음 자료실: 에스라 3장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Zerubbabel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/zerubbabel?lang=eng"
       }
     ]
   },
