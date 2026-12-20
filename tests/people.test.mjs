@@ -29,7 +29,7 @@ test('people: shape of every entry', () => {
     assert.ok(Array.isArray(p.aliases), `${p.id}.aliases`);
     assert.ok(Array.isArray(p.eventIds) && p.eventIds.length, `${p.id}: no eventIds`);
     // Church pages (in Korean where there is one: the Bible Dictionary is English only) and the Church Historian's Press
-    for (const s of p.sources || []) assert.match(s.url, /^https:\/\/www\.(churchofjesuschrist\.org\/.+lang=(kor|eng)|churchhistorianspress\.org\/)|^https:\/\/kr\.churchofjesuschrist\.org\/bc\/content\/.+\.pdf$/, `${p.id} source`);
+    for (const s of p.sources || []) assert.match(s.url, /^https:\/\/www\.(churchofjesuschrist\.org\/.+lang=(kor|eng)|churchhistorianspress\.org\/)|^https:\/\/www\.josephsmithpapers\.org\/person\/[a-z0-9-]+$|^https:\/\/kr\.churchofjesuschrist\.org\/bc\/content\/.+\.pdf$/, `${p.id} source`);
   }
 });
 

@@ -1047,7 +1047,7 @@
       1844
     ],
     "title": "조셉과 하이럼 스미스의 순교",
-    "text": "교리와 성약 135편은 1844년 6월 27일 일리노이 주 카테지에서 선지자 조셉 스미스와 그의 형 하이럼 스미스가 순교한 일을 목격자 존 테일러 장로가 기술한 것이다. 교회 역사 주제는 두 사람이 재판을 기다리며 감옥 위층에 있다가 무장 폭도의 습격으로 목숨을 잃었다고 설명한다.",
+    "text": "교리와 성약 135편은 1844년 6월 27일 일리노이 주 카테지에서 선지자 조셉 스미스와 그의 형 하이럼 스미스가 순교한 일을 목격자 존 테일러 장로가 기술한 것이다. 교회 역사 주제는 두 사람이 재판을 기다리며 감옥 위층에 있다가 무장 폭도의 습격으로 목숨을 잃었다고 설명한다. 감옥에 함께 있던 윌라드 리차즈는 존 테일러와 함께 지팡이를 곤봉처럼 움켜쥐고 문을 막으며 폭도들이 들이미는 소총과 총검을 쳐냈고, 조셉이 창밖으로 떨어지자 총탄이 날아드는 가운데 달려가 창밖을 내다보았다(「성도들」 1권 44장).",
     "refs": [
       "교성 135"
     ],
@@ -1071,6 +1071,10 @@
       {
         "label": "BYU · RSC: Taylor, “John Taylor: Witness to the Martyrdom of the Prophet Joseph Smith” (영문)",
         "url": "https://rsc.byu.edu/champion-liberty-john-taylor/john-taylor-witness-martyrdom-prophet-joseph-smith"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 44장 “도살장으로 끌려가는 어린 양”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/44-a-lamb-to-the-slaughter?lang=kor"
       }
     ],
     "videos": [
@@ -1084,6 +1088,27 @@
         "title": "The Martyrdom D&C 135-136",
         "channel": "BYU Religious Education",
         "start": 80
+      }
+    ]
+  },
+  {
+    "id": "wr-bodies-nauvoo-1844",
+    "placeId": "nauvoo-il",
+    "relatedPlaceIds": [
+      "carthage-il"
+    ],
+    "collection": "history",
+    "year": [
+      1844,
+      1844
+    ],
+    "title": "순교자들의 시신을 나부로 옮긴 윌라드 리차즈",
+    "text": "카테지 감옥에서 귓불에 미미한 상처만 입고 살아남은 윌라드 리차즈는 습격이 있던 날 밤 존 테일러와 함께, 조셉과 하이럼의 죽음에 보복하지 말라고 성도들에게 간청하는 편지를 썼다. 이튿날 오후 그는 새뮤얼 스미스와 함께 두 사람의 시신을 마차에 싣고 나부로 돌아왔고, 성전을 지나 나부 맨션으로 가는 마차 뒤로 긴 행렬이 이어졌다. 윌라드는 만여 명의 성도 앞에서 연단에 올라 “보상의 율법을 믿으십시오.”, “복수는 주님께 맡기십시오.”라고 간청했다(「성도들」 1권 45장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 45장 “전능한 기초”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/45-an-almighty-foundation?lang=kor"
       }
     ]
   },
@@ -1185,7 +1210,7 @@
       1830
     ],
     "title": "캐터로거스 부족에게 몰몬경을 전하다",
-    "text": "레이맨인 선교사들은 1830년 가을 뉴욕주 버펄로 근처의 캐터로거스 부족에게서 선교를 시작했다. 교리와 성약 학생 교재에 따르면 그들은 비교적 호의적으로 받아들여졌고, 몰몬경 몇 권을 남기고 서쪽으로 떠났다.",
+    "text": "레이맨인 선교사들은 1830년 가을 뉴욕주 버펄로 근처의 캐터로거스 부족에게서 선교를 시작했다. 교리와 성약 학생 교재에 따르면 그들은 비교적 호의적으로 받아들여졌고, 몰몬경 몇 권을 남기고 서쪽으로 떠났다. 교리와 성약 32편은 팔리 피 프랫과 지바 피터슨이 올리버 카우드리, 피터 휘트머 이세와 함께 광야로 레이맨인 가운데로 가도록 했다(교성 32:2–3).",
     "refs": [
       "교성 32"
     ],
@@ -1304,6 +1329,31 @@
         "youtubeId": "xyVzj8Kbr18",
         "title": "Chapter 49: Missionaries in Other Lands (June 1837–October 1841)",
         "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "wr-walkerfold-jennetta-1838",
+    "placeId": "walkerfold",
+    "relatedPlaceIds": [
+      "preston"
+    ],
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "워커폴드 인근에서 제네타를 만난 윌라드 리차즈",
+    "text": "1838년 봄, 영국에 온 지 여덟 달이 된 윌라드 리차즈는 리블강 밸리의 지부들을 순회하다가 워커폴드 인근 마을에서 제네타 리차즈를 만났다. 두 사람은 성이 같았지만 친척은 아니었고, 모임 장소까지 함께 걷던 길에 윌라드는 “저는 제 성 리차즈가 참 좋습니다. 언제까지나 그게 제 성이었으면 하죠.”라고 말했다. 몇 주 뒤 히버 시 킴볼과 올슨 하이드는 미국으로 돌아가기 전 프레스턴에서 대회를 열어 조셉 필딩을 새 선교부 회장으로, 윌라드를 그 보좌로 불렀고, 윌라드는 히버의 예언대로 제네타와 결혼했다(「성도들」 1권 26장, 34장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 26장 “거룩하고 성별된 땅”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 34장 “도시를 세우라”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/34-build-up-a-city?lang=kor"
       }
     ]
   },
@@ -2535,7 +2585,7 @@
       1830
     ],
     "title": "레이맨인 선교사들과 커틀랜드의 개종자들",
-    "text": "1830년 가을 서쪽으로 가던 선교사들은 팔리 피 프랫의 전 목사 시드니 리그돈을 만나려고 커틀랜드 근처에 머물렀다. 교회 역사 주제 「팔리 피 프랫」에 따르면 시드니와 피비 리그돈을 포함해 커틀랜드 주변의 100여 명이 교회에 들어왔다. 개종자 프레드릭 지 윌리엄스가 일행에 합류했고, 선교사들은 다시 서쪽으로 떠났다(「성도들」 1권 10장).",
+    "text": "1830년 가을 서쪽으로 가던 선교사들은 팔리 피 프랫의 전 목사 시드니 리그돈을 만나려고 커틀랜드 근처에 머물렀다. 교회 역사 주제 「팔리 피 프랫」에 따르면 시드니와 피비 리그돈을 포함해 커틀랜드 주변의 100여 명이 교회에 들어왔다. 개종자 프레드릭 지 윌리엄스가 일행에 합류했고, 선교사들은 다시 서쪽으로 떠났다(「성도들」 1권 10장). 이 선교사들은 올리버 카우드리, 피터 휘트머 이세, 팔리 피 프랫, 지바 피터슨이었다(교성 32:2–3).",
     "refs": [],
     "sources": [
       {
@@ -2549,6 +2599,10 @@
       {
         "label": "교회 · 교리와 성약 학생 교재: 제32편 “The First Mission among the Lamanites” (영문)",
         "url": "https://www.churchofjesuschrist.org/study/manual/doctrine-and-covenants-student-manual/section-32-the-first-mission-among-the-lamanites?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
       }
     ],
     "videos": [
@@ -3069,7 +3123,7 @@
       1832
     ],
     "title": "하이럼에서 받은 계시와 시현",
-    "text": "1831년 11월 하이럼에서 열린 장로들의 특별 대회는 그때까지 받은 계시들을 책으로 펴내기로 했고, 이 대회 동안 교리와 성약 1편(주님의 서문)과 133편이 주어졌고, 계시에 쓰인 언어를 두고 몇몇 사람이 부정적으로 말한 뒤 67편이 이어졌다. 조셉과 에머는 존 존슨 부부의 집에 살았고, 조셉은 위층 방에서 성경 번역에 힘썼다. 1832년 2월 16일 요한복음 5장 29절을 번역한 뒤 조셉 스미스와 시드니 리그돈은 부활과 영광의 왕국들에 관한 시현(교리와 성약 76편)을 보았다.",
+    "text": "1831년 11월 하이럼에서 열린 장로들의 특별 대회는 그때까지 받은 계시들을 책으로 펴내기로 했고, 이 대회 동안 교리와 성약 1편(주님의 서문)과 133편이 주어졌고, 계시에 쓰인 언어를 두고 몇몇 사람이 부정적으로 말한 뒤 67편이 이어졌다. 조셉과 에머는 존 존슨 부부의 집에 살았고, 조셉은 위층 방에서 성경 번역에 힘썼다. 1832년 2월 16일 요한복음 5장 29절을 번역한 뒤 조셉 스미스와 시드니 리그돈은 부활과 영광의 왕국들에 관한 시현(교리와 성약 76편)을 보았다. 대회는 시드니 리그돈, 올리버 카우드리, 윌리엄 이 매클렐른에게 계명의 책 서문을 쓰게 했으나, 그 초안에 만족하지 못한 평의회가 조셉에게 주님의 뜻을 구해 보라고 부탁하자 주님께서 새로운 서문을 계시해 주셨다(「성도들」 1권 13장).",
     "refs": [
       "교성 1",
       "교성 67",
@@ -3122,6 +3176,14 @@
       {
         "label": "교회 · 복음 자료실: 교리와 성약 67편",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/67?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 13장 “은사가 돌아오다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/13-the-gift-has-returned?lang=kor"
+      },
+      {
+        "label": "교회 · 계시를 받은 배경: 윌리엄 매클렐른의 다섯 가지 질문",
+        "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/william-mclellins-five-questions?lang=kor"
       }
     ],
     "videos": [
@@ -3134,6 +3196,42 @@
         "youtubeId": "M1ZPBny1PHM",
         "title": "Chapter 26: The Three Kingdoms of Heaven (16 February 1832)",
         "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "wem-independence-1833",
+    "placeId": "independence-mo",
+    "collection": "history",
+    "year": [
+      1833,
+      1833
+    ],
+    "title": "숲에서 증인들에게 물은 윌리엄 매클렐른",
+    "text": "1833년 7월 인디펜던스에서 폭도들이 교회 인쇄소를 부수자 윌리엄 매클렐른은 숲으로 피했다가 빅블루강 옆 휘트머 가족의 정착지에 숨어들었다. 숲에서 데이비드 휘트머와 올리버 카우드리를 만난 그는 “하나님을 경외하는 마음으로 내게 말해 줘. 몰몬경은 참된가?”라고 물었고, 두 사람이 하나님께서 천사를 보내 번역이 참되다는 것을 알려 주셨다고 증언하자 “나는 자네들을 믿네.”라고 말했다. 그 뒤 성도들이 빅블루강 옆에서 폭도들과 싸우는 동안, 그는 시드니 길버트의 상점을 약탈하려던 사람을 붙잡으려다 고발당해 다른 형제들과 함께 인디펜던스 법정에 섰다(「성도들」 1권 17장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 17장 “폭도들에게 목숨을 잃을지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/17-though-the-mob-kill-us?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "wem-far-west-1838",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "파웨스트 광장의 윌리엄 매클렐른과 히버 시 킴볼",
+    "text": "1838년 가을 조셉 스미스가 붙잡힌 뒤, 과거에 사도였던 윌리엄 매클렐른은 병사들을 거느리고 파웨스트의 집들을 약탈하며 다니다가 광장에서 감시받던 히버 시 킴볼에게 “히버 형제, 이제 포로로 전락한 선지자 조셉 스미스를 어떻게 생각하시오?”라고 물었다. 히버는 “저는 그 어느 때보다도 더 선지자에게 만족합니다. 몰몬이즘은 참되고, 조셉은 살아 계신 하나님의 참된 선지자입니다.”라고 간증했다(「성도들」 1권 31장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 31장 “어찌해야 이 상황이 끝이 날까요?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/31-how-will-this-end?lang=kor"
       }
     ]
   },
@@ -4421,7 +4519,7 @@
       1829
     ],
     "title": "교리와 성약 6편 — 올리버 카우드리가 서기가 되다",
-    "text": "1829년 4월 7일 올리버 카우드리가 몰몬경 번역 서기로 일하기 시작한 뒤, 선지자가 우림과 둠밈을 통해 여쭈어 받은 응답이다. 머리말은 올리버가 그 전에 이미 판에 관한 선지자의 증언이 참되다는 나타내심을 받았다고 적는다.",
+    "text": "1829년 4월 7일 올리버 카우드리가 몰몬경 번역 서기로 일하기 시작한 뒤, 선지자가 우림과 둠밈을 통해 여쭈어 받은 응답이다. 머리말은 올리버가 그 전에 이미 판에 관한 선지자의 증언이 참되다는 나타내심을 받았다고 적는다. 올리버는 학기가 끝나자 조셉의 동생 새뮤얼 에이치 스미스와 함께 160킬로미터가 넘는 길을 걸어 하모니로 왔다(「성도들」 1권 6장).",
     "refs": [
       "교성 6"
     ],
@@ -4440,6 +4538,10 @@
       {
         "label": "기타 · Joseph Smith Papers: Revelation, April 1829–A [D&C 6] (영문)",
         "url": "https://www.josephsmithpapers.org/paper-summary/revelation-april-1829-a-dc-6/1"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 6장 “하나님의 은사와 권능으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/06-the-gift-and-power-of-god?lang=kor"
       }
     ],
     "videos": [
@@ -6187,7 +6289,7 @@
       1831
     ],
     "title": "교리와 성약 65편 — 기도로 불린 계시",
-    "text": "1831년 10월 하이럼에서 받은 계시로, 선지자는 이를 하나의 기도라고 불렀다. 머리말 요약에 따르면 하나님 왕국의 열쇠가 땅에 있는 사람에게 위임되었고 복음의 대의는 승리할 것임을 말한다(교성 65편 머리말).",
+    "text": "1831년 10월 하이럼에서 받은 계시로, 선지자는 이를 하나의 기도라고 불렀다. 머리말 요약에 따르면 하나님 왕국의 열쇠가 땅에 있는 사람에게 위임되었고 복음의 대의는 승리할 것임을 말한다(교성 65편 머리말). 윌리엄 이 매클렐른은 이 계시가 주어진 존 존슨의 집 모임에서 1시간 30분 동안 참석자들에게 말씀을 전했다고 일지에 기록했다.",
     "refs": [
       "교성 65"
     ],
@@ -6206,6 +6308,10 @@
       {
         "label": "기타 · Joseph Smith Papers: Revelation, 30 October 1831 [D&C 65] (영문)",
         "url": "https://www.josephsmithpapers.org/paper-summary/revelation-30-october-1831-dc-65/1"
+      },
+      {
+        "label": "교회 · 계시를 받은 배경: 윌리엄 매클렐른의 다섯 가지 질문",
+        "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/william-mclellins-five-questions?lang=kor"
       }
     ]
   },
@@ -6256,7 +6362,7 @@
       1831
     ],
     "title": "교리와 성약 69편 — 계시 원고를 미주리로",
-    "text": "11월 1일 특별 대회의 결정으로 올리버 카우드리가 편집된 계시 원고와 교회 건축 헌금을 가지고 인디펜던스로 가게 되자, 정착촌이 드문 변경을 지나는 길에 동반자가 필요하여 1831년 11월 하이럼에서 받은 계시이다.",
+    "text": "11월 1일 특별 대회의 결정으로 올리버 카우드리가 편집된 계시 원고와 교회 건축 헌금을 가지고 인디펜던스로 가게 되자, 정착촌이 드문 변경을 지나는 길에 동반자가 필요하여 1831년 11월 하이럼에서 받은 계시이다. 계시는 존 휘트머가 올리버 카우드리와 함께 가고, 교회에 관하여 관찰하며 알게 될 중요한 사실을 모두 기록하여 역사로 만드는 일을 계속하라고 했다(교성 69:2–3).",
     "refs": [
       "교성 69"
     ],
@@ -6282,6 +6388,32 @@
         "youtubeId": "_iTrTlanQ9Q",
         "title": "Chapter 23: The Doctrine and Covenants: August-November 1831",
         "channel": "The Church of Jesus Christ of Latter-day Saints"
+      }
+    ]
+  },
+  {
+    "id": "jw-far-west-1836",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1836,
+      1838
+    ],
+    "title": "존 휘트머와 파웨스트의 땅",
+    "text": "미주리 교회 회장단의 보좌였던 존 휘트머는 윌리엄 펠프스와 함께, 계시에서 지시받은 것과 달리 감독단이나 고등평의회와 아무 논의도 하지 않은 채 파웨스트를 세웠고, 기부금으로 자신들 명의의 땅을 사고팔아 개인적인 이익을 챙기기도 했다(「성도들」 1권 25장). 두 사람이 파웨스트의 교회 소유지를 팔아 수익을 가로챈 일이 해결되지 않자, 1838년 고등평의회는 그들을 직분에서 물러나게 한 뒤 파문했고 조셉 스미스는 그 결정을 승인했다(「성도들」 1권 26장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 26장 “거룩하고 성별된 땅”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor"
+      },
+      {
+        "label": "기타 · Joseph Smith Papers: John Whitmer (영문)",
+        "url": "https://www.josephsmithpapers.org/person/john-whitmer"
       }
     ]
   },
@@ -7553,6 +7685,94 @@
       {
         "label": "기타 · Joseph Smith Papers: Revelation, 23 July 1837 [D&C 112] (영문)",
         "url": "https://www.josephsmithpapers.org/paper-summary/revelation-23-july-1837-dc-112/1"
+      }
+    ]
+  },
+  {
+    "id": "tbm-far-west-affidavit-1838",
+    "placeId": "far-west-mo",
+    "collection": "history",
+    "year": [
+      1838,
+      1838
+    ],
+    "title": "파웨스트를 떠나 진술서를 쓴 토머스 비 마쉬",
+    "text": "미주리주 파웨스트로 이주한 뒤 십이사도 정원회 회장 토머스 비 마쉬는 조셉 스미스에게 비판적으로 돌아섰고, 성도들이 폭도와 무력으로 맞서는 것에 반대했다. 1838년 가을 가족과 함께 파웨스트를 떠난 그는 10월에 조셉이 주와 나라, 나아가 세계를 다스리려 한다고 주장하는 진술서를 썼고, 올슨 하이드가 그 내용이 사실이라는 서명을 더했다. 미주리주 관리들은 이 진술서를 성도들에게 불리한 증거로 사용했다(「성도들」 1권 29장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 토머스 비 마쉬",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/thomas-b-marsh?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 계시를 받은 배경: 토머스 마쉬의 신앙과 타락",
+        "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/the-faith-and-fall-of-thomas-marsh?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "tbm-florence-rebaptism-1857",
+    "placeId": "winter-quarters-ne",
+    "collection": "history",
+    "year": [
+      1857,
+      1857
+    ],
+    "title": "플로렌스에서 다시 침례받은 토머스 비 마쉬",
+    "text": "1838년 교회를 떠난 토머스 비 마쉬는 1854년 아내 엘리자베스가 세상을 떠나고 삼 년 뒤 교회 재입교를 요청했다. 솔트레이크시티의 히버 시 킴볼에게 보낸 편지에서 그는 “주님은 나 없이도 무고하게 잘 지내실 수 있으며 내가 그 회원들에게서 떨어져 나와도 아무것도 잃은 것이 없으시지만, 나는 무엇을 잃었단 말입니까?!”라고 한탄했다. 그는 교회의 이주를 돕던 중에 네브라스카주 플로렌스에서 다시 침례받았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 토머스 비 마쉬",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/thomas-b-marsh?lang=kor"
+      },
+      {
+        "label": "교회 · 계시를 받은 배경: 토머스 마쉬의 신앙과 타락",
+        "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/the-faith-and-fall-of-thomas-marsh?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "tbm-slc-return-1857",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1857,
+      1857
+    ],
+    "title": "솔트레이크시티에서 용서를 구한 토머스 비 마쉬",
+    "text": "1857년 9월 솔트레이크시티에 도착한 토머스 비 마쉬는 브리검 영의 허락을 받아 성도들에게 말씀을 전하며, 약해진 목소리로 자신의 배도를 설명하고 용서를 구했다. 그는 “저는 선지자 조셉을 질투하게 되었으며, 그러면서 저의 시야가 흐려졌고”라고 고백했다. 연설이 끝나자 브리검 영은 그를 정식 회원으로 다시 받아들이는 결정에 대해 지지 여부를 물었고, 반대하는 손은 하나도 없었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 계시를 받은 배경: 토머스 마쉬의 신앙과 타락",
+        "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/the-faith-and-fall-of-thomas-marsh?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 26장 “시온에 가장 유익하도록”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/26-for-the-best-good-of-zion?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "tbm-death-ogden-1862",
+    "placeId": "ogden-ut",
+    "collection": "history",
+    "year": [
+      1862,
+      1862
+    ],
+    "title": "토머스 비 마쉬의 마지막 해",
+    "text": "유타에 정착한 토머스 비 마쉬는 한나 애덤스와 결혼하고 스패니쉬포크에서 교사로 일했다. 뒤에 옥든으로 이주한 그는 1862년에 생을 마쳤다(교회 역사 주제: 토머스 비 마쉬).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 토머스 비 마쉬",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/thomas-b-marsh?lang=kor"
       }
     ]
   },
@@ -9830,7 +10050,7 @@
       1829
     ],
     "title": "여덟 증인이 금판을 봄",
-    "text": "세 증인이 판을 보고 며칠 뒤, 휘트머 가족이 맨체스터의 스미스 가족 농장을 찾아왔다. 조셉은 아버지 조셉 일세, 하이럼, 새뮤얼, 휘트머 형제 크리스찬, 제이콥, 피터 이세, 존, 그리고 하이럼 페이지와 함께 스미스 가족이 기도하던 숲으로 가서 판을 보여 주었다. 그들은 천사를 보지는 않았지만 판을 들고 낱장을 넘겨 보았다. 여덟 증인의 증언도 1830년 초판에 실렸다. 교회 역사 주제는 조셉 스미스 일세가 이렇게 몰몬경의 여덟 증인 중 한 사람이 되었다고 기록한다.",
+    "text": "세 증인이 판을 보고 며칠 뒤, 휘트머 가족이 맨체스터의 스미스 가족 농장을 찾아왔다. 조셉은 아버지 조셉 일세, 하이럼, 새뮤얼 에이치 스미스, 휘트머 형제 크리스찬, 제이콥, 피터 이세, 존, 그리고 하이럼 페이지와 함께 스미스 가족이 기도하던 숲으로 가서 판을 보여 주었다. 그들은 천사를 보지는 않았지만 판을 들고 낱장을 넘겨 보았다. 여덟 증인의 증언도 1830년 초판에 실렸다. 교회 역사 주제는 조셉 스미스 일세가 이렇게 몰몬경의 여덟 증인 중 한 사람이 되었다고 기록한다. 교회 역사 주제 「몰몬경의 증인들」은 이 여덟 증인 가운데 휘트머 형제로 크리스찬 휘트머, 제이콥 휘트머, 피터 휘트머 이세, 존 휘트머를 꼽는다.",
     "refs": [],
     "sources": [
       {
@@ -9983,7 +10203,7 @@
       1838
     ],
     "title": "리치몬드 감옥과 심리",
-    "text": "파웨스트에서 붙잡힌 조셉 스미스와 지도자들은 잭슨군을 거쳐 리치몬드로 보내져, 발목에 족쇄를 찬 채 통나무 집에 갇혔다. 1838년 11월 12일 60명이 넘는 성도들이 리치몬드 법정으로 호송되어 오스틴 킹 판사 앞에서 2주가 넘는 심리를 받았다. 심리 뒤 조셉과 하이럼 등은 리버티 감옥으로 보내졌고, 팔리 프랫을 비롯한 다섯 명은 리치몬드 감옥에 남았다.",
+    "text": "파웨스트에서 붙잡힌 조셉 스미스와 지도자들은 잭슨군을 거쳐 리치몬드로 보내져, 발목에 족쇄를 찬 채 통나무 집에 갇혔다. 1838년 11월 12일 60명이 넘는 성도들이 리치몬드 법정으로 호송되어 오스틴 킹 판사 앞에서 2주가 넘는 심리를 받았다. 심리 뒤 조셉과 하이럼 등은 리버티 감옥으로 보내졌고, 팔리 프랫을 비롯한 다섯 명은 리치몬드 감옥에 남았다. 자신들도 기소될 것을 두려워한 존 코릴과 윌리엄 펠프스, 존 휘트머 등은 조셉에게 불리한 증언을 하는 조건으로 자유를 보장받기로 미주리주 정부와 거래했다(「성도들」 1권 31장).",
     "refs": [],
     "sources": [
       {
@@ -13379,6 +13599,49 @@
       {
         "label": "교회 · 복음 자료실: 「성도들」 4권 3장 “훌륭하게 싸우고”",
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/03-a-good-fight?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "jh-paiute-leaders-slc-1857",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1857,
+      1857
+    ],
+    "title": "파이우트족 지도자들과 솔트레이크시티에 간 제이컵 햄블린",
+    "text": "1857년 8월 유타 남부의 인디언 선교부 회장 제이컵 햄블린은 조지 에이 스미스와 함께 파이우트족 지도자들을 데리고 솔트레이크시티로 향했다. 군대와의 갈등에 대비해 브리검 영이 부족 지도자들을 평의회에 초대했고, 제이컵은 그 모임에서 통역을 할 예정이었다. 9월 10일 브리검이 군대를 피해 산으로 가야 할 경우에 대비해 파이우트족의 식량 저장 방법을 알아보려고 그를 만나 이야기하던 중에, 시더시티에서 온 전령 제임스 해슬람이 마운틴 메도스 포위 소식을 가져왔다(「성도들」 2권 18장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 18장 “늦었어, 너무 늦어 버렸어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/18-too-late-too-late?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "tbm-palmyra-1829",
+    "placeId": "palmyra-ny",
+    "relatedPlaceIds": [
+      "boston-ma"
+    ],
+    "collection": "history",
+    "year": [
+      1829,
+      1829
+    ],
+    "title": "팔마이라 그랜딘 인쇄소를 찾은 토머스 비 마쉬",
+    "text": "1829년 보스턴에 살던 토머스 마쉬는 영에 이끌려 뉴욕 서부로 여행했다가, 돌아가는 길에 묵은 집에서 조셉 스미스의 “황금 책” 이야기를 들었다. 그는 곧장 팔마이라의 그랜딘 인쇄소를 찾아가 마틴 해리스를 만났고, 막 인쇄된 몰몬경 16쪽 분량의 낱장을 받아 들었다. 해리스는 그를 올리버 카우드리에게 데려갔고, 보스턴으로 돌아간 마쉬가 낱장을 보여 주자 아내 엘리자베스도 그 일이 하나님에게서 온 것임을 믿었다(「성도들」 1권 8장).",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "교회 · 계시를 받은 배경: 토머스 마쉬의 신앙과 타락",
+        "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/the-faith-and-fall-of-thomas-marsh?lang=kor"
       }
     ]
   }

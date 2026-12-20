@@ -8006,5 +8006,627 @@
         "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/45-an-almighty-foundation?lang=kor"
       }
     ]
+  },
+  {
+    "id": "jacob-hamblin",
+    "nameKo": "제이컵 햄블린",
+    "nameEn": "Jacob Hamblin",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "제이컵 햄블린",
+      "햄블린"
+    ],
+    "summary": "유타 남부 인디언 선교부 회장으로 원주민 사이에서 평생 봉사한 선교사.",
+    "story": "1854년 브리검 영은 제이컵 햄블린을 포함한 스무여 명을 유타 남부 인디언 선교부에 불렀다. 처음 뉴하모니에 있던 선교부 본부는 물이 부족해 산타클라라로 옮겼고, 그는 유타 남부와 네바다의 파이우트족과 함께 일하며 원주민 사이에서 지내느라 대부분의 시간을 가족과 떨어져 보냈다. 그는 이 선교를 평생의 부름으로 여겼고, 1870년 무렵 가족과 커냅으로 옮겨 호피족과 나바호족 사이에서도 봉사를 이어 갔다.",
+    "eventIds": [
+      "jh-paiute-leaders-slc-1857",
+      "dc-hamblin-home-1863",
+      "dc-hamblin-navajo-council-1875"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 18장 “늦었어, 너무 늦어 버렸어”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/18-too-late-too-late?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 장소 안내: Jacob Hamblin Home (영문)",
+        "url": "https://www.churchofjesuschrist.org/learn/locations/hamblin-home?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "jezebel",
+    "nameKo": "이세벨",
+    "nameEn": "Jezebel",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "이세벨"
+    ],
+    "summary": "아합의 아내로 바알 숭배를 퍼뜨리고 선지자들을 죽인 왕비.",
+    "story": "시돈 사람의 왕 엣바알의 딸로 이스라엘 왕 아합의 아내가 되었고(왕상 16:31), 경전 안내서는 그녀가 가장 나쁜 형태의 우상 숭배를 이스라엘에 들여와 여호와의 예배를 대치했다고 설명한다. 여호와의 선지자들을 멸했고, 사신을 보내 엘리야의 생명을 위협했다(왕상 18:4; 19:2). 아합의 이름으로 편지들을 써서 나봇을 돌에 맞아 죽게 했으며, 훗날 엘리야를 통해 하신 말씀대로 이스르엘에서 비참하게 죽었다(왕상 21:8–15; 왕하 9:30–37).",
+    "eventIds": [
+      "elijah-beersheba",
+      "naboth-vineyard",
+      "jehu-jezebel-jezreel"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 이세벨",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jezebel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 16장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/16?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 18장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 19장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기상 21장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/21?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/9?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "john-whitmer",
+    "nameKo": "존 휘트머",
+    "nameEn": "John Whitmer",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "존 휘트머"
+    ],
+    "life": [
+      1802,
+      1878
+    ],
+    "summary": "몰몬경의 여덟 증인 중 한 사람이자 회복된 교회의 첫 역사가.",
+    "story": "존 휘트머는 1831년 3월 커틀랜드에서 올리버 카우드리에 이어 교회 역사가로 임명되었고, 그해 11월에는 계시 원고를 인쇄하러 가는 올리버와 함께 미주리로 가라는 부름을 받았다(교성 47:1–3; 69:1–3). 1834년 7월 미주리 교회 회장단에서 데이비드 휘트머의 보좌가 되었으나, 윌리엄 펠프스와 함께 파웨스트의 교회 땅을 임의로 처분한 일로 1838년 파문되었다. 그해 11월 리치몬드 심리에서는 기소를 두려워해 조셉에게 불리한 증언을 했다.",
+    "eventIds": [
+      "dc-eight-witnesses",
+      "dc-section-30",
+      "dc-section-47",
+      "dc-section-69",
+      "jw-far-west-1836",
+      "dc-richmond-hearing-1838"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 휘트머, 존",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/whitmer-john?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/witnesses-of-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 47편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/47?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 69편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/69?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 19장 “성역을 위임받은 청지기들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/19-stewards-over-this-ministry?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 25장 “서쪽으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/25-move-on-to-the-west?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 26장 “거룩하고 성별된 땅”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 31장 “어찌해야 이 상황이 끝이 날까요?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/31-how-will-this-end?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사가 출판부: 조셉 스미스 문서 — John Whitmer (영문)",
+        "url": "https://www.josephsmithpapers.org/person/john-whitmer"
+      }
+    ]
+  },
+  {
+    "id": "thomas-b-marsh",
+    "nameKo": "토머스 비 마쉬",
+    "nameEn": "Thomas B. Marsh",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "토머스 비 마쉬",
+      "토머스 마쉬",
+      "마쉬"
+    ],
+    "life": [
+      1799,
+      1862
+    ],
+    "summary": "회복된 교회의 첫 십이사도 정원회 회장.",
+    "story": "1799년 매사추세츠주에서 태어난 토머스 비 마쉬는 “순수한 진리”를 지닌 새 교회를 기다리다가 1830년 9월 팔마이라로 이주해 침례받았다. 1835년 4월 십이사도 정원회 일원으로 성임되었고 정원회에서 가장 연장자였기에 첫 정원회 회장으로 지지받았으며, 주님은 계시에서 그에게 “너는 겸손하라. 그리하면 주 네 하나님이 … 너를 인도할 것이요”라고 하셨다(교성 31; 112:10). 1838년 교회를 떠났으나 1857년 7월에 재침례를 받았다.",
+    "eventIds": [
+      "tbm-palmyra-1829",
+      "dc-section-31",
+      "dc-section-112",
+      "tbm-far-west-affidavit-1838",
+      "tbm-florence-rebaptism-1857",
+      "tbm-slc-return-1857",
+      "tbm-death-ogden-1862"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 교회 역사 주제: 토머스 비 마쉬",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/thomas-b-marsh?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 마쉬, 토머스 비",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/marsh-thomas-b?lang=kor"
+      },
+      {
+        "label": "교회 · 계시를 받은 배경: 토머스 마쉬의 신앙과 타락",
+        "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/the-faith-and-fall-of-thomas-marsh?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 8장 “그리스도의 교회, 일어나다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/08-rise-of-the-church-of-christ?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 24장 “진리는 이기리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 29장 “하나님과 자유”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/29-god-and-liberty?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 26장 “시온에 가장 유익하도록”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/26-for-the-best-good-of-zion?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "titus",
+    "nameKo": "디도",
+    "nameEn": "Titus",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "디도"
+    ],
+    "summary": "그레데에 남아 각 성에 장로를 세운 바울의 동역자.",
+    "story": "헬라인 개종자 디도는 바울과 바나바를 따라 예루살렘에 올라갔으나 억지로 할례를 받지 않았다(갈 2:1–3). 마게도냐에서 환난을 겪던 바울에게 와서 고린도 성도들의 소식으로 그를 위로했고, 고린도에서 시작한 연보의 일을 성취하려고 더욱 간절함으로 자원하여 다시 그들에게 갔다(고후 7:6–7; 8:6, 16–17). 바울은 그를 “나의 참 아들”이라 불렀으며, 디도는 훗날 달마디아로 갔다(딛 1:4; 딤후 4:10).",
+    "eventIds": [
+      "titus-jerusalem-uncircumcised",
+      "epistles-to-corinthians",
+      "epistle-to-titus",
+      "second-epistle-to-timothy"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 디도",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/titus?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 갈라디아서 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 고린도후서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/7?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 고린도후서 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-cor/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 디도서 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/titus/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 디모데후서 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/2-tim/4?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "willard-richards",
+    "nameKo": "윌라드 리차즈",
+    "nameEn": "Willard Richards",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "윌라드 리차즈"
+    ],
+    "summary": "카테지 감옥에서 살아남은 사도이자 브리검 영의 제일회장단 보좌.",
+    "story": "브리검 영의 사촌인 윌라드 리차즈는 1837년 히버 시 킴볼의 부탁을 받고 첫 영국 선교에 함께 나섰고, 그곳에서 선교부 회장단으로 봉사하던 중 사도로 부름받았다. 영국에서 돌아온 뒤에는 조셉 스미스의 서기로 일하며 법정 절차와 조셉의 편지를 받아 적었다. 카테지 감옥에서 조셉이 감방으로 함께 가겠느냐고 묻자 “제가 형제님을 대신해서 교수형을 받고 형제님을 풀어 주게 할 것입니다.”라고 대답했다. 1847년 제일회장단 보좌로 지지받았고 1854년에 세상을 떠났다.",
+    "eventIds": [
+      "dc-british-mission-new-york",
+      "wr-walkerfold-jennetta-1838",
+      "dc-anointed-quorum-1842",
+      "dc-carthage-martyrdom",
+      "wr-bodies-nauvoo-1844",
+      "dc-ensign-peak",
+      "dc-kanesville-first-presidency"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 44장 “도살장으로 끌려가는 어린 양”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/44-a-lamb-to-the-slaughter?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 24장 “진리는 이기리”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/24-truth-shall-prevail?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 26장 “거룩하고 성별된 땅”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/26-a-holy-and-consecrated-land?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 27장 “우리에게 자유가 있음을 선포합니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 37장 “우리는 그들을 시험하여”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/37-we-will-prove-them?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 45장 “전능한 기초”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/45-an-almighty-foundation?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 4장 “열방을 향해 기를 들어 올리고”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/04-an-ensign-to-the-nations?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 6장 “일곱 우레가 울리듯”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-1/06-seven-thunders-rolling?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 2권 14장 “이별의 고통”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/14-hard-to-be-separated?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "william-e-mclellin",
+    "nameKo": "윌리엄 이 매클렐른",
+    "nameEn": "William E. McLellin",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "윌리엄 이 매클렐른",
+      "윌리엄 매클렐른",
+      "매클렐른"
+    ],
+    "life": [
+      1806,
+      1883
+    ],
+    "summary": "몰몬경이 참된지 증인들에게 물었던 초기 십이사도의 한 사람.",
+    "story": "교사였던 윌리엄 이 매클렐른은 아내와 아기를 잃은 뒤 데이비드 휘트머와 하비 위틀록의 설교를 듣고 1831년 8월 20일 침례를 받았다. 그해 가을 마음속 다섯 가지 질문의 답을 조셉 스미스를 통해 구했고, 그 응답인 교리와 성약 66편을 교회를 떠난 뒤에도 반박할 수 없는 증거로 여겼다. 1835년 첫 십이사도 정원회의 일원이 되었으나 1838년 감독의 평의회에서 힐책을 받고 교회를 떠났으며, 그해 가을 파웨스트를 약탈하던 병사들과 함께 나타났다.",
+    "eventIds": [
+      "dc-orange-conference",
+      "dc-section-65",
+      "dc-section-68",
+      "dc-hiram-revelations",
+      "wem-independence-1833",
+      "wem-far-west-1838"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 계시를 받은 배경: 윌리엄 매클렐른의 다섯 가지 질문",
+        "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/william-mclellins-five-questions?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 13장 “은사가 돌아오다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/13-the-gift-has-returned?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 17장 “폭도들에게 목숨을 잃을지라도”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/17-though-the-mob-kill-us?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 19장 “성역을 위임받은 청지기들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/19-stewards-over-this-ministry?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 27장 “우리에게 자유가 있음을 선포합니다”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/27-we-proclaim-ourselves-free?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 31장 “어찌해야 이 상황이 끝이 날까요?”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/31-how-will-this-end?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사가 출판부: 조셉 스미스 문서 — William E. McLellin (영문)",
+        "url": "https://www.josephsmithpapers.org/person/william-earl-mclellin"
+      }
+    ]
+  },
+  {
+    "id": "zedekiah",
+    "nameKo": "시드기야",
+    "nameEn": "Zedekiah",
+    "collections": [
+      "ot"
+    ],
+    "aliases": [
+      "시드기야",
+      "시드기야 왕"
+    ],
+    "summary": "예루살렘이 함락될 때 바벨론에 사로잡힌 유다의 마지막 왕.",
+    "story": "바벨론 왕 느부갓네살이 여호야긴의 숙부 맛다니야를 왕으로 삼고 이름을 시드기야라 고쳤다(왕하 24:17). 이십일 세에 왕이 되어 예루살렘에서 십일 년간 다스리며 여호와 보시기에 악을 행했고, 바벨론 왕을 배반했다(왕하 24:18–20). 예레미야를 옥에 가두면서도 비밀히 불러 여호와의 말씀이 있는지 물었다(렘 37:17–21). 리하이 가족은 그의 통치 첫 해에 예루살렘에 살았고, 그의 아들 가운데 뮬레크만 살아남았다(니전 1:4; 힐 8:21).",
+    "eventIds": [
+      "jeremiah-dungeon",
+      "zedekiah-consults-jeremiah",
+      "zedekiah-riblah"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 시드기야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zedekiah?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 열왕기하 24장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/24?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 37장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/37?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 38장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/38?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야 39장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/39?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "andrew",
+    "nameKo": "안드레",
+    "nameEn": "Andrew",
+    "collections": [
+      "nt"
+    ],
+    "aliases": [
+      "안드레"
+    ],
+    "summary": "시몬 베드로의 형제로, 예수께서 부르신 십이사도 중 한 사람.",
+    "story": "침례 요한의 말을 듣고 예수를 따른 두 제자 중 하나로, 먼저 자기 형제 시몬을 찾아 “우리가 메시야를 만났다” 하고 예수께로 데려왔다(요 1:35–42). 갈릴리 해변에서 그물을 던지다 “나를 따라오라” 하시는 부르심을 받자 곧 그물을 버려 두고 따랐다(마 4:18–20). 오천 명을 먹이실 때 보리떡 다섯 개와 물고기 두 마리를 가진 아이를 예수께 알렸고, 예수를 뵙고자 하는 헬라인들의 청을 빌립과 함께 예수께 전했다(요 6:8–9; 12:20–22).",
+    "eventIds": [
+      "first-disciples-bethabara",
+      "calling-fishermen",
+      "feeding-five-thousand",
+      "olivet-discourse",
+      "apostles-and-mary-pray"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 안드레",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/andrew?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마태복음 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/4?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 6장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/6?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 요한복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/12?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 마가복음 13장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/13?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "gabriel",
+    "nameKo": "가브리엘",
+    "nameEn": "Gabriel",
+    "qualifierKo": "천사",
+    "collections": [
+      "ot",
+      "nt"
+    ],
+    "aliases": [
+      "가브리엘",
+      "천사 가브리엘"
+    ],
+    "summary": "다니엘과 사가랴와 마리아에게 보내어진 하나님의 천사.",
+    "story": "스스로 “하나님 앞에 서 있는 가브리엘”이라 밝힌 천사로(눅 1:19), 을래 강변에서 다니엘에게 환상을 깨닫게 했고, 기도하던 그에게 다시 빨리 날아와 지혜와 총명을 주었다(단 8:16–19; 9:21–22). 성전에서 사가랴에게 요한의 탄생을, 나사렛의 마리아에게 예수의 탄생을 알렸다(눅 1:11–19, 26–38). 경전 안내서는 선지자 조셉 스미스가 가브리엘이 구약전서에 나오는 선지자 노아라고 말하였다고 설명한다.",
+    "eventIds": [
+      "daniel-vision-shushan",
+      "zacharias-temple",
+      "mary-annunciation"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 가브리엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gabriel?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 다니엘 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/8?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 다니엘 9장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/dan/9?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 누가복음 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 노아, 성경의 족장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/noah-bible-patriarch?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "peter-whitmer-jr",
+    "nameKo": "피터 휘트머 이세",
+    "nameEn": "Peter Whitmer Jr.",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "피터 휘트머 이세",
+      "피터 이세"
+    ],
+    "life": [
+      1809,
+      1836
+    ],
+    "summary": "레이맨인에게 간 첫 선교사 네 사람 중 하나인 몰몬경의 증인.",
+    "story": "피터 휘트머 이세는 1829년 6월 몰몬경의 여덟 증인 가운데 한 사람으로, 판을 직접 들고 낱장을 넘기며 고대의 기록을 살펴보았다. 1830년 9월 주께서는 그에게 형제 올리버와 함께 여행을 떠나 복음을 선포하라고 하셨고(교성 30:5), 그는 올리버 카우드리, 팔리 피 프랫, 지바 피터슨과 함께 서부 국경의 레이맨인에게로 떠났다(교성 32:2–3). 재단사였던 그는 1833년 미주리주 클레이군으로 옮겨 1836년 리버티 근처에서 세상을 떠났다.",
+    "eventIds": [
+      "dc-eight-witnesses",
+      "dc-section-30",
+      "dc-lamanite-mission-call",
+      "dc-lamanite-cattaraugus",
+      "dc-lamanite-kirtland"
+    ],
+    "journeyIds": [
+      "dc-lamanite-mission"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 휘트머, 피터, 이세",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/whitmer-peter-jr?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사 주제: 몰몬경의 증인들",
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/witnesses-of-the-book-of-mormon?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 30편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/30?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 32편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/32?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 7장 “동역자 된 종들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      },
+      {
+        "label": "교회 · 교회 역사가 출판부: 조셉 스미스 문서 — Peter Whitmer Jr. (영문)",
+        "url": "https://www.josephsmithpapers.org/person/peter-whitmer-jr"
+      }
+    ]
+  },
+  {
+    "id": "samuel-h-smith",
+    "nameKo": "새뮤얼 에이치 스미스",
+    "nameEn": "Samuel H. Smith",
+    "collections": [
+      "history"
+    ],
+    "aliases": [
+      "새뮤얼 에이치 스미스",
+      "새뮤얼 스미스"
+    ],
+    "life": [
+      1808,
+      1844
+    ],
+    "summary": "조셉 스미스의 동생으로, 여덟 증인 중 한 사람이자 첫 선교사.",
+    "story": "새뮤얼 에이치 스미스는 1808년에 태어났고, 회복된 교회 최초의 선교사 가운데 한 사람으로 봉사했다(교성 23:4; 66:7~8). 1830년 로다 그린이 그가 두고 간 몰몬경을 읽고 좋았다고 하자 “하나님의 영이 이 책을 가져가지 못하게 하시는군요.”라며 책을 다시 건넸다. 로다와 남편 존은 그 책으로 간증을 얻어 동생 브리검 영과 그의 친구 히버 시 킴볼에게 소개했다. 1844년 카테지의 형들을 찾아가다 폭도들에게 쫓긴 뒤 앓다가 7월 말 세상을 떠났다.",
+    "eventIds": [
+      "dc-section-6",
+      "dc-eight-witnesses",
+      "dc-section-23",
+      "wr-bodies-nauvoo-1844"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 스미스, 새뮤얼 에이치",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/smith-samuel-h?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 6장 “하나님의 은사와 권능으로”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/06-the-gift-and-power-of-god?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 7장 “동역자 된 종들”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/07-fellow-servants?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 9장 “죽든지 살든지”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/09-come-life-or-come-death?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 1권 45장 “전능한 기초”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/45-an-almighty-foundation?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "shiz",
+    "nameKo": "시즈",
+    "nameEn": "Shiz",
+    "collections": [
+      "bom"
+    ],
+    "aliases": [
+      "시즈"
+    ],
+    "summary": "야렛인 국가가 멸망한 마지막 전쟁의 군사 지도자.",
+    "story": "리브가 죽자 그 동생 시즈가 코리앤투머를 대적하여 많은 성읍을 뒤엎고 불태웠으니, 누가 시즈의 군대 앞에 설 수 있으리요 하는 외침이 온 땅에 퍼졌다(이더 14:16–18). 코리앤투머가 나라를 넘겨줄 테니 백성을 살려 달라는 서한을 보내자, 그가 스스로를 넘겨주어 자기 칼로 죽게 해야 한다고 답했다(이더 15:4–5). 마지막 싸움에서 둘만 남았을 때 피를 잃어 기진했고, 코리앤투머가 그의 머리를 베었다(이더 15:29–31).",
+    "eventIds": [
+      "bom-jaredite-last-war",
+      "bom-waters-of-ripliancum",
+      "bom-ether-hill-ramah"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 경전 안내서: 시즈",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/shiz?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/14?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 이더서 15장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
+      }
+    ]
   }
 ]
