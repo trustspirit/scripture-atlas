@@ -10,7 +10,7 @@ import { loadAllFromDisk } from './helpers.mjs';
 import { buildIndex } from '../js/core/query.js';
 import {
   PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, personFocus, mergeMarks, marksLabel, stepFromMark, matchPeople, displayName,
-  countsLabel, personFilterPatch, outsidePerson, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent,
+  countsLabel, personFilterPatch, outsidePerson, eventView, PERSON_FILTER_NOTE, stepForPlace, hasShownEvent, personTempleScope,
 } from '../js/core/people.js';
 import { searchResults, TEMPLE_QUOTA } from '../js/core/search.js';
 import * as A from '../js/core/actions.js';
@@ -540,4 +540,16 @@ test('a placeless step puts no note over the map or the schematic: the card alre
   const { readFileSync } = await import('node:fs');
   const src = readFileSync(new URL('../js/ui/person.js', import.meta.url), 'utf8');
   assert.ok(!/mapNote|NO_PLACE_NOTE/.test(src), 'js/ui/person.js mounts no map note');
+});
+
+test('a person open: the 성전 layer keeps only the temples of their places and years, as a journey does (owner 2026-12-20)', async () => {
+  const { journeyTemples, TEMPLES_FILE } = await import('../js/core/temples.js');
+  const tdoc = JSON.parse(readFileSync(new URL(`../${TEMPLES_FILE}`, import.meta.url), 'utf8'));
+  const of = (id) => journeyTemples(tdoc, personTempleScope(personStops(idx.byId.get(id), index, sch))).map(t => t.id);
+  assert.deepEqual(of('sarah'), [], 'no temple stood in Sarah\'s time');
+  // the layer holds today's temples: none was dedicated in Joseph Smith's lifetime (Nauvoo was rebuilt in 2002)
+  assert.deepEqual(of('joseph-smith'), []);
+  // Brigham Young dedicated St. George (1877); Salt Lake (1893) came after him
+  assert.deepEqual(of('brigham-young'), ['st-george-utah']);
+  assert.equal(personTempleScope([]).year, null);
 });

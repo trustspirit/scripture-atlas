@@ -90,7 +90,7 @@ export function renderTempleCard(root, { temple, doc, store, retry, people = nul
  * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path; `standIns(state)`: the temples a
  * temple-place drawn on the map now already marks (core/temples.js templeStandIns), left off the layer.
  */
-export function mountTempleLayer({ store, map, docs, file, show, standIns = () => null, journeyOf = () => null }) {
+export function mountTempleLayer({ store, map, docs, file, show, standIns = () => null, journeyOf = () => null, personOf = () => null }) {
   const { act } = store;
   let drawn = null;
   let ringed;
@@ -99,10 +99,12 @@ export function mountTempleLayer({ store, map, docs, file, show, standIns = () =
   function sync(s) {
     const doc = templesNeeded(s) ? docs.need(file) : docs.get(file);
     const data = doc.status === 'ready' ? doc.data : null;
-    // a journey open: only its own temples (core/temples.js journeyTemples); else the ruler's range
-    const journey = s.selectedJourneyId ? journeyOf(s.selectedJourneyId) : null;
+    // a journey open: only its own temples (core/temples.js journeyTemples); a person open, likewise theirs
+    // (core/people.js personTempleScope, null until the people's file is in); else the ruler's range
+    const journey = s.selectedJourneyId ? journeyOf(s.selectedJourneyId) : s.selectedPersonId ? personOf(s.selectedPersonId) : null;
+    const scope = s.selectedJourneyId ? `j:${s.selectedJourneyId}` : journey ? `p:${s.selectedPersonId}` : '';
     const skip = s.temples && data ? standIns(s) : null;
-    const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}|${journey ? s.selectedJourneyId : ''}|${s.selectedTempleId || ''}|${skip ? [...skip].sort().join(',') : ''}`;
+    const key = `${!!s.temples}|${data ? 1 : 0}|${s.yearRange ? s.yearRange.join(',') : ''}|${scope}|${s.selectedTempleId || ''}|${skip ? [...skip].sort().join(',') : ''}`;
     if (key !== drawn) {
       drawn = key;
       setTemples(map, layerTemples(data, s, { journey, skip }), (id) => { tapped = id; act.templeFromMap(id); });

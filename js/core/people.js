@@ -302,3 +302,15 @@ export function personFilterPatch(next, allIds) {
   }
   return null;
 }
+
+/**
+ * The person's years and mapped places, shaped as core/temples.js journeyTemples takes a journey: with a person
+ * open the 「성전」 layer keeps only the temples standing by their last event near one of their places (owner
+ * 2026-12-20: the other places left, the temples stayed). `year` null when no event has a year: no temple.
+ */
+export function personTempleScope(stops) {
+  // an event's year is a number or [from, to]
+  const years = stops.flatMap(s => [].concat(s.event ? s.event.year : [])).filter(Number.isFinite);
+  const coords = stops.filter(s => s.view === 'map' && s.place && s.place.coord).map(s => s.place.coord);
+  return { year: years.length ? [Math.min(...years), Math.max(...years)] : null, coords };
+}

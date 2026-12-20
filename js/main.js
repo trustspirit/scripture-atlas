@@ -30,7 +30,7 @@ import { mountListDrawer } from './ui/listdrawer.js';
 import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
 import { mountHowTo } from './ui/howto.js';
-import { peopleIndex, personStops, stepView } from './core/people.js';
+import { peopleIndex, personStops, stepView, personTempleScope } from './core/people.js';
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -416,6 +416,8 @@ async function boot() {
       standIns: (s) => templeStandIns(visiblePlaces(index, ds, mapFilterState(s)).mapped, s.selectedTempleId),
       // the open journey's years and mapped stops: the layer keeps only its own temples
       journeyOf,
+      // the open person's years and mapped places, likewise (null until the people's file is in)
+      personOf: (id) => (people() && people().byId.get(id) ? personTempleScope(personStopsOf(id)) : null),
     });
     lastTemple = null;
     renderDrawer(store.get());
