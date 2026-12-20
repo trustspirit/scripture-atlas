@@ -329,3 +329,9 @@ export function setPlaceFocus(map, focus) {
   st.focus = focus ? { full: [...focus.full], half: [...(focus.half || [])] } : null;
   whenReady(map, () => applyFocus(map));
 }
+
+/** Whether any place or temple marker or name is drawn inside the screen box [[x0, y0], [x1, y1]]. */
+export function labelsIn(map, box) {
+  const layers = ['places-symbol', 'places-label', 'places-lifted-label', 'places-selected-label', 'temples-symbol'].filter(id => map.getLayer(id));
+  return layers.length > 0 && map.queryRenderedFeatures(box, { layers }).length > 0;
+}

@@ -174,6 +174,12 @@ export function setPortal(map, { visible, onClick, compact } = {}) {
     applyPortalSize(map, ps.compact);
     const t = { duration: reducedMotion() ? 0 : 240, delay: 0 };
     const op = ps.on ? 1 : 0;
+    // shown, the box claims its room and the place names under it yield (MapLibre places the higher layer
+    // first): 상파울루 and its neighbours ran under it. Hidden (opacity 0), it must claim nothing.
+    for (const layer of ['portal-label', 'portal-label-low']) {
+      map.setLayoutProperty(layer, 'text-ignore-placement', !ps.on);
+      map.setLayoutProperty(layer, 'icon-ignore-placement', !ps.on);
+    }
     for (const [layer, props] of [['portal-line', ['line-opacity']], ['portal-label', ['text-opacity', 'icon-opacity']], ['portal-label-low', ['text-opacity', 'icon-opacity']]]) {
       for (const prop of props) {
         map.setPaintProperty(layer, `${prop}-transition`, t);

@@ -212,3 +212,17 @@ export const SAIL_CANCEL_KEYS = ['selectedJourneyId', 'selectedPlaceId', 'surfac
 export function cancelsSailing(seq, patch) {
   return !!seq && seq.phase === 'sail' && !!patch && SAIL_CANCEL_KEYS.some(k => k in patch);
 }
+
+/**
+ * The top of the world map's edge cue (js/ui/portal.js): its `centre` slot when `clear(y)` (no place name or
+ * selected place under it), else the nearest clear slot `step` px up or down (down first on a tie) within
+ * [min, max]; the centre when none is clear.
+ */
+export function cueTop({ centre, min, max, step, clear }) {
+  const c = Math.min(max, Math.max(min, centre));
+  if (clear(c)) return c;
+  for (let d = step; d <= max - min; d += step) {
+    for (const y of [c + d, c - d]) if (y >= min && y <= max && clear(y)) return y;
+  }
+  return c;
+}

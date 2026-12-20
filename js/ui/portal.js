@@ -5,8 +5,8 @@
 // zoom-through. While the portal itself is on screen, a map-control button (under the zoom buttons) is
 // its keyboard twin. There is no top-bar switch (Task 24, addendum 7): these, the Book of Mormon places
 // and journeys in the lists and search, and #view=schematic are the ways in.
-import { portalVisible, portalCue } from '../core/bridge.js';
-import { setPortal } from '../map/facade.js';
+import { portalVisible, portalCue, cueTop } from '../core/bridge.js';
+import { setPortal, labelsIn } from '../map/facade.js';
 import { el } from './dom.js';
 import { mapPadding } from './layout.js';
 import { isMobile } from '../env.js';
@@ -29,6 +29,7 @@ export function mountPortal({ store, index, map, enter }) {
   const keyBox = el('div', { class: 'maplibregl-ctrl maplibregl-ctrl-group portal-key-box', hidden: true }, [key]);
   map.addControl({ onAdd: () => keyBox, onRemove: () => keyBox.remove() }, 'top-right');
   let cueSide = null;
+  let cueY = null;
   function placeCue(side) {
     if (side !== cueSide) {
       cueSide = side;
@@ -47,23 +48,21 @@ export function mountPortal({ store, index, map, enter }) {
     const top = pad.top + (H - pad.top - pad.bottom) / 2 - cue.offsetHeight / 2;
     const left = side === 'west' ? pad.left + 10 : null;
     const right = side === 'east' ? pad.right + 10 : null;
-    let y = Math.round(Math.max(pad.top + 8, top));
-    // the selected place never sits under it (UI audit, finding 6): the cue moves to the top of the free
-    // area when the place's point falls inside its box (with a margin for the ring and the label)
+    // it keeps clear of the selected place (UI audit, finding 6) and of the place names drawn there (St. George
+    // and its neighbours ran under it): the nearest clear slot to the centre of the free area
     const s = store.get();
     const place = s.selectedPlaceId && index.placeById.get(s.selectedPlaceId);
-    if (place && Array.isArray(place.coord)) {
-      const p = map.project(place.coord);
-      const W = map.getContainer().clientWidth;
-      const w = cue.offsetWidth;
-      const x0 = left !== null ? left : W - right - w;
-      const M = 28;
-      const hits = (cy) => p.x > x0 - M && p.x < x0 + w + M && p.y > cy - M && p.y < cy + cue.offsetHeight + M;
-      if (hits(y)) {
-        const up = pad.top + 8;
-        y = hits(up) ? Math.round(H - pad.bottom - cue.offsetHeight - 8) : up;
-      }
-    }
+    const p = place && Array.isArray(place.coord) ? map.project(place.coord) : null;
+    const W = map.getContainer().clientWidth;
+    const w = cue.offsetWidth, h = cue.offsetHeight;
+    const x0 = left !== null ? left : W - right - w;
+    const M = 28;
+    const clear = (cy) => !(p && p.x > x0 - M && p.x < x0 + w + M && p.y > cy - M && p.y < cy + h + M)
+      && !labelsIn(map, [[x0 - 4, cy - 4], [x0 + w + 4, cy + h + 4]]);
+    // while the map moves it holds its slot (no label lookups each frame); it settles again on 'idle'
+    const y = map.isMoving() && cueY !== null ? cueY
+      : Math.round(cueTop({ centre: top, min: pad.top + 8, max: H - pad.bottom - h - 8, step: 12, clear }));
+    cueY = y;
     cue.style.top = `${y}px`;
     cue.style.left = left !== null ? `${left}px` : '';
     cue.style.right = right !== null ? `${right}px` : '';
@@ -95,6 +94,7 @@ export function mountPortal({ store, index, map, enter }) {
     onClick: (e) => { if (shown) enter({ lngLat: [e.lngLat.lng, e.lngLat.lat], point: [e.point.x, e.point.y] }); },
   });
   map.on('move', schedule);
+  map.on('idle', schedule);
   map.on('resize', schedule);
   // phones: the sheet settled on another height — centre the cue again in the map left free
   addEventListener('sheet:snap', schedule);

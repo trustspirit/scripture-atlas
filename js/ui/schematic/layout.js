@@ -383,7 +383,7 @@ export function createLayout(S, { legScreen, camera }) {
     zoomOut.hidden = zoomAll.hidden = A.m && A.k <= 1.001;
     if (A.m) {
       Object.assign(exitBtn.style, { left: '10px', top: `${A.pad.top + 8}px` });
-      Object.assign(caption.style, { left: '10px', right: '10px', bottom: `${A.pad.bottom + 8}px`, top: 'auto' });
+      Object.assign(caption.style, { left: '10px', right: '10px', bottom: `${A.pad.bottom + 8}px`, top: 'auto', maxWidth: '' });
       Object.assign(heading.style, { left: `${10 + exitW}px`, top: `${A.pad.top + 8}px` });
       zoomBox.classList.toggle('sch-zoom--row', !!A.zoomRow);
       Object.assign(zoomBox.style, { right: '10px', left: 'auto', top: 'auto', bottom: `${A.pad.bottom + 8 + (caption.hidden ? 0 : caption.offsetHeight + 10)}px` });
@@ -391,7 +391,8 @@ export function createLayout(S, { legScreen, camera }) {
       Object.assign(banners.style, { left: '10px', right: '78px', top: `${A.pad.top + 60}px`, maxWidth: '' });
     } else {
       Object.assign(exitBtn.style, { left: `${A.pad.left + 16}px`, top: `${A.pad.top + 16}px` });
-      Object.assign(caption.style, { left: `${A.pad.left + 16}px`, right: 'auto', bottom: `${A.pad.bottom + 16}px`, top: 'auto' });
+      // it wraps short of the right panel (an open card) rather than run under it
+      Object.assign(caption.style, { left: `${A.pad.left + 16}px`, right: 'auto', bottom: `${A.pad.bottom + 16}px`, top: 'auto', maxWidth: `${Math.max(200, Math.min(560, A.W - A.pad.left - A.pad.right - 32))}px` });
       Object.assign(heading.style, { left: `${A.pad.left + 16 + exitW}px`, top: `${A.pad.top + 16}px` });
       zoomBox.classList.remove('sch-zoom--row');
       Object.assign(zoomBox.style, { right: `${A.pad.right + 16}px`, left: 'auto', bottom: 'auto', top: `${A.pad.top + 16}px` });

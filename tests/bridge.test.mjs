@@ -208,3 +208,24 @@ test('portal labels carry a one-line short text for phones', () => {
     assert.ok(!f.properties.short.includes('\n'));
   }
 });
+
+test('cueTop: the edge cue keeps its centre when clear, else takes the nearest clear slot, else stays put', async () => {
+  const { cueTop } = await import('../js/core/bridge.js');
+  const args = { centre: 300, min: 100, max: 500, step: 20 };
+  assert.equal(cueTop({ ...args, clear: () => true }), 300);
+  // a place name at 280–330: the nearest clear slot, below or above, wins (below first on a tie)
+  const busy = (y) => !(y + 36 > 280 && y < 330);
+  assert.equal(cueTop({ ...args, clear: busy }), 340);
+  assert.equal(cueTop({ ...args, clear: (y) => y <= 240 }), 240);
+  // nothing clear anywhere: the centre
+  assert.equal(cueTop({ ...args, clear: () => false }), 300);
+  // never out of [min, max]
+  assert.equal(cueTop({ ...args, centre: 90, clear: () => true }), 100);
+});
+
+test('map portal: while shown, its box takes its room from place names (they yield); while hidden it claims none', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync(new URL('../js/map/bridge.js', import.meta.url), 'utf8');
+  assert.match(src, /setLayoutProperty\(layer, 'text-ignore-placement', !ps\.on\)/);
+  assert.match(src, /setLayoutProperty\(layer, 'icon-ignore-placement', !ps\.on\)/);
+});

@@ -289,3 +289,9 @@ test('the relief raises only what the text names: the south higher, the hills an
   assert.ok(!/highlands|stripMid/.test(src), 'no mountain range drawn along the wilderness strip or at made-up points');
   assert.ok(/kind === 'hill'/.test(src), 'the named hills');
 });
+
+test('desktop: the caption ends short of an open card (it ran under the card, cut mid-word)', async () => {
+  const { readFileSync } = await import('node:fs');
+  const src = readFileSync(new URL('../js/ui/schematic/layout.js', import.meta.url), 'utf8');
+  assert.match(src, /Object\.assign\(caption\.style, \{ left: `\$\{A\.pad\.left \+ 16\}px`.*maxWidth: `\$\{Math\.max\(200, Math\.min\(560, A\.W - A\.pad\.left - A\.pad\.right/);
+});
