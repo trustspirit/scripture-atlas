@@ -47,7 +47,7 @@
     "circa": true,
     "seq": 1014,
     "title": "애굽으로 피신하심",
-    "text": "천사의 지시를 받은 요셉이 마리아와 아기 예수를 데리고 헤롯을 피해 애굽으로 갔다. 경전 안내서는 이 일을 호세아 11:1과 함께 언급한다(마 2:13).",
+    "text": "천사의 지시를 받은 요셉이 마리아와 아기 예수를 데리고 헤롯을 피해 애굽으로 갔다. 경전 안내서는 이 일을 호세아 11:1과 함께 언급한다(마 2:13). 이 헤롯은 유대인이 아니면서도 로마 지도자들이 유대의 왕으로 세운 헤롯 대왕으로, 기원전 37년부터 기원전 4년까지 다스렸다. 예루살렘 성전을 재건한 왕이지만 의심이 많아, 자기 아내 한 명과 아들 셋까지 죽이라고 명한 인물이었다.",
     "refs": [
       "마 2:13–15"
     ],
@@ -59,6 +59,10 @@
       {
         "label": "교회 · 경전 안내서: 애굽",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/egypt?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 2장; 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/03-matthew-2-luke-2?lang=kor"
       }
     ],
     "videos": [
@@ -86,7 +90,7 @@
     "circa": true,
     "seq": 1016,
     "title": "나사렛으로 돌아오심",
-    "text": "헤롯이 죽은 뒤 요셉의 가족이 애굽에서 돌아와 갈릴리의 나사렛에 살았다.",
+    "text": "헤롯이 죽은 뒤 요셉의 가족이 애굽에서 돌아와 갈릴리의 나사렛에 살았다. 나사렛은 갈릴리 언덕들 사이의 움푹한 곳에 자리한 마을로, 이 지방의 큰길 몇 갈래와 가까웠다. 성경 사전은 다메섹과 애굽으로 통하는 길을 따라 대상들이 끊임없이 지나다녔기에, 나사렛 같은 마을도 바깥세상의 소식을 늘 접할 수 있었다고 설명한다.",
     "refs": [
       "마 2:19–23"
     ],
@@ -94,6 +98,14 @@
       {
         "label": "교회 · 복음 자료실: 마태복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/matt/2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Nazareth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nazareth?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Galilee",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/galilee?lang=eng"
       }
     ]
   },
@@ -219,7 +231,7 @@
     "circa": true,
     "seq": 3001,
     "title": "가나의 혼례",
-    "text": "예수 그리스도께서 갈릴리 가나의 혼례에서 물을 포도주로 만드셨다. 요한복음이 기록한 첫 번째 표적이다.",
+    "text": "예수 그리스도께서 갈릴리 가나의 혼례에서 물을 포도주로 만드셨다. 요한복음이 기록한 첫 번째 표적이다. 항아리 하나에 68~102리터쯤 들어갔으므로 여섯 항아리의 물은 모두 409~613리터 정도였을 것이다. 경전 도움말은 “여자여”가 당시 성인 여성을 공손히 부르는 말이었으며, 조셉 스미스 역에서는 예수께서 어머니가 바라시는 일을 하겠다고 대답하신다고 설명한다(요 2:4).",
     "refs": [
       "요 2:1–11"
     ],
@@ -227,6 +239,10 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한복음 2~4장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/07-john-2-4?lang=kor"
       }
     ],
     "videos": [
@@ -248,7 +264,7 @@
     "circa": true,
     "seq": 5002,
     "title": "수가의 사마리아 여인",
-    "text": "사마리아를 지나시던 예수 그리스도께서 수가의 야곱의 우물 곁에서 한 여인과 말씀을 나누셨다.",
+    "text": "사마리아를 지나시던 예수 그리스도께서 수가의 야곱의 우물 곁에서 한 여인과 말씀을 나누셨다. 성경 사전에 따르면 같은 이름의 우물이 옛 세겜인 나블루스 근처에 지금도 남아 있으며, 깊이는 약 23미터(75피트)이다. 당시 갈릴리의 유대인들은 사마리아를 피해 먼 길로 돌아 예루살렘에 다녔고, 여인이 말한 “이 산”은 사마리아인들이 예루살렘 성전에 맞서 성전을 지었던 그리심 산이다.",
     "refs": [
       "요 4:4–42"
     ],
@@ -256,6 +272,14 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jacob’s Well",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jacobs-well?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한복음 2~4장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/07-john-2-4?lang=kor"
       }
     ],
     "videos": [
@@ -314,7 +338,7 @@
     "circa": true,
     "seq": 5006,
     "title": "가버나움에서의 사역",
-    "text": "예수 그리스도께서 갈릴리의 가버나움으로 내려가 안식일에 가르치시고 더러운 귀신 들린 사람을 고치셨다. 성경 사전은 사역을 시작하신 뒤 예수께서 이곳에 사셔서 '자기 동네'로 불렸다고 설명한다(마 9:1; 막 2:1).",
+    "text": "예수 그리스도께서 갈릴리의 가버나움으로 내려가 안식일에 가르치시고 더러운 귀신 들린 사람을 고치셨다. 성경 사전은 사역을 시작하신 뒤 예수께서 이곳에 사셔서 '자기 동네'로 불렸다고 설명한다(마 9:1; 막 2:1). 가버나움은 ‘나훔의 마을’이라는 뜻으로 베드로와 안드레, 마태의 집이 있던 곳이며, 이 일대는 당시 가장 번창하고 붐비던 지역에 들었다. 경전 도움말은 마태가 갈릴리에서 베푸신 구주의 성역을, 사망의 땅에 “큰 빛”이 비치리라는 이사야의 예언이 이루어진 것으로 보았다고 설명한다(마 4:13–16).",
     "refs": [
       "눅 4:31–37",
       "마 4:13"
@@ -335,6 +359,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-5?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 4장; 누가복음 4~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/06-matthew-4-luke-4-5?lang=kor"
       }
     ],
     "videos": [
@@ -356,7 +384,7 @@
     "circa": true,
     "seq": 5007,
     "title": "갈릴리 호숫가에서 제자를 부르심",
-    "text": "예수 그리스도께서 갈릴리 호숫가에서 어부인 시몬 베드로와 안드레, 야고보와 요한을 제자로 부르셨다.",
+    "text": "예수 그리스도께서 갈릴리 호숫가에서 어부인 시몬 베드로와 안드레, 야고보와 요한을 제자로 부르셨다. 성경 사전에 따르면 당시 호숫가에는 아홉 성읍이 있어 일하는 사람들로 붐볐다. 가장 좋은 어장은 호수 북쪽 끝이었고, 절인 생선이 로마 제국 곳곳으로 많이 수출될 만큼 고기잡이는 이 지방의 큰 부의 원천이었다.",
     "refs": [
       "마 4:18–22",
       "눅 5:1–11"
@@ -369,6 +397,14 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 5장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/5?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Galilee, Sea of",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/galilee-sea-of?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Galilee",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/galilee?lang=eng"
       }
     ],
     "videos": [
@@ -390,7 +426,7 @@
     "circa": true,
     "seq": 5056,
     "title": "나인 성 과부의 아들",
-    "text": "예수 그리스도께서 나인 성에서 과부의 죽은 아들을 살리셨다.",
+    "text": "예수 그리스도께서 나인 성에서 과부의 죽은 아들을 살리셨다. 나인은 전날 예수께서 계시던 가버나움에서 남서쪽으로 약 48킬로미터 떨어진 작은 농촌 마을로, 힘든 오르막을 지나 걸어서 적어도 하루 이틀은 걸리는 곳이었다. 경전 도움말은 외아들을 잃은 과부에게는 기업을 이어받아 자신을 돌볼 사람이 없어, 의지할 다른 친척이 없다면 몹시 궁핍해질 처지였다고 설명한다.",
     "refs": [
       "눅 7:11–17"
     ],
@@ -402,6 +438,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-5?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 8장; 마가복음 2~4장; 누가복음 7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/10-matthew-8-mark-2-4-luke-7?lang=kor"
       }
     ],
     "videos": [
@@ -475,7 +515,7 @@
     "circa": true,
     "seq": 6001,
     "title": "두로와 시돈 지방에서",
-    "text": "예수 그리스도께서 두로와 시돈 지방으로 가셔서 한 여인의 딸을 고치셨다.",
+    "text": "예수 그리스도께서 두로와 시돈 지방으로 가셔서 한 여인의 딸을 고치셨다. 경전 도움말은 예수께서 먼저 이스라엘 집에 가는 사명을 지니셨기에 처음에는 이 가나안 여인의 청에 응하지 않으셨으나, 여인의 큰 신앙을 인정하시고 딸을 고쳐 주셨다고 설명한다. 말씀에 나오는 ‘개’는 집에서 기르는 작은 개를 가리키는 그리스어이며, 이 일은 복음이 이방인에게 전해질 것을 미리 보여 주었다.",
     "refs": [
       "마 15:21–28",
       "막 7:24–30"
@@ -492,6 +532,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-6?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 15~17장; 마가복음 7~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/16-matthew-15-17-mark-7-9?lang=kor"
       }
     ]
   },
@@ -506,7 +550,7 @@
     "circa": true,
     "seq": 6007,
     "title": "베드로의 증거",
-    "text": "빌립보 가이사랴 지방에서 베드로가 예수께서 그리스도이심을 증거했다(마 16:13; 막 8:27).",
+    "text": "빌립보 가이사랴 지방에서 베드로가 예수께서 그리스도이심을 증거했다(마 16:13; 막 8:27). ‘베드로’는 ‘돌’ 또는 ‘반석’을 뜻하는 그리스어에서 나온 이름이다. 경전 도움말은 예수께서 이 이름과 “이 반석”이라는 말씀으로 당신의 교회를 계시의 반석 위에 세우실 것을 가르치셨다고 설명한다(마 16:18). 이때 약속하신 천국 열쇠는 뒤에 변형의 산에서 주어졌다.",
     "refs": [
       "마 16:13–20",
       "막 8:27–30"
@@ -531,6 +575,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-6?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 15~17장; 마가복음 7~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/16-matthew-15-17-mark-7-9?lang=kor"
       }
     ],
     "videos": [
@@ -552,7 +600,7 @@
     "circa": true,
     "seq": 6013,
     "title": "변형되심",
-    "text": "예수 그리스도께서 베드로, 야고보, 요한을 데리고 높은 산에 올라가 영광스러운 모습으로 변형되셨다. 성경 사전은 이때 구주와 모세, 엘리야가 베드로, 야고보, 요한에게 약속된 신권 열쇠를 주었다고 설명한다.",
+    "text": "예수 그리스도께서 베드로, 야고보, 요한을 데리고 높은 산에 올라가 영광스러운 모습으로 변형되셨다. 성경 사전은 이때 구주와 모세, 엘리야가 베드로, 야고보, 요한에게 약속된 신권 열쇠를 주었다고 설명한다. 경전 도움말은 구주와 모세, 엘리야가 후기에 커틀랜드 성전에서 조셉 스미스와 올리버 카우드리에게도 나타나 같은 열쇠를 주셨다고 설명한다(교성 110). 또 조셉 스미스 역에는 침례 요한도 변형의 산에 나타났다고 나온다.",
     "refs": [
       "마 17:1–9",
       "막 9:2–10",
@@ -582,6 +630,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-6?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 15~17장; 마가복음 7~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/16-matthew-15-17-mark-7-9?lang=kor"
       }
     ],
     "videos": [
@@ -603,7 +655,7 @@
     "circa": true,
     "seq": 7055,
     "title": "여리고의 삭개오",
-    "text": "예루살렘으로 가시던 예수 그리스도께서 여리고에 들어가셔서 삭개오의 집에 머무셨다.",
+    "text": "예루살렘으로 가시던 예수 그리스도께서 여리고에 들어가셔서 삭개오의 집에 머무셨다. 여리고와 예루살렘을 잇는 약 20킬로미터의 길은 황량하고 언덕이 많으며, 높이가 1킬로미터쯤 차이 난다. 당시 많은 사람이 세리를 부정직하다고 여겨 미워했는데, 『와서 나를 따르라』는 세리장이자 부자인 삭개오가 더 큰 의심을 받았을 것이라고 설명한다.",
     "refs": [
       "눅 19:1–10"
     ],
@@ -611,6 +663,14 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/19?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 18장; 누가복음 10장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/17-matthew-18-luke-10?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 21~23장; 마가복음 11장; 누가복음 19~20장; 요한복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/20?lang=kor"
       }
     ]
   },
@@ -625,7 +685,7 @@
     "circa": true,
     "seq": 8003,
     "title": "베다니에서의 향유",
-    "text": "유월절 엿새 전 예수 그리스도께서 베다니에 이르셨을 때 마리아가 향유를 부었다. 그 잔치에서 마르다는 일을 했고 나사로는 예수와 함께 앉아 있었다(요 12:2).",
+    "text": "유월절 엿새 전 예수 그리스도께서 베다니에 이르셨을 때 마리아가 향유를 부었다. 그 잔치에서 마르다는 일을 했고 나사로는 예수와 함께 앉아 있었다(요 12:2). 이 향유는 히말라야산맥에서 들여온 순수한 감송향으로, 일반 노동자의 한 해 품삯에 해당하는 삼백 데나리온이 넘는 값이었다. 마태와 마가는 마지막 만찬 하루 전에 이름 모를 여인이 예수의 머리에 향유를 부었다고 적는데, 경전 도움말은 그 여인도 아마 베다니의 마리아였을 것으로 본다.",
     "refs": [
       "요 12:1–8",
       "막 14:3–9"
@@ -638,6 +698,10 @@
       {
         "label": "교회 · 복음 자료실: 마가복음 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/mark/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 21~23장; 마가복음 11장; 누가복음 19~20장; 요한복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/21-matthew-21-23-mark-11-luke-19-20-john-12?lang=kor"
       }
     ]
   },
@@ -655,7 +719,7 @@
     "circa": true,
     "seq": 8006,
     "title": "예루살렘 입성과 성전 정결",
-    "text": "예수 그리스도께서 감람 산 벳바게에서 예루살렘으로 들어가셨고, 성전에 들어가 장사하는 사람들을 내쫓으셨다. 요한복음은 예수께서 성전에서 장사하는 사람들을 내쫓으신 일을 사역 초기의 유월절 때의 일로 기록한다(요 2:13–22).",
+    "text": "예수 그리스도께서 감람 산 벳바게에서 예루살렘으로 들어가셨고, 성전에 들어가 장사하는 사람들을 내쫓으셨다. 요한복음은 예수께서 성전에서 장사하는 사람들을 내쫓으신 일을 사역 초기의 유월절 때의 일로 기록한다(요 2:13–22). “호산나”는 ‘우리를 구원하소서’라는 뜻의 히브리어이며, 길에 옷과 종려나무 가지를 놓는 것은 새 왕을 맞이하는 관습이었다. 경전 도움말은 제사장들이 성전에서 돈 바꾸는 일을 감독했으므로, 예수께서 상을 엎으신 일은 그들의 권위에 대한 도전이었다고 설명한다.",
     "refs": [
       "마 21:1–13",
       "요 2:13–22"
@@ -668,6 +732,10 @@
       {
         "label": "교회 · 복음 자료실: 요한복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/john/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 21~23장; 마가복음 11장; 누가복음 19~20장; 요한복음 12장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/21-matthew-21-23-mark-11-luke-19-20-john-12?lang=kor"
       }
     ],
     "videos": [
@@ -1160,7 +1228,7 @@
     ],
     "circa": true,
     "title": "빌립이 사마리아에서 전도함",
-    "text": "박해로 흩어진 빌립이 사마리아 성에 내려가 그리스도를 전파했다.",
+    "text": "박해로 흩어진 빌립이 사마리아 성에 내려가 그리스도를 전파했다. 이 빌립은 십이사도 빌립이 아니라, 사도들을 돕도록 뽑힌 일곱 사람 가운데 한 명이다(행 6:2–6). 사마리아인은 이스라엘인과 이방인이 섞여 이루어진 사람들로 유대인의 미움을 받았으나, 주께서는 사도들에게 사마리아에도 복음을 전하라고 명하셨다(행 1:6–8).",
     "refs": [
       "행 8:1–13"
     ],
@@ -1168,6 +1236,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 빌립",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/philip?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 사마리아인",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samaritans?lang=kor"
       }
     ]
   },
@@ -1184,7 +1260,7 @@
     ],
     "circa": true,
     "title": "에디오피아 내시",
-    "text": "빌립이 예루살렘에서 가사로 내려가는 길에서 에디오피아 내시에게 복음을 전하고 침례를 베풀었다.",
+    "text": "빌립이 예루살렘에서 가사로 내려가는 길에서 에디오피아 내시에게 복음을 전하고 침례를 베풀었다. 경전 도움말은 그가 애굽 남쪽에서 온 아프리카 흑인 관리였을 가능성이 크며, 내시였기에 유대교에 참여할 수 없었다고 설명한다. 그의 침례는 복음이 유대와 사마리아를 넘어 퍼지리라는 예언이 이루어지기 시작했음을 보여 주며, 고넬료의 개종을 미리 보여 준 일이기도 하다(행 1:8; 10장).",
     "refs": [
       "행 8:26–39"
     ],
@@ -1192,6 +1268,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 6~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/29-acts-6-9?lang=kor"
       }
     ]
   },
@@ -1205,7 +1285,7 @@
     ],
     "circa": true,
     "title": "아소도에서 가이사랴까지",
-    "text": "빌립은 아소도에 나타나 여러 성을 지나며 복음을 전하고 가이사랴에 이르렀다.",
+    "text": "빌립은 아소도에 나타나 여러 성을 지나며 복음을 전하고 가이사랴에 이르렀다. 아소도는 블레셋 사람들이 다곤을 섬기던 구약의 아스돗이다(삼상 5:1–9). 애굽에서 베니게로 가는 큰길 위, 가사와 욥바의 중간쯤에 있었다. 빌립은 그 뒤 가이사랴에서 활동했다(행 21:8).",
     "refs": [
       "행 8:40"
     ],
@@ -1213,6 +1293,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ashdod or Azotus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ashdod?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Caesarea",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caesarea?lang=eng"
       }
     ]
   },
@@ -1226,7 +1314,7 @@
     ],
     "circa": true,
     "title": "룻다에서 애니아를 고침",
-    "text": "베드로가 룻다에서 여덟 해 동안 중풍병으로 누워 있던 애니아를 고쳤다.",
+    "text": "베드로가 룻다에서 여덟 해 동안 중풍병으로 누워 있던 애니아를 고쳤다. 경전 도움말은 누가가 이런 기록으로 예수 그리스도의 권능과 권세가 이어지고 있음을 보여 주려 했다고 설명한다. 애니아를 고친 일은 구주께서 중풍병자를 고치신 일과 닮았으며, 믿는 자들도 그분이 하신 일을 하리라는 약속이 이루어진 것이었다(막 2:1–12; 요 14:12).",
     "refs": [
       "행 9:32–35"
     ],
@@ -1234,6 +1322,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 6~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/29-acts-6-9?lang=kor"
       }
     ]
   },
@@ -1247,7 +1339,7 @@
     ],
     "circa": true,
     "title": "욥바의 다비다(도르가)",
-    "text": "베드로가 욥바에서 죽은 여제자 다비다를 살렸다.",
+    "text": "베드로가 욥바에서 죽은 여제자 다비다를 살렸다. 아람어 이름 다비다와 그리스어 이름 도르가는 모두 ‘가젤’을 뜻한다. 과부들은 다비다가 지어 준 옷을 베드로에게 보여 주며 그를 기렸다. 신약전서에서 ‘제자’를 가리키는 여성형 명사는 다비다를 소개하는 이 대목에만 나온다.",
     "refs": [
       "행 9:36–43"
     ],
@@ -1255,6 +1347,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dorcas",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dorcas?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 6~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/29-acts-6-9?lang=kor"
       }
     ],
     "videos": [
@@ -1275,7 +1375,7 @@
     ],
     "circa": true,
     "title": "욥바 지붕 위의 환상",
-    "text": "베드로가 욥바에서 기도하던 중 환상을 보았고, 고넬료가 보낸 사람들이 그를 찾아왔다.",
+    "text": "베드로가 욥바에서 기도하던 중 환상을 보았고, 고넬료가 보낸 사람들이 그를 찾아왔다. 성경 사전에 따르면 욥바는 예루살렘에서 가장 가까운 항구로, 신약 시대 해안 성읍 가운데 유일하게 이방인보다 유대인이 더 많았다. 베드로는 율법이 금한 짐승을 먹으라는 환상의 뜻을 처음에는 알지 못했고, 고넬료를 만난 뒤에야 모든 사람을 가르치고 침례를 주라는 지시임을 깨닫기 시작했다.",
     "refs": [
       "행 10:9–23"
     ],
@@ -1283,6 +1383,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Joppa",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/joppa?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
       }
     ],
     "videos": [
@@ -1303,7 +1411,7 @@
     ],
     "circa": true,
     "title": "백부장 고넬료",
-    "text": "베드로가 가이사랴에서 이방인 백부장 고넬료의 집에 가서 복음을 전했고, 그들이 침례를 받았다.",
+    "text": "베드로가 가이사랴에서 이방인 백부장 고넬료의 집에 가서 복음을 전했고, 그들이 침례를 받았다. 고넬료는 여호와를 경배하면서도 할례를 비롯한 모세의 율법 규례는 지키지 않던 이방인이었다. 경전 안내서는 그가 유대교로 먼저 개종하지 않고 교회에 들어온 첫 이방인일 것이며, 그와 가족의 침례가 복음이 이방인에게도 전파되는 길을 열었다고 설명한다.",
     "refs": [
       "행 10:1–48"
     ],
@@ -1311,6 +1419,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 10장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/10?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 고넬료",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/cornelius?lang=kor"
       }
     ],
     "videos": [
@@ -1331,7 +1447,7 @@
     ],
     "circa": true,
     "title": "사울의 회심",
-    "text": "다메섹으로 가던 사울이 길에서 부활하신 주를 만났고, 다메섹에서 아나니아를 통해 시력을 되찾고 침례를 받았다. 경전 안내서는 이 일을 사도행전 9:1–27; 22:5–16; 26:12–20에 기록된 것으로 정리한다.",
+    "text": "다메섹으로 가던 사울이 길에서 부활하신 주를 만났고, 다메섹에서 아나니아를 통해 시력을 되찾고 침례를 받았다. 경전 안내서는 이 일을 사도행전 9:1–27; 22:5–16; 26:12–20에 기록된 것으로 정리한다. 사울은 다소에서 난 바리새인으로, 그리스도인들을 더 박해하려고 다메섹으로 가던 길이었다. 조셉 스미스는 어린 시절 첫번째 시현을 이야기하고 조롱받았을 때, 바울이 자신의 시현을 간증한 모습에서 영감을 얻었다(조역 1:24–25).",
     "refs": [
       "행 9:1–19",
       "행 22:6–16"
@@ -1356,6 +1472,14 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2027 신약전서: 사도행전 22~28장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/31?lang=kor"
       }
     ],
     "videos": [
@@ -1376,7 +1500,7 @@
     ],
     "circa": true,
     "title": "다메섹을 떠남",
-    "text": "사울이 다메섹에서 전도하다가 위협을 받아 밤에 성벽 바구니로 내려져 떠났다. 이 일은 고린도후서 11:32–33에도 언급된다.",
+    "text": "사울이 다메섹에서 전도하다가 위협을 받아 밤에 성벽 바구니로 내려져 떠났다. 이 일은 고린도후서 11:32–33에도 언급된다. 당시 다메섹은 로마 황제에게 복속된 아라비아 통치자 아레다의 영토에 속해 있었다. 성경 사전은 사울이 그 전에 아라비아에 다녀왔으며, 이렇게 피해 나온 뒤 회심한 지 약 삼 년 만에 예루살렘으로 갔다고 정리한다(갈 1:17–18).",
     "refs": [
       "행 9:19–25"
     ],
@@ -1388,6 +1512,14 @@
       {
         "label": "교회 · 경전 안내서: 다메섹",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/damascus?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Damascus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/damascus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
       }
     ]
   },
@@ -1401,7 +1533,7 @@
     ],
     "circa": true,
     "title": "회심 후 첫 예루살렘 방문",
-    "text": "사울이 예루살렘에 가서 제자들과 사귀려 했고 바나바가 사도들에게 그를 소개했다.",
+    "text": "사울이 예루살렘에 가서 제자들과 사귀려 했고 바나바가 사도들에게 그를 소개했다. 사울은 이때 예루살렘에서 보름을 지내며 베드로와 예수의 형제 야고보를 만났다. 그를 소개한 바나바는 구브로 출신의 레위 사람으로 땅을 판 돈을 사도들에게 바친 이였으며(행 4:36–37), 뒤에 사울의 선교 동반자가 되었다.",
     "refs": [
       "행 9:26–29",
       "갈 1:18–19"
@@ -1414,6 +1546,18 @@
       {
         "label": "교회 · 복음 자료실: 갈라디아서 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/gal/1?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 6~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/29-acts-6-9?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 바나바",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/barnabas?lang=kor"
       }
     ]
   },
@@ -1427,7 +1571,7 @@
     ],
     "circa": true,
     "title": "다소로 보내짐",
-    "text": "형제들이 사울을 가이사랴로 데리고 내려가 다소로 보냈다.",
+    "text": "형제들이 사울을 가이사랴로 데리고 내려가 다소로 보냈다. 다소는 길리기아에 있는 사울의 고향으로, 그는 예루살렘에서 위험에 처하자 그곳으로 물러났다. 가이사랴는 그 뒤에도 그의 여정에 거듭 등장하며, 그는 훗날 이곳에서 두 해 동안 갇혀 지내다 재판을 받으러 로마로 보내졌다.",
     "refs": [
       "행 9:30"
     ],
@@ -1435,6 +1579,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 9장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Caesarea",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caesarea?lang=eng"
       }
     ]
   },
@@ -1451,7 +1603,7 @@
     ],
     "circa": true,
     "title": "안디옥 교회",
-    "text": "바나바가 사울을 안디옥으로 데려왔고, 제자들이 안디옥에서 처음으로 그리스도인이라 불렸다.",
+    "text": "바나바가 사울을 안디옥으로 데려왔고, 제자들이 안디옥에서 처음으로 그리스도인이라 불렸다. 안디옥은 신약 시대 로마 제국에서 세 번째 가는 도시였고, 동방과 서방이 만나는 곳이었다. 경전 도움말은 ‘그리스도인’이 본래 조롱하는 별명으로, 이 경륜의 시대 초기에 ‘몰몬’이라는 이름이 쓰인 것과 비슷했으며, 교회 회원들도 결국 그 이름을 받아들여 썼다고 설명한다.",
     "refs": [
       "행 11:19–26"
     ],
@@ -1459,6 +1611,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 11장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Antioch",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/antioch?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
       }
     ]
   },
@@ -1500,7 +1660,7 @@
     ],
     "circa": true,
     "title": "바나바와 사울이 보내짐",
-    "text": "안디옥 교회에서 성령의 지시에 따라 바나바와 사울을 따로 세워 안수하고 보냈다. 첫 번째 선교 여행의 시작이다.",
+    "text": "안디옥 교회에서 성령의 지시에 따라 바나바와 사울을 따로 세워 안수하고 보냈다. 첫 번째 선교 여행의 시작이다. 안수는 구약전서에도 나오는 오랜 관습으로, 신권 소유자가 권능과 영적 은사와 권세를 다른 사람에게 전하는 의식이었다(민 27:18). 경전 도움말은 이 일을 예수 그리스도의 교회에서 부름을 줄 때 안수했음을 보여 주는 예로 든다.",
     "refs": [
       "행 13:1–3"
     ],
@@ -1508,6 +1668,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
       }
     ]
   },
@@ -1521,7 +1685,7 @@
     ],
     "circa": true,
     "title": "실루기아에서 구브로로",
-    "text": "두 사람은 실루기아에 내려가 배를 타고 구브로로 갔다. 두 사람은 성령이 따로 세우라 하신 바나바와 사울이었다(행 13:2–4).",
+    "text": "두 사람은 실루기아에 내려가 배를 타고 구브로로 갔다. 두 사람은 성령이 따로 세우라 하신 바나바와 사울이었다(행 13:2–4). 구브로는 지중해 동부의 큰 섬으로 바나바가 태어난 곳이다(행 4:36). 스데반이 죽은 뒤 박해를 피해 흩어진 신자들이 이미 건너가 있던 곳이기도 하다(행 11:19–20).",
     "refs": [
       "행 13:4"
     ],
@@ -1529,6 +1693,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Cyprus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/cyprus?lang=eng"
       }
     ]
   },
@@ -1542,7 +1710,7 @@
     ],
     "circa": true,
     "title": "살라미의 회당들",
-    "text": "살라미에서 유대인의 여러 회당에서 하나님의 말씀을 전했다. 요한이 수행원으로 함께했다. 말씀을 전한 이들은 안디옥 교회가 안수하여 보낸 바나바와 사울이었다(행 13:2–5). 이 요한은 바나바와 사울이 예루살렘에서 데리고 온 요한 마가이다(행 12:25; 13:5).",
+    "text": "살라미에서 유대인의 여러 회당에서 하나님의 말씀을 전했다. 요한이 수행원으로 함께했다. 말씀을 전한 이들은 안디옥 교회가 안수하여 보낸 바나바와 사울이었다(행 13:2–5). 이 요한은 바나바와 사울이 예루살렘에서 데리고 온 요한 마가이다(행 12:25; 13:5). 경전 안내서는 유대인이 사는 마을마다 회당이 있었고, 초기 선교사들이 대체로 그곳에서 말할 수 있었던 것이 복음을 전하는 데 큰 도움이 되었다고 설명한다. 몰몬경의 선교사들도 이와 같이 회당에서 가르쳤다(앨 16:13; 21:4–5).",
     "refs": [
       "행 13:5"
     ],
@@ -1554,6 +1722,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 12장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/12?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 회당",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/synagogue?lang=kor"
       }
     ]
   },
@@ -1567,7 +1739,7 @@
     ],
     "circa": true,
     "title": "바보의 총독 서기오 바울",
-    "text": "바보에서 총독 서기오 바울이 말씀을 들으려 했고, 마술사 엘루마가 이를 막으려다 눈이 멀었다. 성경 사전에 따르면 그의 라틴어 이름 바울은 이방인 사역이 시작되는 이 대목에서 처음 언급된다(행 13:9).",
+    "text": "바보에서 총독 서기오 바울이 말씀을 들으려 했고, 마술사 엘루마가 이를 막으려다 눈이 멀었다. 성경 사전에 따르면 그의 라틴어 이름 바울은 이방인 사역이 시작되는 이 대목에서 처음 언급된다(행 13:9). 경전 도움말은 사울이 히브리어 이름이고 바울이 로마식 이름이라고 설명한다. 인생의 어느 때에 이름이 바뀐 것이 아니라, 유대인 문화권 사람들과 만날 때는 사울을, 이방인의 땅을 다닐 때는 바울을 썼다는 것이다.",
     "refs": [
       "행 13:6–12"
     ],
@@ -1579,6 +1751,10 @@
       {
         "label": "교회 · 성경 사전(영문): Paul",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
       }
     ]
   },
@@ -1595,7 +1771,7 @@
     ],
     "circa": true,
     "title": "버가에서 요한이 돌아감",
-    "text": "일행이 밤빌리아의 버가에 이르렀을 때 요한이 떠나 예루살렘으로 돌아갔다. 바울은 뒤에 이 일을 들어 둘째 여행에 마가를 데려가지 않으려 했다(행 15:37–39).",
+    "text": "일행이 밤빌리아의 버가에 이르렀을 때 요한이 떠나 예루살렘으로 돌아갔다. 바울은 뒤에 이 일을 들어 둘째 여행에 마가를 데려가지 않으려 했다(행 15:37–39). 이 요한은 바나바의 사촌 마가로, 마가복음의 저자일 가능성이 높다. 그가 왜 떠났는지는 알려진 바가 거의 없지만, 경전 도움말은 바울과 마가가 나중에 화해한 것으로 보인다고 설명하며, 마가는 뒤에 로마에서 바울과 함께 있었다(골 4:10).",
     "refs": [
       "행 13:13"
     ],
@@ -1607,6 +1783,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 15장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 마가",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/mark?lang=kor"
       }
     ]
   },
@@ -1620,7 +1804,7 @@
     ],
     "circa": true,
     "title": "비시디아 안디옥의 회당",
-    "text": "바울이 안식일에 회당에서 권면하자 이튿날 안식일에 온 성이 모이다시피 했으나, 일부 유대인이 반대하여 이방인에게로 향했다.",
+    "text": "바울이 안식일에 회당에서 권면하자 그다음 안식일에 온 성이 모이다시피 했으나, 일부 유대인이 반대하여 이방인에게로 향했다. 쫓겨난 두 사람은 발의 티끌을 떨어 버리고 떠났다(행 13:51). 경전 도움말은 이것이 강한 거절의 표현으로, 예수께서 복음을 받아들이지 않는 이들에 대한 증거로 사도들에게 지시하신 일이며(마 10:14), 실제로 행한 기록은 신약전서에서 이곳이 유일하다고 설명한다.",
     "refs": [
       "행 13:14–52"
     ],
@@ -1628,6 +1812,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/13?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 9~10장; 마가복음 5장; 누가복음 9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/11-matthew-9-10-mark-5-luke-9?lang=kor"
       }
     ]
   },
@@ -1641,7 +1833,7 @@
     ],
     "circa": true,
     "title": "이고니온에서의 전도",
-    "text": "이고니온에서 유대인과 헬라인이 많이 믿었으나 반대자들이 일어나 일행이 그곳을 떠났다. 바울과 바나바는 비시디아 안디옥에서 쫓겨나 이고니온으로 갔고(행 13:50–51), 돌로 치려는 무리를 알고 루가오니아의 루스드라와 더베로 도망했다(행 14:5–6).",
+    "text": "이고니온에서 유대인과 헬라인이 많이 믿었으나 반대자들이 일어나 일행이 그곳을 떠났다. 바울과 바나바는 비시디아 안디옥에서 쫓겨나 이고니온으로 갔고(행 13:50–51), 돌로 치려는 무리를 알고 루가오니아의 루스드라와 더베로 도망했다(행 14:5–6). 이고니온은 타우루스 산맥 북쪽의 높은 고원, 브루기아와 루가오니아의 경계에 있던 성읍이다. 바울이 이곳에서 겪은 고난은 오래도록 기억되어 디모데후서에도 언급된다(딤후 3:11).",
     "refs": [
       "행 13:51–14:6"
     ],
@@ -1653,6 +1845,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Iconium",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/iconium?lang=eng"
       }
     ]
   },
@@ -1666,7 +1862,7 @@
     ],
     "circa": true,
     "title": "루스드라에서 일으키고 돌에 맞음",
-    "text": "바울이 루스드라에서 걷지 못하는 사람을 일으키자 무리가 그들을 신으로 여겼다. 그 뒤 안디옥과 이고니온에서 온 유대인들이 무리를 충동하자, 무리가 바울을 돌로 쳐서 죽은 줄로 알고 시외로 끌어 내쳤다. 그러나 제자들이 둘러섰을 때 바울이 일어나 성에 들어갔다가 이튿날 바나바와 함께 더베로 갔다(행 14:19–20).",
+    "text": "바울이 루스드라에서 걷지 못하는 사람을 일으키자 무리가 그들을 신으로 여겼다. 그 뒤 안디옥과 이고니온에서 온 유대인들이 무리를 충동하자, 무리가 바울을 돌로 쳐서 죽은 줄로 알고 시외로 끌어 내쳤다. 그러나 제자들이 둘러섰을 때 바울이 일어나 성에 들어갔다가 이튿날 바나바와 함께 더베로 갔다(행 14:19–20). 루스드라는 뒤에 바울의 선교 동반자가 되는 디모데가 부모와 함께 살던 곳이다(행 16:1–3). 바울은 훗날 디모데를 가리켜 “믿음 안에서 참 아들”이라고 했다(딤전 1:2).",
     "refs": [
       "행 14:6–20"
     ],
@@ -1674,6 +1870,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 디모데",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/timothy?lang=kor"
       }
     ]
   },
@@ -1729,7 +1929,7 @@
     ],
     "circa": true,
     "title": "앗달리아에서 안디옥으로",
-    "text": "버가에서 말씀을 전한 뒤 앗달리아로 내려가 배를 타고 안디옥으로 돌아왔다. 버가에서 말씀을 전하고 앗달리아로 내려간 이들은 “두 사도 바나바와 바울”(행 14:14)이었다.",
+    "text": "버가에서 말씀을 전한 뒤 앗달리아로 내려가 배를 타고 안디옥으로 돌아왔다. 버가에서 말씀을 전하고 앗달리아로 내려간 이들은 “두 사도 바나바와 바울”(행 14:14)이었다. ‘사도’로 옮긴 그리스어 아포스톨로스는 ‘보내심을 받은 자’라는 뜻으로, 구주를 증거하는 선교사에게도 쓸 수 있는 넓은 말이다. 경전 도움말은 바울이 쓴 이 말을 그가 십이사도의 일원이었다는 뜻으로 해석하는 것은 주의해야 한다고 하면서, 그를 성임받은 사도로 본 조셉 필딩 스미스 회장의 견해를 함께 소개한다.",
     "refs": [
       "행 14:24–26"
     ],
@@ -1737,6 +1937,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
       }
     ]
   },
@@ -1750,7 +1954,7 @@
     ],
     "circa": true,
     "title": "안디옥에 돌아와 보고함",
-    "text": "안디옥에 돌아온 일행이 교회를 모으고 하나님이 행하신 일과 이방인에게 믿음의 문을 여신 일을 보고했다. 안디옥은 두 사도 바나바와 바울이 이룬 그 일을 위하여 전에 하나님의 은혜에 부탁하던 곳이었다(행 14:14, 26).",
+    "text": "안디옥에 돌아온 일행이 교회를 모으고 하나님이 행하신 일과 이방인에게 믿음의 문을 여신 일을 보고했다. 안디옥은 두 사도 바나바와 바울이 이룬 그 일을 위하여 전에 하나님의 은혜에 부탁하던 곳이었다(행 14:14, 26). 경전 도움말은 이 보고가 할례를 받아야만 구원받는다고 믿는 이들의 거센 반대에 부딪혔다고 설명한다. 예수 그리스도의 속죄가 이루어진 뒤에도 모세의 율법을 지켜야 구원받는가 하는 이 문제가 예루살렘의 교회 지도자들에게 전해져 예루살렘 회의로 이어졌다(행 15:1–6).",
     "refs": [
       "행 14:26–28"
     ],
@@ -1758,6 +1962,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
       }
     ]
   },
@@ -1771,7 +1979,7 @@
     ],
     "circa": true,
     "title": "두 번째 선교 여행의 시작",
-    "text": "바나바는 마가라 하는 요한도 데리고 가려 했으나, 바울은 “밤빌리아에서 자기들을 떠나 함께 일하러 가지 아니한 자를 데리고 가는 것이 옳지 않다” 하여 둘이 서로 심히 다투고 갈라섰다(행 15:37–39). 바나바는 마가와 구브로로 가고, 바울은 실라를 택해 수리아와 길리기아를 다니며 교회들을 굳게 했다(행 15:39–41).",
+    "text": "바나바는 마가라 하는 요한도 데리고 가려 했으나, 바울은 “밤빌리아에서 자기들을 떠나 함께 일하러 가지 아니한 자를 데리고 가는 것이 옳지 않다” 하여 둘이 서로 심히 다투고 갈라섰다(행 15:37–39). 바나바는 마가와 구브로로 가고, 바울은 실라를 택해 수리아와 길리기아를 다니며 교회들을 굳게 했다(행 15:39–41). 실라는 예루살렘 교회의 지도자들 사이에서 두각을 나타낸 인물로, 바울의 편지에 나오는 실루아노와 같은 사람일 것이다. 경전 도움말은 그가 베드로전서를 받아쓴 서기였던 것으로 보인다고 설명한다. 바울 일행은 이 여행에서 예루살렘 회의의 결정도 여러 교회에 전했다(행 16:4).",
     "refs": [
       "행 15:36–41"
     ],
@@ -1779,6 +1987,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 15장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ]
   },
@@ -1792,7 +2008,7 @@
     ],
     "circa": true,
     "title": "루스드라에서 디모데를 만남",
-    "text": "바울이 더베와 루스드라에 이르러 평판이 좋은 제자 디모데를 만나 함께 데리고 갔다.",
+    "text": "바울이 더베와 루스드라에 이르러 평판이 좋은 제자 디모데를 만나 함께 데리고 갔다. 디모데는 그리스인 아버지와 유대인 어머니 사이에서 태어났다. 예루살렘 회의의 결정에 따르면 할례는 구원에 필요하지 않았지만, 경전 도움말은 바울이 디모데가 교회 회원들 사이에서 더 효과적으로 일할 수 있도록 떠나기 전에 할례를 행했다고 설명한다(행 16:3).",
     "refs": [
       "행 16:1–5"
     ],
@@ -1800,6 +2016,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 디모데",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/timothy?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ]
   },
@@ -1817,7 +2041,7 @@
     ],
     "circa": true,
     "title": "드로아의 환상",
-    "text": "성령이 아시아에서 말씀을 전하지 못하게 하시매 바울 일행은 브루기아와 갈라디아 땅으로 다녀갔고, 비두니아로 가고자 애썼으나 예수의 영이 허락하지 않아 무시아를 지나 드로아로 내려갔다(행 16:6–8). 바울이 드로아에서 밤에 마게도냐 사람이 도와 달라고 청하는 환상을 보고, 마게도냐로 건너가기로 했다.",
+    "text": "성령이 아시아에서 말씀을 전하지 못하게 하시매 바울 일행은 브루기아와 갈라디아 땅으로 다녀갔고, 비두니아로 가고자 애썼으나 예수의 영이 허락하지 않아 무시아를 지나 드로아로 내려갔다(행 16:6–8). 바울이 드로아에서 밤에 마게도냐 사람이 도와 달라고 청하는 환상을 보고, 마게도냐로 건너가기로 했다. 사도행전은 이 대목에서 “우리”라는 말을 쓰는데, 경전 도움말은 저자인 누가가 드로아에서 바울 일행에 합류했을 가능성이 높다고 설명한다(행 16:10). 마게도냐는 바울이 유럽에서 처음으로 복음을 전한 땅이 되었다.",
     "refs": [
       "행 16:6–10"
     ],
@@ -1825,6 +2049,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/16?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Macedonia",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/macedonia?lang=eng"
       }
     ]
   },
@@ -1838,7 +2070,7 @@
     ],
     "circa": true,
     "title": "빌립보의 루디아와 감옥",
-    "text": "바울과 실라가 빌립보에서 루디아를 만났고, 감옥에 갇혔다가 풀려났다. 바울은 로마 시민임을 밝혔다. 성경 사전은 빌립보가 로마 식민지였고 회당이 없어 교회가 주로 이방인으로 이루어졌다고 설명한다.",
+    "text": "바울과 실라가 빌립보에서 루디아를 만났고, 감옥에 갇혔다가 풀려났다. 바울은 로마 시민임을 밝혔다. 성경 사전은 빌립보가 로마 식민지였고 회당이 없어 교회가 주로 이방인으로 이루어졌다고 설명한다. 루디아는 자색 옷감으로 이름난 두아디라 사람으로, 값비싼 자색 옷감을 다루는 상인이었다. 경전 도움말은 그가 바울이 유럽에서 얻은 첫 개종자로 알려져 있으며, 뒤에 성도들이 그의 집에 모여 예배하고 가르침을 받았다고 설명한다.",
     "refs": [
       "행 16:11–40"
     ],
@@ -1854,6 +2086,10 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ],
     "videos": [
@@ -1874,7 +2110,7 @@
     ],
     "circa": true,
     "title": "데살로니가에서의 전도",
-    "text": "바울이 데살로니가의 회당에서 안식일마다 성경을 강론했고 일부 유대인의 반대로 소동이 일어났다.",
+    "text": "바울이 데살로니가의 회당에서 안식일마다 성경을 강론했고 일부 유대인의 반대로 소동이 일어났다. 에게 해의 천연 항구에 세워진 데살로니가는 큰길로 다른 도시들과 이어진 교역의 중심지여서, 마게도냐와 그리스에 복음을 전하는 근거지가 되었다. 경전 도움말은 바울이 쫓겨난 뒤 다시는 이곳에 돌아가지 못했으며, 데살로니가전서가 그의 편지 가운데 가장 오래된 것일 수 있다고 설명한다.",
     "refs": [
       "행 17:1–9"
     ],
@@ -1882,6 +2118,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 데살로니가전서; 데살로니가후서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/43-1-and-2-thessalonians?lang=kor"
       }
     ]
   },
@@ -1916,7 +2156,7 @@
     ],
     "circa": true,
     "title": "아덴의 아레오바고 연설",
-    "text": "바울이 아덴에서 철학자들과 변론하고 아레오바고에서 연설했다. 성경 사전은 당시 스토아와 에피쿠로스 철학이 대표적이었고 바울의 아레오바고 연설은 부분적인 결실만 거둔 것으로 보인다고 설명한다.",
+    "text": "바울이 아덴에서 철학자들과 변론하고 아레오바고에서 연설했다. 성경 사전은 당시 스토아와 에피쿠로스 철학이 대표적이었고 바울의 아레오바고 연설은 부분적인 결실만 거둔 것으로 보인다고 설명한다. 바울은 유대인을 가르칠 때와 달리 유대인의 역사나 경전을 들지 않고, 아덴 사람들이 세운 “알지 못하는 신”의 제단과 그들의 시인이 쓴 글을 들어 하나님을 가르쳤다. 경전 도움말은 시인이 쓴 ‘소생’이 ‘혈족’이나 ‘가족’을 뜻하는 말이라고 설명한다(행 17:23, 28–29).",
     "refs": [
       "행 17:15–34"
     ],
@@ -1932,6 +2172,10 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ],
     "videos": [
@@ -1952,7 +2196,7 @@
     ],
     "circa": true,
     "title": "고린도에서 1년 6개월",
-    "text": "바울이 고린도에서 아굴라와 브리스길라를 만나 함께 일하며 회당에서 강론했고, 그곳에 1년 6개월을 머물렀다. 실라와 디모데가 마게도냐로부터 내려오자 바울은 유대인들에게 예수는 그리스도라 밝히 증언했다(행 18:5).",
+    "text": "바울이 고린도에서 아굴라와 브리스길라를 만나 함께 일하며 회당에서 강론했고, 그곳에 1년 6개월을 머물렀다. 실라와 디모데가 마게도냐로부터 내려오자 바울은 유대인들에게 예수는 그리스도라 밝히 증언했다(행 18:5). 고린도는 그리스 본토와 펠로폰네소스를 잇는 지협에 자리하여 동쪽과 서쪽에 모두 항구를 두었다. 성경 사전은 가까운 곳에서 이름난 이스트미아 경기가 열렸으며, 바울이 고린도전서 9:24–27의 인상적인 비유를 여기서 가져왔다고 설명한다.",
     "refs": [
       "행 18:1–18"
     ],
@@ -1960,6 +2204,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Corinth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/corinth?lang=eng"
       }
     ]
   },
@@ -1973,7 +2221,7 @@
     ],
     "circa": true,
     "title": "에베소를 잠시 방문함",
-    "text": "바울이 에베소의 회당에서 유대인들과 강론하고 다시 돌아오겠다는 뜻을 전한 뒤 배를 타고 떠났다. 브리스길라와 아굴라도 고린도에서 바울과 함께 배를 타고 와서 에베소에 머물렀다(행 18:18–19).",
+    "text": "바울이 에베소의 회당에서 유대인들과 강론하고 다시 돌아오겠다는 뜻을 전한 뒤 배를 타고 떠났다. 브리스길라와 아굴라도 고린도에서 바울과 함께 배를 타고 와서 에베소에 머물렀다(행 18:18–19). 에베소에 남은 두 사람의 집은 교회 활동의 중심이 되었던 것으로 보인다(고전 16:19). 바울은 세 번째 선교 여행 때 에베소에서 약 삼 년을 보냈는데, 큰 도시이자 상업과 문화의 중심지인 이곳은 복음을 널리 전하기에 알맞은 곳이었다.",
     "refs": [
       "행 18:19–21"
     ],
@@ -1981,6 +2229,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Aquila",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/aquila?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ]
   },
@@ -1994,7 +2250,7 @@
     ],
     "circa": true,
     "title": "가이사랴를 거쳐 안디옥으로",
-    "text": "바울이 가이사랴에 상륙하여 올라가 교회의 안부를 묻고 안디옥으로 내려갔다.",
+    "text": "바울이 가이사랴에 상륙하여 올라가 교회의 안부를 묻고 안디옥으로 내려갔다. 성경 사전은 바울이 이때 예루살렘을 방문했으며, 이것으로 약 삼 년에 걸친 두 번째 선교 여행이 끝났다고 정리한다. 가이사랴는 예루살렘에서 약 97킬로미터(60마일) 떨어진, 두로에서 애굽으로 가는 큰길 위의 항구였다.",
     "refs": [
       "행 18:22"
     ],
@@ -2002,6 +2258,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Paul",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Caesarea",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/caesarea?lang=eng"
       }
     ]
   },
@@ -2018,7 +2282,7 @@
     ],
     "circa": true,
     "title": "세 번째 선교 여행의 시작",
-    "text": "바울이 안디옥에서 얼마를 지낸 뒤 떠나 갈라디아와 브루기아 땅을 차례로 다니며 제자들을 굳게 했다.",
+    "text": "바울이 안디옥에서 얼마를 지낸 뒤 떠나 갈라디아와 브루기아 땅을 차례로 다니며 제자들을 굳게 했다. 세 번째 선교 여행은 바울의 선교 여행 가운데 기간도 거리도 가장 길었다. 경전 도움말에 따르면 바울은 약 3년 반에서 4년 동안 5,600킬로미터 넘게 다녔고, 그 가운데 약 3년을 에베소에서 보냈으며, 이 기간에 고린도전서와 고린도후서, 로마서를 썼다.",
     "refs": [
       "행 18:23"
     ],
@@ -2026,6 +2290,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/18?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ]
   },
@@ -2069,7 +2337,7 @@
     ],
     "circa": true,
     "title": "헬라에서 석 달",
-    "text": "바울이 마게도냐를 지나 헬라에 이르러 석 달을 머물렀다.",
+    "text": "바울이 마게도냐를 지나 헬라에 이르러 석 달을 머물렀다. 경전 도움말은 바울이 세 번째 선교 여행을 마칠 무렵인 주후 57년경 로마서를 썼다고 설명한다. 그는 아직 로마의 성도들을 찾아간 적이 없었으며, 그곳 교회가 자신을 돕고 서바나(스페인) 선교의 거점이 되어 주기를 바랐다.",
     "refs": [
       "행 20:1–3"
     ],
@@ -2077,6 +2345,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 20장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 로마서 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/33-romans-1-6?lang=kor"
       }
     ]
   },
@@ -2090,7 +2362,7 @@
     ],
     "circa": true,
     "title": "빌립보에서 배를 탐",
-    "text": "무교절 후에 바울 일행이 빌립보에서 배를 타고 떠났다.",
+    "text": "무교절 후에 바울 일행이 빌립보에서 배를 타고 떠났다. 경전 안내서는 누가가 이때 빌립보에서 바울과 함께 있었으며(행 20:6), 두 사람이 로마에 이를 때까지 함께했다고 설명한다. 빌립보의 개종자들은 그 뒤로도 바울을 넉넉히 도왔다(빌 4:15).",
     "refs": [
       "행 20:3–6"
     ],
@@ -2098,6 +2370,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 20장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 누가",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/luke?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Philippi",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/philippi?lang=eng"
       }
     ]
   },
@@ -2111,7 +2391,7 @@
     ],
     "circa": true,
     "title": "드로아에서 유두고를 살림",
-    "text": "바울이 드로아에서 이레를 머물며 밤새 강론했고, 창에서 떨어져 죽은 청년 유두고를 일으켰다.",
+    "text": "바울이 드로아에서 이레를 머물며 밤새 강론했고, 창에서 떨어져 죽은 청년 유두고를 일으켰다. 제자들이 모여 성찬을 취한 이날은 한 주의 첫날이었다(행 20:7). 경전 도움말은 예수 그리스도께서 첫날에 부활하셨기에 초기 그리스도인들이 그 부활을 기념하여 일요일에 모였고, 이날이 주님의 날로 알려지게 되었다고 설명한다.",
     "refs": [
       "행 20:6–12"
     ],
@@ -2119,6 +2399,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 20장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/20?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 28장; 마가복음 16장; 누가복음 24장; 요한복음 20~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/27-matthew-28-mark-16-luke-24-john-20-21?lang=kor"
       }
     ]
   },
@@ -2132,7 +2420,7 @@
     ],
     "circa": true,
     "title": "밀레도의 고별 설교",
-    "text": "바울이 에베소를 지나치기로 하고 밀레도에서 사람을 보내 에베소 교회의 장로들을 청하여 작별 설교를 했다.",
+    "text": "바울이 에베소를 지나치기로 하고 밀레도에서 사람을 보내 에베소 교회의 장로들을 청하여 작별 설교를 했다. 경전 도움말은 바울이 이 설교에서 예언한 “사나운 이리”가 몸을 해치는 위험이 아니라 영적인 위협, 곧 교회에 들어와 성도들을 지배할 악한 세력을 뜻한다고 설명한다(행 20:29–30). 이 예언은 데살로니가후서 2:3의 “배교”에 대한 경고와 비슷하다.",
     "refs": [
       "행 20:15–38"
     ],
@@ -2144,6 +2432,10 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ]
   },
@@ -2157,7 +2449,7 @@
     ],
     "circa": true,
     "title": "두로에서 이레를 머묾",
-    "text": "바울 일행이 두로에서 제자들을 찾아 이레를 머물렀다.",
+    "text": "바울 일행이 두로에서 제자들을 찾아 이레를 머물렀다. 두로는 ‘바위’라는 뜻의 이름을 지닌 중요한 무역항으로, 다윗과 솔로몬이 동맹을 맺었던 성이다(삼하 5:11; 왕상 5장). 예수께서도 시돈을 비롯한 이 일대에 오신 적이 있다(막 7:24, 31).",
     "refs": [
       "행 21:3–6"
     ],
@@ -2165,6 +2457,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Tyre",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/tyre?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sidon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sidon?lang=eng"
       }
     ]
   },
@@ -2178,7 +2478,7 @@
     ],
     "circa": true,
     "title": "가이사랴의 빌립의 집",
-    "text": "바울 일행이 가이사랴에서 일곱 집사 중 하나인 전도자 빌립의 집에 머물렀다.",
+    "text": "바울 일행이 가이사랴에서 일곱 집사 중 하나인 전도자 빌립의 집에 머물렀다. 이 빌립은 사마리아 사람들과 에디오피아 내시에게 복음을 전한 바로 그 사람이다(행 8장). 경전 도움말은 사도들이 교회 회원들의 현세적 필요를 돌보도록 일곱 사람을 임명했으나, 그들이 어떤 신권 직분을 지녔는지는 알려지지 않았다고 설명한다(행 6:1–6).",
     "refs": [
       "행 21:8–14"
     ],
@@ -2186,6 +2486,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 빌립",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/philip?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 6~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/29-acts-6-9?lang=kor"
       }
     ],
     "videos": [
@@ -2206,7 +2514,7 @@
     ],
     "circa": true,
     "title": "예루살렘 도착",
-    "text": "바울 일행이 예루살렘에 이르러 형제들의 영접을 받았다.",
+    "text": "바울 일행이 예루살렘에 이르러 형제들의 영접을 받았다. 당시 예루살렘 교회의 선임 장로는 요셉과 마리아의 아들이자 예수 그리스도의 이부형제인 야고보였다. 경전 도움말은 율법을 계속 지키던 유대인 그리스도인들을 달래려고 야고보와 다른 이들이 바울에게 성전에 들어가기 전 공개적인 의식에 참여하라고 권했다고 설명한다(행 21:18–26).",
     "refs": [
       "행 21:15–19"
     ],
@@ -2214,6 +2522,14 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ]
   },
@@ -2227,7 +2543,7 @@
     ],
     "circa": true,
     "title": "예루살렘에서 체포됨",
-    "text": "아시아로부터 온 유대인들이 성전에서 바울을 보고, 그가 헬라인을 데리고 성전에 들어가 이 거룩한 곳을 더럽혔다고 외치며 무리를 충동했다. 그들은 전에 에베소 사람 드로비모가 바울과 함께 있는 것을 보고 그렇게 생각한 것이었다(행 21:27–29). 바울은 붙잡혀 로마 군인들에게 넘겨졌다.",
+    "text": "아시아로부터 온 유대인들이 성전에서 바울을 보고, 그가 헬라인을 데리고 성전에 들어가 이 거룩한 곳을 더럽혔다고 외치며 무리를 충동했다. 그들은 전에 에베소 사람 드로비모가 바울과 함께 있는 것을 보고 그렇게 생각한 것이었다(행 21:27–29). 바울은 붙잡혀 로마 군인들에게 넘겨졌다. 로마 천부장은 바울을 약 삼 년 전 광야에서 많은 추종자를 모은 한 애굽인으로 잘못 알았다(행 21:38). 경전 도움말에 따르면 선지자를 자칭한 그 사람은 무리를 감람 산으로 이끌고 가 예루살렘 성벽이 무너질 것이라고 약속했으며, 총독 벨릭스가 군대를 보내 무찌르게 했으나 붙잡히지 않았다.",
     "refs": [
       "행 21:27–36"
     ],
@@ -2235,6 +2551,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/21?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 16~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/31-acts-16-21?lang=kor"
       }
     ]
   },
@@ -2322,7 +2642,7 @@
     ],
     "circa": true,
     "title": "시돈에 닿음",
-    "text": "백부장 율리오가 바울을 이탈리아로 압송하는 배가 시돈에 닿았고, 율리오는 바울이 친구들을 찾아가도록 허락했다.",
+    "text": "백부장 율리오가 바울을 이탈리아로 압송하는 배가 시돈에 닿았고, 율리오는 바울이 친구들을 찾아가도록 허락했다. 바울이 로마로 가게 된 것은 로마 시민의 권리로 가이사에게 상소했기 때문이다. 경전 도움말은 총독 베스도의 뜻대로 예루살렘으로 돌아가 재판을 받으면 목숨이 위태로우리라는 것을 바울이 깨달았다고 설명한다(행 25:11).",
     "refs": [
       "행 27:1–3"
     ],
@@ -2330,6 +2650,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 27장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 22~28장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/32-acts-22-28?lang=kor"
       }
     ]
   },
@@ -2343,7 +2667,7 @@
     ],
     "circa": true,
     "title": "미항에 이름",
-    "text": "그레데 해안을 따라가던 배가 미항에 이르렀고, 바울은 항해가 위태하다고 권했다.",
+    "text": "그레데 해안을 따라가던 배가 미항에 이르렀고, 바울은 항해가 위태하다고 권했다. 이때 이미 지났다고 한 “금식”(행 27:9)은 속죄일을 가리키는 듯하다. 경전 도움말은 속죄일이 보통 9월 하순이나 10월 초순이며, 위험한 폭풍 때문에 지중해를 여행하는 것이 안전하지 않다고 알려진 계절이 시작되는 때였다고 설명한다.",
     "refs": [
       "행 27:7–12"
     ],
@@ -2351,6 +2675,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 27장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/27?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 22~28장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/32-acts-22-28?lang=kor"
       }
     ]
   },
@@ -2364,7 +2692,7 @@
     ],
     "circa": true,
     "title": "멜리데의 파선",
-    "text": "폭풍 끝에 배가 부서졌으나 모두 구조되어 멜리데 섬에 올랐다. 바울은 섬에서 석 달을 지냈다.",
+    "text": "폭풍 끝에 배가 부서졌으나 모두 구조되어 멜리데 섬에 올랐다. 바울은 섬에서 석 달을 지냈다. 경전 도움말은 배에 머무는 한 아무도 죽지 않으리라고 한 바울의 예언을, 그가 예수 그리스도의 사도로서 선견자의 역할을 한 예로 든다. 섬의 “원주민”(행 28:2)은 야만인이라는 뜻이 아니라 그리스인이 아닌, 낯선 언어를 쓰는 사람들을 가리킨다.",
     "refs": [
       "행 27:39–28:10"
     ],
@@ -2376,6 +2704,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 22~28장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/32-acts-22-28?lang=kor"
       }
     ]
   },
@@ -2434,7 +2766,7 @@
     ],
     "circa": true,
     "title": "압비오 광장과 트레이스 타베르네의 형제들",
-    "text": "바울 일행이 보디올에서 로마로 가는 길에, 로마의 형제들이 소식을 듣고 압비오 광장과 트레이스 타베르네까지 맞으러 왔다. 바울은 그들을 보고 하나님께 감사하고 담대한 마음을 얻었다(행 28:15).",
+    "text": "바울 일행이 보디올에서 로마로 가는 길에, 로마의 형제들이 소식을 듣고 압비오 광장과 트레이스 타베르네까지 맞으러 왔다. 바울은 그들을 보고 하나님께 감사하고 담대한 마음을 얻었다(행 28:15). 바울은 로마의 성도들을 아직 찾아가 본 적이 없던 주후 57년경 그들에게 로마서를 보냈다. 경전 도움말은 바울이 오랫동안 로마에서 복음을 전하고 싶어 했으며, 뒷날 자신이 도착할 때를 위해 성도들을 준비시키는 것이 그 편지의 목적 가운데 하나였다고 설명한다.",
     "refs": [
       "행 28:15"
     ],
@@ -2442,6 +2774,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/28?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 로마서 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/33-romans-1-6?lang=kor"
       }
     ]
   },
@@ -2456,7 +2792,7 @@
     "circa": true,
     "at": "행 28:16",
     "title": "로마에서 2년",
-    "text": "바울이 로마에서 군인의 감시를 받으며 따로 살면서 2년 동안 찾아오는 사람들에게 하나님 나라를 전했다.",
+    "text": "바울이 로마에서 군인의 감시를 받으며 따로 살면서 2년 동안 찾아오는 사람들에게 하나님 나라를 전했다. 구전에 따르면 바울은 이 가택 연금 기간에 에베소서, 빌립보서, 골로새서, 빌레몬서 등 ‘옥중 서한’을 썼다. 경전 도움말은 그가 그 뒤 여러 지역에서 성역을 행하다 로마에서 다시 투옥되었고, 네로 황제가 그리스도인을 박해하던 주후 64~68년 사이에 죽임을 당했다는 전승을 전한다.",
     "refs": [
       "행 28:14–31"
     ],
@@ -2472,6 +2808,10 @@
       {
         "label": "BYU · RSC: Frederick, \"The Life of the Apostle Paul: An Overview\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/life-apostle-paul"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 22~28장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/32-acts-22-28?lang=kor"
       }
     ],
     "videos": [
@@ -2496,7 +2836,7 @@
     "circa": true,
     "seq": 1017,
     "title": "성전에서 가르치신 열두 살 예수님",
-    "text": "예수님이 열두 살 되었을 때 부모와 함께 유월절을 지키러 예루살렘에 올라가셨다. 부모가 돌아갈 때 예수님은 예루살렘에 머무셨고, 사흘 뒤 성전에서 선생들 가운데 앉아 듣고 묻고 계신 그분을 찾았다.",
+    "text": "예수님이 열두 살 되었을 때 부모와 함께 유월절을 지키러 예루살렘에 올라가셨다. 부모가 돌아갈 때 예수님은 예루살렘에 머무셨고, 사흘 뒤 성전에서 선생들 가운데 앉아 듣고 묻고 계신 그분을 찾았다. 이 이야기는 누가복음에만 나온다. 조셉 스미스 역에는 선생들이 “그의 말을 듣기도 하고 그에게 묻기도” 했다고 되어 있어, 예수님만 질문하신 것이 아님을 분명히 한다(눅 2:46). 조셉 스미스는 예수 그리스도께서 소년 때에 가장 현명하고 율법에 조예가 깊은 학자들과 논하셨다고 가르쳤다.",
     "refs": [
       "눅 2:41–50"
     ],
@@ -2504,6 +2844,14 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 누가",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/luke?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 2장; 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/03-matthew-2-luke-2?lang=kor"
       }
     ],
     "videos": [
@@ -2530,7 +2878,7 @@
     "circa": true,
     "seq": 1018,
     "title": "나사렛으로 내려가 순종하심",
-    "text": "예수님은 부모와 함께 나사렛으로 내려가 순종하여 받드셨고, 지혜와 키가 자라 가셨다. 어머니는 이 모든 말을 마음에 두었다.",
+    "text": "예수님은 부모와 함께 나사렛으로 내려가 순종하여 받드셨고, 지혜와 키가 자라 가셨다. 어머니는 이 모든 말을 마음에 두었다. 경전 도움말은 예수님의 소년 시절이 평범한 소년기였고 그 성장도 여느 어린이와 마찬가지로 필요한 것이었다는 제임스 이 탈매지 장로의 글을 소개한다. 교리와 성약은 그분이 “처음에는 충만함을 받지 아니하셨으나 계속하여 은혜에 은혜를 받으시더니, 드디어는 충만함을 받으시더라”라고 기록한다(교성 93:13).",
     "refs": [
       "눅 2:51–52"
     ],
@@ -2538,6 +2886,14 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 2장; 누가복음 2장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/03-matthew-2-luke-2?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 교리와 성약 93편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/93?lang=kor"
       }
     ]
   },
@@ -2552,7 +2908,7 @@
     "circa": true,
     "seq": 8094,
     "title": "엠마오로 가는 길",
-    "text": "부활하신 날 두 제자가 예루살렘에서 이십오 리 되는 엠마오로 가는데 예수님이 가까이 와서 동행하셨지만 그들은 알아보지 못했다. 함께 유하며 떡을 떼실 때 그들의 눈이 밝아져 그분인 줄 알아보았고, 예수님은 보이지 않게 되셨다.",
+    "text": "부활하신 날 두 제자가 예루살렘에서 이십오 리 되는 엠마오로 가는데 예수님이 가까이 와서 동행하셨지만 그들은 알아보지 못했다. 함께 유하며 떡을 떼실 때 그들의 눈이 밝아져 그분인 줄 알아보았고, 예수님은 보이지 않게 되셨다. 경전 도움말은 당시 많은 사람들이 메시야를 고난받고 죽임당할 분이 아니라 정복하는 왕으로 생각했을 수 있으며, 구주께서 부활하시기 전까지는 그분의 사명을 제대로 이해하기가 어려웠다고 설명한다(눅 24:13–27 참조).",
     "refs": [
       "눅 24:13–32"
     ],
@@ -2564,6 +2920,10 @@
       {
         "label": "교회 · 성경 사전(영문): Emmaus",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/emmaus?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 15~17장; 마가복음 7~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/16-matthew-15-17-mark-7-9?lang=kor"
       }
     ],
     "videos": [
@@ -2585,7 +2945,7 @@
     "circa": true,
     "seq": 8095,
     "title": "예루살렘으로 돌아간 두 제자",
-    "text": "두 제자는 곧 일어나 예루살렘으로 돌아가 열한 제자와 함께 모인 사람들에게 길에서 된 일과 떡을 떼심으로 예수님을 알아본 일을 전했다.",
+    "text": "두 제자는 곧 일어나 예루살렘으로 돌아가 열한 제자와 함께 모인 사람들에게 길에서 된 일과 떡을 떼심으로 예수님을 알아본 일을 전했다. 제임스 이 파우스트 회장은 사도들이 처음에 부활을 믿지 않았다고 지나치게 비난해서는 안 된다고 가르쳤다. 이런 일은 전에 한 번도 없었기 때문이다. 야이로의 딸과 나인의 청년과 나사로는 살아났다가 다시 죽었지만, 예수님은 부활하신 존재가 되셨다.",
     "refs": [
       "눅 24:33–35"
     ],
@@ -2593,6 +2953,10 @@
       {
         "label": "교회 · 복음 자료실: 누가복음 24장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/luke/24?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 28장; 마가복음 16장; 누가복음 24장; 요한복음 20~21장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/27-matthew-28-mark-16-luke-24-john-20-21?lang=kor"
       }
     ]
   },
@@ -2654,7 +3018,7 @@
     "circa": true,
     "seq": 7003,
     "title": "고라신을 책망하심",
-    "text": "예수님은 권능을 가장 많이 행하신 고을들이 회개하지 않으므로 고라신과 벳새다를 책망하셨다. 성경 사전은 고라신에서 행하신 일들의 기록은 남아 있지 않다고 설명한다.",
+    "text": "예수님은 권능을 가장 많이 행하신 고을들이 회개하지 않으므로 고라신과 벳새다를 책망하셨다. 성경 사전은 고라신에서 행하신 일들의 기록은 남아 있지 않다고 설명한다. 예수님은 가버나움 사람들도 당신을 받아들이지 않은 일로 꾸짖으셨다(마 11:23; 눅 10:15). 가버나움은 예수님이 성역을 시작하신 뒤 사시며 많은 기적을 행하신 성읍이었다.",
     "refs": [
       "마 11:20–24",
       "눅 10:13–15"
@@ -2675,6 +3039,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-7?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Capernaum",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/capernaum?lang=eng"
       }
     ]
   },
@@ -2689,7 +3057,7 @@
     "circa": true,
     "seq": 6004,
     "title": "마가단 지경으로 가심",
-    "text": "예수님은 사천 명을 먹이신 뒤 무리를 흩어 보내시고 배에 올라 마가단 지경으로 가셨다. 마가복음은 이곳을 달마누다 지방이라 하며, 성경 사전은 달마누다를 막달라와 같거나 가까운 곳으로 본다.",
+    "text": "예수님은 사천 명을 먹이신 뒤 무리를 흩어 보내시고 배에 올라 마가단 지경으로 가셨다. 마가복음은 이곳을 달마누다 지방이라 하며, 성경 사전은 달마누다를 막달라와 같거나 가까운 곳으로 본다. 경전 도움말은 사천 명을 먹이신 곳이 이방인이 많이 살던 데가볼리 지역이었다고 설명한다(막 7:31). 예수님이 귀신 들린 사람에게서 마귀 군단을 돼지 떼에게 내쫓으신 곳도 이 지역이며, 이곳에서 믿는 이가 큰 무리로 늘어난 것은 복음이 이방인에게 전해질 예표였다.",
     "refs": [
       "마 15:32–39",
       "막 8:10"
@@ -2714,6 +3082,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-6?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 15~17장; 마가복음 7~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/16-matthew-15-17-mark-7-9?lang=kor"
       }
     ]
   },
@@ -2728,7 +3100,7 @@
     "circa": true,
     "seq": 5018,
     "title": "베데스다 못에서 병자를 고치심",
-    "text": "예수님이 명절에 예루살렘에 올라가셨을 때, 양문 곁 베데스다 못가에 서른여덟 해 된 병자가 누워 있었다. 예수님이 그를 고치시자 그는 곧 나아 자리를 들고 걸어갔다. 그 날은 안식일이었다.",
+    "text": "예수님이 명절에 예루살렘에 올라가셨을 때, 양문 곁 베데스다 못가에 서른여덟 해 된 병자가 누워 있었다. 예수님이 그를 고치시자 그는 곧 나아 자리를 들고 걸어갔다. 그 날은 안식일이었다. 사람들은 이따금 천사가 내려와 못의 물을 움직이며, 그때 가장 먼저 들어간 사람의 병이 낫는다고 믿었다. 경전 도움말은 지하수가 솟는 샘이라 가끔 물결이 일 수 있었다고 설명하며, 베데스다라는 이름이 ‘자비의 집’ 또는 ‘은혜의 집’을 뜻한다고 덧붙인다.",
     "refs": [
       "요 5:1–16"
     ],
@@ -2748,6 +3120,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-5?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 14장; 마가복음 6장; 요한복음 5~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/14-matthew-14-mark-6-john-5-6?lang=kor"
       }
     ],
     "videos": [
@@ -2769,7 +3145,7 @@
     "circa": true,
     "seq": 7011,
     "title": "실로암 못에서 씻은 맹인",
-    "text": "예수님은 날 때부터 맹인 된 사람의 눈에 진흙을 이겨 바르시고 실로암 못에 가서 씻게 하셨다. 그가 가서 씻고 밝은 눈으로 돌아왔다. 요한은 실로암이 \"보냄을 받았다\"는 뜻이라고 설명한다.",
+    "text": "예수님은 날 때부터 맹인 된 사람의 눈에 진흙을 이겨 바르시고 실로암 못에 가서 씻게 하셨다. 그가 가서 씻고 밝은 눈으로 돌아왔다. 요한은 실로암이 \"보냄을 받았다\"는 뜻이라고 설명한다. 초막절에는 제사장이 날마다 이 못에서 금 주전자로 물을 길어 성전 제단에 부었으며, 샘에서 난 이 물은 “생수”라고 불렸다. 경전 도움말은 고난이 본인이나 부모가 지은 죄의 결과라는 당시의 믿음을 예수님이 이 맹인의 일에서 부정하셨다고 설명한다(요 9:1–3).",
     "refs": [
       "요 9:1–11"
     ],
@@ -2785,6 +3161,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한복음 7~10장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/18-john-7-10?lang=kor"
       }
     ],
     "videos": [
@@ -2835,7 +3215,7 @@
     ],
     "circa": true,
     "title": "다소와 길리기아의 사울",
-    "text": "형제들이 사울을 다소로 보냈고, 사울은 수리아와 길리기아 지방에 이르렀다. 성경 사전은 그가 다소에서 여섯 해나 일곱 해 동안 머물며 수리아와 길리기아에서 전도했다고 설명한다. 그 뒤 바나바가 다소로 찾아가 그를 안디옥으로 데려왔다.",
+    "text": "형제들이 사울을 다소로 보냈고, 사울은 수리아와 길리기아 지방에 이르렀다. 성경 사전은 그가 다소에서 여섯 해나 일곱 해 동안 머물며 수리아와 길리기아에서 전도했다고 설명한다. 그 뒤 바나바가 다소로 찾아가 그를 안디옥으로 데려왔다. 다소는 길리기아에 있던 그리스 도시이다. 사울은 이곳에서 로마 시민으로 태어났으며 아람어와 그리스어를 할 줄 알았다. 베냐민 혈통의 유대인인 그는 예루살렘에서 가말리엘의 제자로 배운 바리새인이었다(행 22:3; 빌 3:5).",
     "refs": [
       "행 9:30",
       "갈 1:21–24",
@@ -2857,6 +3237,10 @@
       {
         "label": "교회 · 성경 사전(영문): Paul",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/paul?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 6~9장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/29-acts-6-9?lang=kor"
       }
     ]
   },
@@ -2893,7 +3277,7 @@
     "year": null,
     "period": "apostles",
     "title": "에베소 교회에 보낸 편지",
-    "text": "일곱 교회에 보낸 첫째 편지에서 주께서는 에베소 교회의 수고와 인내를 인정하시면서 “그러나 너를 책망할 것이 있나니 너의 처음 사랑을 버렸느니라”라고 하시고 회개를 촉구하신다(계 2:4–5).",
+    "text": "일곱 교회에 보낸 첫째 편지에서 주께서는 에베소 교회의 수고와 인내를 인정하시면서 “그러나 너를 책망할 것이 있나니 너의 처음 사랑을 버렸느니라”라고 하시고 회개를 촉구하신다(계 2:4–5). 경전 도움말은 역사가들이 요한도 1세기 말경 에베소에 살았던 것으로 추정한다고 전한다. 주께서 이 편지에서 그 행위를 미워하신다고 하신 니골라 당은 성적인 죄와 우상 숭배를 정당화한 초기 그리스도인 집단이었다(계 2:6).",
     "refs": [
       "계 2:1–7"
     ],
@@ -2901,6 +3285,10 @@
       {
         "label": "교회 · 복음 자료실: 요한계시록 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/50-revelation-1-5?lang=kor"
       }
     ]
   },
@@ -2911,7 +3299,7 @@
     "year": null,
     "period": "apostles",
     "title": "서머나 교회에 보낸 편지",
-    "text": "둘째 편지에서 주께서는 환난과 궁핍을 겪는 서머나 교회에게 “네가 죽도록 충성하라 그리하면 내가 생명의 관을 네게 주리라”라고 하신다(계 2:10).",
+    "text": "둘째 편지에서 주께서는 환난과 궁핍을 겪는 서머나 교회에게 “네가 죽도록 충성하라 그리하면 내가 생명의 관을 네게 주리라”라고 하신다(계 2:10). 편지 끝에 나오는 “둘째 사망”(계 2:11)은 하나님으로부터 영원히 분리되는 것을 뜻한다. 경전 도움말은 이를 겪는 이들이 예수 그리스도에 의해 구속받지 못하거나 영광의 왕국을 상속받지 못하는 유일한 사람들일 것이라고 설명한다.",
     "refs": [
       "계 2:8–11"
     ],
@@ -2919,6 +3307,10 @@
       {
         "label": "교회 · 복음 자료실: 요한계시록 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/50-revelation-1-5?lang=kor"
       }
     ]
   },
@@ -2929,7 +3321,7 @@
     "year": null,
     "period": "apostles",
     "title": "버가모 교회에 보낸 편지",
-    "text": "셋째 편지에서 주께서는 버가모 교회에게 “네가 어디에 사는지를 내가 아노니 거기는 사탄의 권좌가 있는 데라”라고 하시며 그곳에서도 믿음을 지킨 것을 인정하시고, 그릇된 교훈을 따르는 자들이 있는 것을 책망하신다(계 2:13–15).",
+    "text": "셋째 편지에서 주께서는 버가모 교회에게 “네가 어디에 사는지를 내가 아노니 거기는 사탄의 권좌가 있는 데라”라고 하시며 그곳에서도 믿음을 지킨 것을 인정하시고, 그릇된 교훈을 따르는 자들이 있는 것을 책망하신다(계 2:13–15). 경전 도움말은 이 편지에 나오는 “감추었던 만나”(계 2:17)가 광야의 기적을 기념하여 언약궤 안에 둔 만나를 상징적으로 가리키는 말일 수 있다고 설명한다. 함께 약속된 흰 돌은 그것을 받는 이에게 우림과 둠밈이 되며, 그 위에 새 이름이 쓰여 있다(교성 130:10–11).",
     "refs": [
       "계 2:12–17"
     ],
@@ -2937,6 +3329,10 @@
       {
         "label": "교회 · 복음 자료실: 요한계시록 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/50-revelation-1-5?lang=kor"
       }
     ]
   },
@@ -2947,7 +3343,7 @@
     "year": null,
     "period": "apostles",
     "title": "두아디라 교회에 보낸 편지",
-    "text": "넷째 편지에서 주께서는 두아디라 교회의 사랑과 믿음과 섬김을 인정하시면서 “그러나 네게 책망할 일이 있노라 자칭 선지자라 하는 여자 이세벨을 네가 용납함이니”라고 하신다(계 2:19–20).",
+    "text": "넷째 편지에서 주께서는 두아디라 교회의 사랑과 믿음과 섬김을 인정하시면서 “그러나 네게 책망할 일이 있노라 자칭 선지자라 하는 여자 이세벨을 네가 용납함이니”라고 하신다(계 2:19–20). 이세벨은 본래 우상 숭배를 이스라엘에 들여와 여호와의 예배를 대신하게 한 아합 왕의 아내이다(왕상 16:30–31). 경전 도움말은 편지 끝의 “새벽별”(계 2:28)이 해 뜨기 전 마지막으로 보이는 가장 밝은 별로, 세상에 영원한 빛을 가져오시는 예수 그리스도를 상징한다고 설명한다.",
     "refs": [
       "계 2:18–29"
     ],
@@ -2959,6 +3355,14 @@
       {
         "label": "교회 · 성경 사전(영문): Thyatira",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/thyatira?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 이세벨",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/jezebel?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/50-revelation-1-5?lang=kor"
       }
     ]
   },
@@ -2969,7 +3373,7 @@
     "year": null,
     "period": "apostles",
     "title": "사데 교회에 보낸 편지",
-    "text": "다섯째 편지에서 주께서는 사데 교회에게 “내가 네 행위를 아노니 네가 살았다 하는 이름은 가졌으나 죽은 자로다”라고 하시며, 받은 것을 생각하고 지켜 회개하기를 촉구하신다(계 3:1–3).",
+    "text": "다섯째 편지에서 주께서는 사데 교회에게 “내가 네 행위를 아노니 네가 살았다 하는 이름은 가졌으나 죽은 자로다”라고 하시며, 받은 것을 생각하고 지켜 회개하기를 촉구하신다(계 3:1–3). 편지 첫머리에서 주께서 가지셨다고 한 “일곱 별”(계 3:1)은 소아시아에 있던 일곱 지부의 지도자들을 상징한다. 경전 도움말은 일곱 지부를 뜻하는 촛대 사이에 예수 그리스도께서 서 계신 모습이, 그분이 교회의 성도들 사이에 계심을 의미한다고 설명한다(계 1:13).",
     "refs": [
       "계 3:1–6"
     ],
@@ -2977,6 +3381,10 @@
       {
         "label": "교회 · 복음 자료실: 요한계시록 3장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/50-revelation-1-5?lang=kor"
       }
     ]
   },
@@ -2987,7 +3395,7 @@
     "year": null,
     "period": "apostles",
     "title": "빌라델비아 교회에 보낸 편지",
-    "text": "여섯째 편지에서 주께서는 작은 능력으로도 말씀을 지킨 빌라델비아 교회에게 “볼지어다 내가 네 앞에 열린 문을 두었으되 능히 닫을 사람이 없으리라”라고 하시고, “네가 가진 것을 굳게 잡아 아무도 네 면류관을 빼앗지 못하게 하라”라고 권하신다(계 3:8, 11).",
+    "text": "여섯째 편지에서 주께서는 작은 능력으로도 말씀을 지킨 빌라델비아 교회에게 “볼지어다 내가 네 앞에 열린 문을 두었으되 능히 닫을 사람이 없으리라”라고 하시고, “네가 가진 것을 굳게 잡아 아무도 네 면류관을 빼앗지 못하게 하라”라고 권하신다(계 3:8, 11). 주께서는 이 편지에서 당신을 “다윗의 열쇠를 가지신 이”라고 하신다(계 3:7). 경전 도움말은 이것이 히스기야 왕의 대신 엘리야김에 관한 이사야의 말에서 온 표현이며, 주께서 땅과 하늘에 있는 하나님의 왕국을 다스릴 권능과 권세를 가지셨다는 뜻이라고 설명한다.",
     "refs": [
       "계 3:7–13"
     ],
@@ -2995,6 +3403,10 @@
       {
         "label": "교회 · 복음 자료실: 요한계시록 3장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/rev/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 요한계시록 1~5장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/50-revelation-1-5?lang=kor"
       }
     ]
   },
@@ -3031,7 +3443,7 @@
     "circa": true,
     "seq": 6002,
     "title": "귀 먹고 말 더듬는 사람을 고치심",
-    "text": "예수께서 두로 지방에서 나와 시돈을 지나고 데가볼리 지방을 통과하여 갈릴리 호수에 이르셨을 때, 사람들이 귀 먹고 말 더듬는 사람을 데려왔다. 예수께서 그를 따로 데리고 가 고치시자 귀가 열리고 말이 분명해졌다.",
+    "text": "예수께서 두로 지방에서 나와 시돈을 지나고 데가볼리 지방을 통과하여 갈릴리 호수에 이르셨을 때, 사람들이 귀 먹고 말 더듬는 사람을 데려왔다. 예수께서 그를 따로 데리고 가 고치시자 귀가 열리고 말이 분명해졌다. 데가볼리에는 그리스인이 가장 많았고 수리아인, 아랍인, 유대인이 섞여 살았다. 경전 도움말은 마가복음이 안수로 사람들을 고치신 이야기를 다른 복음서보다 많이 담고 있다고 설명하는데, 사람들이 안수를 청한 이 일도 그 가운데 하나이다(막 7:32).",
     "refs": [
       "막 7:31–37"
     ],
@@ -3047,6 +3459,10 @@
       {
         "label": "교회 · 복음서 공관대조(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/harmony/harmony-6?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 14장; 마가복음 6장; 요한복음 5~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/14-matthew-14-mark-6-john-5-6?lang=kor"
       }
     ],
     "videos": [
@@ -3067,7 +3483,7 @@
     ],
     "circa": true,
     "title": "안디옥에 공의회의 편지를 전함",
-    "text": "바울과 바나바는 예루살렘 교회가 택한 유다(바사바)와 실라와 함께 안디옥에 내려가 무리를 모으고 편지를 전했다. 형제들은 그 위로하는 말을 기뻐했고, 바울과 바나바는 안디옥에 머물며 말씀을 가르쳤다.",
+    "text": "바울과 바나바는 예루살렘 교회가 택한 유다(바사바)와 실라와 함께 안디옥에 내려가 무리를 모으고 편지를 전했다. 형제들은 그 위로하는 말을 기뻐했고, 바울과 바나바는 안디옥에 머물며 말씀을 가르쳤다. 예루살렘 회의의 결정은 이방인이 침례를 받기 전에 할례를 받을 필요가 없다는 것이었다. 경전 도움말은 많은 교회 회원들이 이 결정을 쉽게 받아들이지 못했으며, 그들의 문화와 마음가짐이 영감받은 이 변화를 받아들이기까지 여러 해가 걸렸다고 설명한다.",
     "refs": [
       "행 15:22–35"
     ],
@@ -3075,6 +3491,10 @@
       {
         "label": "교회 · 복음 자료실: 사도행전 15장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/nt/acts/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 사도행전 10~15장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/30-acts-10-15?lang=kor"
       }
     ]
   },
@@ -3277,7 +3697,7 @@
     "circa": true,
     "seq": 5022,
     "title": "산상수훈",
-    "text": "예수께서 무리를 보시고 산에 올라가 앉으시자 제자들이 나아왔고, 예수께서 그들을 가르치셨다. 마태복음 5–7장에 기록된 이 가르침이 끝나자 무리는 그 가르치심이 권위 있는 자와 같다며 놀랐다.",
+    "text": "예수께서 무리를 보시고 산에 올라가 앉으시자 제자들이 나아왔고, 예수께서 그들을 가르치셨다. 마태복음 5–7장에 기록된 이 가르침이 끝나자 무리는 그 가르치심이 권위 있는 자와 같다며 놀랐다. 수훈의 첫머리인 ‘팔복’은 ‘복을 받음’ 또는 ‘행복함’을 뜻하는 라틴어 beatus를 옮긴 말이다. 경전 도움말은 구주께서 부활하신 뒤 미대륙에 있는 당신의 백성에게도 이와 비슷한 수훈을 전하셨다고 설명한다(3니 12–14).",
     "refs": [
       "마 5:1–2",
       "마 7:28–29",
@@ -3307,6 +3727,10 @@
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 5장; 누가복음 6장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/07?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 5장; 누가복음 6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/08-matthew-5-luke-6?lang=kor"
       }
     ],
     "videos": [
@@ -3563,7 +3987,7 @@
     "circa": true,
     "seq": 2002,
     "title": "유대 광야에서 전파한 침례 요한",
-    "text": "침례 요한은 유대 광야에서 회개하라 천국이 가까이 왔느니라 하고 전파했다. 그는 낙타털 옷을 입고 가죽 띠를 띠었으며 메뚜기와 석청을 먹었다. 예루살렘과 온 유대와 요단 강 사방에서 사람들이 나아와 죄를 자복하고 요단 강에서 그에게 침례를 받았다.",
+    "text": "침례 요한은 유대 광야에서 회개하라 천국이 가까이 왔느니라 하고 전파했다. 그는 낙타털 옷을 입고 가죽 띠를 띠었으며 메뚜기와 석청을 먹었다. 예루살렘과 온 유대와 요단 강 사방에서 사람들이 나아와 죄를 자복하고 요단 강에서 그에게 침례를 받았다. 안나스와 가야바가 대제사장이던 때에 하나님의 말씀은 그들이 아니라 요한에게 임했다(눅 3:2). 경전 도움말은 대제사장직이 정치적 편의나 뇌물에 따라 임명될 만큼 부패해 있었다고 설명한다. 조셉 스미스는 요한이 당시 지상에 있던 왕국의 일을 처리할 권능의 열쇠를 지닌 유일한 합법적 집행자였다고 가르쳤다.",
     "refs": [
       "마 3:1–6",
       "막 1:4–6",
@@ -3585,6 +4009,10 @@
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 마태복음 3장; 마가복음 1장; 누가복음 3장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/04?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 마태복음 3장; 마가복음 1장; 누가복음 3장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/05-matthew-3-mark-1-luke-3?lang=kor"
       }
     ]
   },
@@ -3982,7 +4410,7 @@
     ],
     "circa": true,
     "title": "디도서 — 그레데에 남은 디도에게 보낸 편지",
-    "text": "바울은 디도를 그레데에 남겨 두어 남은 일을 정리하고 각 성에 장로들을 세우게 했다(딛 1:5). 성경 사전은 디모데전서와 함께 이 편지가 바울이 로마의 첫 투옥에서 풀려나 있던 동안 쓰였다고 설명한다.",
+    "text": "바울은 디도를 그레데에 남겨 두어 남은 일을 정리하고 각 성에 장로들을 세우게 했다(딛 1:5). 성경 사전은 디모데전서와 함께 이 편지가 바울이 로마의 첫 투옥에서 풀려나 있던 동안 쓰였다고 설명한다. 디도는 그리스인 부모에게서 태어나 바울을 통해 개종했고, 바울의 세 번째 선교 여행에 함께하며 고린도 지부들의 단합을 돕는 임무를 맡았다. 경전 도움말은 그가 그레데에서 반대자들과 거짓 교사들의 반대에 부딪혔으며, 바울이 이 편지로 그의 힘을 북돋아 주었다고 설명한다.",
     "refs": [
       "딛 1:4–5"
     ],
@@ -4006,6 +4434,10 @@
       {
         "label": "교회 · 와서 나를 따르라 2027 신약전서: 디모데전서; 디모데후서; 디도서; 빌레몬서",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-new-testament-2027/43?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 신약전서: 디모데전서; 디모데후서; 디도서; 빌레몬서",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-new-testament/44-1-and-2-timothy-titus-philemon?lang=kor"
       }
     ]
   },
