@@ -201,6 +201,13 @@ test('restoreHistory: the snapshot; the step resets only for another journey', (
   });
 });
 
+test('restoreHistory: the player comes back at the stop its entry remembers', () => {
+  const to = (s, snap) => A.restoreHistory(s, { surface: 'map', journey: 'j', ...snap }, { placeId: null, journeyId: 'j', bridge: null });
+  assert.equal(to(base, { player: true, step: 9 }).step, 9);
+  assert.equal(to({ ...base, selectedJourneyId: 'j', step: 2 }, { player: true, step: 9 }).step, 9);
+  assert.ok(!('step' in to({ ...base, selectedJourneyId: 'j', step: 2 }, { player: false, step: 0 })), 'the player closed: the step stays');
+});
+
 test('settleView: the view a linked journey needs, else null', () => {
   assert.deepEqual(A.settleView({ ...base, selectedJourneyId: 'bom-alma-flight' }, ctx), { surface: 'schematic' });
   assert.equal(A.settleView({ ...base, selectedJourneyId: 'paul-journey-1' }, ctx), null);
@@ -240,6 +247,20 @@ test('toggleCollection / toggleAllCollections build a new Set', () => {
 test('year range', () => {
   assert.deepEqual(A.setYearRange(base, [-1000, 0]), { yearRange: [-1000, 0] });
   assert.deepEqual(A.clearYearRange(base), { yearRange: null });
+});
+
+test('showTab over a card that hides the list (tablets): the card closes too', () => {
+  const p = A.showTab({ ...base, selectedPlaceId: 'jerusalem' }, 'people', { closeCard: true });
+  assert.deepEqual([p.view, p.selectedPlaceId, p.selectedTempleId], ['people', null, null]);
+  assert.ok(!('selectedPlaceId' in A.showTab(base, 'people')), 'beside the list the card stays');
+});
+
+test('unfoldIndex: a rail button opens the index on its tab, or on what is open there', () => {
+  const j = { ...base, selectedJourneyId: 'j', player: true, step: 5 };
+  assert.deepEqual(A.unfoldIndex(j, 'journeys'), { player: false }, 'the journey the player was playing');
+  assert.deepEqual(A.unfoldIndex(j, 'places'), { player: false, view: 'places', selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0 });
+  assert.deepEqual(A.unfoldIndex({ ...base, selectedPersonId: 'paul', selectedPlaceId: 'rome' }, 'people', { closeCard: true }), { player: false, selectedPlaceId: null, selectedTempleId: null });
+  assert.equal(A.unfoldIndex({ ...base, selectedPlaceId: 'rome' }, 'places', { closeCard: true }).view, 'places');
 });
 
 test('clearFilters: every collection and every year; the search stays', () => {

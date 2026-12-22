@@ -54,7 +54,7 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
     curBridge = s.bridge || null;
     curDup = false;
   }
-  const snapUrl = (snap) => hashFor({ surface: snap.surface, selectedJourneyId: snap.journey, selectedPlaceId: snap.place, selectedTempleId: snap.temple || null, selectedPersonId: snap.person || null })
+  const snapUrl = (snap) => hashFor({ surface: snap.surface, selectedJourneyId: snap.journey, player: snap.player, step: snap.step, personStep: snap.pstep, selectedPlaceId: snap.place, selectedTempleId: snap.temple || null, selectedPersonId: snap.person || null })
     || `${location.pathname}${location.search}`;
 
   /**
@@ -204,7 +204,8 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
       linked = found.link;
       linkedFilters = found.filters;
       const place = h.placeId || (linked ? linked.placeId : null);
-      snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place, temple: place ? null : h.templeId, person };
+      snap = { ...BASE_SNAP, surface: h.surface, journey: h.journeyId, place, temple: place ? null : h.templeId, person,
+        player: !!(h.journeyId && h.stop), step: h.journeyId && h.stop ? h.stop - 1 : 0, pstep: person && h.stop ? h.stop - 1 : 0 };
       trail = [...trail, depthOf(snap)];
     }
     apply(snap, st);

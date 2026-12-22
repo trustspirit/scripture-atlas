@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { swipeOwner, swipeShift, swipeCloses, trapStep } from '../js/core/drawer.js';
-import { MOBILE_MQ } from '../js/core/sheet.js';
+import { MOBILE_MQ, TABLET_MQ } from '../js/core/sheet.js';
 import { readFileSync, readdirSync } from 'node:fs';
 
 test('drawer swipe: left is the drawer, vertical stays the list scroll', () => {
@@ -42,4 +42,11 @@ test('phone layout: one breakpoint in JS and CSS, narrow screens and short touch
     const src = readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
     assert.ok(!src.includes("'(max-width: 600px)'"), `${f} keeps its own breakpoint`);
   }
+});
+
+test('tablets: the query that folds the index beside a card is the one JS asks', () => {
+  const css = readFileSync(new URL('../css/list.css', import.meta.url), 'utf8');
+  const at = css.indexOf(`@media ${TABLET_MQ} {`);
+  assert.ok(at > 0, 'css/list.css has another query');
+  assert.ok(css.slice(at).includes('html[data-place] #index { width: var(--rail-w)'));
 });

@@ -90,7 +90,7 @@ export function renderTempleCard(root, { temple, doc, store, retry, people = nul
  * `docs`: js/core/load.js createDocLoader; `file`: the temples file's path; `standIns(state)`: the temples a
  * temple-place drawn on the map now already marks (core/temples.js templeStandIns), left off the layer.
  */
-export function mountTempleLayer({ store, map, docs, file, show, standIns = () => null, journeyOf = () => null, personOf = () => null }) {
+export function mountTempleLayer({ store, map, docs, file, show, standIns = () => null, journeyOf = () => null, personOf = () => null, onUnknown = () => {} }) {
   const { act } = store;
   let drawn = null;
   let ringed;
@@ -116,7 +116,7 @@ export function mountTempleLayer({ store, map, docs, file, show, standIns = () =
     if (!s.selectedTempleId) { shownFor = null; return; }
     if (!data) return;
     const t = templeOf(data, s.selectedTempleId);
-    if (!t) { act.closeTemple(); return; }
+    if (!t) { act.closeTemple(); onUnknown(); return; }
     // a card opened from somewhere other than its marker (a link, a search pick, Back) brings the temple to the
     // middle of the free map (`show` returns false while the map is not the view shown: tried again later)
     if (shownFor !== t.id && (tapped === t.id || show(t) !== false)) shownFor = t.id;

@@ -120,3 +120,15 @@ test('settleOp at the root: Android Back onto the bare map with something opened
   assert.equal(settleOp(null, { ...BASE_SNAP, pop: true }), 'replace');
   assert.equal(settleOp(null, BASE_SNAP), 'replace');
 });
+
+test('the stop played is remembered by its entry; the step is nothing while the player is closed', () => {
+  const at = (step, player = true) => snapOf(S({ selectedJourneyId: 'j', player, step }));
+  assert.equal(at(4).step, 4);
+  assert.equal(at(4, false).step, 0);
+  assert.ok(!sameSnap(at(4), at(5)));
+  assert.equal(planHistory([0, 1, 2], at(4), at(5)).op, 'replace');
+  assert.equal(clampBack(at(4), at(9)).step, 4);
+  assert.equal(clampBack(at(4), at(0, false)).step, 0);
+  const { step, ...old } = at(0);
+  assert.ok(sameSnap(old, at(0)), 'an entry from before this version');
+});

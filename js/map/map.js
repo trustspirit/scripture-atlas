@@ -13,6 +13,9 @@ import { showLayer } from './visibility.js';
 // as the map. No DOM overlays that track coordinates.
 const LOCAL_FONT = TEXT_FONT;
 
+// MapLibre's own names for the map and its buttons are English; a screen reader says them.
+const LOCALE = { 'Map.Title': '지도', 'NavigationControl.ZoomIn': '확대', 'NavigationControl.ZoomOut': '축소' };
+
 export function createMap(container) {
   const map = new maplibregl.Map({
     container,
@@ -21,10 +24,17 @@ export function createMap(container) {
     zoom: 4,
     attributionControl: false,
     localIdeographFontFamily: LOCAL_FONT,
+    locale: LOCALE,
+    // north stays up and the map flat: there is no compass to turn it back, and the graticule and the scale read so
+    dragRotate: false,
+    pitchWithRotate: false,
+    touchPitch: false,
   });
+  map.touchZoomRotate.disableRotation();
+  map.keyboard.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   map.addControl(new AttributionToggle(), 'bottom-right');
-  stateOf(map); // register the load listener now, before `load` can fire
+  stateOf(map); // register the style listener now, before it can fire
   return map;
 }
 

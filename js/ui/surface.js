@@ -36,14 +36,17 @@ export function stateFromHash(hash, index, collectionIds = null) {
   const named = placeId ? { ...h, hymnId: null, saintsId: null } : h;
   const { link: sec, filters } = start ? linkFilters(named, index, start, collectionIds) : { link: sectionLink(named, index), filters: null };
   const selectedPlaceId = placeId || (sec ? sec.placeId : null);
+  const journey = h.journeyId ? index.journeyById.get(h.journeyId) || null : null;
   return {
     surface: h.surface,
     selectedPlaceId,
     // F4: #temple=<id> opens that temple's card, the 「성전」 layer on (the id is checked once the file is in)
     ...(h.templeId && !selectedPlaceId ? { selectedTempleId: h.templeId, temples: true } : {}),
-    selectedJourneyId: h.journeyId && index.journeyById.has(h.journeyId) ? h.journeyId : null,
+    selectedJourneyId: journey ? h.journeyId : null,
+    // stop=<n>: the player open at that stop, not playing
+    ...(journey && h.stop ? { step: Math.min(h.stop, journey.stops.length) - 1, player: true, playerHold: true } : {}),
     // F3: #person=<id> opens that person (the id is checked once data/people.json is in)
-    ...(h.personId && !(h.journeyId && index.journeyById.has(h.journeyId)) ? { selectedPersonId: h.personId } : {}),
+    ...(h.personId && !journey ? { selectedPersonId: h.personId, ...(h.stop ? { personStep: h.stop - 1 } : {}) } : {}),
     ...(sec ? { cardFocus: sec.focus } : {}),
     ...(filters ? { collections: filters.collections } : {}),
   };

@@ -149,8 +149,8 @@ html[data-player][data-search] #index { width: var(--index-w); z-index: 8; }
 html[data-player][data-search] #index > .browse { display: flex; }
 html[data-player][data-search] .rail { display: none; }
 .rail__btn { width: 52px; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; font-size: 12px; font-weight: 700; }
-.rail__btn:first-child { background: var(--ink); color: var(--paper); }
-.rail__btn:hover:not(:first-child) { background: var(--tint); }
+.rail__btn[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.rail__btn:hover:not([aria-pressed="true"]) { background: var(--tint); }
 
 /* ---------- tablets (601–1024px) ---------- */
 @media (min-width: 601px) and (max-width: 1024px) and (min-height: 501px), (min-width: 601px) and (max-width: 1024px) and (pointer: fine), (min-width: 601px) and (max-width: 1024px) and (pointer: none) {
@@ -158,6 +158,7 @@ html[data-player][data-search] .rail { display: none; }
   html[data-place] #index { width: var(--rail-w); bottom: var(--ruler-h); }
   html[data-place] #index > :not(.rail) { display: none; }
   html[data-place] .rail { display: flex; flex-direction: column; align-items: center; gap: 4px; padding-top: 8px; }
+  html[data-place]:not([data-player]) .rail__btn:not([data-view]) { display: none; } /* 연대: the ruler is in view beside a card */
   /* typing with a card open: the results open the index again, beside the card */
   html[data-place][data-search] #index { width: var(--index-w); }
   html[data-place][data-search] #index > .browse { display: flex; }

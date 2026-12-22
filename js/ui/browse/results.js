@@ -93,13 +93,16 @@ export function createResults({ index, ds, store, act, map, colById, order = [],
       return row;
     }));
     const left = all.total - results.length;
-    const more = left > 0 ? el('button', { class: 'sr__more', type: 'button', text: `${Math.min(PAGE, left)}건 더 보기`, onclick: () => {
+    const more = left > 0 ? el('button', { class: 'sr__more', type: 'button', text: `${Math.min(PAGE, left)}건 더 보기`, onclick: (e) => {
       const shown = new Set(results.map(keyOf));
       limit += PAGE;
       list.replaceChildren(...renderResults(store.get()));
       active = Math.max(0, results.findIndex(r => !shown.has(keyOf(r)))); // the first row that was not there
       moved = true;
       paintActive();
+      // pressed by key: on to the box whose ↑↓ drive the rows (this button was just drawn again)
+      const input = e.detail === 0 && document.querySelector('.search__input');
+      if (input) input.focus();
     } }) : null;
     return [head, ul, more, hidden].filter(Boolean);
   }

@@ -68,7 +68,10 @@ export function mountSheet({ sheet, grab, topbar }) {
       heights = { peek: h, half: h, full: h };
       return;
     }
-    heights = snapHeights({ viewport: window.innerHeight, top: Math.round(topH), peek: measurePeek() });
+    // the sheet stands on the stage's foot, above the home indicator of an installed iPhone app: measured from there,
+    // so the full sheet stops under the top bar and not behind it
+    const foot = sheet.parentElement.getBoundingClientRect().bottom || window.innerHeight;
+    heights = snapHeights({ viewport: Math.round(foot), top: Math.round(topH), peek: measurePeek() });
   }
   function apply(h, animate) {
     sheet.classList.toggle('is-snapping', !!animate && !reducedMotion());

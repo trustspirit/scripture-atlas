@@ -16,6 +16,7 @@ import { routeKeyEl } from './routekey.js';
 import { mapPadding } from './layout.js';
 import { freeCamera } from '../core/padding.js';
 import { isMobile, reducedMotion } from '../env.js';
+import { setSheet } from './sheet.js';
 
 const FIRST_MS = 2000; // pause on the first stop before autoplay moves on
 const DWELL_MS = 1800; // reading time at each stop after the travel animation ends
@@ -59,7 +60,11 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   // Head (which stop, from where): on phones it is what the peeking sheet shows above the controls.
   // The route legend and note sit in the head too (on phones: visible at peek), not over the map.
   const keySlot = el('div', { class: 'now__key' });
-  const head = el('div', { class: 'now__head sheet-drag' }, [el('div', { 'aria-live': 'polite' }, [kicker, el('h2', { class: 'now__h' }, [count, stopName, flagEl])]), keySlot]);
+  // phones, the sheet at its lowest: what happened here, in place of the legend (css/player.css). The same words as
+  // the text below, so not read twice; a tap raises the sheet to the whole of it
+  const lead = el('p', { class: 'now__lead', 'aria-hidden': 'true' });
+  lead.addEventListener('click', () => setSheet('half'));
+  const head = el('div', { class: 'now__head sheet-drag' }, [el('div', { 'aria-live': 'polite' }, [kicker, el('h2', { class: 'now__h' }, [count, stopName, flagEl])]), lead, keySlot]);
   const now = el('div', { class: 'now' }, [el('div', { class: 'now__body' }, [text, photoSlot])]);
 
   // ---- stop strip + controls ----
@@ -102,7 +107,6 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   function setPlayUi(on) {
     playLabel.textContent = on ? '일시정지' : '재생';
     playBtn.querySelector('.pl-play__ic').replaceChildren(icon(on ? 'pause' : 'play'));
-    playBtn.setAttribute('aria-pressed', String(on));
     playBtn.setAttribute('aria-label', on ? '일시정지' : '재생');
   }
 
@@ -173,7 +177,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     showKey({ crossing: true });
     certEl.textContent = a.crossingNote;
     certEl.hidden = false;
-        map.easeTo(freeCamera({ center: coords[Math.floor(coords.length * 0.6)], zoom: Math.min(map.getZoom(), isMobile() ? 2.6 : 3.4), duration: SAIL_MS, essential: true }, mapPadding()));
+    map.easeTo(freeCamera({ center: coords[Math.floor(coords.length * 0.6)], zoom: Math.min(map.getZoom(), isMobile() ? 2.6 : 3.4), duration: SAIL_MS, essential: true }, mapPadding()));
     const label = a.crossingLabel;
     const t0 = performance.now();
     const tick = (now) => {
@@ -246,7 +250,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       const b = el('button', {
         class: `st st--${state}${i === 0 ? ' st--start' : ''}${i === last ? ' st--end' : ''}${named ? '' : ' st--quiet'}${up ? ' st--up' : ''}`,
         type: 'button', style: `--c:${color};--i:${i}`, 'aria-current': i === step ? 'step' : 'false',
-        'aria-label': `${i + 1}. ${p ? p.nameKo : s.placeId}`,
+        'aria-label': `${i + 1}. ${p ? p.nameKo : s.placeId}`, 'data-refocus': `strip:${i}`,
       }, [
         el('span', { class: 'st__n num', text: String(i + 1) }),
         el('span', { class: 'st__nm', text: p ? p.nameKo : s.placeId }),
@@ -261,7 +265,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       // Keep the current stop visible in the horizontally scrolling strip (phones).
       const box = stripBox;
       const left = cur.offsetLeft - box.clientWidth / 2 + cur.offsetWidth / 2;
-      if (isMobile() && box.scrollWidth > box.clientWidth) box.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+      if (isMobile() && box.scrollWidth > box.clientWidth) box.scrollTo({ left: Math.max(0, left), behavior: reducedMotion() ? 'auto' : 'smooth' });
       else if (!isMobile()) box.scrollLeft = 0; // desktop: the strip fits; never shift it under its left edge
     }
   }
@@ -299,6 +303,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     evTitle.hidden = !ev;
     noteEl.textContent = stop.note || (ev && ev.text) || '';
     noteEl.hidden = !noteEl.textContent;
+    lead.replaceChildren(...[ev ? el('b', { text: ev.title }) : null, noteEl.textContent].filter(Boolean).flatMap((x, i) => (i ? [' ', x] : [x])));
     refsEl.replaceChildren(...((ev && ev.refs) || stop.refs || []).map(r => refEl(r)));
     refsEl.hidden = !refsEl.children.length;
     let cert = '';
@@ -455,7 +460,9 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     const place = index.placeById.get(journey.stops[step].placeId);
     setJourneyCurrent(map, player && place && place.coord ? place.coord : null);
     if (fly && place && place.coord) {
-      map.flyTo(freeCamera({ ...placeCamera(place, map.getZoom()), essential: true }, mapPadding()));
+      const cam = freeCamera({ ...placeCamera(place, map.getZoom()), essential: true }, mapPadding());
+      // reduced motion: there at once (easeTo, as jumpTo leaves out the offset)
+      if (reducedMotion()) map.easeTo({ ...cam, duration: 0 }); else map.flyTo(cam);
     }
   }
 

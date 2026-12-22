@@ -15,6 +15,8 @@ import { applyLayout, mountResponsive, mapPadding, snapFramer } from './ui/layou
 import { freeCamera, HOME_VIEW } from './core/padding.js';
 import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
+import { mountFocusKeeper } from './ui/focus.js';
+import { mountLinkNote } from './ui/linknote.js';
 import { el, moduleNote } from './ui/dom.js';
 import { openRowTo, rowStates, restoreRows } from './ui/collapse.js';
 import { loadLayerPrefs } from './ui/prefs.js';
@@ -24,7 +26,7 @@ import { isSchematicJourney, isSchematicPlace } from './core/schematic.js';
 import { createSchematicView } from './ui/schematic.js';
 import { mountSurface, stateFromHash } from './ui/surface.js';
 import { mountPortal } from './ui/portal.js';
-import { parseHash, placeCamera, linkedView } from './core/hash.js';
+import { parseHash, placeCamera, linkedView, deadLink } from './core/hash.js';
 import { importanceScores, placeTier } from './core/symbols.js';
 import { mountOfflineNote } from './ui/offline.js';
 import { mountListDrawer } from './ui/listdrawer.js';
@@ -39,14 +41,17 @@ async function fetchJson(p) {
   return r.json();
 }
 
-/** The map, with a flag for its one `load` and its canvas kept to the container's size. */
+/**
+ * The map, with a flag for its style being in (framing and drawing need no more: its `load` waits for every tile in
+ * view, js/map/state.js) and its canvas kept to the container's size.
+ */
 function startMap() {
   const map = createMap('map');
-  map.once('load', () => { map.atlasLoaded = true; });
+  map.once('style.load', () => { map.atlasLoaded = true; });
   new ResizeObserver(() => map.resize()).observe(document.getElementById('map'));
   return map;
 }
-const whenMapLoaded = (map, fn) => { if (map.atlasLoaded) fn(); else map.once('load', fn); };
+const whenMapLoaded = (map, fn) => { if (map.atlasLoaded) fn(); else map.once('style.load', fn); };
 
 async function boot() {
   // With nothing linked, the map (style, tiles) starts while the data loads: it needs none of it, and the
@@ -90,6 +95,11 @@ async function boot() {
     placeKind: (id) => { const p = index.placeById.get(id); return !p ? 'none' : p.coord ? 'map' : isSchematicPlace(sch, id) ? 'schematic' : 'none'; },
   };
   const fromHash = stateFromHash(location.hash, index, ds.collections.map(c => c.id));
+  // a link past the person's last event (theirs may have changed since) opens on the last
+  if (fromHash.personStep) fromHash.personStep = Math.max(0, Math.min(fromHash.personStep, personStopsOf(fromHash.selectedPersonId).length - 1));
+  // read before the Back stack rewrites the address
+  const deadIn = (hash) => deadLink(hash, { index, person: (id) => people().byId.has(id) });
+  const dead = deadIn(location.hash);
   // First visit (and nothing linked): the index opens on the start panel.
   const INTRO_KEY = 'scripture-atlas.intro.v1';
   let introSeen = false;
@@ -273,7 +283,8 @@ async function boot() {
   // The check runs again on that frame: a link that arrived meanwhile (a hash change while the page booted)
   // has opened a card or a journey, and the drawer must not cover it — `intro` alone stays true for a card.
   const startScreen = (s) => s.intro && !s.selectedPlaceId && !s.selectedJourneyId && !s.selectedTempleId && !s.selectedPersonId && s.surface === 'map' && !/[#&](place|journey|view|hymn|saints|temple|person)=/.test(location.hash);
-  const openStart = () => { if (isMobile() && startScreen(store.get())) listDrawer.open(); };
+  // (a link that led nowhere is told so over the map, which the drawer would cover)
+  const openStart = () => { if (isMobile() && !dead && startScreen(store.get())) listDrawer.open(); };
   if (howto.wanted()) {
     // F5 a plain first visit: the guide, over the framed start view; on phones the start drawer waits for it
     // to end (시작하기 or 건너뛰기) and then opens as it would have — or, when the guide's module does not come
@@ -413,6 +424,7 @@ async function boot() {
     }
     scrollCardTo(f);
   });
+  const sayDead = mountLinkNote($('stage'), store);
   // ui/temple.js (the card and the layer) with the first need of the temples (core/temples.js templesNeeded, below);
   // its layer is mounted when it lands, after boot has run (so showTemple, further down, is there)
   const templeUi = lazyModule(() => import('./ui/temple.js'), (m) => {
@@ -424,6 +436,7 @@ async function boot() {
       journeyOf,
       // the open person's years and mapped places, likewise (null until the people's file is in)
       personOf: (id) => (people() && people().byId.get(id) ? personTempleScope(personStopsOf(id)) : null),
+      onUnknown: () => sayDead('temple'),
     });
     lastTemple = null;
     renderDrawer(store.get());
@@ -476,6 +489,8 @@ async function boot() {
         if (card) { restoreRows(card, opened); card.scrollTop = top; }
         if (card && state.cardFocus && state.cardFocus === focusDone) markFocus(card, state.cardFocus, focusIn);
       }
+      // said once a card, as a temple's is; not while a person's events are stepped through (their view says each)
+      if (placeChanged && !state.selectedPersonId) { const p = index.placeById.get(state.selectedPlaceId); if (p) say(`${p.nameKo} 카드를 열었습니다`); }
       if (placeChanged) {
         const card = drawer.querySelector('.drawer__card');
         if (card) card.scrollTop = 0;
@@ -579,7 +594,9 @@ async function boot() {
     const cam = store.get().surface === 'map' ? placeCamera(index.placeById.get(id), map.getZoom()) : null;
     if (cam) map.easeTo(freeCamera({ ...cam, duration }, mapPadding()));
   }
-  addEventListener('hashchange', () => {
+  addEventListener('hashchange', (e) => {
+    // (the Back stack has already put the address right: the link typed is in the event)
+    sayDead(deadIn(new URL(e.newURL || location.href).hash));
     const { placeId, journeyId, templeId, personId } = parseHash(location.hash);
     // F3 a #person= link typed in: that person (an unknown id closes once data/people.json is in)
     if (personId && !journeyId && !placeId) { if (store.get().selectedPersonId !== personId) act.personFromLink(personId); return; }
@@ -616,9 +633,19 @@ async function boot() {
   // come from the core.
   // F3: the people too, so the names in the cards' event text can be tapped
   requestAnimationFrame(() => setTimeout(() => { need(LIST_FILES); }, 0));
+  mountFocusKeeper(store);
+  sayDead(dead);
+  endNotice();
+}
+
+/** The app is up, or says for itself what went wrong: the page's own notice (index.html #boot) goes. */
+function endNotice() {
+  const n = document.getElementById('boot');
+  if (n) n.remove();
 }
 
 function showFailure(message) {
+  endNotice();
   const stage = document.getElementById('stage') || document.body;
   const retry = el('button', { class: 'boot-fail__retry', type: 'button', text: '다시 시도' });
   retry.addEventListener('click', () => location.reload());

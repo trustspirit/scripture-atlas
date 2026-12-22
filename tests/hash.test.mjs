@@ -286,3 +286,31 @@ test('F4 #journey=…&temple=… survives a reload, a typed link and Back (revie
   store.act.restoreHistory(snap, { placeId: null, journeyId: snap.journey, bridge: null, templeId: snap.temple });
   assert.deepEqual([store.get().selectedJourneyId, store.get().selectedTempleId], ['paul-journey-1', 'rome-italy']);
 });
+
+test('the stop played, and the person’s event, are in the link: a reload comes back to them', async () => {
+  const { stateFromHash } = await import('../js/ui/surface.js');
+  assert.equal(hashFor({ surface: 'map', selectedJourneyId: 'j', player: true, step: 9 }), '#journey=j&stop=10');
+  assert.equal(hashFor({ surface: 'map', selectedJourneyId: 'j', player: false, step: 9 }), '#journey=j', 'the player closed: the journey');
+  assert.equal(hashFor({ surface: 'map', selectedPersonId: 'paul', personStep: 11 }), '#person=paul&stop=12');
+  assert.equal(hashFor({ surface: 'map', selectedPersonId: 'paul', personStep: 0 }), '#person=paul');
+  assert.equal(parseHash('#journey=j&stop=10').stop, 10);
+  for (const h of ['#journey=j', '#journey=j&stop=0', '#journey=j&stop=x', '#journey=j&stop=-2', '#journey=j&stop=2.5']) assert.equal(parseHash(h).stop, null, h);
+  const index = { placeById: new Map(), hymnById: new Map(), saintsById: new Map(), journeyById: new Map([['j', { id: 'j', stops: [{}, {}, {}] }]]) };
+  const at = (h) => { const s = stateFromHash(h, index); return [s.step, s.player, s.playerHold]; };
+  assert.deepEqual(at('#journey=j&stop=2'), [1, true, true], 'open at that stop, not playing');
+  assert.deepEqual(at('#journey=j&stop=99'), [2, true, true], 'past the end: the last');
+  assert.deepEqual(at('#journey=j'), [undefined, undefined, undefined]);
+  assert.equal(stateFromHash('#person=paul&stop=12', index).personStep, 11);
+});
+
+test('deadLink: what a link names that the atlas does not have', async () => {
+  const { deadLink } = await import('../js/core/hash.js');
+  const index = { placeById: new Map([['rome', {}]]), journeyById: new Map([['j', {}]]), hymnById: new Map(), saintsById: new Map() };
+  const has = { index, person: (id) => id === 'paul' };
+  assert.equal(deadLink('#place=nowhere', has), 'place');
+  assert.equal(deadLink('#journey=nope', has), 'journey');
+  assert.equal(deadLink('#person=nobody', has), 'person');
+  assert.equal(deadLink('#hymn=h9', has), 'hymn');
+  assert.equal(deadLink('#saints=s9', has), 'saints');
+  for (const h of ['', '#place=rome', '#journey=j&stop=2', '#person=paul', '#temple=any', '#view=schematic', '#place=babel']) assert.equal(deadLink(h, { ...has, index: { ...index, placeById: new Map([['rome', {}], ['babylon', {}]]) } }), null, h);
+});

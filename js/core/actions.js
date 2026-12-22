@@ -52,10 +52,24 @@ export function closeJourney(_state, view = 'journeys') {
   return { selectedJourneyId: null, player: false, step: 0, view };
 }
 
-/** 여정 / 장소 tab in the top bar or the drawer head: closes the journey and ends the start panel. */
-export function showTab(_state, view) {
+const noCard = (closeCard) => (closeCard ? { selectedPlaceId: null, selectedTempleId: null } : {});
+
+/**
+ * 여정 / 장소 tab in the top bar or the drawer head: closes the journey and ends the start panel. `closeCard`: the
+ * open card hides the list (tablets), so it closes too.
+ */
+export function showTab(_state, view, { closeCard = false } = {}) {
   // the search's results stand where every tab's list would be: a tab pressed shows its list
-  return { view, selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0, query: '', queryLive: false };
+  return { view, selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0, query: '', queryLive: false, ...noCard(closeCard) };
+}
+
+/**
+ * A button of the rail the index is folded to (beside the player, or on tablets beside a card): the index opens on
+ * tab `view`; the journey or person open there stays open. `closeCard` as in showTab.
+ */
+export function unfoldIndex(state, view, { closeCard = false } = {}) {
+  const here = view === 'journeys' ? state.selectedJourneyId : view === 'people' ? state.selectedPersonId : null;
+  return { player: false, ...noCard(closeCard), ...(here ? {} : { view, selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0 }) };
 }
 
 // ---------- player ----------
@@ -201,8 +215,11 @@ export function restoreHistory(state, snap, { placeId, journeyId, bridge, temple
     // a temple card comes back with the layer that holds it
     ...(templeId && !state.temples ? { temples: true } : {}),
     selectedJourneyId: journeyId,
-    player: !!snap.player,
-    ...(snap.journey !== state.selectedJourneyId ? { step: 0 } : {}),
+    player: !!(snap.player && journeyId),
+    // another journey's player comes back open, not playing
+    ...(snap.player && journeyId && snap.journey !== state.selectedJourneyId ? { playerHold: true } : {}),
+    // the player comes back at the stop the entry remembers
+    ...(snap.player && Number.isInteger(snap.step) ? { step: snap.step } : snap.journey !== state.selectedJourneyId ? { step: 0 } : {}),
     bridge,
   };
 }
@@ -389,7 +406,7 @@ export function detailArrived(state) {
 
 /** @type {Record<string, (state: any, ...args: any[]) => (object | null)>} */
 const ACTIONS = {
-  openJourney, journeyFromRuler, journeyFromStart, journeyFromSearch, journeyFromCard, closeJourney, showTab,
+  openJourney, journeyFromRuler, journeyFromStart, journeyFromSearch, journeyFromCard, closeJourney, showTab, unfoldIndex,
   openPlayer, closePlayer, goToStep, nextStep, stopFromMap, stopFromList, stopCardFromPlayer, releaseHold,
   crossToSchematic, returnFromBridge,
   placeFromMap, placeFromList, placeFromSearch, sectionFromSearch, focusSection, eventOnCard, placeFromLink, placeFromLandfall, closeCard,

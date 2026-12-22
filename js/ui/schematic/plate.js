@@ -195,7 +195,7 @@ export function createPlate(S) {
       const isFocus = id === ctx.focus;
       const dim = ctx.dim(id);
       const grp = s('g', {
-        class: `sch-node${isFocus ? ' is-focus' : ''}`, 'data-place': id, role: 'button', tabindex: isStop ? -1 : 0,
+        class: `sch-node${isFocus ? ' is-focus' : ''}`, 'data-place': id, role: 'button', tabindex: isStop ? -1 : 0, 'data-refocus': `sch:${id}`,
         'aria-label': `${place ? place.nameKo : name} — 장소 카드 열기`,
       });
       const hitR = A.m ? 22 : 16;

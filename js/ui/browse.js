@@ -22,6 +22,7 @@ import { createBoxes } from './browse/boxes.js';
 import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
+import { isTablet } from '../env.js';
 
 export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, personDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), studyDoc = () => ({ status: 'idle', data: null }), searchDocs = () => ({}), people = () => null, personStops = () => [], stepBack = () => false, howto = null }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
@@ -31,16 +32,21 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const byFirstEvent = comparePeople(index);
   const { act } = store;
 
-  // ---------- rail (player open) ----------
+  // ---------- rail (player open; on tablets a card too) ----------
   const railBtn = (label, ic, onClick) => {
     const b = el('button', { class: 'rail__btn', type: 'button' }, [icon(ic), el('span', { text: label })]);
     b.addEventListener('click', onClick);
     return b;
   };
+  const railTab = (view, label, ic) => {
+    const b = railBtn(label, ic, () => act.unfoldIndex(view, { closeCard: isTablet() }));
+    b.dataset.view = view;
+    return b;
+  };
   const rail = el('nav', { class: 'rail', 'aria-label': '패널 열기' }, [
-    railBtn('여정', 'route', () => act.closePlayer()),
-    railBtn('장소', 'pin', () => act.closeJourney('places')),
-    railBtn('인물', 'person', () => act.closeJourney('people')),
+    railTab('journeys', '여정', 'route'),
+    railTab('places', '장소', 'pin'),
+    railTab('people', '인물', 'person'),
     railBtn('연대', 'ruler', () => act.closePlayer()),
   ]);
 
@@ -74,7 +80,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
 
   function journeyItem(j, state) {
     const b = el('button', {
-      class: 'item', type: 'button', 'data-journey': j.id,
+      class: 'item', type: 'button', 'data-journey': j.id, 'data-refocus': `item:journey:${j.id}`,
       'aria-current': state.selectedJourneyId === j.id ? 'true' : 'false',
     }, [
       el('span', { class: 'item__t' }, [el('span', { text: j.title }), isSchematicJourney(j) ? schTag() : null]),
@@ -89,7 +95,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const node = nodeOf(sch, p.id);
     const meta = node ? `${node.note} · ${node.refs.join('; ')}` : p.modern ? `${p.nameEn} · 오늘날 ${p.modern.nameKo}` : p.nameEn;
     const b = el('button', {
-      class: 'item', type: 'button', 'data-place': p.id,
+      class: 'item', type: 'button', 'data-place': p.id, 'data-refocus': `item:place:${p.id}`,
       'aria-current': state.selectedPlaceId === p.id ? 'true' : 'false',
     }, [
       el('span', { class: 'item__t' }, [el('span', { text: p.nameKo }), node && state.surface !== 'schematic' ? schTag() : null]),
@@ -120,7 +126,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
 
   // ---------- 인물 tab: the roster (people, prophets, women) by collection, each in time order ----------
   function personItem(p) {
-    const b = el('button', { class: 'item', type: 'button', 'data-person': p.id }, [
+    const b = el('button', { class: 'item', type: 'button', 'data-person': p.id, 'data-refocus': `item:person:${p.id}` }, [
       el('span', { class: 'item__t' }, [el('span', { text: displayName(p) })]),
       p.summary || p.story ? el('span', { class: 'item__m', text: summaryLine(p.summary || p.story) }) : null,
       el('span', { class: 'item__c num', text: `사건 ${(p.eventIds || []).length}` }),
@@ -290,6 +296,9 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const prev = last;
     last = keys;
     if (refreshBoxes(state, prev, keys)) return;
+    // the tab the rail opens on what is there now: the journey or person open, else the list's own
+    const tab = state.selectedJourneyId ? 'journeys' : state.selectedPersonId ? 'people' : state.view;
+    for (const b of rail.querySelectorAll('[data-view]')) b.setAttribute('aria-pressed', String(b.dataset.view === tab));
     for (const b of chips) {
       const on = state.collections.has(b.dataset.id);
       b.setAttribute('aria-pressed', String(on));

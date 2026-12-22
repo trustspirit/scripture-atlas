@@ -70,6 +70,10 @@ One rule, `js/core/match.js`, says what a typed search matches; the results, the
 - A topic of the Topical Guide by its name (침례) also lists the events whose verses are under it, marked 주제. These rows are in the results only, not on the map.
 - `js/core/search.js` puts the results in order and counts those the chosen collections and years leave out.
 
+## Links
+
+The address names what is open: `#place=jerusalem`, `#journey=paul-journey-2`, `#person=paul`, `#temple=seoul-korea`, and `#view=schematic` for the Book of Mormon schematic. `&stop=10` opens a journey's player at its tenth stop, paused, or a person at their tenth event. A link to something the atlas does not have says so over the map.
+
 ## Running locally
 
     python3 -m http.server 8000

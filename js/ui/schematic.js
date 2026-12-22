@@ -14,7 +14,7 @@
 import { visiblePlaces, mapFilterState } from '../core/query.js';
 import { schematicLegs, relationsOf, planarLength, majorPlaces } from '../core/schematic.js';
 import { IDENTITY } from '../core/zoom.js';
-import { el } from './dom.js';
+import { el, focusKey, refocus } from './dom.js';
 import { reducedMotion } from '../env.js';
 import { s, plane } from './schematic/svg.js';
 import { createPlate, buildLegend } from './schematic/plate.js';
@@ -139,6 +139,8 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     layers.nodes = drawNodes(ctx);
     layers.landing = drawLanding();
     layers.ship = s('g', { class: 'sch-ship' });
+    // the place or stop the keyboard is on is drawn anew too (a zoom, a pan): it keeps the focus
+    const had = focusKey(svg);
     svg.replaceChildren(...[layers.ground, layers.base, layers.river, layers.rel, layers.journey, layers.arrival, layers.nodes, layers.landing, layers.ship].filter(Boolean));
     // nodes above the journey trail, but journey badges above nodes' labels
     if (layers.journey) {
@@ -149,6 +151,7 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     settleLabels();
     if (layers.rel) settleMarkers();
     if (layers.journey) placeTags();
+    if (had) refocus(svg, [had], { preventScroll: true });
     // A running leg animation keeps going: its next frame redraws the (new) journey layer.
     if (S.arrival) drawShip(S.arrival.t >= 1 ? 1 : 0.5 - Math.cos(Math.PI * S.arrival.t) / 2);
   }
@@ -162,14 +165,18 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
   let arrivalTimer = 0;
   function cancelArrivalAnim() { if (arrivalRaf) cancelAnimationFrame(arrivalRaf); arrivalRaf = 0; clearTimeout(arrivalTimer); }
 
+  let heldFocus = null; // the stop badge that had the focus when a leg began to run
   function swapJourneyLayer(tArr) {
     if (!S.area || !layers.journey) return;
+    heldFocus = focusKey(svg) || heldFocus;
     const fresh = drawJourney(tArr);
     // badges were lifted above the nodes; rebuild both parts in place
     for (const b of svg.querySelectorAll(':scope > .sch-badge')) b.remove();
     layers.journey.replaceWith(fresh);
     layers.journey = fresh;
     for (const b of [...fresh.querySelectorAll('.sch-badge')]) svg.append(b);
+    // given back once the leg has arrived, not on every frame of it (a screen reader would say it each time)
+    if (tArr >= 1) { if (heldFocus && document.activeElement === document.body) refocus(svg, [heldFocus], { preventScroll: true }); heldFocus = null; }
   }
 
   /** Duration of a leg animation: a little longer for long trails, never above 3.2 s. */
@@ -193,6 +200,9 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
       cancelAnim();
       own.journey = null;
       own.legs = [];
+      // the player goes with its journey: the next one is not "the player closed" (setStep)
+      own.playerOpen = false;
+      own.step = 0;
       camera.letGo();
       render();
     },

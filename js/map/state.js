@@ -9,8 +9,8 @@ export const FONT_BOLD = ['Noto Sans Bold'];
 export const SEA_HALO = COLORS.water; // label halo: the sea colour
 
 // Per-map state: style-ready flag, queued updates, and the places click handler.
-// `load` fires once; isStyleLoaded() is false whenever tiles are in flight, so it
-// cannot be used to decide whether to defer.
+// `style.load`, not `load`: that one waits for every basemap tile in view, so one slow tile kept all the places
+// off the map. isStyleLoaded() is false whenever tiles are in flight, so it cannot be asked instead.
 const states = new WeakMap();
 
 export function stateOf(map) {
@@ -18,7 +18,7 @@ export function stateOf(map) {
   if (!st) {
     st = { ready: false, queue: [], onClick: null, bound: false, selectedId: null };
     states.set(map, st);
-    map.once('load', () => {
+    map.once('style.load', () => {
       st.ready = true;
       addImages(map);
       const q = st.queue.splice(0);

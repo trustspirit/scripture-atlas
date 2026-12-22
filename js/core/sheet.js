@@ -8,6 +8,11 @@
  */
 export const MOBILE_MQ = '(max-width: 600px), (max-height: 500px) and (pointer: coarse)';
 
+/**
+ * Tablets, where an open card folds the index to its rail (css/list.css, the same query: tests/drawer.test.mjs).
+ */
+export const TABLET_MQ = '(min-width: 601px) and (max-width: 1024px) and (min-height: 501px), (min-width: 601px) and (max-width: 1024px) and (pointer: fine), (min-width: 601px) and (max-width: 1024px) and (pointer: none)';
+
 export const SNAPS = ['peek', 'half', 'full'];
 /** Screens this short (px) are phones held sideways: the sheet keeps to half the screen at most by default. */
 export const SHORT_SCREEN = 500;

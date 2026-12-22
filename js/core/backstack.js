@@ -14,6 +14,8 @@ export function snapOf(state, list = false, pop = false) {
     surface: state.surface === 'schematic' ? 'schematic' : 'map',
     journey,
     player,
+    // the stop played: a reload or Back comes back to it
+    step: player ? state.step || 0 : 0,
     // while the player is up a selected place is its stop, not a card (layout.js layoutOf)
     place: player ? null : state.selectedPlaceId || null,
     // F4: a temple card is a card layer of its own
@@ -30,7 +32,7 @@ export function snapOf(state, list = false, pop = false) {
   };
 }
 
-export const BASE_SNAP = Object.freeze({ surface: 'map', journey: null, player: false, place: null, temple: null, person: null, pstep: 0, stacked: 0, list: false, pop: false });
+export const BASE_SNAP = Object.freeze({ surface: 'map', journey: null, player: false, step: 0, place: null, temple: null, person: null, pstep: 0, stacked: 0, list: false, pop: false });
 
 /** How many layers are open: the schematic, a journey or a person, its player, a card (place or temple), the drawer, a popover — one each. */
 export function depthOf(snap) {
@@ -49,7 +51,7 @@ export function closesStacked(state) {
 }
 
 export function sameSnap(a, b) {
-  return !!a && !!b && a.surface === b.surface && a.journey === b.journey && a.player === b.player && a.place === b.place
+  return !!a && !!b && a.surface === b.surface && a.journey === b.journey && a.player === b.player && (a.step || 0) === (b.step || 0) && a.place === b.place
     && (a.temple || null) === (b.temple || null) && (a.person || null) === (b.person || null)
     && (a.pstep || 0) === (b.pstep || 0) && (Number(a.stacked) || 0) === (Number(b.stacked) || 0) && a.list === b.list && !!a.pop === !!b.pop;
 }
@@ -77,6 +79,7 @@ export function clampBack(target, cur) {
     surface: cur.surface === 'schematic' ? target.surface : 'map',
     journey: cur.journey ? target.journey : null,
     player: !!(cur.player && target.player),
+    step: cur.player && target.player ? target.step || 0 : 0,
     place: cur.place ? target.place : null,
     temple: cur.temple ? target.temple || null : null,
     person: cur.person ? target.person || null : null,

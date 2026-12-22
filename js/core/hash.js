@@ -117,13 +117,14 @@ export function linkedCollections(params) {
 }
 
 /**
- * {surface, placeId, journeyId, hymnId, saintsId, templeId, personId, collections} from a location hash; anything unknown falls
+ * {surface, placeId, journeyId, hymnId, saintsId, templeId, personId, stop, collections} from a location hash; anything unknown falls
  * back to the map. Merged ids resolve. `#hymn=` and `#saints=` (Task 54: no longer collections of their own)
  * name a hymn or 「성도들」 chapter, opened on the card that holds it (ui/surface.js stateFromHash).
  */
 export function parseHash(hash, aliases = MERGED_IDS) {
   const params = new URLSearchParams(String(hash || '').replace(/^#/, ''));
   const view = params.get('view');
+  const stop = Number(params.get('stop'));
   return {
     surface: SURFACES.includes(view) ? view : 'map',
     placeId: resolveId(params.get('place') || null, aliases.place),
@@ -134,8 +135,24 @@ export function parseHash(hash, aliases = MERGED_IDS) {
     templeId: params.get('temple') || null,
     // F3: a person (data/people.json id; checked against the file once it is loaded)
     personId: resolveId(params.get('person') || null, aliases.person),
+    // the stop played, or the person's event, counted from 1 (null: none, or not a number of one)
+    stop: Number.isInteger(stop) && stop > 0 ? stop : null,
     collections: linkedCollections(params),
   };
+}
+
+/**
+ * What a link names that the atlas does not have: 'place' | 'journey' | 'person' | 'hymn' | 'saints', or null. A temple is
+ * known only once its file is in (js/ui/temple.js). `person(id)`: whether there is such a person.
+ */
+export function deadLink(hash, { index, person }) {
+  const h = parseHash(hash);
+  if (h.placeId && !index.placeById.has(h.placeId)) return 'place';
+  if (h.journeyId && !index.journeyById.has(h.journeyId)) return 'journey';
+  if (h.personId && !person(h.personId)) return 'person';
+  if (h.hymnId && !index.hymnById.has(h.hymnId)) return 'hymn';
+  if (h.saintsId && !index.saintsById.has(h.saintsId)) return 'saints';
+  return null;
 }
 
 const EVERY = { collections: { has: () => true }, yearRange: null };
@@ -190,8 +207,13 @@ export function linkFilters(h, index, state, collectionIds = null) {
 export function hashFor(state) {
   const parts = [];
   if (state.surface === 'schematic') parts.push(['view', 'schematic']);
-  if (state.selectedJourneyId) parts.push(['journey', state.selectedJourneyId]);
-  else if (state.selectedPersonId) parts.push(['person', state.selectedPersonId]);
+  if (state.selectedJourneyId) {
+    parts.push(['journey', state.selectedJourneyId]);
+    if (state.player) parts.push(['stop', (state.step || 0) + 1]);
+  } else if (state.selectedPersonId) {
+    parts.push(['person', state.selectedPersonId]);
+    if (state.personStep) parts.push(['stop', state.personStep + 1]);
+  }
   if (state.selectedPlaceId) parts.push(['place', state.selectedPlaceId]);
   else if (state.selectedTempleId) parts.push(['temple', state.selectedTempleId]);
   if (!parts.length) return '';

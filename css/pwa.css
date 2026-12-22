@@ -3,6 +3,9 @@
 /* ================= boot failure ================= */
 .boot-fail { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 14px;
   max-width: 520px; margin: 0 auto; padding: 24px; }
+/* the page's own notice while the app loads (index.html #boot): only a start slower than a moment shows it */
+.boot-wait { opacity: 0; animation: boot-in .01s 700ms forwards; }
+@keyframes boot-in { to { opacity: 1; } }
 .boot-fail__title { margin: 0; font-size: 13px; font-weight: 800; letter-spacing: .04em; border-bottom: 3px solid var(--ink); padding-bottom: 4px; }
 .boot-fail__msg { margin: 0; font-size: 20px; line-height: 1.5; font-weight: 700; word-break: keep-all; }
 .boot-fail__retry { min-height: 44px; padding: 0 20px; border: 1px solid var(--rule); background: var(--ink); color: var(--paper); font-size: 15px; font-weight: 700; cursor: pointer; }

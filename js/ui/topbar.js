@@ -7,7 +7,7 @@ import { visibleJourneys, placeCount } from '../core/query.js';
 import { peopleRows } from '../core/people.js';
 import { searchAll } from '../core/search.js';
 import { el, svgEl } from './dom.js';
-import { isMobile } from '../env.js';
+import { isMobile, isTablet } from '../env.js';
 
 const svg = (w, h, vb, parts, cls) =>
   svgEl('svg', { width: w, height: h, viewBox: vb, 'aria-hidden': 'true', class: cls }, parts.map(([tag, a]) => svgEl(tag, a)));
@@ -39,7 +39,7 @@ export function modesEl(ds, index, store, cls, { people = () => null, searchDocs
   const btn = (view, label) => {
     const count = el('span', { class: 'modes__num num' });
     const b = el('button', { class: 'modes__btn', type: 'button', 'data-view': view }, [el('span', { text: label }), count]);
-    b.addEventListener('click', () => act.showTab(view));
+    b.addEventListener('click', () => act.showTab(view, { closeCard: isTablet() }));
     return { b, count };
   };
   const j = btn('journeys', '여정');

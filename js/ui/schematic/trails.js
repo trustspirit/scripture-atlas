@@ -72,7 +72,7 @@ export function createTrails(S, { tagAt }) {
     const tcol = state === 'cur' || (end && state !== 'todo') ? '#fff' : state === 'todo' ? '#666' : BOM;
     const r = state === 'cur' ? 14 : 12;
     return s('g', {
-      class: 'sch-badge', 'data-step': i, role: 'button', tabindex: 0, 'aria-label': `${i + 1}번 정거장 · ${name}`,
+      class: 'sch-badge', 'data-step': i, role: 'button', tabindex: 0, 'data-refocus': `badge:${i}`, 'aria-label': `${i + 1}번 정거장 · ${name}`,
     }, [
       s('circle', { cx, cy, r: S.area.m ? 22 : 18, fill: 'transparent' }),
       end ? s('rect', { x: cx - r, y: cy - r, width: r * 2, height: r * 2, fill, stroke: col, 'stroke-width': 2 })

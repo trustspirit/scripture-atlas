@@ -45,7 +45,8 @@
   <link rel="stylesheet" href="css/sheet.css">
   <link rel="stylesheet" href="css/guide.css">
   <link rel="stylesheet" href="css/pwa.css">
-  <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <!-- defer: the page (its notice below) is drawn before the library is in; it still runs before js/main.js -->
+  <script defer src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
   <!-- Every module js/main.js imports, fetched in parallel rather than one import level at a time
        (kept in step with the imports by tests/preload.test.mjs). The F2 / F3 / F4 / F5 views (the person view,
        the temple layer and card, the journey metrics, the first-visit guide) are imported on first use instead, and not listed:
@@ -56,6 +57,7 @@
   <link rel="modulepreload" href="js/core/aliases.js">
   <link rel="modulepreload" href="js/core/collections.js">
   <link rel="modulepreload" href="js/core/chrono.js">
+  <link rel="modulepreload" href="js/core/focus.js">
   <link rel="modulepreload" href="js/core/match.js">
   <link rel="modulepreload" href="js/map/map.js">
   <link rel="modulepreload" href="js/map/eras.js">
@@ -139,6 +141,8 @@
   <link rel="modulepreload" href="js/core/hash.js">
   <link rel="modulepreload" href="js/ui/portal.js">
   <link rel="modulepreload" href="js/ui/offline.js">
+  <link rel="modulepreload" href="js/ui/focus.js">
+  <link rel="modulepreload" href="js/ui/linknote.js">
   <link rel="modulepreload" href="js/ui/mapnotes.js">
   <link rel="modulepreload" href="js/ui/listdrawer.js">
   <link rel="modulepreload" href="js/core/drawer.js">
@@ -177,6 +181,36 @@
       <section id="sheet" aria-label="목록과 상세"></section>
     </main>
   </div>
+  <!-- what the page says until the app is up (js/main.js removes it), and when it does not come: in the page itself, so it
+       works when no script file does. It shows after a moment, so a quick start never flashes it. -->
+  <div id="boot" class="boot-fail boot-wait">
+    <h1 class="boot-fail__title">경전 지도</h1>
+    <p class="boot-fail__msg" id="boot-msg">불러오는 중입니다</p>
+    <button class="boot-fail__retry" id="boot-retry" type="button" hidden>다시 시도</button>
+  </div>
+  <noscript><div class="boot-fail"><p class="boot-fail__msg">경전 지도는 자바스크립트로 움직입니다. 브라우저 설정에서 자바스크립트를 켜 주세요.</p></div></noscript>
+  <script data-boot>
+    (function () {
+      var box = document.getElementById('boot');
+      var msg = document.getElementById('boot-msg');
+      var retry = document.getElementById('boot-retry');
+      function say(text) {
+        if (!box.isConnected) return; // the app is up
+        msg.textContent = text;
+        retry.hidden = false;
+        box.className = 'boot-fail';
+        box.setAttribute('role', 'alert');
+      }
+      retry.addEventListener('click', function () { location.reload(); });
+      // a module (or one it imports) that did not come: an error on the script element, which does not bubble;
+      // one that came broken: an error with no element
+      addEventListener('error', function (e) {
+        var t = e.target;
+        if (t && t.tagName ? t.tagName === 'SCRIPT' && t.type === 'module' : true) say('앱을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.');
+      }, true);
+      setTimeout(function () { say('불러오는 데 오래 걸리고 있습니다. 조금 더 기다리거나 다시 시도해 주세요.'); }, 20000);
+    })();
+  </script>
   <script type="module" src="js/main.js"></script>
   <!-- service worker + update bar: outside the module graph, so it works even if the app fails to load -->
   <script src="js/pwa.js" defer></script>
