@@ -77,3 +77,10 @@ test('a badge is as wide as what it says: 「1·2 외」 does not reach for plac
   assert.equal(mergeMarks([mark('jerusalem', many, 0), mark('emmaus', [70], 60)]).length, 2);
   assert.equal(mergeMarks([mark('jerusalem', many, 0), mark('bethany', [70], 20)]).length, 1);
 });
+
+test('two places at one point (시내 산, 시내 광야) are never parted: they do not pull the map in', () => {
+  const o = { now: 5, room: 250 };
+  const sinai = [33.97, 28.54];
+  assert.ok(eventZoom([at('m', sinai), at('w', sinai), at('n', [35.57, 32.88])], 0, o) < 9);
+  assert.equal(eventZoom([at('m', sinai), at('w', sinai)], 0, o), 5);
+});

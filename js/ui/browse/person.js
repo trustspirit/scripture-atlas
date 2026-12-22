@@ -119,7 +119,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
         el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
         el('span', { text: '인물' }),
         el('span', { class: 'kicker__m', text: p.collections.map(c => (colById.get(c) || {}).nameKo || c).join(' · ') }),
-        shareButton(() => linkTo({ surface: state.surface, selectedPersonId: p.id, personStep: step })),
+        shareButton(() => linkTo({ surface: state.surface, selectedPersonId: p.id, personStep: step }), 'detail'),
       ]),
       el('h2', { class: 'jd__title pd__name' }, [
         el('span', { text: p.nameKo }),

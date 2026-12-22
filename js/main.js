@@ -18,6 +18,7 @@ import { isMobile, onMobileChange } from './env.js';
 import { mountFocusKeeper } from './ui/focus.js';
 import { mountLinkNote } from './ui/linknote.js';
 import { titleFor } from './core/title.js';
+import { searchAll } from './core/search.js';
 import { el, moduleNote } from './ui/dom.js';
 import { openRowTo, rowStates, restoreRows } from './ui/collapse.js';
 import { loadLayerPrefs } from './ui/prefs.js';
@@ -329,12 +330,15 @@ async function boot() {
     const siteTemple = (id) => (index.placeById.get(id) || {}).templeId || null;
     return oldTemplesOnMap(ds.places, state, { journey, drawn, siteTemple });
   }
+  // while a search is in use the map shows the places of its results, the topics' among them (core/search.js)
+  const answersFor = (f) => ((f.query || '').trim() ? searchAll(index, ds, f, searchDocs()) : null);
+  const placesFor = (s) => { const f = mapFilterState(s); return visiblePlaces(index, ds, f, answersFor(f)); };
   function renderMap(state) {
-    const filters = [...FILTER_KEYS.map(k => state[k]), templesDoc().status];
+    const filters = [...FILTER_KEYS.map(k => state[k]), templesDoc().status, (mapFilterState(state).query || '').trim() ? studyDoc().status : ''];
     if (lastFilters && filters.every((v, i) => v === lastFilters[i])) return;
     lastFilters = filters;
     // after a search pick the query keeps filtering the list only: the picked place keeps its surroundings
-    const mapped = visiblePlaces(index, ds, mapFilterState(state)).mapped;
+    const mapped = placesFor(state).mapped;
     const stops = state.selectedJourneyId ? new Set((journeyOf(state.selectedJourneyId) || { placeIds: [] }).placeIds) : null;
     const marks = oldTempleMarks(mapped, oldTemplesShown(state), stops);
     setPlaces(map, mapped, (id) => colorFor(id, state), onPlaceClick, tierOf, (id) => scores.get(id) || 0, marks);
@@ -432,7 +436,7 @@ async function boot() {
     m.mountTempleLayer({
       store, map, docs, file: TEMPLES_FILE, show: showTemple,
       // a temple-place drawn now (the place layer's own list) stands for its temple; the open temple never does
-      standIns: (s) => templeStandIns(visiblePlaces(index, ds, mapFilterState(s)).mapped, s.selectedTempleId),
+      standIns: (s) => templeStandIns(placesFor(s).mapped, s.selectedTempleId),
       // the open journey's years and mapped stops: the layer keeps only its own temples
       journeyOf,
       // the open person's years and mapped places, likewise (null until the people's file is in)
@@ -521,10 +525,11 @@ async function boot() {
 
   // ---------- F3 people ----------
   // ui/person.js (the badges on the map) with the first person opened
-  const personUi = lazyModule(() => import('./ui/person.js'), (m) => m.mountPersonLayer({
+  let personLayer = null; // its camera(): where the open person's event is framed (ui/surface.js, leaving the plate)
+  const personUi = lazyModule(() => import('./ui/person.js'), (m) => { personLayer = m.mountPersonLayer({
     store, map, people, need: () => need(LIST_FILES), personStops: personStopsOf,
     colorOf: (p) => colorById.get(p.collections[0]) || '#111111', linked: fromHash.selectedPersonId || null,
-  }));
+  }); });
   const wantPerson = (s) => { if (s.selectedPersonId) personUi.need(); };
   store.subscribe(wantPerson);
   wantPerson(store.get());
@@ -536,7 +541,7 @@ async function boot() {
     const t = s.selectedPersonId ? personStopsOf(s.selectedPersonId)[s.personStep || 0] : null;
     return t && t.view === 'schematic' ? t.place.id : null;
   };
-  const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store, personFocus }) : null;
+  const schematicView = sch ? createSchematicView($('schematic'), { ds, index, sch, store, personFocus, places: placesFor }) : null;
   renderPlayer($('player'), ds, index, store, map, { schematic: schematicView, sch, journeyDetail, journeyMetrics });
   if (schematicView) {
     const SCH_KEYS = ['selectedPlaceId', 'selectedJourneyId', 'view', 'collections', 'yearRange', 'query', 'queryLive', 'bridge', 'selectedPersonId', 'personStep', 'detail'];
@@ -554,7 +559,7 @@ async function boot() {
     addEventListener('sheet:snap', schedule);
     new MutationObserver(schedule).observe(document.documentElement, { attributes: true, attributeFilter: ['data-sheet', 'data-place', 'data-player', 'data-journey'] });
     if (document.fonts) document.fonts.ready.then(schedule);
-    const surface = mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx });
+    const surface = mountSurface({ store, index, sch, map, view: schematicView, stage: $('stage'), ctx: surfaceCtx, personCamera: () => (personLayer ? personLayer.camera() : null) });
     // Zoomed out over the Americas, a portal on the world map leads into the schematic.
     mountPortal({ store, index, map, enter: surface.enter });
     enterSchematic = surface.enter;

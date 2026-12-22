@@ -32,7 +32,8 @@ test('the map cannot be turned or tilted: nothing on the page would turn it back
 
 test('the map and its buttons are named in Korean', () => {
   const { locale } = createMap('map').options;
-  assert.equal(locale['Map.Title'], '지도');
+  assert.match(locale['Map.Title'], /^지도.*화살표/);
+  assert.notEqual(locale['Map.Title'], '지도', 'its box in index.html is 「지도」: two regions of one name');
   assert.equal(locale['NavigationControl.ZoomIn'], '확대');
   assert.equal(locale['NavigationControl.ZoomOut'], '축소');
 });

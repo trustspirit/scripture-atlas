@@ -7,7 +7,7 @@
 //   own `era` (교회 역사 when unset: where a hymn was written or sung) and `year` ([start, end]).
 // - a 「성도들」 chapter is 교회 역사. It shows inside the events whose own sources cite it (`eventIds`), and on
 //   the cards of its places (`placeIds`).
-import { compileQuery, textLevel, wordsMatch, someWord, refsMatch } from './match.js';
+import { compileQuery, textLevel, wordsMatch, someWord, refsMatch, keyOf } from './match.js';
 import { SAINTS_ERA } from './collections.js';
 import { isOldTemple } from './temples.js';
 import { compareEvents, inSpan } from './chrono.js';
@@ -89,6 +89,7 @@ export function buildIndex(ds) {
     hymnsByEvent,
     saintsByEvent,
     namesByEvent,
+    personIds: new Set((ds.people || []).map(p => p.id)),
   };
 }
 
@@ -246,11 +247,11 @@ export const hymnMatch = (h, m) => textLevel([h.titleKo, h.titleEn, ...hymnNumbe
 function placeAnswers(index, place, items, m) {
   if (!m.key) return true;
   const names = [...placeNames(place), place.modern && place.modern.note];
-  return textLevel(names, m) !== null || wordsMatch(names, m)
+  return textLevel(names, m) !== null || wordsMatch(names, m) || (!!m.land && placeNames(place).some(n => n && keyOf(n) === m.land))
     || items.events.some(e => eventMatch(index, e, m)) || items.saints.some(c => saintsMatch(c, m) !== null) || items.hymns.some(h => hymnMatch(h, m) !== null);
 }
 
-export function visiblePlaces(index, ds, state) {
+export function visiblePlaces(index, ds, state, answers = null) {
   const query = state.query || '';
   const m = compileQuery(query); // once, not per place (review optimization 3a)
   // the map, the list and the counts ask for the same filters on one change: worked out once per filter key
@@ -258,17 +259,17 @@ export function visiblePlaces(index, ds, state) {
   let memo = visibleMemo.get(index);
   if (!memo || memo.ds !== ds) visibleMemo.set(index, memo = { ds, entries: new Map() });
   const hit = memo.entries.get(key);
-  if (hit) return hit;
+  if (hit && hit.answers === answers) return hit.out;
+  const found = m.key && answers ? answers.placeIds : null;
   const mapped = [];
   const unmapped = [];
   for (const place of ds.places) {
     const items = placeItems(index, place.id, state);
-    if (!linkedCount(items) && !listedOnItsOwn(index, place, state)) continue;
-    if (!placeAnswers(index, place, items, m)) continue;
+    if (found ? !found.has(place.id) : (!linkedCount(items) && !listedOnItsOwn(index, place, state)) || !placeAnswers(index, place, items, m)) continue;
     (place.coord ? mapped : unmapped).push(place);
   }
   const out = Object.freeze({ mapped: Object.freeze(mapped), unmapped: Object.freeze(unmapped) });
-  memo.entries.set(key, out);
+  memo.entries.set(key, { answers, out });
   if (memo.entries.size > 8) memo.entries.delete(memo.entries.keys().next().value); // the oldest goes
   return out;
 }

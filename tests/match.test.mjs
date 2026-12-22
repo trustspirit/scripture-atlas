@@ -161,3 +161,41 @@ test('on disk: nothing found suggests the nearest names', () => {
   assert.equal(a.total, 0);
   assert.ok(a.near.includes('예루살렘'), String(a.near));
 });
+
+test('a name another spelling begins with is found as it is typed (올리브, before 산)', () => {
+  assert.equal(level('올리브 산', '올리브'), 1);
+  assert.equal(level('엘라 골짜기', '엘라'), 1);
+  assert.equal(level('감람 산', '올리브산'), 0);
+  for (const [q, id] of [['올리브', 'mount-of-olives'], ['올리브', 'gethsemane']]) assert.ok(all(q).rows.some(r => r.id === id), `${q} → ${id}`);
+  for (const q of ['앗시리', '바빌', '긴네렛', '갈보']) assert.ok(all(q).total, q);
+});
+
+test('a match never runs from the middle of one word into the next', () => {
+  assert.equal(level('한나가 사무엘을 드림', '가사'), null);
+  assert.equal(level('막달라 마리아', '라마'), null);
+  assert.equal(level('나라가 나뉨', '가나'), null);
+  assert.equal(level('레이맨니파이', '니파이'), 3, 'inside one word it is still a match');
+  assert.equal(level('요단 강 건너편', '요단강'), 1, 'and from the start of a word it may go on');
+  assert.ok(!wordsMatch(['한나가 사무엘을 드림'], compileQuery('가사 드림')));
+});
+
+test('on disk: the map shows the places of what the list shows', () => {
+  for (const q of ['구브로섬', '에돔땅', '신앙', '바울', '행 17', '예루살렘']) {
+    const s = state(q);
+    const a = searchAll(index, ds, s, docs);
+    const listed = new Set(a.rows.filter(r => r.placeId).map(r => r.placeId));
+    const v = visiblePlaces(index, ds, s, a);
+    const shown = new Set([...v.mapped, ...v.unmapped].map(p => p.id));
+    assert.deepEqual([...listed].filter(id => !shown.has(id)), [], `${q}: listed, not on the map`);
+    assert.deepEqual([...shown].filter(id => !listed.has(id)), [], `${q}: on the map, not listed`);
+  }
+});
+
+test('a reference by the Gospel’s short name, and a run of chapters', () => {
+  assert.equal(ref('요한 3:16'), '요 3016-3016');
+  assert.equal(ref('마태 5'), '마 5000-5999');
+  assert.equal(ref('누가 2장'), '눅 2000-2999');
+  assert.equal(ref('창 12–13장'), '창 12000-13999');
+  assert.equal(ref('앨마 17-19'), '앨 17000-19999');
+  for (const q of ['요한', '마가', '누가 1']) assert.equal(ref(q) === null, q !== '누가 1', q);
+});

@@ -154,6 +154,9 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
   drawer.addEventListener('touchend', touchEnd);
   drawer.addEventListener('touchcancel', touchEnd);
 
+  // A tab pressed over the results shows its list there: no longer the drawer a search opened, which goes with it
+  drawer.addEventListener('click', (e) => { if (e.target.closest('.modes__btn')) openedBy = 'tab'; }, true);
+
   // A pick (a journey or place chosen) closes the drawer: the card or the journey opens in the sheet.
   // Typing a search opens it with the results; clearing a search it opened closes it again.
   let prev = store.get();

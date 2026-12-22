@@ -25,7 +25,7 @@ import { createCamera } from './schematic/camera.js';
 
 const MAX_ZOOM = 2.2; // a played journey is fitted up to this zoom
 
-export function createSchematicView(root, { ds, index, sch, store, personFocus = () => null }) {
+export function createSchematicView(root, { ds, index, sch, store, personFocus = () => null, places = (s) => visiblePlaces(index, ds, mapFilterState(s)) }) {
   const nodeById = new Map(sch.nodes.map(n => [n.placeId, n]));
   const featureById = new Map((sch.features || []).map(f => [f.id, f]));
   const isSchematicId = (id) => nodeById.has(id);
@@ -107,7 +107,7 @@ export function createSchematicView(root, { ds, index, sch, store, personFocus =
     const focusRel = new Set(focus && !journeyShown ? relationsOf(sch, focus).map(r => r.other) : []);
     // the overview is the same in either tab (owner 2026-12-20): the places, not every journey at once
     const quiet = journeyShown;
-    const { unmapped } = visiblePlaces(index, ds, mapFilterState(st));
+    const { unmapped } = places(st);
     const visible = new Set(unmapped.map(p => p.id));
     const dim = (id) => {
       if (journeyShown) return !stopSteps.has(id);

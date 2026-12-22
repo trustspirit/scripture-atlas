@@ -115,6 +115,46 @@ test('the app', { concurrency: 2, timeout: 240000 }, async (t) => {
       assert.deepEqual(problems, []);
       await close();
     }),
+    t.test('on a phone, searching: a tab pressed shows its list', async () => {
+      const { page, problems, close } = await open('', { width: 390, height: 844 });
+      await started(page);
+      await page.locator('.search__input').click();
+      await page.locator('.search__input').fill('바울');
+      await page.locator('.ldr .sr__r').first().waitFor();
+      await page.locator('.ldr [data-view="people"]').click();
+      await page.locator('.ldr .item[data-person]').first().waitFor();
+      assert.ok(await page.evaluate(() => document.documentElement.dataset.list), 'the drawer is still open');
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    t.test('a stop’s link over its open journey: at that stop, not playing', async () => {
+      const { page, problems, close } = await open('#journey=paul-journey-2');
+      await started(page);
+      await page.evaluate(() => { location.hash = '#journey=paul-journey-2&stop=19'; });
+      await page.waitForFunction(() => document.documentElement.dataset.player && document.querySelector('.now__num').textContent === '19/19');
+      assert.equal(await page.locator('.pl-play').getAttribute('aria-label'), '재생');
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    t.test('a link to nobody says so', async () => {
+      const { page, close } = await open('#person=nobody');
+      await started(page);
+      await page.locator('.map-deadlink:not([hidden])').waitFor();
+      assert.match(await text(page, '.map-deadlink'), /인물을 찾지 못했습니다/);
+      await close();
+    }),
+    t.test('by key: a person opened takes the focus, the first time too', async () => {
+      const { page, problems, close } = await open('#place=jerusalem');
+      await started(page);
+      // its view is a module of its own, and slow to come
+      await page.route('**/js/ui/browse/person.js', async r => { await new Promise(x => { setTimeout(x, 1500); }); await r.continue(); });
+      await page.locator('.modes--top [data-view="people"]').click();
+      await page.locator('.list .item[data-person="paul"]').focus();
+      await page.keyboard.press('Enter');
+      await page.waitForFunction(() => document.activeElement && document.activeElement.matches('.jd__title'));
+      assert.deepEqual(problems, []);
+      await close();
+    }),
     t.test('says so when one of its modules does not come', async () => {
       const { page, close } = await open('', { block: 'js/ui/player.js' });
       await page.locator('#boot-retry').waitFor({ state: 'visible' });

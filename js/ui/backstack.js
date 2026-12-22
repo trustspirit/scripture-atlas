@@ -154,7 +154,7 @@ export function mountBackStack({ store, index, sch, ctx, collectionIds = null })
         // a temple id unknown to the file is dropped by the card once the file is in (main.js)
         templeId: snap.temple && !snap.place ? snap.temple : null,
         // F3 likewise a person id unknown to data/people.json (ui/person.js)
-        personId: snap.person && !snap.journey ? snap.person : null,
+        personId: snap.person && !snap.journey && index.personIds.has(snap.person) ? snap.person : null,
         bridge: bridgeFromHistory(st, snap.surface, sch),
       });
       // an entry of ours keeps the view it remembers (a person stepped onto the schematic, review I2); a typed

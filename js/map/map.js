@@ -14,7 +14,7 @@ import { showLayer } from './visibility.js';
 const LOCAL_FONT = TEXT_FONT;
 
 // MapLibre's own names for the map and its buttons are English; a screen reader says them.
-const LOCALE = { 'Map.Title': '지도', 'NavigationControl.ZoomIn': '확대', 'NavigationControl.ZoomOut': '축소' };
+const LOCALE = { 'Map.Title': '지도 (화살표 키로 움직이고 +와 − 키로 확대)', 'NavigationControl.ZoomIn': '확대', 'NavigationControl.ZoomOut': '축소' };
 
 export function createMap(container) {
   const map = new maplibregl.Map({

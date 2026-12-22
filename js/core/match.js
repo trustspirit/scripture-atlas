@@ -32,13 +32,38 @@ function holds(key, q) {
   return false;
 }
 
+const forms = new Map();
+/** A text taken apart once, under `spell` (keyOf, or bare: as it is written): {key, words, starts}. */
+function formOf(s, spell) {
+  const id = spell === bare ? `=${s}` : s;
+  let f = forms.get(id);
+  if (!f) {
+    const at = [...s.matchAll(/[\s(·,“「]+/g)].map(x => x.index + x[0].length).filter(x => x > 0 && x < s.length);
+    f = { key: spell(s), words: s.split(/[\s(·,“「]+/).filter(Boolean).map(spell), starts: at.map(x => spell(s.slice(x))) };
+    forms.set(id, f);
+  }
+  return f;
+}
+/**
+ * How well `q` fits the form `f`: 0 the whole of it, 1 its start, 2 the start of a word (it may run on into the next:
+ * 요단강 in 저편 요단 강), 3 inside one word; null not at all. Never from the middle of one word into the next, where
+ * 가사 would be found in 한나가 사무엘을.
+ */
+function fit(f, q) {
+  if (!q) return null;
+  if (f.key === q) return 0;
+  if (f.key.startsWith(q)) return 1;
+  if (f.starts.some(k => k.startsWith(q))) return 2;
+  return f.words.some(w => holds(w, q)) ? 3 : null;
+}
+
 // Particles a reader leaves on a word: 바울의 에베소 전도, 다윗과 골리앗.
 const PARTICLE = /(?:에서|으로|에게|부터|까지|[과와의을를은는이가에도로])$/;
 const stem = (w) => { const s = w.replace(PARTICLE, ''); return s.length >= 2 ? s : w; };
 
 // ---------- references ----------
 const LAST = 999999;
-const NUMBERS = /^(\d+)(?:장|편)?(?:[:.]?(\d+)절?)?(?:[-–~](?:(\d+)[:장])?(\d+)절?)?$/;
+const NUMBERS = /^(\d+)(?:장|편)?(?:[:.]?(\d+)절?)?(?:[-–~](?:(\d+)[:장])?(\d+)(?:절|장|편)?)?$/;
 const ENGLISH = [
   'genesis', 'exodus', 'leviticus', 'numbers', 'deuteronomy', 'joshua', 'judges', 'ruth', '1samuel', '2samuel', '1kings', '2kings', '1chronicles', '2chronicles', 'ezra', 'nehemiah', 'esther', 'job',
   'psalms', 'proverbs', 'ecclesiastes', 'songofsolomon', 'isaiah', 'jeremiah', 'lamentations', 'ezekiel', 'daniel', 'hosea', 'joel', 'amos', 'obadiah', 'jonah', 'micah', 'nahum', 'habakkuk', 'zephaniah', 'haggai', 'zechariah', 'malachi',
@@ -77,7 +102,7 @@ export function parseRefQuery(query) {
 // ---------- the query ----------
 let last = null;
 /**
- * A query read once: {key, keys, words, ref, vol, land}. `keys`: the key and, for a word that is another name too, that
+ * A query read once: {key, raw, keys, words, ref, vol, land}. `raw`: as typed, without marks. `keys`: the key and, for a word that is another name too, that
  * name's (하와 → 이브, and still 하와이). `land`: the key without the 섬, 산 or 강 a reader adds to a place's name (밧모섬).
  */
 export function compileQuery(query) {
@@ -87,30 +112,25 @@ export function compileQuery(query) {
   const key = keyOf(raw);
   const land = key.replace(/(?:골짜기|섬|산|강|성|땅)$/, '');
   last = Object.freeze({
-    query, key, words, ref: parseRefQuery(raw), vol: volumeQuery(raw),
+    query, key, raw: bare(raw), words, ref: parseRefQuery(raw), vol: volumeQuery(raw),
     keys: WORDS.has(key) ? [key, WORDS.get(key)] : [key], land: land !== key && land.length > 1 ? land : null,
   });
   return last;
 }
 
-/** How well the best of `texts` fits: 0 the query itself, 1 starts with it, 2 a word of it does, 3 holds it; null not at all. */
+/** How well the best of `texts` fits the query (fit above); null not at all. */
 export function textLevel(texts, m) {
   let best = null;
   if (!m.key) return best;
   for (const s of texts) {
     if (typeof s !== 'string' || !s) continue;
-    const k = keyOf(s);
-    for (const q of m.keys) {
-      if (!holds(k, q)) continue;
-      const at = k === q ? 0 : k.startsWith(q) ? 1 : startsAtWord(s, q) ? 2 : 3;
-      if (best === null || at < best) best = at;
-    }
+    // by the Church's spelling, and as it is written: 올리브 is not yet 올리브산, the name that becomes 감람 산
+    const f = formOf(s, keyOf);
+    for (const at of [...m.keys.map(q => fit(f, q)), fit(formOf(s, bare), m.raw)]) if (at !== null && (best === null || at < best)) best = at;
     if (best === 0) break;
   }
   return best;
 }
-/** The query begins where a word of `s` begins. */
-const startsAtWord = (s, q) => [...s.matchAll(/[\s(·,“「]+/g)].some(x => keyOf(s.slice(x.index)).startsWith(q));
 
 /** A query of several words: each is in one of `texts` (particles aside). */
 export function wordsMatch(texts, m) {
@@ -121,8 +141,8 @@ export function wordsMatch(texts, m) {
 /** One of the query's words is in one of `texts`. */
 export const someWord = (texts, m) => m.words.some(wordIn(texts));
 function wordIn(texts) {
-  const ks = texts.filter(s => typeof s === 'string' && s).map(keyOf);
-  return (w) => ks.some(k => [w, stem(w), WORDS.get(w)].some(q => q && holds(k, q)));
+  const fs = texts.filter(s => typeof s === 'string' && s).map(s => formOf(s, keyOf));
+  return (w) => fs.some(f => [w, stem(w), WORDS.get(w)].some(q => q && fit(f, q) !== null));
 }
 
 const spans = new Map();

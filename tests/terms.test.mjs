@@ -107,7 +107,7 @@ test('search still finds places, journeys and events by an old spelling', () => 
 test('every alias is normalised, and a place named by its official form is found by it', () => {
   for (const [from, to] of ALIASES) {
     assert.equal(normalizeQuery(from), normalizeQuery(to), from);
-    const d = { ...ds, places: [{ id: 'x', nameKo: `가${to}나`, nameEn: 'x', coord: [1, 1] }], events: [{ id: 'ex', placeId: 'x', collection: 'history', year: [1850, 1850], title: 't' }], journeys: [] };
+    const d = { ...ds, places: [{ id: 'x', nameKo: `옛 ${to} 터`, nameEn: 'x', coord: [1, 1] }], events: [{ id: 'ex', placeId: 'x', collection: 'history', year: [1850, 1850], title: 't' }], journeys: [] };
     const q = state(from);
     assert.deepEqual(visiblePlaces(buildIndex(d), d, q).mapped.map(p => p.id), ['x'], from);
     assert.deepEqual(searchResults(buildIndex(d), d, q).map(r => r.id), ['x'], from);

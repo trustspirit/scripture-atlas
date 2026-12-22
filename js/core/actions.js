@@ -69,7 +69,7 @@ export function showTab(_state, view, { closeCard = false } = {}) {
  */
 export function unfoldIndex(state, view, { closeCard = false } = {}) {
   const here = view === 'journeys' ? state.selectedJourneyId : view === 'people' ? state.selectedPersonId : null;
-  return { player: false, ...noCard(closeCard), ...(here ? {} : { view, selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0 }) };
+  return { player: false, ...noCard(closeCard), ...(here ? {} : { view, selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0, query: '', queryLive: false }) };
 }
 
 // ---------- player ----------
@@ -216,8 +216,8 @@ export function restoreHistory(state, snap, { placeId, journeyId, bridge, temple
     ...(templeId && !state.temples ? { temples: true } : {}),
     selectedJourneyId: journeyId,
     player: !!(snap.player && journeyId),
-    // another journey's player comes back open, not playing
-    ...(snap.player && journeyId && snap.journey !== state.selectedJourneyId ? { playerHold: true } : {}),
+    // a player that was not open comes back paused, at its stop
+    ...(snap.player && journeyId && (!state.player || snap.journey !== state.selectedJourneyId) ? { playerHold: true } : {}),
     // the player comes back at the stop the entry remembers
     ...(snap.player && Number.isInteger(snap.step) ? { step: snap.step } : snap.journey !== state.selectedJourneyId ? { step: 0 } : {}),
     bridge,

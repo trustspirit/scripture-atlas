@@ -208,7 +208,8 @@
       // one that came broken: an error with no element
       addEventListener('error', function (e) {
         var t = e.target;
-        if (t && t.tagName ? t.tagName === 'SCRIPT' && t.type === 'module' : true) say('앱을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.');
+        var ours = !e.filename || e.filename.indexOf(location.origin) === 0; // not one of a browser extension's
+        if (t && t.tagName ? t.tagName === 'SCRIPT' && t.type === 'module' : ours) say('앱을 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.');
       }, true);
       setTimeout(function () { say('불러오는 데 오래 걸리고 있습니다. 조금 더 기다리거나 다시 시도해 주세요.'); }, 20000);
     })();

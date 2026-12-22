@@ -13,7 +13,7 @@ const SRC = readFileSync(root + 'sw.js', 'utf8');
 const SCOPE = 'https://example.org/scripture-atlas/';
 
 class FakeResponse {
-  constructor(body, { status = 200, type = 'basic' } = {}) { Object.assign(this, { body, status, type, ok: status >= 200 && status < 300 }); }
+  constructor(body, { status = 200, type = 'basic' } = {}) { if (body instanceof ArrayBuffer) body = new TextDecoder().decode(body); Object.assign(this, { body, status, type, ok: status >= 200 && status < 300 }); }
   clone() { return new FakeResponse(this.body, this); }
   async arrayBuffer() { return new TextEncoder().encode(this.body).buffer; }
   async json() { return JSON.parse(this.body); }
@@ -33,10 +33,12 @@ function makeWorld() {
     const url = typeof req === 'string' ? req : req.url;
     const path = url.startsWith(SCOPE) ? url.slice(SCOPE.length) || './' : url;
     server.asked.push(path);
+    if (world.gate) await world.gate();
     if (server.failing.has(path)) throw new TypeError('Failed to fetch');
     return new FakeResponse(server.body ? server.body(path) : `${server.release}:${path}`, { type: url.startsWith(SCOPE) ? 'basic' : 'cors' });
   };
   const store = new Map();
+  const world = { gate: null };
   class FakeCache {
     constructor() { this.m = new Map(); }
     async match(req) { const r = this.m.get(typeof req === 'string' ? req : req.url); return r ? r.clone() : undefined; }
@@ -53,13 +55,15 @@ function makeWorld() {
     async open(n) { if (!store.has(n)) store.set(n, new FakeCache()); return store.get(n); },
     async keys() { return [...store.keys()]; },
     async delete(n) { return store.delete(n); },
+    async has(n) { return store.has(n); },
     async match(req, { cacheName } = {}) {
       const names = cacheName ? [cacheName] : [...store.keys()];
       for (const n of names) { const c = store.get(n); const r = c && await c.match(req); if (r) return r; }
       return undefined;
     },
   };
-  return { server, fetch, caches, store };
+  world.fetch = fetch;
+  return Object.assign(world, { server, caches, store });
 }
 
 /** Boot sw.js with a given VERSION in the world; returns helpers to drive its events. */
@@ -72,6 +76,11 @@ function boot(world, version, revisions = null) {
     skipWaiting() {},
   };
   let src = SRC.replace(/const VERSION = '[^']*';/, `const VERSION = '${version}';`);
+  if (!revisions) {
+    // the files of the list, as this server has them now
+    const list = [...SRC.match(/const REVISIONS = \{([\s\S]*?)\n\};/)[1].matchAll(/'([^']+)': '/g)].map(m => m[1]);
+    revisions = Object.fromEntries(list.map(p => [p, rev(`${world.server.release}:${p}`)]));
+  }
   if (revisions) src = src.replace(/const REVISIONS = \{[\s\S]*?\n\};/, `const REVISIONS = ${JSON.stringify(revisions)};`);
   const ctx = vm.createContext({ self, URL, URLSearchParams, Request: FakeRequest, caches: world.caches, fetch: world.fetch, console, crypto: globalThis.crypto, Response: FakeResponse, TextEncoder });
   const { PRECACHE, PRECACHE_REMOTE } = vm.runInContext(`${src}\n;({ PRECACHE, PRECACHE_REMOTE })`, ctx);
@@ -172,19 +181,43 @@ test('a new release downloads only the files that changed, and serves all of its
   assert.deepEqual([...world.store.keys()], ['sa-shell-b'], 'the old release is gone');
 });
 
-test('a file that is not the one the release names is used but not kept for the next', async () => {
+test('a file that is not the one the release names: asked for past the CDN; still wrong, nothing is installed', async () => {
   const world = makeWorld();
-  const revs = release(world, FILES);
-  // the server is still handing out the old main.js (a deploy on its way round the world)
-  world.server.body = (path) => (path === 'js/main.js' ? 'main 0' : FILES[path]);
-  const a = boot(world, 'a', revs);
+  const a = boot(world, 'a', release(world, FILES));
   await a.install();
   await a.activate();
-  const b = boot(world, 'b', release(world, FILES));
+  // B changes two modules; the CDN still hands out one of the old ones
+  const files = { ...FILES, 'js/main.js': 'main 2', 'data/core.json': 'core 2' };
+  const revs = release(world, files);
+  world.server.body = (path) => (path === 'js/main.js' ? 'main 1' : path === `js/main.js?r=${revs['js/main.js']}` ? 'main 1' : files[path]);
+  const b = boot(world, 'b', revs);
+  await assert.rejects(b.install(), 'a mix of two releases may not start at all');
+  assert.deepEqual([...world.store.keys()], ['sa-shell-a']);
+  assert.deepEqual(await served(a), FILES, 'the release in use goes on');
+  // asked for by its revision it is the new one: installed
+  world.server.body = (path) => (path === 'js/main.js' ? 'main 1' : path.startsWith('js/main.js?r=') ? 'main 2' : files[path]);
   await b.install();
-  assert.deepEqual(world.server.asked, ['js/main.js'], 'asked for again, though its revision is the same');
   await b.activate();
-  assert.equal((await served(b))['js/main.js'], 'main 1');
+  assert.deepEqual(await served(b), files);
+});
+
+test('a waiting release taking over while the next one installs: the next is not left without its files', async () => {
+  const world = makeWorld();
+  const a = boot(world, 'a', release(world, FILES));
+  await a.install();
+  await a.activate();
+  const b = boot(world, 'b', release(world, { ...FILES, 'js/main.js': 'main 2' }));
+  await b.install();
+  const c = boot(world, 'c', release(world, { ...FILES, 'js/main.js': 'main 3' }));
+  const fetch = world.fetch;
+  let took = false;
+  world.gate = async () => { if (!took) { took = true; await b.activate(); } };
+  await assert.rejects(c.install(), 'its cache was cleared under it: it fails, and is tried again');
+  world.gate = null;
+  await c.install();
+  await c.activate();
+  assert.equal((await served(c))['js/main.js'], 'main 3');
+  void fetch;
 });
 
 test('over a release from before revisions, or with a download that fails: everything, or nothing', async () => {

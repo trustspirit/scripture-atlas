@@ -34,7 +34,8 @@ const SLACK = { far: 0.2, near: 0.8 };
  */
 export function eventZoom(stops, step, { now, room }) {
   const here = stops[step].place;
-  const other = (s) => s.view === 'map' && s.place.id !== here.id;
+  // (two places at one point, as 시내 산 and 시내 광야, cannot be parted)
+  const other = (s) => s.view === 'map' && Number.isFinite(zoomApart(here.coord, s.place.coord, 1));
   const near = stops.filter(other).map(s => s.place.coord);
   if (!near.length) return Math.max(now, MIN_ZOOM);
   // the last place before it and the first after it

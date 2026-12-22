@@ -36,10 +36,30 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     setPersonMarks(map, mergeMarks(screen), shown.color, shown.onClick);
   }
   map.on('zoomend', () => { if (shown) placeMarks(); });
-  // the reader set the zoom (the wheel, a pinch, + and −): theirs until another person is opened. Told by what is not
-  // ours: this module's own moves carry `atlasPerson` (MapLibre names no event for the wheel)
+  // the reader set the zoom (the wheel, a pinch, a double click, + and −): theirs until another person is opened. Told by
+  // their hand on the map just before: MapLibre names no event for the wheel, and the app moves the map too (the plate
+  // folding away, a card opened)
   let byHand = false;
-  map.on('zoomstart', (e) => { if (shown && framed && !e.atlasPerson) byHand = true; });
+  let handAt = -Infinity;
+  const hand = (e) => {
+    if (e.type === 'touchmove' && e.touches.length < 2) return;
+    if (e.type === 'click' && !e.target.closest('.maplibregl-ctrl-zoom-in, .maplibregl-ctrl-zoom-out')) return;
+    if (e.type === 'keydown' && !['+', '=', '-', '_'].includes(e.key)) return;
+    handAt = performance.now();
+  };
+  const box = map.getContainer();
+  for (const t of ['wheel', 'dblclick', 'touchmove', 'click', 'keydown']) if (box.addEventListener) box.addEventListener(t, hand, { capture: true, passive: true });
+  map.on('zoomstart', () => { if (shown && performance.now() - handAt < 600) byHand = true; });
+  /** The camera for event `step` of `stops` in the map the panels leave free; null when it is not on the map. */
+  function cameraAt(stops, step) {
+    const t = stops[step];
+    if (!t || t.view !== 'map') return null;
+    const pad = mapPadding();
+    const room = 0.42 * Math.max(120, Math.min(box.clientWidth - pad.left - pad.right, box.clientHeight - pad.top - pad.bottom));
+    const now = map.getZoom();
+    const cam = placeCamera(t.place, byHand ? now : eventZoom(stops, step, { now, room }), 5);
+    return cam && freeCamera(cam, pad);
+  }
   function sync(s) {
     const id = s.selectedPersonId;
     if (id) need();
@@ -82,12 +102,8 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     if (!hasShownEvent(stops)) { map.fitBounds(HOME_VIEW, { padding: mapPadding(16), duration: map.atlasLoaded ? 600 : 0 }); return; }
     if (!t || t.view !== 'map') return;
     frame(() => {
-      const pad = mapPadding();
-      const box = map.getContainer();
-      const room = 0.42 * Math.max(120, Math.min(box.clientWidth - pad.left - pad.right, box.clientHeight - pad.top - pad.bottom));
-      const now = map.getZoom();
-      const cam = placeCamera(t.place, byHand ? now : eventZoom(stops, step, { now, room }), 5);
-      if (cam) map.easeTo(freeCamera({ ...cam, duration: map.atlasLoaded ? 600 : 0 }, pad), { atlasPerson: true });
+      const cam = cameraAt(stops, step);
+      if (cam) map.easeTo({ ...cam, duration: map.atlasLoaded ? 600 : 0 });
     }, () => drawn === key);
   }
   // The places kept on the map (personFocus): set after every other listener of the same change has run (a
@@ -114,4 +130,12 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
   store.subscribe(syncFocus);
   sync(store.get());
   syncFocus();
+  return {
+    /** Where the event shown is framed now; null when it is not on the world map. */
+    camera() {
+      const s = store.get();
+      const stops = s.selectedPersonId ? personStops(s.selectedPersonId) : [];
+      return stops.length ? cameraAt(stops, Math.min(s.personStep || 0, stops.length - 1)) : null;
+    },
+  };
 }

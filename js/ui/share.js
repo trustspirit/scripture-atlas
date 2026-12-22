@@ -31,12 +31,15 @@ function say(text) {
   live.textContent = text;
 }
 
-/** `url()`: what it shares, asked when pressed (by default the page's address, which names the open card). */
-export function shareButton(url = () => location.href) {
+/**
+ * `url()`: what it shares, asked when pressed (by default the page's address, which names the open card). `on`: 'card' or
+ * 'detail', where it stands (a card and a journey can both be open: ui/focus.js tells them apart by it).
+ */
+export function shareButton(url = () => location.href, on = 'card') {
   const native = isMobile() && typeof navigator.share === 'function';
   const label = native ? '공유' : '링크 복사';
   const text = el('span', { class: 'pc-copy__t', text: label });
-  const b = el('button', { class: 'pc-copy', type: 'button', 'data-refocus': 'share', title: native ? '이 화면으로 바로 오는 링크를 보냅니다' : '이 화면으로 바로 오는 링크를 복사합니다' }, [icon('link'), text]);
+  const b = el('button', { class: 'pc-copy', type: 'button', 'data-refocus': `share:${on}`, title: native ? '이 화면으로 바로 오는 링크를 보냅니다' : '이 화면으로 바로 오는 링크를 복사합니다' }, [icon('link'), text]);
   let timer = 0;
   b.addEventListener('click', async () => {
     if (native) {

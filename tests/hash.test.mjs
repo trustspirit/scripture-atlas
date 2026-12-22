@@ -301,6 +301,9 @@ test('the stop played, and the person’s event, are in the link: a reload comes
   assert.deepEqual(at('#journey=j&stop=99'), [2, true, true], 'past the end: the last');
   assert.deepEqual(at('#journey=j'), [undefined, undefined, undefined]);
   assert.equal(stateFromHash('#person=paul&stop=12', index).personStep, 11);
+  const known = { ...index, personIds: new Set(['paul']) };
+  assert.equal(stateFromHash('#person=paul', known).selectedPersonId, 'paul');
+  assert.ok(!('selectedPersonId' in stateFromHash('#person=nobody', known)), 'never open for a moment: the note on it would go');
 });
 
 test('deadLink: what a link names that the atlas does not have', async () => {

@@ -117,8 +117,10 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   }
 
   // Autoplay waits for each leg's travel animation, then a short dwell, before moving on.
+  let since = 0; // when the wait at this stop began
   function schedule(ms) {
     clearTimeout(timer);
+    since = performance.now();
     timer = setTimeout(advance, ms);
   }
 
@@ -525,7 +527,11 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     // the stops' notes and place notes arrived (js/core/lazy.js): the current stop's text, drawn again
     if (state.detail !== lastDetail) {
       lastDetail = state.detail;
-      if (journey && appliedStep >= 0 && state.selectedJourneyId === lastId) renderNow(appliedStep);
+      if (journey && appliedStep >= 0 && state.selectedJourneyId === lastId) {
+        renderNow(appliedStep);
+        // the wait was measured without the text that has just come: long enough to read it now
+        if (playing && timer) { const was = since; schedule(Math.max(0, lastTravelMs + dwellMs(lead.textContent, lastTravelMs) - (performance.now() - was))); since = was; }
+      }
     }
     if (state.selectedJourneyId !== lastId) {
       lastId = state.selectedJourneyId;
@@ -543,7 +549,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       if (!onSchematic) drawRoute(appliedPlayer);
       applyStep(Math.min(state.step, lastStep()), { fly: false });
       if (!onSchematic) fitJourney();
-      if (appliedPlayer) play(); else pause();
+      if (appliedPlayer && !state.playerHold) play(); else pause();
+      if (state.playerHold) act.releaseHold();
       return;
     }
     if (state.step !== appliedStep) {

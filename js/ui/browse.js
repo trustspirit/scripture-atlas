@@ -258,7 +258,9 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const redraw = () => { last = null; render(store.get()); };
   const personMod = lazyModule(() => import('./browse/person.js'), (m) => {
     personView = m.createPersonDetail(ctx, { jd, inDrawer });
-    redraw();
+    // through the store, so that the keyboard follows what is drawn now (ui/focus.js)
+    last = null;
+    act.detailArrived();
   }, redraw);
   const personCard = () => {
     personMod.need();

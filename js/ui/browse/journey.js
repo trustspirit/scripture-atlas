@@ -156,7 +156,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
         el('span', { text: col ? col.nameKo : j.collection }),
         el('span', { class: 'kicker__m num', text: whenText(j) }),
         isSchematicJourney(j) ? schTag() : null,
-        shareButton(() => linkTo({ surface: state.surface, selectedJourneyId: j.id })),
+        shareButton(() => linkTo({ surface: state.surface, selectedJourneyId: j.id }), 'detail'),
       ]),
       el('h2', { class: 'jd__title', text: j.title }),
       key,

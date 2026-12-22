@@ -142,7 +142,7 @@ export function bookNames() {
   for (const [name, book] of FULL_NAMES) add(name, book, true);
   for (const [name, book] of [['아브라함서', '아브'], ['모세서', '모세'], ['조셉 스미스—마태', '조마'], ['조셉 스미스-마태', '조마'], ['조셉 스미스—역사', '조역'], ['조셉 스미스-역사', '조역'], ['신앙개조', '신개'], ['교리와 성약', '교성']]) add(name, book, true);
   for (const [name, book] of FULL_NAMES) if (name.endsWith('서')) add(name.slice(0, -1), book, false);
-  for (const [name, book] of [['3니파이', '3니'], ['4니파이', '4니'], ['아브라함', '아브'], ['요한1서', '요일'], ['요한2서', '요이'], ['요한3서', '요삼']]) add(name, book, false);
+  for (const [name, book] of [['3니파이', '3니'], ['4니파이', '4니'], ['아브라함', '아브'], ['마태', '마'], ['마가', '막'], ['누가', '눅'], ['요한', '요'], ['요한1서', '요일'], ['요한2서', '요이'], ['요한3서', '요삼']]) add(name, book, false);
   for (const book of BOOK_ABBRS) add(book, book, !PEOPLE_TOO.has(book));
   names = [...out.values()].sort((a, b) => b.name.length - a.name.length);
   return names;

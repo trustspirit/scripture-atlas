@@ -91,9 +91,9 @@ export class AttributionToggle {
     } });
     short.hidden = true;
     box.append(btn, short, panel);
-    // wide screens opened on a place or journey link: the reader came for that view, and the open credits
+    // wide screens opened on a link (a place, a journey, a person, a temple): the reader came for that view, and the open credits
     // would lie across the cartouche (UI audit, finding 9 / UX 14) — they start folded behind "i"
-    if (!isMobile() && /[#&](place|journey)=/.test(location.hash)) { folded = true; clearTimeout(timer); show(false); }
+    if (!isMobile() && /[#&](place|journey|person|temple)=/.test(location.hash)) { folded = true; clearTimeout(timer); show(false); }
     this.box = box;
     return box;
   }

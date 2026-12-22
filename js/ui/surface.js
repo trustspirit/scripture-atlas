@@ -45,14 +45,14 @@ export function stateFromHash(hash, index, collectionIds = null) {
     selectedJourneyId: journey ? h.journeyId : null,
     // stop=<n>: the player open at that stop, not playing
     ...(journey && h.stop ? { step: Math.min(h.stop, journey.stops.length) - 1, player: true, playerHold: true } : {}),
-    // F3: #person=<id> opens that person (the id is checked once data/people.json is in)
-    ...(h.personId && !journey ? { selectedPersonId: h.personId, ...(h.stop ? { personStep: h.stop - 1 } : {}) } : {}),
+    // F3: #person=<id> opens that person (every person is in the core)
+    ...(h.personId && !journey && (!index.personIds || index.personIds.has(h.personId)) ? { selectedPersonId: h.personId, ...(h.stop ? { personStep: h.stop - 1 } : {}) } : {}),
     ...(sec ? { cardFocus: sec.focus } : {}),
     ...(filters ? { collections: filters.collections } : {}),
   };
 }
 
-export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
+export function mountSurface({ store, index, sch, map, view, stage, ctx, personCamera = () => null }) {
   const html = document.documentElement;
   const { act } = store;
   const mapHeading = el('h2', { class: 'sr-only map-title', tabindex: '-1', text: '세계 지도' });
@@ -181,6 +181,9 @@ export function mountSurface({ store, index, sch, map, view, stage, ctx }) {
     const place = s.selectedPlaceId && index.placeById.get(s.selectedPlaceId);
     const pc = place && placeCamera(place, 0);
     if (pc) return freeCamera({ ...pc, bearing: 0, pitch: 0 }, mapPadding());
+    // a person's event back in the Old World: to it, not to the Americas
+    const person = s.selectedPersonId ? personCamera(s) : null;
+    if (person) return person;
     return americasCamera() || null;
   }
 

@@ -15,7 +15,7 @@ export const RESULT_TYPES = ['place', 'person', 'journey', 'event', 'saints', 'h
 export const TYPE_KO = { place: '장소', person: '인물', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가', temple: '성전' };
 
 const HYMN_NUMBER = /^\d+(장|번)$/;
-const EMPTY = Object.freeze({ rows: Object.freeze([]), total: 0, hidden: 0, near: Object.freeze([]), counts: Object.freeze({ journeys: 0, places: 0, people: 0 }), groups: new Map(), temples: false });
+const EMPTY = Object.freeze({ rows: Object.freeze([]), total: 0, hidden: 0, near: Object.freeze([]), counts: Object.freeze({ journeys: 0, places: 0, people: 0 }), groups: new Map(), temples: false, placeIds: new Set() });
 
 /**
  * Everything that answers `state.query` under the filters: {rows, total, hidden, near, counts, groups, temples}.
@@ -27,6 +27,7 @@ const EMPTY = Object.freeze({ rows: Object.freeze([]), total: 0, hidden: 0, near
  * - hidden: how many more would answer without the collections and years chosen
  * - near: nothing answered; the names a slip away (예루살램 → 예루살렘)
  * - counts: what the 여정, 장소 and 인물 tabs say while the search is on
+ * - placeIds: the places of the rows, which are what the map shows meanwhile (core/query.js visiblePlaces)
  * `temples`, `people`, `study`: data/temples.json, the people and data/study.json once loaded. People and temples
  * answer whatever the filters are: their views set them aside.
  */
@@ -45,7 +46,7 @@ export function searchAll(index, ds, state, { temples = null, people = null, stu
   const names = () => [...ds.places.flatMap(p => [p.nameKo, ...(p.altNames || []).map(a => a.name)]), ...(people || []).map(p => p.nameKo)].map(n => n.replace(/\s*\(.*\)$/, ''));
   const n = (t) => (groups.get(t) || []).length;
   const out = Object.freeze({
-    rows, total: rows.length, hidden, groups, temples: asksTemples,
+    rows, total: rows.length, hidden, groups, temples: asksTemples, placeIds: new Set(rows.map(r => r.placeId).filter(Boolean)),
     near: !rows.length && !hidden ? nearNames(m.query, names()) : [],
     counts: Object.freeze({ journeys: n('journey'), places: n('place'), people: n('person') }),
   });

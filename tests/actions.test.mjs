@@ -190,7 +190,7 @@ test('closeInnermost: card, then player, then journey, then the schematic; null 
 test('restoreHistory: the snapshot; the step resets only for another journey', () => {
   const s = { ...base, selectedJourneyId: 'j', step: 4 };
   assert.deepEqual(A.restoreHistory(s, { surface: 'map', journey: 'j', player: 1 }, { placeId: null, journeyId: 'j', bridge: null }), {
-    selectedPersonId: null, personStep: 0, stacked: 0, surface: 'map', selectedPlaceId: null, selectedTempleId: null, selectedJourneyId: 'j', player: true, bridge: null,
+    selectedPersonId: null, personStep: 0, stacked: 0, surface: 'map', selectedPlaceId: null, selectedTempleId: null, selectedJourneyId: 'j', player: true, playerHold: true, bridge: null,
   });
   assert.deepEqual(A.restoreHistory(s, { surface: 'schematic', journey: null, place: 'z' }, { placeId: 'z', journeyId: null, bridge: 'b' }), {
     selectedPersonId: null, personStep: 0, stacked: 0, surface: 'schematic', selectedPlaceId: 'z', selectedTempleId: null, selectedJourneyId: null, player: false, step: 0, bridge: 'b',
@@ -206,6 +206,10 @@ test('restoreHistory: the player comes back at the stop its entry remembers', ()
   assert.equal(to(base, { player: true, step: 9 }).step, 9);
   assert.equal(to({ ...base, selectedJourneyId: 'j', step: 2 }, { player: true, step: 9 }).step, 9);
   assert.ok(!('step' in to({ ...base, selectedJourneyId: 'j', step: 2 }, { player: false, step: 0 })), 'the player closed: the step stays');
+  // paused, whether its journey was open (a link with a stop typed over it) or not
+  assert.equal(to({ ...base, selectedJourneyId: 'j', step: 2 }, { player: true, step: 9 }).playerHold, true);
+  assert.equal(to(base, { player: true, step: 9 }).playerHold, true);
+  assert.ok(!('playerHold' in to({ ...base, selectedJourneyId: 'j', player: true, step: 2 }, { player: true, step: 9 })), 'already open: as it is');
 });
 
 test('settleView: the view a linked journey needs, else null', () => {
@@ -258,7 +262,7 @@ test('showTab over a card that hides the list (tablets): the card closes too', (
 test('unfoldIndex: a rail button opens the index on its tab, or on what is open there', () => {
   const j = { ...base, selectedJourneyId: 'j', player: true, step: 5 };
   assert.deepEqual(A.unfoldIndex(j, 'journeys'), { player: false }, 'the journey the player was playing');
-  assert.deepEqual(A.unfoldIndex(j, 'places'), { player: false, view: 'places', selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0 });
+  assert.deepEqual(A.unfoldIndex(j, 'places'), { player: false, view: 'places', selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0, query: '', queryLive: false }, 'the list, not an old search over it');
   assert.deepEqual(A.unfoldIndex({ ...base, selectedPersonId: 'paul', selectedPlaceId: 'rome' }, 'people', { closeCard: true }), { player: false, selectedPlaceId: null, selectedTempleId: null });
   assert.equal(A.unfoldIndex({ ...base, selectedPlaceId: 'rome' }, 'places', { closeCard: true }).view, 'places');
 });
