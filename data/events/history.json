@@ -1524,8 +1524,9 @@
       1955,
       1955
     ],
+    "seq": 802,
     "title": "한국의 헌납과 첫 지방부",
-    "text": "1955년 8월 2일 십이사도 정원회의 조셉 필딩 스미스 장로가 서울에서 복음 전파를 위해 대한민국을 헌납하고, 서울과 부산의 한국어 지부가 속한 한국 첫 지방부를 조직했다. 지방부 초대 회장은 김호직이었다.",
+    "text": "1955년 8월 2일 십이사도 정원회의 조셉 필딩 스미스 장로가 서울에서 복음 전파를 위해 대한민국을 헌납하고, 서울과 부산의 한국어 지부가 속한 한국 첫 지방부를 조직했다. 지방부 초대 회장은 김호직이었다. 헌납한 곳은 서울 남산이었으며, 스미스 장로는 이어 부산으로 가서 8월 5일 부산 지부를 조직했다.",
     "refs": [],
     "sources": [
       {
@@ -1535,6 +1536,10 @@
       {
         "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      },
+      {
+        "label": "교회 · 리아호나 2023년 4월: 「한국 교회의 출발지 부산, 새로운 성전을 품다」",
+        "url": "https://www.churchofjesuschrist.org/study/liahona/2023/04/asa-kor-local-pages/local-news-001?lang=kor"
       }
     ]
   },
@@ -13811,7 +13816,7 @@
     ],
     "seq": 200,
     "title": "첫 한국어 주일학교",
-    "text": "전쟁이 멎은 이듬해인 1954년 2월 서울에서 첫 한국어 주일학교가 조직되고 김호직이 교육장을 맡았다. 초기 개종자 이호남은 김호직의 목적이 오로지 한국 교회의 앞날을 이끌 젊은이들을 가르치는 데 있었다고 회고했다. 문교부 차관이던 때 이승만 대통령이 일요일에 급히 찾았지만, 김호직은 맡은 공과를 다 마치고서야 자리를 떴다고 한다.",
+    "text": "전쟁이 멎은 이듬해인 1954년 2월 서울에서 첫 한국어 주일학교가 조직되고 김호직이 교육장을 맡았다. 초기 개종자 이호남은 김호직의 목적이 오로지 한국 교회의 앞날을 이끌 젊은이들을 가르치는 데 있었다고 회고했다.",
     "refs": [],
     "sources": [
       {
@@ -13834,17 +13839,21 @@
   },
   {
     "id": "kr-first-missionaries-1956",
-    "placeId": "korea-peninsula",
+    "placeId": "seoul",
     "collection": "history",
     "year": [
       1956,
       1956
     ],
-    "seq": 400,
+    "seq": 420,
     "title": "첫 전임 선교사들의 도착",
-    "text": "1956년 4월 일본에서 온 두 사람이 한국의 첫 전임 선교사로 도착했다. 당시 한국에서는 후기 성도 선교사를 제대로 된 그리스도교 선교사로 인정하지 않아 입국이 허락되지 않았으나, 김호직이 재정 보증을 서고 이들이 한국인에게 해를 끼치지 않으리라고 약속하여 길을 열었다. 같은 해 이영범은 한국 성도 가운데 처음으로 전임 선교사가 되었다.",
+    "text": "1956년 4월 20일 돈 지 파웰 장로와 리차드 데튼 장로가 한국의 첫 전임 선교사로 입국했다. 당시 한국은 후기 성도 선교사의 입국을 허락하지 않았으나, 김호직이 재정 보증을 서고 애쓴 끝에 비자가 나왔다. 두 사람은 서울 신문로의 서울고등학교 교실에서 서울 지부를 조직했고, 뒤이어 온 선교사들과 서울과 부산에서 봉사했다. 그해 9월에는 이영범이 한국인으로는 처음 전임 선교사로 부름받았다.",
     "refs": [],
     "sources": [
+      {
+        "label": "교회 · 한국 교회 역사 제12화: 「최초의 선교사들」 1부",
+        "url": "https://kr.churchofjesuschrist.org/koreahistory12?lang=kor"
+      },
       {
         "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
         "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
@@ -13903,7 +13912,7 @@
   },
   {
     "id": "kr-kim-ho-jik-death-1959",
-    "placeId": "korea-peninsula",
+    "placeId": "seoul",
     "collection": "history",
     "year": [
       1959,
@@ -13911,9 +13920,13 @@
     ],
     "seq": 831,
     "title": "김호직의 별세",
-    "text": "1959년 8월 인도에서 열린 유엔 식량 농업 기구 회의에 한국 대표로 다녀온 김호직이 8월 31일 뇌졸중으로 세상을 떠났다. 그는 1955년부터 그날까지 한국 지방부 회장으로 봉사했다. 장례식에는 전국 거의 모든 대학의 총장과 학장이 찾아왔는데, 저마다 김호직에게서 교회에 나오라는 초대를 여러 번 받았다고 말했다.",
+    "text": "1959년 인도에서 열린 유엔 식량 농업 기구 회의에 다녀온 김호직은 8월 28일 저녁 서울시 교육위원회에서 초등학교 교실 증축 문제를 토의하다가 뇌일혈로 쓰러졌다. 선교사들이 병원으로 달려가 신권 축복을 주고 회원들과 가족이 사흘 밤 곁을 지켰으나, 그는 31일 아침 9시 30분 연세대학교 부속병원에서 쉰넷의 나이로 세상을 떠났다. 1955년부터 그날까지 그는 한국 지방부 회장이었다.",
     "refs": [],
     "sources": [
+      {
+        "label": "교회 · 뉴스룸 한국 2024년 11월: 「망우리를 찾다: 한국 개척자 김호직 박사를 기억하며」 (1)",
+        "url": "https://news-kr.churchofjesuschrist.org/article/south-korean-history-article-5-in-the-series-featuring-dr-ho-jik-kim"
+      },
       {
         "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
         "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
@@ -14124,6 +14137,191 @@
       {
         "label": "교회 · 세계사: 대한민국 「봉사 정신의 확산」",
         "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-06-spreading-the-spirit-of-service?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-birth-1905",
+    "placeId": "pyoktong",
+    "collection": "history",
+    "year": [
+      1905,
+      1905
+    ],
+    "seq": 416,
+    "title": "김호직의 출생",
+    "text": "김호직은 1905년 4월 16일 평안북도 벽동군에서 태어났다. 어려서 천도교를 접하고 한때 절에서 공부했으며, 1925년에는 개신교회에 들어가 뒤에 장로가 되었다. 참된 교회를 찾던 그의 물음은 마흔이 넘어 떠난 미국 유학길까지 이어졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "기타 · 한국민족문화대백과사전: 김호직",
+        "url": "https://encykorea.aks.ac.kr/Article/E0011073"
+      },
+      {
+        "label": "기타 · 부산역사문화대전: 김호직",
+        "url": "https://busan.grandculture.net/Contents/Contents?contents_id=GC04201803&dataType=01"
+      },
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-suwon-1924",
+    "placeId": "suwon",
+    "collection": "history",
+    "year": [
+      1924,
+      1946
+    ],
+    "seq": 600,
+    "title": "수원에서 시작한 영양 연구",
+    "text": "김호직은 벽동농업학교를 거쳐 1924년 수원고등농림학교를 졸업했다. 일본에서 생물학을 공부하고 1930년 돌아와 이화여자전문학교와 숙명여자전문학교에서 가르치면서 우리 식생활을 연구해 『조선식물개론』을 펴냈고, 1946년에는 수원 농사시험장의 책임을 맡았다. 그가 졸업한 일본의 대학을 『엔사인』은 도호쿠 대학으로, 한국민족문화대백과사전은 동경제국대학으로 적는다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "기타 · 한국민족문화대백과사전: 김호직",
+        "url": "https://encykorea.aks.ac.kr/Article/E0011073"
+      },
+      {
+        "label": "기타 · 부산역사문화대전: 김호직",
+        "url": "https://busan.grandculture.net/Contents/Contents?contents_id=GC04201803&dataType=01"
+      },
+      {
+        "label": "기타 · 한국민족문화대백과사전: 조선식물개론",
+        "url": "https://encykorea.aks.ac.kr/Article/E0079930"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-baptism-1951",
+    "placeId": "harmony-pa",
+    "collection": "history",
+    "year": [
+      1951,
+      1951
+    ],
+    "seq": 729,
+    "title": "사스케하나 강에서 침례받은 김호직",
+    "text": "코넬 대학교에서 복음을 받아들인 김호직은 조셉 스미스와 올리버 카우드리가 침례받은 곳에서 침례받기를 원했다. 1951년 7월 29일 회복된 교회의 첫 침례를 기념하는 표지 근처 사스케하나 강에서 세네카 지부 회장 조셉 에이 다이가 그에게 침례를 주었다. 그는 물에서 나올 때 “내 양을 먹이라”라는 음성을 들었다고 했고, 자기 경전 앞장에 침례받은 날과 함께 이 말을 적어 두었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-sacred-grove-1951",
+    "placeId": "sacred-grove",
+    "collection": "history",
+    "year": [
+      1951,
+      1951
+    ],
+    "seq": 810,
+    "title": "성스러운 숲에서 맥케이 회장을 만난 김호직",
+    "text": "1951년 박사 과정을 마치고 귀국하기 며칠 전, 김호직은 자신을 가르친 우드 부부와 함께 쿠모라 산 야외극을 보고 일요일에 성스러운 숲에서 열린 간증 모임에 참석했다. 모임이 끝난 뒤 그는 데이비드 오 맥케이 회장과 악수했고, 숲을 걸어 나오는 동안 젖은 눈으로 하나님의 선지자와 악수했다는 말을 되풀이했다고 우드는 회고했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-busan-1951",
+    "placeId": "busan",
+    "collection": "history",
+    "year": [
+      1951,
+      1954
+    ],
+    "seq": 900,
+    "title": "전쟁 중인 부산으로 돌아온 김호직",
+    "text": "1951년 9월 김호직은 군용기를 타고 당시 임시 수도이던 부산으로 돌아왔다. 귀국한 그날 그는 피난살이하던 가족을 데리고 부산 공회당으로 가서 미군 성도들과 함께 예배를 보았다. 12월에는 전쟁으로 멈추어 있던 부산수산대학의 제4대 학장이 되어 1954년 1월까지 학교를 다시 일으켰다. 그를 기리는 자리에서 그는 자신은 하나님께 구했을 뿐이라며 공을 돌렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 리아호나 2023년 4월: 「한국 교회의 출발지 부산, 새로운 성전을 품다」",
+        "url": "https://www.churchofjesuschrist.org/study/liahona/2023/04/asa-kor-local-pages/local-news-001?lang=kor"
+      },
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "기타 · 위키백과: 부산수산대학교 총장 목록",
+        "url": "https://ko.wikipedia.org/wiki/%EB%B6%80%EC%82%B0%EC%88%98%EC%82%B0%EB%8C%80%ED%95%99%EA%B5%90_%EC%B4%9D%EC%9E%A5_%EB%AA%A9%EB%A1%9D"
+      },
+      {
+        "label": "기타 · 부산역사문화대전: 김호직",
+        "url": "https://busan.grandculture.net/Contents/Contents?contents_id=GC04201803&dataType=01"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-vice-minister-1955",
+    "placeId": "seoul",
+    "collection": "history",
+    "year": [
+      1955,
+      1956
+    ],
+    "seq": 310,
+    "title": "문교부 차관 김호직과 주일학교",
+    "text": "김호직은 1955년부터 이듬해 여름까지 문교부 차관으로 일하면서도 주일이면 청소년들과 어울리며 주일학교에서 가르쳤다. 어느 일요일 이승만 대통령이 급히 찾았을 때 그는 맡은 공과를 다 마치고서야 갔고, 화를 내던 대통령은 까닭을 듣고 잘했다며 어깨를 두드렸다고 한다. 그는 교회에 더 많은 시간과 힘을 쏟고 싶어 공직에서 물러났다고 말했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "기타 · 한국민족문화대백과사전: 김호직",
+        "url": "https://encykorea.aks.ac.kr/Article/E0011073"
+      },
+      {
+        "label": "교회 · 뉴스룸 한국 2026년 1월: 「한국 교회 역사 70주년 영적 모임」",
+        "url": "https://news-kr.churchofjesuschrist.org/article/korea-church-history-exhibit-devotional-and-monument-dedication"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-burial-1959",
+    "placeId": "manguri",
+    "collection": "history",
+    "year": [
+      1959,
+      1959
+    ],
+    "seq": 901,
+    "title": "망우리에 잠든 김호직",
+    "text": "김호직의 장례는 서울시 교육위원회와 건국대학교와 교회가 함께 치렀다. 서울 시장이 장례 위원장을, 선교사들을 이끌던 엘 에드워드 브라운 장로가 부위원장을 맡았다. 조문객 가운데 여러 대학의 총장과 학장이 저마다 그에게서 교회에 오라는 초대를 여러 번 받았다고 말했다. 그는 망우리에 묻혔으며, 그 자리는 오늘날 망우역사문화공원이 되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 뉴스룸 한국 2024년 11월: 「망우리를 찾다: 한국 개척자 김호직 박사를 기억하며」 (1)",
+        "url": "https://news-kr.churchofjesuschrist.org/article/south-korean-history-article-5-in-the-series-featuring-dr-ho-jik-kim"
+      },
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
       }
     ]
   }

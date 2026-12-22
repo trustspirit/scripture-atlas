@@ -8646,16 +8646,23 @@
       1905,
       1959
     ],
-    "summary": "미국 유학 중 침례를 받고 돌아와 한국 교회의 기초를 놓은 학자이자 첫 지방부 회장.",
-    "story": "1905년 평안북도에서 태어난 김호직은 한국인의 영양을 개선할 길을 찾던 학자였다. 1949년 미국 코넬 대학교로 유학해 연구실 동료 올리버 웨이맨에게서 몰몬경을 받았고, 1951년 7월 29일 사스케하나 강에서 침례를 받고 물에서 나올 때 “내 양을 먹이라”라는 음성을 들었다. 전쟁 중인 고국으로 돌아와 문교부 차관을 지내면서도 주일학교에서 젊은이들을 가르쳤으며, 1955년 한국 지방부의 초대 회장이 되었다. 선교사들의 입국과 교회의 법적 인가를 도왔고, 1959년 세상을 떠날 때까지 지방부 회장으로 봉사했다.",
+    "summary": "국민의 영양을 위해 콩을 연구한 학자이자, 한국 교회의 기초를 놓은 첫 지방부 회장.",
+    "story": "1905년 평안북도 벽동에서 태어난 김호직은 수원과 일본에서 농학과 생물학을 배우고 우리 식생활을 연구한 영양학자였다. 1949년 정부가 보내는 유학생으로 미국 코넬 대학교에 가서 콩단백 연구로 박사 학위를 받았고, 그곳에서 만난 후기 성도 동료를 통해 복음을 받아들여 1951년 7월 29일 사스케하나 강에서 침례를 받았다. 전쟁 중에 돌아온 그는 부산수산대학 학장, 문교부 차관, 건국대학교 축산대학장을 지내며 학교와 농업을 일으켰고, 콩을 재료로 한 보강식을 발명했으며, 1953년 대통령상을 받았다. 그는 이 모든 자리에서 만난 이들을 교회로 초대했다. 선교사들의 입국과 교회의 법적 인가를 이루어 냈고, 신앙개조와 성찬 기도문과 찬송가를 우리말로 옮겼으며, 1955년부터 1959년 세상을 떠날 때까지 한국 지방부 회장으로 봉사했다.",
     "eventIds": [
+      "kr-kim-birth-1905",
+      "kr-kim-suwon-1924",
       "dc-kim-ho-jik",
+      "kr-kim-baptism-1951",
+      "kr-kim-sacred-grove-1951",
+      "kr-kim-busan-1951",
       "dc-korea-first-baptisms",
       "kr-first-sunday-school-1954",
+      "kr-kim-vice-minister-1955",
       "dc-korea-dedication",
       "kr-first-missionaries-1956",
       "kr-legal-recognition-1957",
-      "kr-kim-ho-jik-death-1959"
+      "kr-kim-ho-jik-death-1959",
+      "kr-kim-burial-1959"
     ],
     "sources": [
       {
@@ -8673,6 +8680,26 @@
       {
         "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
         "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "교회 · 뉴스룸 한국 2024년 11월: 「망우리를 찾다: 한국 개척자 김호직 박사를 기억하며」 (1)",
+        "url": "https://news-kr.churchofjesuschrist.org/article/south-korean-history-article-5-in-the-series-featuring-dr-ho-jik-kim"
+      },
+      {
+        "label": "교회 · 한국 교회의 역사와 현재",
+        "url": "https://kr.churchofjesuschrist.org/about/about-the-church/korean-church-history-and-present?lang=kor"
+      },
+      {
+        "label": "교회 · Friend 1997년 4월: “Kim Ho Jik—Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/friend/1997/04/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "기타 · 한국민족문화대백과사전: 김호직",
+        "url": "https://encykorea.aks.ac.kr/Article/E0011073"
+      },
+      {
+        "label": "기타 · 부산역사문화대전: 김호직",
+        "url": "https://busan.grandculture.net/Contents/Contents?contents_id=GC04201803&dataType=01"
       }
     ]
   }

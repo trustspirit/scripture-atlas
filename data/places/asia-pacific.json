@@ -2464,5 +2464,115 @@
       "country": "대한민국",
       "note": "강원특별자치도 강릉시."
     }
+  },
+  {
+    "id": "pyoktong",
+    "nameKo": "벽동",
+    "nameEn": "Pyoktong",
+    "kind": "region",
+    "coord": [
+      125.33028,
+      40.58789
+    ],
+    "certainty": "known",
+    "certaintyNote": "자료는 김호직의 출생지를 벽동군으로만 적는다. 지도의 점은 군을 나타내는 좌표다.",
+    "summary": "한국 교회의 개척자 김호직이 태어난 평안북도의 압록강 가 고을.",
+    "background": "평안북도 북쪽, 압록강을 사이에 두고 중국과 마주한 군이다. 김호직은 이곳에서 태어나 벽동농업학교를 다닌 뒤 십 대에 수원으로 내려가 공부했다. 오늘날은 북한에 있다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "기타 · 한국민족문화대백과사전: 김호직",
+        "url": "https://encykorea.aks.ac.kr/Article/E0011073"
+      },
+      {
+        "label": "기타 · 부산역사문화대전: 김호직",
+        "url": "https://busan.grandculture.net/Contents/Contents?contents_id=GC04201803&dataType=01"
+      },
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "좌표 · Wikidata: Pyoktong County (Q706030)",
+        "url": "https://www.wikidata.org/wiki/Q706030"
+      }
+    ],
+    "modern": {
+      "nameKo": "벽동군",
+      "nameEn": "Pyoktong County",
+      "country": "북한",
+      "note": "평안북도 벽동군."
+    }
+  },
+  {
+    "id": "suwon",
+    "nameKo": "수원",
+    "nameEn": "Suwon",
+    "kind": "city",
+    "coord": [
+      127.01,
+      37.28583
+    ],
+    "certainty": "known",
+    "summary": "김호직이 농학을 배우고 훗날 농사시험장을 맡은 도시.",
+    "background": "서울 남쪽의 성곽 도시로, 수원고등농림학교와 농사시험장이 있던 곳이다. 『엔사인』에 따르면 농사시험장에서 함께 일하던 미국 과학자들이 김호직에게 유학을 권했고, 이것이 그를 코넬 대학교와 복음으로 이끈 길이 되었다.",
+    "photos": [
+      {
+        "file": "Paldalmun - 2008-11-23.JPG",
+        "author": "Jpbarrass",
+        "license": "Public domain",
+        "caption": "수원 화성의 남문인 팔달문 (2008년)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "기타 · 한국민족문화대백과사전: 김호직",
+        "url": "https://encykorea.aks.ac.kr/Article/E0011073"
+      },
+      {
+        "label": "좌표 · Wikidata: Suwon (Q20714)",
+        "url": "https://www.wikidata.org/wiki/Q20714"
+      }
+    ],
+    "modern": {
+      "nameKo": "수원",
+      "nameEn": "Suwon",
+      "country": "대한민국",
+      "note": "경기도 수원시. 좌표는 도심."
+    }
+  },
+  {
+    "id": "manguri",
+    "nameKo": "망우역사문화공원",
+    "nameEn": "Mangu Historical and Cultural Park",
+    "kind": "site",
+    "coord": [
+      127.11427,
+      37.599
+    ],
+    "certainty": "known",
+    "summary": "한국 교회의 개척자 김호직이 묻힌 서울 동쪽 산자락의 묘역.",
+    "background": "옛 망우리 공동묘지로, 1950~1960년대 한국 사회에서 큰 역할을 한 여러 인물이 잠들어 있다. 교회의 한국 뉴스룸은 2024년 김호직의 서거 65주기를 맞아 이곳을 찾아 그의 마지막 날들을 되짚었다.",
+    "photos": [],
+    "sources": [
+      {
+        "label": "교회 · 뉴스룸 한국 2024년 11월: 「망우리를 찾다: 한국 개척자 김호직 박사를 기억하며」 (1)",
+        "url": "https://news-kr.churchofjesuschrist.org/article/south-korean-history-article-5-in-the-series-featuring-dr-ho-jik-kim"
+      },
+      {
+        "label": "좌표 · OpenStreetMap: 망우역사문화공원",
+        "url": "https://www.openstreetmap.org/way/761536642"
+      }
+    ],
+    "modern": {
+      "nameKo": "망우역사문화공원",
+      "nameEn": "Mangu Historical and Cultural Park",
+      "country": "대한민국",
+      "note": "서울특별시 중랑구 망우동."
+    }
   }
 ]

@@ -16,6 +16,9 @@ const journeys = new Map(ds.journeys.map(j => [j.id, j]));
 const COLLECTIONS = ['ot', 'nt', 'bom', 'history'];
 const display = (p) => p.qualifierKo ? `${p.nameKo} (${p.qualifierKo})` : p.nameKo;
 
+/** Encyclopedia entries a person may cite beside the Church's pages: 김호직 was a scholar and a vice-minister. */
+const ENCYCLOPEDIAS = { 'kim-ho-jik': ['https://encykorea.aks.ac.kr/Article/E0011073', 'https://busan.grandculture.net/Contents/Contents?contents_id=GC04201803&dataType=01'] };
+
 test('people: shape of every entry', () => {
   assert.ok(people.length >= 100 && people.length <= 200, `count ${people.length}`);
   for (const p of people) {
@@ -29,7 +32,8 @@ test('people: shape of every entry', () => {
     assert.ok(Array.isArray(p.aliases), `${p.id}.aliases`);
     assert.ok(Array.isArray(p.eventIds) && p.eventIds.length, `${p.id}: no eventIds`);
     // Church pages (in Korean where there is one: the Bible Dictionary is English only) and the Church Historian's Press
-    for (const s of p.sources || []) assert.match(s.url, /^https:\/\/www\.(churchofjesuschrist\.org\/.+lang=(kor|eng)|churchhistorianspress\.org\/)|^https:\/\/www\.josephsmithpapers\.org\/person\/[a-z0-9-]+$|^https:\/\/kr\.churchofjesuschrist\.org\/bc\/content\/.+\.pdf$/, `${p.id} source`);
+    // (the Church's Korean sites too; a well-known national figure may also cite Korea's encyclopedias, owner 2026-12-22)
+    for (const s of p.sources || []) if (!/^https:\/\/(news-)?kr\.churchofjesuschrist\.org\/.+/.test(s.url) && !(ENCYCLOPEDIAS[p.id] || []).includes(s.url)) assert.match(s.url, /^https:\/\/www\.(churchofjesuschrist\.org\/.+lang=(kor|eng)|churchhistorianspress\.org\/)|^https:\/\/www\.josephsmithpapers\.org\/person\/[a-z0-9-]+$|^https:\/\/kr\.churchofjesuschrist\.org\/bc\/content\/.+\.pdf$/, `${p.id} source`);
   }
 });
 

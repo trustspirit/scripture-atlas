@@ -84,7 +84,8 @@ test('per-section events leave the event list; narrative events with received st
     'mer-kirtland-book-of-mormon', 'mfs-kirtland-marriage', 'twelve-organized-1835']);
   assert.deepEqual(narrativeEvents(at('kirtland-temple')).map(e => e.id).sort(), [
     'dc-kirtland-temple-dedication', 'dc-kirtland-temple-keys', 'dc-kirtland-temple-transfer-2024', 'dc-kirtland-temple-vision-137']);
-  for (const [id, n] of [['harmony-pa', 5], ['hiram-oh', 2], ['fayette-ny', 7]]) assert.equal(narrativeEvents(at(id)).length, n, id);
+  // (+ Kim Ho Jik's baptism in the Susquehanna, 1951)
+  for (const [id, n] of [['harmony-pa', 6], ['hiram-oh', 2], ['fayette-ny', 7]]) assert.equal(narrativeEvents(at(id)).length, n, id);
   // every per-section event is the `own` event of each row it records, and nowhere else
   const sectionEvents = ds.events.filter(isSectionEvent);
   assert.equal(sectionEvents.length, 103);
