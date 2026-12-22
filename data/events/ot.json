@@ -56,7 +56,7 @@
     "year": null,
     "period": "early",
     "title": "마후야에서 부르짖음",
-    "text": "에녹이 여행할 때 마후야라 하는 곳에 서서 주께 부르짖자, 하늘에서 한 소리가 나서 “너는 돌이켜 시므온 산에 오르라” 하였다.",
+    "text": "에녹이 여행할 때 마후야라 하는 곳에 서서 주께 부르짖자, 하늘에서 한 소리가 나서 “너는 돌이켜 시므온 산에 오르라” 하였다. 성경 사전은 성경의 에녹 기사가 아주 짧아 그의 성역을 자세히 알려 주지 않으며, 그의 전도와 시온 성, 시현과 예언은 후기의 계시를 통해 훨씬 많이 알게 된다고 설명한다. 마후야의 이 장면이 실린 모세서 7장도 그 계시에 속한다.",
     "refs": [
       "모세 7:2"
     ],
@@ -68,6 +68,10 @@
       {
         "label": "교회 · 경전 안내서: 에녹",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Enoch",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/enoch?lang=eng"
       }
     ]
   },
@@ -78,7 +82,7 @@
     "year": null,
     "period": "early",
     "title": "시므온 산의 시현",
-    "text": "마후야에서 하늘의 음성을 들은 에녹이 시므온 산에 오르자 하늘들이 열렸고, 그는 영광으로 옷 입고 주와 얼굴을 마주하여 말씀했다.",
+    "text": "마후야에서 하늘의 음성을 들은 에녹이 시므온 산에 오르자 하늘들이 열렸고, 그는 영광으로 옷 입고 주와 얼굴을 마주하여 말씀했다. 경전 도움말은 모세서 7장에서 에녹이 자기 시대부터 복천년까지 지구의 역사를 시현으로 보았다고 요약한다. 그는 하나님께서 자녀들의 고통 때문에 우시는 것을 보았고, 구주의 오심과 복음의 회복, 시온 성이 지상에 돌아올 일도 미리 보았다.",
     "refs": [
       "모세 7:3–4"
     ],
@@ -90,6 +94,10 @@
       {
         "label": "교회 · 경전 안내서: 에녹",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/enoch?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 모세서 7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/05-moses-7?lang=kor"
       }
     ]
   },
@@ -297,7 +305,7 @@
     ],
     "circa": true,
     "title": "기근을 피해 애굽으로",
-    "text": "그 땅에 기근이 들자 아브람이 애굽으로 내려가 얼마 동안 머물렀다. BYU의 Gee는 아브람이 당시 이집트 수도로 갔다면 텔 엘-다바(아바리스)를 지났을 수 있다고 본다.",
+    "text": "그 땅에 기근이 들자 아브람이 애굽으로 내려가 얼마 동안 머물렀다. BYU의 Gee는 아브람이 당시 이집트 수도로 갔다면 텔 엘-다바(아바리스)를 지났을 수 있다고 본다. 아브라함서에 따르면 주님께서는 위험을 미리 경고하시고, 사라에게 아브라함의 누이라고 말하도록 지시하셨다. 경전 도움말은 두 사람이 모두 데라의 후손이어서 당시 관습으로는 누이라는 말이 정확했을 가능성이 높다고 설명한다. 주님께서는 아브라함에게 계시하신 것들을 애굽 사람들에게 가르치라고도 하셨다.",
     "refs": [
       "창 12:10–20",
       "아브 2:21"
@@ -322,6 +330,14 @@
       {
         "label": "교회 · 성경 사전(영문): Egypt",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/egypt?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 창세기 12~17장; 아브라함서 1~2장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/07-genesis-12-17-abraham-1-2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 구약전서 시대의 지리",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/000-intro/004-old-testament-geography?lang=kor"
       }
     ]
   },
@@ -364,7 +380,7 @@
     "circa": true,
     "at": "창 12:5",
     "title": "옐손 땅의 제단",
-    "text": "하란을 떠난 아브라함 일행은 가나안 땅에 이르려고 옐손의 길로 여행하며 천막에 거했다. 아브라함은 옐손 땅에서 제단을 쌓고 주께 제물을 드렸으며, 아버지의 집이 멸망하지 않도록 기근이 그들에게서 물러가기를 빌었다. 옐손의 위치는 알려져 있지 않다.",
+    "text": "하란을 떠난 아브라함 일행은 가나안 땅에 이르려고 옐손의 길로 여행하며 천막에 거했다. 아브라함은 옐손 땅에서 제단을 쌓고 주께 제물을 드렸으며, 아버지의 집이 멸망하지 않도록 기근이 그들에게서 물러가기를 빌었다. 옐손의 위치는 알려져 있지 않다. 아브라함의 집안은 이미 기근으로 가족을 잃은 적이 있었다. 성경 사전은 그의 형제 하란이 갈대아 우르의 심한 기근으로 죽었고, 아버지 데라는 하란 땅에 머물렀다고 설명한다. 아브라함 자신도 앞서 엘케나의 제단에서 죽을 뻔했다가 구출된 사람이었다.",
     "refs": [
       "아브 2:15–17"
     ],
@@ -376,6 +392,14 @@
       {
         "label": "교회 · 경전 안내서: 아브라함 (아브라함서)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/abraham?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Haran",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/haran?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 안내서: 제단",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/altar?lang=kor"
       }
     ]
   },
@@ -449,7 +473,7 @@
     ],
     "circa": true,
     "title": "벧엘과 아이 사이",
-    "text": "아브람이 애굽에서 올라와 전에 장막을 쳤던 벧엘과 아이 사이로 돌아와 제단이 있던 곳에서 여호와의 이름을 불렀다.",
+    "text": "아브람이 애굽에서 올라와 전에 장막을 쳤던 벧엘과 아이 사이로 돌아와 제단이 있던 곳에서 여호와의 이름을 불렀다. 벧엘은 ‘하나님의 집’이라는 뜻으로 예루살렘에서 북쪽으로 약 16킬로미터 떨어져 있고, 아브라함이 가나안에 처음 이르렀을 때 제단을 쌓은 곳이다. ‘폐허 더미’라는 뜻의 아이는 벧엘에서 남동쪽으로 약 3킬로미터 거리에 있었으며, 훗날 이스라엘이 여호수아 때 한 번 패했다가 계략으로 점령한 성읍이다.",
     "refs": [
       "창 13:1–4"
     ],
@@ -457,6 +481,14 @@
       {
         "label": "교회 · 복음 자료실: 창세기 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 벧엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/bethel?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ai and Hai",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ai-and-hai?lang=eng"
       }
     ]
   },
@@ -470,7 +502,7 @@
     ],
     "circa": true,
     "title": "헤브론 마므레의 장막",
-    "text": "롯과 헤어진 뒤 아브람이 헤브론 마므레 상수리나무 곁으로 옮겨 장막을 치고 제단을 쌓았다.",
+    "text": "롯과 헤어진 뒤 아브람이 헤브론 마므레 상수리나무 곁으로 옮겨 장막을 치고 제단을 쌓았다. 마므레는 본래 아브람과 동맹을 맺은 아모리 사람의 이름으로, 그가 살던 헤브론 근처의 땅도 그 이름으로 불렸다. 헤브론은 예루살렘에서 남쪽으로 약 32킬로미터, 해발 900미터가 넘는 곳에 있는 옛 성읍이며, 마므레는 뒤에 족장들의 터전이 되었다.",
     "refs": [
       "창 13:18"
     ],
@@ -478,6 +510,14 @@
       {
         "label": "교회 · 복음 자료실: 창세기 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mamre",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mamre?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hebron",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hebron?lang=eng"
       }
     ]
   },
@@ -491,7 +531,7 @@
     ],
     "circa": true,
     "title": "브엘세바의 언약",
-    "text": "아브라함이 아비멜렉과 언약을 맺고 브엘세바에 에셀 나무를 심었다.",
+    "text": "아브라함이 아비멜렉과 언약을 맺고 브엘세바에 에셀 나무를 심었다. 브엘세바는 ‘맹세의 우물’이라는 뜻으로, 아브라함이 그랄 왕 아비멜렉과 맺은 이 언약에서 나온 이름이다. 좋은 목초지가 많은 이 지역은 뒤에 이삭과 야곱에게도 터전이 되었다.",
     "refs": [
       "창 21:22–34"
     ],
@@ -499,6 +539,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Beersheba",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng"
       }
     ]
   },
@@ -512,7 +556,7 @@
     ],
     "circa": true,
     "title": "모리아 땅에서 이삭을 바침",
-    "text": "아브라함이 모리아 땅의 한 산에서 이삭을 제물로 바치려 했으나, 여호와의 사자가 하늘에서 그를 불러 막았고 아브라함은 대신 숫양을 바쳤다.",
+    "text": "아브라함이 모리아 땅의 한 산에서 이삭을 제물로 바치려 했으나, 여호와의 사자가 하늘에서 그를 불러 막았고 아브라함은 대신 숫양을 바쳤다. 몰몬경의 선지자 야곱은 아브라함의 순종이 “하나님과 그의 독생자의 표상”이라고 가르쳤다. 경전 도움말은 이삭이 번제에 쓸 나무를 지고 간 일을 예수님이 십자가를 지신 일에 견주며, 이 산이 훗날 예수님이 십자가에 못 박히신 구릉지의 일부라는 견해가 지배적이라고 설명한다.",
     "refs": [
       "창 22:1–14"
     ],
@@ -524,6 +568,10 @@
       {
         "label": "BYU · RSC: Gee, \"The Wanderings of Abraham\" (영문)",
         "url": "https://rsc.byu.edu/creation-sinai/wanderings-abraham"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 창세기 18~23장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/08-genesis-18-23?lang=kor"
       }
     ],
     "videos": [
@@ -574,7 +622,7 @@
     ],
     "circa": true,
     "title": "브엘세바를 떠남",
-    "text": "이삭이 야곱에게 한 축복 때문에 에서가 야곱을 죽이려 하자, 리브가는 야곱을 하란의 오라버니 라반에게 피신시켰다(창 27:41–43). 이삭도 야곱에게 밧단아람으로 가서 외삼촌 라반의 딸 중에서 아내를 맞으라고 당부했고, 야곱은 브엘세바를 떠나 하란으로 향했다(창 28:1–2, 10).",
+    "text": "이삭이 야곱에게 한 축복 때문에 에서가 야곱을 죽이려 하자, 리브가는 야곱을 하란의 오라버니 라반에게 피신시켰다(창 27:41–43). 이삭도 야곱에게 밧단아람으로 가서 외삼촌 라반의 딸 중에서 아내를 맞으라고 당부했고, 야곱은 브엘세바를 떠나 하란으로 향했다(창 28:1–2, 10). 경전 도움말은 야곱이 에서를 넘어서는 축복을 받으리라는 것을 리브가가 계시를 통해 이미 알고 있었다고 설명한다. 야곱이 향한 밧단아람은 ‘아람의 평원’이라는 뜻으로 짐작되며, 티그리스 강과 유브라데 강의 발원지 사이에 있는 리브가의 고향이었다.",
     "refs": [
       "창 28:1–10"
     ],
@@ -582,6 +630,14 @@
       {
         "label": "교회 · 복음 자료실: 창세기 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 창세기 24~33장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/09-genesis-24-33?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Padan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/padan?lang=eng"
       }
     ]
   },
@@ -595,7 +651,7 @@
     ],
     "circa": true,
     "title": "벧엘의 사닥다리 꿈",
-    "text": "야곱이 길에서 잠들어 땅에서 하늘에 닿은 사닥다리 꿈을 꾸고, 그곳을 벧엘이라 불렀다.",
+    "text": "야곱이 길에서 잠들어 땅에서 하늘에 닿은 사닥다리 꿈을 꾸고, 그곳을 벧엘이라 불렀다. 벧엘은 히브리어로 ‘하나님의 집’이라는 뜻이다. 매리온 지 롬니 회장은 야곱이 주님과 맺은 성약을 사닥다리의 가로대로 깨달았으며, 벧엘이 야곱에게 지닌 의미를 오늘날에는 성전이 지닌다고 가르쳤다.",
     "refs": [
       "창 28:10–22"
     ],
@@ -603,6 +659,14 @@
       {
         "label": "교회 · 복음 자료실: 창세기 28장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/28?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 벧엘",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/bethel?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 창세기 24~33장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/09-genesis-24-33?lang=kor"
       }
     ]
   },
@@ -616,7 +680,7 @@
     ],
     "circa": true,
     "title": "하란에서 라반을 섬김",
-    "text": "야곱이 하란에서 외삼촌 라반을 섬기며 라헬과 레아를 아내로 맞았고, 여러 자녀를 얻은 뒤 가나안으로 돌아가려 떠났다.",
+    "text": "야곱이 하란에서 외삼촌 라반을 섬기며 라헬과 레아를 아내로 맞았고, 여러 자녀를 얻은 뒤 가나안으로 돌아가려 떠났다. 하란은 유브라데 강의 발원지에서 가까운 큰 교역 중심지였다. 야곱은 라헬과 결혼하려고 칠 년을 일했으나 라반에게 속아 언니 레아와 먼저 결혼했고, 칠 년을 더 일하기로 했다. 야곱이 이곳에서 라반을 위해 일한 기간은 모두 이십 년이었다.",
     "refs": [
       "창 29:1–30",
       "창 31:17–21"
@@ -629,6 +693,14 @@
       {
         "label": "교회 · 복음 자료실: 창세기 31장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/31?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Haran",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/haran?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 창세기 24~33장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/09-genesis-24-33?lang=kor"
       }
     ]
   },
@@ -663,7 +735,7 @@
     ],
     "circa": true,
     "title": "얍복 나루의 씨름",
-    "text": "야곱이 얍복 나루에서 밤새 한 사람과 씨름하고 이스라엘이라는 이름을 받았으며, 그곳을 브니엘이라 불렀다. 이튿날 에서를 만나 화해했다.",
+    "text": "야곱이 얍복 나루에서 밤새 한 사람과 씨름하고 이스라엘이라는 이름을 받았으며, 그곳을 브니엘이라 불렀다. 이튿날 에서를 만나 화해했다. 이십 년 전 야곱을 죽이려 했던 에서와 다시 만나기 직전의 밤이었다. 브니엘은 ‘하나님의 얼굴’이라는 뜻이고, 러셀 엠 넬슨 회장은 이스라엘이라는 이름을 ‘하나님이 승리하시게 하다’라는 뜻으로 풀이했다. 이 이름은 뒤에 그의 후손이 세운 나라의 이름이 되었다.",
     "refs": [
       "창 32:22–32",
       "창 33:1–4"
@@ -676,6 +748,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 33장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 창세기 24~33장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/09-genesis-24-33?lang=kor"
       }
     ]
   },
@@ -689,7 +765,7 @@
     ],
     "circa": true,
     "title": "세겜 땅을 삼",
-    "text": "야곱이 세겜 성읍 앞에 장막을 치고 그 땅을 사서 제단을 쌓았다.",
+    "text": "야곱이 세겜 성읍 앞에 장막을 치고 그 땅을 사서 제단을 쌓았다. 세겜은 에발 산과 그리심 산 가까이의 아름다운 평지에 있던 성읍이다. 야곱은 제단을 ‘하나님, 이스라엘의 하나님’이라는 뜻의 엘엘로헤이스라엘이라 불렀다. 훗날 예수님이 사마리아 여인과 이야기하신 야곱의 우물도 옛 세겜 근처이며, 같은 이름의 우물이 지금도 남아 있다.",
     "refs": [
       "창 33:18–20"
     ],
@@ -697,6 +773,18 @@
       {
         "label": "교회 · 복음 자료실: 창세기 33장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/33?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Shechem",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shechem?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): El-elohe-Israel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/el-elohe-israel?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jacob’s Well",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jacobs-well?lang=eng"
       }
     ]
   },
@@ -710,7 +798,7 @@
     ],
     "circa": true,
     "title": "벧엘로 다시 올라감",
-    "text": "야곱이 벧엘로 올라가 제단을 쌓았고, 하나님이 그곳에서 다시 나타나셨다.",
+    "text": "야곱이 벧엘로 올라가 제단을 쌓았고, 하나님이 그곳에서 다시 나타나셨다. 야곱은 이때 그곳을 ‘벧엘의 하나님’이라는 뜻의 엘벧엘이라 불렀다. 벧엘은 사무엘 시대에도 거룩한 곳이었으나, 뒤에 여로보암이 송아지 숭배를 위해 고른 장소 가운데 하나가 되었다.",
     "refs": [
       "창 35:1–15"
     ],
@@ -718,6 +806,14 @@
       {
         "label": "교회 · 복음 자료실: 창세기 35장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): El-bethel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/el-bethel?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Bethel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethel?lang=eng"
       }
     ]
   },
@@ -731,7 +827,7 @@
     ],
     "circa": true,
     "title": "헤브론에서 이삭이 죽음",
-    "text": "야곱이 마므레 곧 헤브론에서 아버지 이삭을 만났고, 이삭이 죽자 에서와 야곱이 장사했다.",
+    "text": "야곱이 마므레 곧 헤브론에서 아버지 이삭을 만났고, 이삭이 죽자 에서와 야곱이 장사했다. 이삭이 묻힌 곳은 아브라함이 사 둔 막벨라의 밭과 굴이었다. 사라와 아브라함이 먼저 이곳에 묻혔고, 이삭과 리브가와 레아에 이어 야곱도 이곳에 장사되었다. 전통적으로 그 자리로 알려진 곳에는 지금 이슬람 사원이 서 있다.",
     "refs": [
       "창 35:27–29"
     ],
@@ -739,6 +835,10 @@
       {
         "label": "교회 · 복음 자료실: 창세기 35장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/35?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Machpelah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/machpelah?lang=eng"
       }
     ]
   },
@@ -777,7 +877,7 @@
     ],
     "circa": true,
     "title": "세겜에서 형들을 찾음",
-    "text": "요셉이 세겜에 이르렀으나 형들이 도단으로 갔다는 말을 들었다.",
+    "text": "요셉이 세겜에 이르렀으나 형들이 도단으로 갔다는 말을 들었다. 형들이 옮겨 간 도단은 사마리아에서 북쪽으로 약 16킬로미터 떨어진, 좋은 목초지로 이름난 곳이었다. 세겜은 아버지 야곱이 땅을 사 둔 곳이며, 훗날 요셉의 뼈가 이곳에 묻혔다.",
     "refs": [
       "창 37:14–17"
     ],
@@ -785,6 +885,14 @@
       {
         "label": "교회 · 복음 자료실: 창세기 37장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/37?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dothan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dothan?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Shechem",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shechem?lang=eng"
       }
     ]
   },
@@ -934,7 +1042,7 @@
     ],
     "circa": true,
     "title": "숙곳에서 에담으로",
-    "text": "이스라엘 자손이 숙곳을 떠나 광야 끝 에담에 진을 쳤다.",
+    "text": "이스라엘 자손이 숙곳을 떠나 광야 끝 에담에 진을 쳤다. 숙곳은 ‘초막’이라는 뜻으로, 이스라엘이 애굽을 떠나 처음 진을 친 곳이다. 이 여정에서 백성을 이끈 구름 기둥과 불 기둥은 여호와의 임재를 상징했다. 구름이 움직이면 백성도 따라 움직였고, 밤에는 불 기둥의 빛이 갈 길을 알려 주었다.",
     "refs": [
       "출 13:20–22"
     ],
@@ -942,6 +1050,14 @@
       {
         "label": "교회 · 복음 자료실: 출애굽기 13장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/13?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Succoth",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/succoth?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 14~18장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/14-exodus-14-18?lang=kor"
       }
     ]
   },
@@ -985,7 +1101,7 @@
     ],
     "circa": true,
     "title": "마라의 쓴 물",
-    "text": "백성이 마라에 이르러 쓴 물을 마실 수 없었으나, 쓴 물이 단 물로 변했다.",
+    "text": "백성이 마라에 이르러 쓴 물을 마실 수 없었으나, 쓴 물이 단 물로 변했다. 물이 달라진 것은 모세가 주님의 명에 따라 나무를 물에 던진 뒤였다. 경전 도움말은 이 나무가 삶의 쓰라림을 없애고 우리를 치유하시는 예수 그리스도를 떠올리게 한다고 설명한다. 이 기적 뒤에 주님께서는 “나는 너희를 치료하는 여호와”라고 선언하셨다.",
     "refs": [
       "출 15:22–25"
     ],
@@ -993,6 +1109,10 @@
       {
         "label": "교회 · 복음 자료실: 출애굽기 15장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 14~18장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/14-exodus-14-18?lang=kor"
       }
     ]
   },
@@ -1006,7 +1126,7 @@
     ],
     "circa": true,
     "title": "엘림의 샘과 종려나무",
-    "text": "이스라엘이 엘림에 이르러 물 샘 열둘과 종려나무 칠십 그루 곁에 진을 쳤다.",
+    "text": "이스라엘이 엘림에 이르러 물 샘 열둘과 종려나무 칠십 그루 곁에 진을 쳤다. 성경 사전은 이스라엘이 마라와 엘림을 거쳐 남쪽으로 내려가 신 광야에 이르렀고, 그곳에서 처음으로 만나를 먹었다고 설명한다. 다만 광야 여정의 정확한 경로는 아직 확정할 수 없다고 덧붙인다.",
     "refs": [
       "출 15:27"
     ],
@@ -1014,6 +1134,10 @@
       {
         "label": "교회 · 복음 자료실: 출애굽기 15장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/15?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Wilderness of the Exodus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
       }
     ]
   },
@@ -1107,7 +1231,7 @@
     ],
     "circa": true,
     "title": "에돔을 돌아감",
-    "text": "모세가 가데스에서 에돔 왕에게 사자를 보내 땅을 지나가게 해 달라고 청했으나 에돔이 허락하지 않았다. 이스라엘은 에돔 땅을 돌아서 갔다.",
+    "text": "모세가 가데스에서 에돔 왕에게 사자를 보내 땅을 지나가게 해 달라고 청했으나 에돔이 허락하지 않았다. 이스라엘은 에돔 땅을 돌아서 갔다. 에돔은 ‘붉다’는 뜻으로 에서의 다른 이름이며, 그의 후손이 살던 사해 남쪽 땅도 그렇게 불렸다. 에돔 사람은 이스라엘과 혈연이 있고 히브리어와 아주 비슷한 말을 썼지만, 두 민족 사이에는 미움이 깊었고 전쟁이 끊이지 않았다.",
     "refs": [
       "민 20:14–21"
     ],
@@ -1115,6 +1239,10 @@
       {
         "label": "교회 · 복음 자료실: 민수기 20장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/20?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Edom",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/edom?lang=eng"
       }
     ]
   },
@@ -1128,7 +1256,7 @@
     ],
     "circa": true,
     "title": "아모리 왕 시혼을 이김",
-    "text": "이스라엘이 아모리 왕 시혼에게 통과를 청했으나 거절당했고, 싸움에서 이겨 헤스본을 비롯한 아모리 성읍들을 차지했다.",
+    "text": "이스라엘이 아모리 왕 시혼에게 통과를 청했으나 거절당했고, 싸움에서 이겨 헤스본을 비롯한 아모리 성읍들을 차지했다. 헤스본은 시혼의 수도였으며, 시혼은 그에 앞서 모압 사람들을 몰아내고 그 땅을 차지한 왕이었다. 이스라엘은 이어 바산 왕 옥까지 이겨 요단 강 동쪽의 목초지를 얻었다.",
     "refs": [
       "민 21:21–26"
     ],
@@ -1136,6 +1264,14 @@
       {
         "label": "교회 · 복음 자료실: 민수기 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Wilderness of the Exodus",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/wilderness-of-the-exodus?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sihon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sihon?lang=eng"
       }
     ]
   },
@@ -1149,7 +1285,7 @@
     ],
     "circa": true,
     "title": "모압 평지의 싯딤",
-    "text": "이스라엘 자손이 요단 건너 여리고 맞은편 모압 평지에 진을 쳤고, 싯딤에 머물렀다.",
+    "text": "이스라엘 자손이 요단 건너 여리고 맞은편 모압 평지에 진을 쳤고, 싯딤에 머물렀다. 싯딤은 ‘아카시아 나무들’이라는 뜻으로, 이스라엘이 요단 강을 건너기 전에 진을 친 곳이다. 민수기 22~36장의 사건들은 약속의 땅 바로 바깥인 이 모압 평지에서 일어났다. 모압 왕 발락은 발람에게 이스라엘을 저주해 달라고 거듭 청했지만 발람은 도리어 축복을 선언했다.",
     "refs": [
       "민 22:1",
       "민 25:1"
@@ -1162,6 +1298,14 @@
       {
         "label": "교회 · 복음 자료실: 민수기 25장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/num/25?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Shittim",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shittim?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 민수기 11~14장; 20~24장; 27장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/17-numbers-11-14-20-24-27?lang=kor"
       }
     ]
   },
@@ -1223,7 +1367,7 @@
     ],
     "circa": true,
     "title": "요단을 건너 길갈에 진침",
-    "text": "이스라엘 백성이 요단 강을 마른 땅으로 건넜고, 여리고 동쪽 길갈에 진을 쳐 요단에서 가져온 열두 돌을 세웠다.",
+    "text": "이스라엘 백성이 요단 강을 마른 땅으로 건넜고, 여리고 동쪽 길갈에 진을 쳐 요단에서 가져온 열두 돌을 세웠다. 길갈은 ‘바퀴’ 또는 ‘돌로 이룬 원’이라는 뜻으로, 이 열두 돌은 요단 강이 갈라진 일을 기념했다. 경전 도움말은 여호수아라는 이름이 ‘여호와는 구원이시다’라는 뜻으로 예수라는 이름과 뿌리가 같다고 설명한다. 수 세기 뒤 예수 그리스도께서는 이 강에서 침례를 받으셨다.",
     "refs": [
       "수 3:14–17",
       "수 4:19–20"
@@ -1236,6 +1380,14 @@
       {
         "label": "교회 · 복음 자료실: 여호수아 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/4?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gilgal",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilgal?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 여호수아 1~8장; 23~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/19-joshua-1-8-23-24?lang=kor"
       }
     ]
   },
@@ -1305,7 +1457,7 @@
     ],
     "circa": true,
     "title": "에발 산의 제단과 율법",
-    "text": "아이를 점령한 뒤 여호수아가 에발 산에 제단을 쌓고 모세의 율법을 돌에 기록하여 온 백성 앞에서 읽었다. 백성은 에발 산과 그리심 산 앞에 나뉘어 섰다(수 8:33).",
+    "text": "아이를 점령한 뒤 여호수아가 에발 산에 제단을 쌓고 모세의 율법을 돌에 기록하여 온 백성 앞에서 읽었다. 백성은 에발 산과 그리심 산 앞에 나뉘어 섰다(수 8:33). 두 산 사이 골짜기에는 세겜이 있었고, 레위인들이 언약궤를 들고 그 골짜기에 섰다. 여호수아가 축복을 가져오는 행위와 저주를 낳는 행위를 열거하자 백성은 “아멘”이라고 답했다. 경전 도움말은 이를 약속의 땅에서 이스라엘이 성약을 새롭게 한 의식으로 설명한다.",
     "refs": [
       "수 8:30–35"
     ],
@@ -1313,6 +1465,10 @@
       {
         "label": "교회 · 복음 자료실: 여호수아 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 여호수아 1~8장; 23~24장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/19-joshua-1-8-23-24?lang=kor"
       }
     ]
   },
@@ -1359,7 +1515,7 @@
     ],
     "circa": true,
     "title": "하솔의 패배",
-    "text": "하솔 왕 야빈이 북쪽 왕들을 모아 맞섰으나 여호수아가 메롬 물가에서 이기고 하솔을 불살랐다.",
+    "text": "하솔 왕 야빈이 북쪽 왕들을 모아 맞섰으나 여호수아가 메롬 물가에서 이기고 하솔을 불살랐다. 여호수아 11장은 하솔을 “본래 그 모든 나라의 머리”였던 성읍으로 소개한다. 북쪽 왕들은 해변의 모래처럼 많은 군대와 수많은 말과 병거를 이끌고 나왔다. 산 위에 세운 다른 성읍들은 그대로 두었고, 이때 불탄 성읍은 하솔뿐이었다.",
     "refs": [
       "수 11:1–13"
     ],
@@ -1380,7 +1536,7 @@
     ],
     "circa": true,
     "title": "실로에 회막을 세움",
-    "text": "이스라엘 회중이 실로에 모여 회막을 세웠고, 남은 땅을 제비 뽑아 나누었다.",
+    "text": "이스라엘 회중이 실로에 모여 회막을 세웠고, 남은 땅을 제비 뽑아 나누었다. 실로는 벧엘에서 북쪽으로 약 15킬로미터 떨어진 에브라임 지파의 성읍이었다. 성경 사전은 광야에서 옮겨 다니던 성막이 가나안 정복 뒤 이곳에 자리 잡았고, 실로가 에벤에셀 싸움에서 언약궤를 잃을 때까지 이스라엘의 종교 중심지였다고 설명한다.",
     "refs": [
       "수 18:1–10"
     ],
@@ -1388,6 +1544,14 @@
       {
         "label": "교회 · 복음 자료실: 여호수아 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/josh/18?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Shiloh",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shiloh?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Tabernacle",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/tabernacle?lang=eng"
       }
     ]
   },
@@ -1401,7 +1565,7 @@
     ],
     "circa": true,
     "title": "디셉 사람 엘리야",
-    "text": "길르앗에 사는 디셉 사람 엘리야가 아합 왕에게 나타나 이스라엘에 가뭄이 들 것을 알렸다.",
+    "text": "길르앗에 사는 디셉 사람 엘리야가 아합 왕에게 나타나 이스라엘에 가뭄이 들 것을 알렸다. 엘리야라는 이름은 ‘여호와는 나의 하나님’이라는 뜻이다. 성경 사전은 ‘디셉 사람’이라는 말이 나온 곳을 알 수 없어 그 뜻이 불확실하다고 하며, 길르앗을 요단 강 동쪽의 거칠고 아름다운 산지로 소개한다. 당시 북왕국 백성은 아합과 이세벨의 영향으로 여호와 예배를 거의 버리고 페니키아의 신 바알을 섬기고 있었다.",
     "refs": [
       "왕상 17:1"
     ],
@@ -1409,6 +1573,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elijah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elijah?lang=eng"
       }
     ]
   },
@@ -1422,7 +1590,7 @@
     ],
     "circa": true,
     "title": "그릿 시냇가에 숨음",
-    "text": "엘리야가 요단 앞 그릿 시냇가에 숨어 시냇물을 마셨고, 까마귀들이 아침저녁으로 떡과 고기를 가져다주었다.",
+    "text": "엘리야가 요단 앞 그릿 시냇가에 숨어 시냇물을 마셨고, 까마귀들이 아침저녁으로 떡과 고기를 가져다주었다. 경전 안내서에 따르면 엘리야는 삼 년 반 동안 비가 내리는 것을 막았다. 성경 사전은 이런 기적들이 보여 주듯 엘리야의 권능은 신권의 인봉 권세라고 설명한다. 그는 1836년 커틀랜드 성전에 나타나 조셉 스미스와 올리버 카우드리에게 그 열쇠를 부여했다.",
     "refs": [
       "왕상 17:2–7"
     ],
@@ -1430,6 +1598,14 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 엘리야",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elijah?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elijah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elijah?lang=eng"
       }
     ]
   },
@@ -1443,7 +1619,7 @@
     ],
     "circa": true,
     "title": "사르밧의 과부",
-    "text": "엘리야가 시돈에 속한 사르밧의 과부 집에 머물렀고, 과부의 아들이 죽자 엘리야가 기도하여 아이가 살아났다.",
+    "text": "엘리야가 시돈에 속한 사르밧의 과부 집에 머물렀고, 과부의 아들이 죽자 엘리야가 기도하여 아이가 살아났다. 사르밧은 바알을 비롯한 거짓 신들을 섬기던 페니키아의 도시였다. 과부는 이스라엘 사람이 아니었지만 여호와와 그분의 선지자를 믿는 큰 신앙을 보였다. 훗날 예수님은 자신을 믿지 않는 사람들을 꾸짖으며 이 과부의 모범을 말씀하셨다.",
     "refs": [
       "왕상 17:8–24"
     ],
@@ -1451,6 +1627,10 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/17?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/25-1-kings-12-13-17-22?lang=kor"
       }
     ],
     "videos": [
@@ -1471,7 +1651,7 @@
     ],
     "circa": true,
     "title": "갈멜 산의 대결",
-    "text": "엘리야가 아합의 요청으로 바알 선지자들과 갈멜 산에서 맞섰고, 여호와께서 불로 응답하셨다.",
+    "text": "엘리야는 아합에게 바알의 선지자들을 갈멜 산으로 모으게 하고 그들과 맞섰으며, 여호와께서 불로 응답하셨다. 갈멜은 팔레스타인 해안에서 유일하게 곶을 이루는, 높이 약 530미터의 산이다. 바알은 번개와 비를 맡았다는 가나안의 폭풍의 신이었지만 그 제사장들이 불러도 불은 내리지 않았다. 여호와께서 내리신 불은 가뭄으로 귀해진 물에 흠뻑 젖은 제물과 제단까지 태웠다.",
     "refs": [
       "왕상 18:17–40"
     ],
@@ -1479,6 +1659,14 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Carmel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/carmel?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/25-1-kings-12-13-17-22?lang=kor"
       }
     ]
   },
@@ -1492,7 +1680,7 @@
     ],
     "circa": true,
     "title": "이스르엘로 달려감",
-    "text": "갈멜 산의 일이 있은 뒤 큰 비가 내리자 엘리야가 허리를 동이고 아합의 마차보다 앞서 이스르엘로 달려갔다.",
+    "text": "갈멜 산의 일이 있은 뒤 큰 비가 내리자 엘리야가 허리를 동이고 아합의 마차보다 앞서 이스르엘로 달려갔다. 이스르엘은 평야에서 솟은 언덕 위의 성읍으로, 아합이 수도로 삼은 곳이다. 이 큰 비로 가뭄이 그쳤고, 경전 도움말은 이 일이 자연을 다스리시는 여호와의 권능을 더욱 분명히 보여 주었다고 설명한다. 아합의 집안이 무너진 뒤 이스르엘은 더 이상 중요한 곳이 아니었다.",
     "refs": [
       "왕상 18:41–46"
     ],
@@ -1500,6 +1688,14 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 18장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/18?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jezreel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jezreel?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/25-1-kings-12-13-17-22?lang=kor"
       }
     ]
   },
@@ -1513,7 +1709,7 @@
     ],
     "circa": true,
     "title": "브엘세바로 피함",
-    "text": "이세벨의 위협을 들은 엘리야가 목숨을 건지려 유다 브엘세바로 가서 사환을 남겨 두고 광야로 들어갔다. 이세벨은 사신을 엘리야에게 보내어 “내가 내일 이맘때에는 반드시 네 생명을 저 사람들 중 한 사람의 생명과 같게 하리라”라고 했다(왕상 19:2).",
+    "text": "이세벨의 위협을 들은 엘리야가 목숨을 건지려 유다 브엘세바로 가서 사환을 남겨 두고 광야로 들어갔다. 이세벨은 사신을 엘리야에게 보내어 “내가 내일 이맘때에는 반드시 네 생명을 저 사람들 중 한 사람의 생명과 같게 하리라”라고 했다(왕상 19:2). 브엘세바는 이스라엘의 남쪽 끝으로 여겨지던 곳이다. 『와서 나를 따르라』는 갈멜 산의 기적이 엘리야의 사명을 더 쉽게 만들지는 못했으며, 그가 광야에서 외로움과 좌절감과 싸웠다고 설명한다. 이스라엘 땅에서 도망한 그는 여러 날을 여행하여 마침내 호렙 산, 곧 시내 산에 이르렀다.",
     "refs": [
       "왕상 19:1–4"
     ],
@@ -1521,6 +1717,18 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Beersheba",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/27?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/25-1-kings-12-13-17-22?lang=kor"
       }
     ]
   },
@@ -1534,7 +1742,7 @@
     ],
     "circa": true,
     "title": "호렙 산의 세미한 소리",
-    "text": "엘리야가 사십 주야를 걸어 하나님의 산 호렙에 이르러 굴에 머물렀다. 큰 바람과 지진과 불이 지난 뒤 세미한 소리가 들렸다.",
+    "text": "엘리야가 사십 주야를 걸어 하나님의 산 호렙에 이르러 굴에 머물렀다. 큰 바람과 지진과 불이 지난 뒤 세미한 소리가 들렸다. 호렙 산은 시내 산의 다른 이름으로, 주님께서 모세에게 율법과 십계명을 주신 곳이다. 경전 도움말은 주님께서 바알의 제사장들 앞에서 극적으로 자신을 나타내신 일과 이곳에서 세미한 소리로 말씀하신 일이 뚜렷이 대조된다고 설명한다. 현대의 선지자들은 주님께서 부드러운 방법으로 소통하시는 것이 훨씬 일반적이라고 강조했다.",
     "refs": [
       "왕상 19:8–13"
     ],
@@ -1542,6 +1750,14 @@
       {
         "label": "교회 · 복음 자료실: 열왕기상 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-kgs/19?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 구약전서 시대의 지리",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/000-intro/004-old-testament-geography?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기상 12~13장; 17~22장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/25-1-kings-12-13-17-22?lang=kor"
       }
     ]
   },
@@ -1591,14 +1807,23 @@
     ],
     "at": "왕하 25:8",
     "title": "예루살렘의 함락",
-    "text": "바벨론 왕 느부갓네살의 군대가 예루살렘을 점령하여 성전과 성벽을 허물었고, 남은 백성은 바벨론으로 끌려갔다.",
+    "text": "바벨론 왕 느부갓네살의 군대가 예루살렘을 점령하여 성전과 왕궁을 불사르고 성벽을 헐었다. 남은 백성은 바벨론으로 사로잡혀 갔고, 그 땅의 비천한 자들은 남아 포도원을 다스리는 자와 농부가 되었다(왕하 25:9–12). 이 멸망은 시드기야 왕의 반란에 바벨론이 대응한 결과였다. 성경에는 시드기야의 아들들이 죽임을 당했다고 나오지만, 몰몬경은 그중 뮬레크가 살아남아 탈출했다고 전한다. 리하이도 예루살렘이 파괴되기 전에 가족과 함께 떠나라는 주님의 경고를 받았다.",
     "refs": [
-      "왕하 25:1–12"
+      "왕하 25:1–12",
+      "애 1:1–3"
     ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 열왕기하 25장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기하 16~25장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/27-2-kings-16-25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 예레미야애가 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/lam/1?lang=kor"
       }
     ],
     "videos": [
@@ -1666,10 +1891,11 @@
     ],
     "circa": true,
     "title": "바벨론의 유다 포로",
-    "text": "예루살렘에서 끌려온 유다 사람들이 바벨론에서 포로로 살았다.",
+    "text": "예루살렘에서 끌려온 유다 사람들이 바벨론에서 포로로 살았다. 바벨론은 오늘날 이라크 남부에 해당하는 바빌로니아의 수도였다. 유배는 예루살렘이 파괴되기 전에 이미 시작되어, 주전 598년경 유다가 전쟁을 일으킬 수 없도록 많은 부자와 학자와 기술자가 먼저 끌려갔고 에스겔도 그 가운데 있었다. 경전에서 바벨론은 사악함과 세속적인 부패의 상징으로도 자주 쓰인다.",
     "refs": [
       "대하 36:17–21",
-      "왕하 25:11"
+      "왕하 25:11",
+      "시 137:1–6"
     ],
     "sources": [
       {
@@ -1679,6 +1905,14 @@
       {
         "label": "교회 · 복음 자료실: 열왕기하 25장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/25?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기하 16~25장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/27-2-kings-16-25?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 시편 137편",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ps/137?lang=kor"
       }
     ]
   },
@@ -1692,7 +1926,7 @@
     ],
     "circa": true,
     "title": "그발 강가의 에스겔",
-    "text": "에스겔이 그발 강가에 있던 포로들 가운데서 하나님의 환상을 보았다. 에스겔은 “델아빕에 이르러 그 사로잡힌 백성 곧 그발 강 가에 거주하는 자들에게 나아가 그 중에서 두려워 떨며 칠 일을 지내니라”라고 기록한다(겔 3:15).",
+    "text": "에스겔이 그발 강가에 있던 포로들 가운데서 하나님의 환상을 보았다. 에스겔은 “델아빕에 이르러 그 사로잡힌 백성 곧 그발 강 가에 거주하는 자들에게 나아가 그 중에서 두려워 떨며 칠 일을 지내니라”라고 기록한다(겔 3:15). 그발은 바벨론 북쪽에서 유브라데 강을 벗어나 남동쪽으로 약 100킬로미터를 흐르다 다시 합류하는 물길로, 그 둑에 유다에서 끌려온 포로가 많이 살았다. 경전 도움말은 제사장이던 에스겔이 이 시현으로, 백성이 유배된 땅에서도 주님께서 함께하실 수 있다는 확신을 얻었을 것이라고 설명한다.",
     "refs": [
       "겔 1:1–3",
       "겔 3:15"
@@ -1709,6 +1943,14 @@
       {
         "label": "BYU · RSC: Lund, \"Ezekiel: Prophet of Judgment, Prophet of Promise\" (영문)",
         "url": "https://rsc.byu.edu/isaiah-prophets/ezekiel-prophet-judgment-prophet-promise"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Chebar",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/chebar?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 에스겔 1~3장; 33~34장; 36~37장; 47장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/43-ezekiel-1-3-33-34-36-37?lang=kor"
       }
     ]
   },
@@ -1726,7 +1968,7 @@
     "circa": true,
     "at": "단 6:28",
     "title": "귀환을 허락한 고레스의 칙령",
-    "text": "바사 왕 고레스 원년에 유다 사람들이 예루살렘으로 돌아가 성전을 다시 짓도록 허락하는 칙령이 내려졌다. 칙령이 내려진 정확한 장소는 기록되지 않았다.",
+    "text": "바사 왕 고레스 원년에 유다 사람들이 예루살렘으로 돌아가 성전을 다시 짓도록 허락하는 칙령이 내려졌다. 칙령이 내려진 정확한 장소는 기록되지 않았다. 고레스는 바벨론을 정복한 바사 제국의 초대 왕으로, 유대인뿐 아니라 유배된 많은 백성이 고국으로 돌아가도록 허락했다. 경전 도움말은 그가 여호와를 따르는 사람은 아니었지만 그의 행동은 영감받은 것이었으며, 이사야와 예레미야의 오랜 예언을 성취했다고 설명한다.",
     "refs": [
       "스 1:1–4"
     ],
@@ -1734,6 +1976,10 @@
       {
         "label": "교회 · 복음 자료실: 에스라 1장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/1?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/29-ezra-1-3-7-nehemiah-2-4-6-8?lang=kor"
       }
     ]
   },
@@ -1747,7 +1993,7 @@
     ],
     "circa": true,
     "title": "성전 기초를 놓음",
-    "text": "돌아온 사람들이 스룹바벨과 함께 제단을 쌓고 성전의 기초를 놓았다.",
+    "text": "돌아온 사람들이 스룹바벨과 함께 제단을 쌓고 성전의 기초를 놓았다. 기초가 놓이자 사람들은 기뻐했지만, 솔로몬 성전을 기억하던 윗세대는 슬퍼 눈물을 흘렸다. 사마리아 사람들의 방해로 공사가 늦어져 성전은 주전 515년경에야 완공되었다. 바벨론이 빼앗아 간 성물이 많이 돌아왔지만 언약궤는 없어서 지성소는 비어 있었다.",
     "refs": [
       "스 3:1–13"
     ],
@@ -1755,6 +2001,10 @@
       {
         "label": "교회 · 복음 자료실: 에스라 3장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/29-ezra-1-3-7-nehemiah-2-4-6-8?lang=kor"
       }
     ]
   },
@@ -1768,7 +2018,7 @@
     ],
     "circa": true,
     "title": "에스라가 바벨론을 떠남",
-    "text": "에스라가 아닥사스다 왕의 허락을 받아 바벨론에서 예루살렘으로 올라갔다.",
+    "text": "에스라가 아닥사스다 왕의 허락을 받아 바벨론에서 예루살렘으로 올라갔다. 유배되었던 첫 무리가 예루살렘으로 돌아간 지 약 팔십 년 뒤의 일이었다. 에스라는 제사장이자 서기관이었는데, 그의 시대부터 서기관은 종종 율법을 가르치는 역할도 맡았다. 왕의 조서는 원하는 유대인은 누구나 그와 함께 가도록 허락했고, 에스라는 성전에 바칠 예물도 맡아 가져갔다.",
     "refs": [
       "스 7:1–9"
     ],
@@ -1776,6 +2026,14 @@
       {
         "label": "교회 · 복음 자료실: 에스라 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/29-ezra-1-3-7-nehemiah-2-4-6-8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ezra",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ezra?lang=eng"
       }
     ]
   },
@@ -1789,7 +2047,7 @@
     ],
     "circa": true,
     "title": "에스라가 예루살렘에 이름",
-    "text": "에스라 일행이 아하와 강가에서 출발한 지 몇 달 만에 예루살렘에 이르러 사흘 동안 머물렀다.",
+    "text": "에스라 일행이 아하와 강가에서 출발한 지 몇 달 만에 예루살렘에 이르러 사흘 동안 머물렀다. 훗날 예루살렘 성벽이 완성되자 에스라는 백성의 요청으로 율법책을 낭독했고, 레위인들이 그 뜻을 설명했다. 성경 사전은 그때까지 거의 제사장들만의 것이던 율법이 이로써 모든 유대인의 손에 닿게 되었다고 설명한다. 에스라의 개혁은 예수님 시대의 종교적 풍토에도 영향을 남겼다.",
     "refs": [
       "스 8:31–32"
     ],
@@ -1797,6 +2055,14 @@
       {
         "label": "교회 · 복음 자료실: 에스라 8장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ezra/8?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/29-ezra-1-3-7-nehemiah-2-4-6-8?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ezra",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ezra?lang=eng"
       }
     ]
   },
@@ -1835,7 +2101,7 @@
     ],
     "circa": true,
     "title": "수산 궁의 느헤미야",
-    "text": "수산 궁에 있던 느헤미야가 예루살렘 성벽이 무너졌다는 소식을 듣고 슬퍼했고, 아닥사스다 왕의 허락을 받아 예루살렘으로 가게 되었다.",
+    "text": "수산 궁에 있던 느헤미야가 예루살렘 성벽이 무너졌다는 소식을 듣고 슬퍼했고, 아닥사스다 왕의 허락을 받아 예루살렘으로 가게 되었다. 수산은 바사 제국의 수도로, 에스더 왕후가 살았던 곳이기도 하다. 느헤미야는 이 궁정에서 왕의 술 관원으로 있었다. 그가 예루살렘에 돌아가 이끈 성벽 재건은 단 52일 만에 끝났고, 경전 도움말은 적들조차 하나님께서 이루신 일로 인정할 수밖에 없었다고 설명한다.",
     "refs": [
       "느 1:1–4",
       "느 2:1–8"
@@ -1848,6 +2114,14 @@
       {
         "label": "교회 · 복음 자료실: 느헤미야 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/neh/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 구약전서 시대의 지리",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/000-intro/004-old-testament-geography?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 에스라 1장; 3~7장; 느헤미야 2장; 4~6장; 8장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/29-ezra-1-3-7-nehemiah-2-4-6-8?lang=kor"
       }
     ]
   },
@@ -1896,7 +2170,7 @@
     ],
     "circa": true,
     "title": "다윗이 기름부음을 받음",
-    "text": "사무엘이 베들레헴의 이새의 아들 다윗에게 기름을 부었다.",
+    "text": "사무엘이 베들레헴의 이새의 아들 다윗에게 기름을 부었다. 기름 부음은 선지자나 제사장이나 왕으로 성별됨을 상징하는 관습이었고, 올리브기름은 힘과 권능을 상징하는 뿔에 담아 옮기곤 했다. 메시야라는 칭호도 ‘기름 부음을 받은 자’라는 뜻이다. 경전 도움말은 다윗이 이렇게 장차 자신의 후손으로 오실 예수 그리스도의 전조가 되었다고 설명한다.",
     "refs": [
       "삼상 16:1–13"
     ],
@@ -1904,6 +2178,10 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 16장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/16?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 8~10장; 13장; 15~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/22-1-samuel-8-10-13-15-16?lang=kor"
       }
     ]
   },
@@ -1917,7 +2195,7 @@
     ],
     "circa": true,
     "title": "다윗과 골리앗",
-    "text": "블레셋이 소고와 아세가 사이에 진을 쳤을 때 다윗이 블레셋의 골리앗과 맞서 그를 쓰러뜨렸다.",
+    "text": "블레셋이 소고와 아세가 사이에 진을 쳤을 때 다윗이 블레셋의 골리앗과 맞서 그를 쓰러뜨렸다. 두 사람이 싸운 엘라 골짜기는 블레셋 땅과 유다 산지 사이에 있다. 고대에는 전면전 대신 양쪽 대표 한 사람씩이 싸워 희생을 줄이는 관행이 있었다. 물매는 목자와 군인이 흔히 쓰던 무기로, 능숙한 사람은 상당한 거리에서도 돌을 정확히 던질 수 있었다.",
     "refs": [
       "삼상 17:1–3",
       "삼상 17:48–51"
@@ -1926,6 +2204,14 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 17장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/17?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elah, Valley of",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elah-valley-of?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/23-1-samuel-17-18-24-26-2-samuel-5-7?lang=kor"
       }
     ]
   },
@@ -1939,7 +2225,7 @@
     ],
     "circa": true,
     "title": "길보아 산의 사울",
-    "text": "이스라엘이 블레셋과 싸우다 패하여 사울과 그의 아들들이 길보아 산에서 죽었다.",
+    "text": "이스라엘이 블레셋과 싸우다 패하여 사울과 그의 아들들이 길보아 산에서 죽었다. 길보아는 ‘솟아오르는 샘’이라는 뜻으로, 갈릴리 남부 에스드렐론 평야, 곧 이스르엘 평야의 남동쪽 경계를 이루는 산줄기이며 사철 마르지 않는 샘이 많다. 사울과 세 아들의 시신은 요단 강에서 약 5킬로미터 떨어진 벧산의 성벽에 매달렸다.",
     "refs": [
       "삼상 31:1–6"
     ],
@@ -1947,6 +2233,18 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 31장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/31?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gilboa",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilboa?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jezreel",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jezreel?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Beth-shan or Beth-shean",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beth-shan?lang=eng"
       }
     ]
   },
@@ -1960,7 +2258,7 @@
     ],
     "circa": true,
     "title": "헤브론의 다윗 왕",
-    "text": "다윗이 헤브론에서 유다의 왕이 되었고, 훗날 이스라엘 모든 지파의 장로들이 헤브론으로 와 그를 왕으로 세웠다.",
+    "text": "다윗이 헤브론에서 유다의 왕이 되었고, 훗날 이스라엘 모든 지파의 장로들이 헤브론으로 와 그를 왕으로 세웠다. 헤브론은 유다의 옛 성읍으로, 아브라함과 그의 가족이 묻힌 곳이자 레위인의 성읍이며 여섯 도피성 가운데 하나였다. 다윗은 통치 초기에 이곳을 수도로 삼았고, 뒤에는 중립적인 위치에 있고 방어하기 쉬운 예루살렘을 수도로 택했다.",
     "refs": [
       "삼하 2:1–4",
       "삼하 5:1–5"
@@ -1973,6 +2271,18 @@
       {
         "label": "교회 · 복음 자료실: 사무엘하 5장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-sam/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 헤브론",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hebron?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Hebron",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hebron?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/23-1-samuel-17-18-24-26-2-samuel-5-7?lang=kor"
       }
     ]
   },
@@ -1986,7 +2296,7 @@
     ],
     "circa": true,
     "title": "다윗 성이 된 시온 산성",
-    "text": "다윗이 예루살렘의 시온 산성을 점령하고 다윗 성이라 불렀다.",
+    "text": "다윗이 예루살렘의 시온 산성을 점령하고 다윗 성이라 불렀다. 경전 도움말은 다윗이 이곳을 수도로 고른 데에 중립적인 위치, 가까운 천연자원, 깊은 골짜기로 둘러싸여 방어하기 쉬운 높은 지형 등이 작용한 것으로 본다. 예루살렘은 멜기세덱이 다스린 옛 도시 살렘과 같은 곳일 가능성이 높다. 훗날 예수 그리스도의 속죄와 부활이 이 도시에서 이루어졌다.",
     "refs": [
       "삼하 5:6–9"
     ],
@@ -2002,6 +2312,10 @@
       {
         "label": "BYU · RSC: Griffin, \"Jerusalem, the Holy City: A Virtual Tour of the City in the New Testament Period\" (영문)",
         "url": "https://rsc.byu.edu/new-testament-history-culture-society/jerusalem-holy-city"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/23-1-samuel-17-18-24-26-2-samuel-5-7?lang=kor"
       }
     ]
   },
@@ -2044,7 +2358,7 @@
     ],
     "circa": true,
     "title": "솔로몬이 성전을 짓기 시작함",
-    "text": "솔로몬이 예루살렘 모리아 산에 여호와의 성전을 짓기 시작했다. 열왕기상은 성전의 길이와 너비와 높이, 백향목으로 덮은 내부와 지성소를 자세히 적고, 솔로몬이 칠 년 동안 성전을 건축하였다고 기록한다(왕상 6:2–38).",
+    "text": "솔로몬이 예루살렘 모리아 산에 여호와의 성전을 짓기 시작했다. 열왕기상은 성전의 길이와 너비와 높이, 백향목으로 덮은 내부와 지성소를 자세히 적고, 솔로몬이 칠 년 동안 성전을 건축하였다고 기록한다(왕상 6:2–38). 성전은 광야의 성막을 본떠 짓되 각 부분의 치수를 정확히 두 배로 했고, 금과 은과 목재 같은 재료는 다윗이 미리 모아 두었다. 성경 사전은 성전 본체가 오늘날의 교회 건물보다 작았던 까닭을, 제사장들만 안에 들어가고 예배하는 사람들은 밖에 머물렀기 때문이라고 설명한다.",
     "refs": [
       "대하 3:1–2",
       "왕상 6:1–38"
@@ -2061,6 +2375,14 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘하 11~12장; 열왕기상 3장; 6~9장; 11장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/26?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘하 11~12장; 열왕기상 3장; 6~9장; 11장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/24-2-samuel-11-12-1-kings-3-6-9-11?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Temple of Solomon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/temple-of-solomon?lang=eng"
       }
     ]
   },
@@ -2074,7 +2396,7 @@
     ],
     "circa": true,
     "title": "가드헤벨의 선지자 요나",
-    "text": "열왕기하는 선지자 요나를 가드헤벨 사람 아밋대의 아들로 소개한다.",
+    "text": "열왕기하는 선지자 요나를 가드헤벨 사람 아밋대의 아들로 소개한다. 가드헤벨은 북쪽 스불론 지파의 땅에 있었다. 요나가 부름받은 니느웨는 이곳에서 800킬로미터 이상 떨어져 있었고, 그가 달아나려 한 다시스는 반대 방향이었다. 훗날 예수 그리스도께서는 물고기 배 속에 있었던 요나의 경험을 자신의 죽음과 매장과 부활의 표징으로 말씀하셨다.",
     "refs": [
       "왕하 14:25"
     ],
@@ -2082,6 +2404,14 @@
       {
         "label": "교회 · 복음 자료실: 열왕기하 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/14?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jonah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jonah?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 아모스; 오바댜; 요나",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/46-amos-obadiah-jonah?lang=kor"
       }
     ]
   },
@@ -2172,7 +2502,7 @@
     "year": null,
     "period": "judges",
     "title": "언약궤를 실로에서 가져옴",
-    "text": "블레셋과의 첫 싸움에서 지자 이스라엘 장로들은 실로에 사람을 보내 언약궤를 진영으로 가져왔다. 엘리의 두 아들 홉니와 비느하스가 궤와 함께 왔다.",
+    "text": "블레셋과의 첫 싸움에서 지자 이스라엘 장로들은 실로에 사람을 보내 언약궤를 진영으로 가져왔다. 엘리의 두 아들 홉니와 비느하스가 궤와 함께 왔다. 언약궤는 주님의 임재를 상징했고 보통 성막의 지성소에 두었다. 경전 도움말은 이때 이스라엘이 주님보다 언약궤 자체를 믿었을 수도 있다고 설명한다. 이스라엘은 이 싸움에서도 져서 궤를 빼앗겼고, 홉니와 비느하스는 죽임을 당했다.",
     "refs": [
       "삼상 4:3–4"
     ],
@@ -2184,6 +2514,10 @@
       {
         "label": "교회 · 경전 안내서: 언약궤",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/ark-of-the-covenant?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
       }
     ]
   },
@@ -2194,7 +2528,7 @@
     "year": null,
     "period": "judges",
     "title": "아벡과 에벤에셀의 싸움",
-    "text": "이스라엘은 에벤에셀 곁에, 블레셋 사람들은 아벡에 진을 쳤다. 첫 싸움에서 이스라엘 군사 사천 명 가량이 죽었다.",
+    "text": "이스라엘은 에벤에셀 곁에, 블레셋 사람들은 아벡에 진을 쳤다. 첫 싸움에서 이스라엘 군사 사천 명 가량이 죽었다. 에벤에셀은 ‘도움의 돌’이라는 뜻으로, 훗날 사무엘이 블레셋 사람들을 물리친 뒤 주님을 기억하려고 세운 돌의 이름이다. 성경 사전은 그 승리에 앞서 이곳에서 두 번 패했으며, 패배를 전하는 기사가 나중에 붙은 이름을 미리 쓰고 있다고 설명한다.",
     "refs": [
       "삼상 4:1–2"
     ],
@@ -2202,6 +2536,14 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ebenezer",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ebenezer?lang=eng"
       }
     ]
   },
@@ -2212,7 +2554,7 @@
     "year": null,
     "period": "judges",
     "title": "언약궤를 빼앗김",
-    "text": "언약궤가 진영에 들어왔으나 이스라엘은 다시 패했고 하나님의 궤를 빼앗겼으며 홉니와 비느하스가 죽었다. 이 소식을 들은 엘리는 실로에서 의자에서 넘어져 죽었다. 블레셋 사람들은 궤를 에벤에셀에서 아스돗으로 가져갔다.",
+    "text": "언약궤가 진영에 들어왔으나 이스라엘은 다시 패했고 하나님의 궤를 빼앗겼으며 홉니와 비느하스가 죽었다. 이 소식을 들은 엘리는 실로에서 의자에서 넘어져 죽었다. 블레셋 사람들은 궤를 에벤에셀에서 아스돗으로 가져갔다. 경전 도움말은 언약궤가 주님의 임재하심을 상징했으며, “그것으로 우리를 … 구원하게 하자”라는 장로들의 말은 이스라엘이 주님보다 궤 자체를 믿었을 수도 있음을 암시한다고 설명한다. 이 일로 엘리의 집안을 두고 사무엘이 전한 예언이 이루어졌다.",
     "refs": [
       "삼상 4:5–18",
       "삼상 5:1"
@@ -2229,6 +2571,10 @@
       {
         "label": "교회 · 성경 사전(영문): Ebenezer",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ebenezer?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
       }
     ]
   },
@@ -2239,7 +2585,7 @@
     "year": null,
     "period": "judges",
     "title": "아스돗의 다곤 신전",
-    "text": "블레셋 사람들은 궤를 아스돗 다곤의 신전에 두었다. 다곤 상이 두 번이나 궤 앞에 엎드러졌고, 아스돗 사람들은 독한 종기의 재앙을 당했다.",
+    "text": "블레셋 사람들은 궤를 아스돗 다곤의 신전에 두었다. 다곤 상이 두 번이나 궤 앞에 엎드러졌고, 아스돗 사람들은 독한 종기의 재앙을 당했다. 경전 도움말은 블레셋 사람들이 다곤 덕분에 이겼다고 믿고 궤를 전리품으로 신상 발치에 놓았으며, 뒤이은 일들이 여호와께서 다곤보다 우월하심을 보여 주었다고 설명한다. 아스돗은 다곤 숭배의 중심지로, 애굽에서 페니키아로 가는 큰길에서 가사와 욥바의 중간에 있었다.",
     "refs": [
       "삼상 5:1–7"
     ],
@@ -2247,6 +2593,14 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 5장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/5?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ashdod",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ashdod?lang=eng"
       }
     ]
   },
@@ -2257,7 +2611,7 @@
     "year": null,
     "period": "judges",
     "title": "가드로 옮겨진 궤",
-    "text": "블레셋 방백들이 궤를 가드로 옮겼으나 그 성읍 사람들도 큰 환난과 독한 종기를 당했다.",
+    "text": "블레셋 방백들이 궤를 가드로 옮겼으나 그 성읍 사람들도 큰 환난과 독한 종기를 당했다. 성경 사전에 따르면 가드는 ‘포도주 틀’이라는 뜻이며, 저마다 방백이 다스리던 블레셋의 다섯 주요 성읍 가운데 하나였다. 골리앗이 태어난 곳이자 훗날 다윗이 몸을 피한 곳이고, 나중에는 다윗에게 점령되었다.",
     "refs": [
       "삼상 5:8–9"
     ],
@@ -2269,6 +2623,10 @@
       {
         "label": "교회 · 성경 사전(영문): Gath",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gath?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Philistines",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/philistines?lang=eng"
       }
     ]
   },
@@ -2279,7 +2637,7 @@
     "year": null,
     "period": "judges",
     "title": "에그론의 부르짖음",
-    "text": "궤가 에그론에 이르자 에그론 사람들이 부르짖었고, 블레셋 방백들은 궤를 이스라엘로 돌려보내기로 했다. 궤는 블레셋 지방에 일곱 달 동안 있었다.",
+    "text": "궤가 에그론에 이르자 에그론 사람들이 부르짖었고, 블레셋 방백들은 궤를 이스라엘로 돌려보내기로 했다. 궤는 블레셋 지방에 일곱 달 동안 있었다. 에그론은 블레셋 성읍 가운데 가장 북쪽에 있었고 바다에서 약 14킬로미터(9마일) 떨어져 있었다. 처음에는 유다에, 다음에는 단에 배정되었고 유다가 한동안 차지했으나 블레셋 사람들이 되찾았다. 성경 사전은 이곳에서 바알이 바알세붑이라는 이름으로 숭배되었다고 설명한다.",
     "refs": [
       "삼상 5:10–12",
       "삼상 6:1"
@@ -2296,6 +2654,10 @@
       {
         "label": "교회 · 성경 사전(영문): Ekron",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ekron?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Baal",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/baal?lang=eng"
       }
     ]
   },
@@ -2306,7 +2668,7 @@
     "year": null,
     "period": "judges",
     "title": "벧세메스로 돌아온 궤",
-    "text": "블레셋 사람들은 젖 나는 소 두 마리가 끄는 새 수레에 궤를 실어 보냈고, 소들은 좌우로 치우치지 않고 벧세메스 길로 곧장 갔다. 밀을 베던 벧세메스 사람들이 궤를 보고 기뻐하며 번제를 드렸으나, 궤를 들여다본 사람들이 죽임을 당했다.",
+    "text": "블레셋 사람들은 젖 나는 소 두 마리가 끄는 새 수레에 궤를 실어 보냈고, 소들은 좌우로 치우치지 않고 벧세메스 길로 곧장 갔다. 밀을 베던 벧세메스 사람들이 궤를 보고 기뻐하며 번제를 드렸으나, 궤를 들여다본 사람들이 죽임을 당했다. 벧세메스는 ‘해의 집’이라는 뜻의 제사장 성읍으로, 에그론에서 남동쪽으로 약 19킬로미터(12마일) 떨어진 유다 경계에 있었다. 경전 도움말은 언약궤가 하나님의 임재하심과 영광을 상징했고, 보통 지성소 안에 두어 레위 제사장들조차 가까이 갈 수 없었다고 설명한다.",
     "refs": [
       "삼상 6:1–20"
     ],
@@ -2318,6 +2680,10 @@
       {
         "label": "교회 · 성경 사전(영문): Beth-shemesh",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beth-shemesh?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/23-1-samuel-17-18-24-26-2-samuel-5-7?lang=kor"
       }
     ]
   },
@@ -2328,7 +2694,7 @@
     "year": null,
     "period": "judges",
     "title": "아비나답의 집에 머문 궤",
-    "text": "기럇여아림 사람들이 궤를 옮겨 산에 사는 아비나답의 집에 두고 그의 아들 엘리아살을 구별하여 지키게 했다. 궤는 그곳에 이십 년 동안 있었다.",
+    "text": "기럇여아림 사람들이 궤를 옮겨 산에 사는 아비나답의 집에 두고 그의 아들 엘리아살을 구별하여 지키게 했다. 궤는 그곳에 이십 년 동안 있었다. 기럇여아림은 ‘숲의 성읍’이라는 뜻으로, 예루살렘에서 북서쪽으로 약 12킬로미터(7.5마일) 떨어진 유다와 베냐민의 경계에 있었다. 훗날 다윗이 궤를 이곳에서 예루살렘으로 옮겨 따로 친 장막에 두었고, 솔로몬 성전이 완성되자 궤는 그 지성소에 놓였다.",
     "refs": [
       "삼상 6:21–7:2"
     ],
@@ -2344,6 +2710,10 @@
       {
         "label": "교회 · 성경 사전(영문): Kirjath-jearim",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/kirjath-jearim?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ark of the Covenant",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ark-of-the-covenant?lang=eng"
       }
     ]
   },
@@ -2398,7 +2768,7 @@
     "year": null,
     "period": "judges",
     "title": "미스바에 모인 이스라엘",
-    "text": "사무엘이 온 이스라엘을 미스바로 모아 기도했다. 백성은 물을 길어 여호와 앞에 붓고 금식하며 죄를 고백했다. 블레셋 사람들이 쳐들어오자 여호와께서 큰 우레로 그들을 어지럽게 하셨고, 사무엘은 미스바와 센 사이에 돌을 세워 에벤에셀이라 불렀다.",
+    "text": "사무엘이 온 이스라엘을 미스바로 모아 기도했다. 백성은 물을 길어 여호와 앞에 붓고 금식하며 죄를 고백했다. 블레셋 사람들이 쳐들어오자 여호와께서 큰 우레로 그들을 어지럽게 하셨고, 사무엘은 미스바와 센 사이에 돌을 세워 에벤에셀이라 불렀다. 에벤에셀은 히브리어로 ‘도움의 돌’이라는 뜻이며, 경전 도움말은 사무엘이 이 돌을 주님을 기억하기 위한 기념비로 세웠다고 설명한다. 성경 사전은 이곳이 앞서 두 번의 패배가 있었던 자리이며, 그 패배의 기록에도 나중에 붙은 이 이름이 쓰였다고 설명한다.",
     "refs": [
       "삼상 7:5–12"
     ],
@@ -2410,6 +2780,10 @@
       {
         "label": "교회 · 성경 사전(영문): Ebenezer",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ebenezer?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
       }
     ]
   },
@@ -2420,7 +2794,7 @@
     "year": null,
     "period": "judges",
     "title": "사무엘의 순회와 라마의 집",
-    "text": "사무엘은 사는 날 동안 이스라엘을 다스렸다. 해마다 벧엘과 길갈과 미스바를 순회하며 다스렸고, 집이 있는 라마로 돌아와 그곳에서도 다스리며 여호와를 위하여 제단을 쌓았다.",
+    "text": "사무엘은 사는 날 동안 이스라엘을 다스렸다. 해마다 벧엘과 길갈과 미스바를 순회하며 다스렸고, 집이 있는 라마로 돌아와 그곳에서도 다스리며 여호와를 위하여 제단을 쌓았다. 경전 도움말은 사무엘을 이스라엘의 마지막 사사였던 선지자로 소개하며, 백성이 우상 숭배에 빠졌던 시대에 여호와에 대한 정기적인 예배를 다시 세우려고 힘썼다고 설명한다. 나이가 든 사무엘은 아들들을 사사로 임명했으나 그들은 사악했고, 장로들은 왕을 달라고 요청했다.",
     "refs": [
       "삼상 7:15–17"
     ],
@@ -2436,6 +2810,14 @@
       {
         "label": "교회 · 성경 사전(영문): Samuel",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/samuel?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 8~10장; 13장; 15~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/22-1-samuel-8-10-13-15-16?lang=kor"
       }
     ]
   },
@@ -2489,7 +2871,7 @@
     "placeId": "bethlehem",
     "circa": true,
     "title": "베들레헴 길의 라헬의 묘",
-    "text": "야곱의 가족이 벧엘을 떠나 에브랏으로 가던 길에 라헬이 베냐민을 낳다가 죽었다. 그녀는 에브랏 곧 베들레헴 길에 장사되었고, 야곱은 그 묘에 비를 세웠다. 성경 사전은 라헬을 야곱이 깊이 사랑한 아내이자 요셉과 베냐민의 어머니로 설명한다.",
+    "text": "야곱의 가족이 벧엘을 떠나 에브랏으로 가던 길에 라헬이 베냐민을 낳다가 죽었다. 그녀는 에브랏 곧 베들레헴 길에 장사되었고, 야곱은 그 묘에 비를 세웠다. 성경 사전은 라헬을 야곱이 깊이 사랑한 아내이자 요셉과 베냐민의 어머니로 설명한다. 성경 사전은 베냐민의 첫 이름 베노니가 ‘내 슬픔의 아들’ 또는 ‘내 힘의 아들’이라는 뜻이라고 설명한다. 훗날 예레미야는 라헬이 라마에서 자식 때문에 우는 모습을 그렸고, 마태는 베들레헴의 아이들이 죽임당한 뒤의 슬픔을 적으며 이 구절을 인용했다.",
     "refs": [
       "창 35:16–20"
     ],
@@ -2505,6 +2887,10 @@
       {
         "label": "교회 · 성경 사전(영문): Rachel",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/rachel?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Benoni",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/benoni?lang=eng"
       }
     ]
   },
@@ -2515,7 +2901,7 @@
     "id": "deborah-judges",
     "placeId": "deborah-palm",
     "title": "드보라의 종려나무 아래의 재판",
-    "text": "랍비돗의 아내 여선지자 드보라가 이스라엘의 사사가 되었다. 그녀는 에브라임 산지 라마와 벧엘 사이 종려나무 아래에 살았고, 이스라엘 자손이 그녀에게 와서 재판을 받았다.",
+    "text": "랍비돗의 아내 여선지자 드보라가 이스라엘의 사사가 되었다. 그녀는 에브라임 산지 라마와 벧엘 사이 종려나무 아래에 살았고, 이스라엘 자손이 그녀에게 와서 재판을 받았다. 경전 도움말은 드보라가 구약전서에 언급된 유일한 여성 사사이며, 여선지자란 “예수의 증언을 받으며 계시의 영을 누리는 여인”을 뜻한다고 설명한다. 드보라의 신앙은 이스라엘 백성이 주님께 의지하도록 영감을 주었다.",
     "refs": [
       "삿 4:4–5"
     ],
@@ -2531,6 +2917,10 @@
       {
         "label": "교회 · 성경 사전(영문): Deborah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/deborah?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/20-judges-2-4-6-8-13-16?lang=kor"
       }
     ]
   },
@@ -2602,7 +2992,7 @@
     "id": "hannah-prays-shiloh",
     "placeId": "shiloh",
     "title": "실로에서 기도한 한나",
-    "text": "엘가나는 해마다 실로에 올라가 예배하며 제사를 드렸다. 자식이 없던 아내 한나는 괴로운 마음으로 여호와의 전에서 기도하며 울었고, 아들을 주시면 그를 평생 여호와께 드리겠다고 서원했다. 제사장 엘리는 그녀에게 평안히 가라고 말했다.",
+    "text": "엘가나는 해마다 실로에 올라가 예배하며 제사를 드렸다. 자식이 없던 아내 한나는 괴로운 마음으로 여호와의 전에서 기도하며 울었고, 아들을 주시면 그를 평생 여호와께 드리겠다고 서원했다. 제사장 엘리는 그녀에게 평안히 가라고 말했다. 실로는 에브라임 지파 땅의 거룩한 성읍으로, 사사 시대 대부분의 기간에 성막이 이곳에 있었다. 한나는 아들의 머리에 삭도를 대지 않겠다는 약속도 했는데, 경전 도움말은 이 서원이 사무엘이 나실인으로 자라며 하나님께 봉사하도록 성별되었음을 시사한다고 설명한다.",
     "refs": [
       "삼상 1:1–18"
     ],
@@ -2618,6 +3008,14 @@
       {
         "label": "교회 · 성경 사전(영문): Hannah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hannah?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Shiloh",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shiloh?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
       }
     ]
   },
@@ -2628,7 +3026,7 @@
     "id": "samuel-born-ramah",
     "placeId": "ramah",
     "title": "라마에서 태어난 사무엘",
-    "text": "실로에서 예배한 엘가나와 한나는 라마의 집으로 돌아왔다. 여호와께서 한나를 기억하셨고, 한나는 아들을 낳아, 여호와께 그를 구하였다는 뜻으로 사무엘이라 이름 지었다.",
+    "text": "실로에서 예배한 엘가나와 한나는 라마의 집으로 돌아왔다. 여호와께서 한나를 기억하셨고, 한나는 아들을 낳아, 여호와께 그를 구하였다는 뜻으로 사무엘이라 이름 지었다. 한나는 약속을 지켜 사무엘을 엘리에게 데려가 성막에서 주님을 섬기게 했다. 경전 도움말은 계시가 드물던 이 시기가 주님께서 사무엘에게 말씀하시고 온 이스라엘이 그를 선지자로 인정하게 되면서 끝났다고 설명한다.",
     "refs": [
       "삼상 1:19–20"
     ],
@@ -2644,6 +3042,10 @@
       {
         "label": "교회 · 성경 사전(영문): Hannah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/hannah?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
       }
     ]
   },
@@ -2780,7 +3182,7 @@
     ],
     "circa": true,
     "title": "미스바에서 왕으로 뽑힌 사울",
-    "text": "사무엘이 백성을 미스바로 불러 모으고 지파별로 나아오게 하자 베냐민 지파에서 기스의 아들 사울이 뽑혔다. 백성은 왕의 만세를 외쳤다. 성경 연대표는 사울의 통치 시작을 BC 1095년으로 둔다.",
+    "text": "사무엘이 백성을 미스바로 불러 모으고 지파별로 나아오게 하자 베냐민 지파에서 기스의 아들 사울이 뽑혔다. 백성은 왕의 만세를 외쳤다. 성경 연대표는 사울의 통치 시작을 BC 1095년으로 둔다. 경전 도움말은 백성이 전쟁에 도움이 될 왕을 바랐지만, 이 요청은 충실한 이스라엘의 싸움을 싸워 주시겠다는 여호와의 약속을 믿지 못한 것이었다고 설명한다. 『와서 나를 따르라』는 사울이 왕으로 서기로 한 날 너무 긴장하여 숨어 버렸다는 점을 짚는다.",
     "refs": [
       "삼상 10:17–24"
     ],
@@ -2796,6 +3198,14 @@
       {
         "label": "교회 · 성경 연대표 — 구약(영문)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-chron/old-testament?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 8~10장; 13장; 15~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/22-1-samuel-8-10-13-15-16?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 사무엘상 8~10장; 13장; 15~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/24?lang=kor"
       }
     ]
   },
@@ -2809,7 +3219,7 @@
     ],
     "circa": true,
     "title": "사울의 기브아",
-    "text": "왕이 된 사울은 마음이 하나님께 감동된 사람들과 함께 기브아 자기 집으로 돌아갔다. 사무엘과 갈라선 뒤에도 사울은 기브아 자기 집으로 올라갔고, 기브아 높은 곳 에셀 나무 아래에서 다윗을 쫓을 일을 신하들과 의논했다.",
+    "text": "왕이 된 사울은 마음이 하나님께 감동된 사람들과 함께 기브아 자기 집으로 돌아갔다. 사무엘과 갈라선 뒤에도 사울은 기브아 자기 집으로 올라갔고, 기브아 높은 곳 에셀 나무 아래에서 다윗을 쫓을 일을 신하들과 의논했다. 에즈라 태프트 벤슨 회장은 여인들이 “사울이 죽인 자는 천천이요 다윗은 만만이로다”라고 노래하자 사울이 질투했고, 교만 때문에 다윗을 적대시하게 되었다고 가르쳤다. 경전 도움말은 그 교만이 다윗을 멸시하고 죽이려 하는 데까지 이르렀다고 설명한다.",
     "refs": [
       "삼상 10:26",
       "삼상 15:34",
@@ -2831,6 +3241,10 @@
       {
         "label": "교회 · 경전 안내서: 사울, 이스라엘의 왕",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/saul-king-of-israel?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/23-1-samuel-17-18-24-26-2-samuel-5-7?lang=kor"
       }
     ]
   },
@@ -2844,7 +3258,7 @@
     ],
     "circa": true,
     "title": "라마의 사무엘에게 피함",
-    "text": "다윗이 사울을 피해 라마의 사무엘에게 가서 사울이 한 일을 다 전했고, 두 사람은 나욧으로 가서 살았다.",
+    "text": "다윗이 사울을 피해 라마의 사무엘에게 가서 사울이 한 일을 다 전했고, 두 사람은 나욧으로 가서 살았다. 사울이 다윗을 잡으러 보낸 전령들은 사무엘이 이끄는 선지자 무리를 보고 함께 예언했고, 뒤따라온 사울도 나욧에 이르기까지 예언했다. 성경 사전은 이런 무리가 사무엘과 엘리야와 엘리사 아래에서 함께 살며 배우고 예배했다고 설명한다.",
     "refs": [
       "삼상 19:18–24"
     ],
@@ -2852,6 +3266,10 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 19장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/19?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Schools of the Prophets",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/schools-of-the-prophets?lang=eng"
       }
     ]
   },
@@ -2895,7 +3313,7 @@
     ],
     "circa": true,
     "title": "놉의 제사장 아히멜렉",
-    "text": "다윗이 놉의 제사장 아히멜렉에게 가자 아히멜렉은 여호와 앞에서 물려 낸 진설병과 엘라 골짜기에서 죽인 골리앗의 칼을 주었다. 이 일로 사울은 나중에 놉의 제사장들을 죽였다.",
+    "text": "다윗이 놉의 제사장 아히멜렉에게 가자 아히멜렉은 여호와 앞에서 물려 낸 진설병과 엘라 골짜기에서 죽인 골리앗의 칼을 주었다. 이 일로 사울은 나중에 놉의 제사장들을 죽였다. 성경 사전은 진설병이 열두 지파를 하나님 앞에 나타내는 누룩 없는 떡 열두 개였으며, 안식일마다 새것으로 바꾸고 묵은 떡은 제사장들이 거룩한 곳에서 먹었다고 설명한다. 훗날 주님은 다윗이 이 떡을 먹은 일을 들어 사랑의 법이 모든 의식의 율법보다 앞선다는 교훈을 주셨다.",
     "refs": [
       "삼상 21:1–9",
       "삼상 22:9–19"
@@ -2912,6 +3330,10 @@
       {
         "label": "교회 · 성경 사전(영문): Nob",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/nob?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Shewbread",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/shewbread?lang=eng"
       }
     ]
   },
@@ -2925,7 +3347,7 @@
     ],
     "circa": true,
     "title": "가드 왕 아기스 앞의 다윗",
-    "text": "다윗은 사울을 두려워하여 가드 왕 아기스에게 도망했으나, 그곳 사람들이 자기를 알아보자 미친 체하여 위기를 피했다.",
+    "text": "다윗은 사울을 두려워하여 가드 왕 아기스에게 도망했으나, 그곳 사람들이 자기를 알아보자 미친 체하여 위기를 피했다. 가드는 블레셋의 다섯 성읍 가운데 하나로, 골리앗이 태어난 곳이었다. 성경 사전은 시편 34편의 머리글에서 아기스를 아비멜렉이라 부른다고 설명한다.",
     "refs": [
       "삼상 21:10–15"
     ],
@@ -2933,6 +3355,14 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 21장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/21?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Gath",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gath?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Achish",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/achish?lang=eng"
       }
     ]
   },
@@ -2946,7 +3376,7 @@
     ],
     "circa": true,
     "title": "아둘람 굴",
-    "text": "다윗이 가드를 떠나 아둘람 굴로 도망하자 형제와 아버지의 온 집이 내려왔고, 환난 당한 자와 빚진 자와 마음이 원통한 자 사백 명 가량이 모여 다윗이 그들의 우두머리가 되었다. 다윗은 부모를 모압 미스베의 왕에게 맡겼다.",
+    "text": "다윗이 가드를 떠나 아둘람 굴로 도망하자 형제와 아버지의 온 집이 내려왔고, 환난 당한 자와 빚진 자와 마음이 원통한 자 사백 명 가량이 모여 다윗이 그들의 우두머리가 되었다. 다윗은 부모를 모압 미스베의 왕에게 맡겼다. 모압은 사해 동편의 땅으로, 다윗의 조상 룻이 그곳 사람이었다. 경전 도움말은 모압이 여러 전쟁에서 이스라엘과 자주 충돌한 족속이었다고 설명한다. 미스베는 ‘망대’라는 뜻이다.",
     "refs": [
       "삼상 22:1–4"
     ],
@@ -2954,6 +3384,14 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 22장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/22?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Mizpah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/mizpah?lang=eng"
       }
     ]
   },
@@ -2967,7 +3405,7 @@
     ],
     "circa": true,
     "title": "그일라를 구원함",
-    "text": "블레셋 사람들이 그일라의 타작 마당을 탈취하자 다윗과 그의 사람들이 그들을 쳐서 그일라 주민을 구원했다. 사울이 내려오려 하자 다윗은 육백 명 가량의 사람과 함께 그일라를 떠났다.",
+    "text": "블레셋 사람들이 그일라의 타작 마당을 탈취하자 다윗과 그의 사람들이 그들을 쳐서 그일라 주민을 구원했다. 사울이 내려오려 하자 다윗은 육백 명 가량의 사람과 함께 그일라를 떠났다. 다윗은 싸우러 가기 전에 두 번 여호와께 물었고, 사울이 내려오려 하자 제사장 아비아달에게 에봇을 가져오게 하여 다시 여쭈었다. 경전 도움말은 에봇이 대제사장 의복의 일부였으며 때때로 하나님의 지시를 구하는 수단으로 쓰였다고 설명한다.",
     "refs": [
       "삼상 23:1–13"
     ],
@@ -2975,6 +3413,10 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 23장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/23?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/20-judges-2-4-6-8-13-16?lang=kor"
       }
     ]
   },
@@ -2988,7 +3430,7 @@
     ],
     "circa": true,
     "title": "십 광야의 다윗과 요나단",
-    "text": "다윗이 광야의 요새와 십 광야 산골에 머무는 동안 사울이 날마다 찾았으나 잡지 못했다. 다윗이 십 광야 수풀에 있을 때 사울의 아들 요나단이 찾아와 그가 하나님을 힘 있게 의지하게 했다. 십 사람들이 다윗의 은신처를 사울에게 알렸고, 다윗은 이 광야에서 잠든 사울을 해치지 않고 창과 물병만 가져왔다.",
+    "text": "다윗이 광야의 요새와 십 광야 산골에 머무는 동안 사울이 날마다 찾았으나 잡지 못했다. 다윗이 십 광야 수풀에 있을 때 사울의 아들 요나단이 찾아와 그가 하나님을 힘 있게 의지하게 했다. 십 사람들이 다윗의 은신처를 사울에게 알렸고, 다윗은 이 광야에서 잠든 사울을 해치지 않고 창과 물병만 가져왔다. 요나단은 전에 자기 옷과 무기를 다윗에게 주어 우정을 나타내고 다윗이 다음 왕이 되는 것을 지지했다. 제프리 알 홀런드 회장은 다윗이 요나단에게 숙명적인 경쟁자가 될 수도 있었지만 요나단은 그를 그렇게 여기지 않았다고 가르쳤다.",
     "refs": [
       "삼상 23:14–18",
       "삼상 26:1–12"
@@ -3001,6 +3443,10 @@
       {
         "label": "교회 · 복음 자료실: 사무엘상 26장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/1-sam/26?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/23-1-samuel-17-18-24-26-2-samuel-5-7?lang=kor"
       }
     ]
   },
@@ -3014,7 +3460,7 @@
     ],
     "circa": true,
     "title": "엔게디 굴에서 사울을 살려 줌",
-    "text": "사울이 삼천 명을 거느리고 엔게디 광야로 다윗을 찾으러 왔다. 굴 깊은 곳에 있던 다윗은 사울의 겉옷 자락만 가만히 베고, 여호와의 기름 부음을 받은 자를 해칠 수 없다며 그를 살려 주었다.",
+    "text": "사울이 삼천 명을 거느리고 엔게디 광야로 다윗을 찾으러 왔다. 굴 깊은 곳에 있던 다윗은 사울의 겉옷 자락만 가만히 베고, 여호와의 기름 부음을 받은 자를 해칠 수 없다며 그를 살려 주었다. 엔게디는 ‘새끼 염소의 샘’이라는 뜻으로 사해 서쪽 기슭에 있다. 경전 도움말은 다윗이 베어 낸 자락이 왕실의 신분을 나타내는 표시가 있는 가장자리였으며, 다윗이 이것으로 사울의 목숨이 자기 손에 달려 있었음을 보여 주었다고 설명한다.",
     "refs": [
       "삼상 23:29",
       "삼상 24:1–22"
@@ -3031,6 +3477,10 @@
       {
         "label": "교회 · 성경 사전(영문): En-gedi",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/en-gedi?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사무엘상 17~18장; 24~26장; 사무엘하 5~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/23-1-samuel-17-18-24-26-2-samuel-5-7?lang=kor"
       }
     ]
   },
@@ -3044,7 +3494,7 @@
     ],
     "circa": true,
     "title": "시글락을 받음",
-    "text": "다윗은 육백 명과 함께 다시 가드 왕 아기스에게 갔고, 아기스는 그에게 시글락을 주었다. 다윗이 블레셋 땅에 산 날은 일 년 사 개월이었다.",
+    "text": "다윗은 육백 명과 함께 다시 가드 왕 아기스에게 갔고, 아기스는 그에게 시글락을 주었다. 다윗이 블레셋 땅에 산 날은 일 년 사 개월이었다. 시글락은 네게브의 성읍으로, 처음에 유다에 배정되었다가 시므온에게 넘어갔으나 사울 때에는 블레셋 성읍이었다. 성경 사전은 블레셋의 힘이 사울이 죽을 무렵 가장 강했고 다윗이 다스리는 동안 빠르게 기울었다고 설명한다.",
     "refs": [
       "삼상 27:1–7"
     ],
@@ -3056,6 +3506,10 @@
       {
         "label": "교회 · 성경 사전(영문): Ziklag",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ziklag?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Philistines",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/philistines?lang=eng"
       }
     ]
   },
@@ -3066,7 +3520,7 @@
     "year": null,
     "period": "judges",
     "title": "흉년에 베들레헴을 떠남",
-    "text": "사사들이 치리하던 때에 흉년이 들자 유다 베들레헴 사람 엘리멜렉이 아내 나오미와 두 아들을 데리고 모압 지방에 가서 살았다.",
+    "text": "사사들이 치리하던 때에 흉년이 들자 유다 베들레헴 사람 엘리멜렉이 아내 나오미와 두 아들을 데리고 모압 지방에 가서 살았다. 베들레헴은 ‘떡집’이라는 뜻으로 예루살렘에서 남쪽으로 약 8킬로미터(5마일) 떨어져 있다. 모압은 사해 동편, 지금의 요르단 자리에 있었으며, 경전 도움말은 모압 족속이 롯의 후손으로 그모스를 숭배했고 이스라엘과 자주 충돌했다고 설명한다.",
     "refs": [
       "룻 1:1–2"
     ],
@@ -3078,6 +3532,14 @@
       {
         "label": "교회 · 경전 안내서: 나오미",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/naomi?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Bethlehem",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/bethlehem?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
       }
     ]
   },
@@ -3088,7 +3550,7 @@
     "year": null,
     "period": "judges",
     "title": "모압의 룻",
-    "text": "엘리멜렉과 두 아들이 모압에서 죽었다. 나오미가 고향으로 돌아가려 하자 며느리 오르바는 돌아갔지만 룻은 시어머니를 떠나지 않고 나오미의 백성과 하나님을 자기의 백성과 하나님으로 삼겠다고 했다.",
+    "text": "엘리멜렉과 두 아들이 모압에서 죽었다. 나오미가 고향으로 돌아가려 하자 며느리 오르바는 돌아갔지만 룻은 시어머니를 떠나지 않고 나오미의 백성과 하나님을 자기의 백성과 하나님으로 삼겠다고 했다. 경전 도움말은 룻기의 중심 주제가 구속이며, 룻이 이방인이자 자녀 없는 과부로서 궁핍하게 되었는데도 여호와의 성약의 백성이 되기를 선택했다고 설명한다. 룻은 뒤에 베들레헴에서 보아스와 결혼했고, 두 사람은 다윗과 예수 그리스도의 조상이 되었다.",
     "refs": [
       "룻 1:3–18"
     ],
@@ -3104,6 +3566,10 @@
       {
         "label": "교회 · 성경 사전(영문): Ruth",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ruth?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 룻기; 사무엘상 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/21-ruth-1-samuel-1-7?lang=kor"
       }
     ]
   },
@@ -3158,7 +3624,7 @@
     ],
     "circa": true,
     "title": "모세가 애굽에서 도망함",
-    "text": "장성한 모세는 히브리 사람을 치는 애굽 사람을 쳐죽였고, 바로가 이 일을 듣고 그를 죽이려 하자 바로의 낯을 피해 도망했다. 스데반은 모세가 이때 나이 사십이었다고 말한다.",
+    "text": "장성한 모세는 히브리 사람을 치는 애굽 사람을 쳐죽였고, 바로가 이 일을 듣고 그를 죽이려 하자 바로의 낯을 피해 도망했다. 스데반은 모세가 이때 나이 사십이었다고 말한다. 경전 도움말은 애굽 사람의 행동을 가리키는 히브리어가 군인들의 폭력을 묘사하는 말이어서 그 히브리 사람의 생명이 정말로 위험했음을 암시하며, 모세는 그를 구하려 했다고 설명한다. 또 스데반의 가르침으로 볼 때 모세는 자신이 히브리인들을 구해 낼 사람임을 알고 있었다고 본다.",
     "refs": [
       "출 2:11–15",
       "행 7:23–29"
@@ -3175,6 +3641,10 @@
       {
         "label": "교회 · 성경 사전(영문): Moses",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/moses?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/12-exodus-1-6?lang=kor"
       }
     ]
   },
@@ -3222,7 +3692,7 @@
     ],
     "circa": true,
     "title": "호렙 산의 불붙은 떨기나무",
-    "text": "모세가 장인 이드로의 양 떼를 치며 하나님의 산 호렙에 이르렀을 때, 여호와의 사자가 떨기나무 가운데 불꽃 안에서 나타났다. 떨기나무는 불이 붙었으나 사라지지 않았고, 하나님은 모세를 애굽으로 보내어 이스라엘 자손을 인도해 내게 하셨다.",
+    "text": "모세가 장인 이드로의 양 떼를 치며 하나님의 산 호렙에 이르렀을 때, 여호와의 사자가 떨기나무 가운데 불꽃 안에서 나타났다. 떨기나무는 불이 붙었으나 사라지지 않았고, 하나님은 모세를 애굽으로 보내어 이스라엘 자손을 인도해 내게 하셨다. 호렙 산은 시내 산이라고도 불리며, 훗날 모세가 율법과 십계명을 받은 곳이다. 경전 도움말은 이때 알려진 “스스로 있는 자”라는 이름에 예수 그리스도의 영원한 본질이 나타난다고 설명한다.",
     "refs": [
       "출 3:1–10",
       "출 4:1–17"
@@ -3239,6 +3709,10 @@
       {
         "label": "교회 · 경전 안내서: 모세",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/moses?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/12-exodus-1-6?lang=kor"
       }
     ]
   },
@@ -3284,7 +3758,7 @@
     ],
     "circa": true,
     "title": "이드로에게 허락받고 떠남",
-    "text": "모세가 장인 이드로에게 돌아가 애굽에 있는 형제들에게 가게 해 달라고 청하자 이드로는 평안히 가라고 했다. 모세는 아내와 아들들을 나귀에 태우고 하나님의 지팡이를 손에 잡고 애굽으로 떠났다.",
+    "text": "모세가 장인 이드로에게 돌아가 애굽에 있는 형제들에게 가게 해 달라고 청하자 이드로는 평안히 가라고 했다. 모세는 아내와 아들들을 나귀에 태우고 하나님의 지팡이를 손에 잡고 애굽으로 떠났다. 모세의 아내는 이드로의 딸 십보라였다. 경전 도움말은 이드로가 아브라함과 그두라의 아들 미디안의 후손이며, 아브라함의 혈통을 통해 받은 신권을 모세에게 부여했다고 설명한다.",
     "refs": [
       "출 4:18–20"
     ],
@@ -3296,6 +3770,10 @@
       {
         "label": "교회 · 성경 사전(영문): Jethro",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jethro?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/12-exodus-1-6?lang=kor"
       }
     ]
   },
@@ -3309,7 +3787,7 @@
     ],
     "circa": true,
     "title": "하나님의 산에서 아론을 만남",
-    "text": "여호와께서 아론을 광야로 보내 모세를 맞게 하셨고, 아론은 하나님의 산에서 모세를 만나 입맞추었다. 모세는 아론에게 하나님의 말씀과 이적을 다 알렸다.",
+    "text": "여호와께서 아론을 광야로 보내 모세를 맞게 하셨고, 아론은 하나님의 산에서 모세를 만나 입맞추었다. 모세는 아론에게 하나님의 말씀과 이적을 다 알렸다. 아론은 레위 지파 사람으로 모세의 형이며, 이스라엘을 애굽에서 인도해 내는 일에서 모세를 돕는 대변자로 주님께 임명되었다. 훗날 모세는 시내 산에서 아론과 그의 네 아들을 아론 신권에 임명하는 일에 관해 지시를 받았다.",
     "refs": [
       "출 4:27–28"
     ],
@@ -3317,6 +3795,10 @@
       {
         "label": "교회 · 복음 자료실: 출애굽기 4장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/ex/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 아론, 모세의 형제",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/aaron-brother-of-moses?lang=kor"
       }
     ]
   },
@@ -3330,7 +3812,7 @@
     ],
     "circa": true,
     "title": "이스라엘 장로들을 모음",
-    "text": "모세와 아론이 애굽에서 이스라엘 자손의 모든 장로를 모으고 말씀을 전하며 이적을 행하자, 백성이 믿고 머리 숙여 경배했다.",
+    "text": "모세와 아론이 애굽에서 이스라엘 자손의 모든 장로를 모으고 말씀을 전하며 이적을 행하자, 백성이 믿고 머리 숙여 경배했다. 구약전서에서 장로는 흔히 지파의 일을 맡아 다스리던 나이 든 사람들로, 백성은 나이와 경험이 많은 이들의 조언을 자주 구했다. 경전 도움말은 수 세기를 노예로 산 백성이 하나님께 잊혔다고 느끼기 쉬웠겠지만, 하나님은 아브라함과 이삭과 야곱에게 세운 언약을 기억하셨다고 설명한다.",
     "refs": [
       "출 4:29–31"
     ],
@@ -3342,6 +3824,14 @@
       {
         "label": "교회 · 성경 사전(영문): Moses",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/moses?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Elders",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/elders?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/12-exodus-1-6?lang=kor"
       }
     ]
   },
@@ -3436,7 +3926,7 @@
     "year": null,
     "period": "judges",
     "title": "오브라에서 부름받은 기드온",
-    "text": "미디안 사람에게 알리지 않으려고 포도주 틀에서 밀을 타작하던 기드온에게 여호와의 사자가 오브라의 상수리나무 아래에서 나타났다. 기드온은 그곳에 제단을 쌓아 여호와 살롬이라 불렀고, 아버지의 바알 제단을 헐어 여룹바알이라는 이름을 얻었다.",
+    "text": "미디안 사람에게 알리지 않으려고 포도주 틀에서 밀을 타작하던 기드온에게 여호와의 사자가 오브라의 상수리나무 아래에서 나타났다. 기드온은 그곳에 제단을 쌓아 여호와 살롬이라 불렀고, 아버지의 바알 제단을 헐어 여룹바알이라는 이름을 얻었다. 여호와 살롬은 ‘여호와는 평강이시다’라는 뜻이다. 경전 도움말은 여룹바알이 ‘바알이 다투게 하다’라는 의미일 수 있으며, 기드온의 아버지 요아스가 바알이 정말 신이라면 스스로를 지킬 수 있어야 한다는 점을 강조하려고 붙인 이름이라고 설명한다.",
     "refs": [
       "삿 6:11–32"
     ],
@@ -3452,6 +3942,14 @@
       {
         "label": "교회 · 경전 안내서: 기드온 (구약전서)",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/gideon-old-testament?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jehovah-shalom",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jehovah-shalom?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/20-judges-2-4-6-8-13-16?lang=kor"
       }
     ]
   },
@@ -3462,7 +3960,7 @@
     "year": null,
     "period": "judges",
     "title": "하롯 샘의 삼백 명",
-    "text": "기드온과 백성은 하롯 샘 곁에 진을 쳤다. 여호와께서 백성의 수를 줄이게 하셨고, 손으로 물을 움켜 입에 대고 핥은 삼백 명만 남기고 나머지는 돌려보냈다.",
+    "text": "기드온과 백성은 하롯 샘 곁에 진을 쳤다. 여호와께서 백성의 수를 줄이게 하셨고, 손으로 물을 움켜 입에 대고 핥은 삼백 명만 남기고 나머지는 돌려보냈다. 여호와께서는 이스라엘이 “내 손이 나를 구원하였다” 하고 스스로 자랑할까 하여 수를 줄이게 하셨다. 두려워 떠는 자는 돌아가라고 하자 이만 이천 명이 떠나고 만 명이 남았다. 경전 도움말은 기드온과 삼백 명이 주님께 의지하여 미디안의 거대한 군대를 물리쳤다고 설명한다.",
     "refs": [
       "삿 7:1–8"
     ],
@@ -3470,6 +3968,10 @@
       {
         "label": "교회 · 복음 자료실: 사사기 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/20-judges-2-4-6-8-13-16?lang=kor"
       }
     ]
   },
@@ -3480,7 +3982,7 @@
     "year": null,
     "period": "judges",
     "title": "모레 산 앞 미디안 진영의 패주",
-    "text": "미디안 진영은 모레 산 앞 골짜기에 있었다. 기드온은 삼백 명을 세 대로 나누어 나팔과 횃불을 감춘 빈 항아리를 들게 했고, 밤에 나팔을 불며 항아리를 부수고 외치자 진영의 군사들이 서로 치며 도망했다.",
+    "text": "미디안 진영은 모레 산 앞 골짜기에 있었다. 기드온은 삼백 명을 세 대로 나누어 나팔과 횃불을 감춘 빈 항아리를 들게 했고, 밤에 나팔을 불며 항아리를 부수고 외치자 진영의 군사들이 서로 치며 도망했다. 삼백 명이 외친 말은 “여호와와 기드온의 칼이다”였다. 경전 도움말은 뿔과 횃불을 손에 쥔 이들이 할 수 있는 일은 이렇게 외치는 것뿐이었으며, 이 함성이 주님과 그분이 택하신 지도자에 대한 신뢰를 강조한 것으로 보인다고 설명한다.",
     "refs": [
       "삿 7:1",
       "삿 7:15–22"
@@ -3489,6 +3991,10 @@
       {
         "label": "교회 · 복음 자료실: 사사기 7장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/7?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/20-judges-2-4-6-8-13-16?lang=kor"
       }
     ]
   },
@@ -3499,7 +4005,7 @@
     "year": null,
     "period": "judges",
     "title": "소라에서 태어난 삼손",
-    "text": "소라 땅 단 지파 사람 마노아의 아내가 아들을 낳아 삼손이라 했다. 여호와의 영이 소라와 에스다올 사이 마하네단에서 그를 움직이기 시작하셨다. 삼손은 이스라엘의 사사로 이십 년을 지냈고, 죽은 뒤 소라와 에스다올 사이 아버지의 장지에 장사되었다.",
+    "text": "소라 땅 단 지파 사람 마노아의 아내가 아들을 낳아 삼손이라 했다. 여호와의 영이 소라와 에스다올 사이 마하네단에서 그를 움직이기 시작하셨다. 삼손은 이스라엘의 사사로 이십 년을 지냈고, 죽은 뒤 소라와 에스다올 사이 아버지의 장지에 장사되었다. 삼손의 어머니는 그가 블레셋 사람의 손에서 이스라엘을 구원하기 시작하리라는 약속을 받았다. 삼손은 나실인이었는데, 경전 도움말은 나실인의 서원에 포도나무에서 나는 모든 것을 삼가고 머리카락을 자르지 않으며 시체와 접촉하지 않는 일이 포함되었다고 설명한다.",
     "refs": [
       "삿 13:2–25",
       "삿 16:31"
@@ -3520,6 +4026,10 @@
       {
         "label": "교회 · 성경 사전(영문): Samson",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/samson?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/20-judges-2-4-6-8-13-16?lang=kor"
       }
     ]
   },
@@ -3530,7 +4040,7 @@
     "year": null,
     "period": "judges",
     "title": "딤나의 여자와 젊은 사자",
-    "text": "삼손은 딤나에 내려가 블레셋 여자를 보고 아내로 맞으려 했다. 딤나의 포도원에서 젊은 사자가 덤비자 여호와의 영이 강하게 임하여 맨손으로 사자를 찢었다.",
+    "text": "삼손은 딤나에 내려가 블레셋 여자를 보고 아내로 맞으려 했다. 딤나의 포도원에서 젊은 사자가 덤비자 여호와의 영이 강하게 임하여 맨손으로 사자를 찢었다. 경전 도움말은 삼손에게 주의 영이 임했다는 구절이 그의 합당함이 아니라 하나님께 은사로 받은 놀라운 신체적 힘만을 인정하는 것으로 보인다고 설명한다. 삼손은 이스라엘을 구하라는 사명을 위해 큰 힘을 받았으나 이기적인 욕망을 채우는 데 자주 집중했다.",
     "refs": [
       "삿 14:1–6"
     ],
@@ -3538,6 +4048,10 @@
       {
         "label": "교회 · 복음 자료실: 사사기 14장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/judg/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/20-judges-2-4-6-8-13-16?lang=kor"
       }
     ]
   },
@@ -3570,7 +4084,7 @@
     "year": null,
     "period": "judges",
     "title": "가사의 성문과 삼손의 죽음",
-    "text": "삼손은 가사에서 밤중에 성 문짝과 문설주를 빼어 메고 헤브론 앞산 꼭대기로 갔다. 나중에 들릴라의 일로 블레셋 사람들에게 붙잡혀 눈이 뽑히고 가사의 옥에서 맷돌을 돌렸으며, 마지막에 신전의 기둥을 밀어 블레셋 방백들과 함께 죽었다.",
+    "text": "삼손은 가사에서 밤중에 성 문짝과 문설주를 빼어 메고 헤브론 앞산 꼭대기로 갔다. 나중에 들릴라의 일로 블레셋 사람들에게 붙잡혀 눈이 뽑히고 가사의 옥에서 맷돌을 돌렸으며, 마지막에 신전의 기둥을 밀어 블레셋 방백들과 함께 죽었다. 경전 도움말은 삼손의 머리카락이 힘의 원천이 아니라 하나님과 맺은 성약 관계의 상징이었고, 그가 성약을 어겨 힘을 잃었다고 설명한다. 블레셋 사람들은 삼손을 잡은 공을 다곤에게 돌렸으며, 주님께서 다곤에 대한 능력을 입증하시려고 그에게 다시 힘을 주셨을 가능성이 있다고 본다.",
     "refs": [
       "삿 16:1–3",
       "삿 16:21–30"
@@ -3583,6 +4097,10 @@
       {
         "label": "교회 · 경전 안내서: 삼손",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/samson?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 사사기 2~4장; 6~8장; 13~16장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/20-judges-2-4-6-8-13-16?lang=kor"
       }
     ]
   },
@@ -3593,7 +4111,7 @@
     "year": null,
     "period": "judges",
     "title": "라이스가 단이 됨",
-    "text": "단 자손이 북쪽 라이스에 이르러 그 성읍을 치고, 다시 세워 조상 단의 이름을 따라 단이라 불렀다.",
+    "text": "단 자손이 북쪽 라이스에 이르러 그 성읍을 치고, 다시 세워 조상 단의 이름을 따라 단이라 불렀다. 단 지파는 에브라임과 베냐민과 유다에 맞닿은 작지만 기름진 땅을 받았으나, 아모리 사람과 블레셋 사람에게서 그 땅을 지키기 어려워 북쪽으로 옮겨 왔다. 이 성읍은 “단에서 브엘세바까지”라는 말처럼 그 땅의 북쪽 끝으로 알려졌고, 훗날 여로보암이 송아지 숭배의 장소로 삼았다.",
     "refs": [
       "삿 18:27–29"
     ],
@@ -3605,6 +4123,10 @@
       {
         "label": "교회 · 경전 안내서: 단",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/dan?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Dan",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/dan?lang=eng"
       }
     ]
   },
@@ -3728,7 +4250,7 @@
     ],
     "circa": true,
     "title": "라마에서 풀려난 예레미야",
-    "text": "느부사라단이 예루살렘과 유다의 포로를 바벨론으로 옮길 때 예레미야도 사슬에 묶여 끌려가다가 라마에서 풀려났다.",
+    "text": "느부사라단이 예루살렘과 유다의 포로를 바벨론으로 옮길 때 예레미야도 사슬에 묶여 끌려가다가 라마에서 풀려났다. 라마는 ‘높은 곳’이라는 뜻으로 예루살렘으로 가는 길에 있었으며, 포로들은 바벨론으로 옮겨지기 전에 이곳에 모였다. 예레미야서에서 라헬이 자식 때문에 우는 소리가 들리는 곳도 라마이며, 주님께서는 흩어진 지파들이 언젠가 돌아올 것이라고 약속하셨다.",
     "refs": [
       "렘 40:1–5"
     ],
@@ -3740,6 +4262,10 @@
       {
         "label": "교회 · 성경 사전(영문): Ramah",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ramah?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 예레미야 31~33장; 36~38장; 예레미야애가 1장; 3장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/42-jeremiah-31-33-36-38-lamentations-1-3?lang=kor"
       }
     ]
   },
@@ -3779,7 +4305,7 @@
     ],
     "circa": true,
     "title": "베들레헴 근처 게롯김함",
-    "text": "요하난과 남은 백성은 애굽으로 가려고 베들레헴 근처 게롯김함에 머물렀다. 그들은 예레미야에게 여호와께 구해 달라고 청했고, 열흘 뒤 예레미야는 애굽으로 가지 말라는 여호와의 말씀을 전했다.",
+    "text": "요하난과 남은 백성은 애굽으로 가려고 베들레헴 근처 게롯김함에 머물렀다. 그들은 예레미야에게 여호와께 구해 달라고 청했고, 열흘 뒤 예레미야는 애굽으로 가지 말라는 여호와의 말씀을 전했다. 그 뒤 애굽으로 피한 유대인들은 예레미야를 데려갔고, 그의 서기관 바룩도 함께 갔다. 경전 도움말은 바룩이 예레미야의 가까운 친구로서, 예레미야가 직접 전할 수 없을 때 그의 말씀을 사람들에게 읽어 주곤 했다고 설명한다.",
     "refs": [
       "렘 41:17–18",
       "렘 42:1–22"
@@ -3792,6 +4318,14 @@
       {
         "label": "교회 · 복음 자료실: 예레미야 42장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/jer/42?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Jeremiah",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/jeremiah?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 예레미야 31~33장; 36~38장; 예레미야애가 1장; 3장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/42-jeremiah-31-33-36-38-lamentations-1-3?lang=kor"
       }
     ]
   },
@@ -3867,7 +4401,7 @@
     ],
     "circa": true,
     "title": "사자 굴의 다니엘",
-    "text": "다리오 왕 때 다니엘을 고발할 근거를 찾던 총리들과 고관들의 음모로 다니엘이 사자 굴에 던져졌으나, 그의 몸은 조금도 상하지 않았다. 다니엘은 다리오 왕과 바사 사람 고레스 왕의 시대에 형통했다.",
+    "text": "다리오 왕 때 다니엘을 고발할 근거를 찾던 총리들과 고관들의 음모로 다니엘이 사자 굴에 던져졌으나, 그의 몸은 조금도 상하지 않았다. 다니엘은 다리오 왕과 바사 사람 고레스 왕의 시대에 형통했다. 경전 도움말은 이 일을 구주의 생애와 견준다. 다리오와 빌라도는 살려 주려 했으나 압력에 굴복했고, 사자 굴은 돌과 왕의 도장으로, 예수님의 무덤은 큰 돌로 봉해졌다. 다니엘은 다치지 않고 굴에서 나왔고, 예수님은 죽은 자 가운데서 일어나 무덤에서 나오셨다.",
     "refs": [
       "단 6:1–28"
     ],
@@ -3883,6 +4417,10 @@
       {
         "label": "교회 · 성경 사전(영문): Daniel",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/daniel?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 다니엘 1~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/44-daniel-1-7?lang=kor"
       }
     ],
     "videos": [
@@ -3935,7 +4473,7 @@
     ],
     "circa": true,
     "title": "만나와 메추라기",
-    "text": "엘림을 떠난 이스라엘 자손이 신 광야에서 먹을 것이 없다고 원망하자, 저녁에는 메추라기가 진을 덮고 아침에는 만나가 내렸다. 이스라엘 자손은 사람이 사는 땅에 이르기까지 사십 년 동안 만나를 먹었다.",
+    "text": "엘림을 떠난 이스라엘 자손이 신 광야에서 먹을 것이 없다고 원망하자, 저녁에는 메추라기가 진을 덮고 아침에는 만나가 내렸다. 이스라엘 자손은 사람이 사는 땅에 이르기까지 사십 년 동안 만나를 먹었다. 경전 도움말은 만나라는 말이 히브리어로 “그것이 무엇인가?”를 뜻하며, 백성이 이 양식을 처음 보고 보인 반응이었다고 설명한다. 여섯째 날을 빼고는 다음 날 먹을 것을 모아 둘 수 없어 백성은 날마다 주님을 신뢰해야 했다. 훗날 예수님은 자신이 하늘에서 온 참 떡이라고 밝히셨다.",
     "refs": [
       "출 16:1–15",
       "출 16:35"
@@ -3948,6 +4486,10 @@
       {
         "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 14~18장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/14-exodus-14-18?lang=kor"
       }
     ]
   },
@@ -3961,7 +4503,7 @@
     ],
     "circa": true,
     "title": "르비딤의 반석과 아말렉과의 싸움",
-    "text": "르비딤에서 마실 물이 없어 백성이 다투자 모세가 반석을 쳐서 물을 냈고, 그곳을 맛사 또는 므리바라 불렀다. 아말렉이 와서 싸울 때 모세가 손을 들면 이스라엘이 이겼고, 아론과 훌이 해가 지도록 모세의 손을 붙들어 올렸다.",
+    "text": "르비딤에서 마실 물이 없어 백성이 다투자 모세가 반석을 쳐서 물을 냈고, 그곳을 맛사 또는 므리바라 불렀다. 아말렉이 와서 싸울 때 모세가 손을 들면 이스라엘이 이겼고, 아론과 훌이 해가 지도록 모세의 손을 붙들어 올렸다. 사도 바울은 이스라엘 백성이 마신 물이 나온 반석을 그리스도라고 가르쳤다. 경전 도움말은 아말렉 백성이 에서의 손자 아말렉의 후손으로 여겨진 유랑 부족이며 진영 뒤쪽의 가장 약한 자들을 죽였다고 설명한다. 교회 지도자들은 아론과 훌의 행동에서 선지자를 지지하는 일의 중요성을 가르쳐 왔다.",
     "refs": [
       "출 17:1–16"
     ],
@@ -3973,6 +4515,10 @@
       {
         "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 14~18장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/14-exodus-14-18?lang=kor"
       }
     ]
   },
@@ -4016,7 +4562,7 @@
     ],
     "circa": true,
     "title": "아르논 강을 건넘",
-    "text": "이스라엘은 모압과 아모리의 경계인 아르논 강 건너편에 진을 쳤고, 헤스본 왕 시혼과 싸워 이긴 뒤 아르논에서부터 얍복까지 그 땅을 차지했다.",
+    "text": "이스라엘은 모압과 아모리의 경계인 아르논 강 건너편에 진을 쳤고, 헤스본 왕 시혼과 싸워 이긴 뒤 아르논에서부터 얍복까지 그 땅을 차지했다. 아르논은 사해로 흘러드는 모압의 강이다. 성경 사전에 따르면 아모리 왕 시혼은 앞서 모압 사람들에게서 땅을 빼앗은 왕이었다. 이스라엘은 사신을 보내 왕의 큰길로만 지나가겠다고 청했으나, 시혼은 허락하지 않고 백성을 모아 이스라엘을 치러 나왔다.",
     "refs": [
       "민 21:13",
       "민 21:21–24",
@@ -4034,6 +4580,14 @@
       {
         "label": "교회 · 성경 지도 2. 이스라엘의 출애굽과 가나안 진입",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-2?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Arnon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/arnon?lang=eng"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Sihon",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/sihon?lang=eng"
       }
     ]
   },
@@ -4047,7 +4601,7 @@
     ],
     "circa": true,
     "title": "브엘세바의 제사와 밤의 이상",
-    "text": "애굽으로 가던 이스라엘(야곱)이 브엘세바에 이르러 아버지 이삭의 하나님께 희생제사를 드렸다. 그 밤에 하나님이 이상 중에 이스라엘에게 나타나 말씀하셨다. “나는 하나님이라 네 아버지의 하나님이니 애굽으로 내려가기를 두려워하지 말라 내가 거기서 너로 큰 민족을 이루게 하리라”(창 46:3).",
+    "text": "애굽으로 가던 이스라엘(야곱)이 브엘세바에 이르러 아버지 이삭의 하나님께 희생제사를 드렸다. 그 밤에 하나님이 이상 중에 이스라엘에게 나타나 말씀하셨다. “나는 하나님이라 네 아버지의 하나님이니 애굽으로 내려가기를 두려워하지 말라 내가 거기서 너로 큰 민족을 이루게 하리라”(창 46:3). 브엘세바는 ‘맹세의 우물’이라는 뜻으로, 아브라함이 이곳에서 그랄 왕 아비멜렉과 맺은 언약에서 온 이름이다. 그 밤에 주님은 요셉이 야곱의 눈을 감겨 주리라는 약속도 하셨는데, 경전 도움말은 죽은 사람의 눈을 감기는 일이 가장 가깝고 사랑하는 친척의 책임이었다고 설명한다.",
     "refs": [
       "창 46:1–7"
     ],
@@ -4055,6 +4609,14 @@
       {
         "label": "교회 · 복음 자료실: 창세기 46장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/gen/46?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Beersheba",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/beersheba?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 창세기 42~50장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/11-genesis-42-50?lang=kor"
       }
     ]
   },
@@ -4068,7 +4630,7 @@
     ],
     "circa": true,
     "title": "고센에서 요셉과 다시 만남",
-    "text": "야곱은 유다를 앞서 보내 고센으로 인도하게 했고, 요셉은 수레를 갖추고 고센으로 올라가 아버지의 목을 안고 울었다. 바로는 요셉의 가족을 고센 땅에 살게 했고, 이스라엘 족속은 그곳에서 생육하고 번성했다.",
+    "text": "야곱은 유다를 앞서 보내 고센으로 인도하게 했고, 요셉은 수레를 갖추고 고센으로 올라가 아버지의 목을 안고 울었다. 바로는 요셉의 가족을 고센 땅에 살게 했고, 이스라엘 족속은 그곳에서 생육하고 번성했다. 성경 사전은 목초지가 있던 고센이 나일 강 삼각주의 동쪽에 있었을 것으로 본다. 경전 도움말은 많은 학자가 요셉 시대의 애굽 북부를 애굽인이 아닌 힉소스 민족이 지배했다고 보며, 뒤에 일어난 새 바로가 이스라엘 백성을 경계하게 되었다고 설명한다.",
     "refs": [
       "창 46:28–34",
       "창 47:1–6",
@@ -4086,6 +4648,14 @@
       {
         "label": "교회 · 성경 지도 9. 구약의 세계",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bible-maps/map-9?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Goshen",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/goshen?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 출애굽기 1~6장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/12-exodus-1-6?lang=kor"
       }
     ]
   },
@@ -4099,7 +4669,7 @@
     ],
     "circa": true,
     "title": "엘리야와 엘리사가 길갈에서 나감",
-    "text": "여호와께서 엘리야를 회오리 바람으로 하늘로 올리고자 하실 때, 엘리야가 엘리사와 함께 길갈에서 나갔다. 엘리사는 여기 머물라는 엘리야의 말에도 당신을 떠나지 않겠다고 맹세하며 따라갔다.",
+    "text": "여호와께서 엘리야를 회오리 바람으로 하늘로 올리고자 하실 때, 엘리야가 엘리사와 함께 길갈에서 나갔다. 엘리사는 여기 머물라는 엘리야의 말에도 당신을 떠나지 않겠다고 맹세하며 따라갔다. 성경 사전은 이곳을 여리고 근처의 길갈과 구별하여 벧엘 근처의 길갈로 설명한다. 경전 도움말은 엘리사가 엘리야를 스승이자 아버지로 여겼으며, 엘리야가 죽지 않고 변화되어 하늘로 들려 올라갔다고 설명한다. 엘리야는 후에 커틀랜드 성전에서 인봉 권능의 열쇠를 전했다.",
     "refs": [
       "왕하 2:1–2"
     ],
@@ -4111,6 +4681,10 @@
       {
         "label": "교회 · 성경 사전(영문): Gilgal",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/gilgal?lang=eng"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기하 2~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/26-2-kings-2-7?lang=kor"
       }
     ]
   },
@@ -4153,7 +4727,7 @@
     ],
     "circa": true,
     "title": "엘리사가 여리고의 물을 고침",
-    "text": "여리고 사람들이 성읍의 물이 나쁘다고 하자 엘리사가 새 그릇에 소금을 담아 오게 하여 물 근원에 던졌고, 물이 고쳐졌다.",
+    "text": "여리고 사람들이 성읍의 물이 나쁘다고 하자 엘리사가 새 그릇에 소금을 담아 오게 하여 물 근원에 던졌고, 물이 고쳐졌다. 경전 안내서는 물의 근원을 고친 일을 비롯한 엘리사의 기적들이 그가 엘리야의 권세를 받았음을 증거한다고 설명한다. 소금은 고대에 음식을 보존하는 데 중요했고 생명에 필수적인 것으로 여겨졌다. 『와서 나를 따르라』는 엘리사의 기적들에 생명을 주고 치유하는 주님의 권능이 나타나 있다고 설명한다.",
     "refs": [
       "왕하 2:15–22"
     ],
@@ -4161,6 +4735,18 @@
       {
         "label": "교회 · 복음 자료실: 열왕기하 2장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 엘리사",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/elisha?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 소금",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/salt?lang=kor"
+      },
+      {
+        "label": "교회 · 와서 나를 따르라 2026 구약전서: 열왕기하 2~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/28?lang=kor"
       }
     ]
   },
@@ -4659,7 +5245,7 @@
     ],
     "circa": true,
     "title": "여호수아가 라기스를 점령함",
-    "text": "여호수아는 온 이스라엘과 더불어 립나에서 라기스로 나아가 진을 치고 싸워 이튿날 성읍을 점령했다. 그때 게셀 왕 호람이 라기스를 도우러 올라왔으나 여호수아가 그와 그의 백성을 쳤다. 이스라엘은 라기스에서 에글론으로 나아갔다.",
+    "text": "여호수아는 온 이스라엘과 더불어 립나에서 라기스로 나아가 진을 치고 싸워 이튿날 성읍을 점령했다. 그때 게셀 왕 호람이 라기스를 도우러 올라왔으나 여호수아가 그와 그의 백성을 쳤다. 이스라엘은 라기스에서 에글론으로 나아갔다. 라기스는 헤브론과 해안 사이에 있던 아모리 사람들의 성읍으로, 나중에 유다에 속했고 르호보암이 요새로 만들었다. 훗날 산헤립이 이곳을 점령했으며, 성경 사전은 그 포위 장면이 지금도 남아 있는 앗수르 기념물에 묘사되어 있다고 설명한다.",
     "refs": [
       "수 10:31–35"
     ],
@@ -5127,7 +5713,8 @@
     "text": "주께서는 모세에게 “내가 그들 중에 거할 성소를 그들이 나를 위하여 짓되 무릇 내가 네게 보이는 모양대로 장막을 짓고 기구들도 그 모양을 따라 지을지니라”라고 명하셨다(출 25:8–9). 이스라엘은 출애굽 둘째 해 첫째 달 초하루에 성막을 세웠고, 구름이 회막을 덮고 여호와의 영광이 성막에 충만했다. 경전 안내서는 성막을 출애굽 기간 이스라엘의 예배의 중심이었던 주의 집, 곧 해체했다가 다시 세울 수 있는 이동식 성전으로 설명한다.",
     "refs": [
       "출 25:8–9",
-      "출 40:17–38"
+      "출 40:17–38",
+      "레 8:10–12"
     ],
     "sources": [
       {
@@ -5149,6 +5736,10 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 출애굽기 35~40장; 레위기 1장; 4장; 16장; 19장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/18?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 레위기 8장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/lev/8?lang=kor"
       }
     ],
     "videos": [
@@ -7139,7 +7730,7 @@
     ],
     "circa": true,
     "title": "므낫세의 포로와 회개",
-    "text": "유다 왕 므낫세와 그 백성이 여호와의 말씀을 듣지 않자, 여호와께서 앗수르 왕의 군대 지휘관들이 와서 치게 하셨다. 그들은 므낫세를 사로잡아 쇠사슬로 결박하여 바벨론으로 끌고 갔다. 환난 중에 므낫세가 하나님 앞에 크게 겸손하여 간구하자 하나님이 그의 기도를 들으시고 예루살렘에 돌아와 다시 왕위에 앉게 하셨으며, 역대하는 므낫세가 그제서야 여호와께서 하나님이신 줄을 알았다고 적는다. 그는 돌아와 이방 신들과 우상을 제거하고 여호와의 제단을 보수했다.",
+    "text": "유다 왕 므낫세와 그 백성이 여호와의 말씀을 듣지 않자, 여호와께서 앗수르 왕의 군대 지휘관들이 와서 치게 하셨다. 그들은 므낫세를 사로잡아 쇠사슬로 결박하여 바벨론으로 끌고 갔다. 환난 중에 므낫세가 하나님 앞에 크게 겸손하여 간구하자 하나님이 그의 기도를 들으시고 예루살렘에 돌아와 다시 왕위에 앉게 하셨으며, 역대하는 므낫세가 그제서야 여호와께서 하나님이신 줄을 알았다고 적는다. 그는 돌아와 이방 신들과 우상을 제거하고 여호와의 제단을 보수했다. 경전 도움말은 므낫세를 사악한 왕들 가운데 하나로 꼽으며, 그의 불순종으로 유다가 신성한 보호를 받지 못하게 되었다고 설명한다. 성경 사전은 므낫세가 언약궤를 치웠고 요시야가 되돌려 놓은 것으로 보인다고 설명한다.",
     "refs": [
       "대하 33:10–16"
     ],
@@ -7147,6 +7738,14 @@
       {
         "label": "교회 · 복음 자료실: 역대하 33장",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/2-chr/33?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 열왕기하 2~7장",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/26-2-kings-2-7?lang=kor"
+      },
+      {
+        "label": "교회 · 성경 사전(영문): Ark of the Covenant",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/ark-of-the-covenant?lang=eng"
       }
     ]
   },
@@ -7266,7 +7865,8 @@
     "refs": [
       "학 1:1–15",
       "학 2:1–9",
-      "스 6:14–16"
+      "스 6:14–16",
+      "슥 4:9–10"
     ],
     "sources": [
       {
@@ -7292,6 +7892,10 @@
       {
         "label": "교회 · 와서 나를 따르라 2026 구약전서: 학개 1~2장; 스가랴 1~4장; 7~14장",
         "url": "https://www.churchofjesuschrist.org/study/manual/come-follow-me-for-home-and-church-old-testament-2026/50?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 스가랴 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/zech/4?lang=kor"
       }
     ]
   },
@@ -8686,6 +9290,149 @@
         "label": "교회 · 성경 사전(영문): Uz",
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bd/uz?lang=eng"
       }
+    ]
+  },
+  {
+    "id": "hosea-northern-kingdom",
+    "placeId": null,
+    "collection": "ot",
+    "year": [
+      -760,
+      -740
+    ],
+    "circa": true,
+    "title": "북왕국 이스라엘에 전한 호세아의 예언",
+    "text": "호세아는 여로보암 이세의 통치 후반에 북왕국 이스라엘에서 예언했다. 그는 나라가 기울던 때에 이스라엘의 배반을 꾸짖으면서도 “이스라엘아 네 하나님 여호와께로 돌아오라”(호 14:1)고 전했다. 경전 안내서는 백성에 대한 하나님의 사랑이 이 책의 기본 주제라고 설명한다. 예언한 성읍은 기록되어 있지 않아 지도에 표시하지 않으며, 연대는 경전 도움말이 적은 주전 700년대 중반이다.",
+    "refs": [
+      "호 1:1",
+      "호 14:1–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 호세아 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 호세아 14장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/hosea/14?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 호세아",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/hosea?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 호세아 1~6장; 10~14장; 요엘",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/45-hosea-1-6-10-14-joel?lang=kor"
+      }
+    ],
+    "relatedPlaceIds": [
+      "samaria"
+    ]
+  },
+  {
+    "id": "zephaniah-day-of-the-lord",
+    "placeId": null,
+    "collection": "ot",
+    "year": [
+      -639,
+      -608
+    ],
+    "circa": true,
+    "title": "스바냐가 전한 여호와의 날",
+    "text": "스바냐는 유다 왕 요시야의 시대에 말씀을 받았다(습 1:1). 그는 “여호와의 날이 가까웠으므로”(습 1:7) 유다와 여러 나라에 심판이 임박했다고 경고하며 주님을 구하라고 권했고, 하나님의 백성이 다시 모여 화를 두려워하지 않을 날도 예언했다. 본문은 예언한 곳을 적지 않아 지도에 표시하지 않는다. 연대는 경전 안내서가 적은 요시야의 통치 기간이다.",
+    "refs": [
+      "습 1:1–7",
+      "습 3:14–20"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 스바냐 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/zeph/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 스바냐 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/zeph/3?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 스바냐",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/zephaniah?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 미가; 나훔; 하박국; 스바냐",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "habakkuk-question",
+    "placeId": null,
+    "collection": "ot",
+    "year": [
+      -609,
+      -598
+    ],
+    "circa": true,
+    "title": "하박국의 물음과 여호와의 대답",
+    "text": "유다의 선지자 하박국은 “여호와여 내가 부르짖어도 주께서 듣지 아니하시니 어느 때까지리이까”(합 1:2)라고 여쭈었다. 여호와께서는 갈대아 사람 곧 바벨론을 일으키리라고 알리셨고(합 1:6), “의인은 그의 믿음으로 말미암아 살리라”(합 2:4)고 대답하셨다. 경전 안내서는 그가 여호야김의 통치 때 유대에서 말한 것으로 여겨진다고 설명한다. 본문은 장소를 적지 않아 지도에 표시하지 않는다.",
+    "refs": [
+      "합 1:1–6",
+      "합 2:1–4"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 하박국 1장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/hab/1?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 하박국 2장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/hab/2?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 하박국",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/habakkuk?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 미가; 나훔; 하박국; 스바냐",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/47-micah-nahum-habakkuk-zephaniah?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "malachi-jerusalem",
+    "placeId": "jerusalem",
+    "collection": "ot",
+    "year": [
+      -430,
+      -430
+    ],
+    "circa": true,
+    "title": "말라기의 예언 — 십일조와 엘리야의 약속",
+    "text": "말라기는 바벨론에서 돌아온 유대인들을 예루살렘에서 가르친 선지자였다. 그는 온전한 십일조를 창고에 들이라는 말씀과(말 3:10), 여호와의 크고 두려운 날이 이르기 전에 선지자 엘리야를 보내시리라는 약속을 전했다(말 4:5–6). 구주께서는 니파이인에게 말라기 3장과 4장을 인용하셨고(3니 24–25), 엘리야는 1836년 커틀랜드 성전에 나타났다(교성 110:13–16). 연대는 경전 안내서를 따랐으며, 경전 도움말은 정확한 시기가 확실하지 않아 주전 500년에서 350년 사이로 추정한다고 설명한다.",
+    "refs": [
+      "말 1:1",
+      "말 3:1–12",
+      "말 4:5–6"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 복음 자료실: 말라기 3장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/mal/3?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 말라기 4장",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/ot/mal/4?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 안내서: 말라기",
+        "url": "https://www.churchofjesuschrist.org/study/scriptures/gs/malachi?lang=kor"
+      },
+      {
+        "label": "교회 · 경전 도움말 구약전서: 말라기",
+        "url": "https://www.churchofjesuschrist.org/study/manual/scripture-helps-old-testament/49-malachi?lang=kor"
+      }
+    ],
+    "relatedPlaceIds": [
+      "kirtland-temple"
     ]
   }
 ]

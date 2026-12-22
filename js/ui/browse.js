@@ -23,7 +23,7 @@ import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], stepBack = () => false, howto = null }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), studyDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], stepBack = () => false, howto = null }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -238,7 +238,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const searchLive = (s) => !!(s.queryLive && (s.query || '').trim());
 
   // ---------- the parts ----------
-  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc, people, personStops, stepBack, howto };
+  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc, people, personStops, stepBack, howto, study: () => studyDoc().data };
   const { prophetsBox, womenBox, spend } = createBoxes(ctx);
   const { renderStart, example } = createStart(ctx);
   const results = createResults(ctx, { list, example });
@@ -268,7 +268,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const filesKey = (state) => {
     const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
     const m = j ? journeyMetrics(j) : null;
-    return `${m ? m.status : ''}|${templesDoc().status}`;
+    return `${m ? m.status : ''}|${templesDoc().status}|${state.selectedPersonId ? studyDoc().status : ''}`;
   };
   // Only the 후기의 선지자 / 여성들의 이야기 text arrived (after the first frame), over the plain list: those two
   // boxes are drawn again in place, not the whole list (review optimization 3c). False when that cannot be done.

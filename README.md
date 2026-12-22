@@ -54,6 +54,12 @@ Key people of the scriptures and Church history have a person view: choose one i
 - The four Gospels follow the Church's [Harmony of the Gospels](https://www.churchofjesuschrist.org/study/scriptures/harmony?lang=eng): `seq` is the part × 1000 + the row.
 - Church history events of one year take `seq` = month × 100 + day where the order matters; on one person's or place's list, all events of that year have it or none.
 
+## Study links
+
+Under an event, 더 읽기 links the Church's study pages on its chapters (경전 도움말, 와서 나를 따르라, 계시를 받은 배경, 교리와 성약 역사 자료) and the topics the Topical Guide lists its verses under. A topic opens the Korean 경전 안내서; the Topical Guide and the Bible Dictionary are in English only. None of this is written on the events: `js/core/study.js` finds it by their `refs` in `data/study.json`, so a new event has its links at once.
+
+`npm run study` rebuilds that file from churchofjesuschrist.org. Run it when a new year's 와서 나를 따르라 course replaces the one of its volume (`COURSES` in `scripts/build-study.mjs`), or after changing the topics (`scripts/lib/study-topics.mjs`).
+
 ## Running locally
 
     python3 -m http.server 8000

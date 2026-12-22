@@ -1,4 +1,5 @@
 import { loadCore, createDetailLoader, createDocLoader, lazyModule, retryModules, DATA_FILES, METRICS_FILE } from './core/load.js';
+import { STUDY_FILE } from './core/study.js';
 import { TEMPLES_FILE, templeOf, templesNeeded, templeStandIns, layerTemples, oldTemplesOnMap, oldTempleMarks } from './core/temples.js';
 import { closesStacked } from './core/backstack.js';
 import { placeCardFiles, journeyFiles } from './core/lazy.js';
@@ -141,6 +142,8 @@ async function boot() {
     return { status: d.status, entry: d.status === 'ready' ? lib.journeyMetricsOf(d.data, j.id) : null, lib };
   };
   const templesDoc = () => docs.get(TEMPLES_FILE);
+  // the study pages and topics by chapter and verse, with the first card or person opened (core/study.js)
+  const studyDoc = () => docs.need(STUDY_FILE);
   // the open journey's years, mapped stops and stop places: the temples drawn with it (core/temples.js
   // journeyTemples, oldTemplesOnMap)
   const journeyOf = (id) => {
@@ -239,7 +242,7 @@ async function boot() {
     close: (o) => { howto.layer.close(o); kings.close(o); },
   });
   browse = renderBrowse($('index'), ds, index, store, {
-    map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc,
+    map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc, studyDoc,
     people, personStops: personStopsOf, stepBack: () => back.back(), howto,
   });
   renderRuler($('ruler'), ds, index, store);
@@ -445,7 +448,7 @@ async function boot() {
     if (state.selectedTempleId && !state.selectedPlaceId) { lastDetail = null; renderTempleDrawer(state); return; }
     lastTemple = null;
     saidTemple = null;
-    const keys = DETAIL_KEYS.map(k => (k === 'detail' ? detailKey(cardFiles(state)) : state[k]));
+    const keys = DETAIL_KEYS.map(k => (k === 'detail' ? `${detailKey(cardFiles(state))}|${state.selectedPlaceId ? studyDoc().status : ''}` : state[k]));
     if (lastDetail && keys.every((v, i) => v === lastDetail[i])) {
       if (state.selectedPlaceId && state.cardFocus !== focusLive && state.cardFocus) scrollToFocus(state, detailOf(cardFiles(state)).status);
       return;
@@ -464,7 +467,7 @@ async function boot() {
       // to the focus row after the redraw; focus anywhere else (the search box, the map) is left where it is
       const focusIn = !!was && was.contains(document.activeElement);
       const detail = detailOf(cardFiles(state));
-      renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch, detail, people: people(), showPlace: (id) => { if (mapReady) showLinkedPlace(id, 600); } });
+      renderDetail(drawer, state.selectedPlaceId, ds, index, store, { sch, detail, people: people(), study: studyDoc().data, showPlace: (id) => { if (mapReady) showLinkedPlace(id, 600); } });
       if (was) {
         const card = drawer.querySelector('.drawer__card');
         if (card) { restoreRows(card, opened); card.scrollTop = top; }

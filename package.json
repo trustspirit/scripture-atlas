@@ -8,6 +8,7 @@
     "icons": "node scripts/make-icons.mjs",
     "sw": "node scripts/build-sw.mjs",
     "font": "node scripts/build-font.mjs",
+    "study": "node scripts/build-study.mjs",
     "check:women": "node scripts/check-women-names.mjs",
     "check:temples": "node scripts/check-temple-urls.mjs"
   }

@@ -10841,7 +10841,9 @@
     "seq": 301,
     "title": "웬트워스 서한과 신앙개조",
     "text": "시카고의 주간지 「시카고 데모크랫」의 사주이자 편집인인 존 웬트워스는 역사가 조지 바스토를 위해 조셉 스미스에게 교회의 역사를 써 달라고 요청했다. 조셉은 첫번째 시현과 몰몬경의 출현, 1830년의 교회 조직, 성도들이 겪은 박해를 요약하고 끝에 열세 가지 신앙 고백을 붙였으며, 이 글은 1842년 3월 1일 나부에서 발행된 「타임즈 앤드 시즌즈」에 실렸다. 값진 진주 소개는 이 성명문이 웬트워스 서한으로 널리 알려진 교회 약사와 함께 실린 것이 오늘날의 신앙개조라고 설명한다.",
-    "refs": [],
+    "refs": [
+      "신개 1:1–13"
+    ],
     "sources": [
       {
         "label": "교회 · 복음 자료실: 값진 진주 소개",
@@ -13773,6 +13775,355 @@
       {
         "label": "교회 · 계시를 받은 배경: 토머스 마쉬의 신앙과 타락",
         "url": "https://www.churchofjesuschrist.org/study/manual/revelations-in-context/the-faith-and-fall-of-thomas-marsh?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-jaehan-baptism-1927",
+    "placeId": "hawaiian-islands",
+    "collection": "history",
+    "year": [
+      1927,
+      1927
+    ],
+    "seq": 920,
+    "title": "김재한의 침례",
+    "text": "1927년 9월 20일 김재한이 하와이에서 침례를 받았다. 교회의 대한민국 연대기는 그를 지금까지 알려진 첫 한국인 침례자로 꼽는다. 한국 땅에서 첫 침례가 이루어진 것은 그로부터 약 25년 뒤인 1952년 부산 송도 앞바다에서였다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "kr-first-sunday-school-1954",
+    "placeId": "seoul",
+    "collection": "history",
+    "year": [
+      1954,
+      1954
+    ],
+    "seq": 200,
+    "title": "첫 한국어 주일학교",
+    "text": "전쟁이 멎은 이듬해인 1954년 2월 서울에서 첫 한국어 주일학교가 조직되고 김호직이 교육장을 맡았다. 초기 개종자 이호남은 김호직의 목적이 오로지 한국 교회의 앞날을 이끌 젊은이들을 가르치는 데 있었다고 회고했다. 문교부 차관이던 때 이승만 대통령이 일요일에 급히 찾았지만, 김호직은 맡은 공과를 다 마치고서야 자리를 떴다고 한다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 개요",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-overview?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      },
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "kr-first-missionaries-1956",
+    "placeId": "korea-peninsula",
+    "collection": "history",
+    "year": [
+      1956,
+      1956
+    ],
+    "seq": 400,
+    "title": "첫 전임 선교사들의 도착",
+    "text": "1956년 4월 일본에서 온 두 사람이 한국의 첫 전임 선교사로 도착했다. 당시 한국에서는 후기 성도 선교사를 제대로 된 그리스도교 선교사로 인정하지 않아 입국이 허락되지 않았으나, 김호직이 재정 보증을 서고 이들이 한국인에게 해를 끼치지 않으리라고 약속하여 길을 열었다. 같은 해 이영범은 한국 성도 가운데 처음으로 전임 선교사가 되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-legal-recognition-1957",
+    "placeId": "seoul",
+    "collection": "history",
+    "year": [
+      1957,
+      1957
+    ],
+    "seq": 411,
+    "title": "교회의 법적 인가",
+    "text": "1957년 4월 11일 교회가 지방부 회장 김호직의 도움으로 대한민국 정부의 법적 인가를 받았다. 김호직은 1956년 서울시 교육 위원회에 들어갔는데, 당시 이 위원회가 시의 종교 관련 업무를 맡고 있었다. 그가 교회의 법인 설립안을 직접 위원회에 올려 지지하자 안건이 통과되었고, 한인상은 이를 거의 기적 같은 일로 기억했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "kr-relief-society-1957",
+    "placeId": "busan",
+    "collection": "history",
+    "year": [
+      1957,
+      1957
+    ],
+    "seq": 825,
+    "title": "부산과 서울의 상호부조회",
+    "text": "1957년 8월 25일 부산의 남부 지부에 상호부조회가 조직되어 김도필이 초대 회장이 되었고, 서울에도 상호부조회가 조직되었다. 부산 근처에서 세 자녀와 작은 기념품 가게를 꾸리던 김도필은 가게에 들른 미 공군 성도의 초대로 교회를 알게 되었다. 그녀는 먼저 침례받은 딸이 건넨 일본어 몰몬경을 깊이 공부한 뒤 침례를 받았고, 상호부조회에서 몰몬경을 가르쳤다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-kim-ho-jik-death-1959",
+    "placeId": "korea-peninsula",
+    "collection": "history",
+    "year": [
+      1959,
+      1959
+    ],
+    "seq": 831,
+    "title": "김호직의 별세",
+    "text": "1959년 8월 인도에서 열린 유엔 식량 농업 기구 회의에 한국 대표로 다녀온 김호직이 8월 31일 뇌졸중으로 세상을 떠났다. 그는 1955년부터 그날까지 한국 지방부 회장으로 봉사했다. 장례식에는 전국 거의 모든 대학의 총장과 학장이 찾아왔는데, 저마다 김호직에게서 교회에 나오라는 초대를 여러 번 받았다고 말했다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 10장 “중요한 건 시간”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/10-time-is-crucial?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-seoul-east-chapel-1966",
+    "placeId": "seoul",
+    "collection": "history",
+    "year": [
+      1966,
+      1966
+    ],
+    "seq": 910,
+    "title": "서울 동 예배당 헌납",
+    "text": "1966년 9월 10일 서울 동 예배당이 헌납되었다. 교회가 대한민국에 지은 첫 집회소였다. 교회는 이 무렵 방송으로도 이름을 알리기 시작했다. 그해 1월 2일 회원과 선교사들이 교회를 소개하는 30분짜리 텔레비전 연속물의 첫 회를 선보였고, 1968년 5월부터 KBS 라디오가 태버내클 합창단의 ‘음악과 진리의 말씀’을 한국어로 옮긴 메시지와 함께 내보냈다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-rhee-honam-sealing-1967",
+    "placeId": "salt-lake-valley",
+    "collection": "history",
+    "year": [
+      1967,
+      1967
+    ],
+    "seq": 400,
+    "title": "이호남과 박윤순의 성전 인봉",
+    "text": "1967년 4월 이호남과 박윤순이 솔트레이크시티에서 성전 인봉 의식을 받았다. 산 자를 위한 인봉을 받은 첫 한국인 부부였다. 한국 성도에게 성전은 오랫동안 먼 곳이어서, 1981년까지도 인봉을 받은 부부는 스무 쌍뿐이었다. 이호남은 1973년 한국 서울 스테이크의 초대 회장이 되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「“영원한 계획은 현실이 되었습니다”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-03-the-eternal-plan-became-real?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-tender-apples-1969",
+    "placeId": "seoul",
+    "collection": "history",
+    "year": [
+      1969,
+      1969
+    ],
+    "seq": 1100,
+    "title": "황근옥과 텐더 애플즈",
+    "text": "보육원 송죽원의 원장 황근옥은 후기 성도라는 사실이 알려지자, 교회를 떠나든지 원장직을 내려놓든지 하라는 후원자들의 요구를 받고 보육원을 떠났다. 1969년 11월 어느 밤 그녀를 따르던 소녀들이 짐을 싸 들고 서울의 황근옥 집으로 찾아왔다. 그녀는 1974년 소녀들을 위한 새 보육원을 열었고, 소녀들의 노래 그룹 텐더 애플즈는 선교사 그룹 뉴 호라이즌과 전국을 돌며 교회를 알렸다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1993년 10월: Shirleen Meek Saunders, “Whang Keun-Ok: Caring for Korea’s Children” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1993/10/whang-keun-ok-caring-for-koreas-children?lang=eng"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 11장 “다른 나라에서”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/11-in-any-other-country?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 16장 “오늘 하루만”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/16-just-this-day?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-laie-temple-trip-1970",
+    "placeId": "laie-hi",
+    "collection": "history",
+    "year": [
+      1970,
+      1970
+    ],
+    "seq": 800,
+    "title": "한국 성도들의 첫 단체 성전 여행",
+    "text": "1970년 8월 한국 성도들이 가장 가까운 성전이던 하와이 라이에 성전으로 첫 단체 여행을 떠났다. 정부가 부부의 해외여행을 규제하던 때라, 선교부 지도자들은 여섯 쌍의 부부가 떠날 허가를 얻으려고 여섯 달 동안 애썼다. 이듬해 출장길에 솔트레이크 성전에 들어가 본 한인상이 그 경험을 전하자, 모임에 온 성도들은 성전을 만진 그의 손을 빠짐없이 잡아 보았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「“영원한 계획은 현실이 되었습니다”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-03-the-eternal-plan-became-real?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-busan-mission-1975",
+    "placeId": "busan",
+    "collection": "history",
+    "year": [
+      1975,
+      1975
+    ],
+    "seq": 701,
+    "title": "한국 부산 선교부 조직",
+    "text": "1975년 7월 1일 한국 부산 선교부가 새로 조직되고, 한인상과 아내 이규인이 이를 감리하도록 부름받았다. 한인상은 선교부 회장으로 봉사한 첫 한국인이었다. 그는 1978년 한국인으로는 처음으로 십이사도 정원회의 지역 대표가 되었고, 1991년에는 칠십인 제이 정원회에 부름받았다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-area-conference-1975",
+    "placeId": "seoul",
+    "collection": "history",
+    "year": [
+      1975,
+      1975
+    ],
+    "seq": 815,
+    "title": "첫 한국 지역 대회",
+    "text": "1975년 8월 15~17일 서울에서 첫 한국 지역 대회가 열려 스펜서 더블류 킴볼 회장이 감리했다. 킴볼 회장은 아시아의 첫 성전이 될 도쿄 성전의 건축 계획을 한국 성도들에게 알렸다. 대회장은 20년 전 조셉 필딩 스미스가 한국을 헌납한 언덕 바로 아래의 체육관이었으며, 문화의 밤이 열린 첫날에는 9,000명이 자리를 채웠다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · Ensign 1975년 10월: Bruce K. Grant, “Conference in Korea” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1975/10/news-of-the-church/conference-in-korea?lang=eng"
+      }
+    ]
+  },
+  {
+    "id": "kr-area-conference-1980",
+    "placeId": "seoul",
+    "collection": "history",
+    "year": [
+      1980,
+      1980
+    ],
+    "seq": 1026,
+    "title": "서울 지역 대회와 성전의 소망",
+    "text": "1980년 10월 26일 서울 지역 대회에서 스펜서 더블류 킴볼 회장은 머지않아 한국에도 성전이 서기를 바란다고 말했다. 그의 방문 기간에 정부는 부부가 함께 출국하기 어렵게 하던 법을 다시 살펴보겠다고 밝혔다. 이어 열린 도쿄 성전 헌납식의 첫 모임에서 한인상은 폐회 기도로 한국에도 성전이 세워지기를 간구했고, 이듬해 4월 서울 성전 건축 계획이 발표되었다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · Ensign 1981년 1월: “Times of Great Blessings: Witnessing the Miracles” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1981/01/news-of-the-church/times-of-great-blessings-witnessing-the-miracles?lang=eng"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「“영원한 계획은 현실이 되었습니다”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-03-the-eternal-plan-became-real?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-fast-for-north-korea-1997",
+    "placeId": "korea-peninsula",
+    "collection": "history",
+    "year": [
+      1997,
+      1997
+    ],
+    "seq": 706,
+    "title": "북한 주민을 위한 특별 금식",
+    "text": "1997년 7월 6일 한국 성도들이 북한 주민들을 위해 특별 금식을 하고, 대한적십자사에 보낼 헌금을 모았다. 한반도에는 1948년 두 정부가 들어섰고 1950년부터 1953년까지 전쟁이 이어졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 10장 “중요한 건 시간”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/10-time-is-crucial?lang=kor"
+      }
+    ]
+  },
+  {
+    "id": "kr-gangneung-helping-hands-2018",
+    "placeId": "gangneung",
+    "collection": "history",
+    "year": [
+      2018,
+      2018
+    ],
+    "seq": 200,
+    "title": "평창 동계 올림픽과 헬핑핸즈센터",
+    "text": "2018년 2~3월 평창 동계 올림픽과 장애인 올림픽 기간에 교회 자원봉사자들이 강릉시 헬핑핸즈센터에서 방문객에게 통역과 간식, 몸을 녹일 자리를 내주었다. 두 달 남짓 동안 회원과 지역 주민 750여 명이 1만여 명을 도왔다. 이 봉사 정신은 그해 5월 26일 전국에서 3,000명이 참여한 제1회 ‘도움의 손길 한국 봉사의 날’로 이어졌다.",
+    "refs": [],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 「봉사 정신의 확산」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-06-spreading-the-spirit-of-service?lang=kor"
       }
     ]
   }

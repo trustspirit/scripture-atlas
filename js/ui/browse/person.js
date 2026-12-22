@@ -11,11 +11,15 @@ import { sourceGroupsEl } from '../sources.js';
 import { sectionNav } from '../sectionnav.js';
 import { eventTextEl } from '../names.js';
 import { schTag } from './common.js';
+import { studyEl } from '../study.js';
+import { relatedEl, relatedCount } from '../media.js';
+import { notCited } from '../../core/related.js';
+import { entriesFor } from '../../core/study.js';
 
 const WHERE_NONE = { none: '장소 기록 없음', unknown: '위치 미상' };
 
 /** `jd` is the index's detail element (shared with the journey detail). Returns {render, clear}. */
-export function createPersonDetail({ index, act, sch, colById, people, personStops, openList, stepBack = () => false, listDetail = () => ({ status: 'ready' }), listRetry = () => {} }, { jd, inDrawer }) {
+export function createPersonDetail({ index, act, sch, colById, people, personStops, openList, stepBack = () => false, listDetail = () => ({ status: 'ready' }), listRetry = () => {}, study = () => null }, { jd, inDrawer }) {
   /** data/people.json's text (summary, story, sources): its status, with 다시 시도. */
   const textDetail = () => ({ status: listDetail().status, retry: listRetry });
   let shownFor = null;
@@ -61,6 +65,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       eventTextEl(e, idx, (id) => act.personFromCard(id), 'pc-text', { exclude: self }),
       e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
       card,
+      studyEl(study(), e.refs),
     ]);
   }
 
@@ -163,9 +168,12 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       return b;
     });
     const srcEl = sourceGroupsEl(p.sources, 'd-sources');
+    const further = notCited(entriesFor(study(), 'people', p.id), p.sources);
+    const furtherEl = relatedEl(further);
     const body = [
       list,
       journeyBtns.length ? sec('이 인물의 여정', '여정', journeyBtns.length, journeyBtns) : null,
+      furtherEl ? sec('관련 자료', '관련 자료', relatedCount(further), [furtherEl]) : null,
       srcEl ? el('section', { class: 'jd__src', 'data-nav': '출처' }, [el('h3', { class: 'sec-label', text: '인물 출처' }), srcEl]) : null,
     ].filter(Boolean);
     nav = sectionNav(jd, [intro, ...body], { label: '인물 구역' });

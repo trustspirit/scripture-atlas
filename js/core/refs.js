@@ -31,6 +31,10 @@ const REF = /^(\S+) (\d+)(?::(\d+)(?:[–-]\d+(?::\d+)?)?(?:, ?\d+(?:[–-]\d+)?
 // "공식 선언 1" / "공식 선언 2": the Official Declarations at the end of the Doctrine and Covenants (dc-testament/od/N).
 const OD = /^공식 선언 ([12])$/;
 
+const SLUG = new Map([...BOOK].map(([ab, { slug }]) => [slug, ab]));
+/** The book as the references write it, from its 복음 자료실 name ("1-ne" → "니전"); null for an unknown one. */
+export const bookOfSlug = (slug) => SLUG.get(slug) || null;
+
 /** {book, vol, slug, chapter, verse|null} for a reference in a known book; null otherwise (e.g. "JST 요 1:34"). */
 export function parseScriptureRef(ref) {
   const od = OD.exec(String(ref || '').trim());
@@ -47,4 +51,21 @@ export function scriptureUrl(ref) {
   if (!r) return null;
   const base = `https://www.churchofjesuschrist.org/study/scriptures/${r.vol}/${r.slug}/${r.chapter}?lang=kor`;
   return r.verse ? `${base}&id=p${r.verse}#p${r.verse}` : base;
+}
+
+const SPAN = /^(\S+) (\d+)(?::(\d+)(?:[–-](?:(\d+):)?(\d+))?((?:, ?\d+(?:[–-]\d+)?)*))?$/;
+
+/**
+ * The verses a reference covers, [{book, from, to}] with chapter × 1000 + verse at both ends (a chapter alone is
+ * all of it); [] for one in no known book.
+ */
+export function refSpans(ref) {
+  const m = SPAN.exec(String(ref || '').trim());
+  if (!m || !BOOK.has(m[1])) return [];
+  const [, book, c, v, c2, v2, more] = m;
+  const at = (chapter, verse) => Number(chapter) * 1000 + Number(verse);
+  if (!v) return [{ book, from: at(c, 0), to: at(c, 999) }];
+  const out = [{ book, from: at(c, v), to: at(c2 || c, v2 || v) }];
+  for (const [, a, b] of more.matchAll(/(\d+)(?:[–-](\d+))?/g)) out.push({ book, from: at(c, a), to: at(c, b || a) });
+  return out;
 }

@@ -20,6 +20,8 @@ import { isOldTemple, isScriptureTemple, templesOnSite, templeYearsLabel, SCRIPT
 import { kingsStrip } from './kings.js';
 import { eventTextEl } from './names.js';
 import { collapsibleList, OPEN_FIRST } from './collapse.js';
+import { studyEl } from './study.js';
+import { entriesFor } from '../core/study.js';
 
 const HYMN_KIND_KO = { written: '지은 곳', setting: '노래의 배경', history: '역사의 현장', inspired: '영감을 받은 곳' };
 const RELATION_KIND_KO = { elevation: '높낮이', direction: '방향', distance: '거리', adjacent: '인접', within: '안에 있음', boundary: '경계' };
@@ -250,7 +252,7 @@ export function drawerBar(kind, col, onClose, closeLabel, { copy = true } = {}) 
  * Phones put the title first (the photo follows the section chips) so the half-height sheet shows
  * what the card is and how much is below.
  */
-export function renderDetail(root, placeId, ds, index, store, { sch = null, detail = null, people = null, showPlace = () => {} } = {}) {
+export function renderDetail(root, placeId, ds, index, store, { sch = null, detail = null, people = null, study = null, showPlace = () => {} } = {}) {
   const place = index.placeById.get(placeId);
   // the same photo already shown (the card is filled in as its detail arrives): keep it, no second fade
   const hero = place && place.photos && place.photos[0];
@@ -391,6 +393,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
           vids.length ? el('div', { class: 'pc-ev__vids' }, vids) : null,
           relatedPlacesEl(index, e),
           r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-row__gl') : null,
+          studyEl(study, e.refs),
         ] : [
           el('p', { class: 'pc-rev__h', text: `경전 사건 「${e.title}」에 함께 실려 있습니다.` }),
           r.url ? link('복음 자료실에서 읽기 ↗', r.url, 'link pc-row__gl') : null,
@@ -438,6 +441,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
           attachedEl('이 일을 담은 「성도들」', saintsOf(e)),
           attachedEl('이 일과 함께하는 찬송가', hymnsOf(e)),
           relatedPlacesEl(index, e),
+          studyEl(study, e.refs),
         ],
       };
     }), events.length, '사건'));
@@ -511,7 +515,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
 
   // Further study (not sources): 교회 / BYU / 독립 연구 단체, then the map links. A page the card already
   // cites under 출처 is not offered again here: the citation stays, the repeat goes.
-  const furtherLinks = notCited(place.links, sources);
+  const furtherLinks = notCited([...(place.links || []), ...entriesFor(study, 'places', placeId)], sources);
   const related = relatedEl(furtherLinks);
   // the one Google 지도 link lives in the 위치 row (owner 12-18: no second map link at the bottom of the card)
   if (related) parts.push(section('관련 자료', [related], relatedCount(furtherLinks)));

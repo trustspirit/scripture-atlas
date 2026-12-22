@@ -2422,5 +2422,47 @@
       "country": "중국",
       "note": "산둥성."
     }
+  },
+  {
+    "id": "gangneung",
+    "nameKo": "강릉",
+    "nameEn": "Gangneung",
+    "kind": "city",
+    "coord": [
+      128.89611,
+      37.75556
+    ],
+    "certainty": "known",
+    "certaintyNote": "교회 자료는 헬핑핸즈센터가 강릉시에 있었다고만 적는다. 지도의 점은 강릉시를 나타내는 좌표다.",
+    "summary": "2018년 평창 동계 올림픽 때 교회 자원봉사자들이 방문객을 맞은 헬핑핸즈센터가 있던 동해안의 도시.",
+    "background": "강원도 동해안의 도시다. 교회의 세계사 자료에 따르면 헬핑핸즈센터는 강릉시 자원봉사센터와 연계하여 운영되었고, 이곳을 찾은 방문객 가운데 약 1,400명이 나중에 봉사에 참여하겠다며 연락처를 남겼다.",
+    "photos": [
+      {
+        "file": "Gangneung City Aerial Photograph.jpg",
+        "author": "Trainholic",
+        "license": "CC BY-SA 4.0",
+        "caption": "하늘에서 본 강릉 시가지와 동해안"
+      }
+    ],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 「봉사 정신의 확산」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-06-spreading-the-spirit-of-service?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "좌표 · Wikidata: Gangneung (Q42056)",
+        "url": "https://www.wikidata.org/wiki/Q42056"
+      }
+    ],
+    "modern": {
+      "nameKo": "강릉",
+      "nameEn": "Gangneung",
+      "country": "대한민국",
+      "note": "강원특별자치도 강릉시."
+    }
   }
 ]

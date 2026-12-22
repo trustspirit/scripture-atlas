@@ -8633,5 +8633,47 @@
         "url": "https://www.churchofjesuschrist.org/study/scriptures/bofm/ether/15?lang=kor"
       }
     ]
+  },
+  {
+    "id": "kim-ho-jik",
+    "nameKo": "김호직",
+    "nameEn": "Kim Ho Jik",
+    "collections": [
+      "history"
+    ],
+    "aliases": [],
+    "life": [
+      1905,
+      1959
+    ],
+    "summary": "미국 유학 중 침례를 받고 돌아와 한국 교회의 기초를 놓은 학자이자 첫 지방부 회장.",
+    "story": "1905년 평안북도에서 태어난 김호직은 한국인의 영양을 개선할 길을 찾던 학자였다. 1949년 미국 코넬 대학교로 유학해 연구실 동료 올리버 웨이맨에게서 몰몬경을 받았고, 1951년 7월 29일 사스케하나 강에서 침례를 받고 물에서 나올 때 “내 양을 먹이라”라는 음성을 들었다. 전쟁 중인 고국으로 돌아와 문교부 차관을 지내면서도 주일학교에서 젊은이들을 가르쳤으며, 1955년 한국 지방부의 초대 회장이 되었다. 선교사들의 입국과 교회의 법적 인가를 도왔고, 1959년 세상을 떠날 때까지 지방부 회장으로 봉사했다.",
+    "eventIds": [
+      "dc-kim-ho-jik",
+      "dc-korea-first-baptisms",
+      "kr-first-sunday-school-1954",
+      "dc-korea-dedication",
+      "kr-first-missionaries-1956",
+      "kr-legal-recognition-1957",
+      "kr-kim-ho-jik-death-1959"
+    ],
+    "sources": [
+      {
+        "label": "교회 · 세계사: 대한민국 「“내 양을 먹이라”」",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/stories-of-faith/kr-01-feed-my-sheep?lang=kor"
+      },
+      {
+        "label": "교회 · 세계사: 대한민국 연대기",
+        "url": "https://www.churchofjesuschrist.org/study/history/global-histories/south-korea/kr-chronology?lang=kor"
+      },
+      {
+        "label": "교회 · 복음 자료실: 「성도들」 4권 10장 “중요한 건 시간”",
+        "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/10-time-is-crucial?lang=kor"
+      },
+      {
+        "label": "교회 · Ensign 1988년 7월: Denny Roy, “Kim Ho Jik: Korean Pioneer” (영문)",
+        "url": "https://www.churchofjesuschrist.org/study/ensign/1988/07/kim-ho-jik-korean-pioneer?lang=eng"
+      }
+    ]
   }
 ]

@@ -13,9 +13,9 @@ const ds = loadAllFromDisk(fileURLToPath(new URL('..', import.meta.url)));
 const index = buildIndex(ds);
 const byId = new Map(ds.people.map(p => [p.id, p]));
 
-test('people: one entry per person, 195 of them', () => {
-  assert.equal(ds.people.length, 195);
-  assert.equal(byId.size, 195);
+test('people: one entry per person, 196 of them', () => {
+  assert.equal(ds.people.length, 196);
+  assert.equal(byId.size, 196);
 });
 
 test('prophets.json: every entry points at a person and holds only group fields', () => {
@@ -75,7 +75,7 @@ const groupOf = (rows, id) => (rows.find(g => g.items.some(p => p.id === id)) ||
 
 test('the 인물 tab lists every person once', () => {
   const rows = peopleRows(ds.people, new Set(ORDER), ORDER, byFirst);
-  assert.equal(rows.reduce((n, g) => n + g.items.length, 0), 195);
+  assert.equal(rows.reduce((n, g) => n + g.items.length, 0), 196);
 });
 
 test('peopleRows: grouped by the first selected collection of the person', () => {

@@ -16,6 +16,7 @@ import { LAZY_FILES } from '../../js/core/load.js';
 import { KINGS_FILE } from '../../js/core/kings.js';
 import { METRICS_FILE } from '../../js/core/metrics.js';
 import { TEMPLES_FILE } from '../../js/core/temples.js';
+import { STUDY_FILE } from '../../js/core/study.js';
 import { PEOPLE_FILE } from '../../js/core/people.js';
 import { RELIEF } from '../../js/core/schematic.js';
 
@@ -79,7 +80,7 @@ export function precacheList(root) {
   const manifest = JSON.parse(readFileSync(join(root, 'manifest.webmanifest'), 'utf8'));
   const lazy = LAZY_DATA_DIRS.flatMap(d => (existsSync(join(root, d))
     ? readdirSync(join(root, d)).filter(f => f.endsWith('.json')).sort().map(f => `${d}/${f}`) : []));
-  const urls = [...pageUrls(html), ...cssFiles(root, html), ...manifest.icons.map(i => i.src), ...lazy, ...LAZY_FILES, KINGS_FILE, METRICS_FILE, TEMPLES_FILE, PEOPLE_FILE, RELIEF.file,
+  const urls = [...pageUrls(html), ...cssFiles(root, html), ...manifest.icons.map(i => i.src), ...lazy, ...LAZY_FILES, KINGS_FILE, METRICS_FILE, TEMPLES_FILE, STUDY_FILE, PEOPLE_FILE, RELIEF.file,
     ...moduleGraph(root).dynamicOnly];
   const local = ['./', ...new Set(urls.filter(u => !isRemote(u)))];
   const remote = [...new Set(urls.filter(u => isRemote(u) && isPinned(u)))];
