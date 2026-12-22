@@ -81,7 +81,7 @@ test('per-section events leave the event list; narrative events with received st
   assert.deepEqual(narrativeEvents(at('kirtland-oh')).map(e => e.id).sort(), [
     'dc-abraham-papyri-1835', 'dc-doctrine-covenants-1835', 'dc-kirtland-headquarters', 'dc-kirtland-safety-society',
     'dc-lamanite-kirtland', 'dc-school-of-prophets', 'eaw-kirtland-1831', 'eliza-kirtland', 'emma-hymnbook-kirtland', 'jss-patriarch-kirtland', 'ls-kirtland-baptism-1836',
-    'mer-kirtland-book-of-mormon', 'mfs-kirtland-marriage', 'twelve-organized-1835']);
+    'mer-kirtland-book-of-mormon', 'mfs-kirtland-marriage', 'st-seventy-organized-1835', 'st-tippets-loan-kirtland-1834', 'twelve-organized-1835']); // st-: 「성도들」 1권 19장
   assert.deepEqual(narrativeEvents(at('kirtland-temple')).map(e => e.id).sort(), [
     'dc-kirtland-temple-dedication', 'dc-kirtland-temple-keys', 'dc-kirtland-temple-transfer-2024', 'dc-kirtland-temple-vision-137']);
   // (+ Kim Ho Jik's baptism in the Susquehanna, 1951)

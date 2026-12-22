@@ -80,7 +80,19 @@
       1898,
       1901
     ],
-    "birthPlaceId": "mantua-oh"
+    "birthPlaceId": "mantua-oh",
+    "eventIds": [
+      "ls-birth-mantua",
+      "ls-kirtland-baptism-1836",
+      "dc-italy-dedicated",
+      "ls-brigham-city-1853",
+      "dc-manti-temple-dedication",
+      "dc-ella-jensen-1891",
+      "ls-salt-lake-temple-1898",
+      "dc-snow-tithing-st-george",
+      "ls-death-1901",
+      "st-greeting-to-the-world-1901"
+    ]
   },
   {
     "personId": "joseph-f-smith",
@@ -105,7 +117,19 @@
       1945
     ],
     "birthPlaceId": "salt-lake-valley",
-    "birthLabel": "솔트레이크시티"
+    "birthLabel": "솔트레이크시티",
+    "eventIds": [
+      "hjg-birth-slc",
+      "dc-13th-ward-ball-1876",
+      "dc-japan-mission",
+      "dc-laie-temple",
+      "hjg-cardston-temple",
+      "dc-mesa-temple-1927",
+      "hjg-la-temple-site-1936",
+      "hjg-death-1945",
+      "st-oahu-stake-1935",
+      "st-church-relief-plan-1936"
+    ]
   },
   {
     "personId": "george-albert-smith",
@@ -124,7 +148,18 @@
       1951,
       1970
     ],
-    "birthPlaceId": "huntsville-ut"
+    "birthPlaceId": "huntsville-ut",
+    "eventIds": [
+      "dom-birth-huntsville",
+      "dc-mckay-scotland-1897",
+      "dom-marriage-1901",
+      "dom-cape-town-1954",
+      "dom-swiss-temple",
+      "dc-new-zealand-temple-1958",
+      "dc-london-temple-1958",
+      "dom-death-1970",
+      "st-civil-rights-statement-1963"
+    ]
   },
   {
     "personId": "joseph-fielding-smith",
@@ -181,7 +216,19 @@
       2008
     ],
     "birthPlaceId": "salt-lake-valley",
-    "birthLabel": "솔트레이크시티"
+    "birthLabel": "솔트레이크시티",
+    "eventIds": [
+      "gbh-birth-slc",
+      "dc-hinckley-british-mission",
+      "dc-freiberg-temple-1985",
+      "dc-seoul-temple",
+      "dc-family-proclamation-1995",
+      "gbh-colonia-juarez-1997",
+      "dc-nauvoo-temple-rebuilt",
+      "gbh-death-2008",
+      "st-bern-temple-film-1955",
+      "st-suva-temple-dedication-2000"
+    ]
   },
   {
     "personId": "thomas-s-monson",

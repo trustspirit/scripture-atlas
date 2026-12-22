@@ -3539,7 +3539,14 @@
       "dc-nauvoo-expositor",
       "dc-council-of-fifty-1844",
       "dc-dan-jones-wales",
-      "dc-emmeline-nauvoo-1844"
+      "dc-emmeline-nauvoo-1844",
+      "st-polly-knight-death-1831",
+      "st-tippets-loan-kirtland-1834",
+      "st-seventy-organized-1835",
+      "st-john-bennett-nauvoo-1842",
+      "st-partridge-sisters-sealed-1843",
+      "st-nauvoo-couples-sealed-1843",
+      "st-harris-scott-conspiracy-1844"
     ],
     "journeyIds": [
       "pgp-smith-family-move",
@@ -3605,7 +3612,9 @@
       "dc-relief-society-organized",
       "emma-nauvoo-ordinances-1843",
       "jmj-nauvoo-1843",
-      "dc-dixon-arrest-1843"
+      "dc-dixon-arrest-1843",
+      "st-partridge-sisters-sealed-1843",
+      "st-nauvoo-couples-sealed-1843"
     ],
     "journeyIds": [
       "dc-missouri-exodus-1839"
@@ -3667,7 +3676,9 @@
       "dc-richmond-hearing-1838",
       "mfs-liberty-jail-1839",
       "dc-anointed-quorum-1842",
-      "dc-carthage-martyrdom"
+      "dc-carthage-martyrdom",
+      "st-john-bennett-nauvoo-1842",
+      "st-nauvoo-couples-sealed-1843"
     ],
     "journeyIds": [
       "dc-liberty-escape-1839"
@@ -3825,7 +3836,8 @@
       "dc-kirtland-temple-keys",
       "dc-section-111",
       "dc-cowdery-returns",
-      "dc-cowdery-death-1850"
+      "dc-cowdery-death-1850",
+      "st-tippets-loan-kirtland-1834"
     ],
     "journeyIds": [
       "dc-bom-translation-1827",
@@ -4044,7 +4056,16 @@
       "dc-ymmia-1875",
       "dc-hamblin-navajo-council-1875",
       "dc-maeser-academy-1876",
-      "dc-13th-ward-ball-1876"
+      "dc-13th-ward-ball-1876",
+      "st-nauvoo-couples-sealed-1843",
+      "st-handcart-plan-1855",
+      "st-utah-reformation-1856",
+      "st-slc-army-news-1857",
+      "st-salt-lake-theatre-1862",
+      "st-fifteenth-ward-hall-1869",
+      "st-godbe-harrison-high-council-1869",
+      "st-weber-stake-relief-society-1877",
+      "st-brigham-young-death-1877"
     ],
     "journeyIds": [
       "dc-twelve-british-mission",
@@ -4098,7 +4119,8 @@
       "dc-anointed-quorum-1842",
       "dc-kanesville-first-presidency",
       "dc-ensign-peak",
-      "dc-gold-fever-kimball-1849"
+      "dc-gold-fever-kimball-1849",
+      "st-partridge-sisters-sealed-1843"
     ],
     "journeyIds": [
       "dc-british-mission-1837",
@@ -4201,7 +4223,8 @@
       "dc-taylor-france-1850",
       "jt-logan-temple-1884",
       "dc-colonia-juarez",
-      "jt-death-kaysville-1887"
+      "jt-death-kaysville-1887",
+      "st-eliza-general-president-1880"
     ],
     "journeyIds": [
       "dc-twelve-british-mission"
@@ -4265,7 +4288,10 @@
       "dc-st-george-temple-dedication",
       "dc-manti-temple-dedication",
       "dc-manifesto-1890",
-      "dc-slc-temple-dedication"
+      "dc-slc-temple-dedication",
+      "st-slc-temple-fund-meeting-1892",
+      "st-family-sealing-revelation-1894",
+      "st-political-manifesto-1896"
     ],
     "journeyIds": [
       "dc-woodruff-fox-islands-1837",
@@ -4314,7 +4340,8 @@
       "dc-relief-society-organized",
       "eliza-relief-society-utah",
       "dc-retrenchment-young-ladies-1870",
-      "dc-first-primary-1878"
+      "dc-first-primary-1878",
+      "st-eliza-general-president-1880"
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/eliza-r-snow?lang=kor",
     "sources": [
@@ -4353,7 +4380,11 @@
       "jfs-cardston-temple-site-1913",
       "dc-laie-temple",
       "dc-redemption-of-dead-vision",
-      "jfs-death-1918"
+      "jfs-death-1918",
+      "st-lanai-walter-gibson-1864",
+      "st-laie-gathering-place-1864",
+      "st-joseph-f-smith-nauvoo-affidavits-1869",
+      "st-joseph-f-smith-pardon-1891"
     ],
     "journeyIds": [
       "dc-jfs-hawaii-mission-1854",
@@ -4418,7 +4449,10 @@
       "dc-ella-jensen-1891",
       "ls-salt-lake-temple-1898",
       "dc-snow-tithing-st-george",
-      "ls-death-1901"
+      "ls-death-1901",
+      "st-lahaina-lorenzo-snow-1864",
+      "st-lanai-walter-gibson-1864",
+      "st-greeting-to-the-world-1901"
     ],
     "journeyIds": [
       "dc-snow-italy-mission-1850"
@@ -4477,7 +4511,10 @@
       "hjg-cardston-temple",
       "dc-mesa-temple-1927",
       "hjg-la-temple-site-1936",
-      "hjg-death-1945"
+      "hjg-death-1945",
+      "st-political-manifesto-1896",
+      "st-oahu-stake-1935",
+      "st-church-relief-plan-1936"
     ],
     "url": "https://www.churchofjesuschrist.org/learn/people/heber-j-grant?lang=kor",
     "sources": [
@@ -4585,7 +4622,10 @@
       "dom-swiss-temple",
       "dc-new-zealand-temple-1958",
       "dc-london-temple-1958",
-      "dom-death-1970"
+      "dom-death-1970",
+      "st-church-relief-plan-1936",
+      "st-swiss-temple-first-endowments-1955",
+      "st-civil-rights-statement-1963"
     ],
     "journeyIds": [
       "dc-mckay-world-tour-1920"
@@ -4706,7 +4746,8 @@
       "hbl-temple-marriage-1963",
       "hbl-mexico-city-1972",
       "hbl-jerusalem-branch-1972",
-      "hbl-death-1973"
+      "hbl-death-1973",
+      "st-church-relief-plan-1936"
     ],
     "url": "https://www.churchofjesuschrist.org/learn/people/harold-b-lee?lang=kor",
     "sources": [
@@ -4925,7 +4966,11 @@
       "dc-family-proclamation-1995",
       "gbh-colonia-juarez-1997",
       "dc-nauvoo-temple-rebuilt",
-      "gbh-death-2008"
+      "gbh-death-2008",
+      "st-bern-temple-film-1955",
+      "st-swiss-temple-first-endowments-1955",
+      "st-suva-temple-dedication-2000",
+      "st-hinckley-cemetery-visit-2008"
     ],
     "url": "https://www.churchofjesuschrist.org/learn/people/gordon-b-hinckley?lang=kor",
     "sources": [
@@ -4977,7 +5022,8 @@
       "dc-monson-gorlitz-1968",
       "tsm-freiberg-1982",
       "tsm-kyiv-temple-2010",
-      "tsm-death-2018"
+      "tsm-death-2018",
+      "st-monson-president-2008"
     ],
     "url": "https://www.churchofjesuschrist.org/learn/people/thomas-s-monson?lang=kor",
     "sources": [
@@ -5029,7 +5075,8 @@
       "rmn-president-2018",
       "rmn-paradise-2019",
       "dc-restoration-proclamation-2020",
-      "rmn-death-2025"
+      "rmn-death-2025",
+      "st-familysearch-launch-1999"
     ],
     "url": "https://www.churchofjesuschrist.org/learn/russell-m-nelson?lang=kor",
     "sources": [
@@ -5177,7 +5224,8 @@
       "dc-relief-society-organized",
       "dc-emmeline-nauvoo-1844",
       "eaw-nauvoo-temple-1845",
-      "eaw-winter-quarters"
+      "eaw-winter-quarters",
+      "st-eliza-general-president-1880"
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/10-gathered-in?lang=kor",
     "sources": [
@@ -5235,7 +5283,8 @@
       "jfs-birth-far-west",
       "mfs-liberty-jail-1839",
       "emma-nauvoo-ordinances-1843",
-      "mfs-oxen-1848"
+      "mfs-oxen-1848",
+      "st-nauvoo-couples-sealed-1843"
     ],
     "journeyIds": [
       "dc-pratt-canada-mission-1836"
@@ -5378,7 +5427,9 @@
       "ebw-grain-1876",
       "ebw-washington-1879",
       "ebw-washington-1886",
-      "dc-emmeline-relief-society-1910"
+      "dc-emmeline-relief-society-1910",
+      "st-national-council-of-women-1891",
+      "st-utah-statehood-1896"
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/emmeline-b-wells?lang=kor",
     "sources": [
@@ -5424,7 +5475,8 @@
       "zina-cardston-1888",
       "dc-zina-relief-society-1889",
       "zina-slc-temple-1893",
-      "zina-chicago-1893"
+      "zina-chicago-1893",
+      "st-eliza-general-president-1880"
     ],
     "url": "https://www.churchofjesuschrist.org/study/history/topics/zina-d-h-young?lang=kor",
     "sources": [
@@ -7273,7 +7325,8 @@
     "eventIds": [
       "dc-cape-coast",
       "dc-cocoa-shed-church-1972",
-      "dc-ghana-first-baptisms-1978"
+      "dc-ghana-first-baptisms-1978",
+      "st-ghana-freeze-1989"
     ],
     "sources": [
       {
@@ -7490,7 +7543,13 @@
       "dc-napela-wailuku",
       "dc-lanai-palawai",
       "dc-manti-temple-dedication",
-      "dc-chicago-fair-1893"
+      "dc-chicago-fair-1893",
+      "st-cannon-lincoln-1862",
+      "st-cannon-edmunds-act-1882",
+      "st-slc-temple-fund-meeting-1892",
+      "st-family-sealing-revelation-1894",
+      "st-political-manifesto-1896",
+      "st-hawaii-jubilee-1900"
     ],
     "journeyIds": [
       "dc-hawaii-mission-1850"
@@ -7625,7 +7684,8 @@
       "dc-dewitt-siege-1838",
       "dc-crooked-river-battle",
       "dc-extermination-order-1838",
-      "dc-springfield-habeas-1843"
+      "dc-springfield-habeas-1843",
+      "st-boggs-shooting-1842"
     ],
     "sources": [
       {
@@ -7905,7 +7965,8 @@
     "story": "렌덜 메이비는 1978년 신권에 관한 계시 뒤 아내 레이철과 함께 서아프리카의 첫 선교사로 부름받았다. 킴볼 회장에게 얼마나 빨리 떠나기를 바라느냐고 묻자 회장은 “어제입니다.”라고 답했다. 그는 그해 11월 21일 나이지리아에서 13년을 기다렸다는 앤서니 오비나에게 침례를 주었고, 12월 9일 가나 케이프코스트 근처 해변에서 에드윈 캐넌과 함께 빌리 존슨 등 첫 125명에게 침례를 주었다.",
     "eventIds": [
       "dc-nigeria-first-baptisms-1978",
-      "dc-ghana-first-baptisms-1978"
+      "dc-ghana-first-baptisms-1978",
+      "st-palermo-baptism-1965"
     ],
     "sources": [
       {
@@ -8269,7 +8330,8 @@
       "dc-carthage-martyrdom",
       "wr-bodies-nauvoo-1844",
       "dc-ensign-peak",
-      "dc-kanesville-first-presidency"
+      "dc-kanesville-first-presidency",
+      "st-nauvoo-couples-sealed-1843"
     ],
     "sources": [
       {

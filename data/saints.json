@@ -305,6 +305,15 @@
       "independence-mo",
       "kirtland-oh"
     ],
+    "eventIds": [
+      "dc-zion-independence",
+      "dc-section-52",
+      "dc-section-54",
+      "dc-section-58",
+      "dc-section-59",
+      "dc-section-61",
+      "st-polly-knight-death-1831"
+    ],
     "summary": "1831년 여름 조셉 스미스와 장로들은 미주리주 잭슨군의 인디펜던스를 찾아가 그곳이 시온을 세울 땅임을 확인했다. 오하이오에서 정착지를 잃은 콜스빌 성도들도 시온으로 옮겨 와 그곳에 처음으로 정착했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/12-after-much-tribulation?lang=kor",
     "sources": [
@@ -480,6 +489,12 @@
     "placeIds": [
       "kirtland-oh",
       "liberty-mo"
+    ],
+    "eventIds": [
+      "dc-clay-county",
+      "twelve-organized-1835",
+      "st-tippets-loan-kirtland-1834",
+      "st-seventy-organized-1835"
     ],
     "summary": "1834년 여름 이스라엘 진영에 콜레라가 퍼져 대원들이 목숨을 잃었고, 겨우 살아난 조셉 스미스는 교회 조직을 더 촘촘히 갖추어 나갔다. 커틀랜드의 성도들은 빚과 기부로 성전 벽을 쌓아 올렸고, 뉴욕주에서 온 캐롤라인 티펫츠 같은 젊은 개종자들도 교회에 돈을 빌려주었다. 1835년 2월 14일 커틀랜드에서 브리검 영 등 열두 명이 십이사도로 부름받았고, 올리버 카우드리는 먼 나라까지 복음을 전할 이들에게 “여러분은 이 성역을 위임받은 청지기들입니다”라고 증언했다. 2주 뒤에는 이스라엘 진영에 참여했던 이들로 칠십인 정원회가 조직되었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/19-stewards-over-this-ministry?lang=kor",
@@ -996,6 +1011,10 @@
       "nauvoo-il",
       "independence-mo"
     ],
+    "eventIds": [
+      "st-boggs-shooting-1842",
+      "st-john-bennett-nauvoo-1842"
+    ],
     "summary": "1842년 5월 6일 미주리주 인디펜던스에서 전 주지사 릴번 보그스가 자택 창 너머로 총격을 당했다. 같은 무렵 나부에서는 하이럼 스미스가 시장 존 베넷이 조셉의 이름을 팔아 여성들을 속이고 관계를 맺어 왔다는 사실을 밝혀냈고, 베넷은 자신이 “반역자인지, 아니면 참된 성도인지” 밝혀질 것이라며 남기를 원했지만 시장직에서 물러나고 파문되었다. 나부를 떠난 베넷은 교회를 비난하는 글을 쓰며 조셉이 보그스 총격을 사주했다고 주장했고, 미주리 주지사는 이를 근거로 조셉의 송환을 요구했다. 8월 8일 나부에 온 보안관 대리가 조셉을 방조범 혐의로 체포했지만, 시의회가 영장을 문제 삼는 사이 조셉은 몸을 숨겼다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/38-a-traitor-or-a-true-man?lang=kor",
     "sources": [
@@ -1040,6 +1059,12 @@
     ],
     "placeIds": [
       "nauvoo-il"
+    ],
+    "eventIds": [
+      "dc-section-130",
+      "dc-section-131",
+      "st-partridge-sisters-sealed-1843",
+      "st-nauvoo-couples-sealed-1843"
     ],
     "summary": "1843년 봄 나부로 돌아온 조셉 스미스는 침례와 엔다우먼트, 영원한 결혼으로 맺는 성약이 가족을 영원히 묶는다고 가르쳤고, 에밀리와 엘리자 파트리지 자매는 복수 결혼으로 조셉에게 인봉되었다. 5월 하순 조셉과 에머는 상점 위층 방에서 영원을 위해 인봉되었고, 이어서 브리검과 메리 앤 영 등 다른 부부들도 같은 의식을 받았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/40-united-in-an-everlasting-covenant?lang=kor",
@@ -1115,6 +1140,12 @@
     ],
     "placeIds": [
       "nauvoo-il"
+    ],
+    "eventIds": [
+      "dc-king-follett-discourse",
+      "dc-nauvoo-expositor",
+      "dc-council-of-fifty-1844",
+      "st-harris-scott-conspiracy-1844"
     ],
     "summary": "1844년 봄 나부에서는 제일회장단에서 해임된 윌리엄 로 등이 조셉 스미스를 해치려는 음모를 꾸몄고, 청년 데니슨 해리스와 로버트 스콧은 조셉의 부탁으로 그 비밀 모임에 들어갔다가 목숨을 잃을 뻔했다. 4월 연차 대회에서 조셉은 성도들이 지식을 구하고 성약을 지키며 한 단계씩 오르면 하나님 아버지께서 마련하신 승영에 이를 수 있다고 가르쳤다. 6월 로의 추종자들은 신문 「나부 익스포지터」를 펴내 조셉이 엔다우먼트와 복수 결혼 등으로 회복된 복음에서 벗어났다고 공격했다. 시의회가 이 신문을 사회적 골칫거리로 선포하고 인쇄기를 파손하자, 적대적인 신문 편집장 토머스 샤프는 “모두 총과 탄환을 들고 싸움에 나서자!”라고 선동했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v1/43-a-public-nuisance?lang=kor",
@@ -1569,6 +1600,11 @@
       "mormon-grove-ks",
       "salt-lake-valley"
     ],
+    "eventIds": [
+      "dc-endowment-house",
+      "st-secrist-company-1855",
+      "st-handcart-plan-1855"
+    ],
     "summary": "1855년 솔트레이크시티 북쪽의 앤 일라이자 시크리스트는 선교를 마치고 돌아오던 남편 제이컵이 길에서 세상을 떠났다는 소식을 신문에서 보았다. 덴마크의 니콜라이 도리우스는 세 딸을 데리고 코펜하겐을 떠나 뉴올리언스와 몰몬그로브를 거쳐 그해 가을 솔트레이크밸리에 들어섰다. 하와이에서 돌아와 결혼한 조지 큐 캐넌과 엘리자베스는 엔다우먼트 하우스가 헌납된 날 인봉된 뒤 가족과 작별하고 캘리포니아로 떠났다. 가뭄과 메뚜기로 유타 경제가 어려워지자 제일회장단은 비용이 덜 드는 손수레로 평원을 건너 시온에 모이자고 이주자들에게 권했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/14-hard-to-be-separated?lang=kor",
     "sources": [
@@ -1647,6 +1683,12 @@
     "placeIds": [
       "salt-lake-valley",
       "hawaii-island"
+    ],
+    "eventIds": [
+      "dc-utah-war",
+      "dc-parley-pratt-death",
+      "st-utah-reformation-1856",
+      "st-slc-army-news-1857"
     ],
     "summary": "1856–1857년 겨울 유타의 성도들은 개혁 운동 속에 죄를 고백하고 회개했고, 1857년 봄 교회 지도자들은 교회 전역에서 성찬을 재개했다. 하와이에서 선교부 지도자로 봉사하던 열여덟 살 조셉 에프 스미스는 가족의 편지로 그 소식을 들었다. 이 장은 그 시기 지도자들이 배도자와 교회 밖 사람들에게 가혹하게 말하고 극단적인 말로 회개를 외쳐 위축과 갈등을 낳았다고 전한다. 1857년 사도 팔리 피 프랫이 살해되었고, 7월 24일 개척 10주년 기념 야유회에서 성도들은 미국 대통령이 새 지사와 함께 1,500명의 군대를 유타로 보냈다는 소식을 들었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/17-the-folks-are-reforming?lang=kor",
@@ -1757,6 +1799,11 @@
       "oslo",
       "aalborg"
     ],
+    "eventIds": [
+      "st-salt-lake-theatre-1862",
+      "st-cannon-lincoln-1862",
+      "st-ane-sophie-baptism-1862"
+    ],
     "summary": "1861년 남북 전쟁이 시작되자 조셉 스미스의 전쟁 예언이 미국 신문에 실렸고, 동부의 성도 약 천 명이 열차를 타고 서부로 모였다. 유타에서 브리검 영은 흙으로 덮어 두었던 성전 기초 공사를 재개하는 한편, 성도들에게는 오락이 필요하다며 솔트레이크 극장을 지어 1862년 3월에 헌납했다. 유럽 선교부 회장 조지 큐 캐넌은 유타의 주 승격을 청원하러 워싱턴에 갔지만 링컨 대통령이 중혼 금지법에 서명하며 뜻을 이루지 못했다. 그 뒤 덴마크 대회에서 언어가 다른 성도들과 어울린 조지의 아내 엘리자베스 캐넌은 “하나의 위대한 사업에 몸담은 우리는 마음도 하나 됨을 느꼈다”라고 적었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/21-the-same-great-work?lang=kor",
     "sources": [
@@ -1777,6 +1824,11 @@
     ],
     "placeIds": [
       "laie-hi"
+    ],
+    "eventIds": [
+      "st-lahaina-lorenzo-snow-1864",
+      "st-lanai-walter-gibson-1864",
+      "st-laie-gathering-place-1864"
     ],
     "summary": "1864년 하와이 성도들의 편지로, 제일회장단의 부름을 받고 태평양으로 선교를 떠났던 탐험가 월터 깁슨이 라나이섬에서 “선지자”로 불리며 돈을 받고 신권 직분을 성임하고, 성도들의 기부로 산 땅을 자기 소유라고 주장한다는 사실이 알려졌다. 브리검 영은 사도 에즈라 벤슨과 로렌조 스노우를 보냈고, 마우이섬 라하이나에 상륙하다 배가 뒤집혀 숨이 멎었던 로렌조는 동행한 윌리엄 클러프가 떠오른 생각대로 입으로 숨을 불어넣자 깨어났다. 사도들이 깁슨의 회원 자격을 정지하자, 깁슨이 세운 십이사도 정원회의 회장으로 봉사하다 속았음을 깨달은 조너선 나펠라는 그의 교활한 말에 속아 깨트린 성약을 새롭게 하자고 성도들에게 촉구했다. 오아후섬 라이에에서 기도하던 윌리엄은 브리검이 그곳을 하와이 선교부 본부로 삼고 싶어 하는 시현을 보았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-2/22-like-coals-of-living-fire?lang=kor",
@@ -1828,6 +1880,11 @@
     ],
     "placeIds": [
       "salt-lake-valley"
+    ],
+    "eventIds": [
+      "st-fifteenth-ward-hall-1869",
+      "st-joseph-f-smith-nauvoo-affidavits-1869",
+      "st-godbe-harrison-high-council-1869"
     ],
     "summary": "1869년 솔트레이크시티 제15와드 상호부조회 회장 세라 킴볼은 교회 최초의 상호부조회 회관 건립을 이끌었고, 브리검 영은 헌납식에서 시온을 세우는 “엄청난 과업”에 여성의 도움이 남성 못지않게 필수적이라고 말했다. 그해 여름 선지자 조셉 스미스의 아들 알렉산더와 데이비드가 유타에 와서 아버지가 복수결혼을 가르친 적이 없다고 주장하자, 조셉 에프 스미스는 증언과 일지를 모아 그 반대 증거를 정리했다. 협동조합 운동에 반대하며 『유타 매거진』으로 브리검을 비판한 상인 윌리엄 가드비와 일라이어스는 고등평의회 앞에 섰고, 브리검은 지도자도 실수할 수 있지만 계시에 따라 권고할 권리가 있다고 말했다. 두 사람은 배도로 파문되었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/24-an-immense-labor?lang=kor",
@@ -1959,6 +2016,10 @@
       "st-george-ut",
       "salt-lake-valley"
     ],
+    "eventIds": [
+      "st-weber-stake-relief-society-1877",
+      "st-brigham-young-death-1877"
+    ],
     "summary": "1877년 4월 세인트조지를 떠나며 “눈을 감는 날까지 일할 생각입니다”라고 말한 브리검 영은 그해 봄과 여름 보좌들과 십이사도와 함께 와드와 스테이크를 재조직하고, 젊은 남성들을 아론 신권에 성임하게 하며 신권 정원회를 강화했다. 그는 프랜시스 라이먼을 새 투엘러 스테이크의 회장으로 부르고, 오그던의 제인 리차즈를 웨버 스테이크 상호부조회 회장으로 불러 분기마다 대회를 열게 했다. 결혼 생활로 괴로워하던 딸 수지에게는 주님 앞에 무릎 꿇고 기도하면 간증을 얻게 된다고 가르쳤다. 8월 말 갑자기 병이 든 브리검은 “조셉, 조셉, 조셉”이라고 부르며 숨을 거두었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/29-to-die-in-the-harness?lang=kor",
     "sources": [
@@ -2043,6 +2104,12 @@
       "mexico-city",
       "trondheim"
     ],
+    "eventIds": [
+      "dc-pearl-of-great-price-1851",
+      "st-desideria-dream-mexico-1880",
+      "st-eliza-general-president-1880",
+      "st-cannon-edmunds-act-1882"
+    ],
     "summary": "1880년 교회 창립 50주년에 존 테일러 회장은 희년처럼 가난한 성도들의 빚을 덜어 주었고, 엘리자 스노우가 본부 상호부조회 회장으로 지지되었으며, 10월 대회에서 새 제일회장단과 함께 값진 진주가 표준 경전으로 받아들여졌다. 멕시코에서는 꿈에서 본 책을 찾던 데시데리아 킨타나르 데 야녜스가 멜리톤 트레호에게 침례를 받았고, 노르웨이 트론헤임의 아나 윗소도 망설임 끝에 침례를 받았다. 1882년 복수결혼을 처벌하는 에드먼즈 법이 통과되어 조지 큐 캐넌은 하원 의원직을 잃었다. 그 무렵 루이자 프랫의 손녀 아이다 헌트는 복수결혼으로 데이비드 우달과 세인트조지 성전에서 인봉되었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/32-stand-up-and-take-the-pelting?lang=kor",
     "sources": [
@@ -2065,6 +2132,12 @@
       "cambridge-nz",
       "oslo",
       "st-johns-az"
+    ],
+    "eventIds": [
+      "dc-colonia-juarez",
+      "st-hare-teimana-maori-branch-1883",
+      "st-anna-widtsoe-leaves-norway-1883",
+      "st-ida-udall-hiding-1884"
     ],
     "summary": "1882년 성탄절 전날 뉴질랜드 케임브리지 근처에서 시현을 본 마오리족 족장 하레 테이마나는 선교사 윌리엄 맥도넬의 가르침을 듣고, 죽어 가던 딸 메리가 축복으로 회복된 뒤 아내와 함께 침례를 받았다. 1883년 노르웨이의 아나 윗소는 시온에 모이라는 부름을 따라 두 아들과 함께 오슬로를 떠났다. 에드먼즈 법에 따른 단속이 거세지자 애리조나의 아이다 헌트 우달은 남편에게 불리한 증언을 피하려고 숨었고, 러저 클로슨은 이 법으로 처음 유죄 판결을 받았다. 1885년 존 테일러 회장은 멕시코 치와와에 피난처를 마련하기로 하고 숨어 지내기 전, 성도들에게 “폭풍이 지나갈 때까지” 견디자고 권고했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-3/33-until-the-storm-blows-past?lang=kor",
@@ -2202,6 +2275,10 @@
       "saleaaumua",
       "aunuu"
     ],
+    "eventIds": [
+      "st-aunuu-branch-1888",
+      "st-ipopo-saleaaumua-1889"
+    ],
     "summary": "1889년 사모아에서 조셉 딘은 작은 배로 위험한 항해를 하고 수백 명이 목숨을 잃은 아피아의 폭풍을 겪은 끝에, 25년 전 하와이인 선교사에게 침례를 받고 간증을 지켜 온 이포포를 살레아아우무아에서 만나 다시 침례를 주었다. 유타에서는 복수결혼 단속을 피하던 로레나 라슨이 자녀들과 콜로라도 샌퍼드로 옮겨 갔다. 그해 윌포드 우드럽은 한 스테이크 회장에게 지금은 유타에서 복수결혼을 시행하는 것이 적합하지 않다고 답했다. 정부가 교회의 재산과 성전까지 위협하자 기도로 인도를 구한 그에게 주님께서는 “나 주는 내가 정한 때, 내가 정한 방법으로” 성도들을 건져 내리라고 약속하셨다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/38-mine-own-due-time-and-way?lang=kor",
     "sources": [
@@ -2277,6 +2354,10 @@
       "logan-ut",
       "manassa-co"
     ],
+    "eventIds": [
+      "st-national-council-of-women-1891",
+      "st-joseph-f-smith-pardon-1891"
+    ],
     "summary": "1891년 본부 상호부조회의 제인 리차즈는 워싱턴의 전국 여성협의회에서 상호부조회를 소개했고, 에밀리 그랜트는 콜로라도에서 솔트레이크시티로 돌아왔으며, 노르웨이 출신 아나 윗소의 아들 존은 로건의 대학을 마치고 하버드로 떠났다. 오랫동안 숨어 지내며 “아주 오랫동안 침잠해 있었”다고 썼던 조셉 에프 스미스는 해리슨 대통령에게 사면을 받고 회복에 대해 간증했다. 10월 압류된 교회 재산을 둘러싼 심리에서 윌포드 우드럽은 성명서가 영감에 따른 것이라고 증언했다. 그는 로건의 스테이크 대회에서 하나님께서 명하지 않으셨다면 성전들을 잃고 많은 이가 감옥에 갔을 것이라고 가르쳤다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/41-so-long-submerged?lang=kor",
     "sources": [
@@ -2325,6 +2406,10 @@
       "salt-lake-valley",
       "faaite",
       "manassa-co"
+    ],
+    "eventIds": [
+      "st-slc-temple-fund-meeting-1892",
+      "st-faaite-conference-1893"
     ],
     "summary": "1892년 솔트레이크 성전 완공이 다가오자 제일회장단과 십이사도 정원회는 성도들에게 더욱더 단합하라고 촉구했고, 유타 남부를 다니던 두 사도 프랜시스 라이먼과 안톤 룬드는 정당 문제로 갈라진 세인트조지 성도들에게 서로 원한을 품지 말라고 권고했다. 성전 공사 기금이 바닥나자 조지 큐 캐넌은 지금보다 단합이 절실했던 때가 없었다고 말했고, 성도들은 헌납식을 앞두고 서로의 원한을 씻으려 금식했다. 멀리 투아모투제도에서는 앞을 보지 못하는 지도자 마이헤아가 질문 끝에 옛 선교사 제임스 브라운을 알아보고 새 선교사들을 받아들였다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v2/part-4/43-a-greater-necessity-for-union?lang=kor",
@@ -2402,6 +2487,10 @@
       "london",
       "salt-lake-valley"
     ],
+    "eventIds": [
+      "st-family-sealing-revelation-1894",
+      "st-albert-jarman-london-1894"
+    ],
     "summary": "1893–1894년 영국에서는 교회를 떠난 윌리엄 자먼이 성도들이 아들 앨버트를 죽였다며 교회를 비난했지만, 바로 그 앨버트가 선교사로 영국에 와서 아버지에게 간증을 전하려 했다. 유럽 선교부 회장 안톤 룬드는 불황 때문에 유럽 성도들에게 공개적으로 이주를 권하지 못했다. 1894년 4월 윌포드 우드럽은 자녀를 부모에게, 부모를 그 조상에게 대대로 인봉하고 복음을 듣지 못하고 죽은 남편에게도 아내를 인봉할 수 있다는 계시를 발표했다. 그는 성도들이 “준비가 되었다는 것을 증명하면” 하나님께서 성전 의식에 대해 더 알려 주실 것이라고 말했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/02-as-we-prove-ourselves-ready?lang=kor",
     "sources": [
@@ -2422,6 +2511,10 @@
     ],
     "placeIds": [
       "salt-lake-valley"
+    ],
+    "eventIds": [
+      "st-utah-statehood-1896",
+      "st-political-manifesto-1896"
     ],
     "summary": "1894년 7월 미국 의회가 유타의 주 승격 법안을 승인하자, 유타 여성들은 새 주 헌법에 참정권을 넣으려 했고 상호부조회 모임의 모든 여성이 참정권 지지를 표했다. 영국의 앨버트 자먼은 아버지 윌리엄의 마음을 바꾸지 못하고 함께 사진을 찍은 뒤 헤어졌다. 칠십인 비 에이치 로버츠는 지도자들과 상의 없이 하원 후보 지명을 받아 질책을 받았지만, 1896년 1월 4일 유타가 45번째 주가 된 뒤 기도로 빛을 받고 제일회장단에게 사과했다. 그는 4월 연차 대회에서 “구원의 선으로 확실하게 인도하는 올바른 길”을 따르면 돌아올 수 있다고 간증했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/03-the-path-of-right?lang=kor",
@@ -2446,6 +2539,11 @@
       "london",
       "new-york-city",
       "provo-ut"
+    ],
+    "eventIds": [
+      "st-whaanga-salt-lake-temple-1896",
+      "st-mccune-london-1897",
+      "st-widtsoe-dunford-engagement-1897"
     ],
     "summary": "1897년 런던에 간 솔트레이크시티의 엘리자베스 맥큔은 선교사들을 돕다가 즉석에서 설교를 하게 되어 “우리 종교는 아내가 남편과 동등하다고 가르칩니다”라고 말했고, 청중은 그런 여성들이 더 온다면 “훌륭한 일을 아주 많이” 할 것이라고 했다. 같은 무렵 로건의 농업대학 교수 존 윗소는 뉴욕에서 공부하던 리아 던포드에게 청혼했지만, 리아의 어머니 수사 게이츠는 존이 명성만 좇고 교회에 대한 헌신이 부족하다고 염려했다. 존은 교회가 요구하는 것이면 무엇이든 하겠다고 리아에게 다짐했고, 성탄절에 함께 지내며 그의 언행을 지켜본 수사도 마침내 모든 게 잘될 거라는 증거를 느끼고 결혼을 염려하지 않게 되었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/04-a-great-amount-of-good?lang=kor",
@@ -2498,6 +2596,11 @@
       "washington-dc",
       "cardston-ab",
       "honolulu-hi"
+    ],
+    "eventIds": [
+      "st-roberts-congress-1899",
+      "st-hawaii-jubilee-1900",
+      "st-greeting-to-the-world-1901"
     ],
     "summary": "1899년 뉴질랜드에서 히리니 화앙가는 가족이 유타에서 이용당했다는 소문을 이겨 내고 선교사들을 쫓아냈던 망가무카 마을의 친척 티페네를 찾아가 복음을 전했고, 독일 괴팅겐 대학교의 존 윗소는 우등으로 화학 박사 학위를 받았다. 그해 12월 복수결혼을 한 비 에이치 로버츠가 하원 의원 자리를 거부당하자 교회 안에 여전히 복수결혼이 남아 있다는 비판이 다시 일었다. 캐나다 카드스턴의 지나 프레센디아 카드는 청녀 상호향상회를 이끌었고, 하와이 선교 50주년 행사에 간 조지 큐 캐넌은 하와이어가 되살아나 성도들에게 말씀을 전했다. 1901년 1월 1일 로렌조 스노우 회장은 세상에 보내는 메시지에서 “우리의 소망과 사명은 온 인류의 축복과 구원을 위한 것”이라고 선언했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-1/06-our-wish-and-our-mission?lang=kor",
@@ -2832,6 +2935,10 @@
       "cincinnati",
       "tilsit"
     ],
+    "eventIds": [
+      "st-joinville-first-baptisms-1929",
+      "st-cincinnati-chapel-1929"
+    ],
     "summary": "1927년 남미 선교부 회장 라인홀트 스투프는 브라질 남부 조인빌리의 독일계 이민자들이 복음에 관심이 많은 것을 보고 그곳에 선교사들을 보냈다. 유럽 선교부를 감리하던 존과 리아 윗소는 현지 성도들이 지부를 스스로 이끌게 하려 했고, 리아는 하나님을 섬기기로 선택한 곳이면 “지상 어디라도” 시온이 될 수 있다고 가르치며 아들을 잃은 슬픔에서 주님의 치유를 경험했다. 1929년 조인빌리에서는 모임 후 선교사들의 신권 축복으로 천식 발작에서 회복된 베르타 셀과 네 자녀가 브라질 최초의 후기 성도로 침례를 받았다. 신시내티 지부는 장로교 예배당을 사들였고, 독일 틸지트에서는 엄격한 오토 슐츠케가 다시 지부 회장으로 부름받았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-2/18-any-place-on-earth?lang=kor",
     "sources": [
@@ -2883,6 +2990,11 @@
       "cape-town",
       "basel",
       "tilsit"
+    ],
+    "eventIds": [
+      "st-daniels-home-meeting-1930",
+      "st-helga-meiszus-baptism-1930",
+      "st-relief-society-social-workers-1931"
     ],
     "summary": "1929년 갓 대학을 졸업한 에블린 호지스는 솔트레이크시티 상호부조회 사회봉사부의 사회 복지사로 일하며 감독들과 함께 궁핍한 가족들을 도왔고, 대공황이 깊어지자 일자리를 잃고 자존감마저 잃은 사람들을 만났다. 남아프리카 케이프타운의 윌리엄과 클라라 대니얼스는 백인 회원들에게 환영받지 못해 교회를 떠날 생각까지 했지만 그리스도께 의지하며 집에서 모임을 이어 갔다. 스위스 바젤에서는 리아 윗소가 유럽의 젊은 여성 상호향상회를 강화했다. 독일 틸지트의 열 살 헬가 마이주스는 교회 때문에 학교에서 괴롭힘을 당했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/20-hard-times?lang=kor",
@@ -2936,6 +3048,11 @@
       "cincinnati",
       "tilsit"
     ],
+    "eventIds": [
+      "st-palestine-syrian-mission-1933",
+      "st-widtsoe-berlin-1933",
+      "st-hope-family-cincinnati-1934"
+    ],
     "summary": "앨라배마에서 교회에 가입한 흑인 성도 렌과 메리 호프 가족은 1934년 이사 간 오하이오주 신시내티에서 일부 회원들의 반대로 지부 모임에 나오지 못하게 되었지만, 지부 지도자들은 한 달에 한 번 그들의 집을 찾아가 성찬을 전했다. 렌은 하나님의 공의로 언젠가 신권과 “영원한 보상”을 받으리라는 믿음을 간증했다. 이에 앞서 1933년 유럽 선교부를 감리하던 사도 존 윗소와 아내 리아는 팔레스타인 하이파에서 현지 여성들이 상호부조회와 청녀 조직을 이끌도록 도왔고, 예루살렘에서 리아는 어머니 수사 게이츠의 별세 소식을 들었다. 케이프타운에서는 중병에 걸린 지부 회장 윌리엄 대니얼스가 선교부 회장의 축복을 받고 회복했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/22-eternal-reward?lang=kor",
     "sources": [
@@ -2959,6 +3076,10 @@
       "honolulu-hi",
       "cincinnati",
       "tilsit"
+    ],
+    "eventIds": [
+      "st-oahu-stake-1935",
+      "st-church-relief-plan-1936"
     ],
     "summary": "1935년 신시내티의 열다섯 살 코니 테일러는 교회 밖에 있는 아버지가 언젠가 진리의 빛을 보리라는 축복사의 축복을 받았다. 같은 해 히버 제이 그랜트 회장은 파이어니어 스테이크 회장 해롤드 비 리에게 교회 전체를 위한 구제 계획을 맡겼고, 협곡에서 기도하던 해롤드는 새로운 조직이 아니라 “필요한 것은 오직” 하나님의 신권을 행사하게 하는 것이라는 느낌을 받았다. 그랜트 회장은 하와이 오아후에 북미 밖의 첫 스테이크를 조직하고 일본계 성도들을 만나 일본 선교의 희망을 보았다. 나치 통치 아래 틸지트의 성도들은 지부를 지키기 위해 순종하는 시늉을 해야 했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/23-all-that-is-necessary?lang=kor",
@@ -3010,6 +3131,11 @@
       "honolulu-hi",
       "hilo-hi",
       "provo-ut"
+    ],
+    "eventIds": [
+      "st-vienna-anschluss-1938",
+      "st-honolulu-mia-1938",
+      "st-aspen-grove-clark-1938"
     ],
     "summary": "1938년 나치 독일이 오스트리아를 병합하자, 빈 지부의 회장 알로이스 치엡과 상호부조회 회장인 아내 헤르미느는 히틀러를 경계하면서도 작은 지부의 성도들을 부모처럼 돌보았다. 하와이에서는 일본계 미국인 선교사 테라자와 치예가 일본어 선교부의 청녀 상호향상회를 조직했고, 힐로로 옮겨 어린이 공연으로 500여 명을 집회소에 모았다. 제일회장단의 제이 르우벤 클라크는 교회 교육 교사들에게 예수 그리스도가 하나님의 아들이심과 회복에 대한 간증 위에서 복음을 가르치라고 촉구했다. 1939년 8월 국경이 닫히기 직전 큰아버지가 “당장 떠나야 해”라고 외쳐, 치엡 가족의 아이들은 마지막 기차로 빈의 부모에게 돌아갔다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/25-no-time-to-lose?lang=kor",
@@ -3124,6 +3250,10 @@
       "tilsit",
       "berlin",
       "salt-lake-valley"
+    ],
+    "eventIds": [
+      "st-cheltenham-sacrament-1943",
+      "st-sao-paulo-dos-santos-1944"
     ],
     "summary": "1943년 지부가 해산된 영국 첼트넘에서 상호부조회 회장 넬리 미들턴은 솔트레이크 성전 그림을 창에 걸어 후기 성도 미군을 찾았고, 유타 출신의 아론 신권 제사인 병사 레이 헤르맨슨이 찾아와 자매들에게 성찬을 베풀었다. 브라질 상파울루의 클라우디오 두스 산투스는 아내 메리와 함께 1944년 침례를 받은 뒤 곧 장로로 성임되어 상파울루 최초의 브라질인 지부 회장으로 지지받았다. 독일에서는 남편 게르하트를 전쟁에서 잃은 헬가 마이주스 버트가 남동생의 전사와 공습으로 외조부모와 이모를 잃은 슬픔 속에서 베를린 선교부 사무실에서 봉사하라는 부름을 받았다. 솔트레이크시티에서는 열일곱 살 닐 맥스웰이 입대하여 태평양 전선으로 떠났다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-3/29-tis-eventide?lang=kor",
@@ -3262,6 +3392,11 @@
       "nagoya",
       "cincinnati"
     ],
+    "eventIds": [
+      "st-cardston-ziep-sealing-1949",
+      "st-tokyo-yanagida-baptism-1949",
+      "st-primary-hospital-groundbreaking-1949"
+    ],
     "summary": "1949년 캐나다 앨버타주 레이먼드에 정착한 오스트리아 출신 에미 치엡은 스위스-오스트리아 선교부에서 함께 봉사했던 귀환 선교사 글렌 컬레트와 카드스턴 성전에서 인봉되며, 복음 덕분에 성전 가까이 살고 사랑하는 이를 만났음에 감사했다. 일본 나고야의 야나기다 도시코는 “가서 보렴”이라는 아버지의 권유로 나루미의 선교사들을 찾아갔고, 봉사의 대가를 받지 않는 선교사들에게 감명받은 남편 도키치와 함께 침례를 받았다. 본부 초등회 회장 아델 캐넌 하웰스는 화가 아놀드 프리버그에게 어린이 몰몬경 삽화를 맡기려 했다. 신시내티에서는 흑인 성도 렌과 메리 호프가 여전히 집에서 모임을 하며 신앙을 지켰고, 코니 방의 어머니는 세상을 떠난 남편 조지 테일러에게 대리로 인봉된 뒤 꿈에서 건강해진 그를 보았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/34-go-and-see?lang=kor",
     "sources": [
@@ -3368,6 +3503,10 @@
       "bern-ch",
       "cammin"
     ],
+    "eventIds": [
+      "st-privas-vivier-decision-1954",
+      "st-bern-temple-film-1955"
+    ],
     "summary": "1954년 프랑스 발랑스 지부에서 봉사하던 잔 샤리이는 프리바의 홀로 사는 우지니 비비이를 꾸준히 방문하며 율법에 순종할 때 “더 많은 권능, 더 많은 빛”을 얻는다고 가르쳤고, 마침내 비비이 부인은 침례를 받겠다고 했다. 엔다우먼트 상연 방식을 바꾸는 일을 맡은 고든 비 힝클리는 직장 생활 틈틈이 봉사한 팀과 함께 스위스 성전에서 쓸 엔다우먼트 영상을 여러 언어로 촬영했고, 헌납 직전 스위스 세관에 붙잡힌 필름을 무사히 승인받았다. 동독 카민에서는 틸지트 지부에서 자란 헬가 마이어(앞 장들의 헬가 마이주스 버트)와 남편 쿠흐트가 공과 자료도 거의 없이 경전만으로 자기 집에서 주일학교를 열었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/38-more-power-more-light?lang=kor",
     "sources": [
@@ -3389,6 +3528,12 @@
     "placeIds": [
       "bern-ch",
       "berlin"
+    ],
+    "eventIds": [
+      "dom-swiss-temple",
+      "dc-burkhardt-swiss-temple-1955",
+      "st-berlin-tabernacle-choir-1955",
+      "st-swiss-temple-first-endowments-1955"
     ],
     "summary": "1955년 9월 유럽을 순회하던 태버내클 합창단이 서베를린에서 공연하자, 동독의 헬가 마이어(앞 장들의 헬가 마이주스 버트)는 허가를 받아 찾아가 찬송가를 들으며 가슴이 벅차올랐다. 9월 11일 데이비드 오 맥케이 회장은 베른에서 유럽의 첫 성전인 스위스 성전을 헌납하며 복음이 전파될 수 없는 나라의 지도자들을 위해 기도했고, 프랑스 성도들에게 이 헌납으로 “새로운 시대”가 시작되었다고 말했다. 프랑스의 잔 샤리이와 여러 나라의 성도들은 자기 언어로 된 영상으로 엔다우먼트를 받았다. 11월에는 동독의 교회 지도자 헨리 부르크하트와 잉아가 결혼한 다음 날 서독을 거쳐 베른에 와서 성전에서 영원히 인봉되었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v3/part-4/39-a-new-era?lang=kor",
@@ -3440,6 +3585,11 @@
       "niue",
       "salt-lake-valley",
       "sao-paulo"
+    ],
+    "eventIds": [
+      "st-niue-relief-society-1956",
+      "st-i-am-a-child-of-god-1957",
+      "st-sao-paulo-camargo-baptism-1957"
     ],
     "summary": "1956년 니우에에서 봉사하던 통가인 선교사 모세세와 살라비아 무티는 인내와 이해로 현지 성도들의 신뢰를 얻었고, 상호부조회 교사로 부름받은 살라비아는 요리를 가르치며 여성들을 하나로 모았다. 솔트레이크시티에서는 본부 상호부조회 회장 벨 스패포드가 전 세계 자매들의 기부로 지은 상호부조회 건물을 헌납했다. 1957년 초등회 대회를 준비하던 나오미 랜들은 새벽에 떠오른 가사로 「난 하나님의 자녀」를 지었고, 아이가 부모와 교사에게 “길을 찾아 가게” 도와 달라고 간청하는 이 노래를 들은 데이비드 오 맥케이 회장은 그 간청에 귀 기울이겠다고 약속했다. 브라질의 엘리오 다 로샤 카마르고는 번갯불 같은 증거가 아니라 서서히 간증을 얻었음을 깨닫고 침례를 받았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/02-lead-me-guide-me?lang=kor",
@@ -3580,6 +3730,10 @@
       "sao-paulo",
       "recife"
     ],
+    "eventIds": [
+      "st-civil-rights-statement-1963",
+      "st-new-york-relief-society-day-1964"
+    ],
     "summary": "1963년 NAACP가 템플스퀘어 시위를 계획하자 제일회장단의 휴 비 브라운은 연차 대회에서 교회에는 인종과 관계없이 완전한 평등권을 거부하는 교리가 없으며 모든 사람은 “동일한 하나님의 자녀”라는 성명을 낭독했다. 브라질의 엘리오 다 로샤 카마르고는 현지 성도들이 남미 교회의 짐을 져야 한다는 권고를 받고 지도자들을 훈련했고, 솔트레이크시티의 월트 메이시는 사도 조셉 필딩 스미스의 권유로 일요일에 가게 문을 닫았다. 아르헨티나의 주세파 올리바는 교회가 없는 이탈리아로 돌아가라는 선교부 회장의 권고에 따랐다. 콜로라도의 흑인 청년 데리어스 그레이는 신권 제한을 알고 괴로워했지만, 거듭 기도한 끝에 이것이 회복된 복음이라는 응답을 받고 다음 날 침례를 받았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/07-children-of-the-same-god?lang=kor",
     "sources": [
@@ -3603,6 +3757,10 @@
       "beverley",
       "lagos",
       "palermo"
+    ],
+    "eventIds": [
+      "st-lagos-lamar-williams-1965",
+      "st-palermo-baptism-1965"
     ],
     "summary": "우루과이 콜로니아수이사의 초등회 회장 델리아 로촌은 아이들이 아픈 아이들을 위해 한 닢씩 모은 동전이 구주에 대한 사랑으로 바친 ‘과부의 렙돈’임을 깨달았다. 영국 베벌리로 돌아온 수지 타우스는 교회를 반대하던 부모가 결혼식에 참석하는 응답을 받고 제프 더닝과 런던 성전에서 인봉되었으며, 데이비드 오 맥케이 회장은 서둘러 침례받은 청소년들을 지키는 일이 통계가 아니라 “영혼의 구원에 관한 문제”라고 말했다. 협의 위원회의 루스 펑크는 반대 속에서도 가정과 복음 학습을 중심에 둔 여성 교과 과정을 추진했다. 1965년 나이지리아에서 교회 등록을 눈앞에 둔 러마 윌리엄스는 즉시 귀국하라는 제일회장단의 전보를 받았고, 이탈리아 팔레르모에서는 주세파 올리바의 형제 안토니노가 바닷가에서 침례를 받았다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-1/08-a-matter-of-saving-souls?lang=kor",
@@ -3768,6 +3926,11 @@
       "rio-de-janeiro",
       "london",
       "mexico-city"
+    ],
+    "eventIds": [
+      "hbl-mexico-city-1972",
+      "st-martins-family-rio-1972",
+      "st-osmond-queen-scriptures-1972"
     ],
     "summary": "1972년 대동맥 협착증으로 죽음을 각오하던 사도 스펜서 더블류 킴볼은 해롤드 비 리의 강한 권고로 수술을 받기로 했고, 축복을 받은 외과의 러셀 엠 넬슨은 제일회장단과 십이사도가 금식하며 기도하는 가운데 수술을 성공적으로 마쳤다. 브라질 리우데자네이루의 흑인 사업가 엘베시오 마르틴스는 선교사들에게서 신권 제한에 대해 솔직한 답을 듣고도 복음을 받아들였고, 열세 살 아들 마르쿠스가 “우리는 이제 달라졌어요”라고 말하자 가족은 침례를 결심했다. 노래하는 오즈먼드 가족의 어머니 올리브는 영국 여왕에게 몰몬경을 전했다. 조셉 필딩 스미스 회장이 세상을 떠나고 해롤드 비 리가 회장이 된 그해, 멕시코시티의 지역 대회에 1만 6천여 명의 성도가 모였다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-2/14-different-now?lang=kor",
@@ -4085,6 +4248,11 @@
       "manila-temple",
       "huaraz"
     ],
+    "eventIds": [
+      "st-ghana-freeze-1989",
+      "st-brno-open-meetings-1989",
+      "st-manila-temple-guarded-1989"
+    ],
     "summary": "1989년 가나 정부가 교회 활동을 전면 금지하자 빌리 존슨의 딸로 선교사였던 앨리스 존슨은 갑자기 해임되었고, 성도들은 집에서 성찬을 나누며 금식하고 기도했다. 케이프코스트의 교회 회원 윌리엄 아쿠아는 체포된 성도들을 찾아갔다가 함께 수감되었고, 감옥에서 복음을 위해 투옥된 사도 바울을 생각하며 힘을 얻었다. 필리핀에서는 마닐라 성전의 보안 담당자 디그나르디노 에스피가 반란 중에 직원들과 금식하며 성전을 지켰고, 페루 우아라스에서는 선교사 마누엘 나바로가 자동차 폭탄 테러로 크게 다쳤다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-3/25-for-the-gospels-sake?lang=kor",
     "sources": [
@@ -4226,6 +4394,10 @@
       "provo-ut",
       "suva"
     ],
+    "eventIds": [
+      "st-brisbane-efy-1999",
+      "st-familysearch-launch-1999"
+    ],
     "summary": "1997년 고든 비 힝클리 회장은 성도들이 성전의 “값진 축복들”을 받도록 그들 가까이에 작은 성전을 많이 짓겠다고 발표했고, 가족 역사부의 릭 털리는 성전 사업을 위해 누구나 쉽게 이름을 찾고 제출할 수 있는 패밀리서치 웹사이트를 개발했다. 칠레 산티아고의 감독 펠리신도 콘트레라스는 모든 회원에게 친구와 책임과 하나님의 말씀이 필요하다는 권고에 따라 청소년들과 멀어진 회원들을 교회로 이끌었다. 호주의 메리 맥케나는 브리즈번에서 북미 외 지역 최초의 EFY 대회를 열어 약 천 명의 청소년이 신앙을 키우게 했다. 피지의 줄리엣 토로는 수바 성전 건축이 시작될 무렵 침례를 받았고, 얼마 뒤 남편 일리에사도 침례를 받아 가족이 신앙 안에서 하나가 되었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/30-precious-blessings?lang=kor",
     "sources": [
@@ -4248,6 +4420,10 @@
       "accra",
       "suva",
       "salt-lake-valley"
+    ],
+    "eventIds": [
+      "st-suva-temple-dedication-2000",
+      "st-accra-temple-approval-2000"
     ],
     "summary": "1999년 고든 비 힝클리 회장이 가나 성전 건축이 멈춘 이유를 묻자, 교회 관리자 조지스 에이 보닛은 아크라로 가서 허가 문제를 살폈고, 아프리카 서 지역 실무 책임자가 된 뒤 무력감 속에서 주님의 뜻을 행하겠다고 기도했다. 2000년 가나 대통령의 형 아이작 애디가 동생을 설득하면서 마침내 성전 건축의 길이 열렸다. 피지의 줄리엣 토로는 BYU 원격 교육 과정을 수석으로 마쳤고, 남편 일리에사는 조용히 드린 기도가 응답되었다며 주님께서 “기이한 방법으로” 역사하셨다고 감사했으며, 쿠데타 속에서도 수바 성전이 헌납되자 가족은 함께 인봉되었다. 같은 해 제일회장단과 십이사도 정원회는 「살아 계신 그리스도」를 발표해 구주에 대해 간증했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/31-mysterious-ways?lang=kor",
@@ -4330,6 +4506,10 @@
       "colombo",
       "tegucigalpa"
     ],
+    "eventIds": [
+      "st-santiago-leader-training-2004",
+      "st-chennai-tsunami-relief-2004"
+    ],
     "summary": "2005년 온두라스 테구시갈파의 열아홉 살 대학생 에마 아코스타는 선교 사업을 마치고 돌아온 남자 친구 엑토르 다비드 에르난데스와 과테말라시티 성전에 가서 그와 결혼해야 한다는 개인적인 증거를 받았고, 엑토르 다비드도 주님께서 “어떤 상황을 만나도 맞설 수 있는 힘”을 주실 것이라는 느낌을 받았다. 그러나 교회에 나오지 않던 에마의 아버지는 딸이 학위를 마치지 못할까 우려해 결혼을 반대했고, 에마는 기도하던 중 물 위를 걸으신 구주를 떠올리며 평안을 얻었다. 인도 첸나이에서는 현지 선교사 얼윈 킬버트가 새 안내서 『나의 복음을 전파하라』로 선교사들을 훈련했다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/34-strength-for-any-situation?lang=kor",
     "sources": [
@@ -4353,6 +4533,10 @@
       "buenos-aires",
       "salt-lake-valley",
       "luputa"
+    ],
+    "eventIds": [
+      "st-luputa-district-2006",
+      "st-hinckley-cemetery-visit-2008"
     ],
     "summary": "2006년 콩고 민주 공화국의 윌리 비넨은 수도 킨샤사로 이사해 공부를 계속하려던 계획을 접고, 루푸타에 처음 조직된 지방부의 회장 부름을 받아들였다. 호주 시드니의 인명 구조원 블레이크 맥키온은 해변에서 익사 사고를 겪은 뒤 구원의 계획을 믿는 신앙에서 위안을 얻었다. 2008년 고든 비 힝클리 회장은 먼저 세상을 떠난 아내 마조리와 “함께 손을 잡고” 영생의 길을 걷겠다는 소망을 남겼다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/35-hand-in-hand?lang=kor",
@@ -4381,6 +4565,11 @@
       "sydney",
       "thames-nz"
     ],
+    "eventIds": [
+      "gbh-death-2008",
+      "st-monson-president-2008",
+      "st-binene-sealing-johannesburg-2008"
+    ],
     "summary": "2008년 1월 고든 비 힝클리 회장이 세상을 떠나고 교회 회장이 된 토마스 에스 몬슨은 금융 위기 속에서도 성전과 집회소 건축 계획에 대해 “밀고 나갑시다”라고 말하며, 성도들에게 검약하고 도움이 필요한 이들을 돌보라고 권고했다. 텔레비전 인명 구조 프로그램에 출연하던 시드니의 블레이크 맥키온은 기도 끝에 선교사 부름을 받아들이고, 방송에서 동료들에게 자신의 신앙을 전했다. 콩고 민주 공화국 루푸타의 지방부 회장 윌리 비넨과 아내 릴리는 깨끗한 물을 공급하는 송수관 사업을 돕는 한편, 요하네스버그 성전에서 자녀들과 함께 영원한 가족으로 인봉되었다. 존 폴렌타인과 결혼해 뉴질랜드에 정착한 앤절라 피터슨은 아이를 갖지 못하는 슬픔 속에서도 하나님께서 기도에 응답하실 것이라는 희망을 붙들었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/36-press-forward?lang=kor",
     "sources": [
@@ -4404,6 +4593,11 @@
       "tauranga",
       "port-au-prince",
       "luputa"
+    ],
+    "eventIds": [
+      "st-orellana-branch-2009",
+      "st-haiti-earthquake-2010",
+      "st-luputa-water-2010"
     ],
     "summary": "2009년 귀환 선교사 부부 마르코와 클라우디아 비야비센시오는 에콰도르 아마존의 엘코카로 이사해 흩어진 회원들을 모았고, 마르코는 새로 조직된 오레야나 지부의 회장으로 경험 없는 지도자들을 훈련했다. 대회 방송을 함께 시청한 새 회원들은 자신들이 세계적인 조직에 속해 있음을 깨달았다. 아이를 갖기 어렵다는 것을 알게 된 뉴질랜드의 앤절라 피터슨 폴렌타인은 주님께서 가르치시려는 것을 이해하려 하면 “응답이 올 거야”라는 어머니의 권고를 붙들고, 스테이크 청녀 회장으로 봉사하며 가족 선언문의 진리에 대한 간증을 새롭게 했다. 2010년 아이티 지진 때 무너진 건물에 갇힌 다섯 살 간치 생텔루스는 「난 하나님의 자녀」를 부르다 구조되었다.",
     "url": "https://www.churchofjesuschrist.org/study/history/saints-v4/part-4/37-answers-will-come?lang=kor",
