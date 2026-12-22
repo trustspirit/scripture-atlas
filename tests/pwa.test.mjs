@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import vm from 'node:vm';
-import { precacheList, precacheVersion, pageUrls } from '../scripts/lib/precache.mjs';
+import { precacheList, precacheVersion, precacheRevisions, pageUrls } from '../scripts/lib/precache.mjs';
 
 // Installable PWA: manifest.webmanifest, its icons and screenshots, and the head tags that point at them.
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -74,7 +74,7 @@ function loadSw() {
   const listeners = {};
   const self = { addEventListener: (t, fn) => { listeners[t] = fn; }, registration: { scope: 'https://example.org/scripture-atlas/' } };
   const ctx = vm.createContext({ self, URL, Request: class {}, caches: {}, fetch() {} });
-  const sw = vm.runInContext(`${read('sw.js')}\n;({ VERSION, PRECACHE, PRECACHE_REMOTE, route, shellKey, precached })`, ctx);
+  const sw = vm.runInContext(`${read('sw.js')}\n;({ VERSION, REVISIONS, PRECACHE, PRECACHE_REMOTE, route, shellKey, precached })`, ctx);
   return { ...sw, listeners };
 }
 
@@ -89,6 +89,7 @@ test('sw.js precache list is current with index.html (run npm run sw)', () => {
   const list = precacheList(root);
   assert.deepEqual([...sw.PRECACHE], list.local, 'precache list is stale: run npm run sw');
   assert.deepEqual([...sw.PRECACHE_REMOTE], list.remote);
+  assert.deepEqual({ ...sw.REVISIONS }, precacheRevisions(root, list.local), 'a file’s revision is stale: run npm run sw');
   // the cache name changes whenever any precached file does, so a release always installs fresh
   assert.equal(sw.VERSION, precacheVersion(root, list), 'cache version is stale: run npm run sw');
 });

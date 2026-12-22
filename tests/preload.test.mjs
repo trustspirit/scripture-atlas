@@ -53,7 +53,7 @@ test('the F2 / F3 / F4 / F5 views load on first use: not modulepreloaded, but pr
   for (const f of lazy) assert.ok(!listed.has(f), `${f} is not preloaded`);
   // every module the app can reach, either way, is in the service worker's precache
   const sw = read('sw.js');
-  const precache = JSON.parse(sw.match(/const PRECACHE = (\[[\s\S]*?\]);/)[1].replace(/'/g, '"'));
+  const precache = Object.keys(JSON.parse(sw.match(/const REVISIONS = (\{[\s\S]*?\n\});/)[1].replace(/'/g, '"')));
   for (const f of all) assert.ok(precache.includes(f), `${f} precached`);
   assert.equal(all.length, staticGraph('js/main.js').size + lazy.length);
 });

@@ -2,6 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 // Replays the release-mixing failure from the Task 30 review against the real sw.js, in a simulated
@@ -14,6 +15,8 @@ const SCOPE = 'https://example.org/scripture-atlas/';
 class FakeResponse {
   constructor(body, { status = 200, type = 'basic' } = {}) { Object.assign(this, { body, status, type, ok: status >= 200 && status < 300 }); }
   clone() { return new FakeResponse(this.body, this); }
+  async arrayBuffer() { return new TextEncoder().encode(this.body).buffer; }
+  async json() { return JSON.parse(this.body); }
 }
 class FakeRequest {
   constructor(input, init = {}) {
@@ -25,12 +28,13 @@ class FakeRequest {
 
 /** A server whose files can be swapped (deploy) or made to fail (flaky network). */
 function makeWorld() {
-  const server = { release: 'v2', failing: new Set() };
+  const server = { release: 'v2', failing: new Set(), body: null, asked: [] };
   const fetch = async (req) => {
     const url = typeof req === 'string' ? req : req.url;
     const path = url.startsWith(SCOPE) ? url.slice(SCOPE.length) || './' : url;
+    server.asked.push(path);
     if (server.failing.has(path)) throw new TypeError('Failed to fetch');
-    return new FakeResponse(`${server.release}:${path}`, { type: url.startsWith(SCOPE) ? 'basic' : 'cors' });
+    return new FakeResponse(server.body ? server.body(path) : `${server.release}:${path}`, { type: url.startsWith(SCOPE) ? 'basic' : 'cors' });
   };
   const store = new Map();
   class FakeCache {
@@ -59,7 +63,7 @@ function makeWorld() {
 }
 
 /** Boot sw.js with a given VERSION in the world; returns helpers to drive its events. */
-function boot(world, version) {
+function boot(world, version, revisions = null) {
   const listeners = {};
   const self = {
     addEventListener: (t, fn) => { listeners[t] = fn; },
@@ -67,8 +71,9 @@ function boot(world, version) {
     clients: { claim: async () => {} },
     skipWaiting() {},
   };
-  const src = SRC.replace(/const VERSION = '[^']*';/, `const VERSION = '${version}';`);
-  const ctx = vm.createContext({ self, URL, URLSearchParams, Request: FakeRequest, caches: world.caches, fetch: world.fetch, console });
+  let src = SRC.replace(/const VERSION = '[^']*';/, `const VERSION = '${version}';`);
+  if (revisions) src = src.replace(/const REVISIONS = \{[\s\S]*?\n\};/, `const REVISIONS = ${JSON.stringify(revisions)};`);
+  const ctx = vm.createContext({ self, URL, URLSearchParams, Request: FakeRequest, caches: world.caches, fetch: world.fetch, console, crypto: globalThis.crypto, Response: FakeResponse, TextEncoder });
   const { PRECACHE, PRECACHE_REMOTE } = vm.runInContext(`${src}\n;({ PRECACHE, PRECACHE_REMOTE })`, ctx);
   const lifecycle = async (type) => {
     let p = Promise.resolve();
@@ -108,7 +113,7 @@ test('a deploy plus a flaky download never mixes releases in what the page gets'
   for (let i = 0; i < 3; i++) assert.deepEqual([...releasesIn(await v2.load())], ['v2'], `load ${i + 1} is still all v2`);
   // the release cache was never written behind the page's back
   const shell = world.store.get('sa-shell-v2');
-  for (const { url } of await shell.keys()) assert.match((await shell.match(url)).body, /^v2:/, url);
+  for (const { url } of await shell.keys()) if (!url.endsWith('/__revisions')) assert.match((await shell.match(url)).body, /^v2:/, url);
 
   // the new worker cannot install while a file is missing: all or nothing, no partial cache left over
   const v3 = boot(world, 'v3');
@@ -137,4 +142,63 @@ test('offline after install: every precached file is served from the release cac
   const bodies = await sw.load();
   assert.ok(!Object.values(bodies).includes('ERR'));
   assert.deepEqual([...releasesIn(bodies)], ['v2']);
+});
+
+// ---------- only what changed is downloaded ----------
+const rev = (text) => createHash('sha256').update(text).digest('hex').slice(0, 16);
+/** A server holding `files` ({path: text}) and the revisions its release names. */
+function release(world, files) {
+  world.server.body = (path) => files[path];
+  world.server.asked = [];
+  return Object.fromEntries(Object.entries(files).map(([f, text]) => [f, rev(text)]));
+}
+const FILES = { './': 'page', 'js/main.js': 'main 1', 'data/core.json': 'core 1', 'css/frame.css': 'frame' };
+const served = async (sw) => sw.load();
+
+test('a new release downloads only the files that changed, and serves all of its own', async () => {
+  const world = makeWorld();
+  const a = boot(world, 'a', release(world, FILES));
+  await a.install();
+  await a.activate();
+  assert.equal(world.server.asked.length, 4, 'the first install: everything');
+
+  const files = { ...FILES, 'data/core.json': 'core 2', 'js/new.js': 'new' };
+  const b = boot(world, 'b', release(world, files));
+  await b.install();
+  assert.deepEqual(world.server.asked.sort(), ['data/core.json', 'js/new.js']);
+  assert.deepEqual(await served(a), FILES, 'the release in use is untouched while the next one waits');
+  await b.activate();
+  assert.deepEqual(await served(b), files);
+  assert.deepEqual([...world.store.keys()], ['sa-shell-b'], 'the old release is gone');
+});
+
+test('a file that is not the one the release names is used but not kept for the next', async () => {
+  const world = makeWorld();
+  const revs = release(world, FILES);
+  // the server is still handing out the old main.js (a deploy on its way round the world)
+  world.server.body = (path) => (path === 'js/main.js' ? 'main 0' : FILES[path]);
+  const a = boot(world, 'a', revs);
+  await a.install();
+  await a.activate();
+  const b = boot(world, 'b', release(world, FILES));
+  await b.install();
+  assert.deepEqual(world.server.asked, ['js/main.js'], 'asked for again, though its revision is the same');
+  await b.activate();
+  assert.equal((await served(b))['js/main.js'], 'main 1');
+});
+
+test('over a release from before revisions, or with a download that fails: everything, or nothing', async () => {
+  const world = makeWorld();
+  world.store.set('sa-shell-old', new (Object.getPrototypeOf(await world.caches.open('x')).constructor)());
+  await world.caches.delete('x');
+  const a = boot(world, 'a', release(world, FILES));
+  await a.install();
+  assert.equal(world.server.asked.length, 4);
+  await a.activate();
+
+  const b = boot(world, 'b', release(world, { ...FILES, 'data/core.json': 'core 2' }));
+  world.server.failing.add('data/core.json');
+  await assert.rejects(b.install());
+  assert.deepEqual([...world.store.keys()], ['sa-shell-a'], 'no half release is left behind');
+  assert.deepEqual(await served(a), FILES);
 });

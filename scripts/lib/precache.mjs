@@ -87,6 +87,11 @@ export function precacheList(root) {
   return { local, remote };
 }
 
+/** {path: the first 16 hex digits of its bytes' SHA-256}: which files a new release has to download (sw.js install). */
+export function precacheRevisions(root, local) {
+  return Object.fromEntries(local.map(f => [f, createHash('sha256').update(readFileSync(join(root, f === './' ? 'index.html' : f))).digest('hex').slice(0, 16)]));
+}
+
 /** Short hash of the list and every local file's bytes: any change to the shell makes a new cache. */
 export function precacheVersion(root, { local, remote }) {
   const h = createHash('sha256');
