@@ -4,7 +4,7 @@
 // and journeys) and left from the plate itself (js/ui/schematic.js). Phones (≤ 600px): one 50px row —
 // 「목록」 (the list drawer), the atlas mark and the search box (it takes the row while in use, with 취소).
 import { visibleJourneys, placeCount } from '../core/query.js';
-import { peopleRows, firstEventYear } from '../core/people.js';
+import { peopleRows } from '../core/people.js';
 import { el, svgEl } from './dom.js';
 import { isMobile } from '../env.js';
 
@@ -51,7 +51,7 @@ export function modesEl(ds, index, store, cls, { people = () => null } = {}) {
     j.count.textContent = visibleJourneys(index, ds, s).length;
     p.count.textContent = placeCount(index, ds, s);
     const idx = people();
-    h.count.textContent = idx ? peopleRows(idx.list, s.collections, order, (x) => firstEventYear(x, index)).reduce((n, g) => n + g.items.length, 0) : '';
+    h.count.textContent = idx ? peopleRows(idx.list, s.collections, order).reduce((n, g) => n + g.items.length, 0) : '';
   };
   store.subscribe(render);
   render(store.get());

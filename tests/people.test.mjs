@@ -68,13 +68,6 @@ test('people: every eventId and journeyId resolves, no repeats, events within th
   }
 });
 
-test('people: eventIds in time order (dated events by first year; undated keep their place)', () => {
-  for (const p of people) {
-    const years = p.eventIds.map(id => events.get(id).year).filter(Array.isArray).map(y => y[0]);
-    for (let i = 1; i < years.length; i++) assert.ok(years[i] >= years[i - 1], `${p.id}: ${years[i - 1]} then ${years[i]}`);
-  }
-});
-
 test('people: an alias belongs to one person; a bare name two people share is a sharedAlias, never an alias', () => {
   const owner = new Map();
   const shared = new Set(people.flatMap(p => p.sharedAliases || []));

@@ -1,10 +1,11 @@
 // F3 person view, model side: data/people.json (every person once — the key people of the four collections, the
-// Presidents of the Church and the women — each tagged with the events that are about them, in time order;
+// Presidents of the Church and the women — each tagged with the events that are about them (put in time order by chrono.js);
 // tests/people.test.mjs keeps it honest; data/prophets.json and data/women.json point at them) read for the person card,
 // its marks on the map, the 「인물」 search results and the names a reader can tap in an event's text.
 // Pure, no DOM, no fetch: the people are in data/core.json from the first frame; their text (summary, story,
 // sources) is filled in when js/main.js loads data/people.json (js/core/lazy.js).
 import { wordAt } from './kings.js';
+import { compareEvents } from './chrono.js';
 import { formatSteps, mergeBadges } from './journey.js';
 import { isSchematicPlace } from './schematic.js';
 
@@ -55,28 +56,31 @@ export function summaryLine(text) {
   return m ? m[0] : s;
 }
 
-/** The first year of the person's first dated event (`index.eventById`), or null. */
-export function firstEventYear(p, index) {
-  for (const id of (p && p.eventIds) || []) {
-    const e = index.eventById.get(id);
-    if (e && Array.isArray(e.year)) return e.year[0];
-  }
-  return null;
+/** Compares two people by their earliest events (core/chrono.js); one with no event comes last. */
+export function comparePeople(index) {
+  const memo = new Map();
+  const first = (p) => {
+    if (!memo.has(p)) memo.set(p, (p.eventIds || []).map(id => index.eventById.get(id)).filter(Boolean).sort(compareEvents)[0] || null);
+    return memo.get(p);
+  };
+  return (a, b) => {
+    const [ea, eb] = [first(a), first(b)];
+    return ea && eb ? compareEvents(ea, eb) : (ea ? 0 : 1) - (eb ? 0 : 1);
+  };
 }
 
 /**
  * The 인물 tab's groups, [{id, items}]: each person once, under the first collection of `order` that is theirs
  * and selected (`collections`); one with none selected is left out. Groups in `order`, empty ones dropped;
- * within one by `firstYear(person)` (null last), ties in roster order.
+ * within one by `compare` (comparePeople: their first events), ties in roster order.
  */
-export function peopleRows(list, collections, order, firstYear) {
+export function peopleRows(list, collections, order, compare = () => 0) {
   const groups = new Map(order.map(id => [id, []]));
-  (list || []).forEach((p, i) => {
+  for (const p of list || []) {
     const id = order.find(c => collections.has(c) && (p.collections || []).includes(c));
-    if (id) groups.get(id).push({ p, i, y: firstYear(p) });
-  });
-  const byTime = (a, b) => (a.y === null) - (b.y === null) || (a.y ?? 0) - (b.y ?? 0) || a.i - b.i;
-  return order.filter(id => groups.get(id).length).map(id => ({ id, items: groups.get(id).sort(byTime).map(x => x.p) }));
+    if (id) groups.get(id).push(p);
+  }
+  return order.filter(id => groups.get(id).length).map(id => ({ id, items: groups.get(id).sort(compare) }));
 }
 
 const indexes = new WeakMap();
@@ -158,13 +162,14 @@ export function eventView(event, place, sch) {
   return place && Array.isArray(place.coord) ? 'map' : 'none';
 }
 
-/** The person's events in their order: [{n, event, place, view}] (ids the data does not have are skipped). */
+/**
+ * The person's events in time order (core/chrono.js; `eventIds` settles only what that leaves equal):
+ * [{n, event, place, view}] (ids the data does not have are skipped).
+ */
 export function personStops(person, index, sch) {
   if (!person) return [];
   const out = [];
-  for (const id of person.eventIds || []) {
-    const event = index.eventById.get(id);
-    if (!event) continue;
+  for (const event of (person.eventIds || []).map(id => index.eventById.get(id)).filter(Boolean).sort(compareEvents)) {
     const place = event.placeId ? index.placeById.get(event.placeId) || null : null;
     out.push({ n: out.length, event, place, view: eventView(event, place, sch) });
   }

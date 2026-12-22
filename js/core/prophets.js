@@ -1,5 +1,6 @@
 // 후기의 선지자 (Task 34): the Presidents of the Church in order (data/prophets.json), each with the events of
 // his life that have a place — the browse group lists them; a row opens the birthplace, a chip opens a place.
+import { compareEvents } from './chrono.js';
 
 const isInt = v => Number.isInteger(v) && v > 0;
 const isStr = v => typeof v === 'string' && v.trim() !== '';
@@ -35,7 +36,7 @@ export function prophetRows(ds, index, state) {
       const stops = p.eventIds.map(id => eventById.get(id)).filter(Boolean)
         .map(event => ({ event, place: event.placeId ? index.placeById.get(event.placeId) : null }))
         .filter(s => s.place)
-        .sort((a, b) => (a.event.year ? a.event.year[0] : Infinity) - (b.event.year ? b.event.year[0] : Infinity));
+        .sort((a, b) => compareEvents(a.event, b.event));
       return { prophet: p, birthPlace: index.placeById.get(p.birthPlaceId) || null, stops };
     });
 }

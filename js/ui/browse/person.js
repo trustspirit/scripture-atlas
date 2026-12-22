@@ -2,7 +2,7 @@
 // they were, how many events and journeys, a note that the filters are set aside, then the event shown with
 // the journey player's ‹ 이전 · 다음 › controls (its text's names open other people), the numbered list of
 // all their events in time order, their journeys and the sources. The marks on the map are js/ui/person.js.
-import { formatYear } from '../../core/commons.js';
+import { whenText } from '../../core/chrono.js';
 import { displayName, countsLabel, PERSON_FILTER_NOTE } from '../../core/people.js';
 import { el, refEl, detailNote, focusKey, refocus } from '../dom.js';
 import { icon } from '../icons.js';
@@ -53,7 +53,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       el('div', { class: 'pc-ev__meta' }, [
         el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
         el('span', { text: col ? col.nameKo : e.collection }),
-        el('span', { class: 'pc-ev__year num', text: formatYear(e.year, e.circa) }),
+        el('span', { class: 'pc-ev__year num', text: whenText(e) }),
       ]),
       el('h3', { class: 'pd-now__t', text: e.title }),
       el('p', { class: 'pd-now__w' }, [whereEl(s)]),
@@ -139,7 +139,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
         el('span', { class: 'stop__rail', 'aria-hidden': 'true' }, [el('span', { class: 'stop__n num', text: String(i + 1) })]),
         el('span', { class: 'stop__b' }, [
           el('span', { class: 'stop__nm' }, [el('span', { text: s.event.title })]),
-          el('span', { class: 'stop__nt pd-ev__m' }, [el('span', { class: 'num', text: formatYear(s.event.year, s.event.circa) }), el('span', { text: ' · ' }), whereEl(s)]),
+          el('span', { class: 'stop__nt pd-ev__m' }, [el('span', { class: 'num', text: whenText(s.event) }), el('span', { text: ' · ' }), whereEl(s)]),
         ]),
       ]);
       b.addEventListener('click', () => go(i));
@@ -156,7 +156,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       const b = el('button', { class: 'pc-journey', type: 'button', 'data-journey': j.id }, [
         el('span', { class: 'sw', style: `--c:${jc ? jc.color : '#111'}`, 'aria-hidden': 'true' }),
         el('span', { class: 'pc-journey__t', text: j.title }),
-        el('span', { class: 'pc-journey__y num', text: formatYear(j.year, j.circa) }),
+        el('span', { class: 'pc-journey__y num', text: whenText(j) }),
       ]);
       // the journey replaces the person in a Back entry of its own: Back returns to the person, at this step
       b.addEventListener('click', () => act.journeyFromPerson(j.id));

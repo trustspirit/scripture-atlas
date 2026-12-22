@@ -1,7 +1,7 @@
 // The first-visit start panel (d1): what you can do here — featured journeys, search examples, the ruler,
 // the Book of Mormon schematic.
 import { placeCount } from '../../core/query.js';
-import { formatYear } from '../../core/commons.js';
+import { whenText } from '../../core/chrono.js';
 import { el } from '../dom.js';
 
 /** Returns {renderStart, example}; `example(q)` is a link that runs the search `q` (also under no results). */
@@ -37,7 +37,7 @@ export function createStart({ ds, index, act, colById, howto = null }) {
             const b = el('button', { class: 'feat__b', type: 'button' }, [
               el('span', { class: 'sw', style: `--c:${col ? col.color : '#1B1E23'}`, 'aria-hidden': 'true' }),
               el('span', { class: 'feat__t', text: j.title }),
-              el('span', { class: 'feat__y num', text: formatYear(j.year, j.circa) }),
+              el('span', { class: 'feat__y num', text: whenText(j) }),
             ]);
             b.addEventListener('click', () => act.journeyFromStart(j.id));
             return el('li', {}, [b]);

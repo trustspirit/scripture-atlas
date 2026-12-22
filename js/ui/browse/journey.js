@@ -1,7 +1,7 @@
 // The open journey's detail in the index: its head, section nav, summary and 여정 재생, the ordered stop list,
 // other proposed routes, the same journey in another book, videos, links and sources.
 import { relatedJourneys } from '../../core/query.js';
-import { formatYear } from '../../core/commons.js';
+import { whenText } from '../../core/chrono.js';
 import { journeySegments, legHowKo, legVehicles, routeKey } from '../../core/journey.js';
 import { VEHICLE_KO } from '../../core/vehicles.js';
 import { headerTotals } from '../../core/totals.js';
@@ -124,7 +124,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
       const b = el('button', { class: 'pc-journey', type: 'button', 'data-journey': o.id }, [
         el('span', { class: 'sw', style: `--c:${oc ? oc.color : '#111'}`, 'aria-hidden': 'true' }),
         el('span', { class: 'pc-journey__t', text: `${o.title} · ${oc ? oc.nameKo : o.collection}` }),
-        el('span', { class: 'pc-journey__y num', text: formatYear(o.year, o.circa) }),
+        el('span', { class: 'pc-journey__y num', text: whenText(o) }),
       ]);
       b.addEventListener('click', () => act.openJourney(o.id));
       return b;
@@ -153,7 +153,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
       el('div', { class: 'kicker' }, [
         el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
         el('span', { text: col ? col.nameKo : j.collection }),
-        el('span', { class: 'kicker__m num', text: formatYear(j.year, j.circa) }),
+        el('span', { class: 'kicker__m num', text: whenText(j) }),
         isSchematicJourney(j) ? schTag() : null,
       ]),
       el('h2', { class: 'jd__title', text: j.title }),

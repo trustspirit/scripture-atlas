@@ -95,7 +95,7 @@ export function initialState(ds) {
     temples: false, // F4 「성전」 layer on the map; js/ui/prefs.js starts it on (owner 12-18) unless the reader turned it off
     selectedTempleId: null, // F4 the open temple card (data/temples.json id)
     selectedPersonId: null, // F3 the open person (data/people.json id): their card in the index, their events on the map
-    personStep: 0, // F3 the person's event shown (index into their eventIds)
+    personStep: 0, // F3 the person's event shown (index into core/people.js personStops)
     stacked: 0, // F3 the open person or journey was opened over what it replaced (a name in a card, a journey on a person card): the depth it sits on (core/backstack.js snapOf), so it is a Back entry of its own and Back returns there
     personFilters: null, // F3 the eras and year range set aside while a person is open ({collections, yearRange})
   };

@@ -128,7 +128,7 @@ test('search matches modern note', () => {
   assert.deepEqual(ids(visiblePlaces(idx, d, st({ query: 'kafr' })).mapped), ['jerusalem']);
 });
 
-test('undated events pass any yearRange and sort after dated ones', () => {
+test('an event with neither year nor period sorts last and shows only with every year (as an undated hymn link does)', () => {
   const d = {
     ...ds,
     events: [
@@ -140,7 +140,7 @@ test('undated events pass any yearRange and sort after dated ones', () => {
   const ordered = placeItems(idx, 'jerusalem', st()).events.map(e => e.id);
   assert.deepEqual(ordered, ['e-ot', 'e-nt', 'e-undated']);
   const ranged = placeItems(idx, 'jerusalem', st({ yearRange: [-1500, -1200] })).events.map(e => e.id);
-  assert.deepEqual(ranged, ['e-undated']);
+  assert.deepEqual(ranged, []);
 });
 
 import { visibleJourneys, groupByCollection } from '../js/core/query.js';

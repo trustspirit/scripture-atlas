@@ -7,6 +7,7 @@
 // changes: not the ruler, the collections or the query.
 // The popover is one Back entry (js/ui/backstack.js setPop) and closes on Esc, Back or a tap outside, giving
 // focus back to the name. The model comes from js/core/kings.js; data/kings.json is fetched on first use.
+import { whenText } from '../core/chrono.js';
 import { el } from './dom.js';
 import { kingStrip, stripKind, personEvents, etherGroups, eventAction, yearLabel, KINGS_FILE } from '../core/kings.js';
 
@@ -70,7 +71,7 @@ export function kingsLayer(sync) {
 
 function eventRow(ev) {
   const act = eventAction(ev);
-  const year = Array.isArray(ev.year) && Number.isFinite(ev.year[0]) ? `${ev.circa ? '약 ' : ''}${yearLabel(ev.year[0])}` : '연대 미상';
+  const year = Array.isArray(ev.year) && Number.isFinite(ev.year[0]) ? `${ev.circa ? '약 ' : ''}${yearLabel(ev.year[0])}` : whenText(ev);
   const kids = [el('span', { class: 'kgp__y num', text: year }), el('span', { class: 'kgp__et', text: ev.title }), act && act.url ? el('span', { class: 'kgp__out', text: '복음 자료실 ↗' }) : null];
   if (!act) return el('li', { class: 'kgp__r' }, [el('span', { class: 'kgp__ev is-quiet' }, kids)]);
   if (act.url) return el('li', { class: 'kgp__r' }, [el('a', { class: 'kgp__ev', href: act.url, target: '_blank', rel: 'noopener' }, kids)]);

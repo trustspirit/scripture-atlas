@@ -30,6 +30,9 @@ export const MERGED_IDS = Object.freeze({
     'abraham-bethel-pgp': 'abraham-bethel',
     'abraham-egypt-pgp': 'abraham-egypt',
     'js-matthew-olivet': 'olivet-discourse',
+    // 2026-12-22: the same occurrence told twice
+    'dc-kyiv-temple-2010': 'tsm-kyiv-temple-2010',
+    'dc-russia-registration-1991': 'rmn-moscow-1991',
   }),
   person: Object.freeze({
     'prophet-joseph-smith': 'joseph-smith',

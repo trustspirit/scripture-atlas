@@ -3,7 +3,7 @@
 // A hymn or 「성도들」 chapter is information on a card (Task 54): its row opens the card that holds it
 // (`placeId`), scrolled to it (`focus`), and carries that card's era colour.
 import { placeItems, includesAtBoundary, hymnNumberLabel, hymnNumberKeys, listedOnItsOwn, linkedCount, placeCollection, hymnHost, saintsHost } from './query.js';
-import { formatYear } from './commons.js';
+import { inSpan, whenText } from './chrono.js';
 import { normalizeQuery, refMatches } from './aliases.js';
 import { scriptureUrl } from './refs.js';
 import { matchTemples, dedicationLabel } from './temples.js';
@@ -13,7 +13,6 @@ export const RESULT_TYPES = ['place', 'person', 'journey', 'event', 'saints', 'h
 export const TYPE_KO = { place: '장소', person: '인물', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가', temple: '성전' };
 
 const HYMN_NUMBER = /^\d+(장|번)$/;
-const inRange = (year, range) => !range || !year || (year[0] <= range[1] && year[1] >= range[0]);
 const has = (s, q) => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q);
 /** 0 when the title starts with the query (or a word in it does), 1 otherwise: prefix matches first. */
 const rank = (title, q) => (String(title).toLowerCase().startsWith(q) || String(title).toLowerCase().includes(` ${q}`) ? 0 : 1);
@@ -62,12 +61,12 @@ export function searchResults(index, ds, state, { limit = 40, temples = null, pe
     });
   }
   for (const j of ds.journeys) {
-    if (!on(j.collection) || !inRange(j.year, state.yearRange)) continue;
+    if (!on(j.collection) || !inSpan(j, state.yearRange)) continue;
     if (!has(j.title, q) && !journeyRefs(j).some(r => refMatches(r, q))) continue;
-    out.journey.push({ type: 'journey', id: j.id, journeyId: j.id, title: j.title, meta: [formatYear(j.year, j.circa), `${j.stops.length}곳`].filter(Boolean).join(' · '), collection: j.collection });
+    out.journey.push({ type: 'journey', id: j.id, journeyId: j.id, title: j.title, meta: [whenText(j), `${j.stops.length}곳`].filter(Boolean).join(' · '), collection: j.collection });
   }
   for (const e of ds.events) {
-    if (!on(e.collection) || !inRange(e.year, state.yearRange)) continue;
+    if (!on(e.collection) || !inSpan(e, state.yearRange)) continue;
     if (!has(e.title, q) && !(e.refs || []).some(r => refMatches(r, q))) continue;
     const place = index.placeById.get(e.placeId);
     // an event with no recorded place opens its first ref in 복음 자료실 (like a chapter tied to no place)
@@ -89,7 +88,7 @@ export function searchResults(index, ds, state, { limit = 40, temples = null, pe
     if (!(has(c.titleKo, q) || has(`${label} ${c.titleKo}`, q))) continue;
     const host = saintsHost(index, c, state);
     // a chapter tied to no place (or to none the filters show) still answers while 교회 역사 is on
-    if (!host && !(on('history') && inRange(c.year, state.yearRange))) continue;
+    if (!host && !(on('history') && inSpan(c, state.yearRange))) continue;
     out.saints.push({
       type: 'saints', id: c.id, placeId: host ? host.placeId : null, url: c.url || null, title: c.titleKo,
       meta: [label, where(host)].filter(Boolean).join(' · '), collection: 'history', ...(host ? { focus: { kind: 'saints', id: c.id } } : {}),

@@ -4,7 +4,8 @@
 // boxes.js (후기의 선지자, 여성들의 이야기), journey.js (the open journey's detail). This file keeps the rail,
 // the chips, the journey and place lists, and decides what the list shows.
 import { visibleJourneys, visiblePlaces, unplacedEvents, groupByCollection, placeCollection } from '../core/query.js';
-import { formatYear, rangeLabel } from '../core/commons.js';
+import { rangeLabel } from '../core/commons.js';
+import { whenText } from '../core/chrono.js';
 import { el, refEl, moduleNote } from './dom.js';
 import { lazyModule } from '../core/load.js';
 import { icon } from './icons.js';
@@ -14,7 +15,7 @@ import { placeCamera } from '../core/hash.js';
 import { isSchematicJourney, nodeOf } from '../core/schematic.js';
 import { kingsStrip } from './kings.js';
 import { eventTextEl } from './names.js';
-import { peopleRows, firstEventYear, displayName, summaryLine } from '../core/people.js';
+import { peopleRows, comparePeople, displayName, summaryLine } from '../core/people.js';
 import { relatedPlacesEl } from './related.js';
 import { schTag, peopleTextNote } from './browse/common.js';
 import { createBoxes } from './browse/boxes.js';
@@ -27,6 +28,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
   const order = ds.collections.map(c => c.id);
+  const byFirstEvent = comparePeople(index);
   const { act } = store;
 
   // ---------- rail (player open) ----------
@@ -76,7 +78,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       'aria-current': state.selectedJourneyId === j.id ? 'true' : 'false',
     }, [
       el('span', { class: 'item__t' }, [el('span', { text: j.title }), isSchematicJourney(j) ? schTag() : null]),
-      el('span', { class: 'item__m num', text: formatYear(j.year, j.circa) }),
+      el('span', { class: 'item__m num', text: whenText(j) }),
       el('span', { class: 'item__c num', text: `${j.stops.length}곳` }),
     ]);
     b.addEventListener('click', () => act.openJourney(j.id));
@@ -128,7 +130,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   }
   function renderPeople(state) {
     const idx = people();
-    const groups = peopleRows(idx.list, state.collections, order, (p) => firstEventYear(p, index));
+    const groups = peopleRows(idx.list, state.collections, order, byFirstEvent);
     // the people's text did not load: said over the names, with 다시 시도 (the names are in the core)
     const note = peopleTextNote(listDetail(), listRetry);
     if (!groups.length) return [note, el('p', { class: 'empty', text: '조건에 맞는 인물이 없습니다' })].filter(Boolean);
@@ -213,7 +215,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       el('div', { class: 'pc-ev__meta' }, [
         el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
         el('span', { text: col ? col.nameKo : e.collection }),
-        el('span', { class: 'pc-ev__year num', text: formatYear(e.year, e.circa) }),
+        el('span', { class: 'pc-ev__year num', text: whenText(e) }),
       ]),
       el('h4', { class: 'pc-ev__title', text: e.title }),
       eventTextEl(e, people(), (id) => act.personFromCard(id)), // F3: tappable names

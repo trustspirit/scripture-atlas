@@ -20,6 +20,9 @@ const VOLUMES = {
   'dc-testament': { 교성: 'dc' },
   pgp: { 모세: 'moses', 아브: 'abr', 조마: 'js-m', 조역: 'js-h', 신개: 'a-of-f' },
 };
+/** Where a book stands in the scriptures (their order above); an unknown book comes last. */
+const RANK = new Map(Object.values(VOLUMES).flatMap(books => Object.keys(books)).map((ab, i) => [ab, i]));
+export const bookRank = (book) => RANK.get(book) ?? RANK.size;
 const BOOK = new Map(Object.entries(VOLUMES).flatMap(([vol, books]) => Object.entries(books).map(([ab, slug]) => [ab, { vol, slug }])));
 
 // "<book> <chapter>[:<verse>[–[<chapter>:]<verse>]][, <verse>…]" — a chapter alone links to the chapter.

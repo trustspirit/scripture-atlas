@@ -1,3 +1,4 @@
+import { chronoErrors } from './chrono.js';
 import { videoKind, relatedGroup } from './related.js';
 import { legOfError, legModeRuns, MODES } from './journey.js';
 import { vehicleError } from './vehicles.js';
@@ -293,6 +294,7 @@ export function validate(ds) {
       else for (const id of r) checkPlace(id, 'related places of event', e.id);
     }
     if (e.year !== null) checkYears(errs, `event ${e.id}`, e.year); // null = undated event
+    errs.push(...chronoErrors(`event ${e.id}`, e));
     // received (Task 31): D&C sections whose heading says they were received here — {ref, date, where?} in the
     // heading's words; every one is also a ref of the event (whole or a verse of it). No `where` when unplaced.
     if (e.received !== undefined) {
@@ -317,6 +319,7 @@ export function validate(ds) {
     checkSources(j.id, j.sources);
     checkCollection(j.collection, 'journey', j.id);
     if (j.year !== null) checkYears(errs, `journey ${j.id}`, j.year); // null = undated (e.g. the Jaredites)
+    errs.push(...chronoErrors(`journey ${j.id}`, j));
     checkEnum(j.certainty, CERTAINTIES, 'certainty', `journey ${j.id}`);
     if (j.view !== undefined) checkEnum(j.view, VIEWS, 'view', `journey ${j.id}`);
     // Journey-level refs: the scripture that occasioned the whole trip (e.g. D&C 118 for the Twelve's mission).

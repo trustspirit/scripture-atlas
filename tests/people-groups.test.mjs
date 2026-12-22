@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
 import { MERGED_IDS, parseHash } from '../js/core/hash.js';
-import { peopleRows, firstEventYear, summaryLine } from '../js/core/people.js';
+import { peopleRows, comparePeople, summaryLine } from '../js/core/people.js';
 import { buildIndex } from '../js/core/query.js';
 
 const ds = loadAllFromDisk(fileURLToPath(new URL('..', import.meta.url)));
@@ -70,41 +70,41 @@ test('MERGED_IDS.person: every old group id opens its person', () => {
 });
 
 const ORDER = ds.collections.map(c => c.id);
-const firstYear = (p) => firstEventYear(p, index);
+const byFirst = comparePeople(index);
 const groupOf = (rows, id) => (rows.find(g => g.items.some(p => p.id === id)) || {}).id;
 
 test('the 인물 tab lists every person once', () => {
-  const rows = peopleRows(ds.people, new Set(ORDER), ORDER, firstYear);
+  const rows = peopleRows(ds.people, new Set(ORDER), ORDER, byFirst);
   assert.equal(rows.reduce((n, g) => n + g.items.length, 0), 195);
 });
 
 test('peopleRows: grouped by the first selected collection of the person', () => {
-  const all = peopleRows(ds.people, new Set(ORDER), ORDER, firstYear);
+  const all = peopleRows(ds.people, new Set(ORDER), ORDER, byFirst);
   assert.equal(groupOf(all, 'moses'), 'ot');
   assert.equal(all.filter(g => g.items.some(p => p.id === 'moses')).length, 1);
-  assert.equal(groupOf(peopleRows(ds.people, new Set(['nt', 'bom', 'history']), ORDER, firstYear), 'moses'), 'nt');
-  assert.equal(groupOf(peopleRows(ds.people, new Set(['bom', 'history']), ORDER, firstYear), 'moses'), 'history');
-  assert.deepEqual(peopleRows(ds.people, new Set(), ORDER, firstYear), []);
+  assert.equal(groupOf(peopleRows(ds.people, new Set(['nt', 'bom', 'history']), ORDER, byFirst), 'moses'), 'nt');
+  assert.equal(groupOf(peopleRows(ds.people, new Set(['bom', 'history']), ORDER, byFirst), 'moses'), 'history');
+  assert.deepEqual(peopleRows(ds.people, new Set(), ORDER, byFirst), []);
   assert.deepEqual(all.map(g => g.id), ORDER);
 });
 
-test('peopleRows: time order within a group, undated last', () => {
+test('peopleRows: time order within a group, one without events last', () => {
   const rows = peopleRows([
     { id: 'u', collections: ['ot'], eventIds: [] },
     { id: 'b', collections: ['ot'], eventIds: ['b'] },
     { id: 'a', collections: ['ot'], eventIds: ['a'] },
     { id: 'a2', collections: ['ot'], eventIds: ['a'] },
-  ], new Set(['ot']), ORDER, (p) => ({ a: -100, b: -50 }[p.eventIds[0]] ?? null));
+  ], new Set(['ot']), ORDER, comparePeople({ eventById: new Map([['a', { id: 'a', year: [-100, -90] }], ['b', { id: 'b', year: [-50, -40] }]]) }));
   assert.deepEqual(rows[0].items.map(p => p.id), ['a', 'a2', 'b', 'u']);
-  const history = peopleRows(ds.people, new Set(ORDER), ORDER, firstYear).find(g => g.id === 'history').items.map(p => p.id);
+  const history = peopleRows(ds.people, new Set(ORDER), ORDER, byFirst).find(g => g.id === 'history').items.map(p => p.id);
   assert.ok(history.indexOf('joseph-smith') < history.indexOf('david-o-mckay'));
 });
 
-test('firstEventYear: the first dated event of the person, else null', () => {
-  const idx = { eventById: new Map([['u', { year: null }], ['d', { year: [-600, -590] }]]) };
-  assert.equal(firstEventYear({ eventIds: ['u', 'gone', 'd'] }, idx), -600);
-  assert.equal(firstEventYear({ eventIds: ['u'] }, idx), null);
-  assert.equal(firstEventYear({}, idx), null);
+test('comparePeople: by each one’s earliest event, whatever the order of eventIds', () => {
+  const cmp = comparePeople({ eventById: new Map([['late', { id: 'late', year: [-600, -590] }], ['early', { id: 'early', year: [-900, -890] }], ['mid', { id: 'mid', year: [-700, -690] }]]) });
+  assert.ok(cmp({ eventIds: ['late', 'gone', 'early'] }, { eventIds: ['mid'] }) < 0);
+  assert.ok(cmp({ eventIds: [] }, { eventIds: ['mid'] }) > 0);
+  assert.equal(cmp({}, {}), 0);
 });
 
 test('summaryLine: the first sentence, cut only at a full stop', () => {

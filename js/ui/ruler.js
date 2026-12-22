@@ -10,7 +10,8 @@ import {
   ERAS, TICKS, WORLD_BANDS, fitTicks, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange,
 } from '../core/era.js';
 import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
-import { formatSingleYear, formatYear, rangeLabel } from '../core/commons.js';
+import { formatSingleYear, rangeLabel } from '../core/commons.js';
+import { whenText } from '../core/chrono.js';
 import { TEXT_FONT } from '../core/glyphs.js';
 import { el } from './dom.js';
 import { reducedMotion } from '../env.js';
@@ -68,8 +69,8 @@ export function renderRuler(root, ds, index, store) {
   const barEls = ds.journeys.filter(j => j.year).map((j) => {
     const col = colById.get(j.collection);
     return el('button', {
-      class: 'r-bar', type: 'button', tabindex: '-1', title: `${j.title} · ${formatYear(j.year, j.circa)}`,
-      'aria-label': `${j.title} ${formatYear(j.year, j.circa)}`, 'data-id': j.id, 'data-col': j.collection,
+      class: 'r-bar', type: 'button', tabindex: '-1', title: `${j.title} · ${whenText(j)}`,
+      'aria-label': `${j.title} ${whenText(j)}`, 'data-id': j.id, 'data-col': j.collection,
       style: `--c:${col ? col.color : '#111'}`,
     });
   });
@@ -350,7 +351,7 @@ export function renderRuler(root, ds, index, store) {
     const bar = barById.get(id);
     callout.hidden = !j || !bar || bar.hidden; // undated or filtered-out journeys have no bar
     if (callout.hidden) return;
-    callout.textContent = `${j.title} · ${formatYear(j.year, j.circa)}`;
+    callout.textContent = `${j.title} · ${whenText(j)}`;
     const b = yearToFraction(j.year[1]);
     callout.classList.toggle('r-callout--left', b > 0.7);
     callout.style.left = b > 0.7 ? '' : `calc(${pct(b)} + 10px)`;

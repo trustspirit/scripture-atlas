@@ -1,5 +1,6 @@
 import { placeItems, placeCollection, relatedEventsAt, hymnNumber, hymnNumberLabel, hymnLinkAt, hymnLinkEra, saintsPasses } from '../core/query.js';
 import { googleMapsUrl, formatYear } from '../core/commons.js';
+import { whenText } from '../core/chrono.js';
 import { placeFacts, modernLabel, formatCoord } from '../core/placefacts.js';
 import { collectSources } from '../core/sources.js';
 import { el, refEl, detailNote } from './dom.js';
@@ -426,7 +427,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
       const vids = videoList(e.videos, seenVideos);
       const refs = refsText(e.refs);
       return {
-        title: e.title, heading: 4, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true, focus: `event:${e.id}`,
+        title: e.title, heading: 4, date: whenText(e), color: colorCode(e.collection), swatch: true, focus: `event:${e.id}`,
         meta: [el('span', { text: col ? col.nameKo : e.collection }), refs ? el('span', { class: 'pc-row__ref', text: ` · ${refs}` }) : null],
         body: [
           // F3: the people's names open the person view; the text not in yet: said in the row itself
@@ -463,7 +464,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
       const col = colorOf.get(e.collection);
       const refs = refsText(e.refs);
       return {
-        title: e.title, date: formatYear(e.year, e.circa), color: colorCode(e.collection), swatch: true, focus: `related:${e.id}`,
+        title: e.title, date: whenText(e), color: colorCode(e.collection), swatch: true, focus: `related:${e.id}`,
         meta: [el('span', { text: [col ? col.nameKo : e.collection, at ? `${at.nameKo}에 표시` : '기록된 장소 없음'].join(' · ') }), refs ? el('span', { class: 'pc-row__ref', text: ` · ${refs}` }) : null],
         body: [
           e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
@@ -480,7 +481,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
       const btn = el('button', { class: 'pc-journey', type: 'button' }, [
         el('span', { class: 'sw', style: `--c:${col ? col.color : '#111'}`, 'aria-hidden': 'true' }),
         el('span', { class: 'pc-journey__t', text: j.title }),
-        el('span', { class: 'pc-journey__y num', text: formatYear(j.year, j.circa) }),
+        el('span', { class: 'pc-journey__y num', text: whenText(j) }),
       ]);
       // Opening a journey closes the place card (also when it is the journey already open).
       btn.addEventListener('click', () => act.journeyFromCard(j.id));

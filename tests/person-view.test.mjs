@@ -7,6 +7,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { loadAllFromDisk } from './helpers.mjs';
+import { compareEvents } from '../js/core/chrono.js';
 import { buildIndex } from '../js/core/query.js';
 import {
   PEOPLE_FILE, peopleIndex, nameRuns, personStops, stepView, personMarks, personFocus, mergeMarks, marksLabel, stepFromMark, matchPeople, displayName,
@@ -69,10 +70,10 @@ test('nameRuns: the longer name wins, a bare shared name before another word is 
 test('personStops: time order, the Book of Mormon New World events on the schematic, never at a coordinate', () => {
   for (const p of list) {
     const stops = personStops(p, index, sch);
-    assert.equal(stops.length, p.eventIds.length, p.id);
+    assert.deepEqual(stops.map(s => s.event.id).sort(), [...p.eventIds].sort(), p.id);
     stops.forEach((s, i) => {
       assert.equal(s.n, i);
-      assert.equal(s.event.id, p.eventIds[i]);
+      if (i) assert.ok(compareEvents(stops[i - 1].event, s.event) <= 0, `${p.id}: ${stops[i - 1].event.id} → ${s.event.id}`);
       if (s.view === 'map') assert.ok(Array.isArray(s.place.coord), `${p.id} ${s.event.id}`);
       if (s.view === 'schematic') assert.ok(isSchematicPlace(sch, s.place.id), `${p.id} ${s.event.id}`);
       if (s.event.collection === 'bom' && s.place && !s.place.coord) assert.notEqual(s.view, 'map');

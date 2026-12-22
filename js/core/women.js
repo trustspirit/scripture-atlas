@@ -2,6 +2,7 @@
 // the events of her story that have a place — the browse group lists them; a row opens her first place, a chip
 // opens that event's place, a journey chip opens the journey. Built the same way as 후기의 선지자 (prophets.js).
 import { verseSpan } from './verses.js';
+import { compareEvents, spanOf } from './chrono.js';
 
 const isStr = v => typeof v === 'string' && v.trim() !== '';
 /** [start, end] years, start ≤ end, BC negative, no year 0. */
@@ -14,10 +15,10 @@ export function lifeLabel(w) {
   return `${w.lifeCirca ? '약 ' : ''}${w.life[0]}–${w.life[1] === null ? '' : w.life[1]}`;
 }
 
-/** Years her story covers: her life when given, else the span of her dated events (null = undated). */
+/** Years her story covers: her life when given, else the span of her events, by year or period (null = neither). */
 function storySpan(w, events) {
   if (w.life) return w.life;
-  const ys = events.filter(e => e.year).flatMap(e => e.year);
+  const ys = events.flatMap(e => spanOf(e) || []);
   return ys.length ? [Math.min(...ys), Math.max(...ys)] : null;
 }
 
@@ -38,8 +39,7 @@ export function womenOf(ds) {
 
 /**
  * Women to list for the current filters (her collection on, her story overlapping the era range), in file
- * order, each with `stops`: her events that have a place, oldest first ({event, place}); undated events keep
- * their order after the dated ones.
+ * order, each with `stops`: her events that have a place, in time order (core/chrono.js), as {event, place}.
  */
 export function womenRows(ds, index, state) {
   const women = womenOf(ds);
@@ -56,7 +56,7 @@ export function womenRows(ds, index, state) {
       const stops = events
         .map(event => ({ event, place: event.placeId ? index.placeById.get(event.placeId) : null }))
         .filter(s => s.place)
-        .sort((a, b) => (a.event.year ? a.event.year[0] : Infinity) - (b.event.year ? b.event.year[0] : Infinity));
+        .sort((a, b) => compareEvents(a.event, b.event));
       return { woman: w, stops };
     });
 }

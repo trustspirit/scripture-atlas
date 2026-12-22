@@ -1,6 +1,6 @@
 import { journeyToGeoJSON, journeySegments, legHowUnlessNoted, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
-import { formatYear } from '../core/commons.js';
+import { whenText } from '../core/chrono.js';
 import {
   setJourney, setJourneyCurrent, setJourneyBadges, setPlaceFocus, onJourneyStopClick, fitTo, relativePadding,
   setCrossing, setJourneyTravel,
@@ -295,7 +295,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     warn.hidden = !warn.textContent;
     count.textContent = `${step + 1}/${journey.stops.length}`;
     stopName.textContent = place ? place.nameKo : stop.placeId;
-    evTitle.textContent = ev ? `${ev.title} · ${formatYear(ev.year, ev.circa)}` : '';
+    evTitle.textContent = ev ? `${ev.title} · ${whenText(ev)}` : '';
     evTitle.hidden = !ev;
     noteEl.textContent = stop.note || (ev && ev.text) || '';
     noteEl.hidden = !noteEl.textContent;

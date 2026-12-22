@@ -10,6 +10,7 @@
 import { normalizeQuery, refMatches } from './aliases.js';
 import { SAINTS_ERA } from './collections.js';
 import { isOldTemple } from './temples.js';
+import { compareEvents, inSpan } from './chrono.js';
 
 function push(map, key, value) {
   if (!map.has(key)) map.set(key, []);
@@ -71,7 +72,7 @@ export function buildIndex(ds) {
     for (const id of new Set(s.placeIds)) push(saintsByPlace, id, s);
     for (const id of new Set(s.eventIds || [])) push(saintsByEvent, id, s);
   }
-  for (const list of [...eventsByPlace.values(), ...relatedEventsByPlace.values()]) list.sort((a, b) => (a.year ? a.year[0] : Infinity) - (b.year ? b.year[0] : Infinity) || 0);
+  for (const list of [...eventsByPlace.values(), ...relatedEventsByPlace.values()]) list.sort(compareEvents);
   return {
     placeById,
     eventById,
@@ -94,13 +95,9 @@ export function hymnLinkEra(index, link) {
   return e ? e.collection : (link && link.era) || 'history';
 }
 
-function overlaps(year, range) {
-  if (!range || !year) return true;
-  return year[0] <= range[1] && year[1] >= range[0];
-}
-
-const passes = (collection, year, state) =>
-  state.collections.has(collection) && overlaps(year, state.yearRange);
+/** The era is on and `item` (an event, a journey, a link or a chapter with a `year`) may lie in the years chosen. */
+const passes = (collection, item, state) =>
+  state.collections.has(collection) && inSpan(item, state.yearRange);
 
 /**
  * A hymn's place link passes the filters: its era is on and its years (its event's, or its own) are in the era
@@ -109,13 +106,12 @@ const passes = (collection, year, state) =>
  */
 export function hymnLinkPasses(index, link, state) {
   const e = link.eventId ? index.eventById.get(link.eventId) : null;
-  if (e) return passes(e.collection, e.year, state); // as its event shows
-  if (!link.year && state.yearRange) return false;
-  return passes(hymnLinkEra(index, link), link.year, state);
+  if (e) return passes(e.collection, e, state); // as its event shows
+  return passes(hymnLinkEra(index, link), link, state);
 }
 
 /** A 「성도들」 chapter passes the filters: 교회 역사 is on and its years are in the era chosen. */
-export const saintsPasses = (c, state) => passes(SAINTS_ERA, c.year, state);
+export const saintsPasses = (c, state) => passes(SAINTS_ERA, c, state);
 
 /** The first of `h`'s links to `placeId` that passes the filters (null: none). */
 export function hymnLinkAt(index, h, placeId, state) {
@@ -127,7 +123,7 @@ export function hymnLinkAt(index, h, placeId, state) {
  * They are shown on its card only: they do not list the place on the map or count as its items.
  */
 export function relatedEventsAt(index, placeId, state) {
-  return ((index.relatedEventsByPlace && index.relatedEventsByPlace.get(placeId)) || []).filter(e => passes(e.collection, e.year, state));
+  return ((index.relatedEventsByPlace && index.relatedEventsByPlace.get(placeId)) || []).filter(e => passes(e.collection, e, state));
 }
 
 /** The places an event names as related (relatedPlaceIds), in data order; unknown ids are skipped. */
@@ -138,8 +134,8 @@ export function relatedPlacesOf(index, event) {
 export function placeItems(index, placeId, state) {
   const get = (map) => map.get(placeId) || [];
   return {
-    events: get(index.eventsByPlace).filter(e => passes(e.collection, e.year, state)),
-    journeys: get(index.journeysByPlace).filter(j => passes(j.collection, j.year, state)),
+    events: get(index.eventsByPlace).filter(e => passes(e.collection, e, state)),
+    journeys: get(index.journeysByPlace).filter(j => passes(j.collection, j, state)),
     hymns: get(index.hymnsByPlace).filter(h => hymnLinkAt(index, h, placeId, state)),
     saints: get(index.saintsByPlace).filter(s => saintsPasses(s, state)),
   };
@@ -270,7 +266,7 @@ export function placeCount(index, ds, state) {
  */
 export function unplacedEvents(ds, state) {
   const q = normalizeQuery(state.query || '');
-  return ds.events.filter(e => e.placeId === null && passes(e.collection, e.year, state)
+  return ds.events.filter(e => e.placeId === null && passes(e.collection, e, state)
     && (!q || [e.title, ...(e.refs || [])].some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q))
       || (e.refs || []).some(r => refMatches(r, q))));
 }
@@ -285,7 +281,7 @@ export function relatedJourneys(j, journeys) {
 export function visibleJourneys(index, ds, state) {
   const q = normalizeQuery(state.query);
   return ds.journeys.filter(j => {
-    if (!passes(j.collection, j.year, state)) return false;
+    if (!passes(j.collection, j, state)) return false;
     if (!q) return true;
     const names = j.stops.flatMap(s => {
       const p = index.placeById.get(s.placeId);
