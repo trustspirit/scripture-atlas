@@ -52,6 +52,7 @@ html[data-place] #drawer { display: flex; }
 .drawer__col { color: var(--grey); }
 .pc-copy { display: flex; align-items: center; gap: 5px; min-height: 32px; padding: 0 8px; border: 1px solid var(--hair); font-size: 13px; font-weight: 600; white-space: nowrap; }
 .pc-copy:hover { border-color: var(--ink); }
+.kicker .pc-copy { margin-left: auto; font-weight: 600; }
 .drawer__kicker { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .drawer__kicker .sw { margin-right: 0; }
 .drawer__kicker b { font-weight: 800; }

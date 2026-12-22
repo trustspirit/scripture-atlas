@@ -109,8 +109,11 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     return b;
   }
 
+  // on the Book of Mormon plate its own journeys and people lead the lists, as its places do
+  const orderIn = (state) => (state.surface === 'schematic' ? ['bom', ...order.filter(id => id !== 'bom')] : order);
+
   function renderJourneys(state) {
-    const groups = groupByCollection(visibleJourneys(index, ds, state), order, j => j.collection);
+    const groups = groupByCollection(visibleJourneys(index, ds, state), orderIn(state), j => j.collection);
     const prophets = prophetsBox(state);
     if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 여정이 없습니다' }), prophets, womenBox(state)].filter(Boolean);
     const out = groups.map(g => el('section', { class: 'grp-sec' }, [
@@ -136,7 +139,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   }
   function renderPeople(state) {
     const idx = people();
-    const groups = peopleRows(idx.list, state.collections, order, byFirstEvent);
+    const groups = peopleRows(idx.list, state.collections, orderIn(state), byFirstEvent);
     // the people's text did not load: said over the names, with 다시 시도 (the names are in the core)
     const note = peopleTextNote(listDetail(), listRetry);
     if (!groups.length) return [note, el('p', { class: 'empty', text: '조건에 맞는 인물이 없습니다' })].filter(Boolean);

@@ -5,6 +5,7 @@
 import { whenText } from '../../core/chrono.js';
 import { displayName, countsLabel, PERSON_FILTER_NOTE } from '../../core/people.js';
 import { el, refEl, detailNote, focusKey, refocus } from '../dom.js';
+import { shareButton, linkTo } from '../share.js';
 import { icon } from '../icons.js';
 import { lifeLabel } from '../../core/women.js';
 import { sourceGroupsEl } from '../sources.js';
@@ -118,6 +119,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
         el('span', { class: 'sw', style: `--c:${color}`, 'aria-hidden': 'true' }),
         el('span', { text: '인물' }),
         el('span', { class: 'kicker__m', text: p.collections.map(c => (colById.get(c) || {}).nameKo || c).join(' · ') }),
+        shareButton(() => linkTo({ surface: state.surface, selectedPersonId: p.id, personStep: step })),
       ]),
       el('h2', { class: 'jd__title pd__name' }, [
         el('span', { text: p.nameKo }),

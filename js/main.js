@@ -17,6 +17,7 @@ import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
 import { mountFocusKeeper } from './ui/focus.js';
 import { mountLinkNote } from './ui/linknote.js';
+import { titleFor } from './core/title.js';
 import { el, moduleNote } from './ui/dom.js';
 import { openRowTo, rowStates, restoreRows } from './ui/collapse.js';
 import { loadLayerPrefs } from './ui/prefs.js';
@@ -634,6 +635,15 @@ async function boot() {
   // F3: the people too, so the names in the cards' event text can be tapped
   requestAnimationFrame(() => setTimeout(() => { need(LIST_FILES); }, 0));
   mountFocusKeeper(store);
+  // the tab names what is open (js/core/title.js)
+  const nameOf = (x) => (x ? x.nameKo || x.title : undefined);
+  const names = {
+    place: (id) => nameOf(index.placeById.get(id)), journey: (id) => nameOf(index.journeyById.get(id)), person: (id) => nameOf(people().byId.get(id)),
+    temple: (id) => { const d = templesDoc(); return d.status === 'ready' ? nameOf(templeOf(d.data, id)) : undefined; },
+  };
+  const retitle = (s) => { const t = titleFor(s, names); if (document.title !== t) document.title = t; };
+  store.subscribe(retitle);
+  retitle(store.get());
   sayDead(dead);
   endNotice();
 }

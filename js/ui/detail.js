@@ -8,6 +8,7 @@ import { relatedPlacesEl } from './related.js';
 import { sourceGroupsEl } from './sources.js';
 import { photoFigure, keptFigure } from './photo.js';
 import { icon } from './icons.js';
+import { shareButton } from './share.js';
 import { isMobile } from '../env.js';
 import { relationsOf, nodeOf, unplacedOf } from '../core/schematic.js';
 import { videoList, relatedEl, relatedCount } from './media.js';
@@ -197,38 +198,8 @@ function altNamesEl(alts) {
   return lines;
 }
 
-/** Copies the page's deep link (the hash names the open place) and says so on the button for 2 s. */
-function copyLinkButton() {
-  const text = el('span', { class: 'pc-copy__t', text: '링크 복사' });
-  const live = el('span', { class: 'sr-only', role: 'status', 'aria-live': 'polite' });
-  const b = el('button', { class: 'pc-copy', type: 'button', title: '이 장소로 바로 오는 링크를 복사합니다' }, [icon('link'), text, live]);
-  let timer = 0;
-  const done = (msg) => {
-    text.textContent = msg; live.textContent = msg;
-    clearTimeout(timer);
-    timer = setTimeout(() => { text.textContent = '링크 복사'; live.textContent = ''; }, 2000);
-  };
-  b.addEventListener('click', async () => {
-    const url = location.href;
-    try {
-      await navigator.clipboard.writeText(url);
-      done('복사했습니다');
-    } catch {
-      // no clipboard permission (e.g. an insecure origin): select the link in a prompt-free fallback
-      const ta = el('textarea', { class: 'sr-only', 'aria-hidden': 'true' });
-      ta.value = url;
-      document.body.append(ta);
-      ta.select();
-      const ok = document.execCommand && document.execCommand('copy');
-      ta.remove();
-      done(ok ? '복사했습니다' : '복사하지 못했습니다');
-    }
-  });
-  return b;
-}
-
 /**
- * Drawer header (d1): kicker (colour square + "장소 · 신약"), 링크 복사 and a borderless × on one line.
+ * Drawer header (d1): kicker (colour square + "장소 · 신약"), 링크 복사 (공유 on phones) and a borderless × on one line.
  * On phones it is the sheet's drag handle area too.
  */
 export function drawerBar(kind, col, onClose, closeLabel, { copy = true } = {}) {
@@ -241,7 +212,7 @@ export function drawerBar(kind, col, onClose, closeLabel, { copy = true } = {}) 
       col ? el('span', { class: 'drawer__col', text: col.nameKo }) : null,
     ]),
     el('span', { class: 'drawer__sp' }),
-    copy ? copyLinkButton() : null,
+    copy ? shareButton() : null,
     close,
   ]);
 }

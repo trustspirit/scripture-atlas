@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange, collectionSpans,
-  MIN_YEAR, MAX_YEAR, ERAS, TICKS,
+  MIN_YEAR, MAX_YEAR, ERAS, TICKS, stepYear,
 } from '../js/core/era.js';
 
 test('scale is monotonic and spans 0..1', () => {
@@ -76,4 +76,30 @@ test('axis years thin out on a narrow ruler, keeping the main ones (finding 7)',
   // nothing shown overlaps
   const boxes = TICKS.filter(y => narrow.has(y)).map(y => { const x = yearToFraction(y) * 380; const w = y < 0 ? 46 : 30; return [x - w / 2, x + w / 2]; });
   for (let i = 1; i < boxes.length; i++) assert.ok(boxes[i][0] >= boxes[i - 1][1], JSON.stringify(boxes));
+});
+
+test('the Restoration has room: 1820–1850 holds a quarter of the dated events', () => {
+  const share = (a, b) => yearToFraction(b) - yearToFraction(a);
+  assert.ok(share(1820, 1850) > 0.12, `1820–1850 gets ${share(1820, 1850)}`);
+  assert.ok(share(1800, 2026) > 0.3 && share(1800, 2026) < 0.4);
+  assert.ok(share(-10, 70) > 0.2, 'the New Testament keeps its own');
+  assert.ok(share(1820, 1830) * 900 > 40, 'ten years of it are wide enough to aim at');
+  for (const y of [1830, 1900]) assert.ok(TICKS.includes(y));
+});
+
+test('stepYear: an arrow key moves by years the period can be told in, and never into the gap', () => {
+  assert.equal(stepYear(1830, 1), 1831);
+  assert.equal(stepYear(1830, -5), 1825);
+  assert.equal(stepYear(33, 1), 34);
+  assert.equal(stepYear(-1000, -1), -1010);
+  assert.equal(stepYear(-1000, 1), -990);
+  assert.equal(stepYear(-1, 1), 1, 'there is no year 0');
+  assert.equal(stepYear(1, -1), -1);
+  assert.equal(stepYear(430, 1), 1800, 'over the empty centuries in one step');
+  assert.equal(stepYear(1800, -1), 430);
+  assert.equal(stepYear(-15, 1), -10, 'stops where the scale changes');
+  assert.equal(stepYear(MIN_YEAR, -1), MIN_YEAR);
+  assert.equal(stepYear(MAX_YEAR, 1), MAX_YEAR);
+  // every step lands on a year the ruler gives back
+  for (const y of [-2000, -410, -9, 60, 71, 1801, 1849, 1999]) assert.equal(fractionToYear(yearToFraction(stepYear(y, 1))), stepYear(y, 1));
 });

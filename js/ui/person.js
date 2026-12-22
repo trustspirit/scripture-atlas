@@ -6,6 +6,7 @@
 // data/people.json); an unknown id closes the view, and a linked person's first event settles its view.
 import { personMarks, personFocus, mergeMarks, stepFromMark, stepForPlace, hasShownEvent } from '../core/people.js';
 import { placeCamera } from '../core/hash.js';
+import { eventZoom } from '../core/closeup.js';
 import { freeCamera, HOME_VIEW } from '../core/padding.js';
 import { setPersonMarks, setPlaceFocus } from '../map/facade.js';
 import { mapPadding, snapFramer } from './layout.js';
@@ -35,6 +36,10 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     setPersonMarks(map, mergeMarks(screen), shown.color, shown.onClick);
   }
   map.on('zoomend', () => { if (shown) placeMarks(); });
+  // the reader set the zoom (the wheel, a pinch, + and −): theirs until another person is opened. Told by what is not
+  // ours: this module's own moves carry `atlasPerson` (MapLibre names no event for the wheel)
+  let byHand = false;
+  map.on('zoomstart', (e) => { if (shown && framed && !e.atlasPerson) byHand = true; });
   function sync(s) {
     const id = s.selectedPersonId;
     if (id) need();
@@ -58,7 +63,7 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
       } : null;
       placeMarks();
     }
-    if (id !== seen) { seen = id; waiting = id && !idx ? id : null; }
+    if (id !== seen) { byHand = false; seen = id; waiting = id && !idx ? id : null; }
     if (!p) { framed = null; return; }
     // a person opened before the file was in (a #person= link): its event's view now (the store rule needs the
     // file); with a linked place (#person=…&place=…), the first of its events there, so card and step agree
@@ -77,8 +82,12 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     if (!hasShownEvent(stops)) { map.fitBounds(HOME_VIEW, { padding: mapPadding(16), duration: map.atlasLoaded ? 600 : 0 }); return; }
     if (!t || t.view !== 'map') return;
     frame(() => {
-      const cam = placeCamera(t.place, map.getZoom(), 5);
-      if (cam) map.easeTo(freeCamera({ ...cam, duration: map.atlasLoaded ? 600 : 0 }, mapPadding()));
+      const pad = mapPadding();
+      const box = map.getContainer();
+      const room = 0.42 * Math.max(120, Math.min(box.clientWidth - pad.left - pad.right, box.clientHeight - pad.top - pad.bottom));
+      const now = map.getZoom();
+      const cam = placeCamera(t.place, byHand ? now : eventZoom(stops, step, { now, room }), 5);
+      if (cam) map.easeTo(freeCamera({ ...cam, duration: map.atlasLoaded ? 600 : 0 }, pad), { atlasPerson: true });
     }, () => drawn === key);
   }
   // The places kept on the map (personFocus): set after every other listener of the same change has run (a

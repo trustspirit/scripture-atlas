@@ -7,7 +7,7 @@
 // Behind the lanes lie faint world-history bands (Egypt's New Kingdom … Rome, Task 32). Their names sit in
 // a label row at the top of the scrolling lane content, above the first lane, so no bar ever covers them.
 import {
-  ERAS, TICKS, WORLD_BANDS, fitTicks, yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange,
+  ERAS, TICKS, WORLD_BANDS, fitTicks, yearToFraction, fractionToYear, stepYear, rangeFromFractions, fractionsFromRange,
 } from '../core/era.js';
 import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
 import { formatSingleYear, rangeLabel } from '../core/commons.js';
@@ -17,7 +17,6 @@ import { el } from './dom.js';
 import { reducedMotion } from '../env.js';
 
 const pct = (f) => `${(f * 100).toFixed(3)}%`;
-const KEY_STEP = 0.01;
 
 const measureCtx = document.createElement('canvas').getContext('2d');
 function eraLabel(era, px) {
@@ -328,8 +327,10 @@ export function renderRuler(root, ds, index, store) {
     h.addEventListener('keydown', (e) => {
       const big = e.shiftKey ? 5 : 1;
       let f = frac[i];
-      if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') f -= KEY_STEP * big;
-      else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') f += KEY_STEP * big;
+      // by whole years (ten in the older periods), so a year can be set exactly
+      const by = (n) => yearToFraction(stepYear(fractionToYear(f), n));
+      if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') f = by(-big);
+      else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') f = by(big);
       else if (e.key === 'PageDown') f -= 0.1;
       else if (e.key === 'PageUp') f += 0.1;
       else if (e.key === 'Home') f = 0;
@@ -366,7 +367,15 @@ export function renderRuler(root, ds, index, store) {
   let lastRange;
   let lastCollections;
   let lastSelected;
+  let lastSurface;
   function render(s) {
+    // phones, where the ruler is a strip to pan: the plate opens on the years of the Book of Mormon in America
+    if (s.surface !== lastSurface) {
+      const was = lastSurface;
+      lastSurface = s.surface;
+      if (s.surface === 'schematic') requestAnimationFrame(() => { scroller.scrollLeft = yearToFraction(-620) * track.clientWidth - 16; });
+      else if (was) scroller.scrollLeft = 0;
+    }
     if (s.yearRange !== lastRange) {
       lastRange = s.yearRange;
       frac = fractionsFromRange(s.yearRange);

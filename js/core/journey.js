@@ -232,12 +232,12 @@ const leadRank = (b) => (b.state === 'cur' ? 0 : b.role !== 'mid' ? 1 : 2);
  * where its lead sits (the current stop, else a start/end stop, else the earliest), keeps the
  * lead's fields and lists every merged place in `members`.
  */
-export function mergeBadges(badges) {
+export function mergeBadges(badges, { labelOf = formatSteps } = {}) {
   let groups = badges.map(b => ({ items: [b] }));
   const summary = (g) => {
     const lead = [...g.items].sort((a, b) => leadRank(a) - leadRank(b) || Math.min(...a.steps) - Math.min(...b.steps))[0];
     const steps = [...new Set(g.items.flatMap(b => b.steps))].sort((a, b) => a - b);
-    const label = formatSteps(steps);
+    const label = labelOf(steps);
     return { lead, steps, label, w: badgeWidth(label) };
   };
   const overlap = (a, b) => Math.abs(a.lead.x - b.lead.x) < (a.w + b.w) / 2 && Math.abs(a.lead.y - b.lead.y) < BADGE_H;

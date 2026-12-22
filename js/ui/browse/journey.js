@@ -15,6 +15,7 @@ import { videoList, relatedEl, relatedCount } from '../media.js';
 import { sectionNav } from '../sectionnav.js';
 import { collapsibleList } from '../collapse.js';
 import { schTag } from './common.js';
+import { shareButton, linkTo } from '../share.js';
 
 /**
  * "배로·육로로 · 네압볼리에 상륙 (행 16:11)": how the leg from this stop went, and its note. `how: false` leaves
@@ -155,6 +156,7 @@ export function createJourneyDetail({ ds, index, act, sch, colById, journeyDetai
         el('span', { text: col ? col.nameKo : j.collection }),
         el('span', { class: 'kicker__m num', text: whenText(j) }),
         isSchematicJourney(j) ? schTag() : null,
+        shareButton(() => linkTo({ surface: state.surface, selectedJourneyId: j.id })),
       ]),
       el('h2', { class: 'jd__title', text: j.title }),
       key,

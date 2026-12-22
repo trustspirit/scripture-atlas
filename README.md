@@ -72,7 +72,7 @@ One rule, `js/core/match.js`, says what a typed search matches; the results, the
 
 ## Links
 
-The address names what is open: `#place=jerusalem`, `#journey=paul-journey-2`, `#person=paul`, `#temple=seoul-korea`, and `#view=schematic` for the Book of Mormon schematic. `&stop=10` opens a journey's player at its tenth stop, paused, or a person at their tenth event. A link to something the atlas does not have says so over the map.
+The address names what is open: `#place=jerusalem`, `#journey=paul-journey-2`, `#person=paul`, `#temple=seoul-korea`, and `#view=schematic` for the Book of Mormon schematic. `&stop=10` opens a journey's player at its tenth stop, paused, or a person at their tenth event. A link to something the atlas does not have says so over the map. 링크 복사 (공유 on a phone) is on every place, temple, journey and person, and the browser tab names what is open.
 
 ## Running locally
 

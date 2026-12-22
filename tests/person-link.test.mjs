@@ -27,7 +27,7 @@ const index = buildIndex(ds);
 const sch = ds.schematics[0];
 const idx = peopleIndex(JSON.parse(readFileSync(new URL(`../${PEOPLE_FILE}`, import.meta.url), 'utf8')));
 const stopsOf = (id) => personStops(idx.byId.get(id), index, sch);
-const fakeMap = () => ({ on() {}, once() {}, project: () => ({ x: 0, y: 0 }), getZoom: () => 3, easeTo() {}, fitBounds() {}, atlasLoaded: true });
+const fakeMap = () => ({ on() {}, once() {}, project: () => ({ x: 0, y: 0 }), getZoom: () => 3, getContainer: () => ({ clientWidth: 1000, clientHeight: 700 }), easeTo() {}, fitBounds() {}, atlasLoaded: true });
 
 /** The app at startup on `hash`'s person (and place), the people file in or not; `load()` brings it in. */
 function boot(personId, placeId = null) {

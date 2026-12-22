@@ -2,15 +2,22 @@
 // conversion (journey lanes: lanes.js). Years are integers, BC negative, there is no year 0.
 import { SAINTS_ERA } from './collections.js';
 
-/** Ruler segments: each spans years [a, b] and gets relative width w (dense periods get more room). */
+/**
+ * Ruler segments: each spans years [a, b], gets relative width w and moves by `step` years an arrow key. The widths
+ * follow what there is to show (2026-12-22): the Restoration holds half of the dated events, 1820–1850 a quarter of
+ * them, the New Testament a sixth.
+ */
 export const SEGMENTS = [
-  { a: -2100, b: -1000, w: 13 },
-  { a: -1000, b: -400, w: 9 },
-  { a: -400, b: -10, w: 4 },
-  { a: -10, b: 70, w: 24 },
-  { a: 70, b: 430, w: 4 },
-  { a: 430, b: 1800, w: 2.2, gap: true },
-  { a: 1800, b: 2026, w: 12 },
+  { a: -2100, b: -1000, w: 11, step: 10 },
+  { a: -1000, b: -400, w: 8, step: 10 },
+  { a: -400, b: -10, w: 5, step: 10 },
+  { a: -10, b: 70, w: 18, step: 1 },
+  { a: 70, b: 430, w: 3, step: 10 },
+  { a: 430, b: 1800, w: 2, gap: true },
+  { a: 1800, b: 1820, w: 1, step: 1 },
+  { a: 1820, b: 1850, w: 12, step: 1 },
+  { a: 1850, b: 1900, w: 5, step: 1 },
+  { a: 1900, b: 2026, w: 6, step: 1 },
 ];
 
 export const MIN_YEAR = SEGMENTS[0].a;
@@ -48,9 +55,9 @@ export const WORLD_BANDS = [
   { name: '로마', short: '', a: -63, b: 476 },
 ];
 
-export const TICKS =[-2000, -1500, -1000, -500, 1, 30, 50, 1830, 1900, 2000];
+export const TICKS = [-2000, -1500, -1000, -500, 1, 30, 50, 1820, 1830, 1840, 1850, 1900, 2000];
 /** Which axis years give way first when the ruler is too narrow for all of them: these are kept first. */
-export const TICK_KEEP = [-2000, -1000, 1, 50, 1900, -1500, -500, 30, 1830, 2000];
+export const TICK_KEEP = [-2000, -1000, 1, 1830, 1900, 50, -1500, -500, 30, 2000, 1850, 1840, 1820];
 
 /**
  * Axis labels that fit side by side (UI audit, finding 7): `ticks` = [{year, x, w}] (centre x and width,
@@ -95,6 +102,21 @@ export function fractionToYear(f) {
     acc += s.w;
   }
   return MAX_YEAR;
+}
+
+/**
+ * The year `n` arrow keys on from year `y` (n < 0: back), by the step of the period it lies in: it stops where the
+ * period ends, crosses the empty centuries at once, and never lands on 0.
+ */
+export function stepYear(y, n) {
+  const on = n > 0;
+  const s = SEGMENTS.find(x => (on ? y >= x.a && y < x.b : y > x.a && y <= x.b));
+  if (!s) return on ? MAX_YEAR : MIN_YEAR;
+  if (s.gap) return on ? s.b : s.a;
+  const next = y + n * s.step;
+  // there is no year 0: a step that reaches or crosses it is one longer
+  const real = next === 0 || (y < 0) !== (next < 0) ? next + (on ? 1 : -1) : next;
+  return on ? Math.min(s.b, real) : Math.max(s.a, real);
 }
 
 /**

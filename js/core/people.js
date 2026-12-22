@@ -241,7 +241,7 @@ export function personFocus(stops) {
  */
 export function mergeMarks(screen) {
   const nameOf = new Map(screen.map(m => [m.placeId, m.name]));
-  return mergeBadges(screen.map(m => ({ ...m, role: 'mid' })))
+  return mergeBadges(screen.map(m => ({ ...m, role: 'mid' })), { labelOf: marksLabel }) // as wide as it is drawn
     .map(({ x, y, role, members, ...m }) => ({ ...m, name: nameOf.get(m.placeId), label: marksLabel(m.steps) }));
 }
 
