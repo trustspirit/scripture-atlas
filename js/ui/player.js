@@ -1,4 +1,4 @@
-import { journeyToGeoJSON, journeySegments, legHowUnlessNoted, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames, dwellMs } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments, legHowUnlessNoted, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames, dwellMs, stopStory, firstSentence } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
 import { whenText } from '../core/chrono.js';
 import {
@@ -46,6 +46,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   const flagEl = el('small', { class: 'stop__flag now__flag', hidden: true });
   const evTitle = el('div', { class: 'now__ev' });
   const noteEl = el('p', { class: 'now__note' });
+  const storyEl = el('p', { class: 'now__note now__story' });
   const refsEl = el('div', { class: 'now__refs' });
   const certEl = el('p', { class: 'now__cert' });
   const cardBtn = el('button', { class: 'now__card', type: 'button', text: '장소 카드 보기' });
@@ -55,7 +56,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   const photoSlot = el('div', { class: 'now__photo' });
   // F2: the journey's elevation profile, the current stop marked (filled in by renderNow)
   const profSlot = el('div', { class: 'now__prof' });
-  const text = el('div', { class: 'now__text' }, [warn, evTitle, noteEl, quoteEl, refsEl, certEl, profSlot, cardBtn]);
+  const text = el('div', { class: 'now__text' }, [warn, evTitle, noteEl, storyEl, quoteEl, refsEl, certEl, profSlot, cardBtn]);
   // Head (which stop, from where): on phones it is what the peeking sheet shows above the controls.
   // The route legend and note sit in the head too (on phones: visible at peek), not over the map.
   const keySlot = el('div', { class: 'now__key' });
@@ -87,6 +88,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   let timer = 0;
   let appliedStep = -1;
   let appliedPlayer = false;
+  let toRead = ''; // what autoplay gives the time to read at this stop
+  let toldStep = -1;
   let lastTravelMs = 0;
   let onSchematic = false;
   // the open journey is drawn on the schematic, not the map
@@ -132,7 +135,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     act.nextStep();
     if (!playing) return; // something in between paused playback
     if (store.get().step >= lastStep()) pause();
-    else schedule(lastTravelMs + dwellMs(lead.textContent, lastTravelMs));
+    else schedule(lastTravelMs + dwellMs(toRead, lastTravelMs));
   }
 
   function play() {
@@ -140,7 +143,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     if (store.get().step >= lastStep()) act.goToStep(0, lastStep());
     playing = true;
     setPlayUi(true);
-    schedule(Math.max(FIRST_MS, dwellMs(lead.textContent)));
+    schedule(Math.max(FIRST_MS, dwellMs(toRead)));
   }
 
   const togglePlay = () => {
@@ -149,6 +152,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   };
   const goto = (n) => { if (journey) act.goToStep(n, lastStep()); };
 
+  // the reader scrolls the text: they are reading, and the next stop would take it from them
+  for (const t of ['wheel', 'touchmove']) now.addEventListener(t, () => { if (playing) pause(); }, { passive: true });
   // a tab out of sight plays to nobody: it waits where it was left
   document.addEventListener('visibilitychange', () => { if (document.hidden && playing) pause(); });
   prevBtn.addEventListener('click', () => { pause(); goto(store.get().step - 1); });
@@ -304,9 +309,15 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     stopName.textContent = place ? place.nameKo : stop.placeId;
     evTitle.textContent = ev ? `${ev.title} · ${whenText(ev)}` : '';
     evTitle.hidden = !ev;
-    noteEl.textContent = stop.note || (ev && ev.text) || '';
-    noteEl.hidden = !noteEl.textContent;
-    lead.replaceChildren(...[ev ? el('b', { text: ev.title }) : null, noteEl.textContent].filter(Boolean).flatMap((x, i) => (i ? [' ', x] : [x])));
+    const story = stopStory(stop, ev);
+    noteEl.textContent = story.note;
+    noteEl.hidden = !story.note;
+    storyEl.textContent = story.text;
+    storyEl.hidden = !story.text;
+    lead.replaceChildren(...[ev ? el('b', { text: ev.title }) : null, story.note, story.text].filter(Boolean).flatMap((x, i) => (i ? [' ', x] : [x])));
+    // autoplay waits for the title, the note and the first sentence of the event; the rest is there for who stops to read
+    toRead = [ev && ev.title, story.note, firstSentence(story.text)].filter(Boolean).join(' ');
+    if (step !== toldStep) { toldStep = step; text.scrollTop = 0; card.scrollTop = 0; }
     refsEl.replaceChildren(...((ev && ev.refs) || stop.refs || []).map(r => refEl(r)));
     refsEl.hidden = !refsEl.children.length;
     let cert = '';
@@ -530,7 +541,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
       if (journey && appliedStep >= 0 && state.selectedJourneyId === lastId) {
         renderNow(appliedStep);
         // the wait was measured without the text that has just come: long enough to read it now
-        if (playing && timer) { const was = since; schedule(Math.max(0, lastTravelMs + dwellMs(lead.textContent, lastTravelMs) - (performance.now() - was))); since = was; }
+        if (playing && timer) { const was = since; schedule(Math.max(0, lastTravelMs + dwellMs(toRead, lastTravelMs) - (performance.now() - was))); since = was; }
       }
     }
     if (state.selectedJourneyId !== lastId) {

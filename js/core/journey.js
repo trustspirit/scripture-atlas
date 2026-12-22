@@ -226,6 +226,24 @@ const BADGE_H = 22;
 
 const leadRank = (b) => (b.state === 'cur' ? 0 : b.role !== 'mid' ? 1 : 2);
 
+const plain = (s) => String(s || '').replace(/\s*\([^)]*\)/g, '').replace(/[\s·.,“”‘’「」—-]+/g, '');
+/**
+ * What the player says at a stop: {note, text}, the stop's own note, then its event as the card tells it. A note that
+ * only repeats the event's title (「루디아와 감옥 (행 16:11–40)」 under 「빌립보의 루디아와 감옥」; the references stand
+ * under the text) gives way to the event, once its text is in.
+ */
+export function stopStory(stop, ev) {
+  const note = stop.note || '';
+  const text = (ev && ev.text) || '';
+  return { note: text && note && plain(ev.title).includes(plain(note)) ? '' : note, text };
+}
+
+/** The first sentence of a Korean text, a quotation that closes in it included. */
+export function firstSentence(text) {
+  const m = /^[\s\S]*?다\.(?=\s|$)/.exec(String(text || ''));
+  return m ? m[0] : String(text || '');
+}
+
 export const DWELL_MIN = 1800;
 export const DWELL_MAX = 9000;
 /**

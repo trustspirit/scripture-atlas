@@ -4,7 +4,9 @@
 #player { position: absolute; left: var(--rail-w); right: 0; bottom: 0; height: var(--player-h); z-index: 7; display: none;
   background: var(--paper); border-top: 1px solid var(--rule); box-shadow: inset 0 3px 0 -1px var(--paper), inset 0 4px 0 -1px var(--rule); }
 html[data-player] #player { display: block; }
-.player { display: grid; grid-template-columns: minmax(320px, 420px) 1fr; grid-template-rows: auto 1fr auto; height: 100%; }
+.player { --now-w: clamp(360px, 38%, 540px); display: grid; grid-template-columns: var(--now-w) 1fr; grid-template-rows: auto 1fr auto; height: 100%; }
+/* the route's legend stands under the strip, where there is room: the column beside it is for reading */
+.now__key { position: absolute; left: calc(var(--now-w) + 24px); right: 24px; bottom: 66px; }
 .now__head { grid-area: 1 / 1 / 2 / 2; padding: 16px 22px 0; border-right: 1px solid var(--hair); min-width: 0; }
 .now { grid-area: 2 / 1 / 4 / 2; display: flex; flex-direction: column; min-height: 0; padding: 2px 22px 12px; border-right: 1px solid var(--hair); }
 .now__kicker { font-size: 12.5px; color: var(--grey); line-height: 1.45; }
@@ -16,6 +18,7 @@ html[data-player] #player { display: block; }
 .now__flag { align-self: center; flex: none; letter-spacing: 0; white-space: nowrap; }
 .now__ev { font-size: 15px; font-weight: 700; margin: 2px 0 2px; }
 .now__note { font-size: 14px; line-height: 1.6; }
+.now__note + .now__story:not([hidden]) { margin-top: 4px; }
 .now__refs { display: flex; flex-wrap: wrap; gap: 4px 10px; margin-top: 4px; }
 .now__cert { margin-top: 4px; font-size: 13.5px; line-height: 1.5; color: #33383D; }
 .now__quote { margin-top: 4px; font-size: 14px; line-height: 1.6; color: #33383D; }
@@ -75,7 +78,7 @@ html[data-player] #player { display: block; }
 
 /* ---------- tablets (601–1024px) ---------- */
 @media (min-width: 601px) and (max-width: 1024px) and (min-height: 501px), (min-width: 601px) and (max-width: 1024px) and (pointer: fine), (min-width: 601px) and (max-width: 1024px) and (pointer: none) {
-  .player { grid-template-columns: minmax(260px, 320px) 1fr; }
+  .player { --now-w: 320px; }
   .now__photo { display: none; }
   .pl-info { display: none; }
 }
@@ -96,6 +99,7 @@ html[data-player] #player { display: block; }
   .now__head { padding: 0 16px 6px; border: 0; }
   .now__h { font-size: 21px; }
   .now__num { font-size: 14px; }
+  .now__key { position: static; }
   /* the sheet at its lowest: what happened at the stop instead of the route's legend. Always three lines high, so the
      controls under it keep their place from stop to stop */
   html[data-sheet="peek"] .now__key { display: none; }
