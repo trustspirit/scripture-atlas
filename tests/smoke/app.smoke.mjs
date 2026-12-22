@@ -6,17 +6,21 @@ import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
 import { chromium } from 'playwright-core';
 import { GUIDE_KEY } from '../../js/core/guide.js';
 
-const ROOT = new URL('../..', import.meta.url).pathname;
+// the repository, or with SMOKE_ROOT=_site what is deployed (scripts/build-site.mjs), where the modules have other names
+const ROOT = join(new URL('../..', import.meta.url).pathname, process.env.SMOKE_ROOT || '.');
 const BASE = '/scripture-atlas/';
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' };
 
 let server;
 let origin;
 let browser;
+/** One of the modules the page asks for at once. */
+const ONE_MODULE = readFileSync(join(ROOT, 'index.html'), 'utf8').match(/rel="modulepreload" href="([^"]+)"/)[1];
 // only a failure waits this long: drawing the map in software is slow on a busy machine
 const WAIT = 45000;
 const missing = []; // files asked for that the site does not have
@@ -147,7 +151,7 @@ test('the app', { concurrency: 2, timeout: 240000 }, async (t) => {
       const { page, problems, close } = await open('#place=jerusalem');
       await started(page);
       // its view is a module of its own, and slow to come
-      await page.route('**/js/ui/browse/person.js', async r => { await new Promise(x => { setTimeout(x, 1500); }); await r.continue(); });
+      await page.route(/\/js\/(ui\/browse\/)?person[^/]*\.js$/, async r => { await new Promise(x => { setTimeout(x, 1500); }); await r.continue(); });
       await page.locator('.modes--top [data-view="people"]').click();
       await page.locator('.list .item[data-person="paul"]').focus();
       await page.keyboard.press('Enter');
@@ -156,7 +160,7 @@ test('the app', { concurrency: 2, timeout: 240000 }, async (t) => {
       await close();
     }),
     t.test('says so when one of its modules does not come', async () => {
-      const { page, close } = await open('', { block: 'js/ui/player.js' });
+      const { page, close } = await open('', { block: ONE_MODULE });
       await page.locator('#boot-retry').waitFor({ state: 'visible' });
       assert.match(await text(page, '#boot-msg'), /불러오지 못했습니다/);
       await close();

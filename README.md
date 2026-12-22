@@ -4,7 +4,7 @@ An interactive map for following the places and journeys of the scriptures — t
 
 The filters and colours follow four collections, classified by era: 구약 (Old Testament), 신약 (New Testament), 몰몬경 and 교회 역사 (Church history). Hymns and the chapters of *Saints* are shown on the cards of their places and events. The Pearl of Great Price has no collection of its own: Moses, Enoch and Abraham are in 구약, Joseph Smith—Matthew is in 신약, and Joseph Smith—History is in 교회 역사. Doctrine and Covenants events and journeys are part of 교회 역사 too. Their references still link to the book, and a search for "교성 76", "교리와 성약 76편", "아브라함서", "모세서", "조마" or "값진 진주" finds them. When two items tell the same occurrence, they are merged into one, and the old id still opens it in a link (`MERGED_IDS` in js/core/hash.js).
 
-It is a static website with no build step, written in plain ES modules and rendered with MapLibre GL JS.
+It is a static website written in plain ES modules and rendered with MapLibre GL JS. The repository runs as it is, with no build step; only the deployed copy is bundled and made smaller (see [Deploying](#deploying)).
 
 - Live site: https://trustspirit.github.io/scripture-atlas/
 - Repository: https://github.com/trustspirit/scripture-atlas
@@ -90,7 +90,7 @@ Validates the data in `data/` (ids, references, coordinates, sources, dates) and
 
 ## Deploying
 
-A push to `main` runs both (`.github/workflows/deploy.yml`) and goes live at https://trustspirit.github.io/scripture-atlas/ only if they pass; otherwise the site stays as it was. A returning reader's browser downloads only the files whose revision changed (`REVISIONS` in `sw.js`), and never installs a mix of two releases. After changing `index.html`, `js/`, `css/`, `data/` or `vendor/`, run `npm run sw` before committing, or the tests fail.
+A push to `main` runs `npm test`, builds the site into `_site/` (`npm run build`: the modules bundled, one stylesheet, smaller JSON, its own service worker), opens that copy in Chrome (`SMOKE_ROOT=_site npm run smoke`) and puts the same files live at https://trustspirit.github.io/scripture-atlas/, only if all of it passes (`.github/workflows/deploy.yml`); otherwise the site stays as it was. A returning reader's browser downloads only the files whose revision changed (`REVISIONS` in `sw.js`), and never installs a mix of two releases. After changing `index.html`, `js/`, `css/`, `data/` or `vendor/`, run `npm run sw` before committing, or the tests fail.
 
 To update MapLibre: `npm pack maplibre-gl@<version>`, copy `dist/maplibre-gl.js`, `dist/maplibre-gl.css` and `LICENSE.txt` into `vendor/maplibre-gl/`, and put the new version and checksums in `tests/vendor.test.mjs` and the version in the table above.
 

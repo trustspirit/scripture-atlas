@@ -26,7 +26,7 @@ jobs:
       - run: npm test
 
   app:
-    name: the app starts (npm run smoke)
+    name: the site is built and starts (npm run smoke)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -35,7 +35,13 @@ jobs:
       - uses: actions/setup-node@v7
         with: { node-version: 26 }
       - run: npm ci --no-audit --no-fund
+      - run: npm run build # _site/, bundled and made smaller
       - run: npm run smoke # in the Chrome the runner has
+        env: { SMOKE_ROOT: _site }
+      # the very files just checked are the ones deployed
+      - if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v5
+        with: { path: _site }
 
   deploy:
     name: deploy
@@ -46,16 +52,10 @@ jobs:
     permissions:
       pages: write
       id-token: write
-      contents: read
     environment:
       name: github-pages
       url: ${{ steps.pages.outputs.page_url }}
     steps:
-      # a fresh copy: the repository as it is, with nothing the checks installed
-      - uses: actions/checkout@v7
-        with: { persist-credentials: false }
       - uses: actions/configure-pages@v6
-      - uses: actions/upload-pages-artifact@v5
-        with: { path: . }
       - id: pages
         uses: actions/deploy-pages@v5

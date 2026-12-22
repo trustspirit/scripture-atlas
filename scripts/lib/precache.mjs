@@ -74,14 +74,17 @@ export function cssFiles(root, html) {
 /** Folders of JSON the app fetches lazily (not named in index.html); every file in them is precached. */
 export const LAZY_DATA_DIRS = ['data/overlays'];
 
-/** {local, remote}: site-relative paths ('./' is the page itself) and absolute CDN URLs. */
-export function precacheList(root) {
+/**
+ * {local, remote}: site-relative paths ('./' is the page itself) and absolute CDN URLs. `modules`: the modules the page
+ * does not name (by default those only a dynamic import reaches; for the built site, every chunk of its bundle).
+ */
+export function precacheList(root, { modules = null } = {}) {
   const html = readFileSync(join(root, 'index.html'), 'utf8');
   const manifest = JSON.parse(readFileSync(join(root, 'manifest.webmanifest'), 'utf8'));
   const lazy = LAZY_DATA_DIRS.flatMap(d => (existsSync(join(root, d))
     ? readdirSync(join(root, d)).filter(f => f.endsWith('.json')).sort().map(f => `${d}/${f}`) : []));
   const urls = [...pageUrls(html), ...cssFiles(root, html), ...manifest.icons.map(i => i.src), ...lazy, ...LAZY_FILES, KINGS_FILE, METRICS_FILE, TEMPLES_FILE, STUDY_FILE, PEOPLE_FILE, RELIEF.file,
-    ...moduleGraph(root).dynamicOnly];
+    ...(modules || moduleGraph(root).dynamicOnly)];
   const local = ['./', ...new Set(urls.filter(u => !isRemote(u)))];
   const remote = [...new Set(urls.filter(u => isRemote(u) && isPinned(u)))];
   return { local, remote };
