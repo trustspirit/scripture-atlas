@@ -212,3 +212,5 @@ html[data-player][data-search] .rail { display: none; }
 }
 /* a search in use: on a phone the ways to the schematic and the guide give their rows to the results */
 html[data-search] .ldr .browse > .ldr__sch, html[data-search] .ldr .ldr__howto { display: none; }
+/* a control reached by key is not left under the section strip that sticks to the top */
+.jd, .drawer__card { scroll-padding-top: 56px; }

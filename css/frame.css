@@ -22,9 +22,10 @@
   --grey-2: #6B7075; /* secondary / not-yet text: 4.9:1 on paper */
   --rule: #1B1E23;
   --hair: #CDD2D2;
+  --edge: #878C90;   /* the edge of a box to type in: 3.3:1 on paper */
   --tint: #EEF1F2;
   --water: #3F6E8A;
-  --todo: #8E9396;   /* non-text: unreached strip lines */
+  --todo: #8A8F92;   /* non-text: unreached strip lines */
   --mark: #C62F2F;   /* "this event" line (F1 strip): 구약's red */
   --top-h: 60px;
   --index-w: 352px;
@@ -80,7 +81,9 @@ a { color: inherit; }
 /* ================= frame ================= */
 /* Home-screen app on iOS draws under the status bar and home indicator (viewport-fit=cover): keep that strip
    solid paper so the status bar never blurs map content through it (owner, iOS 26 standalone). */
-:root { --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); }
+:root { --sat: env(safe-area-inset-top, 0px); --sab: env(safe-area-inset-bottom, 0px); --sal: env(safe-area-inset-left, 0px); --sar: env(safe-area-inset-right, 0px); }
+/* iOS enlarges text of its own accord on a phone turned sideways */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 #app { display: grid; grid-template-rows: calc(var(--top-h) + var(--sat)) 1fr; height: 100%; padding-bottom: var(--sab); }
 /* the top bar itself fills the status-bar strip (padding-top: var(--sat) below): iOS 26 standalone treats a
    fixed/top element as the bar and tints the status area with its colour instead of blurring what lies beneath */
@@ -98,7 +101,8 @@ a { color: inherit; }
   body { font-size: 15px; }
   #app { display: block; }
   #app { padding: 0; }
-  #stage { position: fixed; inset: var(--sat) 0 var(--sab) 0; }
+  /* held sideways, the notch and the rounded corners are at the sides */
+  #stage { position: fixed; inset: var(--sat) var(--sar) var(--sab) var(--sal); }
   /* route key: compact in the sheet head (seen at peek); wraps to a second line rather than clipping a row */
   .route-key { gap: 2px 8px; margin-top: 4px; font-size: 11.5px; }
   .route-key__r { gap: 4px; }

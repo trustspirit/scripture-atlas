@@ -246,7 +246,7 @@ export function renderDetail(root, placeId, ds, index, store, { sch = null, deta
   // d1: the name first, then the framed photo (phones: the photo follows the section strip)
   const top = [el('header', { class: 'pc-head sheet-drag peek-end' }, [
     el('h2', { class: 'pc-name', text: place.nameKo }),
-    el('span', { class: 'pc-en', text: place.nameEn }),
+    el('span', { class: 'pc-en', lang: 'en', text: place.nameEn }),
     ...(altNamesEl(place.altNames) || []),
   ])];
   if (!mobile) top.push(photo);

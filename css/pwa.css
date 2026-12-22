@@ -18,3 +18,10 @@
   background: var(--paper); border: 1px solid var(--ink); font-size: 13.5px; font-weight: 700; line-height: 1.4; }
 .map-note[hidden] { display: none; }
 [data-surface="schematic"] .map-offline { display: none; }
+
+/* forced colours (Windows high contrast): what is told by colour alone keeps its colour, what is told by a tint gets an edge */
+@media (forced-colors: active) {
+  .r-bar, .r-bar::before, .r-bar::after, .r-era::after, .sw, .chip__sw, .grp__bar, .route-key .ln, .st-li::after, .st__n, .stop__n, .pl-play__ic, .r-vbar__thumb { forced-color-adjust: none; }
+  .modes__btn:not([aria-pressed="true"]) { border-bottom-color: Canvas; }
+  .sr__r[aria-selected="true"], .rail__btn[aria-pressed="true"], .modes__btn[aria-pressed="true"], .item[aria-current="true"], .stop--cur, .is-focus { outline: 2px solid Highlight; outline-offset: -2px; }
+}

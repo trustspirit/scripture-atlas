@@ -45,13 +45,13 @@ export function renderTempleCard(root, { temple, doc, store, retry, people = nul
   const head = el('header', { class: 'pc-head sheet-drag peek-end tc-head' }, [
     el('span', { class: 'tc-glyph', 'aria-hidden': 'true' }),
     el('h2', { class: 'pc-name', text: temple.nameKo }),
-    el('span', { class: 'pc-en', text: temple.nameEn }),
+    el('span', { class: 'pc-en', lang: 'en', text: temple.nameEn }),
   ]);
   const reno = isRenovating(temple) ? el('p', { class: 'tc-reno-row' }, [el('span', { class: 'tc-reno', text: RENOVATION_LABEL })]) : null;
   const by = temple.dedicatedBy || {};
   const rows = [
     ...row('헌납', [el('span', { class: 'num', text: dedicationLabel(temple.dedicated.date) })]),
-    ...row('헌납자', [byName(by, dedicatorId(temple, people), act), by.nameEn ? el('span', { class: 'tc-en', text: ` ${by.nameEn}` }) : null]),
+    ...row('헌납자', [byName(by, dedicatorId(temple, people), act), by.nameEn ? el('span', { class: 'tc-en', lang: 'en', text: ` ${by.nameEn}` }) : null]),
   ];
   if ((temple.rededicated || []).length) {
     rows.push(...row('재헌납', [el('span', { class: 'num', text: temple.rededicated.map(dedicationLabel).join(', ') })]));

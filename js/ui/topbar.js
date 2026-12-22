@@ -125,7 +125,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
     el('div', { class: 'brand' }, [
       MARK(),
       el('h1', { class: 'brand__title', text: '경전 지도' }),
-      el('span', { class: 'brand__sub', text: 'Scripture Atlas' }),
+      el('span', { class: 'brand__sub', lang: 'en', text: 'Scripture Atlas' }),
     ]),
     modesEl(ds, index, store, 'modes--top', { people, searchDocs }),
     searchBox,

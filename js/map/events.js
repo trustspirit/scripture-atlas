@@ -69,7 +69,8 @@ export function bindPlaceInteraction(map, st) {
     if (tf && templeWins(e.point, map.project(tf.geometry.coordinates), cands, labelIds)) { st.onTempleClick(tf.properties.id); return; }
     // A label hit exactly means that place, even inside a dense cluster.
     if (!labelIds.length && shouldZoomIn(e.point, cands, tol, map.getZoom())) {
-      map.easeTo({ center: e.lngLat, zoom: map.getZoom() + CLUSTER_ZOOM_STEP });
+      // about the point tapped, which stays under the finger: centred, it could go behind the phone's sheet
+      map.easeTo({ around: e.lngLat, zoom: map.getZoom() + CLUSTER_ZOOM_STEP });
       return;
     }
     const id = pickPlace(e.point, cands, labelIds);

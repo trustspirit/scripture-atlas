@@ -126,7 +126,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
         p.qualifierKo ? el('small', { class: 'pd__q', text: p.qualifierKo }) : null,
       ]),
       // the English name, then the years of a life when known (the Church-history people)
-      el('p', { class: 'pd__en' }, [el('span', { text: p.nameEn }), p.life ? el('span', { class: 'num', text: ` · ${lifeLabel(p)}` }) : null]),
+      el('p', { class: 'pd__en' }, [el('span', { lang: 'en', text: p.nameEn }), p.life ? el('span', { class: 'num', text: ` · ${lifeLabel(p)}` }) : null]),
       stepper,
     ]);
 

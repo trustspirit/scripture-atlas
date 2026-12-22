@@ -16,7 +16,7 @@
 .modes__btn:hover { color: var(--ink); }
 .modes__btn[aria-pressed="true"] { color: var(--ink); font-weight: 800; border-bottom-color: var(--ink); }
 .search { flex: 1; display: flex; align-items: center; gap: 8px; margin: 11px 20px 11px 0; padding: 0 10px; min-width: 0; max-width: 560px; cursor: text;
-  border: 1px solid var(--hair); background: #fff; color: var(--grey); }
+  border: 1px solid var(--edge); background: #fff; color: var(--grey); }
 .search__ic { flex: none; }
 .search__input { width: 100%; min-width: 0; border: 0; outline: 0; font-size: 15px; background: transparent; padding: 6px 0; color: var(--ink); }
 .search__input::-webkit-search-cancel-button { display: none; }
@@ -45,7 +45,7 @@
 /* ---------- phones (≤ 600px, or ≤ 500px tall by touch) ---------- */
 @media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
   /* one 50px row: 목록, mark, search, (cancel while searching) */
-  #topbar { position: fixed; left: 0; right: 0; top: 0; height: calc(50px + var(--sat)); padding: var(--sat) 10px 0; gap: 8px; align-items: center; z-index: 20; box-shadow: none; }
+  #topbar { position: fixed; left: 0; right: 0; top: 0; height: calc(50px + var(--sat)); padding: var(--sat) calc(10px + var(--sar)) 0 calc(10px + var(--sal)); gap: 8px; align-items: center; z-index: 20; box-shadow: none; }
   .brand { width: auto; padding: 0; gap: 0; }
   /* owner: the bare hamburger, no label and no frame (aria-label 「목록」 names it) */
   .list-btn { display: flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; margin-left: -8px; padding: 0; border: 0; background: none; color: var(--ink); }

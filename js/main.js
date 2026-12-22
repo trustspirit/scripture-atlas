@@ -9,7 +9,7 @@ import { createStore, initialState } from './ui/state.js';
 import { renderTopbar, modesEl } from './ui/topbar.js';
 import { renderBrowse } from './ui/browse.js';
 import { renderRuler } from './ui/ruler.js';
-import { renderDetail } from './ui/detail.js';
+import { renderDetail, drawerBar } from './ui/detail.js';
 import { renderPlayer } from './ui/player.js';
 import { applyLayout, mountResponsive, mapPadding, snapFramer } from './ui/layout.js';
 import { freeCamera, HOME_VIEW } from './core/padding.js';
@@ -452,7 +452,7 @@ async function boot() {
     if (key === lastTemple) return;
     lastTemple = key;
     const temple = doc.status === 'ready' ? templeOf(doc.data, state.selectedTempleId) : null;
-    if (!ui) drawer.replaceChildren(el('div', { class: 'drawer__card' }, [moduleNote(templeUi, () => renderDrawer(store.get()))]));
+    if (!ui) drawer.replaceChildren(drawerBar('성전', null, () => act.closeTemple(), '성전 카드 닫기', { copy: false }), el('div', { class: 'drawer__card' }, [moduleNote(templeUi, () => renderDrawer(store.get()))]));
     else ui.renderTempleCard(drawer, { temple, doc, store, people: people(), retry: () => docs.ensure(TEMPLES_FILE).catch(() => {}) });
     // the card opens far down the tab order (a search pick leaves the focus in the search box): said through
     // the stage's live region once per temple (review M8; a person picked is said by its own, browse/person.js)

@@ -1,4 +1,4 @@
-import { journeyToGeoJSON, journeySegments, legHowUnlessNoted, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments, legHowUnlessNoted, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames, dwellMs } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
 import { whenText } from '../core/chrono.js';
 import {
@@ -19,7 +19,6 @@ import { isMobile, reducedMotion } from '../env.js';
 import { setSheet } from './sheet.js';
 
 const FIRST_MS = 2000; // pause on the first stop before autoplay moves on
-const DWELL_MS = 1800; // reading time at each stop after the travel animation ends
 const PROBABLE_JOURNEY_NOTE = '교회가 공식적으로 정한 위치는 없습니다. 지도의 점은 학자들이 제안한 후보지입니다.';
 const NO_COORD_NOTE = '위치 미상 — 지도에는 표시되지 않습니다.';
 
@@ -131,7 +130,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     act.nextStep();
     if (!playing) return; // something in between paused playback
     if (store.get().step >= lastStep()) pause();
-    else schedule(lastTravelMs + DWELL_MS);
+    else schedule(lastTravelMs + dwellMs(lead.textContent, lastTravelMs));
   }
 
   function play() {
@@ -139,7 +138,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     if (store.get().step >= lastStep()) act.goToStep(0, lastStep());
     playing = true;
     setPlayUi(true);
-    schedule(FIRST_MS);
+    schedule(Math.max(FIRST_MS, dwellMs(lead.textContent)));
   }
 
   const togglePlay = () => {
@@ -148,6 +147,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   };
   const goto = (n) => { if (journey) act.goToStep(n, lastStep()); };
 
+  // a tab out of sight plays to nobody: it waits where it was left
+  document.addEventListener('visibilitychange', () => { if (document.hidden && playing) pause(); });
   prevBtn.addEventListener('click', () => { pause(); goto(store.get().step - 1); });
   nextBtn.addEventListener('click', () => { pause(); goto(store.get().step + 1); });
   playBtn.addEventListener('click', togglePlay);

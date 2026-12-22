@@ -226,6 +226,16 @@ const BADGE_H = 22;
 
 const leadRank = (b) => (b.state === 'cur' ? 0 : b.role !== 'mid' ? 1 : 2);
 
+export const DWELL_MIN = 1800;
+export const DWELL_MAX = 9000;
+/**
+ * How long autoplay stays on a stop once its leg (`travelMs`) has been drawn: until its text (`text`, up since the leg
+ * set out) can have been read, at some ten characters a second after a moment to find it.
+ */
+export function dwellMs(text, travelMs = 0) {
+  return Math.min(DWELL_MAX, Math.max(DWELL_MIN, 800 + 100 * String(text).length - travelMs));
+}
+
 /**
  * Combines numbered stop badges that would overlap on screen into one ("3·5·7·9", "2–9").
  * `badges`: [{x, y, steps, placeId, name, state, role, ...}] in screen px. The merged badge sits
