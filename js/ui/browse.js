@@ -23,7 +23,7 @@ import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
 import { createJourneyDetail } from './browse/journey.js';
 
-export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), studyDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], stepBack = () => false, howto = null }) {
+export function renderBrowse(root, ds, index, store, { map, sch = null, journeyDetail = null, personDetail = null, listDetail = () => ({ status: 'ready', key: 'ready' }), listRetry = () => {}, openList = null, journeyMetrics = () => null, templesDoc = () => ({ status: 'idle', data: null }), studyDoc = () => ({ status: 'idle', data: null }), people = () => null, personStops = () => [], stepBack = () => false, howto = null }) {
   const regionName = new Map(((sch && sch.regions) || []).map(r => [r.id, r.nameKo]));
   const regionOrder = ((sch && sch.regions) || []).map(r => r.id);
   const colById = new Map(ds.collections.map(c => [c.id, c]));
@@ -238,7 +238,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   const searchLive = (s) => !!(s.queryLive && (s.query || '').trim());
 
   // ---------- the parts ----------
-  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc, people, personStops, stepBack, howto, study: () => studyDoc().data };
+  const ctx = { ds, index, store, act, map, sch, colById, journeyDetail, eventsDetail: personDetail, listDetail, listRetry, openList, journeyMetrics, templesDoc, people, personStops, stepBack, howto, study: () => studyDoc().data };
   const { prophetsBox, womenBox, spend } = createBoxes(ctx);
   const { renderStart, example } = createStart(ctx);
   const results = createResults(ctx, { list, example });
@@ -251,18 +251,20 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     personView = m.createPersonDetail(ctx, { jd, inDrawer });
     redraw();
   }, redraw);
-  const personDetail = () => {
+  const personCard = () => {
     personMod.need();
     return personView || { render: () => jd.replaceChildren(moduleNote(personMod, redraw)), clear() {} };
   };
 
   // ---------- render ----------
   const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive', 'selectedPersonId', 'personStep', 'files'];
-  // 'detail' is what this panel shows of it: the open journey's files, else the list boxes' text — detail
+  // 'detail' is what this panel shows of it: the open journey's files, the open person's (their events' texts and
+  // their own), else the list boxes' text — detail
   // arriving for a place card leaves the list and the journey (and its video frames) alone
   const detailKey = (state) => {
     const j = state.selectedJourneyId && index.journeyById.get(state.selectedJourneyId);
-    return j && journeyDetail ? journeyDetail(j).key : listDetail().key;
+    if (j && journeyDetail) return journeyDetail(j).key;
+    return `${state.selectedPersonId && personDetail ? personDetail(state.selectedPersonId).key : ''}|${listDetail().key}`;
   };
   // 'files' (14): F2 / F4 the journey's metrics and the temples file (search results) arriving draw it again too
   const filesKey = (state) => {
@@ -299,7 +301,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 14].some(i => prev[i] !== keys[i]);
     // the index's detail: the open journey's, else the open person's (F3; the two are never open together)
     if (state.selectedJourneyId) { if (personView) personView.clear(); journeyView.render(state); }
-    else if (state.selectedPersonId) { journeyView.clear({ keep: true }); personDetail().render(state); }
+    else if (state.selectedPersonId) { journeyView.clear({ keep: true }); personCard().render(state); }
     else { journeyView.clear(); if (personView) personView.clear(); }
     // the list is hidden behind an open journey on wide screens, except for results while the search is in
     // use (layout.js data-search); on phones it stays in the drawer

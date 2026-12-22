@@ -2,7 +2,7 @@ import { loadCore, createDetailLoader, createDocLoader, lazyModule, retryModules
 import { STUDY_FILE } from './core/study.js';
 import { TEMPLES_FILE, templeOf, templesNeeded, templeStandIns, layerTemples, oldTemplesOnMap, oldTempleMarks } from './core/temples.js';
 import { closesStacked } from './core/backstack.js';
-import { placeCardFiles, journeyFiles } from './core/lazy.js';
+import { placeCardFiles, journeyFiles, personFiles } from './core/lazy.js';
 import { buildIndex, placeCollection, visiblePlaces, withContent, mapFilterState } from './core/query.js';
 import { createMap, setSatellite, setPlaces, setSelectedPlace, mountChrome } from './map/facade.js';
 import { createStore, initialState } from './ui/state.js';
@@ -124,6 +124,7 @@ async function boot() {
   const detailKey = (paths) => `${loader.status(paths)}:${loader.doneCount(paths)}`;
   const detailOf = (paths) => ({ status: need(paths), key: detailKey(paths), retry: () => { loader.retry(paths).catch(() => {}); need(paths); bump(); } });
   const journeyDetail = (j) => detailOf(journeyFiles(files, j));
+  const personDetail = (id) => detailOf(personFiles(files, people().byId.get(id)));
   // F2 / F3 / F4 views: their modules come with their first use (dynamic import, review I2), not with the app;
   // sw.js precaches them all for offline use. Each landing draws what shows it again.
   // F2: core/metrics.js and ui/profile.js with the metrics file, as `lib` (both in: 'ready')
@@ -242,7 +243,7 @@ async function boot() {
     close: (o) => { howto.layer.close(o); kings.close(o); },
   });
   browse = renderBrowse($('index'), ds, index, store, {
-    map, sch, journeyDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc, studyDoc,
+    map, sch, journeyDetail, personDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc, studyDoc,
     people, personStops: personStopsOf, stepBack: () => back.back(), howto,
   });
   renderRuler($('ruler'), ds, index, store);

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import {
-  DETAIL_FIELDS, detailFields, coreItem, coreBundle, mergeDetail, fileIndex, placeCardFiles, journeyFiles,
+  DETAIL_FIELDS, detailFields, coreItem, coreBundle, mergeDetail, fileIndex, placeCardFiles, journeyFiles, personFiles,
 } from '../js/core/lazy.js';
 import { DATA_FILES, BOOT_FILES, LAZY_FILES, CORE_FILE, loadCore, createDetailLoader } from '../js/core/load.js';
 import { buildIndex, visiblePlaces, withContent } from '../js/core/query.js';
@@ -169,4 +169,10 @@ test('a hymn and a chapter attached to a card arrive with its detail: core first
   assert.equal(loader.status(need), 'ready');
   assert.ok(hymn.story && hymn.author && hymn.sources.length);
   assert.ok(chapter.summary);
+});
+
+test('personFiles: the source files of a person’s events, each once: their texts are read on the person card', () => {
+  const files = new Map([['events:a', 'data/events/nt.json'], ['events:b', 'data/events/history.json'], ['events:c', 'data/events/nt.json']]);
+  assert.deepEqual(personFiles(files, { eventIds: ['a', 'b', 'c', 'gone'] }), ['data/events/nt.json', 'data/events/history.json']);
+  assert.deepEqual(personFiles(files, null), []);
 });

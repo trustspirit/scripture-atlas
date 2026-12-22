@@ -19,7 +19,7 @@ import { entriesFor } from '../../core/study.js';
 const WHERE_NONE = { none: '장소 기록 없음', unknown: '위치 미상' };
 
 /** `jd` is the index's detail element (shared with the journey detail). Returns {render, clear}. */
-export function createPersonDetail({ index, act, sch, colById, people, personStops, openList, stepBack = () => false, listDetail = () => ({ status: 'ready' }), listRetry = () => {}, study = () => null }, { jd, inDrawer }) {
+export function createPersonDetail({ index, act, sch, colById, people, personStops, openList, stepBack = () => false, listDetail = () => ({ status: 'ready' }), listRetry = () => {}, study = () => null, eventsDetail = null }, { jd, inDrawer }) {
   /** data/people.json's text (summary, story, sources): its status, with 다시 시도. */
   const textDetail = () => ({ status: listDetail().status, retry: listRetry });
   let shownFor = null;
@@ -62,7 +62,8 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       el('h3', { class: 'pd-now__t', text: e.title }),
       el('p', { class: 'pd-now__w' }, [whereEl(s)]),
       // the person's own name stays text: it would open the card it is in
-      eventTextEl(e, idx, (id) => act.personFromCard(id), 'pc-text', { exclude: self }),
+      eventTextEl(e, idx, (id) => act.personFromCard(id), 'pc-text', { exclude: self })
+        || (eventsDetail ? detailNote(eventsDetail(self), '설명을 불러오지 못했습니다') : null),
       e.refs && e.refs.length ? el('div', { class: 'pc-refs' }, e.refs.map(r => refEl(r))) : null,
       card,
       studyEl(study(), e.refs),

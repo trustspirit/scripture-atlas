@@ -111,3 +111,8 @@ export function journeyFiles(files, journey) {
     ...journey.stops.map(s => (s.eventId ? of('events', s.eventId) : null)),
   ]);
 }
+
+/** Source files a person card reads: those of their events (each event's text is shown as the reader steps). */
+export function personFiles(files, person) {
+  return uniq(((person && person.eventIds) || []).map(id => files.get(`events:${id}`)));
+}
