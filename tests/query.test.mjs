@@ -151,12 +151,13 @@ test('search matches event scripture references', () => {
   assert.deepEqual(ids(visiblePlaces(idx, ds2, st({ query: '행 17' })).mapped), ['jerusalem']);
 });
 
-test('visibleJourneys respects collections, era and query (title or stop names)', () => {
+test('visibleJourneys respects collections, era and query (its title, its references, or several words with its stops)', () => {
   const idx = buildIndex(ds);
   assert.deepEqual(visibleJourneys(idx, ds, st()).map(j => j.id), ['j1']);
   assert.deepEqual(visibleJourneys(idx, ds, st({ collections: new Set(['ot']) })), []);
   assert.deepEqual(visibleJourneys(idx, ds, st({ yearRange: [100, 200] })), []);
-  assert.deepEqual(visibleJourneys(idx, ds, st({ query: '예루살렘' })).map(j => j.id), ['j1']);
+  assert.deepEqual(visibleJourneys(idx, ds, st({ query: '예루살렘' })), [], 'every journey through Jerusalem is on its card');
+  assert.deepEqual(visibleJourneys(idx, ds, st({ query: 'rome 예루살렘' })).map(j => j.id), ['j1']);
   assert.deepEqual(visibleJourneys(idx, ds, st({ query: 'nowhere' })), []);
 });
 
@@ -373,7 +374,7 @@ test('on-disk data: events drawn in the 교리와 성약 rows or the unplaced li
     assert.ok(rel(id).includes(place), `${id} → ${place}`);
   }
   // no recorded place: drawn in the unplaced list (browse.js)
-  const unplaced = unplacedEvents(d, st()).map(e => e.id);
+  const unplaced = unplacedEvents(buildIndex(d), d, st()).map(e => e.id);
   assert.ok(unplaced.includes('dc-section-87'));
   assert.ok(rel('dc-section-87').includes('south-carolina'));
   assert.ok(unplaced.includes('cities-of-refuge'));

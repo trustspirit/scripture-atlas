@@ -2,6 +2,8 @@
 // its card and the search. Pure, no DOM, no fetch: js/main.js loads the file (js/core/load.js createDocLoader)
 // the first time the layer is switched on, a #temple= link arrives or the search box is used.
 
+import { textLevel, wordsMatch } from './match.js';
+
 export const TEMPLES_FILE = 'data/temples.json';
 
 /** Whether the temples are needed (and with them data/temples.json and the temple layer): the 「성전」 layer on, a temple card open, the search in use. */
@@ -108,13 +110,14 @@ export const RENOVATION_LABEL = '개보수 중';
 export const TEMPLE_PAGE_LABEL = '교회 · 성전 안내 페이지';
 
 /**
- * Temples whose Korean or English name, or place, holds `q` (already lower-cased and trimmed, as
- * core/search.js passes it). Every temple answers a bare 「성전」 / "temple". Never filtered by the ruler or
- * the eras: a pick switches the layer on (core/actions.js templeFromSearch).
+ * Temples whose Korean or English name, or place, answers the query `m` (core/match.js compileQuery): [{t, level}]. Every
+ * temple answers a bare 「성전」 / "temple". Never filtered by the ruler or the eras: a pick switches the layer on
+ * (core/actions.js templeFromSearch).
  */
-export function matchTemples(doc, q, has) {
-  if (!doc || !q) return [];
-  return (doc.temples || []).filter(t => [t.nameKo, t.nameEn, t.locationKo].some(s => has(s, q)));
+export function matchTemples(doc, m) {
+  if (!doc || !m.key) return [];
+  const names = (t) => [t.nameKo, t.nameEn, t.locationKo];
+  return (doc.temples || []).map(t => ({ t, level: textLevel(names(t), m) ?? (wordsMatch(names(t), m) ? 4 : null) })).filter(x => x.level !== null);
 }
 
 // ---------- Task 66: the temples of old ----------

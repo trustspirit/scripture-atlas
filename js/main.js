@@ -145,6 +145,8 @@ async function boot() {
   const templesDoc = () => docs.get(TEMPLES_FILE);
   // the study pages and topics by chapter and verse, with the first card or person opened (core/study.js)
   const studyDoc = () => docs.need(STUDY_FILE);
+  // what a search reads beside the core, once the files are in: the one set for the results and the tabs' counts
+  const searchDocs = () => { const t = templesDoc(); const idx = people(); return { temples: t.status === 'ready' ? t.data : null, people: idx ? idx.list : null, study: studyDoc().data }; };
   // the open journey's years, mapped stops and stop places: the temples drawn with it (core/temples.js
   // journeyTemples, oldTemplesOnMap)
   const journeyOf = (id) => {
@@ -211,12 +213,12 @@ async function boot() {
     b.addEventListener('click', () => { if (enterSchematic) enterSchematic({}); });
     return b;
   };
-  const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), people });
+  const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), people, searchDocs });
   const { layersSlot } = top;
   // Phones: the list (tabs, filters, lists, search results) is a drawer from the left over the full map.
   const listDrawer = mountListDrawer({
     stage: $('stage'), topbar: $('topbar'), button: top.listBtn, search: top.search, store,
-    head: [modesEl(ds, index, store, 'modes--drawer', { people }), ...(sch ? [schRowEl('ldr__sch ldr__sch--head')] : [])], onPick: top.fold,
+    head: [modesEl(ds, index, store, 'modes--drawer', { people, searchDocs }), ...(sch ? [schRowEl('ldr__sch ldr__sch--head')] : [])], onPick: top.fold,
   });
   // Back closes the innermost layer (drawer, card, player, journey, schematic), as Esc does
   const back = mountBackStack({ store, index, sch, ctx: surfaceCtx, collectionIds: ds.collections.map(c => c.id) });
@@ -243,7 +245,7 @@ async function boot() {
     close: (o) => { howto.layer.close(o); kings.close(o); },
   });
   browse = renderBrowse($('index'), ds, index, store, {
-    map, sch, journeyDetail, personDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc, studyDoc,
+    map, sch, journeyDetail, personDetail, listDetail, listRetry, openList: () => listDrawer.open(), journeyMetrics, templesDoc, studyDoc, searchDocs,
     people, personStops: personStopsOf, stepBack: () => back.back(), howto,
   });
   renderRuler($('ruler'), ds, index, store);

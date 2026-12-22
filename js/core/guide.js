@@ -40,7 +40,7 @@ export function guideSteps(mobile) {
     {
       id: 'find',
       title: '목록과 검색',
-      body: ['검색창에 장소·인물 이름이나 「행 17」 같은 성구, 「성도들」 장 제목을 넣어 찾습니다. ', ...list, '에서 여정과 장소를 바로 고를 수도 있습니다.'],
+      body: ['검색창에 장소·인물 이름이나 「행 17」 같은 성구, 「침례」 같은 주제를 넣어 찾습니다. ', ...list, '에서 여정과 장소를 바로 고를 수도 있습니다.'],
       frames: mobile ? ['list', 'search'] : ['search'],
       points: mobile ? ['list', 'search'] : ['search'],
       side: 'below', align: mobile ? 'center' : 'start',

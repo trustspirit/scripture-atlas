@@ -162,6 +162,7 @@ export function mountListDrawer({ stage, topbar, button, head = [], store, searc
     prev = s;
     if (!isMobile()) return;
     const picked = (s.selectedPlaceId && s.selectedPlaceId !== p.selectedPlaceId) || (s.selectedJourneyId && s.selectedJourneyId !== p.selectedJourneyId)
+      || (s.selectedPersonId && s.selectedPersonId !== p.selectedPersonId) || (s.selectedTempleId && s.selectedTempleId !== p.selectedTempleId)
       || (s.surface !== p.surface);
     if (isOpen && picked) { shut({ pick: 'store' }); return; }
     const q = (s.query || '').trim();

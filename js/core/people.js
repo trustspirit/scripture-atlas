@@ -6,6 +6,7 @@
 // sources) is filled in when js/main.js loads data/people.json (js/core/lazy.js).
 import { wordAt } from './kings.js';
 import { compareEvents } from './chrono.js';
+import { textLevel, wordsMatch } from './match.js';
 import { formatSteps, mergeBadges } from './journey.js';
 import { isSchematicPlace } from './schematic.js';
 
@@ -259,22 +260,16 @@ export function countsLabel(stops, journeys) {
 export const PERSON_FILTER_NOTE = '인물 보기는 경전 선택과 연대 범위와 관계없이 이 인물의 사건을 모두 보여 줍니다. 닫으면 이전 선택으로 돌아갑니다.';
 
 /**
- * People whose name, English name or other names (not the qualifier) hold `q` (lower-cased and trimmed, as core/search.js passes
- * it), best first: a name that is the query, then one that starts with it, then the rest (file order within).
+ * People whose name, English name or other names answer the query `m` (core/match.js compileQuery), closest first: [{p, level}]
+ * (file order within). The qualifier is not a name: 「니파이」 does not find 리하이 (니파이의 아버지).
  * Never filtered by the eras or the ruler: the person view shows all of a person's events.
  */
-export function matchPeople(list, q, has) {
-  if (!Array.isArray(list) || !q) return [];
-  // the qualifier is not a name: 「니파이」 does not find 리하이 (니파이의 아버지)
-  const words = (p) => [p.nameEn, ...wordsOf(p)].map(w => String(w || '').toLowerCase());
-  const scored = [];
-  list.forEach((p, i) => {
-    const ws = words(p);
-    if (!ws.some(w => has(w, q))) return;
-    const k = ws.includes(q) ? 0 : ws.some(w => w.startsWith(q)) ? 1 : 2;
-    scored.push({ p, k, i });
-  });
-  return scored.sort((a, b) => a.k - b.k || a.i - b.i).map(x => x.p);
+export function matchPeople(list, m) {
+  if (!Array.isArray(list) || !m.key) return [];
+  const words = (p) => [p.nameEn, ...wordsOf(p)];
+  // several words in one name: 러셀 넬슨 is 러셀 엠 넬슨
+  return list.map(p => ({ p, level: textLevel(words(p), m) ?? (words(p).some(w => wordsMatch([w], m)) ? 4 : null) }))
+    .filter(x => x.level !== null).sort((a, b) => a.level - b.level);
 }
 
 /**

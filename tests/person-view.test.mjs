@@ -148,11 +148,11 @@ test('search: 「인물」 rows by name and other names, after a place named exa
   assert.equal(moses[0].type, 'person');
   assert.equal(moses[0].personId, 'moses');
   assert.equal(moses[0].title, '모세');
-  // 「니파이」: the place named so (오늘날 니파이, 유타주) first, then the three Nephis (not 리하이 「니파이의 아버지」:
-  // a qualifier is no name), then the other places (니파이 땅), journeys and events
+  // 「니파이」: the three Nephis first (not 리하이 「니파이의 아버지」: a qualifier is no name), then the places (a town
+  // that is only today called so, 유타주 니파이, is not exactly the query: 2026-12-22), journeys and events
   const nephi = searchResults(index, ds, S('니파이'), { people: list });
-  assert.deepEqual([nephi[0].type, nephi[0].id], ['place', 'nephi-ut']);
-  assert.equal(kinds(nephi).indexOf('person'), 1);
+  assert.equal(kinds(nephi).indexOf('person'), 0);
+  assert.ok(nephi.some(r => r.id === 'nephi-ut'));
   assert.deepEqual(nephi.filter(r => r.type === 'person').map(r => r.title).sort(), ['니파이 (니파이의 아들)', '니파이 (리하이의 아들)', '니파이 (힐라맨의 아들)']);
   assert.ok(nephi.findIndex(r => r.id === 'land-of-nephi') > kinds(nephi).lastIndexOf('person'));
   const lastPerson = kinds(nephi).lastIndexOf('person');

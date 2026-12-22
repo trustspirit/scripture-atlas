@@ -69,12 +69,12 @@ test('an event with no recorded place needs refs, is listed apart, and opens its
   const d = ds({ events: [ev] });
   const index = buildIndex(d);
   const state = { collections: new Set(['ot', 'nt']), yearRange: null, query: '' };
-  assert.deepEqual(unplacedEvents(d, state).map(e => e.id), ['v']);
-  assert.deepEqual(unplacedEvents(d, { ...state, collections: new Set(['nt']) }), []);
-  assert.deepEqual(unplacedEvents(d, { ...state, query: '아브라함서' }).map(e => e.id), ['v']);
-  assert.deepEqual(unplacedEvents(d, { ...state, query: '값진 진주' }).map(e => e.id), ['v']);
-  assert.deepEqual(unplacedEvents(d, { ...state, query: '아브 3' }).map(e => e.id), ['v']);
-  assert.deepEqual(unplacedEvents(d, { ...state, query: '모세' }), []);
+  assert.deepEqual(unplacedEvents(buildIndex(d), d, state).map(e => e.id), ['v']);
+  assert.deepEqual(unplacedEvents(buildIndex(d), d, { ...state, collections: new Set(['nt']) }), []);
+  assert.deepEqual(unplacedEvents(buildIndex(d), d, { ...state, query: '아브라함서' }).map(e => e.id), ['v']);
+  assert.deepEqual(unplacedEvents(buildIndex(d), d, { ...state, query: '값진 진주' }).map(e => e.id), ['v']);
+  assert.deepEqual(unplacedEvents(buildIndex(d), d, { ...state, query: '아브 3' }).map(e => e.id), ['v']);
+  assert.deepEqual(unplacedEvents(buildIndex(d), d, { ...state, query: '모세' }), []);
   assert.equal(index.eventsByPlace.has(null), false);
   assert.equal(importanceScores(d).has(null), false);
   const [r] = searchResults(index, d, { ...state, query: '해와' });
@@ -131,7 +131,7 @@ test('on disk: Moses and Enoch places are in 위치 미상; the Abraham 3 vision
   const ids = unmapped.map(p => p.id);
   for (const id of ['moses-high-mountain', 'land-of-cainan', 'mahujah', 'mount-simeon', 'zion-city-of-enoch', 'jershon-abraham']) assert.ok(ids.includes(id), id);
   // the text names no place for the 아브 3 vision or for Enoch's call (모세 6:26–37)
-  const unplaced = unplacedEvents(d, state).map(e => e.id);
+  const unplaced = unplacedEvents(buildIndex(d), d, state).map(e => e.id);
   for (const id of ['abraham-urim-stars', 'enoch-called']) assert.ok(unplaced.includes(id), id);
 });
 

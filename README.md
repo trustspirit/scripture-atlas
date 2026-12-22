@@ -60,6 +60,16 @@ Under an event, 더 읽기 links the Church's study pages on its chapters (경�
 
 `npm run study` rebuilds that file from churchofjesuschrist.org. Run it when a new year's 와서 나를 따르라 course replaces the one of its volume (`COURSES` in `scripts/build-study.mjs`), or after changing the topics (`scripts/lib/study-topics.mjs`).
 
+## Search
+
+One rule, `js/core/match.js`, says what a typed search matches; the results, the tabs' counts, the 위치 미상 list and the map all use it.
+
+- Spaces, hyphens and marks do not count (요단강 finds 요단 강), and other spellings and common names find the Church's (세례 요한 → 침례 요한). Add one to `ALIASES` in `js/core/aliases.js`.
+- A scripture reference is read as a range of verses: 행17, 사도행전 17장, 창 12:3, D&C 76. 창 12:3 finds an event told in 창 12:1–5.
+- Several words must all be found, across an event's title, its place and its people (모세 홍해).
+- A topic of the Topical Guide by its name (침례) also lists the events whose verses are under it, marked 주제. These rows are in the results only, not on the map.
+- `js/core/search.js` puts the results in order and counts those the chosen collections and years leave out.
+
 ## Running locally
 
     python3 -m http.server 8000

@@ -5,6 +5,7 @@
 // 「목록」 (the list drawer), the atlas mark and the search box (it takes the row while in use, with 취소).
 import { visibleJourneys, placeCount } from '../core/query.js';
 import { peopleRows } from '../core/people.js';
+import { searchAll } from '../core/search.js';
 import { el, svgEl } from './dom.js';
 import { isMobile } from '../env.js';
 
@@ -33,7 +34,7 @@ export const MARK = (size = 28) => svg(size, size, '3 3 58 58', [
  * 여정 N / 장소 N / 인물 N view switch. Rendered once in the top bar and once in the mobile sheet. `people()`: the
  * roster's index, null while the people file is not in (its count is left blank).
  */
-export function modesEl(ds, index, store, cls, { people = () => null } = {}) {
+export function modesEl(ds, index, store, cls, { people = () => null, searchDocs = () => ({}) } = {}) {
   const { act } = store;
   const btn = (view, label) => {
     const count = el('span', { class: 'modes__num num' });
@@ -48,9 +49,17 @@ export function modesEl(ds, index, store, cls, { people = () => null } = {}) {
   const nav = el('nav', { class: `modes ${cls}`, 'aria-label': '보기' }, [j.b, p.b, h.b]);
   const render = (s) => {
     for (const x of [j, p, h]) x.b.setAttribute('aria-pressed', String(!s.intro && s.view === x.b.dataset.view));
+    const idx = people();
+    if ((s.query || '').trim()) {
+      // the search's own results, by kind: the tabs say what the list below holds
+      const { counts } = searchAll(index, ds, s, searchDocs());
+      j.count.textContent = counts.journeys;
+      p.count.textContent = counts.places;
+      h.count.textContent = idx ? counts.people : '';
+      return;
+    }
     j.count.textContent = visibleJourneys(index, ds, s).length;
     p.count.textContent = placeCount(index, ds, s);
-    const idx = people();
     h.count.textContent = idx ? peopleRows(idx.list, s.collections, order).reduce((n, g) => n + g.items.length, 0) : '';
   };
   store.subscribe(render);
@@ -62,12 +71,12 @@ export function modesEl(ds, index, store, cls, { people = () => null } = {}) {
  * Top bar: mark + title, view tabs, search, and a slot for the layers button.
  * Returns {search, layersSlot, howtoSlot, listBtn, fold}. `onSearchKey(e)` gets the search box's keys first (↑↓ Enter).
  */
-export function renderTopbar(root, ds, index, store, { onSearchKey = () => false, people = () => null } = {}) {
+export function renderTopbar(root, ds, index, store, { onSearchKey = () => false, people = () => null, searchDocs = () => ({}) } = {}) {
   const { act } = store;
   const search = el('input', {
     class: 'search__input', type: 'search', autocomplete: 'off', role: 'combobox', 'aria-autocomplete': 'list',
     'aria-controls': 'search-results', 'aria-expanded': 'false',
-    placeholder: '여정, 장소, 오늘날 지명, 성구 검색 (예: 행 17)', 'aria-label': '여정, 장소, 오늘날 지명, 성구, 「성도들」 장 제목, 찬송가 제목 검색',
+    placeholder: '장소, 인물, 여정, 성구, 주제 검색 (예: 행 17)', 'aria-label': '장소, 인물, 여정, 오늘날 지명, 성구, 주제, 「성도들」 장 제목, 찬송가 제목 검색',
   });
   const cancel = el('button', { class: 'search__cancel', type: 'button', text: '취소' });
   search.addEventListener('input', () => {
@@ -118,7 +127,7 @@ export function renderTopbar(root, ds, index, store, { onSearchKey = () => false
       el('h1', { class: 'brand__title', text: '경전 지도' }),
       el('span', { class: 'brand__sub', text: 'Scripture Atlas' }),
     ]),
-    modesEl(ds, index, store, 'modes--top', { people }),
+    modesEl(ds, index, store, 'modes--top', { people, searchDocs }),
     searchBox,
     cancel,
     el('div', { class: 'top__r' }, [howtoSlot, layersSlot]),

@@ -1,5 +1,6 @@
 // F4 temple map, model side (js/core/temples.js): the ruler's year filter, the card's labels, the search,
 // and the whole-file loader both F2 and F4 use (js/core/load.js createDocLoader).
+import { compileQuery } from '../js/core/match.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -115,12 +116,12 @@ test('card labels and lookup', () => {
 });
 
 test('search: temples answer by Korean, English or place name, whatever the filters; 「성전」 finds them all', async () => {
-  const has = (s, q) => typeof s === 'string' && s.toLowerCase().includes(q);
-  assert.equal(matchTemples(doc, '성전', has).length, doc.temples.length);
-  assert.ok(matchTemples(doc, '세인트조지', has).some(t => t.id === 'st-george-utah'));
-  assert.deepEqual(matchTemples(doc, 'st. george utah temple', has).map(t => t.id), ['st-george-utah']);
-  assert.ok(matchTemples(doc, 'seoul', has).some(t => t.id === 'seoul-korea'));
-  assert.deepEqual(matchTemples(null, '성전', has), []);
+  const matching = (d, q) => matchTemples(d, compileQuery(q)).map(x => x.t);
+  assert.equal(matching(doc, '성전').length, doc.temples.length);
+  assert.ok(matching(doc, '세인트조지').some(t => t.id === 'st-george-utah'));
+  assert.deepEqual(matching(doc, 'st. george utah temple').map(t => t.id), ['st-george-utah']);
+  assert.ok(matching(doc, 'seoul').some(t => t.id === 'seoul-korea'));
+  assert.deepEqual(matching(null, '성전'), []);
 
   const ds = loadAllFromDisk('.');
   const index = buildIndex(ds);
@@ -191,7 +192,7 @@ test('search with the limit: 「성전」 / "temple" list temples first; other q
   const rows = searchResults(index, ds, many, { temples: doc, limit: 20 });
   assert.equal(rows.length, 20);
   const t = rows.filter(r => r.type === 'temple').length;
-  const found = matchTemples(doc, 'an', (s, q) => typeof s === 'string' && s.toLowerCase().includes(q)).length;
+  const found = matchTemples(doc, compileQuery('an')).length;
   assert.ok(others > 20 && found > TEMPLE_QUOTA, `fixture: ${others} others, ${found} temples`);
   assert.equal(t, TEMPLE_QUOTA);
   assert.deepEqual(rows.slice(-TEMPLE_QUOTA).map(r => r.type), Array(TEMPLE_QUOTA).fill('temple'), 'temples last');

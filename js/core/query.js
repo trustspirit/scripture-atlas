@@ -7,7 +7,7 @@
 //   own `era` (교회 역사 when unset: where a hymn was written or sung) and `year` ([start, end]).
 // - a 「성도들」 chapter is 교회 역사. It shows inside the events whose own sources cite it (`eventIds`), and on
 //   the cards of its places (`placeIds`).
-import { normalizeQuery, refMatches } from './aliases.js';
+import { compileQuery, textLevel, wordsMatch, someWord, refsMatch } from './match.js';
 import { SAINTS_ERA } from './collections.js';
 import { isOldTemple } from './temples.js';
 import { compareEvents, inSpan } from './chrono.js';
@@ -72,6 +72,8 @@ export function buildIndex(ds) {
     for (const id of new Set(s.placeIds)) push(saintsByPlace, id, s);
     for (const id of new Set(s.eventIds || [])) push(saintsByEvent, id, s);
   }
+  const namesByEvent = new Map(); // the people an event names, for a search of several words (모세 홍해)
+  for (const p of ds.people || []) for (const id of p.eventIds || []) push(namesByEvent, id, p.nameKo);
   for (const list of [...eventsByPlace.values(), ...relatedEventsByPlace.values()]) list.sort(compareEvents);
   return {
     placeById,
@@ -86,6 +88,7 @@ export function buildIndex(ds) {
     saintsByPlace,
     hymnsByEvent,
     saintsByEvent,
+    namesByEvent,
   };
 }
 
@@ -204,32 +207,52 @@ export function mapFilterState(state) {
   return state.queryLive || !state.query ? state : { ...state, query: '' };
 }
 
-function matchesQuery(place, items, query, q = normalizeQuery(query)) {
-  if (!q) return true;
-  const m = place.modern || {};
-  const hay = [place.nameKo, place.nameEn, m.nameKo, m.nameEn, m.note,
-    ...items.events.flatMap(e => [e.title, ...(e.refs || [])]),
-    // 「성도들」 chapters set here: "1권 14장 시현과 악몽들" matches by title or by volume/chapter.
-    ...items.saints.map(c => `${c.volume}권 ${c.chapter}장 ${c.titleKo}`),
-    // Hymns linked here: Korean or English title, or the hymn number ("16장", "1009번").
-    ...items.hymns.flatMap(h => [h.titleKo, h.titleEn, ...hymnNumberKeys(h)])];
-  return hay.some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q))
-    // a book or volume by name ("아브라함서", "값진 진주") through the events' refs
-    || items.events.some(e => (e.refs || []).some(r => refMatches(r, query)));
+/** A place's own names: what it is called here and in English, the names scripture also gives it, and today's. */
+export const placeNames = (p) => { const m = p.modern || {}; return [p.nameKo, p.nameEn, ...(p.altNames || []).map(a => a.name), m.nameKo, m.nameEn]; };
+
+/**
+ * How an event answers the query `m` (core/match.js): {level, by: 'title' | 'ref' | 'words'}, or null. Its title holds
+ * it, one of its references meets it, or its title, place and people hold every word of it.
+ */
+export function eventMatch(index, e, m) {
+  const level = textLevel([e.title], m);
+  if (level !== null) return { level, by: 'title' };
+  if (refsMatch(e.refs, m)) return { level: 4, by: 'ref' };
+  if (m.words.length < 2) return null;
+  const place = index.placeById.get(e.placeId);
+  const names = (index.namesByEvent && index.namesByEvent.get(e.id)) || [];
+  // a word of it is the event's own (its title, its people): a place's full name alone does not list all that happened there
+  if (!wordsMatch([e.title, ...(place ? placeNames(place) : []), ...names], m) || !someWord([e.title, ...names], m)) return null;
+  return { level: 5 + (wordsMatch([e.title, ...names], m) ? 0 : 1), by: 'words' };
 }
 
-/** `s` contains `q`; a query that starts with a digit must not start mid-number ("16장" is not in "116장"). */
-export function includesAtBoundary(s, q) {
-  if (!/^\d/.test(q)) return s.includes(q);
-  for (let i = s.indexOf(q); i !== -1; i = s.indexOf(q, i + 1)) {
-    if (i === 0 || !/\d/.test(s[i - 1])) return true;
-  }
-  return false;
+/** How a journey answers: its title, the references of its stops and their events, or every word in its title, text and stops. */
+export function journeyMatch(index, j, m) {
+  const level = textLevel([j.title], m);
+  if (level !== null) return { level, by: 'title' };
+  if ((m.ref || m.vol) && refsMatch(journeyRefs(index, j), m)) return { level: 4, by: 'ref' };
+  if (m.words.length > 1 && wordsMatch([j.title, j.summary, ...j.stops.flatMap(s => { const p = index.placeById.get(s.placeId); return [s.note, ...(p ? placeNames(p) : [])]; })], m)) return { level: 5, by: 'words' };
+  return null;
+}
+/** The references a journey carries: its own, its stops' and its stop events' (교성 103 finds 시온 진영). */
+export const journeyRefs = (index, j) => [...(j.refs || []), ...j.stops.flatMap(s => [...(s.refs || []), ...((index.eventById.get(s.eventId) || {}).refs || [])])];
+
+/** How a 「성도들」 chapter answers: 「1권 14장 시현과 악몽들」 by its title or its number. */
+export const saintsMatch = (c, m) => textLevel([c.titleKo, `${c.volume}권 ${c.chapter}장 ${c.titleKo}`], m);
+/** How a hymn answers: its titles or its number (16장, 1009번). */
+export const hymnMatch = (h, m) => textLevel([h.titleKo, h.titleEn, ...hymnNumberKeys(h)], m);
+
+/** A place shows on the map for a query: by its own names, or because something that answers happened there. */
+function placeAnswers(index, place, items, m) {
+  if (!m.key) return true;
+  const names = [...placeNames(place), place.modern && place.modern.note];
+  return textLevel(names, m) !== null || wordsMatch(names, m)
+    || items.events.some(e => eventMatch(index, e, m)) || items.saints.some(c => saintsMatch(c, m) !== null) || items.hymns.some(h => hymnMatch(h, m) !== null);
 }
 
 export function visiblePlaces(index, ds, state) {
   const query = state.query || '';
-  const q = normalizeQuery(query); // once, not per place (review optimization 3a)
+  const m = compileQuery(query); // once, not per place (review optimization 3a)
   // the map, the list and the counts ask for the same filters on one change: worked out once per filter key
   const key = `${[...state.collections].sort().join(',')}|${state.yearRange ? state.yearRange.join(',') : ''}|${query}`;
   let memo = visibleMemo.get(index);
@@ -241,7 +264,7 @@ export function visiblePlaces(index, ds, state) {
   for (const place of ds.places) {
     const items = placeItems(index, place.id, state);
     if (!linkedCount(items) && !listedOnItsOwn(index, place, state)) continue;
-    if (q && !matchesQuery(place, items, query, q)) continue;
+    if (!placeAnswers(index, place, items, m)) continue;
     (place.coord ? mapped : unmapped).push(place);
   }
   const out = Object.freeze({ mapped: Object.freeze(mapped), unmapped: Object.freeze(unmapped) });
@@ -262,13 +285,11 @@ export function placeCount(index, ds, state) {
 
 /**
  * Events the text records without naming a place (placeId null, e.g. 아브 3), passing the collection + era
- * filters and the search query (title or a ref). Listed with the 위치 미상 places, never drawn on the map.
+ * filters and the search query. Listed with the 위치 미상 places, never drawn on the map.
  */
-export function unplacedEvents(ds, state) {
-  const q = normalizeQuery(state.query || '');
-  return ds.events.filter(e => e.placeId === null && passes(e.collection, e, state)
-    && (!q || [e.title, ...(e.refs || [])].some(s => typeof s === 'string' && includesAtBoundary(s.toLowerCase(), q))
-      || (e.refs || []).some(r => refMatches(r, q))));
+export function unplacedEvents(index, ds, state) {
+  const m = compileQuery(state.query);
+  return ds.events.filter(e => e.placeId === null && passes(e.collection, e, state) && (!m.key || eventMatch(index, e, m)));
 }
 
 /** Journeys linked by `related`, in either direction (a journey lists the other, or the other lists it). */
@@ -277,18 +298,10 @@ export function relatedJourneys(j, journeys) {
   return journeys.filter(o => o !== j && (ids.has(o.id) || (o.related || []).includes(j.id)));
 }
 
-/** Journeys passing the collection + era filters and the search query (title, summary, a stop's note or place names). */
+/** Journeys passing the collection + era filters and the search query. */
 export function visibleJourneys(index, ds, state) {
-  const q = normalizeQuery(state.query);
-  return ds.journeys.filter(j => {
-    if (!passes(j.collection, j, state)) return false;
-    if (!q) return true;
-    const names = j.stops.flatMap(s => {
-      const p = index.placeById.get(s.placeId);
-      return [s.note, ...(p ? [p.nameKo, p.nameEn, p.modern && p.modern.nameKo] : [])];
-    });
-    return [j.title, j.summary, ...names].some(t => typeof t === 'string' && t.toLowerCase().includes(q));
-  });
+  const m = compileQuery(state.query);
+  return ds.journeys.filter(j => passes(j.collection, j, state) && (!m.key || journeyMatch(index, j, m)));
 }
 
 /**

@@ -36,8 +36,8 @@ test('closeJourney: onto the 여정 tab by default, or the tab named', () => {
   assert.deepEqual(A.closeJourney(base, 'places'), { selectedJourneyId: null, player: false, step: 0, view: 'places' });
 });
 
-test('showTab: the tab, journey closed, start panel over', () => {
-  assert.deepEqual(A.showTab(base, 'places'), { view: 'places', selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0 });
+test('showTab: the tab, journey closed, start panel over, the search ended', () => {
+  assert.deepEqual(A.showTab({ ...base, query: '바울', queryLive: true }, 'places'), { view: 'places', selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0, query: '', queryLive: false });
 });
 
 // ---------- selection rules (through the store) ----------
@@ -240,6 +240,13 @@ test('toggleCollection / toggleAllCollections build a new Set', () => {
 test('year range', () => {
   assert.deepEqual(A.setYearRange(base, [-1000, 0]), { yearRange: [-1000, 0] });
   assert.deepEqual(A.clearYearRange(base), { yearRange: null });
+});
+
+test('clearFilters: every collection and every year; the search stays', () => {
+  const p = A.clearFilters({ ...base, collections: new Set(['ot']), yearRange: [1, 2], query: '갈릴리' }, ['ot', 'nt']);
+  assert.deepEqual([...p.collections], ['ot', 'nt']);
+  assert.equal(p.yearRange, null);
+  assert.ok(!('query' in p));
 });
 
 // ---------- layers, data ----------

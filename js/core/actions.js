@@ -54,7 +54,8 @@ export function closeJourney(_state, view = 'journeys') {
 
 /** 여정 / 장소 tab in the top bar or the drawer head: closes the journey and ends the start panel. */
 export function showTab(_state, view) {
-  return { view, selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0 };
+  // the search's results stand where every tab's list would be: a tab pressed shows its list
+  return { view, selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0, query: '', queryLive: false };
 }
 
 // ---------- player ----------
@@ -261,6 +262,11 @@ export function clearYearRange(_state) {
   return { yearRange: null };
 }
 
+/** Every collection and every year again (「모두 보기」 on a search the filters cut short). */
+export function clearFilters(_state, order) {
+  return { collections: new Set(order), yearRange: null };
+}
+
 /**
  * An old `#hymn=` / `#saints=` / `collections=` link typed in while the app runs: the eras and year range it
  * needs (core/hash.js linkFilters) so its card can open. `filters`: {collections, yearRange?}.
@@ -388,7 +394,7 @@ const ACTIONS = {
   crossToSchematic, returnFromBridge,
   placeFromMap, placeFromList, placeFromSearch, sectionFromSearch, focusSection, eventOnCard, placeFromLink, placeFromLandfall, closeCard,
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
-  setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange,
+  setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange, clearFilters,
   filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
   setTemples, templeFromMap, templeFromPlace, templeFromSearch, templeFromLink, closeTemple,
   personFromSearch, personFromList, personFromCard, personFromLink, personStepTo, closePerson, journeyFromPerson,

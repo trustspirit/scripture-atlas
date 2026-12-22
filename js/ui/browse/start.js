@@ -46,7 +46,7 @@ export function createStart({ ds, index, act, colById, howto = null }) {
         ]),
         el('li', { class: 'way' }, [
           el('h3', { class: 'way__t', text: '장소 찾기' }),
-          el('p', { class: 'way__p' }, ['장소 이름, 오늘날 지명, 성구로 찾습니다. 예: ', example('행 17'), ' ', example('나부'), ' ', example('시내 산')]),
+          el('p', { class: 'way__p' }, ['장소와 인물 이름, 성구, 주제로 찾습니다. 예: ', example('행 17'), ' ', example('나부'), ' ', example('침례')]),
         ]),
         el('li', { class: 'way' }, [
           el('h3', { class: 'way__t', text: '시대 고르기' }),

@@ -22,6 +22,8 @@ const VOLUMES = {
 };
 /** Where a book stands in the scriptures (their order above); an unknown book comes last. */
 const RANK = new Map(Object.values(VOLUMES).flatMap(books => Object.keys(books)).map((ab, i) => [ab, i]));
+/** Every book's abbreviation, in the order of the scriptures. */
+export const BOOK_ABBRS = Object.freeze([...RANK.keys()]);
 export const bookRank = (book) => RANK.get(book) ?? RANK.size;
 const BOOK = new Map(Object.entries(VOLUMES).flatMap(([vol, books]) => Object.entries(books).map(([ab, slug]) => [ab, { vol, slug }])));
 

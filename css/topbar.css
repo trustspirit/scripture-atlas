@@ -11,6 +11,8 @@
 .modes--top { gap: 22px; padding: 0 24px 0 4px; }
 .modes__btn { display: flex; align-items: center; justify-content: center; gap: 6px; padding-top: 3px; font-size: 16px; font-weight: 600; color: var(--grey); border-bottom: 3px solid transparent; white-space: nowrap; }
 .modes__num { font-size: 13px; font-weight: 500; color: var(--grey); }
+/* room for three digits: the counts change with every letter typed, and the search box beside them stays put */
+.modes--top .modes__num { display: inline-block; min-width: 3ch; text-align: left; }
 .modes__btn:hover { color: var(--ink); }
 .modes__btn[aria-pressed="true"] { color: var(--ink); font-weight: 800; border-bottom-color: var(--ink); }
 .search { flex: 1; display: flex; align-items: center; gap: 8px; margin: 11px 20px 11px 0; padding: 0 10px; min-width: 0; max-width: 560px; cursor: text;

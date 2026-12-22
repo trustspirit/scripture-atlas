@@ -2,6 +2,9 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { buildIndex, hymnNumber } from '../js/core/query.js';
 import { searchResults, stepActive, TYPE_KO } from '../js/core/search.js';
+import { compileQuery, refsMatch } from '../js/core/match.js';
+
+const refMatches = (ref, query) => refsMatch([ref], compileQuery(query));
 
 const place = (id, nameKo, extra = {}) => ({ id, nameKo, nameEn: id, coord: [1, 1], ...extra });
 const ds = {
@@ -67,7 +70,7 @@ test('chapters and hymns carry their 복음 자료실 link (for results tied to 
 });
 
 test('D&C sections stay findable in 교회 역사: "교성 76" and "교리와 성약 76편", journeys through their refs', async () => {
-  const { refQuery, refMatches } = await import('../js/core/aliases.js');
+  const { refQuery } = await import('../js/core/aliases.js');
   assert.equal(refQuery('교리와 성약 76편'), '교성 76');
   assert.equal(refQuery('교리와성약 76'), '교성 76');
   assert.equal(refQuery('교성76'), '교성 76');
@@ -92,7 +95,7 @@ test('D&C sections stay findable in 교회 역사: "교성 76" and "교리와 �
   assert.deepEqual(q('교리와 성약 76편'), ['event:v']);
   assert.deepEqual(q('교성 76편'), ['event:v']);
   assert.deepEqual(q('교성 103'), ['journey:camp']);
-  assert.deepEqual(q('교리와 성약 105편'), ['journey:camp', 'event:f']);
+  assert.deepEqual(q('교리와 성약 105편'), ['event:f', 'journey:camp']); // a reference lists the events told there first (2026-12-22)
   assert.deepEqual(q('교성 10'), []);
 });
 
@@ -110,7 +113,7 @@ test('on disk: 교성 103 finds 시온 진영 and 교성 105 its Fishing River e
 });
 
 test('Pearl of Great Price books by name: 아브라함서, 모세서, 조셉 스미스—마태 / —역사, 값진 진주', async () => {
-  const { refQuery, refMatches, volumeQuery } = await import('../js/core/aliases.js');
+  const { refQuery, volumeQuery } = await import('../js/core/aliases.js');
   assert.equal(refQuery('아브라함서'), '아브');
   assert.equal(refQuery('아브라함서 2:20'), '아브 2:20');
   assert.equal(refQuery('모세서 7'), '모세 7');
@@ -127,7 +130,7 @@ test('Pearl of Great Price books by name: 아브라함서, 모세서, 조셉 스
 });
 
 test('every scripture book by its full name finds what its abbreviation finds (final review M5)', async () => {
-  const { refQuery, refMatches } = await import('../js/core/aliases.js');
+  const { refQuery } = await import('../js/core/aliases.js');
   assert.equal(refQuery('사도행전 17'), '행 17');
   assert.equal(refQuery('제3니파이 11'), '3니 11');
   assert.equal(refQuery('제 4 니파이'), '4니');

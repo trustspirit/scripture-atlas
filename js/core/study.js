@@ -53,6 +53,14 @@ export function topicsFor(doc, refs, max = 4) {
     .map(t => ({ name: t.name, url: t.gs ? pageUrl(doc, `scriptures/gs/${t.gs}`, 'kor') : null, tg: pageUrl(doc, `scriptures/tg/${t.tg}`, 'eng') }));
 }
 
+/** The events with a verse the Topical Guide lists under `topic` (one of doc.topics), those with most of them first. */
+export function eventsOnTopic(doc, topic, events) {
+  const i = doc.topics.indexOf(topic);
+  const { byBook } = verseIndex(doc);
+  const verses = (e) => spansOf(e.refs).reduce((n, s) => n + (byBook.get(s.book) || []).filter(([v, t]) => t === i && v >= s.from && v <= s.to).length, 0);
+  return events.map(e => ({ e, n: verses(e) })).filter(x => x.n).sort((a, b) => b.n - a.n).map(x => x.e);
+}
+
 const ENTRY = [
   ['bio', '교회 · 교리와 성약 역사 자료: 인물 약전', (p) => [p, 'kor']],
   ['bd', '교회 · 성경 사전(영문)', (p) => [`scriptures/bd/${p}`, 'eng']],
