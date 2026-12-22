@@ -30,7 +30,7 @@ It is a static website with no build step, written in plain ES modules and rende
 | Wikimedia Commons | Place photos | Author and license shown on each card |
 | YouTube embeds | Related videos | Videos from official Church channels; the Beit Lehi Foundation video is the one exception and is labeled as such |
 | [Pretendard](https://github.com/orioncactus/pretendard) 1.3.9 | Font, served as **Atlas Sans**: a fixed subset in `fonts/atlas-sans.woff2` (weights 400–800; every character of the data and the UI, and the 2,350 KS X 1001 Hangul syllables), made by `npm run font` (`scripts/build-font.mjs`, needs Python fontTools) | SIL OFL 1.1 (`fonts/OFL.txt`). Renamed because "Pretendard" is a Reserved Font Name and a subset is a modified version |
-| [MapLibre GL JS](https://maplibre.org) 5.24.1 | Map rendering | BSD-3-Clause |
+| [MapLibre GL JS](https://maplibre.org) 5.24.1 | Map rendering (served with the site, `vendor/maplibre-gl/`) | BSD-3-Clause |
 | [Ancient World Mapping Center (AWMC) geodata](https://github.com/AWMC/geodata) | Era overlay: outlines of the Persian Empire and of Herod's kingdom | ODbL 1.0 (credited on the map) |
 | [Natural Earth](https://www.naturalearthdata.com/) 1:10m land and lakes | Era overlay: coastlines the boundaries are clipped to | Public domain |
 | W. R. Shepherd, *Historical Atlas* (1911), plates 5–8 and 20, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Historical_Atlas_by_William_R._Shepherd) | Era overlay: reference for the hand-traced, simplified boundaries | Public domain |
@@ -85,6 +85,14 @@ Then open http://localhost:8000. To check it under a sub-path the way GitHub Pag
     npm test
 
 Validates the data in `data/` (ids, references, coordinates, sources, dates) and the core logic.
+
+`npm run smoke` opens the app itself in the Chrome on your machine, with every other server blocked, and checks that it starts, opens links, searches, and works offline once installed. It needs `npm install` once.
+
+## Deploying
+
+A push to `main` runs both (`.github/workflows/deploy.yml`) and goes live at https://trustspirit.github.io/scripture-atlas/ only if they pass; otherwise the site stays as it was. After changing `index.html`, `js/`, `css/`, `data/` or `vendor/`, run `npm run sw` before committing, or the tests fail.
+
+To update MapLibre: `npm pack maplibre-gl@<version>`, copy `dist/maplibre-gl.js`, `dist/maplibre-gl.css` and `LICENSE.txt` into `vendor/maplibre-gl/`, and put the new version and checksums in `tests/vendor.test.mjs` and the version in the table above.
 
 ## License
 

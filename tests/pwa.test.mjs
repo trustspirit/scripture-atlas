@@ -108,10 +108,10 @@ test('every local file index.html names in a <link> or <script> is precached, wh
   assert.ok(preloads.length > 50 && preloads.every(f => PRECACHE.includes(f)));
   assert.equal(new Set(PRECACHE).size, PRECACHE.length, 'no duplicates');
   for (const f of PRECACHE) assert.ok(f === './' || existsSync(root + f), `${f} exists`);
-  // the pinned CDN files the page needs to open (MapLibre's script and stylesheet)
-  const pinned = named.filter(u => /^https:/.test(u));
-  assert.deepEqual([...PRECACHE_REMOTE].sort(), pinned.sort());
-  assert.equal(pinned.length, 2);
+  // nothing it needs to open comes from another server (MapLibre is in vendor/)
+  assert.deepEqual(named.filter(u => /^https:/.test(u)), []);
+  assert.equal(PRECACHE_REMOTE.length, 0);
+  for (const f of ['vendor/maplibre-gl/maplibre-gl.js', 'vendor/maplibre-gl/maplibre-gl.css']) assert.ok(PRECACHE.includes(f), `${f} precached`);
   // the text font the stylesheet names (fonts/atlas-sans.woff2, final review 2 optimization 1) is precached too
   assert.ok(PRECACHE.includes('fonts/atlas-sans.woff2'));
 });
@@ -132,9 +132,9 @@ test('sw.js routes: precached files (the font too) from the release cache, photo
   assert.equal(route(get(scope, 'navigate'), scope, list), 'shell');
   assert.equal(route(get(scope + 'data/places/levant.json'), scope, list), 'shell');
   assert.equal(route(get(scope + 'js/main.js'), scope, list), 'shell');
-  assert.equal(route(get('https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js', 'no-cors'), scope, list), 'shell');
+  assert.equal(route(get(scope + 'vendor/maplibre-gl/maplibre-gl.js', 'no-cors'), scope, list), 'shell');
   assert.equal(route(get(scope + 'fonts/atlas-sans.woff2'), scope, list), 'shell');
-  assert.equal(route(get('https://unpkg.com/maplibre-gl@9.9.9/dist/maplibre-gl.js'), scope, list), null, 'only the pinned build');
+  assert.equal(route(get('https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js'), scope, list), null, 'nothing from a CDN');
   // same origin but not precached (another project under a root scope, screenshots, og.png): not touched
   assert.equal(route(get(scope + 'og.png'), scope, list), null);
   assert.equal(route(get('https://example.org/other-project/app.js'), scope, list), null);

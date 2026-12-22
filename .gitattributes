@@ -1,0 +1,2 @@
+# kept byte for byte as published (tests/vendor.test.mjs checks the sums)
+vendor/** -text linguist-vendored

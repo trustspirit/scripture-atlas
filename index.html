@@ -30,7 +30,7 @@
   <meta name="twitter:description" content="성경과 몰몬경의 장소와 여정을 지도 위에서 따라가 보는 경전 지도입니다.">
   <meta name="twitter:image" content="https://trustspirit.github.io/scripture-atlas/og.png">
   <meta name="twitter:image:alt" content="경전 지도 — 지중해 지도 위에 그린 바울의 2차 선교 여행 경로">
-  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.css">
+  <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
   <link rel="stylesheet" href="css/frame.css">
   <link rel="stylesheet" href="css/topbar.css">
   <link rel="stylesheet" href="css/map.css">
@@ -46,7 +46,7 @@
   <link rel="stylesheet" href="css/guide.css">
   <link rel="stylesheet" href="css/pwa.css">
   <!-- defer: the page (its notice below) is drawn before the library is in; it still runs before js/main.js -->
-  <script defer src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js"></script>
+  <script defer src="vendor/maplibre-gl/maplibre-gl.js"></script>
   <!-- Every module js/main.js imports, fetched in parallel rather than one import level at a time
        (kept in step with the imports by tests/preload.test.mjs). The F2 / F3 / F4 / F5 views (the person view,
        the temple layer and card, the journey metrics, the first-visit guide) are imported on first use instead, and not listed:

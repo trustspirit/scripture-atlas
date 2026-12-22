@@ -1,8 +1,8 @@
 // The service worker's precache list and version, derived from index.html so the two cannot drift:
 // every local file the page names in a <link> or <script> (stylesheet, entry module, the modulepreload
 // and data preload lists kept in step with the code by tests/preload.test.mjs, icons, manifest, the
-// service-worker bootstrap), the manifest's icons, and the version-pinned CDN files the page loads
-// (MapLibre from unpkg), the files the stylesheets name (cssFiles: the text font, fonts/atlas-sans.woff2), and the data fetched only on demand
+// service-worker bootstrap, MapLibre in vendor/), the manifest's icons, any version-pinned CDN file the page loads
+// (none now: tests/vendor.test.mjs), the files the stylesheets name (cssFiles: the text font, fonts/atlas-sans.woff2), and the data fetched only on demand
 // (LAZY_DATA_DIRS: the era overlay, Task 32; LAZY_FILES: the source files that fill in a card's detail,
 // final review I1; KINGS_FILE: the 「그때의 왕과 선지자」 strip, F1; METRICS_FILE: journey distance and elevation,
 // F2, ~125 KB; TEMPLES_FILE: the temple layer, F4, ~165 KB;
