@@ -260,6 +260,24 @@ test('the app', { concurrency: 2, timeout: 240000 }, async (t) => {
       assert.deepEqual(problems, []);
       await close();
     }),
+    t.test('playing: a stop with a long text is held no longer than the others, until the menu says so', async () => {
+      const { page, problems, close } = await open('#journey=paul-journey-2&stop=4');
+      await started(page);
+      const at = (n) => page.waitForFunction((x) => document.querySelector('.now__num').textContent === `${x}/19`, n);
+      await page.locator('.pl-play').click();
+      await at(5); // 드로아: its text alone takes 12 s to read
+      const t0 = Date.now();
+      await at(6);
+      assert.ok(Date.now() - t0 < 8000, `${Date.now() - t0} ms on it`);
+      await page.locator('.layers__btn').click();
+      assert.equal(await page.locator('#dwell-toggle').isChecked(), false);
+      await page.locator('label[for="dwell-toggle"]').click();
+      await page.reload();
+      await started(page);
+      assert.equal(await page.locator('#dwell-toggle').isChecked(), true, 'remembered');
+      assert.deepEqual(problems, []);
+      await close();
+    }),
     t.test('a stop’s link over its open journey: at that stop, not playing', async () => {
       const { page, problems, close } = await open('#journey=paul-journey-2');
       await started(page);

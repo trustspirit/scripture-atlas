@@ -45,6 +45,8 @@ The 성전 switch in the layers panel shows today's dedicated temples (those clo
 
 Key people of the scriptures and Church history have a person view: choose one in the 인물 tab (grouped by collection, in time order), search a name (「인물」 results), or tap a name in an event's text. Every person is written once, in `data/people.json`; the 후기의 선지자 (`data/prophets.json`) and 여성들의 이야기 (`data/women.json`) lists only point at people (`personId`) and hold what belongs to the list (a President's number, presidency and birthplace). Old `prophet-…` / `woman-…` ids still open the person (`MERGED_IDS.person` in js/core/hash.js). Their card lists all their events in time order (see [Dates and order](#dates-and-order)), which you can step through like a journey; the events show as numbered marks on the map, and Book of Mormon events in the New World show on the schematic. The person view shows every event whatever the era and year filters are, and the filters come back when it closes. `#person=<id>` links to a person.
 
+Playing a journey holds every stop for the same 1.8 seconds after the way there is drawn, to show the whole of it. 글이 길수록 오래 머무르기, in the same menu (지도 설정·기호), holds each for as long as its text takes to read instead (`stayMs` in js/core/journey.js).
+
 ## Dates and order
 
 `js/core/chrono.js` is the one rule for when an event happened and what comes first; the journey lists, place cards, person views, the 인물 tab and the year filter all use it, so lists such as `eventIds` need not be kept sorted.

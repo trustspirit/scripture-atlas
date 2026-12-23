@@ -149,6 +149,23 @@ function templeSection({ store, templesDoc }) {
   return [el('p', { class: 'layers__h', text: '성전' }), toggle, note];
 }
 
+/** 「여정 재생」: whether playing stays on a stop for as long as its text takes to read (js/ui/player.js). */
+function playSection({ store }) {
+  const { act } = store;
+  const box = el('input', { type: 'checkbox', class: 'layers__cb', id: 'dwell-toggle' });
+  const toggle = el('label', { class: 'layers__chk', for: 'dwell-toggle' }, [box, el('span', { text: '글이 길수록 오래 머무르기' })]);
+  const note = el('p', { class: 'legend__note play-note' });
+  box.addEventListener('change', () => { act.setDwellByText(box.checked); saveLayerPref('dwellByText', box.checked); });
+  function render(s) {
+    box.checked = !!s.dwellByText;
+    const text = s.dwellByText ? '정거장마다 글의 첫 문장까지 읽을 만큼 머무릅니다.' : '정거장마다 똑같이 잠깐 머무르며 여정 전체를 이어 봅니다.';
+    if (note.textContent !== text) note.textContent = text;
+  }
+  store.subscribe(render);
+  render(store.get());
+  return [el('p', { class: 'layers__h', text: '여정 재생' }), toggle, note];
+}
+
 /** What is behind the button: the basemap, the overlays and what the signs on the map mean. */
 const NAME = '지도 설정·기호';
 
@@ -165,11 +182,12 @@ export function createLayers({ store, map, places, index, templesDoc = () => ({ 
   for (const ev of ['click', 'focus', 'pointerenter']) google.addEventListener(ev, refresh);
 
   const legend = el('ul', { class: 'legend', 'aria-label': '기호' }, legendRows(places).map(r => el('li', { class: 'legend__r' }, [symbolSvg(r.key, r.collection ? colors.get(r.collection) : undefined), el('span', { text: r.label })])));
-  const panel = el('div', { class: 'layers__pop', id: 'layers-panel', role: 'group', 'aria-label': '바탕 지도, 시대 경계, 성전과 기호', hidden: true }, [
+  const panel = el('div', { class: 'layers__pop', id: 'layers-panel', role: 'group', 'aria-label': '바탕 지도, 시대 경계, 성전, 여정 재생과 기호', hidden: true }, [
     el('p', { class: 'layers__h', text: '바탕 지도' }),
     el('div', { class: 'layers__seg', role: 'group', 'aria-label': '바탕 지도' }, [terrainBtn, satBtn]),
     ...eraSection({ store, map, index }),
     ...templeSection({ store, templesDoc }),
+    ...playSection({ store }),
     el('p', { class: 'layers__h', text: '기호' }),
     legend,
     el('p', { class: 'legend__note', text: '기호 크기는 사건과 정거장 수에 따릅니다. 선 색은 경전·교회 역사 구분이며, 교리와 성약은 교회 역사에 들어 있습니다.' }),

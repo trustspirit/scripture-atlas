@@ -12,7 +12,7 @@
 .layers__btn { display: flex; align-items: center; gap: 6px; height: 36px; padding: 0 10px; border: 1px solid var(--ink); background: var(--paper); font-size: 13.5px; font-weight: 600; }
 .layers__btn:hover, .layers__btn[aria-expanded="true"] { background: var(--tint); }
 .layers__pop { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; width: 268px; padding: 12px 14px 12px; background: var(--paper); border: 1px solid var(--ink);
-  outline: 1px solid var(--ink); outline-offset: 2px; }
+  outline: 1px solid var(--ink); outline-offset: 2px; max-height: calc(100dvh - 72px); overflow-y: auto; overscroll-behavior: contain; }
 .layers__h { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: var(--grey); letter-spacing: 0.2em; }
 .layers__h + .layers__seg { margin-bottom: 14px; }
 .layers__seg { display: flex; border: 1px solid var(--ink); }
@@ -32,6 +32,7 @@
 .era-key { margin: 4px 0 0; font-weight: 700; }
 .era-sw { flex: none; }
 .era-note { margin: 4px 0 14px; }
+.play-note { margin: 0 0 14px; }
 .layers__google { display: flex; align-items: center; min-height: 36px; margin-top: 8px; padding-top: 6px; border-top: 1px solid var(--hair); font-size: 13.5px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
 /* graticule ticks + cartouche (map margin furniture, js/map/chrome.js) */

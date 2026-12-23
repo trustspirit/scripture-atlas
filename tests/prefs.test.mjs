@@ -22,3 +22,8 @@ test('withLayerPref: adds one switch the reader set, keeps the others', () => {
   assert.deepEqual(JSON.parse(withLayerPref(b, 'selectedPlaceId', 'rome')), { temples: true, satellite: true });
   assert.deepEqual(JSON.parse(withLayerPref(b, 'temples', 'on')), { temples: true, satellite: true });
 });
+
+test('「글이 길수록 오래 머무르기」 is remembered with them', () => {
+  assert.deepEqual(readLayerPrefs('{"dwellByText":true}'), { dwellByText: true });
+  assert.deepEqual(JSON.parse(withLayerPref('{"temples":false}', 'dwellByText', true)), { temples: false, dwellByText: true });
+});

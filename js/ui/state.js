@@ -87,6 +87,7 @@ export function initialState(ds) {
     satellite: false,
     eras: false, // era overlay (ancient boundaries) on the map (Task 32)
     eraChoice: 'auto', // 'auto' (follow the journey / ruler) or an era id from data/overlays/eras.json
+    dwellByText: false, // autoplay stays longer on a stop with a longer text (js/core/journey.js stayMs)
     surface: 'map', // 'map' | 'schematic' (Book of Mormon text-derived schematic)
     bridge: null, // journey id while the Lehi sea crossing continues on the schematic
     playerHold: false, // open the player paused (returning over the bridge)

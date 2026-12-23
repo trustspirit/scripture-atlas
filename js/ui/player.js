@@ -1,4 +1,4 @@
-import { journeyToGeoJSON, journeySegments, legHowUnlessNoted, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames, dwellMs, stopStory, firstSentence } from '../core/journey.js';
+import { journeyToGeoJSON, journeySegments, legHowUnlessNoted, formatSteps, mergeBadges, routeKey, legDetailZoom, stripNames, stayMs, stopStory, firstSentence } from '../core/journey.js';
 import { placeCamera } from '../core/hash.js';
 import { whenText } from '../core/chrono.js';
 import {
@@ -88,7 +88,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
   let timer = 0;
   let appliedStep = -1;
   let appliedPlayer = false;
-  let toRead = ''; // what autoplay gives the time to read at this stop
+  let toRead = ''; // what autoplay gives the time to read at this stop, when the reader asks for it (stay)
   let toldStep = -1;
   let lastTravelMs = 0;
   let onSchematic = false;
@@ -119,7 +119,8 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     setPlayUi(false);
   }
 
-  // Autoplay waits for each leg's travel animation, then a short dwell, before moving on.
+  // Autoplay waits for each leg's travel animation, then a short stay, before moving on.
+  const stay = (travelMs = 0) => stayMs(toRead, travelMs, store.get().dwellByText);
   let since = 0; // when the wait at this stop began
   function schedule(ms) {
     clearTimeout(timer);
@@ -135,7 +136,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     act.nextStep();
     if (!playing) return; // something in between paused playback
     if (store.get().step >= lastStep()) pause();
-    else schedule(lastTravelMs + dwellMs(toRead, lastTravelMs));
+    else schedule(lastTravelMs + stay(lastTravelMs));
   }
 
   function play() {
@@ -143,7 +144,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     if (store.get().step >= lastStep()) act.goToStep(0, lastStep());
     playing = true;
     setPlayUi(true);
-    schedule(Math.max(FIRST_MS, dwellMs(toRead)));
+    schedule(Math.max(FIRST_MS, stay()));
   }
 
   const togglePlay = () => {
@@ -534,16 +535,24 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
 
   let lastId = null;
   let lastDetail = 0;
+  let lastByText = store.get().dwellByText;
+  /** The wait under way, measured again from when it began. */
+  function retime() {
+    if (!playing || !timer) return;
+    const was = since;
+    schedule(Math.max(0, lastTravelMs + stay(lastTravelMs) - (performance.now() - was)));
+    since = was;
+  }
   function onState(state) {
     // the stops' notes and place notes arrived (js/core/lazy.js): the current stop's text, drawn again
     if (state.detail !== lastDetail) {
       lastDetail = state.detail;
       if (journey && appliedStep >= 0 && state.selectedJourneyId === lastId) {
         renderNow(appliedStep);
-        // the wait was measured without the text that has just come: long enough to read it now
-        if (playing && timer) { const was = since; schedule(Math.max(0, lastTravelMs + dwellMs(toRead, lastTravelMs) - (performance.now() - was))); since = was; }
+        retime(); // the wait was measured without the text that has just come
       }
     }
+    if (state.dwellByText !== lastByText) { lastByText = state.dwellByText; retime(); }
     if (state.selectedJourneyId !== lastId) {
       lastId = state.selectedJourneyId;
       if (journey) close();

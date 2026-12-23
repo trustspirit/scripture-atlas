@@ -247,12 +247,18 @@ export function firstSentence(text) {
 export const DWELL_MIN = 1800;
 export const DWELL_MAX = 9000;
 /**
- * How long autoplay stays on a stop once its leg (`travelMs`) has been drawn: until its text (`text`, up since the leg
+ * How long a stop is held for its text once its leg (`travelMs`) has been drawn: until its text (`text`, up since the leg
  * set out) can have been read, at some ten characters a second after a moment to find it.
  */
 export function dwellMs(text, travelMs = 0) {
   return Math.min(DWELL_MAX, Math.max(DWELL_MIN, 800 + 100 * String(text).length - travelMs));
 }
+
+/**
+ * How long autoplay stays on a stop: the same moment on each, as playing is to see the whole way (owner 2026-12-23), or
+ * with `byText` (「글이 길수록 오래 머무르기」 in the menu) as long as its text takes to read (dwellMs).
+ */
+export const stayMs = (text, travelMs, byText) => (byText ? dwellMs(text, travelMs) : DWELL_MIN);
 
 /**
  * Combines numbered stop badges that would overlap on screen into one ("3·5·7·9", "2–9").

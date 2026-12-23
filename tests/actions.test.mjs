@@ -311,6 +311,8 @@ test('clearFilters: every collection and every year; the search stays', () => {
 test('map layers', () => {
   assert.deepEqual(A.setSatellite(base, true), { satellite: true });
   assert.deepEqual(A.setEras(base, false), { eras: false });
+  assert.equal(base.dwellByText, false, 'playing holds every stop the same moment until the reader asks');
+  assert.deepEqual(A.setDwellByText(base, true), { dwellByText: true });
   assert.deepEqual(A.setEraChoice(base, 'auto'), { eraChoice: 'auto' });
 });
 

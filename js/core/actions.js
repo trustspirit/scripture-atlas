@@ -317,6 +317,9 @@ export function setSatellite(_state, on) { return { satellite: on }; }
 export function setEras(_state, on) { return { eras: on }; }
 export function setEraChoice(_state, choice) { return { eraChoice: choice }; }
 
+/** 「글이 길수록 오래 머무르기」: autoplay stays on a stop as long as its text takes to read. */
+export function setDwellByText(_state, on) { return { dwellByText: on }; }
+
 // ---------- temples (F4) ----------
 // A temple card is a card of its own (`selectedTempleId`), never at the same time as a place card
 // (core/surface.js closes the one the other replaces). Temples are drawn only while the 「성전」 layer is on.
@@ -427,7 +430,7 @@ const ACTIONS = {
   placeFromMap, placeFromList, placeFromSearch, sectionFromSearch, focusSection, eventOnCard, placeFromLink, placeFromLandfall, closeCard,
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
   setQuery, clearQuery, showAllKinds, runExample, toggleCollection, allCollections, setYearRange, clearYearRange, clearFilters,
-  filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
+  filtersFromLink, setSatellite, setEras, setEraChoice, setDwellByText, detailArrived,
   setTemples, templeFromMap, templeFromPlace, templeFromSearch, templeFromLink, closeTemple,
   personFromSearch, personFromList, personFromCard, personFromLink, personStepTo, closePerson, journeyFromPerson,
 };
