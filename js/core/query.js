@@ -10,7 +10,7 @@
 import { compileQuery, textLevel, wordsMatch, someWord, refsMatch, keyOf } from './match.js';
 import { SAINTS_ERA } from './collections.js';
 import { isOldTemple } from './temples.js';
-import { compareEvents, inSpan } from './chrono.js';
+import { compareEvents, compareJourneys, inSpan } from './chrono.js';
 
 function push(map, key, value) {
   if (!map.has(key)) map.set(key, []);
@@ -61,7 +61,8 @@ export function buildIndex(ds) {
   for (const e of ds.events) if (e.placeId) push(eventsByPlace, e.placeId, e); // placeId null: see unplacedEvents
   // relatedPlaceIds: places an event is about but did not happen at (the eunuch's 구스, pinned at 가사)
   for (const e of ds.events) for (const id of new Set(e.relatedPlaceIds || [])) push(relatedEventsByPlace, id, e);
-  for (const j of ds.journeys) {
+  const journeys = [...ds.journeys].sort(compareJourneys(eventById)); // the lists show them in time order (core/chrono.js)
+  for (const j of journeys) {
     for (const id of new Set(j.stops.map(s => s.placeId))) push(journeysByPlace, id, j);
   }
   for (const h of ds.hymns || []) {
@@ -80,6 +81,7 @@ export function buildIndex(ds) {
     eventById,
     eventsByPlace,
     relatedEventsByPlace,
+    journeys,
     journeyById: new Map(ds.journeys.map(j => [j.id, j])),
     journeysByPlace,
     hymnById: new Map((ds.hymns || []).map(h => [h.id, h])),
@@ -299,10 +301,10 @@ export function relatedJourneys(j, journeys) {
   return journeys.filter(o => o !== j && (ids.has(o.id) || (o.related || []).includes(j.id)));
 }
 
-/** Journeys passing the collection + era filters and the search query. */
+/** Journeys passing the collection + era filters and the search query, in time order. */
 export function visibleJourneys(index, ds, state) {
   const m = compileQuery(state.query);
-  return ds.journeys.filter(j => passes(j.collection, j, state) && (!m.key || journeyMatch(index, j, m)));
+  return index.journeys.filter(j => passes(j.collection, j, state) && (!m.key || journeyMatch(index, j, m)));
 }
 
 /**

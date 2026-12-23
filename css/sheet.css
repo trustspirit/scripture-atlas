@@ -18,7 +18,8 @@
   .ldr__close { flex: none; min-width: 64px; min-height: 44px; padding: 0 16px; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .ldr__body { display: flex; flex-direction: column; flex: 1; min-height: 0; }
   html .ldr .browse { display: flex; }
-  .ldr__sch { display: flex; align-items: center; gap: 4px; flex: none; min-height: 44px; padding: 0 16px; border-bottom: 1px solid var(--rule); font-size: 14.5px; font-weight: 700;
+  .ldr__links { display: flex; flex: none; border-bottom: 1px solid var(--rule); }
+  .ldr__sch { display: flex; align-items: center; gap: 4px; flex: 1 1 auto; min-height: 44px; padding: 0 12px 0 16px; font-size: 14.5px; font-weight: 700;
     text-decoration: underline; text-underline-offset: 3px; text-align: left; }
   html[data-surface="schematic"] .ldr__sch { display: none; }
   .ldr__sch--head { display: none; }
@@ -27,8 +28,8 @@
     /* held sideways: the chips are one scrolling line and 몰몬경 개략도 joins the head row, so the list keeps
        ~250 of the 340px */
     .ldr .filters { flex-wrap: nowrap; overflow-x: auto; padding: 0 16px; }
-    .ldr .browse > .ldr__sch { display: none; }
-    .ldr__sch--head { display: flex; border-bottom: 0; padding: 0 12px; }
+    .ldr__links .ldr__sch { display: none; }
+    .ldr__sch--head { display: flex; flex: none; padding: 0 12px; }
     html[data-surface="schematic"] .ldr__sch--head { display: none; }
   }
 

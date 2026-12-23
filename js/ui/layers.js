@@ -102,7 +102,7 @@ function eraSection({ store, map, index }) {
         // the copy fits the state: with a journey open, it is that journey's years that no era covers (finding 14)
         note.textContent = s.selectedJourneyId && index.journeyById.has(s.selectedJourneyId)
           ? '이 여정의 연대에 맞는 경계가 아직 없습니다. 위에서 시대를 고르면 그 시대의 경계를 겹쳐 봅니다.'
-          : '지금 연대에는 맞는 경계가 없습니다. 여정을 고르거나 눈금자 양끝을 끌어 시대를 좁히거나, 위에서 시대를 고르세요.';
+          : '지금 연대에는 맞는 경계가 없습니다. 여정을 고르거나 눈금자에서 시대를 좁히거나, 위에서 시대를 고르세요.';
       }
     }
     const drawn = `${era}|${s.satellite}`;
@@ -149,9 +149,12 @@ function templeSection({ store, templesDoc }) {
   return [el('p', { class: 'layers__h', text: '성전' }), toggle, note];
 }
 
+/** What is behind the button: the basemap, the overlays and what the signs on the map mean. */
+const NAME = '지도 설정·기호';
+
 export function createLayers({ store, map, places, index, templesDoc = () => ({ status: 'idle', data: null }), colors = new Map() }) {
   const { act } = store;
-  const label = el('span', { class: 'layers__t' });
+  const label = el('span', { class: 'layers__t', text: NAME });
   const btn = el('button', { class: 'layers__btn', type: 'button', 'aria-expanded': 'false', 'aria-controls': 'layers-panel' }, [LAYERS_ICON(), label]);
   const terrainBtn = el('button', { class: 'layers__opt', type: 'button', 'data-sat': 'false', text: '지형' });
   const satBtn = el('button', { class: 'layers__opt', type: 'button', 'data-sat': 'true', text: '위성' });
@@ -188,9 +191,10 @@ export function createLayers({ store, map, places, index, templesDoc = () => ({ 
   const render = (s) => {
     terrainBtn.setAttribute('aria-pressed', String(!s.satellite));
     satBtn.setAttribute('aria-pressed', String(s.satellite));
-    label.textContent = s.satellite ? '위성' : '지형';
     document.documentElement.toggleAttribute('data-sat', !!s.satellite); // map chrome reads on imagery
-    btn.setAttribute('aria-label', `바탕 지도와 기호 (지금 ${s.satellite ? '위성' : '지형'})`);
+    const name = `${NAME} (지금 ${s.satellite ? '위성' : '지형'})`;
+    btn.setAttribute('aria-label', name);
+    btn.title = name; // tablets and phones show the sign alone
     root.hidden = s.surface === 'schematic';
     if (root.hidden) open(false);
   };

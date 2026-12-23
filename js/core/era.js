@@ -139,6 +139,15 @@ export function fractionsFromRange(range) {
   return [Number.isFinite(a) ? yearToFraction(a) : 0, Number.isFinite(b) ? yearToFraction(b) : 1];
 }
 
+/** The year range of an era band (ERAS), as its two ends dragged there would give it. */
+export const eraRange = (era) => rangeFromFractions(yearToFraction(era.a), yearToFraction(era.b));
+
+/** `range` (the store's yearRange) is exactly this era's. */
+export function isEraRange(era, range) {
+  const own = eraRange(era);
+  return !!range && !!own && own[0] === range[0] && own[1] === range[1];
+}
+
 /** Year span covered by each collection's dated events/journeys (and 「성도들」 chapters, in 교회 역사): {id: [min, max]}. */
 export function collectionSpans(ds) {
   const spans = {};

@@ -30,8 +30,12 @@
 .search__clear:hover { background: var(--tint); }
 #topbar.has-query .search__kbd { display: none; }
 /* phones only: 「목록」 and the list drawer (js/ui/listdrawer.js) */
-.list-btn, .ldr, .ldr-scrim, .ldr__sch { display: none; }
+.list-btn, .ldr, .ldr-scrim, .ldr__sch, .ldr__links { display: none; }
 .top__r { display: flex; align-items: center; gap: 12px; margin-left: auto; flex: none; }
+
+/* 「지도로 건너뛰기」: the first stop of Tab, off the top until it has the focus */
+.skip { position: absolute; left: 12px; top: 10px; z-index: 30; padding: 0 14px; min-height: 40px; background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 700; transform: translateY(-80px); }
+.skip:focus { transform: none; outline: 2px solid var(--paper); outline-offset: -4px; }
 
 /* ---------- tablets (601–1024px) ---------- */
 @media (min-width: 601px) and (max-width: 1024px) and (min-height: 501px), (min-width: 601px) and (max-width: 1024px) and (pointer: fine), (min-width: 601px) and (max-width: 1024px) and (pointer: none) {
@@ -52,7 +56,7 @@
   .list-btn__ic { flex: none; }
   .brand .mark { width: 26px; height: 26px; }
   .brand__title { font-size: 17px; margin-left: 8px; }
-  .brand__sub, .modes--top, .top__r { display: none; }
+  .brand__sub, .modes--top, .top__r, .skip { display: none; }
   .search { margin: 0; height: 36px; padding: 0 10px; max-width: none; }
   .search__kbd { display: none; }
   .search__input { font-size: 16px; } /* no zoom on focus (iOS) */

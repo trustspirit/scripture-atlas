@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { graticuleStep, tickValues, formatLon, formatLat, metersPerPixel, niceScale, formatKm } from '../js/core/graticule.js';
+import { graticuleStep, tickValues, formatLon, formatLat, metersPerPixel, niceScale, formatKm, labelFree } from '../js/core/graticule.js';
 
 test('tick step by zoom and tick values', () => {
   assert.deepEqual([1.6, 3, 4, 6, 9].map(graticuleStep), [20, 10, 5, 2, 1]);
@@ -30,4 +30,14 @@ test('scale bar: true metres per pixel and a round length', () => {
   assert.equal(formatKm(500), '500 km');
   assert.equal(formatKm(1000), '1,000 km');
   assert.equal(formatKm(0.5), '500 m');
+});
+
+test('a tick label gives way where a control, the scale or the credits stand', () => {
+  const zoom = { left: 1300, top: 70, right: 1340, bottom: 150 };
+  assert.equal(labelFree('r', 1360, 145, '40°N', [zoom]), false, 'over the − button');
+  assert.equal(labelFree('r', 1360, 300, '35°N', [zoom]), true);
+  assert.equal(labelFree('l', 0, 145, '40°N', [zoom]), true, 'the same degree at the other edge');
+  const credits = { left: 600, top: 700, right: 1350, bottom: 740 };
+  assert.equal(labelFree('b', 700, 745, '30°E', [credits]), false);
+  assert.equal(labelFree('t', 700, 60, '30°E', [credits]), true);
 });

@@ -11,8 +11,9 @@ import { renderBrowse } from './ui/browse.js';
 import { renderRuler } from './ui/ruler.js';
 import { renderDetail, drawerBar } from './ui/detail.js';
 import { renderPlayer } from './ui/player.js';
-import { applyLayout, mountResponsive, mapPadding, snapFramer } from './ui/layout.js';
-import { freeCamera, HOME_VIEW } from './core/padding.js';
+import { applyLayout, mountResponsive, mapPadding, snapFramer, homeBounds, firstTab } from './ui/layout.js';
+import { mountSearchMap } from './ui/searchmap.js';
+import { freeCamera } from './core/padding.js';
 import { getSheet, setSheet, mountSheet } from './ui/sheet.js';
 import { isMobile, onMobileChange } from './env.js';
 import { mountFocusKeeper } from './ui/focus.js';
@@ -108,8 +109,8 @@ async function boot() {
   try { introSeen = localStorage.getItem(INTRO_KEY) === '1'; } catch { /* private mode */ }
   const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && !fromHash.selectedTempleId && !fromHash.selectedPersonId && fromHash.surface !== 'schematic';
   const store = createStore(
-    // the 「지형」 menu's switches start as the reader last set them (js/ui/prefs.js); a #temple= link turns 성전 on
-    { ...initialState(ds), ...loadLayerPrefs(), ...fromHash, intro, view: fromHash.selectedPlaceId && !fromHash.selectedJourneyId ? 'places' : 'journeys' },
+    // the 「지도 설정·기호」 menu's switches start as the reader last set them (js/ui/prefs.js); a #temple= link turns 성전 on
+    { ...initialState(ds), ...loadLayerPrefs(), ...fromHash, intro, view: firstTab(fromHash) },
     { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
   );
   const { act } = store;
@@ -227,6 +228,11 @@ async function boot() {
   };
   const top = renderTopbar($('topbar'), ds, index, store, { onSearchKey: (e) => !!browse && browse.searchKey(e), people, searchDocs });
   const { layersSlot } = top;
+  // by key: past the top bar and the list, to the map (or the plate) — seen while it has the focus
+  $('topbar').prepend(el('button', { class: 'skip', type: 'button', text: '지도로 건너뛰기', onclick: () => {
+    const to = store.get().surface === 'schematic' ? $('schematic').querySelector('button, [tabindex="0"]') : map.getCanvas();
+    if (to) to.focus();
+  } }));
   // Phones: the list (tabs, filters, lists, search results) is a drawer from the left over the full map.
   const listDrawer = mountListDrawer({
     stage: $('stage'), topbar: $('topbar'), button: top.listBtn, search: top.search, store,
@@ -246,7 +252,7 @@ async function boot() {
     map, place: jerusalem && jerusalem.coord, onToggle: back.sync, onOpen: () => { if (kings && kings.isOpen()) kings.close(); },
     fallback: () => (isMobile() ? top.listBtn : $('topbar').querySelector('.search__input')),
   });
-  // wide screens: 「사용법」 in the top bar, left of 「지형」, always there (the start panel's link goes with the panel)
+  // wide screens: 「사용법」 in the top bar, left of 「지도 설정·기호」, always there (the start panel's link goes with the panel)
   top.howtoSlot.append(howto.link('top__howto', { label: '사용법' }));
   kings = kingsLayer(() => {
     if (kings && kings.isOpen() && howto.layer.isOpen()) howto.layer.close({ reason: 'skip' });
@@ -265,11 +271,11 @@ async function boot() {
     // the list part of the index moves into the drawer on phones, back above the journey detail elsewhere
     const browseEl = $('index').querySelector('.browse');
     const jdEl = $('index').querySelector('.jd');
-    if (sch) {
-      browseEl.insertBefore(schRowEl('ldr__sch'), browseEl.querySelector('.list'));
-    }
-    // F5 phones: 「사용법 다시 보기」 under it in the menu list; the list closes first and stays closed after
-    browseEl.insertBefore(howto.link('ldr__howto', { arrow: true, before: () => listDrawer.close({ restore: false }) }), browseEl.querySelector('.list'));
+    // phones: one row over the list, 「몰몬경 개략도」 and (F5) 「사용법 다시 보기」 — for that the list closes first and stays closed
+    browseEl.insertBefore(el('div', { class: 'ldr__links' }, [
+      sch ? schRowEl('ldr__sch') : null,
+      howto.link('ldr__howto', { arrow: true, before: () => listDrawer.close({ restore: false }) }),
+    ]), browseEl.querySelector('.abc'));
     // (moved into the drawer, the list is drawn even behind an open journey: draw it now, not at the next change)
     // on phones #index holds only the journey detail; the drawer is the list
     const placeList = () => {
@@ -345,6 +351,14 @@ async function boot() {
   }
   store.subscribe(renderMap);
   renderMap(store.get());
+  mountSearchMap({
+    store, map,
+    // what the search put on the map: its places, and its temples while their layer is on
+    coordsFor: (s) => [
+      ...placesFor(s).mapped.map(p => p.coord),
+      ...(s.temples ? (answersFor(s) || { rows: [] }).rows.filter(r => r.type === 'temple').map(r => r.coord) : []),
+    ],
+  });
   let lastSelected;
   let lastSat = false;
   store.subscribe((state) => {
@@ -632,7 +646,12 @@ async function boot() {
     }
     if (s.selectedPlaceId && placeCamera(index.placeById.get(s.selectedPlaceId))) { showLinkedPlace(s.selectedPlaceId, 0); return; }
     if (s.selectedPlaceId) return;
-    map.fitBounds(HOME_VIEW, { padding: mapPadding(16), duration: 0 });
+    // (on phones the sheet may still be at the height it starts from, half the screen: framed again once it has settled)
+    const since = performance.now();
+    snapFramer()(() => map.fitBounds(homeBounds(), { padding: mapPadding(16), duration: 0 }), () => {
+      const now = store.get();
+      return performance.now() - since < 2000 && !now.selectedPlaceId && !now.selectedJourneyId && !now.selectedPersonId && !now.selectedTempleId;
+    });
   });
 
   // The list boxes' text (후기의 선지자, 여성들의 이야기) once the first frame is drawn; their rows and counts

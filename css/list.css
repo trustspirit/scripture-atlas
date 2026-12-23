@@ -14,6 +14,8 @@
 .sr__hid { margin: 0; padding: 12px 24px 16px; font-size: 14px; line-height: 1.6; color: var(--grey); }
 .sr__all { font: inherit; font-weight: 700; color: var(--ink); border-bottom: 1px solid var(--ink); }
 .sr__none .sr__hid { padding: 4px 20px 16px; }
+.sr__hid--top { padding: 8px 24px; border-bottom: 1px solid var(--hair); }
+.empty .sr__all { margin-top: 8px; font-size: 14px; }
 .badge { align-self: start; margin-top: 2px; padding: 0 5px; font-size: 11.5px; font-weight: 700; line-height: 18px; white-space: nowrap; border: 1px solid var(--ink); }
 .badge--place { border-color: var(--c); box-shadow: inset 3px 0 0 var(--c); padding-left: 7px; }
 .badge--journey { background: var(--ink); color: var(--paper); }
@@ -54,6 +56,11 @@ html[data-journey][data-search] .jd { display: none; }
 .chip:hover { text-decoration: underline; text-underline-offset: 3px; }
 .chip[aria-pressed="false"] { color: var(--grey-2); font-weight: 500; text-decoration: line-through; text-decoration-thickness: 1px; }
 .chip[aria-pressed="false"] .chip__sw { background: var(--paper); box-shadow: inset 0 0 0 1px var(--grey-2); }
+/* the 장소 list by letter (js/ui/browse/letters.js) */
+.abc { display: flex; flex: none; overflow-x: auto; padding: 0 8px; border-bottom: 1px solid var(--rule); scrollbar-width: none; }
+.abc__b { flex: 1 0 24px; min-height: 32px; font-size: 13px; font-weight: 600; text-align: center; color: var(--grey); }
+.abc__b:hover { background: var(--tint); color: var(--ink); }
+.abc__b:focus-visible { outline-offset: -2px; }
 .chip-all { min-height: 32px; padding: 0; font-size: 13px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
 .list { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
@@ -174,6 +181,8 @@ html[data-player][data-search] .rail { display: none; }
   .ldr .sr__ex .start__ex { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; justify-content: center; padding: 0 4px; margin: 0; }
   .modes--drawer { flex: 1; gap: 22px; }
   .modes--drawer .modes__btn { min-height: 44px; padding-top: 3px; }
+  /* a 320px phone: the three tabs and 「닫기」 stay inside the drawer */
+  @media (max-width: 359px) { .modes--drawer { gap: 10px; } .ldr .ldr__close { min-width: 0; padding: 0 12px; } }
   .ldr .filters { flex-wrap: wrap; overflow: visible; padding: 4px 16px 6px; }
   /* every tap target in the drawer is at least 44px (a pick closes the drawer, so a near miss costs a reopen) */
   .ldr .chip, .ldr .chip-all, .ldr .grp__link, .ldr .grp--toggle, .ldr .feat__b, .ldr .start__all { min-height: 44px; }
@@ -188,6 +197,7 @@ html[data-player][data-search] .rail { display: none; }
 
   .filters { flex-wrap: nowrap; overflow-x: auto; padding: 4px 16px; scrollbar-width: none; }
   .chip, .chip-all { flex: none; min-height: 40px; }
+  .abc__b { flex-basis: 34px; min-height: 44px; font-size: 14px; }
   .item, .sr__r { padding: 9px 16px; }
   .grp, .sr__h { padding: 12px 16px 6px; }
   .sr__kb { display: none; }
@@ -211,6 +221,6 @@ html[data-player][data-search] .rail { display: none; }
   .ldr .yr-note__reset { min-height: 44px; padding: 0 8px; }
 }
 /* a search in use: on a phone the ways to the schematic and the guide give their rows to the results */
-html[data-search] .ldr .browse > .ldr__sch, html[data-search] .ldr .ldr__howto { display: none; }
+html[data-search] .ldr .ldr__links { display: none; }
 /* a control reached by key is not left under the section strip that sticks to the top */
 .jd, .drawer__card { scroll-padding-top: 56px; }

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { padFromRects, freeCamera, NO_PADDING } from '../js/core/padding.js';
+import { padFromRects, freeCamera, NO_PADDING, homeView, outOfView } from '../js/core/padding.js';
 
 // A 390×844 phone: the map fills the screen under a 50px top bar overlay and a half sheet (422px).
 const MAP = { left: 0, top: 0, right: 390, bottom: 844, width: 390, height: 844 };
@@ -71,4 +71,26 @@ test('every easeTo / flyTo in js/ passes padding only through freeCamera', async
     }
   }
   assert.ok(calls >= 10, `only ${calls} camera calls found`);
+});
+
+test('homeView: a tall screen opens nearer, on the lands where the places are', () => {
+  const wide = homeView(1088, 714);
+  const tall = homeView(390, 677);
+  const width = ([[w], [e]]) => e - w;
+  assert.ok(width(tall) < width(wide) / 2, 'fitted to its width, the wide view is mostly desert on a phone');
+  for (const [lng, lat] of [[35.2, 31.8], [36.2, 36.2], [33.9, 28.5], [31.2, 29.9]]) {
+    const [[w, s], [e, n]] = tall;
+    assert.ok(lng > w && lng < e && lat > s && lat < n, `${lng},${lat}`);
+  }
+  assert.deepEqual(homeView(0, 0), wide, 'a map with no size yet');
+});
+
+test('outOfView: the results\' own box when none of them is on screen, else nothing to do', () => {
+  const view = [[20, 27], [48, 42]];
+  const palmyra = [-77.23, 43.06], grove = [-77.24, 43.04], jerusalem = [35.2, 31.8];
+  assert.deepEqual(outOfView([palmyra, grove], view), [[-77.24, 43.04], [-77.23, 43.06]]);
+  assert.equal(outOfView([palmyra, jerusalem], view), null);
+  assert.equal(outOfView([], view), null);
+  // the map turned past the antimeridian says 380 for 20
+  assert.equal(outOfView([jerusalem], [[380, 27], [408, 42]]), null);
 });

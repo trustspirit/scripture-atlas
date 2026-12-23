@@ -1,4 +1,4 @@
-// The 「지형」 menu's switches the reader set (바탕 지도, 옛 경계 and its era, 성전), remembered between visits.
+// The 「지도 설정·기호」 menu's switches the reader set (바탕 지도, 옛 경계 and its era, 성전), remembered between visits.
 // Pure: parsing what was stored and adding one choice to it; js/ui/prefs.js reads and writes the storage.
 
 export const LAYER_PREFS_KEY = 'scripture-atlas.layers.v1';

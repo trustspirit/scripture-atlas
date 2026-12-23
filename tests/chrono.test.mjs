@@ -178,3 +178,23 @@ test('on disk: Church history events of one year on one list all have a day (seq
     }
   }
 });
+
+test('on disk: the journeys of each list stand in time order, the undated ones in their period', () => {
+  const st = { collections: new Set(ds.collections.map(c => c.id)), yearRange: null, query: '' };
+  const all = visibleJourneys(index, ds, st);
+  assert.equal(all.length, ds.journeys.length);
+  for (const c of ds.collections) {
+    const starts = all.filter(j => j.collection === c.id && whenText(j) !== '연대 미상').map(j => spanOf(j)[0]);
+    assert.deepEqual(starts, [...starts].sort((a, b) => a - b), c.id);
+  }
+  const ids = all.map(j => j.id);
+  // within the one period of the Judges, the order the text tells them in: 사사기, 룻기, 사무엘상
+  const judges = ['ot-gideon', 'ot-ruth', 'ot-ark-journey', 'ot-samuel-circuit'];
+  assert.deepEqual(ids.filter(id => judges.includes(id)), judges);
+  // one of no known date is not set among those that have theirs
+  assert.ok(ids.includes('paul-to-rome') && ids.indexOf('nt-seven-churches') > ids.indexOf('paul-to-rome'), 'after Paul, before the century is out');
+  // a place's card lists its journeys the same way
+  const card = placeItems(index, 'jerusalem', st).journeys.map(j => ids.indexOf(j.id));
+  assert.ok(card.length > 5);
+  assert.deepEqual(card, [...card].sort((a, b) => a - b));
+});

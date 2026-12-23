@@ -20,7 +20,7 @@ import { createStore, initialState } from '../js/ui/state.js';
 import { parseHash, hashFor, linkFilters } from '../js/core/hash.js';
 import { stateFromHash } from '../js/ui/surface.js';
 import { snapOf, depthOf, sameSnap, planHistory, clampBack, BASE_SNAP, closesStacked } from '../js/core/backstack.js';
-import { layoutOf } from '../js/ui/layout.js';
+import { layoutOf, tabOf, firstTab } from '../js/ui/layout.js';
 import { isSchematicJourney, isSchematicPlace } from '../js/core/schematic.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -129,6 +129,10 @@ test('mergeMarks: badges that would overlap on screen become one, the event show
   assert.equal(front.name, 'b');
   assert.ok(!('x' in front) && !('members' in front));
   assert.deepEqual(merged.find(m => m.placeId === 'c').label, '6');
+  // the name beside each: of the event shown, its own place; of the others, how many places the badge stands for
+  assert.equal(front.title, 'b');
+  const others = mergeMarks([at('a', 100, 100, [0]), at('b', 104, 100, [1]), at('c', 300, 300, [5], 'cur')]);
+  assert.deepEqual(others.map(m => m.title), ['a 외 1곳', 'c']);
   // apart, nothing changes
   assert.equal(mergeMarks([at('a', 0, 0, [0]), at('b', 200, 0, [1])]).length, 2);
   // Jesus Christ's 67 events, all at one point (fully zoomed out): one badge holding every mapped step
@@ -212,7 +216,7 @@ test('actions: a person from the search, a card, a link; stepping; closing', () 
   assert.deepEqual(A.personFromCard({ ...base, selectedPlaceId: 'sinai' }, 'moses'), { ...at, stacked: 1 });
   assert.deepEqual(A.personFromCard({ ...base, selectedPersonId: 'aaron', stacked: 1 }, 'moses'), { ...at, stacked: 2 });
   assert.deepEqual(A.journeyFromPerson({ ...base, selectedPersonId: 'moses' }, 'ot-exodus'), { selectedJourneyId: 'ot-exodus', step: 0, player: false, view: 'journeys', stacked: 1 });
-  assert.deepEqual(A.personFromLink(base, 'moses'), at);
+  assert.deepEqual(A.personFromLink(base, 'moses'), { ...at, view: 'people' }, 'closed, it leaves the reader on the people');
   assert.deepEqual(A.personStepTo(base, 9, 4, 'sinai'), { personStep: 4 });
   assert.deepEqual(A.personStepTo(base, -2, 4, 'sinai'), { personStep: 0 });
   // a place card left open follows the step (an event with no place closes it)
@@ -277,7 +281,7 @@ test('rules: the filters are set aside while a person is open and come back when
   act.closePerson();
   assert.deepEqual([[...get().collections], get().yearRange], [['history'], [1820, 1850]]);
   act.personFromSearch('moses');
-  act.toggleCollection('ot');
+  act.toggleCollection('ot', ALL);
   act.setYearRange([-1500, -1200]);
   act.restoreHistory(BASE_SNAP, { placeId: null, journeyId: null, bridge: null });
   assert.deepEqual([[...get().collections], get().yearRange, get().personFilters], [['history'], [1820, 1850], null]);
@@ -553,4 +557,26 @@ test('a person open: the 성전 layer keeps only the temples of their places and
   // Brigham Young dedicated St. George (1877); Salt Lake (1893) came after him
   assert.deepEqual(of('brigham-young'), ['st-george-utah']);
   assert.equal(personTempleScope([]).year, null);
+});
+
+test('tabOf: the tab says what the index shows — what is open there, a search\'s kind, or the list', () => {
+  const at = (over) => ({ ...initialState(ds), ...over });
+  assert.equal(tabOf(at({ view: 'places' })), 'places');
+  assert.equal(tabOf(at({ view: 'journeys', selectedPersonId: 'moses' })), 'people');
+  assert.equal(tabOf(at({ view: 'places', selectedJourneyId: 'j' })), 'journeys');
+  assert.equal(tabOf(at({ intro: true })), null, 'the start panel is no tab\'s list');
+  // a search lists every kind until one is picked, over an open journey too
+  assert.equal(tabOf(at({ query: '바울', queryLive: true })), null);
+  assert.equal(tabOf(at({ query: '바울', queryLive: true, queryKind: 'people' })), 'people');
+  assert.equal(tabOf(at({ query: '바울', queryLive: true, selectedJourneyId: 'j' })), null);
+  // picked: the text stays in the box, the journey is what shows
+  assert.equal(tabOf(at({ query: '바울', selectedJourneyId: 'j', queryKind: 'people' })), 'journeys');
+});
+
+test('firstTab: a link opens the tab of what it names', () => {
+  assert.equal(firstTab({ selectedPersonId: 'paul' }), 'people');
+  assert.equal(firstTab({ selectedPersonId: 'paul', selectedPlaceId: 'rome' }), 'people');
+  assert.equal(firstTab({ selectedPlaceId: 'rome' }), 'places');
+  assert.equal(firstTab({ selectedPlaceId: 'rome', selectedJourneyId: 'j' }), 'journeys');
+  assert.equal(firstTab({}), 'journeys');
 });

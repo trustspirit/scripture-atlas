@@ -83,9 +83,32 @@ const keyOf = (e) => {
  * go by `seq`, the part × 1000 + row of the Church's harmony. Equal events keep the order they were given.
  */
 export function compareEvents(a, b) {
-  const [ka, kb] = [keyOf(a), keyOf(b)];
+  return compareKeys(keyOf(a), keyOf(b));
+}
+const compareKeys = (ka, kb) => {
   for (let i = 0; i < ka.length; i++) if (ka[i] !== kb[i]) return ka[i] < kb[i] ? -1 : 1;
   return 0;
+};
+
+/**
+ * Time order for journeys: by the year (or period) one begins, then by where its account begins — the first event or
+ * reference among its stops — as compareEvents does. One shown as 「연대 미상」 (a period with no name) stands at the end
+ * of the years it may lie in, not among journeys whose dates are known. `eventById`: the events its stops name.
+ */
+export function compareJourneys(eventById) {
+  const order = new Map();
+  const key = (j) => {
+    let k = order.get(j);
+    if (!k) {
+      const span = spanOf(j);
+      const p = periodOf(j);
+      const stop = j.stops.find(s => eventById.has(s.eventId) || (s.refs || []).length);
+      const at = stop && (eventById.get(stop.eventId) || { refs: stop.refs, collection: j.collection });
+      order.set(j, k = [!span ? Infinity : p && !p.label ? span[1] : span[0], ...(at ? keyOf(at).slice(1) : [Infinity, 0])]);
+    }
+    return k;
+  };
+  return (a, b) => compareKeys(key(a), key(b));
 }
 
 /** Data errors in an item's `period`, `seq` and `at`. */

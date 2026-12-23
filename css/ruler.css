@@ -14,10 +14,14 @@ html[data-player] #ruler { display: none; }
 .yr-note { display: flex; align-items: center; gap: 8px; margin: 0; padding: 6px 24px; border-bottom: 1px solid var(--rule); font-size: 13.5px; font-weight: 700; background: var(--paper); }
 .yr-note__k { font-size: 12px; font-weight: 600; color: var(--grey); letter-spacing: 0.3em; }
 .yr-note__reset { margin-left: auto; min-height: 32px; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+#ruler.has-range .r-hint { display: none; } /* 「전체 기간」 stands there */
 .r-scroll { position: relative; min-width: 0; }
 .r-body { --bars-top: 40px; position: absolute; inset: 12px 26px 0 26px; }
 .r-eras { position: absolute; left: 0; right: 0; top: 0; height: 30px; border-right: 1px solid var(--rule); }
 .r-era { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--rule); white-space: nowrap; overflow: hidden; }
+button.r-era { display: flex; align-items: flex-start; cursor: pointer; }
+button.r-era:hover .r-era__n { text-decoration: underline; text-underline-offset: 3px; }
+button.r-era[aria-pressed="true"] .r-era__n { margin-left: 3px; padding: 1px 4px; background: var(--ink); color: var(--paper); }
 .r-era__n { display: block; padding: 1px 0 0 5px; font-size: 12.5px; font-weight: 700; letter-spacing: 0.04em; line-height: 1.4; }
 .r-era::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 .r-era--a::after { background: var(--ink); }
@@ -72,17 +76,18 @@ html[data-player] #ruler { display: none; }
   /* a narrowed range: a narrow label column comes back with the range and 「전체 기간」 (UX 3) */
   #ruler.has-range { grid-template-columns: 128px 1fr; }
   #ruler.has-range .r-label { display: flex; padding: 12px 8px 8px 16px; }
-  #ruler.has-range .r-hint { display: none; }
   #ruler.has-range .r-range { font-size: 13.5px; line-height: 1.35; }
   #ruler.has-range .r-reset { min-height: 44px; }
 }
 
 /* ---------- phones (≤ 600px, or ≤ 500px tall by touch) ---------- */
 @media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {
-  .r-label { display: none; }
-  /* a narrowed range: one line above the ruler, 「BC 1313 – 오늘날 · 전체 기간」 (UX 3) */
-  #ruler.has-range .r-label { display: flex; flex-direction: row; align-items: center; gap: 10px; min-height: 44px; padding: 0 8px 0 16px; border-bottom: 1px solid var(--hair); }
-  #ruler.has-range .r-hint { display: none; }
+  /* one line above the ruler: the years shown and how to narrow them; narrowed, 「BC 1313 – 오늘날 · 전체 기간」 (UX 3) */
+  .r-label { flex-direction: row; align-items: center; gap: 10px; min-height: 28px; padding: 2px 16px 0; white-space: nowrap; }
+  .r-title, .r-hint__more { display: none; }
+  .r-range { flex: none; font-size: 13px; }
+  .r-hint { margin: 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  #ruler.has-range .r-label { min-height: 44px; padding: 0 8px 0 16px; border-bottom: 1px solid var(--hair); }
   #ruler.has-range .r-range { font-size: 14px; }
   #ruler.has-range .r-reset { min-height: 44px; padding: 0 8px; }
   .r-scroll { overflow-x: auto; overflow-y: hidden; height: 112px; }
@@ -100,6 +105,10 @@ html[data-player] #ruler { display: none; }
   /* the lanes' own scrollbar is 1100px off to the right in the pannable strip; this one stays on screen */
   .r-vbar { display: block; position: absolute; right: 3px; width: 3px; z-index: 5; pointer-events: none; background: var(--hair); }
   .r-vbar__thumb { position: absolute; left: 0; right: 0; background: var(--ink); }
+}
+/* held sideways the map has no 28px to give */
+@media (max-height: 500px) and (pointer: coarse) {
+  #ruler:not(.has-range) .r-label { display: none; }
 }
 
 /* a very low window (a laptop at 200%: 720×390): the ruler gives its height to the list and the map */

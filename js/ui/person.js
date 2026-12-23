@@ -7,9 +7,9 @@
 import { personMarks, personFocus, mergeMarks, stepFromMark, stepForPlace, hasShownEvent } from '../core/people.js';
 import { placeCamera } from '../core/hash.js';
 import { eventZoom } from '../core/closeup.js';
-import { freeCamera, HOME_VIEW } from '../core/padding.js';
+import { freeCamera } from '../core/padding.js';
 import { setPersonMarks, setPlaceFocus } from '../map/facade.js';
-import { mapPadding, snapFramer } from './layout.js';
+import { mapPadding, snapFramer, homeBounds } from './layout.js';
 
 /**
  * `people()`: the people index (null only in tests); `need()` fetches the people's text; `personStops(id)`: the
@@ -99,7 +99,7 @@ export function mountPersonLayer({ store, map, people, need, personStops, colorO
     const t = stops[step];
     if (framed === key || s.surface !== 'map') return;
     framed = key;
-    if (!hasShownEvent(stops)) { map.fitBounds(HOME_VIEW, { padding: mapPadding(16), duration: map.atlasLoaded ? 600 : 0 }); return; }
+    if (!hasShownEvent(stops)) { map.fitBounds(homeBounds(), { padding: mapPadding(16), duration: map.atlasLoaded ? 600 : 0 }); return; }
     if (!t || t.view !== 'map') return;
     frame(() => {
       const cam = cameraAt(stops, step);

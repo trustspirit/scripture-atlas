@@ -45,7 +45,7 @@ test('the four steps, word for word (wide screens)', () => {
   assert.deepEqual(s.map(x => x.title), ['목록과 검색', '연대 눈금자', '지도와 장소 카드', '바탕 지도와 겹쳐 보기']);
   assert.deepEqual(s.map(x => bodyText(x.body)), [
     '검색창에 장소·인물 이름이나 「행 17」 같은 성구, 「침례」 같은 주제를 넣어 찾습니다. 왼쪽 목록에서 여정과 장소를 바로 고를 수도 있습니다.',
-    '양 끝을 끌어 시대를 좁히면 지도에는 그 시대의 장소와 여정만 남습니다. 막대를 누르면 그 여정이 열립니다.',
+    '시대 이름을 누르거나 양 끝을 끌어 좁히면 지도에는 그 시대의 장소와 여정만 남습니다. 막대를 누르면 그 여정이 열립니다.',
     '장소를 누르면 오른쪽에 카드가 열리고, 카드 속 인물 이름을 누르면 그 인물의 사건이 지도에 번호로 표시됩니다. 여정은 「여정 재생」으로 정거장을 차례로 지나며 거리와 고도도 함께 봅니다.',
     '지형과 위성 사진을 바꾸고, 옛 시대 경계와 오늘날의 성전을 겹쳐 봅니다. 몰몬경의 장소는 지도 왼쪽 「미 대륙 · 몰몬경 개략도」에서 봅니다.',
   ]);
@@ -155,7 +155,7 @@ test('wide screens: 「사용법」 in the top bar, just left of the layers butt
   const PHONE = '@media (max-width: 600px), (max-height: 500px) and (pointer: coarse) {';
   assert.ok(css.indexOf(PHONE) > 0);
   assert.match(css.slice(css.indexOf(PHONE)), /\.start__howto, \.top__howto \{ display: none; \}/);
-  // the 「지형」 button's height and ink rule
+  // the 「지도 설정·기호」 button's height and ink rule
   assert.match(css, /\.top__howto__b \{[^}]*height: 36px;[^}]*border: 1px solid var\(--ink\)/);
   assert.match(read('css/map.css'), /\.layers__btn \{[^}]*height: 36px;[^}]*border: 1px solid var\(--ink\)/);
 });

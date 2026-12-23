@@ -54,13 +54,20 @@ export function closeJourney(_state, view = 'journeys') {
 
 const noCard = (closeCard) => (closeCard ? { selectedPlaceId: null, selectedTempleId: null } : {});
 
+/** The index at its lists: no journey, player or person over them. */
+const LISTS = Object.freeze({ selectedJourneyId: null, player: false, step: 0, selectedPersonId: null, personStep: 0 });
+const NO_QUERY = Object.freeze({ query: '', queryLive: false, queryKind: null });
+
 /**
- * 여정 / 장소 tab in the top bar or the drawer head: closes the journey and ends the start panel. `closeCard`: the
- * open card hides the list (tablets), so it closes too.
+ * 여정 / 장소 / 인물 tab in the top bar or the drawer head: closes the journey and ends the start panel. `closeCard`:
+ * the open card hides the list (tablets), so it closes too. With words in the search box the tab counts its kind of
+ * the results, and shows just those; pressed again it shows every kind. A search typed over an open journey keeps it.
  */
-export function showTab(_state, view, { closeCard = false } = {}) {
-  // the search's results stand where every tab's list would be: a tab pressed shows its list
-  return { view, selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0, query: '', queryLive: false, ...noCard(closeCard) };
+export function showTab(state, view, { closeCard = false } = {}) {
+  if (!(state.query || '').trim()) return { view, ...LISTS, intro: false, ...NO_QUERY, ...noCard(closeCard) };
+  const hidden = !state.queryLive && !!(state.selectedJourneyId || state.selectedPersonId || (closeCard && (state.selectedPlaceId || state.selectedTempleId)));
+  const queryKind = !hidden && state.queryKind === view ? null : view;
+  return { view, intro: false, queryKind, ...(state.queryLive ? {} : { ...LISTS, ...noCard(closeCard) }) };
 }
 
 /**
@@ -69,7 +76,7 @@ export function showTab(_state, view, { closeCard = false } = {}) {
  */
 export function unfoldIndex(state, view, { closeCard = false } = {}) {
   const here = view === 'journeys' ? state.selectedJourneyId : view === 'people' ? state.selectedPersonId : null;
-  return { player: false, ...noCard(closeCard), ...(here ? {} : { view, selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0, query: '', queryLive: false }) };
+  return { player: false, ...noCard(closeCard), ...(here ? {} : { view, selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0, ...NO_QUERY }) };
 }
 
 // ---------- player ----------
@@ -244,31 +251,39 @@ export function showAllJourneys(_state) {
 
 // ---------- search and filters ----------
 
-/** Typing in the search box: the search is in use while it holds text. */
+/** Typing in the search box: the search is in use while it holds text. Other words are asked of every kind again. */
 export function setQuery(_state, query) {
-  return { query, queryLive: !!query.trim() };
+  return { query, queryLive: !!query.trim(), queryKind: null };
 }
 
 export function clearQuery(_state) {
-  return { query: '', queryLive: false };
+  return { ...NO_QUERY };
+}
+
+/** 「모든 결과 보기」 over the results of one kind (showTab). */
+export function showAllKinds(_state) {
+  return { queryKind: null };
 }
 
 /** A search example on the start panel (행 17, 나부, …): runs it. */
 export function runExample(_state, query) {
-  return { query, queryLive: true, intro: false };
+  return { query, queryLive: true, queryKind: null, intro: false };
 }
 
-/** A collection chip: that collection on or off. */
-export function toggleCollection(state, id) {
+/**
+ * A collection chip. With every collection in `order` on, the one pressed shows alone (what a reader who presses 구약
+ * is after); then each joins or leaves. The last one off brings them all back: the lists are never empty for it.
+ */
+export function toggleCollection(state, id, order) {
+  if (state.collections.size === order.length) return { collections: new Set([id]) };
   const next = new Set(state.collections);
   if (next.has(id)) next.delete(id); else next.add(id);
-  return { collections: next };
+  return { collections: next.size ? next : new Set(order) };
 }
 
-/** 「모두」: every collection in `order` on, or — when all are on already — none. */
-export function toggleAllCollections(state, order) {
-  const allOn = state.collections.size === order.length;
-  return { collections: new Set(allOn ? [] : order) };
+/** 「모두 보기」 beside the chips. */
+export function allCollections(_state, order) {
+  return { collections: new Set(order) };
 }
 
 export function setYearRange(_state, range) {
@@ -306,7 +321,7 @@ export function setEraChoice(_state, choice) { return { eraChoice: choice }; }
 // A temple card is a card of its own (`selectedTempleId`), never at the same time as a place card
 // (core/surface.js closes the one the other replaces). Temples are drawn only while the 「성전」 layer is on.
 
-/** 「성전」 in the 지형 menu. Switching it off closes an open temple card with it. */
+/** 「성전」 in the 「지도 설정·기호」 menu. Switching it off closes an open temple card with it. */
 export function setTemples(_state, on) {
   return on ? { temples: true } : { temples: false, selectedTempleId: null };
 }
@@ -380,9 +395,9 @@ export function journeyFromPerson(state, id) {
   return { ...journeyAt(id), view: 'journeys', stacked: stackOn(state) };
 }
 
-/** A `#person=` link arriving while the app runs. */
+/** A `#person=` link arriving while the app runs: closed, it leaves the reader on the people. */
 export function personFromLink(_state, id) {
-  return personAt(id);
+  return { ...personAt(id), view: 'people' };
 }
 
 /**
@@ -411,7 +426,7 @@ const ACTIONS = {
   crossToSchematic, returnFromBridge,
   placeFromMap, placeFromList, placeFromSearch, sectionFromSearch, focusSection, eventOnCard, placeFromLink, placeFromLandfall, closeCard,
   showSchematic, showMap, closeInnermost, restoreHistory, settleView, endIntro, showAllJourneys,
-  setQuery, clearQuery, runExample, toggleCollection, toggleAllCollections, setYearRange, clearYearRange, clearFilters,
+  setQuery, clearQuery, showAllKinds, runExample, toggleCollection, allCollections, setYearRange, clearYearRange, clearFilters,
   filtersFromLink, setSatellite, setEras, setEraChoice, detailArrived,
   setTemples, templeFromMap, templeFromPlace, templeFromSearch, templeFromLink, closeTemple,
   personFromSearch, personFromList, personFromCard, personFromLink, personStepTo, closePerson, journeyFromPerson,

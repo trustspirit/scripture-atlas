@@ -12,6 +12,8 @@ import { matchPeople, displayName } from './people.js';
 import { eventsOnTopic } from './study.js';
 
 export const RESULT_TYPES = ['place', 'person', 'journey', 'event', 'saints', 'hymn', 'temple'];
+/** The kind of row each tab counts (`counts` below) and, pressed during a search, shows alone. */
+export const KIND_TYPE = Object.freeze({ journeys: 'journey', places: 'place', people: 'person' });
 export const TYPE_KO = { place: '장소', person: '인물', journey: '여정', event: '사건', saints: '「성도들」', hymn: '찬송가', temple: '성전' };
 
 const HYMN_NUMBER = /^\d+(장|번)$/;
@@ -179,11 +181,12 @@ function refLevel(e, m) {
 }
 
 /**
- * The first `limit` rows of `searchAll`. A list that is cut keeps some of every side of it: TEMPLE_QUOTA temples at the
+ * The first `limit` rows of `searchAll`; `kind` (KIND_TYPE): only the rows of that tab. A list that is cut keeps some of every side of it: TEMPLE_QUOTA temples at the
  * end of any other search, OTHER_QUOTA rows of the other kinds after the temples of a search for temples.
  */
-export function searchResults(index, ds, state, { limit = 40, ...docs } = {}) {
+export function searchResults(index, ds, state, { limit = 40, kind = null, ...docs } = {}) {
   const { rows, groups, temples: asksTemples } = searchAll(index, ds, state, docs);
+  if (kind) return rows.filter(r => r.type === KIND_TYPE[kind]).slice(0, limit);
   if (rows.length <= limit) return [...rows];
   const temples = groups.get('temple');
   const others = rows.filter(r => r.type !== 'temple');

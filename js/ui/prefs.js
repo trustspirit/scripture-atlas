@@ -1,4 +1,4 @@
-// Storage for the 「지형」 menu's remembered switches (js/core/prefs.js); quiet where storage is unavailable.
+// Storage for the 「지도 설정·기호」 menu's remembered switches (js/core/prefs.js); quiet where storage is unavailable.
 import { LAYER_PREFS_KEY, readLayerPrefs, withLayerPref } from '../core/prefs.js';
 
 const get = () => { try { return localStorage.getItem(LAYER_PREFS_KEY); } catch { return null; } };

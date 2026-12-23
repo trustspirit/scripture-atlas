@@ -1,5 +1,5 @@
 // Search results: the combobox list the search box drives (↑↓ pick, Enter opens), in the index's list.
-import { searchAll, searchResults, TYPE_KO, stepActive } from '../../core/search.js';
+import { searchAll, searchResults, KIND_TYPE, TYPE_KO, stepActive } from '../../core/search.js';
 import { mapPadding } from '../layout.js';
 import { freeCamera } from '../../core/padding.js';
 import { placeCamera } from '../../core/hash.js';
@@ -12,7 +12,7 @@ export function createResults({ index, ds, store, act, map, colById, order = [],
   let results = [];
   let active = -1;
   let moved = false; // the reader moved off the first row with ↑↓
-  let shownFor = null; // the query the rows are for, and how many of them (「더 보기」 adds a page)
+  let shownFor = null; // the query (and kind) the rows are for, and how many of them (「더 보기」 adds a page)
   let limit = PAGE;
   // how many there are, said once the typing pauses: a live region beside the list, which is drawn again on every letter
   const live = el('p', { class: 'sr-only', role: 'status' });
@@ -48,28 +48,39 @@ export function createResults({ index, ds, store, act, map, colById, order = [],
   }
   function renderResults(state) {
     const q = state.query.trim();
-    const same = shownFor === q;
-    if (!same) { shownFor = q; limit = PAGE; moved = false; }
+    const kind = state.queryKind; // a tab pressed: only its kind
+    const what = `${kind || ''}|${q}`;
+    if (shownFor !== what) { shownFor = what; limit = PAGE; moved = false; }
     // the row the reader moved to stays theirs when more arrives under the same words (the people, the temples, the topics)
     const keyOf = (r) => `${r.type}:${r.id}`;
     const was = moved && results[active] ? keyOf(results[active]) : null;
     const docs = searchDocs();
     const all = searchAll(index, ds, state, docs);
-    results = searchResults(index, ds, state, { limit, ...docs });
+    results = searchResults(index, ds, state, { limit, kind, ...docs });
+    const total = kind ? all.counts[kind] : all.total;
+    const named = kind ? `${TYPE_KO[KIND_TYPE[kind]]} ` : '';
     active = results.length ? Math.max(0, results.findIndex(r => keyOf(r) === was)) : -1;
-    say(all.total ? `결과 ${all.total}건` : '검색 결과가 없습니다');
+    say(total ? `${named}결과 ${total}건` : `${named}검색 결과가 없습니다`);
     const head = el('div', { class: 'sr__h' }, [
-      el('span', { text: `「${q}」 결과 ${all.total}건${results.length < all.total ? ` 중 ${results.length}건` : ''}` }),
+      el('span', { text: `「${q}」 ${named}결과 ${total}건${results.length < total ? ` 중 ${results.length}건` : ''}` }),
       // keyboard hints only when there is something to pick (UI audit, finding 13)
       results.length ? el('span', { class: 'sr__kb', 'aria-hidden': 'true' }, [el('kbd', { text: '↑' }), el('kbd', { text: '↓' }), ' 고르기 ', el('kbd', { text: 'Enter' }), ' 열기']) : null,
     ]);
+    // one kind only: the way back to all of them
+    const every = kind ? el('p', { class: 'sr__hid sr__hid--top' }, [
+      total ? null : el('span', { text: `${named}결과는 없습니다. ` }),
+      el('button', { class: 'sr__all sr__every', type: 'button', text: `모든 결과 ${all.total}건 보기`, onclick: () => act.showAllKinds() }),
+    ].filter(Boolean)) : null;
+    // the list the search box names (aria-controls) is there, empty, when nothing answers
+    const none = el('ul', { id: 'search-results', role: 'listbox', 'aria-label': '검색 결과', hidden: true });
+    if (kind && !total) return [head, every, none];
     // what the collections and years chosen keep out, with the way to see it
-    const hidden = all.hidden ? el('p', { class: 'sr__hid' }, [
+    const hidden = all.hidden && !kind ? el('p', { class: 'sr__hid' }, [
       el('span', { text: `고른 경전과 연대 밖에 ${all.hidden}건이 더 있습니다. ` }),
       el('button', { class: 'sr__all', type: 'button', text: '모두 보기', onclick: () => act.clearFilters(order) }),
     ]) : null;
     if (!results.length) {
-      return [head, el('div', { class: 'sr__none' }, hidden ? [el('p', { class: 'empty', text: '고른 경전과 연대에는 결과가 없습니다' }), hidden] : [
+      return [head, none, el('div', { class: 'sr__none' }, hidden ? [el('p', { class: 'empty', text: '고른 경전과 연대에는 결과가 없습니다' }), hidden] : [
         el('p', { class: 'empty', text: '검색 결과가 없습니다' }),
         ...(all.near.length ? [
           el('p', { class: 'sr__try', text: '혹시 이 이름을 찾으셨나요?' }),
@@ -92,7 +103,7 @@ export function createResults({ index, ds, store, act, map, colById, order = [],
       row.addEventListener('click', () => { active = i; paintActive(); openResult(r); });
       return row;
     }));
-    const left = all.total - results.length;
+    const left = total - results.length;
     const more = left > 0 ? el('button', { class: 'sr__more', type: 'button', text: `${Math.min(PAGE, left)}건 더 보기`, onclick: (e) => {
       const shown = new Set(results.map(keyOf));
       limit += PAGE;
@@ -104,7 +115,7 @@ export function createResults({ index, ds, store, act, map, colById, order = [],
       const input = e.detail === 0 && document.querySelector('.search__input');
       if (input) input.focus();
     } }) : null;
-    return [head, ul, more, hidden].filter(Boolean);
+    return [head, every, ul, more, hidden].filter(Boolean);
   }
 
   return {

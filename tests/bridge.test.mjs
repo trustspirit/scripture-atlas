@@ -223,6 +223,18 @@ test('cueTop: the edge cue keeps its centre when clear, else takes the nearest c
   assert.equal(cueTop({ ...args, centre: 90, clear: () => true }), 100);
 });
 
+test('cueTop: with names everywhere it still keeps off what it must never cover (the chosen place, the scale)', async () => {
+  const { cueTop } = await import('../js/core/bridge.js');
+  const args = { centre: 300, min: 100, max: 500, step: 20, clear: () => false };
+  const place = (y) => !(y + 36 > 290 && y < 330);
+  assert.equal(cueTop({ ...args, must: place }), 340);
+  // a slot clear of the names too comes first, even farther off
+  assert.equal(cueTop({ ...args, must: place, clear: (y) => y <= 140 }), 140);
+  // a clear slot is one it may take: never over what it must not cover
+  assert.equal(cueTop({ ...args, must: place, clear: () => true }), 340);
+  assert.equal(cueTop({ ...args, must: () => false }), 300);
+});
+
 test('map portal: while shown, its box takes its room from place names (they yield); while hidden it claims none', async () => {
   const { readFileSync } = await import('node:fs');
   const src = readFileSync(new URL('../js/map/bridge.js', import.meta.url), 'utf8');

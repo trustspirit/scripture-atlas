@@ -50,7 +50,7 @@ export function createStart({ ds, index, act, colById, howto = null }) {
         ]),
         el('li', { class: 'way' }, [
           el('h3', { class: 'way__t', text: '시대 고르기' }),
-          el('p', { class: 'way__p', text: '아래 연대 눈금자의 양끝을 끌어 시대를 좁힙니다.' }),
+          el('p', { class: 'way__p', text: '아래 연대 눈금자에서 시대 이름을 누르거나 양끝을 끌어 좁힙니다.' }),
         ]),
         el('li', { class: 'way' }, [
           el('h3', { class: 'way__t', text: '몰몬경 미 대륙' }),

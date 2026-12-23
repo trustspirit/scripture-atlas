@@ -2,8 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   yearToFraction, fractionToYear, rangeFromFractions, fractionsFromRange, collectionSpans,
-  MIN_YEAR, MAX_YEAR, ERAS, TICKS, stepYear,
-} from '../js/core/era.js';
+  MIN_YEAR, MAX_YEAR, ERAS, TICKS, stepYear, eraRange, isEraRange } from '../js/core/era.js';
 
 test('scale is monotonic and spans 0..1', () => {
   assert.equal(yearToFraction(MIN_YEAR), 0);
@@ -102,4 +101,14 @@ test('stepYear: an arrow key moves by years the period can be told in, and never
   assert.equal(stepYear(MAX_YEAR, 1), MAX_YEAR);
   // every step lands on a year the ruler gives back
   for (const y of [-2000, -410, -9, 60, 71, 1801, 1849, 1999]) assert.equal(fractionToYear(yearToFraction(stepYear(y, 1))), stepYear(y, 1));
+});
+
+test('eraRange: an era pressed on the ruler is its years; the first and last stay open at their end', () => {
+  const era = (name) => ERAS.find(e => e.name === name);
+  assert.deepEqual(eraRange(era('왕국')), [-1050, -586]);
+  assert.deepEqual(eraRange(era('족장')), [-Infinity, -1490]);
+  assert.deepEqual(eraRange(era('회복')), [1800, Infinity]);
+  assert.ok(isEraRange(era('왕국'), [-1050, -586]));
+  assert.ok(!isEraRange(era('왕국'), [-1050, -400]));
+  assert.ok(!isEraRange(era('왕국'), null));
 });

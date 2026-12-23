@@ -119,14 +119,143 @@ test('the app', { concurrency: 2, timeout: 240000 }, async (t) => {
       assert.deepEqual(problems, []);
       await close();
     }),
-    t.test('on a phone, searching: a tab pressed shows its list', async () => {
+    t.test('searching: a tab shows the results it counts, and the way back to them all', async () => {
+      const { page, problems, close } = await open();
+      await started(page);
+      await page.locator('.search__input').fill('바울');
+      await page.locator('.sr__r').first().waitFor();
+      const all = await page.locator('.sr__r').count();
+      assert.equal(await page.locator('.modes--top [aria-pressed="true"]').count(), 0, 'every kind is listed: no tab is on');
+      const tab = page.locator('.modes--top [data-view="journeys"]');
+      const counted = Number(await tab.locator('.modes__num').innerText());
+      await tab.click();
+      assert.equal(await page.locator('.sr__r').count(), counted);
+      assert.deepEqual([...new Set(await page.locator('.sr__r .badge').allInnerTexts())], ['여정']);
+      assert.equal(await page.locator('.search__input').inputValue(), '바울');
+      // a kind with none says so and offers the rest; the box still names a list that is there
+      await page.locator('.modes--top [data-view="places"]').click();
+      assert.equal(await page.locator('.sr__r').count(), 0);
+      assert.equal(await page.evaluate(() => !!document.getElementById(document.querySelector('.search__input').getAttribute('aria-controls'))), true);
+      await page.locator('.sr__every').click();
+      assert.equal(await page.locator('.sr__r').count(), all);
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    t.test('a search answered far away takes the map there; cleared, the map comes back', async () => {
+      const { page, problems, close } = await open();
+      await started(page);
+      await page.waitForFunction(() => window.atlasMap.loaded() || atlasMap.getCenter().lng > 25);
+      const lng = () => page.evaluate(() => atlasMap.getCenter().lng);
+      const home = await lng();
+      await page.locator('.search__input').fill('팔마이라');
+      await page.waitForFunction(() => atlasMap.getCenter().lng < -70 && !atlasMap.isMoving());
+      await page.locator('.search__clear').click();
+      await page.waitForFunction((x) => Math.abs(atlasMap.getCenter().lng - x) < 0.5, home);
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    t.test('a link to a person: the 인물 tab is on, and closing them leaves the reader there', async () => {
+      const { page, problems, close } = await open('#person=paul');
+      await started(page);
+      const on = () => page.locator('.modes--top [aria-pressed="true"]').getAttribute('data-view');
+      assert.equal(await on(), 'people');
+      await page.locator('.jd__back').click();
+      await page.locator('.list .item[data-person]').first().waitFor();
+      assert.equal(await on(), 'people');
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    t.test('narrowing: one press for one collection or one era, one more for all', async () => {
+      const { page, problems, close } = await open();
+      await started(page);
+      const groups = () => page.locator('.list section.grp-sec > .grp').count();
+      const all = await groups();
+      await page.locator('.chip[data-id="ot"]').click();
+      assert.equal(await groups(), 1);
+      await page.locator('.chip-all').click();
+      assert.equal(await groups(), all);
+      assert.ok(!(await page.locator('.chip-all').isVisible()), 'nothing left out: nothing to bring back');
+      await page.locator('.r-era', { hasText: '왕국' }).click();
+      assert.match(await text(page, '.r-range'), /1050.*586/);
+      await page.locator('.r-era', { hasText: '왕국' }).click();
+      assert.match(await text(page, '.r-range'), /오늘날/);
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    t.test('the 장소 list goes to a letter, and the arrows walk it', async () => {
+      const { page, problems, close } = await open();
+      await started(page);
+      await page.locator('.modes--top [data-view="places"]').click();
+      await page.locator('.abc__b', { hasText: 'ㅎ' }).click();
+      const focused = () => page.evaluate(() => document.activeElement.querySelector('.item__t')?.innerText || '');
+      const first = await focused();
+      assert.match(first, /^[하-힣]/);
+      await page.keyboard.press('ArrowDown');
+      assert.notEqual(await focused(), first);
+      await page.keyboard.press('ArrowUp');
+      assert.equal(await focused(), first);
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    ...[[1366, 768, ''], [1280, 620, ''], [720, 450, '#place=jerusalem']].map(([width, height, hash]) => t.test(`nothing on the map lies over another: ${width}×${height} ${hash}`, async () => {
+      const { page, close } = await open(hash, { width, height });
+      await started(page);
+      await page.waitForFunction(() => document.querySelector('.portal-cue:not([hidden])')?.style.top && atlasMap.areTilesLoaded() !== undefined && !atlasMap.isMoving());
+      await page.waitForTimeout(500);
+      const over = await page.evaluate((id) => {
+        const box = (n) => n.getBoundingClientRect();
+        const seen = (s) => [...document.querySelectorAll(s)].filter(n => n.getClientRects().length);
+        const meet = (a, b) => a.left < b.right - 1 && a.right > b.left + 1 && a.top < b.bottom - 1 && a.bottom > b.top + 1;
+        const fixed = seen('.cart, .maplibregl-ctrl');
+        const out = [];
+        for (const n of [...seen('.gt'), ...seen('.portal-cue')]) for (const f of fixed) if (meet(box(n), box(f))) out.push(`${n.className} ${n.innerText.trim()} × ${f.className}`);
+        if (id) {
+          const p = atlasMap.project([35.235, 31.777]);
+          const m = box(document.getElementById('map'));
+          const at = { left: m.left + p.x - 18, right: m.left + p.x + 18, top: m.top + p.y - 18, bottom: m.top + p.y + 18 };
+          for (const n of seen('.portal-cue')) if (meet(box(n), at)) out.push('the cue covers the chosen place');
+        }
+        return out;
+      }, hash);
+      assert.deepEqual(over, []);
+      await close();
+    })),
+    t.test('on a phone, a stop’s text has the sheet’s width, and room to read', async () => {
+      const { page, problems, close } = await open('#journey=paul-journey-2&stop=16', { width: 390, height: 844 });
+      await started(page);
+      await page.locator('.sheet__grab').click();
+      // (the sheet is still rising for a moment: wait for the room, not for a time)
+      const body = () => page.evaluate(() => document.querySelector('.now__body').clientHeight);
+      await page.waitForFunction(() => document.querySelector('.now__body').clientHeight > 165, null, { timeout: 8000 }).catch(() => {});
+      assert.ok(await body() > 165, `${await body()}px of it show`);
+      const width = await page.evaluate(() => document.querySelector('.now__text').clientWidth);
+      assert.ok(width > 330, `the text is ${width}px wide`);
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    t.test('on a phone the first view stands in the free map, not in the half a rising sheet would leave', async () => {
+      const { page, problems, close } = await open('', { width: 390, height: 844 });
+      await started(page);
+      await page.waitForFunction(() => window.atlasMap.isStyleLoaded() !== undefined && !document.querySelector('#sheet').classList.contains('is-snapping'));
+      await page.waitForTimeout(1200);
+      const r = await page.evaluate(() => {
+        const top = document.querySelector('#topbar').getBoundingClientRect().bottom;
+        const foot = document.querySelector('#sheet').getBoundingClientRect().top;
+        return { zoom: atlasMap.getZoom(), at: (atlasMap.project([35.2, 33]).y - top) / (foot - top) };
+      });
+      assert.ok(r.zoom > 3.8, `zoom ${r.zoom}`);
+      assert.ok(r.at > 0.4 && r.at < 0.65, `the Bible lands are ${Math.round(r.at * 100)}% down the free map`);
+      assert.deepEqual(problems, []);
+      await close();
+    }),
+    t.test('on a phone, searching: a tab pressed keeps the list open on its results', async () => {
       const { page, problems, close } = await open('', { width: 390, height: 844 });
       await started(page);
       await page.locator('.search__input').click();
       await page.locator('.search__input').fill('바울');
       await page.locator('.ldr .sr__r').first().waitFor();
       await page.locator('.ldr [data-view="people"]').click();
-      await page.locator('.ldr .item[data-person]').first().waitFor();
+      assert.deepEqual(await page.locator('.ldr .sr__r .badge').allInnerTexts(), ['인물']);
       assert.ok(await page.evaluate(() => document.documentElement.dataset.list), 'the drawer is still open');
       assert.deepEqual(problems, []);
       await close();

@@ -48,7 +48,7 @@ export function guideSteps(mobile) {
     {
       id: 'ruler',
       title: '연대 눈금자',
-      body: ['양 끝을 끌어 시대를 좁히면 지도에는 그 시대의 장소와 여정만 남습니다. 막대를 누르면 그 여정이 열립니다.'],
+      body: ['시대 이름을 누르거나 양 끝을 끌어 좁히면 지도에는 그 시대의 장소와 여정만 남습니다. 막대를 누르면 그 여정이 열립니다.'],
       frames: ['ruler'],
       points: ['handle-start', 'handle-end'],
       side: 'above', align: 'center',

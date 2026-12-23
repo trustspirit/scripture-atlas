@@ -57,11 +57,16 @@ export function mountPortal({ store, index, map, enter }) {
     const w = cue.offsetWidth, h = cue.offsetHeight;
     const x0 = left !== null ? left : W - right - w;
     const M = 28;
-    const clear = (cy) => !(p && p.x > x0 - M && p.x < x0 + w + M && p.y > cy - M && p.y < cy + h + M)
-      && !labelsIn(map, [[x0 - 4, cy - 4], [x0 + w + 4, cy + h + 4]]);
+    // … nor over the scale, the zoom buttons and the credits
+    const here = map.getContainer().getBoundingClientRect();
+    const boxes = [...map.getContainer().querySelectorAll('.cart, .maplibregl-ctrl')].filter(n => n.getClientRects().length).map(n => n.getBoundingClientRect())
+      .filter(r => r.left - here.left < x0 + w + 6 && r.right - here.left > x0 - 6);
+    const must = (cy) => !(p && p.x > x0 - M && p.x < x0 + w + M && p.y > cy - M && p.y < cy + h + M)
+      && !boxes.some(r => r.top - here.top < cy + h + 6 && r.bottom - here.top > cy - 6);
+    const clear = (cy) => !labelsIn(map, [[x0 - 4, cy - 4], [x0 + w + 4, cy + h + 4]]);
     // while the map moves it holds its slot (no label lookups each frame); it settles again on 'idle'
     const y = map.isMoving() && cueY !== null ? cueY
-      : Math.round(cueTop({ centre: top, min: pad.top + 8, max: H - pad.bottom - h - 8, step: 12, clear }));
+      : Math.round(cueTop({ centre: top, min: pad.top + 8, max: H - pad.bottom - h - 8, step: 12, clear, must }));
     cueY = y;
     cue.style.top = `${y}px`;
     cue.style.left = left !== null ? `${left}px` : '';

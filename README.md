@@ -47,7 +47,7 @@ Key people of the scriptures and Church history have a person view: choose one i
 
 ## Dates and order
 
-`js/core/chrono.js` is the one rule for when an event happened and what comes first; place cards, person views, the 인물 tab and the year filter all use it, so lists such as `eventIds` need not be kept sorted.
+`js/core/chrono.js` is the one rule for when an event happened and what comes first; the journey lists, place cards, person views, the 인물 tab and the year filter all use it, so lists such as `eventIds` need not be kept sorted.
 
 - `year` is written only where a source gives one. Where none does (the Church's Bible Chronology calls the dates of the Judges "very uncertain"), the event has `year: null` and a `period` (`PERIODS`): its name is shown instead of a date, and its years serve the filter and the order only.
 - Events that begin in one year follow their first reference (book, chapter, verse). `at: "출 4:17"` names another verse to stand at when that is not the event's place in the story.
@@ -69,6 +69,12 @@ One rule, `js/core/match.js`, says what a typed search matches; the results, the
 - Several words must all be found, across an event's title, its place and its people (모세 홍해).
 - A topic of the Topical Guide by its name (침례) also lists the events whose verses are under it, marked 주제.
 - `js/core/search.js` puts the results in order and counts those the chosen collections and years leave out.
+- During a search each tab counts its kind of result; pressed, it shows only those (`queryKind`), and pressed again, or 모든 결과 보기, every kind.
+- When none of the results is on screen the map goes to them, and comes back when the search is cleared (`js/ui/searchmap.js`).
+
+## Narrowing
+
+A collection pressed while all are shown is shown alone; the next ones join it, and with none left all come back. An era's name on the ruler narrows the years to it, and pressed again gives every year back; dragging the two ends sets any range. In the 장소 tab ㄱ–ㅎ go to a letter of the group on view, and ↑↓ walk any list.
 
 ## Links
 

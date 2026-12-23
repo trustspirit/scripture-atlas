@@ -216,13 +216,12 @@ export function cancelsSailing(seq, patch) {
 /**
  * The top of the world map's edge cue (js/ui/portal.js): its `centre` slot when `clear(y)` (no place name or
  * selected place under it), else the nearest clear slot `step` px up or down (down first on a tie) within
- * [min, max]; the centre when none is clear.
+ * [min, max]. `must(y)`: clear of what it may never cover (the selected place, the scale): kept to even where the names
+ * leave no slot, as on a small window. The centre when there is no slot at all.
  */
-export function cueTop({ centre, min, max, step, clear }) {
+export function cueTop({ centre, min, max, step, clear, must = () => true }) {
   const c = Math.min(max, Math.max(min, centre));
-  if (clear(c)) return c;
-  for (let d = step; d <= max - min; d += step) {
-    for (const y of [c + d, c - d]) if (y >= min && y <= max && clear(y)) return y;
-  }
-  return c;
+  const slots = [c];
+  for (let d = step; d <= max - min; d += step) slots.push(...[c + d, c - d].filter(y => y >= min && y <= max));
+  return slots.find(y => must(y) && clear(y)) ?? slots.find(must) ?? c;
 }

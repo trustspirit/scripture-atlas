@@ -7,6 +7,7 @@ import { visibleJourneys, placeCount } from '../core/query.js';
 import { peopleRows } from '../core/people.js';
 import { searchAll } from '../core/search.js';
 import { el, svgEl } from './dom.js';
+import { tabOf } from './layout.js';
 import { isMobile, isTablet } from '../env.js';
 
 const svg = (w, h, vb, parts, cls) =>
@@ -48,7 +49,8 @@ export function modesEl(ds, index, store, cls, { people = () => null, searchDocs
   const order = ds.collections.map(c => c.id);
   const nav = el('nav', { class: `modes ${cls}`, 'aria-label': '보기' }, [j.b, p.b, h.b]);
   const render = (s) => {
-    for (const x of [j, p, h]) x.b.setAttribute('aria-pressed', String(!s.intro && s.view === x.b.dataset.view));
+    const on = tabOf(s);
+    for (const x of [j, p, h]) x.b.setAttribute('aria-pressed', String(on === x.b.dataset.view));
     const idx = people();
     if ((s.query || '').trim()) {
       // the search's own results, by kind: the tabs say what the list below holds

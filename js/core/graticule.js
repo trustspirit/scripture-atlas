@@ -43,3 +43,19 @@ export function niceScale(mpp, maxPx = 140) {
 }
 
 export const formatKm = (km) => (km >= 1 ? `${km.toLocaleString('en-US')} km` : `${Math.round(km * 1000)} m`);
+
+// a tick label as css/map.css draws it: 10px type in a 1px 3px box, 6px in from its edge
+const LABEL_H = 12;
+const labelW = (text) => text.length * 6.5 + 7;
+const LABEL_IN = 6;
+
+/**
+ * Whether the tick label `text` at (x, y) on edge `side` ('t' | 'b' | 'l' | 'r') of the map is clear of `boxes`
+ * ({left, top, right, bottom}: the zoom buttons, the scale, the credits, …), which it would be printed over.
+ */
+export function labelFree(side, x, y, text, boxes) {
+  const w = labelW(text);
+  const left = side === 'l' ? x + LABEL_IN : side === 'r' ? x - LABEL_IN - w : x - w / 2;
+  const top = side === 't' ? y + LABEL_IN : side === 'b' ? y - LABEL_IN - LABEL_H : y - LABEL_H / 2;
+  return !boxes.some(b => left < b.right && left + w > b.left && top < b.bottom && top + LABEL_H > b.top);
+}

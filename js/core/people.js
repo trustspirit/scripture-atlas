@@ -237,12 +237,16 @@ export function personFocus(stops) {
  * with those that would overlap combined into one badge, as a journey's stop badges are (core/journey.js
  * mergeBadges, review M3): the badge holding the event shown stays the one in front and keeps its place; a
  * combined badge lists every step it holds (a tap steps through them), is labelled as personMarks labels and
- * keeps its lead's place name (the name shown beside the ringed badge is the event's own place).
+ * keeps its lead's place name. `title` is what is written beside it: the event's own place by the ringed badge, by the
+ * others also how many places they stand for (「예루살렘 외 2곳」).
  */
 export function mergeMarks(screen) {
   const nameOf = new Map(screen.map(m => [m.placeId, m.name]));
   return mergeBadges(screen.map(m => ({ ...m, role: 'mid' })), { labelOf: marksLabel }) // as wide as it is drawn
-    .map(({ x, y, role, members, ...m }) => ({ ...m, name: nameOf.get(m.placeId), label: marksLabel(m.steps) }));
+    .map(({ x, y, role, members, name, ...m }) => {
+      const own = nameOf.get(m.placeId);
+      return { ...m, name: own, title: m.state === 'cur' ? own : name, label: marksLabel(m.steps) };
+    });
 }
 
 /** The step a tap on a badge goes to: the next of its steps after the current one, else its first. */

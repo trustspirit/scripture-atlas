@@ -78,6 +78,7 @@ export function initialState(ds) {
     // the search is in use (typed, not yet picked from): its results show, over an open journey too, and it
     // filters the map's markers; after a pick the text stays and filters only the list (UI audit, UX 4–5)
     queryLive: false,
+    queryKind: null, // the one kind of result shown: 'journeys' | 'places' | 'people' (a tab pressed during a search); null: every kind
     selectedPlaceId: null,
     selectedJourneyId: null,
     step: 0,

@@ -36,8 +36,33 @@ test('closeJourney: onto the 여정 tab by default, or the tab named', () => {
   assert.deepEqual(A.closeJourney(base, 'places'), { selectedJourneyId: null, player: false, step: 0, view: 'places' });
 });
 
-test('showTab: the tab, journey closed, start panel over, the search ended', () => {
-  assert.deepEqual(A.showTab({ ...base, query: '바울', queryLive: true }, 'places'), { view: 'places', selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0, query: '', queryLive: false });
+test('showTab: the tab, journey closed, start panel over', () => {
+  assert.deepEqual(A.showTab(base, 'places'), { view: 'places', selectedJourneyId: null, player: false, step: 0, intro: false, selectedPersonId: null, personStep: 0, query: '', queryLive: false, queryKind: null });
+});
+
+test('showTab during a search: the search stays, narrowed to the kind the tab counts; pressed again, every kind', () => {
+  const searching = { ...base, query: '바울', queryLive: true };
+  const p = A.showTab(searching, 'people');
+  assert.deepEqual(p, { view: 'people', intro: false, queryKind: 'people' });
+  assert.equal(A.showTab({ ...searching, ...p }, 'people').queryKind, null);
+  assert.equal(A.showTab({ ...searching, ...p }, 'journeys').queryKind, 'journeys');
+});
+
+test('showTab with a result open and its text still in the box: back to the results of that kind, never past them', () => {
+  const open = { ...base, query: '바울', selectedJourneyId: 'paul-journey-1', queryKind: 'journeys' };
+  const p = A.showTab(open, 'journeys');
+  assert.deepEqual([p.selectedJourneyId, p.queryKind], [null, 'journeys'], 'the list was hidden: it is shown, not widened');
+  assert.ok(!('query' in p));
+  // on tablets a card hides the list too
+  const card = { ...base, query: '바울', selectedPlaceId: 'jerusalem', queryKind: 'places' };
+  assert.deepEqual([A.showTab(card, 'places', { closeCard: true }).queryKind, A.showTab(card, 'places').queryKind], ['places', null]);
+});
+
+test('other words are asked of every kind again', () => {
+  const s = { ...base, query: '바울', queryLive: true, queryKind: 'people' };
+  assert.equal(A.setQuery(s, '바울의').queryKind, null);
+  assert.equal(A.clearQuery(s).queryKind, null);
+  assert.equal(A.runExample(s, '행 17').queryKind, null);
 });
 
 // ---------- selection rules (through the store) ----------
@@ -225,10 +250,11 @@ test('endIntro / showAllJourneys', () => {
 // ---------- search and filters ----------
 
 test('setQuery: live while the box holds text', () => {
-  assert.deepEqual(A.setQuery(base, '행 17'), { query: '행 17', queryLive: true });
-  assert.deepEqual(A.setQuery(base, '  '), { query: '  ', queryLive: false });
-  assert.deepEqual(A.clearQuery(base), { query: '', queryLive: false });
-  assert.deepEqual(A.runExample(base, '나부'), { query: '나부', queryLive: true, intro: false });
+  assert.deepEqual(A.setQuery(base, '행 17'), { query: '행 17', queryLive: true, queryKind: null });
+  assert.deepEqual(A.setQuery(base, '  '), { query: '  ', queryLive: false, queryKind: null });
+  assert.deepEqual(A.clearQuery(base), { query: '', queryLive: false, queryKind: null });
+  assert.deepEqual(A.runExample(base, '나부'), { query: '나부', queryLive: true, queryKind: null, intro: false });
+  assert.deepEqual(A.showAllKinds(base), { queryKind: null });
 });
 
 test('a search pick keeps the journey the results showed over (Task 47 m-3)', () => {
@@ -239,13 +265,19 @@ test('a search pick keeps the journey the results showed over (Task 47 m-3)', ()
   assert.deepEqual([store.get().selectedJourneyId, store.get().selectedPlaceId, store.get().queryLive], ['paul-journey-1', 'jerusalem', false]);
 });
 
-test('toggleCollection / toggleAllCollections build a new Set', () => {
-  const p = A.toggleCollection(base, 'nt');
-  assert.deepEqual([...p.collections].sort(), ['bom', 'ot']);
+test('toggleCollection: the first one picked shows alone, the next ones join it, and none is ever all of them', () => {
+  const order = ['ot', 'nt', 'bom'];
+  const p = A.toggleCollection(base, 'nt', order);
+  assert.deepEqual([...p.collections], ['nt']);
   assert.notEqual(p.collections, base.collections);
-  assert.deepEqual([...A.toggleCollection({ ...base, collections: new Set(['ot']) }, 'nt').collections].sort(), ['nt', 'ot']);
-  assert.deepEqual([...A.toggleAllCollections(base, ['ot', 'nt', 'bom']).collections], []);
-  assert.deepEqual([...A.toggleAllCollections({ ...base, collections: new Set(['ot']) }, ['ot', 'nt', 'bom']).collections], ['ot', 'nt', 'bom']);
+  const with_ = (...ids) => ({ ...base, collections: new Set(ids) });
+  assert.deepEqual([...A.toggleCollection(with_('ot'), 'nt', order).collections].sort(), ['nt', 'ot']);
+  assert.deepEqual([...A.toggleCollection(with_('ot', 'nt'), 'nt', order).collections], ['ot']);
+  assert.deepEqual([...A.toggleCollection(with_('ot'), 'ot', order).collections], order, 'the last one off: every one, never an empty list');
+});
+
+test('allCollections: every collection again', () => {
+  assert.deepEqual([...A.allCollections({ ...base, collections: new Set(['ot']) }, ['ot', 'nt', 'bom']).collections], ['ot', 'nt', 'bom']);
 });
 
 test('year range', () => {
@@ -262,7 +294,7 @@ test('showTab over a card that hides the list (tablets): the card closes too', (
 test('unfoldIndex: a rail button opens the index on its tab, or on what is open there', () => {
   const j = { ...base, selectedJourneyId: 'j', player: true, step: 5 };
   assert.deepEqual(A.unfoldIndex(j, 'journeys'), { player: false }, 'the journey the player was playing');
-  assert.deepEqual(A.unfoldIndex(j, 'places'), { player: false, view: 'places', selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0, query: '', queryLive: false }, 'the list, not an old search over it');
+  assert.deepEqual(A.unfoldIndex(j, 'places'), { player: false, view: 'places', selectedJourneyId: null, step: 0, selectedPersonId: null, personStep: 0, query: '', queryLive: false, queryKind: null }, 'the list, not an old search over it');
   assert.deepEqual(A.unfoldIndex({ ...base, selectedPersonId: 'paul', selectedPlaceId: 'rome' }, 'people', { closeCard: true }), { player: false, selectedPlaceId: null, selectedTempleId: null });
   assert.equal(A.unfoldIndex({ ...base, selectedPlaceId: 'rome' }, 'places', { closeCard: true }).view, 'places');
 });
@@ -379,8 +411,9 @@ test('the state handed out cannot be changed: frozen, its Sets and arrays read-o
   assert.deepEqual([...new Set(s.collections)].sort(), ['bom', 'nt', 'ot']);
   const seen = []; s.collections.forEach((v) => seen.push(v));
   assert.deepEqual(seen.sort(), ['bom', 'nt', 'ot']);
-  act.toggleCollection('ot');
-  assert.deepEqual([...store.get().collections].sort(), ['bom', 'nt']);
+  act.toggleCollection('ot', ['ot', 'nt', 'bom']);
+  act.toggleCollection('nt', ['ot', 'nt', 'bom']);
+  assert.deepEqual([...store.get().collections].sort(), ['nt', 'ot']);
   assert.ok(store.get().collections instanceof ReadonlySet);
   act.setYearRange([-1000, 30]);
   assert.ok(Object.isFrozen(store.get().yearRange));
@@ -412,7 +445,7 @@ test('every subscriber is handed the same frozen patch: one cannot change what t
   assert.equal(got[0], got[1]);
   assert.equal(got[1].selectedJourneyId, 'paul-journey-1');
   // a patch carrying a Set hands out the read-only view, not the Set the action built
-  act.toggleCollection('ot');
+  act.toggleCollection('ot', ['ot', 'nt', 'bom']);
   assert.ok(got.at(-1).collections instanceof ReadonlySet);
   assert.equal(got.at(-1).collections, store.get().collections);
 });

@@ -7,7 +7,7 @@
 // Behind the lanes lie faint world-history bands (Egypt's New Kingdom … Rome, Task 32). Their names sit in
 // a label row at the top of the scrolling lane content, above the first lane, so no bar ever covers them.
 import {
-  ERAS, TICKS, WORLD_BANDS, fitTicks, yearToFraction, fractionToYear, stepYear, rangeFromFractions, fractionsFromRange,
+  ERAS, TICKS, WORLD_BANDS, eraRange, isEraRange, fitTicks, yearToFraction, fractionToYear, stepYear, rangeFromFractions, fractionsFromRange,
 } from '../core/era.js';
 import { packSpans, scrollToShow, scrollEdges, BAR_MIN_PX, BAR_GAP_PX } from '../core/lanes.js';
 import { formatSingleYear, rangeLabel } from '../core/commons.js';
@@ -34,12 +34,12 @@ export function renderRuler(root, ds, index, store) {
   const { act } = store;
 
   const rangeEl = el('span', { class: 'r-range num' });
-  const hint = el('span', { class: 'r-hint', text: '양끝을 끌어 시대를 좁힙니다. 구간마다 축척이 다릅니다.' });
+  const hint = el('span', { class: 'r-hint' }, ['이름을 누르거나 양끝을 끌어 좁힙니다.', el('span', { class: 'r-hint__more', text: ' 구간마다 축척이 다릅니다.' })]);
   const reset = el('button', { class: 'r-reset', type: 'button', text: '전체 기간' });
   reset.addEventListener('click', () => act.clearYearRange());
   const label = el('div', { class: 'r-label' }, [el('span', { class: 'r-title', text: '연 대' }), rangeEl, reset, hint]);
 
-  const eras = el('div', { class: 'r-eras', 'aria-hidden': 'true' });
+  const eras = el('div', { class: 'r-eras', role: 'group', 'aria-label': '시대' });
   const bars = el('div', { class: 'r-bars' });
   // world-history bands: faint fills fixed behind the lanes, their names in the lanes' first row
   const world = el('div', { class: 'r-world', 'aria-hidden': 'true' });
@@ -224,8 +224,20 @@ export function renderRuler(root, ds, index, store) {
     eras.replaceChildren(...ERAS.map((e, i) => {
       const a = yearToFraction(e.a);
       const b = yearToFraction(e.b);
-      return el('div', { class: `r-era r-era--${i % 2 ? 'b' : 'a'}${e.gap ? ' r-era--gap' : ''}`, style: `left:${pct(a)};width:${pct(b - a)}`, title: e.name }, [el('span', { class: 'r-era__n', text: eraLabel(e, (b - a) * w) })]);
+      const cls = `r-era r-era--${i % 2 ? 'b' : 'a'}${e.gap ? ' r-era--gap' : ''}`;
+      const style = `left:${pct(a)};width:${pct(b - a)}`;
+      const name = el('span', { class: 'r-era__n', text: eraLabel(e, (b - a) * w) });
+      if (!e.name) return el('div', { class: cls, style, 'aria-hidden': 'true' }, [name]);
+      // pressed, the range is that era; pressed again, every year. By key the two ends do it (as the bars, no Tab stop)
+      const band = el('button', { class: cls, style, type: 'button', tabindex: '-1', title: `${e.name} — 이 시대만 보기`, 'aria-label': `${e.name} — 이 시대만 보기` }, [name]);
+      band.addEventListener('click', () => { if (isEraRange(e, store.get().yearRange)) act.clearYearRange(); else act.setYearRange(eraRange(e)); });
+      return band;
     }));
+    paintEras();
+  }
+  function paintEras() {
+    const { yearRange } = store.get();
+    ERAS.forEach((e, i) => { if (e.name) eras.children[i].setAttribute('aria-pressed', String(isEraRange(e, yearRange))); });
   }
   // Bands are placed in %, so they only need drawing once; their names are fitted to the width in px:
   // each goes centred on its band, else flush with its end or its start, wherever it clears the names
@@ -380,6 +392,7 @@ export function renderRuler(root, ds, index, store) {
       lastRange = s.yearRange;
       frac = fractionsFromRange(s.yearRange);
       paintRange();
+      if (eras.children.length) paintEras();
     }
     const relaid = s.collections !== lastCollections;
     if (relaid) { lastCollections = s.collections; layoutBars(); }

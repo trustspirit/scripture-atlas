@@ -4,7 +4,7 @@
 // map's inner edge and the scale cartouche — may be DOM, like MapLibre's ScaleControl: aria-hidden, no
 // pointer events, redrawn on the map's 'render' so it never lags the GL frame. Anything anchored to an
 // interior map point (labels, grid lines across the map) must be a GL layer. Wide screens only.
-import { graticuleStep, tickValues, formatLon, formatLat, metersPerPixel, niceScale, formatKm } from '../core/graticule.js';
+import { graticuleStep, tickValues, formatLon, formatLat, metersPerPixel, niceScale, formatKm, labelFree } from '../core/graticule.js';
 
 const div = (cls, text) => { const d = document.createElement('div'); d.className = cls; if (text != null) d.textContent = text; return d; };
 
@@ -40,28 +40,6 @@ export function mountChrome(map, { free, title, enabled }) {
     const pad = free();
     const W = host.clientWidth, H = host.clientHeight;
     const L = pad.left, R = W - pad.right, T = pad.top, B = H - pad.bottom;
-    // ---- graticule ticks on the four inner edges ----
-    const step = graticuleStep(map.getZoom());
-    const tl = map.unproject([L, T]), br = map.unproject([R, B]);
-    const kids = [];
-    const EDGE = 26; // keep clear of the corners
-    for (const lon of tickValues(tl.lng, br.lng, step)) {
-      const x = map.project([lon, map.unproject([0, (T + B) / 2]).lat]).x;
-      if (x < L + EDGE || x > R - EDGE) continue;
-      const label = formatLon(lon);
-      const t = div('gt gt--t', label); t.style.left = `${x}px`; t.style.top = `${T}px`;
-      const b = div('gt gt--b', label); b.style.left = `${x}px`; b.style.top = `${B}px`;
-      kids.push(t, b);
-    }
-    for (const lat of tickValues(br.lat, tl.lat, step)) {
-      const y = map.project([map.unproject([(L + R) / 2, 0]).lng, lat]).y;
-      if (y < T + EDGE || y > B - EDGE) continue;
-      const label = formatLat(lat);
-      const l = div('gt gt--l', label); l.style.left = `${L}px`; l.style.top = `${y}px`;
-      const r = div('gt gt--r', label); r.style.left = `${R}px`; r.style.top = `${y}px`;
-      kids.push(l, r);
-    }
-    grat.replaceChildren(...kids);
     // ---- cartouche: title (start view only) and a true scale at the map centre's latitude ----
     const t = title();
     cart.classList.toggle('cart--scale', !t);
@@ -74,6 +52,39 @@ export function mountChrome(map, { free, title, enabled }) {
     kmv.textContent = formatKm(s.km);
     cart.style.left = `${L + 24}px`;
     cart.style.bottom = `${pad.bottom + 30}px`;
+    // ---- graticule ticks on the four inner edges ----
+    const step = graticuleStep(map.getZoom());
+    const tl = map.unproject([L, T]), br = map.unproject([R, B]);
+    const kids = [];
+    const EDGE = 26; // keep clear of the corners
+    // a label is not printed over the zoom buttons, the credits or the scale
+    const here = host.getBoundingClientRect();
+    const boxes = [cart, ...host.querySelectorAll('.maplibregl-ctrl')].filter(n => n.getClientRects().length).map((n) => {
+      const r = n.getBoundingClientRect();
+      return { left: r.left - here.left, top: r.top - here.top, right: r.right - here.left, bottom: r.bottom - here.top };
+    });
+    const put = (side, x, y, label) => {
+      if (!labelFree(side, x, y, label, boxes)) return;
+      const n = div(`gt gt--${side}`, label);
+      n.style.left = `${x}px`;
+      n.style.top = `${y}px`;
+      kids.push(n);
+    };
+    for (const lon of tickValues(tl.lng, br.lng, step)) {
+      const x = map.project([lon, map.unproject([0, (T + B) / 2]).lat]).x;
+      if (x < L + EDGE || x > R - EDGE) continue;
+      const label = formatLon(lon);
+      put('t', x, T, label);
+      put('b', x, B, label);
+    }
+    for (const lat of tickValues(br.lat, tl.lat, step)) {
+      const y = map.project([map.unproject([(L + R) / 2, 0]).lng, lat]).y;
+      if (y < T + EDGE || y > B - EDGE) continue;
+      const label = formatLat(lat);
+      put('l', L, y, label);
+      put('r', R, y, label);
+    }
+    grat.replaceChildren(...kids);
   }
   const schedule = () => { if (!raf) raf = requestAnimationFrame(update); };
   // In step with the GL frame: redrawn on the map's own render when the camera or size changed.
@@ -88,5 +99,10 @@ export function mountChrome(map, { free, title, enabled }) {
   });
   map.on('resize', schedule);
   map.once('load', schedule);
+  // the credits fold and open, the way into the schematic comes and goes: the labels they stood over follow
+  if (typeof ResizeObserver === 'function') {
+    const seen = new ResizeObserver(schedule);
+    for (const n of host.querySelectorAll('.maplibregl-ctrl')) seen.observe(n);
+  }
   return { update: schedule };
 }

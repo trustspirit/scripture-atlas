@@ -306,3 +306,13 @@ test('a nearby name (kind "nearby") is found too, marked 근처', () => {
   const r = searchResults(buildIndex(d), d, st({ query: '소고' })).filter(x => x.type === 'place').map(x => x.title);
   assert.deepEqual(r, ['소고 (근처) → 아세가']);
 });
+
+test('one kind of a search: the rows a tab counts, no others, however many there are', () => {
+  const idx = buildIndex(ds);
+  const q = st({ query: '예루' });
+  assert.deepEqual(searchResults(idx, ds, q, { kind: 'journeys' }).map(r => r.id), ['j1', 'j2']);
+  assert.deepEqual(searchResults(idx, ds, q, { kind: 'places' }).map(r => r.id), ['jerusalem']);
+  assert.deepEqual(searchResults(idx, ds, q, { kind: 'people' }), []);
+  assert.deepEqual(searchResults(idx, ds, q, { kind: 'journeys', limit: 1 }).map(r => r.id), ['j1']);
+  assert.equal(searchResults(idx, ds, q, { kind: null }).length, 5);
+});

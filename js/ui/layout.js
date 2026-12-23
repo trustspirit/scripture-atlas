@@ -1,6 +1,6 @@
 // Layout state mirrored on <html> (CSS decides what shows where) and the map's unobstructed area.
 import { isMobile, onMobileChange } from '../env.js';
-import { padFromRects } from '../core/padding.js';
+import { padFromRects, homeView } from '../core/padding.js';
 
 /**
  * Which panels are open, derived from the store. Drawer = a selected place or temple (F4), unless the player is up.
@@ -16,6 +16,23 @@ export function layoutOf(state) {
     // the search is in use: its results show in the index over an open journey, player or card (wide screens)
     search: !!(state.queryLive && (state.query || '').trim()),
   };
+}
+
+/**
+ * The tab that names what the index shows: the journey or person open there, the one kind of a search's results (none
+ * while it shows every kind), else the list. null on the start panel, which is no tab's list.
+ */
+export function tabOf(state) {
+  if (state.intro) return null;
+  const open = state.selectedJourneyId ? 'journeys' : state.selectedPersonId ? 'people' : null;
+  if ((state.query || '').trim() && (state.queryLive || !open)) return state.queryKind || null;
+  return open || state.view;
+}
+
+/** The tab a link opens on (`linked`: core/hash.js stateFromHash). */
+export function firstTab(linked) {
+  if (linked.selectedJourneyId) return 'journeys';
+  return linked.selectedPersonId ? 'people' : linked.selectedPlaceId ? 'places' : 'journeys';
 }
 
 export function applyLayout(state) {
@@ -57,6 +74,13 @@ export function mapPadding(extra = 32) {
   const m = document.getElementById('map').getBoundingClientRect();
   const rects = OVERLAYS.map(sel => document.querySelector(sel)).filter(Boolean).map(n => n.getBoundingClientRect());
   return padFromRects(m, rects, { extra });
+}
+
+/** The first view (core/padding.js) for the map the panels leave free now. */
+export function homeBounds() {
+  const m = document.getElementById('map').getBoundingClientRect();
+  const p = mapPadding(0);
+  return homeView(m.width - p.left - p.right, m.height - p.top - p.bottom);
 }
 
 /**

@@ -317,7 +317,7 @@ export function renderPlayer(root, ds, index, store, map, { schematic = null, sc
     lead.replaceChildren(...[ev ? el('b', { text: ev.title }) : null, story.note, story.text].filter(Boolean).flatMap((x, i) => (i ? [' ', x] : [x])));
     // autoplay waits for the title, the note and the first sentence of the event; the rest is there for who stops to read
     toRead = [ev && ev.title, story.note, firstSentence(story.text)].filter(Boolean).join(' ');
-    if (step !== toldStep) { toldStep = step; text.scrollTop = 0; card.scrollTop = 0; }
+    if (step !== toldStep) { toldStep = step; for (const n of [text, text.parentElement, card]) n.scrollTop = 0; }
     refsEl.replaceChildren(...((ev && ev.refs) || stop.refs || []).map(r => refEl(r)));
     refsEl.hidden = !refsEl.children.length;
     let cert = '';

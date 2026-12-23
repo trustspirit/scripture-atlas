@@ -102,7 +102,7 @@ html[data-player] #player { display: block; }
   .now__key { position: static; }
   /* the sheet at its lowest: what happened at the stop instead of the route's legend. Always three lines high, so the
      controls under it keep their place from stop to stop */
-  html[data-sheet="peek"] .now__key { display: none; }
+  html[data-sheet="peek"] .now__key, html[data-sheet="half"] .now__key { display: none; }
   html[data-sheet="peek"] .now__lead { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; height: 4.5em; margin: 2px 0 4px; font-size: 14px; line-height: 1.5; cursor: pointer; }
   .pl-controls { order: 1; flex-wrap: wrap; gap: 8px; padding: 0 16px 10px; border-bottom: 1px solid var(--hair); }
   .pl-btns { flex: 1; }
@@ -115,9 +115,13 @@ html[data-player] #player { display: block; }
   .pl-close .pl-btn__t { display: none; }
   .pl-close .ic { display: block; }
   .now__bridge { order: 5; width: 100%; height: auto; min-height: 44px; white-space: normal; }
-  .now { order: 2; padding: 10px 16px 10px; border: 0; }
-  .now__photo { width: 88px; }
-  .now__body { gap: 0 12px; }
+  .now { order: 2; flex: 1 0 140px; padding: 10px 16px 10px; border: 0; }
+  /* at half height the words come first: the text over the sheet's whole width, the photo after it with its credit on
+     one line, both in one scroll. The route's legend is on the full sheet (and on the journey's own) */
+  .now__body { display: block; overflow-y: auto; overscroll-behavior: contain; }
+  .now__text { overflow: visible; }
+  .now__photo { width: 100%; max-width: 320px; max-height: none; margin: 10px 0 4px; }
+  .strip:not(:has(.st-dur)) { padding-top: 10px; }
   .strip-box { order: 3; flex: none; overflow-x: auto; overflow-y: hidden; border-top: 1px solid var(--hair); scrollbar-width: none; }
   .strip { position: relative; left: auto; right: auto; top: auto; height: auto; display: flex; width: max-content; padding: 26px 16px 10px; }
   .st-li { position: relative; left: auto; width: auto; height: auto; min-width: 82px; padding-right: 10px; }

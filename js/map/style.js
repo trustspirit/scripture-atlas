@@ -17,7 +17,8 @@ export const COLORS = {
 
 // Water lines (수선): two faint offset lines in the water along each coast, only at z5–z8. Below z5 the
 // tiles are too coarse (coasts turn into staircases); above z8 labels crowd the coast. They sit in the
-// base style, under every label and symbol, and are hidden with the rest of the vector base on satellite.
+// base style, under every label and symbol, and are hidden with the rest of the vector base on satellite. The sea's
+// only: round a narrow reservoir (Korea has hundreds) they ran together into a dark blot.
 const WATER_RINGS = [
   { offset: 4, width: 0.5, opacity: 0.45 },
   { offset: 9, width: 0.45, opacity: 0.22 },
@@ -71,20 +72,23 @@ export function baseStyle({ satellite = false } = {}) {
         id: 'hillshade', type: 'raster', source: 'hillshade',
         layout: vis(map), paint: { 'raster-opacity': 0.3, 'raster-contrast': 0.05 },
       },
+      // Under the water, twice as wide as it shows: the water covers its inner half. Drawn over it, the coast also traced
+      // the straight seams where the tiles cut the sea into pieces (a line across the East Sea at 38.8°N).
+      {
+        id: 'coast', type: 'line', source: 'ofm', 'source-layer': 'water',
+        layout: { ...vis(map), 'line-join': 'round' },
+        paint: { 'line-color': COLORS.coast, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 1.4, 6, 2.4], 'line-opacity': 0.85 },
+      },
       {
         id: 'water', type: 'fill', source: 'ofm', 'source-layer': 'water',
         layout: vis(map), paint: { 'fill-color': COLORS.water },
       },
       ...WATER_RINGS.map((r, i) => ({
         id: `water-line-${i}`, type: 'line', source: 'ofm', 'source-layer': 'water', minzoom: 4.6, maxzoom: 8.2,
+        filter: ['==', ['get', 'class'], 'ocean'],
         layout: { ...vis(map), 'line-join': 'round' },
         paint: { 'line-color': COLORS.waterLine, 'line-width': r.width, 'line-offset': r.offset, 'line-opacity': ringOpacity(r.opacity) },
       })),
-      {
-        id: 'coast', type: 'line', source: 'ofm', 'source-layer': 'water',
-        layout: { ...vis(map), 'line-join': 'round' },
-        paint: { 'line-color': COLORS.coast, 'line-width': ['interpolate', ['linear'], ['zoom'], 2, 0.5, 6, 0.9], 'line-opacity': 0.85 },
-      },
       {
         id: 'waterway', type: 'line', source: 'ofm', 'source-layer': 'waterway',
         layout: vis(map), paint: { 'line-color': COLORS.waterway, 'line-width': ['interpolate', ['linear'], ['zoom'], 4, 0.7, 9, 1.4] },

@@ -47,7 +47,7 @@
 .howto__note:empty { display: none; }
 .howto__note .pend { margin: 6px 0 0; }
 .ldr__howto { display: none; }
-/* the top bar's 「사용법」 (wide screens): the 「지형」 button's height and ink rule, text only; a failed load's
+/* the top bar's 「사용법」 (wide screens): the 「지도 설정·기호」 button's height and ink rule, text only; a failed load's
    note hangs under it on paper */
 .top__howto { position: relative; }
 .top__howto__b { display: flex; align-items: center; height: 36px; padding: 0 12px; border: 1px solid var(--ink); background: var(--paper); font-size: 13.5px; font-weight: 600; }
@@ -64,8 +64,8 @@
   .guide__b { font-size: 14px; line-height: 1.7; }
   .guide__skip, .guide__prev, .guide__next { min-height: 44px; }
   .start__howto, .top__howto { display: none; }
-  .ldr__howto { display: block; flex: none; border-bottom: 1px solid var(--rule); }
-  .ldr__howto__b { display: flex; align-items: center; gap: 4px; width: 100%; min-height: 44px; padding: 0 16px; font-size: 14.5px; font-weight: 700;
+  .ldr__howto { display: block; flex: 1 1 auto; }
+  .ldr__howto__b { display: flex; align-items: center; gap: 4px; width: 100%; min-height: 44px; padding: 0 12px 0 16px; font-size: 14.5px; font-weight: 700;
     text-decoration: underline; text-underline-offset: 3px; text-align: left; }
   .ldr__howto .howto__note .pend { margin: 0 16px 10px; }
 }

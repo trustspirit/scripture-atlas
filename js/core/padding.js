@@ -35,6 +35,26 @@ export const NO_PADDING = Object.freeze({ top: 0, right: 0, bottom: 0, left: 0 }
 /** The Bible lands, [[west, south], [east, north]]: the map's first view, and the view a reader comes back to. */
 export const HOME_VIEW = Object.freeze([Object.freeze([20, 27.5]), Object.freeze([48.5, 41.5])]);
 
+/** The same view on a tall map (a phone, a tablet upright): Egypt to Syria. The wide one, fitted to its width, is half desert. */
+const HOME_VIEW_TALL = Object.freeze([Object.freeze([29, 28.3]), Object.freeze([41, 38])]);
+
+/** The first view for a free map of `width` × `height` px. */
+export const homeView = (width, height) => (width && height && width / height < 0.8 ? HOME_VIEW_TALL : HOME_VIEW);
+
+/**
+ * The box round `coords` ([lng, lat]) when none of them is inside `view` ([[west, south], [east, north]]), for a map
+ * that must move to show any; null when one is in view already, or there is none.
+ */
+export function outOfView(coords, view) {
+  if (!coords.length) return null;
+  const [[w, s], [e, n]] = view;
+  const inside = ([lng, lat]) => lat >= s && lat <= n && [-360, 0, 360].some(turn => lng + turn >= w && lng + turn <= e);
+  if (coords.some(inside)) return null;
+  const lngs = coords.map(c => c[0]);
+  const lats = coords.map(c => c[1]);
+  return [[Math.min(...lngs), Math.min(...lats)], [Math.max(...lngs), Math.max(...lats)]];
+}
+
 /**
  * Camera options (easeTo / flyTo) that put the camera's `center` in the middle of the free area `pad`
  * through a one-off `offset` instead of `padding`. MapLibre keeps an easeTo/flyTo `padding` on the map

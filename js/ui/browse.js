@@ -18,6 +18,7 @@ import { eventTextEl } from './names.js';
 import { peopleRows, comparePeople, displayName, summaryLine } from '../core/people.js';
 import { relatedPlacesEl } from './related.js';
 import { schTag, peopleTextNote } from './browse/common.js';
+import { createLetters } from './browse/letters.js';
 import { createBoxes } from './browse/boxes.js';
 import { createStart } from './browse/start.js';
 import { createResults } from './browse/results.js';
@@ -56,16 +57,22 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       el('span', { class: 'chip__sw', 'aria-hidden': 'true' }),
       el('span', { text: c.nameKo }),
     ]);
-    b.addEventListener('click', () => act.toggleCollection(c.id));
+    b.addEventListener('click', () => act.toggleCollection(c.id, order));
     return b;
   });
-  const allBtn = el('button', { class: 'chip-all', type: 'button' });
-  allBtn.addEventListener('click', () => act.toggleAllCollections(order));
+  const allBtn = el('button', { class: 'chip-all', type: 'button', text: '모두 보기' });
+  allBtn.addEventListener('click', () => {
+    // it goes once every collection is on: the keyboard stays with the chips
+    const had = document.activeElement === allBtn;
+    act.allCollections(order);
+    if (had) chips[0].focus();
+  });
   const filters = el('div', { class: 'filters', role: 'group', 'aria-label': '경전과 교회 역사 선택' }, [...chips, allBtn]);
 
   // ---------- lists ----------
   const list = el('div', { class: 'list' });
-  const browse = el('div', { class: 'browse' }, [filters, list]);
+  const letters = createLetters(list);
+  const browse = el('div', { class: 'browse' }, [filters, letters, list]);
 
   // ---------- journey detail ----------
   const jd = el('div', { class: 'jd' });
@@ -109,13 +116,22 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     return b;
   }
 
+  /** Nothing passes: said, with the way to every collection and year when they are what leaves it empty. */
+  function emptyNote(text, state) {
+    const narrowed = !!state.yearRange || state.collections.size < order.length;
+    return el('div', { class: 'empty' }, [
+      el('p', { text }),
+      narrowed ? el('button', { class: 'sr__all', type: 'button', text: '모든 경전과 전체 기간 보기', onclick: () => act.clearFilters(order) }) : null,
+    ].filter(Boolean));
+  }
+
   // on the Book of Mormon plate its own journeys and people lead the lists, as its places do
   const orderIn = (state) => (state.surface === 'schematic' ? ['bom', ...order.filter(id => id !== 'bom')] : order);
 
   function renderJourneys(state) {
     const groups = groupByCollection(visibleJourneys(index, ds, state), orderIn(state), j => j.collection);
     const prophets = prophetsBox(state);
-    if (!groups.length) return [el('p', { class: 'empty', text: '조건에 맞는 여정이 없습니다' }), prophets, womenBox(state)].filter(Boolean);
+    if (!groups.length) return [emptyNote('조건에 맞는 여정이 없습니다', state), prophets, womenBox(state)].filter(Boolean);
     const out = groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, colById.get(g.id).nameKo, g.items.length),
       g.id === 'history' ? prophets : null,
@@ -142,7 +158,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const groups = peopleRows(idx.list, state.collections, orderIn(state), byFirstEvent);
     // the people's text did not load: said over the names, with 다시 시도 (the names are in the core)
     const note = peopleTextNote(listDetail(), listRetry);
-    if (!groups.length) return [note, el('p', { class: 'empty', text: '조건에 맞는 인물이 없습니다' })].filter(Boolean);
+    if (!groups.length) return [note, emptyNote('조건에 맞는 인물이 없습니다', state)].filter(Boolean);
     return [note, ...groups.map(g => el('section', { class: 'grp-sec' }, [
       groupHead(g.id, colById.get(g.id).nameKo, g.items.length),
       ...g.items.map(personItem),
@@ -167,11 +183,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     const rest = unmapped.filter(p => !nodeOf(sch, p.id));
     if (onSch.length) {
       const showBtn = state.surface === 'schematic' ? null : el('button', { class: 'grp__link', type: 'button', text: '개략도에서 보기' });
-      if (showBtn) showBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        act.showSchematic();
-      });
+      if (showBtn) showBtn.addEventListener('click', () => act.showSchematic());
       const items = [];
       if (state.surface === 'schematic') {
         // grouped by region, in the schematic's north→south order
@@ -187,10 +199,9 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
         el('summary', { class: 'grp grp--toggle' }, [
           el('span', { class: 'grp__bar', style: `--c:${colById.has('bom') ? colById.get('bom').color : '#111'}`, 'aria-hidden': 'true' }),
           el('span', { text: '몰몬경 미 대륙 (개략도)' }),
-          showBtn,
           el('span', { class: 'grp__num num', text: String(onSch.length) }),
         ]),
-        el('p', { class: 'unmapped__note', text: '본문의 방향·거리 묘사로 그린 개략도에 있는 곳입니다. 실제 위치는 알려져 있지 않습니다.' }),
+        el('p', { class: 'unmapped__note' }, ['본문의 방향·거리 묘사로 그린 개략도에 있는 곳입니다. 실제 위치는 알려져 있지 않습니다. ', showBtn].filter(Boolean)),
         ...items,
       ]);
       if (state.surface === 'schematic' || onSch.some(p => p.id === state.selectedPlaceId) || lastSchOpen || (state.query || '').trim()) box.open = true;
@@ -214,7 +225,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
       box.addEventListener('toggle', () => { lastUnmappedOpen = box.open; });
       out.push(box);
     }
-    if (!out.length) out.push(el('p', { class: 'empty', text: '조건에 맞는 장소가 없습니다' }));
+    if (!out.length) out.push(emptyNote('조건에 맞는 장소가 없습니다', state));
     return out;
   }
   /** An event with no recorded place, shown whole (there is no place card to open). */
@@ -268,7 +279,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
   };
 
   // ---------- render ----------
-  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive', 'selectedPersonId', 'personStep', 'files'];
+  const KEYS = ['collections', 'yearRange', 'query', 'view', 'selectedJourneyId', 'selectedPlaceId', 'surface', 'step', 'player', 'intro', 'detail', 'queryLive', 'selectedPersonId', 'personStep', 'files', 'queryKind'];
   // 'detail' is what this panel shows of it: the open journey's files, the open person's (their events' texts and
   // their own), else the list boxes' text — detail
   // arriving for a place card leaves the list and the journey (and its video frames) alone
@@ -307,12 +318,16 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
     for (const b of chips) {
       const on = state.collections.has(b.dataset.id);
       b.setAttribute('aria-pressed', String(on));
+      b.title = state.collections.size === order.length ? `${b.textContent}만 보기` : `${b.textContent} ${on ? '빼기' : '함께 보기'}`;
     }
-    allBtn.textContent = state.collections.size === order.length ? '전체 해제' : '전체 선택';
+    allBtn.hidden = state.collections.size === order.length;
+    // the places by name, in Korean order: not a search's results, nor the plate's (by region)
+    letters.hidden = state.view !== 'places' || state.intro || state.surface === 'schematic' || !!(state.query || '').trim();
     // `detail` (10): the 후기의 선지자 / 여성들의 이야기 text arrived after the first frame
     // `queryLive` (11): the results show over an open journey while the search is in use
+    // `queryKind` (15): a tab pressed during the search
     // `selectedPersonId` (12): the list, hidden behind a person's card, is drawn again when it closes
-    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 14].some(i => prev[i] !== keys[i]);
+    const listChanged = !prev || [0, 1, 2, 3, 4, 5, 6, 9, 10, 11, 12, 14, 15].some(i => prev[i] !== keys[i]);
     // the index's detail: the open journey's, else the open person's (F3; the two are never open together)
     if (state.selectedJourneyId) { if (personView) personView.clear(); journeyView.render(state); }
     else if (state.selectedPersonId) { journeyView.clear({ keep: true }); personCard().render(state); }
@@ -327,7 +342,7 @@ export function renderBrowse(root, ds, index, store, { map, sch = null, journeyD
         : [rangeNote(state), ...(state.view === 'places' ? renderPlaces(state) : renderJourneys(state))].filter(Boolean)));
       if (searching) results.paintActive(); else results.clear();
       // a new query (or the other tab) starts at the top; anything else keeps the reader's place
-      list.scrollTop = prev && prev[3] === keys[3] && prev[2] === keys[2] ? top : 0;
+      list.scrollTop = prev && prev[3] === keys[3] && prev[2] === keys[2] && prev[15] === keys[15] ? top : 0;
       // a pick in 후기의 선지자 scrolls to that row, not to the first list row on the same place
       const sel = list.querySelector('.prophets [aria-current="true"], .women [aria-current="true"]') || list.querySelector('[aria-current="true"]');
       if (sel && prev && prev[5] !== keys[5]) sel.scrollIntoView({ block: 'nearest' });
