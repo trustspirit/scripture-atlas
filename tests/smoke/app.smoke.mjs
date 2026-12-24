@@ -106,6 +106,24 @@ test('the app', { concurrency: 2, timeout: 240000 }, async (t) => {
       assert.deepEqual(problems, []);
       await close();
     }),
+    // js/host.js: where nothing is remembered between two visits, a frame would greet its reader every time
+    t.test('on a phone, first visit: the guide comes by itself, but not in a frame of another page', async () => {
+      const visit = async (framed) => {
+        const context = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'ko-KR', serviceWorkers: 'block' });
+        const page = await context.newPage();
+        await page.route('**/*', r => (r.request().url().startsWith(origin) ? r.continue() : r.abort()));
+        if (framed) await page.setContent(`<iframe src="${origin}${BASE}" style="width:380px;height:800px"></iframe>`);
+        else await page.goto(`${origin}${BASE}`);
+        const site = framed ? page.frameLocator('iframe') : page;
+        await site.locator('.modes__num').first().waitFor({ state: 'attached', timeout: WAIT });
+        return { page, guide: site.locator('.guide').first(), list: site.locator('html[data-list]'), close: () => context.close() };
+      };
+      const [alone, framed] = await Promise.all([visit(false), visit(true)]);
+      await alone.guide.waitFor({ timeout: WAIT });
+      await framed.page.waitForTimeout(4500); // the longest a guide waits for the map (js/main.js)
+      assert.deepEqual([await framed.guide.count(), await framed.list.count()], [0, 0]);
+      await Promise.all([alone.close(), framed.close()]);
+    }),
     t.test('on a phone: the list opens over the map, a row opens its card', async () => {
       const { page, problems, close } = await open('', { width: 390, height: 844 });
       await started(page);

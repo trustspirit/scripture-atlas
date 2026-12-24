@@ -26,7 +26,7 @@ function fakeEl() {
 }
 
 /** pwa.js loaded with `controller` (a release already controls the page) and the document `visibility`. */
-async function boot({ controller = true, waiting = false, visibility = 'visible' } = {}) {
+async function boot({ controller = true, waiting = false, visibility = 'visible', framed = false } = {}) {
   const posted = [];
   const worker = () => ({ state: 'installing', listeners: {}, postMessage(m) { posted.push(JSON.parse(JSON.stringify(m))); }, addEventListener(t, fn) { this.listeners[t] = fn; } });
   const reg = { waiting: waiting ? worker() : null, installing: null, listeners: {}, addEventListener(t, fn) { this.listeners[t] = fn; }, update: async () => {} };
@@ -35,6 +35,7 @@ async function boot({ controller = true, waiting = false, visibility = 'visible'
   const winListeners = {};
   const timers = [];
   let reloads = 0;
+  let registered = 0;
   const body = fakeEl();
   const document = {
     readyState: 'complete', visibilityState: visibility, body, documentElement: fakeEl(),
@@ -43,19 +44,22 @@ async function boot({ controller = true, waiting = false, visibility = 'visible'
   };
   const ctx = vm.createContext({
     document,
-    navigator: { serviceWorker: { controller: controller ? {} : null, register: async () => reg, addEventListener(t, fn) { (swListeners[t] ||= []).push(fn); } } },
+    navigator: { serviceWorker: { controller: controller ? {} : null, register: async () => { registered++; return reg; }, addEventListener(t, fn) { (swListeners[t] ||= []).push(fn); } } },
     location: { protocol: 'https:', hostname: 'example.org', search: '', reload() { reloads++; } },
     addEventListener(t, fn) { (winListeners[t] ||= []).push(fn); },
     matchMedia: () => ({ matches: false }), innerWidth: 1400, getComputedStyle: () => ({ display: 'block' }),
     MutationObserver: class { observe() {} }, requestAnimationFrame: (fn) => fn(), setTimeout: (fn, ms) => { timers.push({ fn, ms }); },
     URLSearchParams, console,
   });
+  ctx.window = ctx;
+  ctx.parent = framed ? {} : ctx;
   vm.runInContext(src, ctx);
   await new Promise(r => setImmediate(r));
   const fire = (map, t) => (map[t] || []).forEach(fn => fn({ type: t }));
   return {
     posted, reg, body, timers,
     get reloads() { return reloads; },
+    get registered() { return registered; },
     barShown: () => body.children.length > 0 && body.children[0].children.length > 0,
     /** A new release finishes installing now. */
     deploy() { const w = worker(); reg.installing = w; reg.listeners.updatefound(); w.state = 'installed'; reg.waiting = w; w.listeners.statechange(); },
@@ -117,4 +121,18 @@ test('a release that never takes over still reloads once, as a fallback', async 
   assert.ok(fallback, 'a fallback timer');
   fallback.fn();
   assert.equal(app.reloads, 1);
+});
+
+// Owner 2026-12-24: in a Home Screen app of iOS, a site in a frame begins anew each time; the first release took over
+// and reloaded the map while it was being used.
+test('in a frame of another page it neither installs nor reloads, whatever is waiting', async () => {
+  for (const state of [{ controller: false }, { controller: true, waiting: true }]) {
+    const app = await boot({ ...state, framed: true });
+    app.takeover();
+    app.hide();
+    app.show();
+    app.timers.forEach(({ fn }) => fn());
+    assert.deepEqual([app.registered, app.posted, app.reloads], [0, [], 0]);
+  }
+  assert.equal((await boot({ controller: false })).registered, 1);
 });

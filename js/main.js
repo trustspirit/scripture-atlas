@@ -37,7 +37,7 @@ import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
 import { mountHowTo } from './ui/howto.js';
 import { peopleIndex, personStops, stepView, personTempleScope } from './core/people.js';
-import { handLinksToHost } from './host.js';
+import { handLinksToHost, isFramed } from './host.js';
 
 // The address is written out: the table of people (core/timeline.js) loads with the person view.
 handLinksToHost(window, 'https://trustspirit.github.io/gospel-history/');
@@ -109,8 +109,8 @@ async function boot() {
   const dead = deadIn(location.hash);
   // First visit (and nothing linked): the index opens on the start panel.
   const INTRO_KEY = 'scripture-atlas.intro.v1';
-  let introSeen = false;
-  try { introSeen = localStorage.getItem(INTRO_KEY) === '1'; } catch { /* private mode */ }
+  let introSeen = isFramed(window);
+  try { introSeen ||= localStorage.getItem(INTRO_KEY) === '1'; } catch { /* private mode */ }
   const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && !fromHash.selectedTempleId && !fromHash.selectedPersonId && fromHash.surface !== 'schematic';
   const store = createStore(
     // the 「지도 설정·기호」 menu's switches start as the reader last set them (js/ui/prefs.js); a #temple= link turns 성전 on
@@ -297,7 +297,7 @@ async function boot() {
   const startScreen = (s) => s.intro && !s.selectedPlaceId && !s.selectedJourneyId && !s.selectedTempleId && !s.selectedPersonId && s.surface === 'map' && !/[#&](place|journey|view|hymn|saints|temple|person)=/.test(location.hash);
   // (a link that led nowhere is told so over the map, which the drawer would cover)
   const openStart = () => { if (isMobile() && !dead && startScreen(store.get())) listDrawer.open(); };
-  if (howto.wanted()) {
+  if (!isFramed(window) && howto.wanted()) {
     // F5 a plain first visit: the guide, over the framed start view; on phones the start drawer waits for it
     // to end (시작하기 or 건너뛰기) and then opens as it would have — or, when the guide's module does not come
     // (failed, or not in within a few seconds: js/ui/howto.js), at once without it

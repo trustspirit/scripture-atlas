@@ -11,6 +11,7 @@
 // server root never captures other projects or serves stale code while editing.
 (function () {
   if (!('serviceWorker' in navigator) || !/^https?:$/.test(location.protocol)) return;
+  if (window.parent !== window) return; // in a frame of another page (js/host.js isFramed)
   const local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
   if (local && !new URLSearchParams(location.search).has('sw')) return;
 

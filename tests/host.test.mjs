@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { handLinksToHost } from '../js/host.js';
+import { handLinksToHost, isFramed } from '../js/host.js';
 
 const SISTER = 'https://sister.example/site/';
 const HOST = 'https://host.example';
@@ -17,6 +17,13 @@ function framed() {
   const say = (data, source = parent, origin = HOST) => on.message({ data, source, origin });
   return { win, on, sent, click, say };
 }
+
+test('whether the site stands in a frame', () => {
+  const { win } = framed();
+  assert.equal(isFramed(win), true);
+  win.parent = win;
+  assert.equal(isFramed(win), false);
+});
 
 test('a page of its own: nothing is listened to or sent', () => {
   const { win, on, sent } = framed();
