@@ -82,6 +82,8 @@ A collection pressed while all are shown is shown alone; the next ones join it, 
 
 The address names what is open: `#place=jerusalem`, `#journey=paul-journey-2`, `#person=paul`, `#temple=seoul-korea`, and `#view=schematic` for the Book of Mormon schematic. `&stop=10` opens a journey's player at its tenth stop, paused, or a person at their tenth event. A link to something the atlas does not have says so over the map. 링크 복사 (공유 on a phone) is on every place, temple, journey and person, and the browser tab names what is open.
 
+A page that shows this site in a frame can keep the links to 복음의 역사 개요 for itself: it posts `{type: 'companion:hello'}` to the frame (which says `companion:ready` when it can listen) and gets `{type: 'companion:open', url}` for each one pressed (`js/host.js`). Everywhere else they open as usual.
+
 ## Running locally
 
     python3 -m http.server 8000

@@ -39,3 +39,9 @@ test('both sites link the same people to each other', { skip: !dir && 'gospel-hi
   assert.deepEqual([...back.keys()].sort(), Object.keys(TIMELINE_ID).sort());
   for (const [id, station] of Object.entries(TIMELINE_ID)) assert.ok(back.get(id).includes(station), `${id} → ${station}`);
 });
+
+test('main.js hands on the links to that same site when framed', () => {
+  const main = readFileSync(new URL('../js/main.js', import.meta.url), 'utf8');
+  const [, sister] = main.match(/handLinksToHost\(window, '([^']+)'\)/);
+  assert.equal(timelineUrl('paul'), `${sister}#person=paul`);
+});

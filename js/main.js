@@ -37,6 +37,10 @@ import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
 import { mountHowTo } from './ui/howto.js';
 import { peopleIndex, personStops, stepView, personTempleScope } from './core/people.js';
+import { handLinksToHost } from './host.js';
+
+// The address is written out: the table of people (core/timeline.js) loads with the person view.
+handLinksToHost(window, 'https://trustspirit.github.io/gospel-history/');
 
 async function fetchJson(p) {
   const r = await fetch(p);
