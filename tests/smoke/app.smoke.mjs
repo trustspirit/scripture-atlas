@@ -159,6 +159,7 @@ test('the app', { concurrency: 2, timeout: 240000 }, async (t) => {
       await started(page);
       const on = () => page.locator('.modes--top [aria-pressed="true"]').getAttribute('data-view');
       assert.equal(await on(), 'people');
+      assert.match(await page.locator('.pd__tl a').getAttribute('href'), /\/gospel-history\/#person=paul$/);
       await page.locator('.jd__back').click();
       await page.locator('.list .item[data-person]').first().waitFor();
       assert.equal(await on(), 'people');

@@ -13,6 +13,8 @@
 .pd__name { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
 .pd__q { font-size: 14px; font-weight: 600; color: var(--grey); letter-spacing: 0; }
 .pd__en { margin: -4px 0 10px; font-size: 13px; color: var(--grey); }
+.pd__tl { margin: 0 0 10px; font-size: 13.5px; font-weight: 700; }
+@media (pointer: coarse) { .pd__tl .link { display: inline-block; padding: 8px 0; } }
 .pd__note { margin: 0 0 4px; padding: 8px 0 0; border-top: 1px dotted var(--hair); font-size: 12.5px; line-height: 1.55; color: var(--grey); }
 
 /* ‹ 이전 · n / N 사건 · 다음 › */

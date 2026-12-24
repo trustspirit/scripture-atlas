@@ -16,6 +16,7 @@ import { studyEl } from '../study.js';
 import { relatedEl, relatedCount } from '../media.js';
 import { notCited } from '../../core/related.js';
 import { entriesFor } from '../../core/study.js';
+import { timelineUrl } from '../../core/timeline.js';
 
 const WHERE_NONE = { none: '장소 기록 없음', unknown: '위치 미상' };
 
@@ -130,6 +131,7 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       stepper,
     ]);
 
+    const timeline = timelineUrl(p.id);
     const intro = el('div', { class: 'jd__intro', 'data-nav': '요약' }, [
       stops[step] ? nowEl(stops[step], idx, color, p.id) : null,
       // the text lands with data/people.json (the names and events are there from the first frame)
@@ -137,6 +139,10 @@ export function createPersonDetail({ index, act, sch, colById, people, personSto
       p.summary ? el('p', { class: 'jd__sum', text: p.summary }) : null,
       // a woman of 여성들의 이야기: her longer story, under the one-line summary
       p.story ? el('p', { class: 'jd__sum', text: p.story }) : null,
+      // when they lived, and the world then: the owner's timeline (core/timeline.js)
+      timeline ? el('p', { class: 'pd__tl' }, [
+        el('a', { class: 'link', href: timeline, target: '_blank', rel: 'noopener', text: '연대표에서 시대와 세계사 보기 ↗' }),
+      ]) : null,
       el('div', { class: 'jd__meta' }, [el('span', { class: 'num', text: countsLabel(stops, journeys) })]),
       el('p', { class: 'pd__note', text: PERSON_FILTER_NOTE }),
     ]);
