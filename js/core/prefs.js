@@ -4,7 +4,10 @@
 
 export const LAYER_PREFS_KEY = 'scripture-atlas.layers.v1';
 
-const BOOL_KEYS = ['satellite', 'eras', 'temples', 'dwellByText'];
+export const BOOL_KEYS = ['satellite', 'eras', 'temples', 'dwellByText'];
+
+// Until the reader changes them, 성전 and 옛 경계 겹쳐 보기 start on (owner 12-18); 바탕 지도 starts on 지형.
+export const LAYER_DEFAULTS = Object.freeze({ temples: true, eras: true });
 
 /** The remembered switches in `raw` (the stored JSON text, or null) as a state patch; anything malformed is dropped. */
 export function readLayerPrefs(raw) {

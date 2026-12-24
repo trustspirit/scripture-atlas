@@ -37,10 +37,11 @@ import { mountBackStack } from './ui/backstack.js';
 import { kingsLayer } from './ui/kings.js';
 import { mountHowTo } from './ui/howto.js';
 import { peopleIndex, personStops, stepView, personTempleScope } from './core/people.js';
+import { resumeHash, resumeIn } from './core/resume.js';
 import { handLinksToHost, isFramed } from './host.js';
 
 // The address is written out: the table of people (core/timeline.js) loads with the person view.
-handLinksToHost(window, 'https://trustspirit.github.io/gospel-history/');
+const sayPlace = handLinksToHost(window, 'https://trustspirit.github.io/gospel-history/');
 
 async function fetchJson(p) {
   const r = await fetch(p);
@@ -104,7 +105,10 @@ async function boot() {
   const fromHash = stateFromHash(location.hash, index, ds.collections.map(c => c.id));
   // a link past the person's last event (theirs may have changed since) opens on the last
   if (fromHash.personStep) fromHash.personStep = Math.max(0, Math.min(fromHash.personStep, personStopsOf(fromHash.selectedPersonId).length - 1));
-  // read before the Back stack rewrites the address
+  // (both read before the Back stack rewrites the address)
+  // where the reader left the atlas, when a page that shows it in a frame opens it there again (core/resume.js)
+  const left = isFramed(window) ? resumeIn(location.hash) : null;
+  // what the link names that the atlas does not have
   const deadIn = (hash) => deadLink(hash, { index, person: (id) => people().byId.has(id) });
   const dead = deadIn(location.hash);
   // First visit (and nothing linked): the index opens on the start panel.
@@ -114,7 +118,7 @@ async function boot() {
   const intro = !introSeen && !fromHash.selectedPlaceId && !fromHash.selectedJourneyId && !fromHash.selectedTempleId && !fromHash.selectedPersonId && fromHash.surface !== 'schematic';
   const store = createStore(
     // the 「지도 설정·기호」 menu's switches start as the reader last set them (js/ui/prefs.js); a #temple= link turns 성전 on
-    { ...initialState(ds), ...loadLayerPrefs(), ...fromHash, intro, view: firstTab(fromHash) },
+    { ...initialState(ds), ...loadLayerPrefs(), ...left?.state, ...fromHash, intro, view: firstTab(fromHash) },
     { normalize: (next, patch, prev) => surfacePatch(next, patch, prev, surfaceCtx) },
   );
   const { act } = store;
@@ -203,7 +207,7 @@ async function boot() {
     else if (view && view.bounds) {
       const cam = map.cameraForBounds(view.bounds, { padding: mapPadding(), maxZoom: 11 });
       if (cam) map.jumpTo(cam);
-    }
+    } else if (left?.camera) map.jumpTo(left.camera);
   }
   // Graticule ticks and the scale cartouche (wide screens); the start view carries the plate title.
   const chrome = mountChrome(map, {
@@ -649,7 +653,7 @@ async function boot() {
       return;
     }
     if (s.selectedPlaceId && placeCamera(index.placeById.get(s.selectedPlaceId))) { showLinkedPlace(s.selectedPlaceId, 0); return; }
-    if (s.selectedPlaceId) return;
+    if (s.selectedPlaceId || left?.camera) return;
     // (on phones the sheet may still be at the height it starts from, half the screen: framed again once it has settled)
     const since = performance.now();
     snapFramer()(() => map.fitBounds(homeBounds(), { padding: mapPadding(16), duration: 0 }), () => {
@@ -657,6 +661,24 @@ async function boot() {
       return performance.now() - since < 2000 && !now.selectedPlaceId && !now.selectedJourneyId && !now.selectedPersonId && !now.selectedTempleId;
     });
   });
+
+  // The page that shows the atlas in a frame is told where the reader is (js/host.js): not while the map moves, nor before
+  // its first view is framed. A view as it is found needs no words, so it is framed anew for the window of the day.
+  const isFirstView = ({ lng, lat }, zoom) => {
+    const first = map.cameraForBounds(homeBounds(), { padding: mapPadding(16) });
+    return !!first && Math.abs(first.zoom - zoom) < 0.01 && Math.abs(first.center.lng - lng) < 0.01 && Math.abs(first.center.lat - lat) < 0.01;
+  };
+  const placeNow = () => {
+    if (!mapReady || map.isMoving()) return null;
+    const center = map.getCenter().wrap();
+    const zoom = map.getZoom();
+    const camera = isFirstView(center, zoom) ? null : { lng: center.lng, lat: center.lat, zoom };
+    return `${location.origin}${location.pathname}${resumeHash(store.get(), camera, ds.collections.map(c => c.id))}`;
+  };
+  const moved = () => sayPlace(placeNow);
+  store.subscribe(moved);
+  map.on('moveend', moved);
+  whenMapLoaded(map, moved);
 
   // The list boxes' text (후기의 선지자, 여성들의 이야기) once the first frame is drawn; their rows and counts
   // come from the core.

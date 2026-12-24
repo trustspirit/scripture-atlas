@@ -57,3 +57,54 @@ test('after its hello the page gets the links to the sister site, and only those
   for (const key of [{ metaKey: true }, { ctrlKey: true }, { shiftKey: true }, { altKey: true }, { button: 1 }]) assert.equal(f.click(SISTER, key), false);
   assert.equal(f.sent.length, before);
 });
+
+const HERE = 'https://site.example/here/';
+
+test('after its hello the page is told where the reader is, once they have come to rest there', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const f = framed();
+  const moved = handLinksToHost(f.win, SISTER);
+  f.say({ type: 'companion:hello' });
+  let n = 0;
+  for (; n < 5; n++) { moved(() => `${HERE}#at=${n}`); t.mock.timers.tick(100); }
+  assert.equal(f.sent.length, 1);
+  t.mock.timers.tick(400);
+  assert.deepEqual(f.sent.slice(1), [[{ type: 'companion:at', url: `${HERE}#at=5` }, HOST]]);
+  // the same place, or one that is not known yet, is not told
+  moved(() => `${HERE}#at=5`);
+  t.mock.timers.tick(400);
+  moved(() => null);
+  t.mock.timers.tick(400);
+  assert.equal(f.sent.length, 2);
+});
+
+test('who never rests is told of every few seconds', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const f = framed();
+  const moved = handLinksToHost(f.win, SISTER);
+  f.say({ type: 'companion:hello' });
+  for (let n = 0; n < 70; n++) { moved(() => `${HERE}#at=${n}`); t.mock.timers.tick(100); }
+  assert.equal(f.sent.length, 3);
+});
+
+test('where the reader was before the hello is told with it', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const f = framed();
+  const moved = handLinksToHost(f.win, SISTER);
+  moved(() => HERE);
+  t.mock.timers.tick(400);
+  assert.equal(f.sent.length, 1);
+  f.say({ type: 'companion:hello' });
+  assert.deepEqual(f.sent.at(-1), [{ type: 'companion:at', url: HERE }, HOST]);
+});
+
+test('a page of its own asks nobody where the reader is', (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout', 'Date'] });
+  const { win, sent } = framed();
+  win.parent = win;
+  win.postMessage = () => sent.push('self');
+  let asked = 0;
+  handLinksToHost(win, SISTER)(() => { asked++; return HERE; });
+  t.mock.timers.tick(5000);
+  assert.deepEqual([asked, sent], [0, []]);
+});
